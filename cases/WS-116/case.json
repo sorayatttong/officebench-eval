@@ -1,0 +1,26 @@
+{
+  "id": "WS-116",
+  "dataset": "Workspace-Bench-Lite",
+  "scene": "智能写作",
+  "group": "workspace",
+  "status": "verified_original_rerun",
+  "lane": "原件补跑·确定性规则（校正官方错位评分点）",
+  "model": "deepseek-v4-1-flash-261017",
+  "thinking": "enabled/high",
+  "session": "sesn-20261209082159-fjwrx4mr9b",
+  "run_dir": "workbuddy_ark_runs/ws116-dec09/WS-116",
+  "answer_file": "answer/output20.md",
+  "answer_sha256": "c368774a33ebc506088af5907aca00ba68f262fe5830afb54fc55b7886b548bc",
+  "rule_score_corrected": 100.0,
+  "rule_pass_corrected": "21/21",
+  "rule_score_as_published_official": 85.7,
+  "rule_pass_as_published": "18/21",
+  "final_score": 100.0,
+  "score_basis": "7 份原始聊天记录与 HuggingFace 官方数据逐字节一致（文件名前缀=本地 sha256 前12位，7/7 对上）。按真实文件映射校正官方 rubric 后 21 项全部通过。",
+  "rubric_defect": "官方 metadata.json 的 R3-R8、R13-R15 把『文件名→人物/服务/改期发起人』整体配错（如郑鹏/inventory-service 实为 chat_3163，官方写 8002）。答卷按真实文件正确标注；机械套用官方 rubric 会错杀为 18/21=85.7。双口径均留痕，正式总分采用校正口径 100。",
+  "files": [
+    "script/supplemental_verdict.json",
+    "script/score_ws116.py",
+    "answer/output20.md"
+  ]
+}

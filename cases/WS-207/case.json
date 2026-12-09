@@ -1,0 +1,36 @@
+{
+  "id": "WS-207",
+  "dataset": "Workspace-Bench-Lite",
+  "scene": "数据分析",
+  "group": "workspace",
+  "status": "synthetic_model_table_only_official_table_missing",
+  "lane": "模拟补件·官方20评分点对照（非官方原件口径，不与原件分混排）",
+  "model": "deepseek-v4-1-flash-261017",
+  "thinking": "enabled/high",
+  "session": "sesn-20261208031542-6h680aslzm",
+  "run_dir": "workbuddy_ark_runs/held7-dec08/WS-207-SYN",
+  "answer_file": "answer/人才评价_SYN.xlsx",
+  "answer_sha256": "0ac7e79664032ab212a9d66a1fafe3f030caa007b25ed373069e880022acc3fe",
+  "score_vs_official_rubric": 55.0,
+  "passed": "11/20",
+  "fact_struct_subscore": "11/14 = 78.6%（不依赖缺失模型表的结构与简历事实点）",
+  "score_key_subscore": "0/6（官方计分键 R4-R7分数、R11权重、R12优秀线全部不符）",
+  "internal_self_consistency": "SYN卷按其自造模型表权重15/25/25/15/20与档位复算：赵80.00/张93.33/王93.33/李100.00，五表公式与SUMIF三处一致，旧台账8/8复算属实。",
+  "why_score_key_mismatch": "官方题面要求的《5-通用人才画像（模型）.xlsx》在全量包(551个xlsx)、workspace-archive-recovery、本地工作区均不存在，只有4份无关通用人才模板。SYN试跑挂载的是评测方自造同名表，自述‘权重与分档为试跑新设’，用 教育15/匹配20、80分优先面试；官方rubric答案键为 教育20/匹配15、85优秀线、期望 赵88/张82/王85/李92。即使把SYN档位套官方权重重算，也只得 81.67/95/95/100，复现不出官方分，说明缺失表的逐人分档逻辑不可恢复，不能把SYN分当官方分。",
+  "genuine_deliverable_gaps": [
+    "R1 未用官方指定表名‘人才评价结果/评价标准说明’（用了5张自定义表）",
+    "R14 保健按摩师中级证四人简历都有，但答卷只在赵思远行明确确认，张/王/李未逐人列出",
+    "R16 李雨辰的机动车C1驾照简历里有但答卷完全未提取；普通话甲/乙等级在发布的英文简历中被译为 Level 2、等级丢失（源缺陷）",
+    "R6 王佳宁性别(Female)简历有但答卷未记录；普通话二级乙等的‘乙’同样因英译本丢失不可核"
+  ],
+  "correctly_extracted_facts": "李教育时间2013.09-2018.07；赵唐山二院+保定中医院；赵DR/CT/MRI阅片；张四科室轮转+换药拆线清创包扎+查房比赛优秀奖；王三伏贴配穴贴敷宣教；李优秀实习生+两社团(骨伤社社长/针灸推拿社)；四人中医学(中医骨伤方向)五年制。",
+  "decision": "WS-207 无法产出官方原件口径分（必需模型表永久缺失）。v6 中以‘模拟补件’lane 收录其对照分55.0与11/20，仅作能力探针，不并入正式80/20，也不与原件确定性分同口径排名。",
+  "files": [
+    "script/supplemental_verdict.json",
+    "script/score_ws207.py",
+    "script/run.json",
+    "answer/人才评价_SYN.xlsx",
+    "input/synthetic_model/5-通用人才画像（模型）_SYN.xlsx",
+    "input/official_resumes/*.docx"
+  ]
+}

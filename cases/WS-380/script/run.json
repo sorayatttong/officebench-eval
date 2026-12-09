@@ -1,0 +1,87 @@
+{
+  "case": "WS-380",
+  "agent": "agent-20261203030815-xu1wuulny5",
+  "model": {
+    "id": "deepseek-v4-1-flash-261017",
+    "service_tier": "default",
+    "thinking": "enabled",
+    "reasoning_effort": "high"
+  },
+  "status": "captured_first_pass",
+  "expected": [
+    {
+      "path": "Volunteer_Annual_Review.pptx",
+      "relative": "Volunteer_Annual_Review.pptx",
+      "mode": "new"
+    }
+  ],
+  "resources": [
+    {
+      "type": "file",
+      "file_id": "file-20261209162950-2wpjt",
+      "mount_path": "workspace.tar.gz"
+    },
+    {
+      "type": "file",
+      "file_id": "file-20261209162950-74rjv",
+      "mount_path": "pilot24-kit.tar.gz"
+    },
+    {
+      "type": "file",
+      "file_id": "file-20261205184419-nrlzj",
+      "mount_path": "officebench-wheels.tar"
+    },
+    {
+      "type": "file",
+      "file_id": "file-20261205184527-vlr7g",
+      "mount_path": "pilot24-extra.tar"
+    }
+  ],
+  "session": "sesn-20261209082950-7xe5invxv5",
+  "tool_calls": 91,
+  "messages": 14,
+  "terminal_event": "session.status_idle",
+  "turn_seconds": 648.29,
+  "mount_marker_in_events": true,
+  "artifacts": [
+    {
+      "path": "workbuddy-delivery.tar.gz",
+      "local_path": "filestore/workbuddy-delivery.tar.gz",
+      "id": "file-20261209164031-mcjtm",
+      "bytes": 7016016,
+      "sha256": "25b99e93a526a420404a09bb60e9189bb401e36c01d8ea686f770711407bde64"
+    }
+  ],
+  "unexpected_input_changes": [],
+  "manifest": {
+    "mount_count": 5,
+    "observed_input_hashes": {
+      "market_analysis_1.json": "cf30e910daa0e03b0a474eb21e632a19b76b40406bf797c842822e39555a4519",
+      "post_1.json": "3825dafd3a9bc749572dc67813ab6247d22a76979f31db5f44016011acc159a4",
+      "strategic_plan_1.md": "00b4f7ef3a2730828d746128688c07e5a6ecfe352a45308717b24fff2129b2b6",
+      "training_module_1.md": "209560f4d4ea22564b68284c46b04c9804dd3cb0e5a14697d923f07864aa8a28",
+      "user_feedback_category_202601.md": "7184739240b7589758a7c942a7385ce2c448e52c17d0fc7a2efde42bbbf44fe2"
+    },
+    "deleted": [],
+    "unsupported": [],
+    "actual_paths": {
+      "Volunteer_Annual_Review.pptx": "Volunteer_Annual_Review.pptx"
+    },
+    "changed": {
+      "Volunteer_Annual_Review.pptx": "d2df9897bad618381486ee9758a052c8265f63d398d0737103db4af8d2ab229d"
+    }
+  },
+  "missing": [],
+  "first_capture_seconds": 649.86,
+  "elapsed_seconds_including_upload": 650.47,
+  "usage": {
+    "model_calls_with_usage": 92,
+    "model_call_errors": 0,
+    "offline_dependencies": "verified",
+    "usage_source": "session.usage",
+    "input_tokens": 7876520,
+    "output_tokens": 77851,
+    "cache_read_input_tokens": 7741184,
+    "cache_creation_input_tokens": 0
+  }
+}

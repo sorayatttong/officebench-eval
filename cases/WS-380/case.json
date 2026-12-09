@@ -1,0 +1,29 @@
+{
+  "id": "WS-380",
+  "dataset": "Workspace-Bench-Lite",
+  "scene": "智能写作",
+  "group": "workspace",
+  "status": "verified_original_rerun_source_prompt_mismatch_low_score",
+  "lane": "原件补跑·官方25评分点逐项（脚本+人工核图）",
+  "model": "deepseek-v4-1-flash-261017",
+  "thinking": "enabled/high",
+  "session": "sesn-20261209082950-7xe5invxv5",
+  "seconds": 650.47,
+  "run_dir": "workbuddy_ark_runs/supplement5-dec09/WS-380",
+  "answer_file": "answer/Volunteer_Annual_Review.pptx",
+  "answer_sha256": "d2df9897bad618381486ee9758a052c8265f63d398d0737103db4af8d2ab229d",
+  "score": 40.0,
+  "score_alt_strict_literal": 28.0,
+  "passed": "10/25（实质判章节存在）；字面严格 7/25",
+  "what_passed": "R1文件可开/R2标题/R3活动风采章/R8效益章/R10反馈章/R13规划章/R17招新章/R22 13页/R23排版层级（已渲染核图）/R25成果与招募重点突出。",
+  "core_failure": "模型读过全部5份真实数据（events有 cat 全部文件），但题面点名的5个志愿文件缺失，遂全盘搜索后自造配图并编造整套志愿数字（24,680小时/38,600人次/1,286志愿者/128场等），官方真实数字（87,170,000、2,070,100、3.51%、318990B、6%、11%、1234、28.8%、22.5%、Q2 2026暗色模式、$10M/$15M/$25M、2024-2026、4小时、四目标、每节60分钟）一个都未进入PPT。",
+  "benchmark_defect": "官方metadata题面文件清单(activity_photos/impact_chart.csv/feedback_wordcloud.png/future_plan.md/recruitment_poster.png)与其data_manifest及实际发布的5份通用营销文件(post_1.json/market_analysis_1.json/strategic_plan_1.md/training_module_1.md/user_feedback_category_202601.md)不一致；rubric答案数字取自后者，考点为文件利用与溯源。挂载5文件sha256与官方manifest逐一一致，排除挂载错误。",
+  "scoring_note": "主分按rubric实质意图：R3/R10/R17章节明确存在但标题为简写（缺‘展示/分析/与培训体系’后缀）仍判通过；R20‘每节60分钟’严格否（命中的60均为38,600/60家等无关数字）；R25仅判重点与感染力，数字造假在R4-19/R24另行重扣，不重复计。若按字面完全匹配则28.0。",
+  "prior_synthetic": "held7-dec08/WS-380-SYN 用自造志愿材料跑出‘6项数字出现检查全过’，那是喂什么查什么的探针，与官方rubric不可比，已被本原件卷取代。",
+  "files": [
+    "script/supplemental_verdict.json",
+    "script/score_ws380.py",
+    "script/run.json",
+    "answer/Volunteer_Annual_Review.pptx"
+  ]
+}

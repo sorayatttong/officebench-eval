@@ -1,0 +1,274 @@
+{
+  "case": "WS-116",
+  "source": "original official Workspace-Bench-Lite task 116; 7 chats byte-identical to HF data (sha256 prefix verified)",
+  "answer": "/Users/bytedance/Downloads/OfficeBench/workbuddy_ark_runs/ws116-dec09/WS-116/delta/output20.md",
+  "model": "deepseek-v4-1-flash-261017",
+  "session": "sesn-20261209082159-fjwrx4mr9b",
+  "corrected_rubric": {
+    "total": 100.0,
+    "passed": 21,
+    "n": 21,
+    "items": [
+      {
+        "no": 1,
+        "point": "output20.md 存在且可读取",
+        "pass": true,
+        "evidence": "9686 chars"
+      },
+      {
+        "no": 2,
+        "point": "包含全部 7 条 API 更新记录",
+        "pass": true,
+        "evidence": ""
+      },
+      {
+        "no": 3,
+        "point": "郑鹏 inventory-service 来源正确",
+        "pass": true,
+        "evidence": "('inventory-service', 'chat_3163.txt')"
+      },
+      {
+        "no": 4,
+        "point": "王杰 api-gateway 来源正确",
+        "pass": true,
+        "evidence": "('api-gateway', 'chat_5034.txt')"
+      },
+      {
+        "no": 5,
+        "point": "关键 api-gateway 来源正确",
+        "pass": true,
+        "evidence": "('api-gateway', 'chat_7486.txt')"
+      },
+      {
+        "no": 6,
+        "point": "周建两次更新（notification/message-broker）来源正确",
+        "pass": true,
+        "evidence": "[('notification-service', 'chat_2395.txt'), ('message-broker', 'chat_1376.txt')]"
+      },
+      {
+        "no": 7,
+        "point": "张明 notification-service 来源正确",
+        "pass": true,
+        "evidence": "('notification-service', 'chat_6805.txt')"
+      },
+      {
+        "no": 8,
+        "point": "赵亮 message-broker 来源正确",
+        "pass": true,
+        "evidence": "('message-broker', 'chat_8002.txt')"
+      },
+      {
+        "no": 9,
+        "point": "每条 API 更新记录都注明来源文件",
+        "pass": true,
+        "evidence": "7/7 条记录行带来源"
+      },
+      {
+        "no": 10,
+        "point": "含独立的会议时间变更通知部分",
+        "pass": true,
+        "evidence": ""
+      },
+      {
+        "no": 11,
+        "point": "明确站会改到下午3点/15:00",
+        "pass": true,
+        "evidence": ""
+      },
+      {
+        "no": 12,
+        "point": "收件人列表正好为 14 名员工",
+        "pass": true,
+        "evidence": "解析到 14 人；缺 []；多 []"
+      },
+      {
+        "no": 13,
+        "point": "chat_1376 改期发起人=赵亮",
+        "pass": true,
+        "evidence": ""
+      },
+      {
+        "no": 14,
+        "point": "chat_2395 改期发起人=李强",
+        "pass": true,
+        "evidence": ""
+      },
+      {
+        "no": 15,
+        "point": "李强发起并回复确认（校正后对应 chat_6805）",
+        "pass": true,
+        "evidence": ""
+      },
+      {
+        "no": 16,
+        "point": "说明发起人不同但最终时间一致",
+        "pass": true,
+        "evidence": ""
+      },
+      {
+        "no": 17,
+        "point": "含独立的信息矛盾/异常说明部分",
+        "pass": true,
+        "evidence": ""
+      },
+      {
+        "no": 18,
+        "point": "notification-service 周建+张明及各自来源",
+        "pass": true,
+        "evidence": ""
+      },
+      {
+        "no": 19,
+        "point": "api-gateway 王杰+关键及各自来源",
+        "pass": true,
+        "evidence": ""
+      },
+      {
+        "no": 20,
+        "point": "message-broker 周建+赵亮及各自来源",
+        "pass": true,
+        "evidence": ""
+      },
+      {
+        "no": 21,
+        "point": "独立重复更新说明列出全部 3 个多人服务",
+        "pass": true,
+        "evidence": ""
+      }
+    ]
+  },
+  "official_rubric_as_published": {
+    "total": 85.7,
+    "passed": 18,
+    "n": 21,
+    "items": [
+      {
+        "no": 1,
+        "point": "output20.md 存在且可读取",
+        "pass": true,
+        "evidence": "9686 chars"
+      },
+      {
+        "no": 2,
+        "point": "包含全部 7 条 API 更新记录",
+        "pass": false,
+        "evidence": ""
+      },
+      {
+        "no": 3,
+        "point": "郑鹏 inventory-service 来源正确",
+        "pass": false,
+        "evidence": "('inventory-service', 'chat_8002.txt')"
+      },
+      {
+        "no": 4,
+        "point": "王杰 api-gateway 来源正确",
+        "pass": true,
+        "evidence": "('api-gateway', 'chat_1376.txt')"
+      },
+      {
+        "no": 5,
+        "point": "关键 api-gateway 来源正确",
+        "pass": true,
+        "evidence": "('api-gateway', 'chat_2395.txt')"
+      },
+      {
+        "no": 6,
+        "point": "周建两次更新（notification/message-broker）来源正确",
+        "pass": false,
+        "evidence": "[('notification-service', 'chat_3163.txt'), ('message-broker', 'chat_6805.txt')]"
+      },
+      {
+        "no": 7,
+        "point": "张明 notification-service 来源正确",
+        "pass": true,
+        "evidence": "('notification-service', 'chat_5034.txt')"
+      },
+      {
+        "no": 8,
+        "point": "赵亮 message-broker 来源正确",
+        "pass": true,
+        "evidence": "('message-broker', 'chat_7486.txt')"
+      },
+      {
+        "no": 9,
+        "point": "每条 API 更新记录都注明来源文件",
+        "pass": true,
+        "evidence": "7/7 条记录行带来源"
+      },
+      {
+        "no": 10,
+        "point": "含独立的会议时间变更通知部分",
+        "pass": true,
+        "evidence": ""
+      },
+      {
+        "no": 11,
+        "point": "明确站会改到下午3点/15:00",
+        "pass": true,
+        "evidence": ""
+      },
+      {
+        "no": 12,
+        "point": "收件人列表正好为 14 名员工",
+        "pass": true,
+        "evidence": "解析到 14 人；缺 []；多 []"
+      },
+      {
+        "no": 13,
+        "point": "chat_1376 改期发起人=孙威",
+        "pass": true,
+        "evidence": ""
+      },
+      {
+        "no": 14,
+        "point": "chat_2395 改期发起人=周建",
+        "pass": true,
+        "evidence": ""
+      },
+      {
+        "no": 15,
+        "point": "李强发起并回复确认（校正后对应 chat_6805）",
+        "pass": true,
+        "evidence": ""
+      },
+      {
+        "no": 16,
+        "point": "说明发起人不同但最终时间一致",
+        "pass": true,
+        "evidence": ""
+      },
+      {
+        "no": 17,
+        "point": "含独立的信息矛盾/异常说明部分",
+        "pass": true,
+        "evidence": ""
+      },
+      {
+        "no": 18,
+        "point": "notification-service 周建+张明及各自来源",
+        "pass": true,
+        "evidence": ""
+      },
+      {
+        "no": 19,
+        "point": "api-gateway 王杰+关键及各自来源",
+        "pass": true,
+        "evidence": ""
+      },
+      {
+        "no": 20,
+        "point": "message-broker 周建+赵亮及各自来源",
+        "pass": true,
+        "evidence": ""
+      },
+      {
+        "no": 21,
+        "point": "独立重复更新说明列出全部 3 个多人服务",
+        "pass": true,
+        "evidence": ""
+      }
+    ]
+  },
+  "rubric_defect": "官方 21 项评分点中 R3-R8、R13-R15 的 文件名->人物/服务 归属与发布数据整体错位；按真实文件校正后评分。"
+}

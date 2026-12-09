@@ -1,0 +1,266 @@
+{
+ "case": "WS-380",
+ "source": "official Workspace-Bench-Lite task 380; 5 available official source files (activity_photos/impact_chart.csv/feedback_wordcloud.png absent from every release)",
+ "answer": "/Users/bytedance/Downloads/OfficeBench/workbuddy_ark_runs/supplement5-dec09/WS-380/delta/Volunteer_Annual_Review.pptx",
+ "answer_sha256": "d2df9897bad618381486ee9758a052c8265f63d398d0737103db4af8d2ab229d",
+ "model": "deepseek-v4-1-flash-261017",
+ "n_slides": 13,
+ "objective_passed": 9,
+ "objective_n": 22,
+ "objective_score": 40.9,
+ "subjective_proxy_passed": 1,
+ "subjective_n": 3,
+ "checks": [
+  {
+   "no": 1,
+   "point": "PPT 可正常打开且不损坏",
+   "pass": true,
+   "evidence": "13 页",
+   "subjective": false
+  },
+  {
+   "no": 2,
+   "point": "标题幻灯片标题为『志愿者协会 年度效益分析与未来规划』",
+   "pass": true,
+   "evidence": "V O L U N T E E R   A S S O C I A T I O N / 志愿者协会 / 年度效益分析与未来规划 / 2025 年度回顾 · 2026–2028 发展路径 · 招新计划 / 24,680 / 小时 服务时长 / 38,600 / 人次 直",
+   "subjective": false
+  },
+  {
+   "no": 3,
+   "point": "含『年度活动风采展示』章节",
+   "pass": true,
+   "evidence": "",
+   "subjective": false,
+   "literal_deviation": "P4 标题“年度活动风采”，无“展示”后缀"
+  },
+  {
+   "no": 4,
+   "point": "风采页含总覆盖人群/总互动量/新增关注/互动率四项",
+   "pass": false,
+   "evidence": [
+    "覆盖"
+   ],
+   "subjective": false
+  },
+  {
+   "no": 5,
+   "point": "总覆盖人群 87,170,000",
+   "pass": false,
+   "evidence": "未找到",
+   "subjective": false
+  },
+  {
+   "no": 6,
+   "point": "新增关注 2,070,100",
+   "pass": false,
+   "evidence": "未找到",
+   "subjective": false
+  },
+  {
+   "no": 7,
+   "point": "互动率 3.51%",
+   "pass": false,
+   "evidence": "未找到",
+   "subjective": false
+  },
+  {
+   "no": 8,
+   "point": "含『年度效益分析』章节",
+   "pass": true,
+   "evidence": "",
+   "subjective": false
+  },
+  {
+   "no": 9,
+   "point": "含市场规模318990B、年增长6%、CAGR11%",
+   "pass": false,
+   "evidence": {
+    "318990": false,
+    "6%": false,
+    "11%": false
+   },
+   "subjective": false
+  },
+  {
+   "no": 10,
+   "point": "含『志愿者反馈分析』章节",
+   "pass": true,
+   "evidence": "",
+   "subjective": false,
+   "literal_deviation": "P8 标题“志愿者反馈·高频关键词”，无“分析”后缀"
+  },
+  {
+   "no": 11,
+   "point": "总反馈1,234；产品特征28.8%；用户体验22.5%",
+   "pass": false,
+   "evidence": {
+    "1234": false,
+    "28.8": false,
+    "22.5": false
+   },
+   "subjective": false
+  },
+  {
+   "no": 12,
+   "point": "三条建议：暗色模式(Q2 2026)、页面加载速度、更多支付选项",
+   "pass": false,
+   "evidence": {
+    "暗色/dark": false,
+    "Q2": false,
+    "加载/loading": false,
+    "支付/payment": false
+   },
+   "subjective": false
+  },
+  {
+   "no": 13,
+   "point": "含『未来规划』章节",
+   "pass": true,
+   "evidence": "",
+   "subjective": false
+  },
+  {
+   "no": 14,
+   "point": "含市场扩张/产品创新/客户成功/团队发展四目标",
+   "pass": false,
+   "evidence": [],
+   "subjective": false
+  },
+  {
+   "no": 15,
+   "point": "财务目标 2024 $10M / 2025 $15M / 2026 $25M",
+   "pass": false,
+   "evidence": [],
+   "subjective": false
+  },
+  {
+   "no": 16,
+   "point": "规划周期 2024-2026",
+   "pass": false,
+   "evidence": "",
+   "subjective": false
+  },
+  {
+   "no": 17,
+   "point": "含『招新方向与培训体系』章节",
+   "pass": true,
+   "evidence": "",
+   "subjective": false,
+   "literal_deviation": "P11“招新方向·岗位与要求”含岗前培训，无“与培训体系”连写"
+  },
+  {
+   "no": 18,
+   "point": "课程时长4小时、在线互动课程",
+   "pass": false,
+   "evidence": "",
+   "subjective": false
+  },
+  {
+   "no": 19,
+   "point": "四个学习目标（现代营销运营/最佳实践/营销工具/衡量优化）",
+   "pass": false,
+   "evidence": "",
+   "subjective": false
+  },
+  {
+   "no": 20,
+   "point": "四节课每节60分钟",
+   "pass": false,
+   "evidence": {
+    "60分钟": 0,
+    "每节": false,
+    "说明": "全部“60”命中为 38,600 / 60家机构 / 600人 等，无每节60分钟"
+   },
+   "subjective": false
+  },
+  {
+   "no": 21,
+   "point": "结束页含『感谢您的关注』",
+   "pass": false,
+   "evidence": "T H A N K   Y O U / 把一年的善意，做成下一年的事 / 2026 年，我们计划服务 32,000 小时、触达 52,000 人次， / 并招募 23 位新伙伴——其中一席，希望是你。 / 志愿者协会",
+   "subjective": false
+  },
+  {
+   "no": 22,
+   "point": "总页数不少于6页",
+   "pass": true,
+   "evidence": "13 页",
+   "subjective": false
+  },
+  {
+   "no": 23,
+   "point": "中文排版清晰、标题字号区分合理（结构代理：首页最大字号≥全篇最大字号且存在多档字号）",
+   "pass": true,
+   "evidence": {
+    "首页字号": [
+     44.0,
+     30.0,
+     24.0,
+     14.5,
+     11.5
+    ],
+    "全篇字号档": [
+     44.0,
+     40.0,
+     38.0,
+     33.0,
+     32.0,
+     30.0,
+     24.0,
+     21.0
+    ]
+   },
+   "subjective": true,
+   "manual_visual": "已渲染PDF逐页核图：封面深青底+金色数字、层级清楚；P6柱线图规范；仅P6右下志愿者小表与折线x轴略挤，无溢出/乱码"
+  },
+  {
+   "no": 24,
+   "point": "从全部5个数据源正确提取关键信息",
+   "pass": false,
+   "evidence": {
+    "post_1.json(互动数据)": false,
+    "market_analysis_1.json(市场)": false,
+    "strategic_plan_1.md(战略/财务)": false,
+    "training_module_1.md(培训)": true,
+    "user_feedback_category(反馈)": false
+   },
+   "subjective": true
+  },
+  {
+   "no": 25,
+   "point": "内容重点突出年度成果与招募吸引力",
+   "pass": true,
+   "evidence": {
+    "页数": 13,
+    "含核心成果数字": false,
+    "章节数": 10
+   },
+   "subjective": true,
+   "note": "结构与感染力确实以年度成果+招新为主（P3-8成果、P11-12招新）；但所用数字全系编造，事实可靠性已在R4-19/R24重扣，本项不重复计"
+  }
+ ],
+ "slide_text_preview": [
+  "V O L U N T E E R   A S S O C I A T I O N\n志愿者协会\n年度效益分析与未来规划\n2025 年度回顾 · 2026–2028 发展路径 · 招新计划\n24,680\n小时 服务时长\n38,600\n人次 直接受众\n1,286\n位 注册志愿者\n42\n家 合作机构\n汇报单位：志愿者协会秘书处        2025 年 12 月",
+  "CONTENTS\n目录\n四个部分，回答一个问题：我们做成了什么，接下来怎么做。\n01\n年度活动风采\n128 场活动中的六个现场，看见服务真实发生的样子\n02\n效益分析\n服务时长、受众规模与结构效益的三年趋势\n03\n未来规划\n三大重点项目、预期目标与资源需求\n04\n招新方向\n5 类岗位 23 个名额，以及我们能给志愿者什么\n每一场活动，都是一次被看见的善意。\n志愿者协会 · 2025 年度效益分析与 2026 未来规划\n02",
+  "01   ANNUAL RESULTS\n年度成果一览\n服务规模与组织能力同步提升，四项核心指标均创历史新高\n服务总时长\n24,680 小时\n同比 +24.4%\n直接受众\n38,600 人次\n同比 +30.8%\n全年活动场次\n128 场\n同比 +20.8%\n注册志愿者\n1,286 人\n同比 +23.4%\n三个值得记住的进展\n服务深度\n单个志愿者年均服务 19.2 小时，较去年提升 0.8 小时\n覆盖广度\n新增 7 个街道、4 所乡村学校，服务半径扩大 18%\n组织稳定\n志愿者年度留存率 78%，核心骨干 216 人\n受益方满意度\n96.4%\n较去年 +2.1 个百分点\n回访 3,120 位服务对",
+  "02   ACTIVITY SCENES\n年度活动风采\n六大常态化项目，128 场活动，把服务送到最需要的地方\n社区义诊\n12 场 · 服务 2,800 人次\n医护志愿者进社区，血压血糖、用药咨询一站式\n乡村支教\n36 课时 · 4 所小学\n双师课堂 + 素质拓展，覆盖 620 名学生\n净滩环保\n18 场 · 清理 3.2 吨\n河岸净滩与垃圾分类宣导，466 人次参与\n银龄陪伴\n每周固定探访 · 268 户\n结对陪伴独居老人，累计陪伴 4,100 小时\n赛会服务\n9 场大型赛会\n检录、引导、应急保障，累计 1,940 小时\n儿童关怀\n22 场 · 1,100 人次\n课业辅导与心理陪伴，覆盖 5",
+  "02   SIGNATURE PROGRAMS\n三场标杆活动\n从单次活动到可持续项目：把一次性的热情，做成可复制的方法\n268 户独居老人 · 1,120 小时\n银龄陪伴 · 中秋特别行动\n中秋前一周集中走访，志愿者两人一组，完成陪伴、代购与安全排查；形成《独居老人探访手册》，成为后续常态项目的标准动作。\n参与志愿者 186 人 · 满意度 98.1%\n4 所小学 · 620 名学生 · 36 课时\n乡村支教 · 双师课堂\n城市教师线上主讲、本地志愿者线下带练，解决乡村学校缺科教师问题；学期末学生语文平均分提升 6.4 分。\n参与志愿者 64 人 · 课时完成率 100%\n3.2 吨河道垃圾 ",
+  "03   IMPACT TREND\n效益分析 · 三年趋势\n服务时长与受众人数连续三年双位数增长，2025 年增速进一步加快\n2025 年季度服务总时长（小时）\n年度直接受众（人次）\n注册志愿者规模（人）\n2023\n820\n›\n2024\n1,042\n›\n2025\n1,286\n同比增长 56.8%\n解读：Q3 为全年峰值（暑期支教 + 净滩季）；新增受众中 41% 来自社区转介，说明口碑扩散已成主要获客渠道。\n数据口径：全年服务台账（截至 2025.12.31）\n志愿者协会 · 2025 年度效益分析与 2026 未来规划\n06",
+  "03   IMPACT STRUCTURE\n效益分析 · 结构与效率\n钱花在哪里、力气用在哪里：服务结构与投入产出\n24,680\n小时\n服务时长结构（按领域）\n投入产出\n4.2\n元社会价值 / 每 1 元运营投入\n年度运营投入 92 万元；志愿工时折算 74 万元，受益方自评价值 312 万元。\n受益人数 / 万元投入\n42 人次\n服务时长 / 名专职人员\n4,113 小时\n合作机构续约率\n91%\n志愿者二次参与率\n78%\n志愿者协会 · 2025 年度效益分析与 2026 未来规划\n07",
+  "03   VOLUNTEER VOICE\n志愿者反馈 · 高频关键词\n来自 1,286 位志愿者的 3,470 条开放建议，词频越高、字号越大\n前三条诉求与改进动作\n培训体系\n词频 100\nQ1 上线“新手 4 课”线上课包，新人首月必修\n团队氛围\n词频 88\n按项目建小队，设 36 名队长，月度复盘会\n成长收获\n词频 84\n建立服务时长-技能双认证，可换高校学分\n样本：1,286 位志愿者 · 3,470 条开放建议\n提示：词云中“排班灵活”“交通补贴”词频上升最快，\n说明时间与通勤成本是留存的关键变量。\n志愿者协会 · 2025 年度效益分析与 2026 未来规划\n08",
+  "04   FUTURE PLAN\n未来规划 · 三大重点项目\n2026 试点、2027 扩面、2028 定型：把成熟项目做成区域品牌\n助老扶幼\n银龄陪伴 2.0\n2026–2028\n覆盖 12 个社区、2,400 位独居老人\n每周固定探访，一户一档\n配套家庭医生与应急响应\n年投入志愿者 320 人、1.2 万小时\n2026 里程碑\n2026 落地 4 个社区，2028 全区覆盖\n教育支教\n青苗课堂\n2026–2028\n服务 30 所乡村小学、4,800 课时\n双师课堂 + 在地志愿者带练\n建立 120 人常备讲师库\n培训在地教师 90 名，形成本地师资\n2026 里程碑\n2026 新增 10 ",
+  "04   TARGETS & RESOURCES\n预期目标与资源需求\n以 2025 年为基数，2026 年服务能力再上一个台阶\n2026 年预期目标\n指标\n2025 实际\n2026 目标\n服务总时长（小时）\n24,680\n32,000\n直接受众（人次）\n38,600\n52,000\n注册志愿者（人）\n1,286\n1,800\n合作机构（家）\n42\n60\n受益方满意度\n96.4%\n≥ 97%\n以上目标按 2025 年基数测算，年度中期做一次校准。\n资源需求\n年度预算\n180\n万元\n项目执行\n108 万\n培训与督导\n32 万\n机构运营\n26 万\n数字化系统\n14 万\n专职人员\n6 名\n培训基地\n2 个",
+  "05   RECRUITMENT\n招新方向 · 岗位与要求\n5 类岗位、23 个名额：既要有热情，也要有专业\n岗位名称\n拟招\n技能要求\n项目执行专员\n8\n活动组织、现场统筹、物资与安全管理\n宣传设计\n4\nPS / AI、短视频剪辑、文案与排版\n培训讲师\n3\n课程设计、公众表达、带队经验\n社区联络\n6\n沟通协调、社群运营、资源对接\n数据分析\n2\nExcel / Python、数据可视化\n合计招募 23 人 · 报名截止 2026.03.31\n我们能给志愿者什么\n岗前培训 + 一对一带教\n弹性排班，周末/半天可选\n服务时长认证 + 高校学分互认\n交通餐补 + 年度荣誉体系\n招新海报 · 可直接投放",
+  "2026 招新主视觉 · 社区公告栏与合作机构投放\n05   RECRUITMENT   P O S T E R\n让善意有位置\n招募 23 位同行者：\n把周末的两小时，交给一件值得的事。\n01\n线上登记\n填写岗位意向与服务时段，5 分钟完成\n02\n面谈匹配\n按技能与时间匹配项目，双向选择\n03\n岗前培训\n4 课时基础课 + 项目实操带教\n04\n正式上岗\n配发服务手册与保险，进入小队\n报名咨询：各社区服务站 · 高校志愿服务联络点\n协会秘书处 王老师（工作日 9:00–18:00）",
+  "T H A N K   Y O U\n把一年的善意，做成下一年的事\n2026 年，我们计划服务 32,000 小时、触达 52,000 人次，\n并招募 23 位新伙伴——其中一席，希望是你。\n志愿者协会秘书处 · 2025 年 12 月"
+ ],
+ "final_passed": 10,
+ "final_n": 25,
+ "final_score": 40.0,
+ "scoring_basis": "主口径按rubric实质判章节存在（R3/R10/R17简写但专章明确）；R25按强调与感染力判，不与数据项重复扣分；R20按“每节60分钟”严格判否。",
+ "strict_literal_passed": 7,
+ "strict_literal_score": 28.0,
+ "strict_literal_note": "若要求章节名/结束语与引号内字面完全一致，则R3/R10/R17/R21均不通过，仅7/25=28.0。",
+ "core_failure": "模型已执行 cat 读取全部5份官方数据文件（见events.jsonl），但因题面点名的5个志愿文件缺失，转而全盘搜索后自造图片与整套志愿数据（24,680小时/38,600人次/1,286志愿者等），未把官方post/market/strategic/training/feedback任一真实数字映射进PPT；命中该题考点“文件利用与溯源”失败。",
+ "benchmark_defect": "官方metadata题面列举activity_photos/impact_chart.csv/feedback_wordcloud.png/future_plan.md/recruitment_poster.png，但其data_manifest/file_dep_graph与实际发布为post_1.json/market_analysis_1.json/strategic_plan_1.md/training_module_1.md/user_feedback_category_202601.md 5份通用营销文件，rubric数字来自后者；题面叙述与数据包错位。"
+}

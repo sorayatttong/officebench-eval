@@ -1,0 +1,87 @@
+{
+  "case": "WS-207-SYN",
+  "agent": "agent-20261203030815-xu1wuulny5",
+  "model": {
+    "id": "deepseek-v4-1-flash-261017",
+    "service_tier": "default",
+    "thinking": "enabled",
+    "reasoning_effort": "high"
+  },
+  "status": "captured_first_pass",
+  "expected": [
+    {
+      "path": "人才评价.xlsx",
+      "relative": "人才评价.xlsx",
+      "mode": "new"
+    }
+  ],
+  "resources": [
+    {
+      "type": "file",
+      "file_id": "file-20261208111541-gfxjw",
+      "mount_path": "workspace.tar.gz"
+    },
+    {
+      "type": "file",
+      "file_id": "file-20261208111542-bq9m8",
+      "mount_path": "pilot24-kit.tar.gz"
+    },
+    {
+      "type": "file",
+      "file_id": "file-20261205184419-nrlzj",
+      "mount_path": "officebench-wheels.tar"
+    },
+    {
+      "type": "file",
+      "file_id": "file-20261205184527-vlr7g",
+      "mount_path": "pilot24-extra.tar"
+    }
+  ],
+  "session": "sesn-20261208031542-6h680aslzm",
+  "tool_calls": 49,
+  "messages": 12,
+  "terminal_event": "session.status_idle",
+  "turn_seconds": 443.0,
+  "mount_marker_in_events": true,
+  "artifacts": [
+    {
+      "path": "workbuddy-delivery.tar.gz",
+      "local_path": "filestore/workbuddy-delivery.tar.gz",
+      "id": "file-20261208112304-np4rq",
+      "bytes": 23237,
+      "sha256": "1f30b9c7d5d0a1be33005b6df27278efb05208f0b972c561119c442ba79a6965"
+    }
+  ],
+  "unexpected_input_changes": [],
+  "manifest": {
+    "mount_count": 5,
+    "observed_input_hashes": {
+      "5-通用人才画像（模型）.xlsx": "3db05d2473ac15b787167b8f0826167f9c5bfaf0a16335b7c0cad81e83d0fbed",
+      "李雨辰简历.docx": "be3603bb0b14968e335040a5f48b812be9d4ea70bd360dafa9439945fc0f529d",
+      "赵思远简历.docx": "7629250068c754d0f288e93e33d0dc2a6b1e935aa754788f7956e0cfb7c555f3",
+      "王佳宁简历.docx": "aa877107b56dc7f053f14947d880c0933c7e9bf03d153e01a043a98135b64a32",
+      "张浩然简历.docx": "39359de11f6cae6d15a63532109ef2a219929c94c065669ac1de6dcf2e3043fe"
+    },
+    "deleted": [],
+    "unsupported": [],
+    "actual_paths": {
+      "人才评价.xlsx": "人才评价.xlsx"
+    },
+    "changed": {
+      "人才评价.xlsx": "0ac7e79664032ab212a9d66a1fafe3f030caa007b25ed373069e880022acc3fe"
+    }
+  },
+  "missing": [],
+  "first_capture_seconds": 443.87,
+  "elapsed_seconds_including_upload": 445.11,
+  "usage": {
+    "model_calls_with_usage": 50,
+    "model_call_errors": 0,
+    "offline_dependencies": "verified",
+    "usage_source": "session.usage",
+    "input_tokens": 3961180,
+    "output_tokens": 64213,
+    "cache_read_input_tokens": 3848448,
+    "cache_creation_input_tokens": 0
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "WS-306",
+  "dataset": "Workspace-Bench-Lite",
+  "scene": "智能写作",
+  "group": "workspace",
+  "status": "verified_original_rerun_with_source_defect",
+  "lane": "原件补跑·官方20评分点逐项核对（单评）",
+  "model": "deepseek-v4-1-flash-261017",
+  "thinking": "enabled/high",
+  "session": "sesn-20261209082527-2vlr687xih",
+  "seconds": 448.25,
+  "run_dir": "workbuddy_ark_runs/supplement5-dec09/WS-306",
+  "answer_file": "answer/直通车投放综合分析报告.md",
+  "answer_sha256": "a743b6eb72fb9eefc51dc0c847e5278800358653a644ab922c2bea5097659047",
+  "score": 95.0,
+  "passed": "19/20",
+  "only_deduction": "R20 五段顺序：报告把引流策略(§3)放在历史数据分析(§4)之前、任务安排/执行节奏落到§7，未遵循题面指定顺序；五块内容本身齐全。",
+  "source_defect": "官方发布的5份原件中：两份计划xlsx的目标销售额/预算占比/出价/每日预算单元格全空；直通车数据.xls 12张表仅2012-08-07一天有业务值，近30天点击/花费/ROI全空；低价卡方法.xls单元格为空，正文是4张内嵌PNG导图（已逐张核对，答卷还原属实）。rubric中要求提取的多数字值在源文件客观不存在；评分按‘是否如实标注缺失并给可复算代理’处理，不把源缺陷记为模型失分。",
+  "extra_credit_evidence": "独立复核：日期序列换算正确(42339=2015-12-01,41128=2012-08-07)；单日真值PV43824/UV14387/直通车UV1117/转化1.22%/客单85.8与原表一致；正确识别方法导图中的人工点击属平台作弊并拒绝执行。",
+  "prior_synthetic": "held7-dec08/WS-306-SYN 用自造填充店铺数据，6项数字出现检查全过（口径不同，仅作能力探针，不计入本原件分）。",
+  "files": [
+    "script/supplemental_verdict.json",
+    "script/score_ws306.py",
+    "script/run.json",
+    "answer/直通车投放综合分析报告.md"
+  ]
+}

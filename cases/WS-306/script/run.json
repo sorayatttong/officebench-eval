@@ -1,0 +1,87 @@
+{
+  "case": "WS-306",
+  "agent": "agent-20261203030815-xu1wuulny5",
+  "model": {
+    "id": "deepseek-v4-1-flash-261017",
+    "service_tier": "default",
+    "thinking": "enabled",
+    "reasoning_effort": "high"
+  },
+  "status": "captured_first_pass",
+  "expected": [
+    {
+      "path": "直通车投放综合分析报告.md",
+      "relative": "直通车投放综合分析报告.md",
+      "mode": "new"
+    }
+  ],
+  "resources": [
+    {
+      "type": "file",
+      "file_id": "file-20261209162526-7dnph",
+      "mount_path": "workspace.tar.gz"
+    },
+    {
+      "type": "file",
+      "file_id": "file-20261209162526-29ps6",
+      "mount_path": "pilot24-kit.tar.gz"
+    },
+    {
+      "type": "file",
+      "file_id": "file-20261205184419-nrlzj",
+      "mount_path": "officebench-wheels.tar"
+    },
+    {
+      "type": "file",
+      "file_id": "file-20261205184527-vlr7g",
+      "mount_path": "pilot24-extra.tar"
+    }
+  ],
+  "session": "sesn-20261209082527-2vlr687xih",
+  "tool_calls": 67,
+  "messages": 9,
+  "terminal_event": "session.status_idle",
+  "turn_seconds": 448.25,
+  "mount_marker_in_events": true,
+  "artifacts": [
+    {
+      "path": "workbuddy-delivery.tar.gz",
+      "local_path": "filestore/workbuddy-delivery.tar.gz",
+      "id": "file-20261209163252-qgjwp",
+      "bytes": 16046,
+      "sha256": "f6969033923fa242c2bb08527f2c8e9a0dd72dbb5a9ff0f59986bede59d38242"
+    }
+  ],
+  "unexpected_input_changes": [],
+  "manifest": {
+    "mount_count": 5,
+    "observed_input_hashes": {
+      "_直通车_旗舰店直通车计划表.xlsx": "83a0b7735dcb429c8693da57cd4d649bd76aa3bca7c5e9f4841305614ce4439d",
+      "_直通车_直通车低价卡首屏引流方法.xls": "355db3d1d07d98a494212551966e5c1fde02661642c7c5b6a79ced46f3af4ed6",
+      "_直通车_直通车工作计划.xlsx": "e634a3739139b55137b300ffdf451c96e9fac9aaf39b9111f6b0223941e469ca",
+      "旗舰店直通车计划表.xlsx": "1dbbcbd6a6c2087ac10b67409b91f6bdcc3a5e2d36836f949c6e349edaeffdb9",
+      "直通车数据.xls": "70087b9b091ef25e698d0adf42df2cc1ced482610c3963c88575fe7b2b2c0b3d"
+    },
+    "deleted": [],
+    "unsupported": [],
+    "actual_paths": {
+      "直通车投放综合分析报告.md": "直通车投放综合分析报告.md"
+    },
+    "changed": {
+      "直通车投放综合分析报告.md": "a743b6eb72fb9eefc51dc0c847e5278800358653a644ab922c2bea5097659047"
+    }
+  },
+  "missing": [],
+  "first_capture_seconds": 448.92,
+  "elapsed_seconds_including_upload": 450.08,
+  "usage": {
+    "model_calls_with_usage": 68,
+    "model_call_errors": 0,
+    "offline_dependencies": "verified",
+    "usage_source": "session.usage",
+    "input_tokens": 4735257,
+    "output_tokens": 72690,
+    "cache_read_input_tokens": 4607616,
+    "cache_creation_input_tokens": 0
+  }
+}

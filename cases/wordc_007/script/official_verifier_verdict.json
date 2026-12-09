@@ -1,0 +1,55 @@
+{
+  "case": "wordc_007",
+  "source": "official DocOps composite task (delete blank page -> generate 2 profile lines); official seed sha256 prefix 3512b04d3cf18d06",
+  "answer": "/Users/bytedance/Downloads/OfficeBench/workbuddy_ark_runs/supplement5-dec09/wordc_007/delta/submission/wordc_007_delete_blank_page_and_generate_profile_seed.docx",
+  "answer_sha256": "dbfcc6d280bf875c904235a12c2b2a92587db4b3bf89966e1193fbeb32d616fc",
+  "seed_sha256": "3512b04d3cf18d0653d75a904dac32f79725a51f9e06f86fc310a9011ad2af06",
+  "model": "deepseek-v4-1-flash-261017",
+  "session": "sesn-20261209082526-hpawyumvqr",
+  "verifier": "official tests/test_outputs.py::verify_task (same verifier_utils helpers, path-adapted)",
+  "passed": 7,
+  "n": 7,
+  "score": 100.0,
+  "texts_observed": [
+    "Jordan Hale",
+    "Commissioning: Commissioning lead for HVAC, electrical, and controls systems on commercial and institutional projects, from pre-functional checklists through functional performance testing and turnover documentation.",
+    "Vendor coordination: Single point of contact for equipment manufacturers and trade subcontractors, aligning submittals, delivery schedules, and site access with the construction timeline."
+  ],
+  "checks": [
+    {
+      "check": "output paragraphs non-empty",
+      "pass": true,
+      "error": null
+    },
+    {
+      "check": "first paragraph text == 'Jordan Hale'",
+      "pass": true,
+      "error": null
+    },
+    {
+      "check": "first paragraph has no page break",
+      "pass": true,
+      "error": null
+    },
+    {
+      "check": "first visible text == 'Jordan Hale'",
+      "pass": true,
+      "error": null
+    },
+    {
+      "check": "exactly 3 text segments (name + 2 profile lines)",
+      "pass": true,
+      "error": null
+    },
+    {
+      "check": "two profile lines prefixes Commissioning:/Vendor coordination:",
+      "pass": true,
+      "error": null
+    },
+    {
+      "check": "profile mentions commissioning and vendor",
+      "pass": true,
+      "error": null
+    }
+  ]
+}

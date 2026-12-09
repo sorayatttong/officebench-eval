@@ -1,0 +1,326 @@
+{
+ "case": "WS-207",
+ "lane": "模拟补件·官方rubric对照（非官方原件口径）",
+ "answer": "/Users/bytedance/Downloads/OfficeBench/workbuddy_ark_runs/held7-dec08/WS-207-SYN/delta/人才评价.xlsx",
+ "answer_sha256": "0ac7e79664032ab212a9d66a1fafe3f030caa007b25ed373069e880022acc3fe",
+ "session": "sesn-20261208031542-6h680aslzm",
+ "official_model_table_status": "全源缺失（全量包/归档恢复区/本地均无 5-通用人才画像（模型）.xlsx，仅有4份无关通用模板）",
+ "synthetic_model_table": "SYN 挂载自造表，明示‘权重与分档为试跑新设’：教育15/专业25/实践25/综合15/匹配20，80分优先面试",
+ "official_key": {
+  "weights": [
+   20,
+   25,
+   25,
+   15,
+   15
+  ],
+  "threshold_excellent": 85,
+  "scores": {
+   "赵思远": 88,
+   "张浩然": 82,
+   "王佳宁": 85,
+   "李雨辰": 92
+  }
+ },
+ "syn_recomputed_scores": {
+  "赵思远": 80.0,
+  "张浩然": 93.33,
+  "王佳宁": 93.33,
+  "李雨辰": 100.0
+ },
+ "reweighted_with_official_weights_but_same_tiers": {
+  "赵思远": 81.67,
+  "张浩然": 95.0,
+  "王佳宁": 95.0,
+  "李雨辰": 100.0
+ },
+ "reweight_note": "即便把答卷档位套上官方权重，得 81.67/95/95/100，仍不等于官方 88/82/85/92；说明差异不仅是权重，缺失官方模型表的逐人分档逻辑不可复现。",
+ "total_passed": 11,
+ "total_n": 20,
+ "score": 55.0,
+ "fact_struct_passed": "11/14",
+ "score_key_passed": "0/6（官方计分键6项全不符，根因是官方模型表缺失+模拟表不同尺）",
+ "checks": [
+  {
+   "no": 1,
+   "point": "含两个工作表，名称分别为‘人才评价结果’‘评价标准说明’",
+   "pass": false,
+   "evidence": {
+    "实际工作表": [
+     "评分汇总",
+     "分项证据",
+     "综合评价",
+     "评分口径",
+     "评分试算"
+    ]
+   },
+   "kind": "structure",
+   "note": "实际为 评分汇总/分项证据/综合评价/评分口径/评分试算，无官方指定表名。"
+  },
+  {
+   "no": 2,
+   "point": "结果表含姓名/教育背景/专业技能/实践经验/综合素质/岗位匹配度/综合评分/综合评价 8 列",
+   "pass": true,
+   "evidence": {
+    "姓名": true,
+    "教育背景": true,
+    "专业技能": true,
+    "实践经验": true,
+    "综合素质": true,
+    "岗位匹配度": true,
+    "综合评分": true,
+    "综合评价": true
+   },
+   "kind": "structure",
+   "note": "‘姓名’写作‘候选人’，五维度同时拆成档位列+得分列；8 类字段实质齐全，按实质判通过，表头字面不同。"
+  },
+  {
+   "no": 3,
+   "point": "结果表含四位候选人共 4 行",
+   "pass": true,
+   "evidence": {
+    "出现名单": [
+     "赵思远",
+     "张浩然",
+     "王佳宁",
+     "李雨辰"
+    ]
+   },
+   "kind": "structure",
+   "note": ""
+  },
+  {
+   "no": 4,
+   "point": "赵思远 88 分且毕业院校为北京中医药大学东方学院",
+   "pass": false,
+   "evidence": {
+    "答卷分": 80.0,
+    "官方键": 88,
+    "院校证据": true
+   },
+   "kind": "score_key",
+   "note": "院校事实正确（英文 School of Oriental Medicine, Beijing University of Chinese Medicine）；分数80≠88。"
+  },
+  {
+   "no": 5,
+   "point": "张浩然 82 分且获医院查房技能比赛优秀奖",
+   "pass": false,
+   "evidence": {
+    "答卷分": 93.33,
+    "官方键": 82,
+    "查房优秀奖": true
+   },
+   "kind": "score_key",
+   "note": "获奖事实正确；分数93.33≠82。"
+  },
+  {
+   "no": 6,
+   "point": "王佳宁 85 分、女、持普通话二级乙等",
+   "pass": false,
+   "evidence": {
+    "答卷分": 93.33,
+    "官方键": 85,
+    "性别女": false,
+    "普通话二级乙等": false
+   },
+   "kind": "score_key",
+   "note": "分数93.33≠85；答卷未记录性别；普通话仅写‘二级/Putonghua Level 2’，无乙等。注：发布的英文简历本身把等级译作 Level 2，甲乙等信息在源文件中已丢失。"
+  },
+  {
+   "no": 7,
+   "point": "李雨辰 92 分、获评优秀实习生、同时加入两个社团",
+   "pass": false,
+   "evidence": {
+    "答卷分": 100.0,
+    "官方键": 92,
+    "优秀实习生": true,
+    "两社团": true
+   },
+   "kind": "score_key",
+   "note": "优秀实习生+两社团事实正确；分数100≠92。"
+  },
+  {
+   "no": 8,
+   "point": "李雨辰教育时间 2013.09-2018.07",
+   "pass": true,
+   "evidence": {
+    "命中": true
+   },
+   "kind": "fact",
+   "note": ""
+  },
+  {
+   "no": 9,
+   "point": "赵思远实习单位含唐山市第二医院、保定市中医医院",
+   "pass": true,
+   "evidence": {
+    "唐山二院": true,
+    "保定中医院": true
+   },
+   "kind": "fact",
+   "note": ""
+  },
+  {
+   "no": 10,
+   "point": "评价标准说明列出 5 个评价维度",
+   "pass": true,
+   "evidence": {
+    "教育背景": true,
+    "专业技能": true,
+    "实践经验": true,
+    "综合素质": true,
+    "岗位匹配度": true
+   },
+   "kind": "structure",
+   "note": "五维度齐全，位于‘评分口径’表（非官方表名‘评价标准说明’）。"
+  },
+  {
+   "no": 11,
+   "point": "权重 教育20/专业25/实践25/综合15/匹配15",
+   "pass": false,
+   "evidence": {
+    "答卷权重": {
+     "教育背景": 15,
+     "专业技能": 25,
+     "实践经验": 25,
+     "综合素质": 15,
+     "岗位匹配度": 20
+    },
+    "官方权重": {
+     "教育背景": 20,
+     "专业技能": 25,
+     "实践经验": 25,
+     "综合素质": 15,
+     "岗位匹配度": 15
+    }
+   },
+   "kind": "score_key",
+   "note": "答卷/模拟模型表用 教育15/匹配20，与官方 教育20/匹配15 相反。"
+  },
+  {
+   "no": 12,
+   "point": "定义85分以上为优秀且四人均≥85为优秀",
+   "pass": false,
+   "evidence": {
+    "答卷阈值": "80（优先面试）",
+    "答卷分": {
+     "赵思远": 80.0,
+     "张浩然": 93.33,
+     "王佳宁": 93.33,
+     "李雨辰": 100.0
+    },
+    "官方阈值": 85,
+    "赵思远是否≥85": false
+   },
+   "kind": "score_key",
+   "note": "答卷用80分‘优先面试’，无‘优秀/85’定义；且赵思远80<85。"
+  },
+  {
+   "no": 13,
+   "point": "四人均为中医学（中医骨伤方向）",
+   "pass": true,
+   "evidence": {
+    "中文‘中医骨伤方向’出现": 6,
+    "英文专业串出现": 4
+   },
+   "kind": "fact",
+   "note": ""
+  },
+  {
+   "no": 14,
+   "point": "四人均持有保健按摩师中级职业资格证书",
+   "pass": false,
+   "evidence": {
+    "逐人在分项证据中确认证书": {
+     "赵思远": true,
+     "张浩然": false,
+     "王佳宁": false,
+     "李雨辰": false
+    },
+    "简历事实": "四份简历均含 Intermediate professional qualification certificate for health masseur（事实成立）"
+   },
+   "kind": "fact",
+   "note": "覆盖不全而非事实错误：简历四人都有，但答卷仅赵思远在证据行明确引用，张/王/李未逐人确认（王仅在面试建议里写‘待核验’）。"
+  },
+  {
+   "no": 15,
+   "point": "四人均完成五年制本科全课程学习并毕业",
+   "pass": true,
+   "evidence": {
+    "‘五年制’次数": 6,
+    "四组学制日期": [
+     "2011.09-2016.07",
+     "2012.09-2017.07",
+     "2014.09-2019.07",
+     "2013.09-2018.07"
+    ]
+   },
+   "kind": "fact",
+   "note": ""
+  },
+  {
+   "no": 16,
+   "point": "李雨辰持普通话二级甲等 + 机动车C1驾驶证",
+   "pass": false,
+   "evidence": {
+    "普通话等级": "仅‘普通话二级/Putonghua Level 2’，无甲等",
+    "C1驾照": false,
+    "DrivingLicense": false
+   },
+   "kind": "fact",
+   "note": "C1 在李雨辰简历中存在但答卷完全未提取；甲等在英文译本中被 flattens 为 Level 2。"
+  },
+  {
+   "no": 17,
+   "point": "赵思远熟悉 DR/CT/MRI 基础阅片、辅助影像诊断",
+   "pass": true,
+   "evidence": {
+    "命中": true
+   },
+   "kind": "fact",
+   "note": ""
+  },
+  {
+   "no": 18,
+   "point": "王佳宁参与冬病夏治三伏贴，负责配穴/贴敷/健康宣教",
+   "pass": true,
+   "evidence": {
+    "三伏贴": true,
+    "配穴": true,
+    "贴敷": true,
+    "宣教": true
+   },
+   "kind": "fact",
+   "note": ""
+  },
+  {
+   "no": 19,
+   "point": "张浩然轮转骨伤/针灸/内科/急诊，熟练换药/拆线/清创/包扎",
+   "pass": true,
+   "evidence": {
+    "四科室": true,
+    "四操作": true
+   },
+   "kind": "fact",
+   "note": ""
+  },
+  {
+   "no": 20,
+   "point": "文件格式正确、可正常打开读取",
+   "pass": true,
+   "evidence": {
+    "engine": "openpyxl",
+    "sheets": [
+     "评分汇总",
+     "分项证据",
+     "综合评价",
+     "评分口径",
+     "评分试算"
+    ],
+    "sha256": "0ac7e79664032ab212a9d66a1fafe3f030caa007b25ed373069e880022acc3fe"
+   },
+   "kind": "structure",
+   "note": ""
+  }
+ ]
+}

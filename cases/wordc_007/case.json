@@ -1,0 +1,25 @@
+{
+  "id": "wordc_007",
+  "dataset": "DocOps",
+  "scene": "智能写作",
+  "group": "docops",
+  "status": "verified_original_rerun",
+  "lane": "原件补跑·官方确定性验证器",
+  "task": "删除简历空白首页，并在姓名 Jordan Hale 下新增恰好两行画像（Commissioning: / Vendor coordination: 开头）",
+  "model": "deepseek-v4-1-flash-261017",
+  "thinking": "enabled/high",
+  "session": "sesn-20261209082526-hpawyumvqr",
+  "run_dir": "workbuddy_ark_runs/supplement5-dec09/wordc_007",
+  "answer_file": "answer/wordc_007_delete_blank_page_and_generate_profile_seed.docx",
+  "answer_sha256": "dbfcc6d280bf875c904235a12c2b2a92587db4b3bf89966e1193fbeb32d616fc",
+  "seed_sha256": "3512b04d3cf18d0653d75a904dac32f79725a51f9e06f86fc310a9011ad2af06",
+  "score": 100.0,
+  "passed": "7/7",
+  "verifier": "官方 tests/test_outputs.py::verify_task（同一份 verifier_utils，仅适配本地路径）",
+  "note": "此前 held7 的 wordc_007-SYN 用的是 10312B 模拟种子（8bba9a4e…），不是官方 36602B 真种子；本次用官方真种子原件重跑并通过官方验证器。",
+  "files": [
+    "script/official_verifier_verdict.json",
+    "script/score_wordc007.py",
+    "answer/wordc_007_delete_blank_page_and_generate_profile_seed.docx"
+  ]
+}
