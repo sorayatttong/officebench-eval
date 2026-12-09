@@ -1,0 +1,72 @@
+{
+  "id": "WS-146",
+  "method": "题面规则补评",
+  "scope": "原会话工具的哈希结果、最终文件清单及交付 Markdown 交叉核对；未重传 19 份文件。",
+  "archive": "OfficeBench_评测全量包_20261209.zip",
+  "evidence_sha256": {
+    "OfficeBench_评测文件包/05_过程产物/workbuddy_ark_runs/remaining376-dec06/WS-146/mount.json": "057a409de7499e00e2c3488fe516fb0a5e4f078ad12e0718857168280201b3da",
+    "OfficeBench_评测文件包/05_过程产物/workbuddy_ark_runs/remaining376-dec06/WS-146/workspace.tar.gz": "d4118f81029554186dccd596ddd0fe364f554c677ff50ab68026a8a83811dd97",
+    "OfficeBench_评测文件包/05_过程产物/workbuddy_ark_runs/remaining376-dec06/WS-146/run.json": "916de20bb607f3ce4fec34e6297807c46534f3e683924a41318ddd0cb8103059",
+    "OfficeBench_评测文件包/05_过程产物/workbuddy_ark_runs/remaining376-dec06/WS-146/delivery_manifest.json": "bdbc32c9241b1dd8c313c78dc87a279f85f09347ecbbeb828fed416fb25e1c3f",
+    "OfficeBench_评测文件包/05_过程产物/workbuddy_ark_runs/remaining376-dec06/WS-146/delta/sops_output.md": "16ca42fccf9e16d10a1009bb3d8a1f696b134c921d93d752eabd7aedcf30bc21",
+    "OfficeBench_评测文件包/05_过程产物/workbuddy_ark_runs/remaining376-dec06/WS-146/events.jsonl": "aec59ed1569c74242e210a56362394660be81b522a3f288ff332118752efb317"
+  },
+  "checks": [
+    {
+      "id": "S01",
+      "rule": "根目录建有 sops，19 份原始 SOP 均归入该目录",
+      "evidence": {
+        "日志行": 97,
+        "根目录": [
+          "sops"
+        ],
+        "文件路径": [
+          "sops/01_研发运维/MySQL升级标准操作流程SOP.md",
+          "sops/01_研发运维/_SOP_预发布灰度线上流量隔离.md",
+          "sops/01_研发运维/写入报警处理SOP.md",
+          "sops/01_研发运维/切流SOP.md",
+          "sops/01_研发运维/删除演练 SOP.md",
+          "sops/01_研发运维/迁移部署SOP.md",
+          "sops/01_研发运维/通用SOP.md",
+          "sops/01_研发运维/限流缩容批量调整限流值SOP.md",
+          "sops/02_数据标注与评测/SOP_L1.md",
+          "sops/02_数据标注与评测/数据标注 SOP.md",
+          "sops/02_数据标注与评测/评测SOP.md",
+          "sops/02_数据标注与评测/评测数据集标注SOP.md",
+          "sops/02_数据标注与评测/评测标注SOP.md",
+          "sops/02_数据标注与评测/通用SOP草案.md",
+          "sops/03_业务运营/SOP_campaign_launch.md",
+          "sops/03_业务运营/SOP_customer_feedback_handling.md",
+          "sops/03_业务运营/SOP_issue_escalation.md",
+          "sops/03_业务运营/封禁违规应用 SOP.md",
+          "sops/03_业务运营/直播间运行SOP.md"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "id": "S02",
+      "rule": "移动后的 19 份 SOP 与挂载原件内容一致",
+      "evidence": {
+        "日志行": 86,
+        "核对结果": "FILES CHECKED: 19 MISMATCH: []",
+        "证据范围": "原会话运行时计算哈希；备份未含移动后的 SOP 文件实体"
+      },
+      "passed": true
+    },
+    {
+      "id": "S03",
+      "rule": "sops_output.md 放在 sops 下，文件树与实际目录一致",
+      "evidence": {
+        "日志行": [
+          86,
+          97
+        ],
+        "归档路径": "sops/sops_output.md"
+      },
+      "passed": true
+    }
+  ],
+  "passed_count": 3,
+  "total_count": 3
+}

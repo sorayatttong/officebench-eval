@@ -1,49 +1,25 @@
-# OfficeBench 评测材料
+# OfficeBench 评测结果
 
-本仓库包含 OfficeBench 办公智能体评测的题目文件、逐题脚本评分结果和逐题裁判评分结果。
+**395 份已收卷全部有分。正式 80/20 综合分覆盖 64 道：50 道确定分、14 道区间分。**
 
-## 目录
+[打开逐题总分表](02_scores/OfficeBench_全量总分_v5.xlsx)
 
-```text
-01_questions/
-  OfficeBench_400题清洗版.xlsx        400 道题：题面、输入材料、交付物、脚本评分点、裁判评分点
-02_scores/
-  OfficeBench_正式80-20综合分_v4.xlsx   正式综合分表：64 道可计分（50 道确定分、14 道区间分）
-  frozen_80_20_v4.json               冻结清单：计入题号、权重、逐题来源与指纹
-  395份逐题索引.csv                   395 道正式卷的题号、场景、状态与分数
-cases.csv                            逐题索引：题号、场景、状态、规则分、裁判分、综合分、证据文件数
-cases/<题号>/
-  case.json                          该题的分数与状态摘要
-  script/                            脚本评分结果
-    local_verdict.json               原脚本对原卷的逐项判定
-    diagnostic.json                  脚本诊断信息（如有）
-    script.json                      经过正反件验证的脚本评分点（29 道）
-    rubric.json                      对应评分点原文（29 道）
-  judge/                             裁判评分结果
-    kimi.json                        Kimi K3.1 Pro 逐项判定
-    glm.json                         GLM 5.4 逐项判定
-    review_kimi.json / review_glm.json  复核结果（如有）
-    rubric_metadata.json             本题实际使用的裁判评分点
-```
+| 题库 | 已出分 | 正式 80/20 |
+|---|---:|---:|
+| WorkBuddy Office | 40 / 40 | 33 |
+| DocOps | 209 / 209 | 27 |
+| Workspace-Bench-Lite | 96 / 96 | 4 |
+| OfficeEditBench | 50 / 50 | 0 |
+| **合计** | **395 / 395** | **64** |
 
-## 计分口径
+两道补评题均使用原卷：[WS-035](cases/WS-035/script/supplemental_verdict.json) **85.7 分（6/7 项）**；[WS-146](cases/WS-146/script/supplemental_verdict.json) **100 分（3/3 项）**。
 
-- 规则分占 80%，AI 裁判分占 20%。
-- 只有同时具备「可复跑的脚本判定」和「独立于脚本的裁判评分点」的题，才进入正式 80/20 综合分。
-- 当前 395 道正式卷中，64 道可计分；其余 331 道在 `cases.csv` 中保留状态，不强行合分。
-- 脚本分和裁判分是两条独立轨道：脚本查文件、结构、数值和明确要求；裁判查内容是否满足题面语义，不重复脚本已经检查的项。
-- 裁判使用两个不同型号的模型：Kimi K3.1 Pro 与 GLM 5.4；被测模型为 DeepSeek V4.1 Flash，裁判与被测模型不同型号。
-- 所有分数基于已收卷的原卷复评，没有重跑作答。
+<details>
+<summary>计分口径与原始记录</summary>
 
-## 数据说明
+- 395 道来自 400 题清洗版。正式综合分以 [80/20 冻结表](02_scores/OfficeBench_正式80-20综合分_v4.xlsx) 为准。
+- 总分表另含仅脚本 191 道、仅裁判 41 道、待复核的重算或参考分 99 道。不同口径的均分不用于比较题库。
+- 被测模型：DeepSeek V4.1 Flash；裁判：Kimi K3.1 Pro、GLM 5.4。
+- 核对入口：[逐题 CSV](02_scores/all_totals_v5.csv)、[冻结记录](02_scores/frozen_all_totals_v5.json)、[逐题证据](cases/)。
 
-- `cases.csv` 共 395 行；369 道有脚本证据，395 道有裁判证据。
-- 没有脚本证据的题，表示该题当前没有可复跑的原脚本，或原脚本不适用于该交付件；不代表该题没有评分点。
-- 仓库只放评分结果和评分点，不放原始答卷、输入材料全文和 API 请求日志。
-- 原始收卷包、完整过程产物和复算脚本在本地全量包中，按需另行归档。
-
-## 版本
-
-- 综合分：v4（2026-12-09）
-- 题目：400 题清洗版
-- 冻结指纹：见 `02_scores/frozen_80_20_v4.json` 的 `manifest_sha256`
+</details>
