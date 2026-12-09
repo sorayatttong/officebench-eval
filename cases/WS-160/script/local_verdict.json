@@ -1,0 +1,891 @@
+{
+  "status": "pass",
+  "checks": [
+    {
+      "rule": "S01",
+      "source": [
+        "CRM数据导出_2024-12-01.md",
+        "客服工单系统记录_2025-01-15.md",
+        "市场活动报名表_2025-02-20.md"
+      ],
+      "evidence": "客户信息统计.md",
+      "expected": {
+        "ID001": 1,
+        "ID002": 1,
+        "ID003": 1,
+        "ID004": 1,
+        "ID005": 1,
+        "ID006": 1,
+        "ID007": 1,
+        "ID008": 1,
+        "ID009": 1,
+        "ID010": 1,
+        "ID011": 1,
+        "ID012": 1,
+        "ID013": 1,
+        "ID014": 1,
+        "ID015": 1
+      },
+      "actual": {
+        "ID001": 1,
+        "ID002": 1,
+        "ID003": 1,
+        "ID004": 1,
+        "ID005": 1,
+        "ID006": 1,
+        "ID007": 1,
+        "ID008": 1,
+        "ID009": 1,
+        "ID010": 1,
+        "ID011": 1,
+        "ID012": 1,
+        "ID013": 1,
+        "ID014": 1,
+        "ID015": 1
+      },
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "市场活动报名表_2025-02-20.md:3 姓名",
+      "evidence": "客户信息统计.md:表2行2、表3行2 姓名",
+      "expected": "张三",
+      "actual": "张三",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "市场活动报名表_2025-02-20.md:3 邮箱",
+      "evidence": "客户信息统计.md:表2行2、表3行2 邮箱",
+      "expected": "zhangsan@latest.com",
+      "actual": "zhangsan@latest.com",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "市场活动报名表_2025-02-20.md:3 电话",
+      "evidence": "客户信息统计.md:表2行2、表3行2 电话",
+      "expected": "13912345678",
+      "actual": "13912345678",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "市场活动报名表_2025-02-20.md:3 公司",
+      "evidence": "客户信息统计.md:表2行2、表3行2 公司",
+      "expected": "云创科技集团",
+      "actual": "云创科技集团",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "市场活动报名表_2025-02-20.md:3 职位",
+      "evidence": "客户信息统计.md:表2行2、表3行2 职位",
+      "expected": "高级经理",
+      "actual": "高级经理",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "CRM数据导出_2024-12-01.md:3 注册日期",
+      "evidence": "客户信息统计.md:表2行2、表3行2 注册日期",
+      "expected": "2024-01-10",
+      "actual": "2024-01-10",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "客服工单系统记录_2025-01-15.md:3 最近反馈",
+      "evidence": "客户信息统计.md:表2行2、表3行2 最近反馈",
+      "expected": "希望增加甘特图",
+      "actual": "希望增加甘特图",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "市场活动报名表_2025-02-20.md:3 参与活动",
+      "evidence": "客户信息统计.md:表2行2、表3行2 参与活动",
+      "expected": "618预热",
+      "actual": "618预热",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "客服工单系统记录_2025-01-15.md:4 姓名",
+      "evidence": "客户信息统计.md:表2行3、表3行3 姓名",
+      "expected": "李四",
+      "actual": "李四",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "客服工单系统记录_2025-01-15.md:4 邮箱",
+      "evidence": "客户信息统计.md:表2行3、表3行3 邮箱",
+      "expected": "lisi@company.com",
+      "actual": "lisi@company.com",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "客服工单系统记录_2025-01-15.md:4 电话",
+      "evidence": "客户信息统计.md:表2行3、表3行3 电话",
+      "expected": "13922222222",
+      "actual": "13922222222",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "客服工单系统记录_2025-01-15.md:4 公司",
+      "evidence": "客户信息统计.md:表2行3、表3行3 公司",
+      "expected": "智行教育",
+      "actual": "智行教育",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "CRM数据导出_2024-12-01.md:4 职位",
+      "evidence": "客户信息统计.md:表2行3、表3行3 职位",
+      "expected": "技术总监",
+      "actual": "技术总监",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "CRM数据导出_2024-12-01.md:4 注册日期",
+      "evidence": "客户信息统计.md:表2行3、表3行3 注册日期",
+      "expected": "2024-02-15",
+      "actual": "2024-02-15",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "客服工单系统记录_2025-01-15.md:4 最近反馈",
+      "evidence": "客户信息统计.md:表2行3、表3行3 最近反馈",
+      "expected": "系统稳定性问题",
+      "actual": "系统稳定性问题",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "市场活动报名表_2025-02-20.md:4 姓名",
+      "evidence": "客户信息统计.md:表2行4、表3行4 姓名",
+      "expected": "王五",
+      "actual": "王五",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "市场活动报名表_2025-02-20.md:4 邮箱",
+      "evidence": "客户信息统计.md:表2行4、表3行4 邮箱",
+      "expected": "wangwu@design.com",
+      "actual": "wangwu@design.com",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "市场活动报名表_2025-02-20.md:4 电话",
+      "evidence": "客户信息统计.md:表2行4、表3行4 电话",
+      "expected": "13733333333",
+      "actual": "13733333333",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "市场活动报名表_2025-02-20.md:4 公司",
+      "evidence": "客户信息统计.md:表2行4、表3行4 公司",
+      "expected": "创新设计室",
+      "actual": "创新设计室",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "市场活动报名表_2025-02-20.md:4 职位",
+      "evidence": "客户信息统计.md:表2行4、表3行4 职位",
+      "expected": "设计总监",
+      "actual": "设计总监",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "CRM数据导出_2024-12-01.md:5 注册日期",
+      "evidence": "客户信息统计.md:表2行4、表3行4 注册日期",
+      "expected": "2024-03-20",
+      "actual": "2024-03-20",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "市场活动报名表_2025-02-20.md:4 参与活动",
+      "evidence": "客户信息统计.md:表2行4、表3行4 参与活动",
+      "expected": "设计分享会",
+      "actual": "设计分享会",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "客服工单系统记录_2025-01-15.md:5 姓名",
+      "evidence": "客户信息统计.md:表2行5、表3行5 姓名",
+      "expected": "赵六",
+      "actual": "赵六",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "客服工单系统记录_2025-01-15.md:5 邮箱",
+      "evidence": "客户信息统计.md:表2行5、表3行5 邮箱",
+      "expected": "zhaoliu@new.com",
+      "actual": "zhaoliu@new.com",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "客服工单系统记录_2025-01-15.md:5 电话",
+      "evidence": "客户信息统计.md:表2行5、表3行5 电话",
+      "expected": "13644444444",
+      "actual": "13644444444",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "客服工单系统记录_2025-01-15.md:5 公司",
+      "evidence": "客户信息统计.md:表2行5、表3行5 公司",
+      "expected": "咨询公司",
+      "actual": "咨询公司",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "CRM数据导出_2024-12-01.md:6 职位",
+      "evidence": "客户信息统计.md:表2行5、表3行5 职位",
+      "expected": "顾问",
+      "actual": "顾问",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "CRM数据导出_2024-12-01.md:6 注册日期",
+      "evidence": "客户信息统计.md:表2行5、表3行5 注册日期",
+      "expected": "2024-04-10",
+      "actual": "2024-04-10",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "客服工单系统记录_2025-01-15.md:5 最近反馈",
+      "evidence": "客户信息统计.md:表2行5、表3行5 最近反馈",
+      "expected": "希望增加工时统计",
+      "actual": "希望增加工时统计",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "市场活动报名表_2025-02-20.md:5 姓名",
+      "evidence": "客户信息统计.md:表2行6、表3行6 姓名",
+      "expected": "钱七",
+      "actual": "钱七",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "市场活动报名表_2025-02-20.md:5 邮箱",
+      "evidence": "客户信息统计.md:表2行6、表3行6 邮箱",
+      "expected": "qianqi@event.com",
+      "actual": "qianqi@event.com",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "市场活动报名表_2025-02-20.md:5 电话",
+      "evidence": "客户信息统计.md:表2行6、表3行6 电话",
+      "expected": "13555555555",
+      "actual": "13555555555",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "市场活动报名表_2025-02-20.md:5 公司",
+      "evidence": "客户信息统计.md:表2行6、表3行6 公司",
+      "expected": "个人工作室",
+      "actual": "个人工作室",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "市场活动报名表_2025-02-20.md:5 职位",
+      "evidence": "客户信息统计.md:表2行6、表3行6 职位",
+      "expected": "独立顾问",
+      "actual": "独立顾问",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "CRM数据导出_2024-12-01.md:7 注册日期",
+      "evidence": "客户信息统计.md:表2行6、表3行6 注册日期",
+      "expected": "2024-05-05",
+      "actual": "2024-05-05",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "市场活动报名表_2025-02-20.md:5 参与活动",
+      "evidence": "客户信息统计.md:表2行6、表3行6 参与活动",
+      "expected": "线上沙龙",
+      "actual": "线上沙龙",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "客服工单系统记录_2025-01-15.md:6 姓名",
+      "evidence": "客户信息统计.md:表2行7、表3行7 姓名",
+      "expected": "孙八",
+      "actual": "孙八",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "客服工单系统记录_2025-01-15.md:6 邮箱",
+      "evidence": "客户信息统计.md:表2行7、表3行7 邮箱",
+      "expected": "sunba@service.com",
+      "actual": "sunba@service.com",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "客服工单系统记录_2025-01-15.md:6 电话",
+      "evidence": "客户信息统计.md:表2行7、表3行7 电话",
+      "expected": "13466666666",
+      "actual": "13466666666",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "客服工单系统记录_2025-01-15.md:6 公司",
+      "evidence": "客户信息统计.md:表2行7、表3行7 公司",
+      "expected": "科技公司",
+      "actual": "科技公司",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "CRM数据导出_2024-12-01.md:8 职位",
+      "evidence": "客户信息统计.md:表2行7、表3行7 职位",
+      "expected": "主管",
+      "actual": "主管",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "CRM数据导出_2024-12-01.md:8 注册日期",
+      "evidence": "客户信息统计.md:表2行7、表3行7 注册日期",
+      "expected": "2024-06-01",
+      "actual": "2024-06-01",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "客服工单系统记录_2025-01-15.md:6 最近反馈",
+      "evidence": "客户信息统计.md:表2行7、表3行7 最近反馈",
+      "expected": "需要API支持",
+      "actual": "需要API支持",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "市场活动报名表_2025-02-20.md:6 姓名",
+      "evidence": "客户信息统计.md:表2行8、表3行8 姓名",
+      "expected": "周九",
+      "actual": "周九",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "市场活动报名表_2025-02-20.md:6 邮箱",
+      "evidence": "客户信息统计.md:表2行8、表3行8 邮箱",
+      "expected": "zhoujiu@marketing.com",
+      "actual": "zhoujiu@marketing.com",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "市场活动报名表_2025-02-20.md:6 电话",
+      "evidence": "客户信息统计.md:表2行8、表3行8 电话",
+      "expected": "13377777777",
+      "actual": "13377777777",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "市场活动报名表_2025-02-20.md:6 公司",
+      "evidence": "客户信息统计.md:表2行8、表3行8 公司",
+      "expected": "数字传媒",
+      "actual": "数字传媒",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "市场活动报名表_2025-02-20.md:6 职位",
+      "evidence": "客户信息统计.md:表2行8、表3行8 职位",
+      "expected": "资深策划",
+      "actual": "资深策划",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "CRM数据导出_2024-12-01.md:9 注册日期",
+      "evidence": "客户信息统计.md:表2行8、表3行8 注册日期",
+      "expected": "2024-07-12",
+      "actual": "2024-07-12",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "市场活动报名表_2025-02-20.md:6 参与活动",
+      "evidence": "客户信息统计.md:表2行8、表3行8 参与活动",
+      "expected": "新品发布",
+      "actual": "新品发布",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "客服工单系统记录_2025-01-15.md:7 姓名",
+      "evidence": "客户信息统计.md:表2行9、表3行9 姓名",
+      "expected": "吴十",
+      "actual": "吴十",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "客服工单系统记录_2025-01-15.md:7 邮箱",
+      "evidence": "客户信息统计.md:表2行9、表3行9 邮箱",
+      "expected": "wushi@support.com",
+      "actual": "wushi@support.com",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "客服工单系统记录_2025-01-15.md:7 电话",
+      "evidence": "客户信息统计.md:表2行9、表3行9 电话",
+      "expected": "13288888888",
+      "actual": "13288888888",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "客服工单系统记录_2025-01-15.md:7 公司",
+      "evidence": "客户信息统计.md:表2行9、表3行9 公司",
+      "expected": "科技公司",
+      "actual": "科技公司",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "CRM数据导出_2024-12-01.md:10 职位",
+      "evidence": "客户信息统计.md:表2行9、表3行9 职位",
+      "expected": "工程师",
+      "actual": "工程师",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "CRM数据导出_2024-12-01.md:10 注册日期",
+      "evidence": "客户信息统计.md:表2行9、表3行9 注册日期",
+      "expected": "2024-08-22",
+      "actual": "2024-08-22",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "客服工单系统记录_2025-01-15.md:7 最近反馈",
+      "evidence": "客户信息统计.md:表2行9、表3行9 最近反馈",
+      "expected": "文档建议",
+      "actual": "文档建议",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "市场活动报名表_2025-02-20.md:7 姓名",
+      "evidence": "客户信息统计.md:表2行10、表3行10 姓名",
+      "expected": "郑一",
+      "actual": "郑一",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "市场活动报名表_2025-02-20.md:7 邮箱",
+      "evidence": "客户信息统计.md:表2行10、表3行10 邮箱",
+      "expected": "zhengyi@event.com",
+      "actual": "zhengyi@event.com",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "市场活动报名表_2025-02-20.md:7 电话",
+      "evidence": "客户信息统计.md:表2行10、表3行10 电话",
+      "expected": "13000000000",
+      "actual": "13000000000",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "市场活动报名表_2025-02-20.md:7 公司",
+      "evidence": "客户信息统计.md:表2行10、表3行10 公司",
+      "expected": "进出口集团",
+      "actual": "进出口集团",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "市场活动报名表_2025-02-20.md:7 职位",
+      "evidence": "客户信息统计.md:表2行10、表3行10 职位",
+      "expected": "高级经理",
+      "actual": "高级经理",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "CRM数据导出_2024-12-01.md:11 注册日期",
+      "evidence": "客户信息统计.md:表2行10、表3行10 注册日期",
+      "expected": "2024-09-30",
+      "actual": "2024-09-30",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "客服工单系统记录_2025-01-15.md:8 最近反馈",
+      "evidence": "客户信息统计.md:表2行10、表3行10 最近反馈",
+      "expected": "咨询续费优惠",
+      "actual": "咨询续费优惠",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "市场活动报名表_2025-02-20.md:7 参与活动",
+      "evidence": "客户信息统计.md:表2行10、表3行10 参与活动",
+      "expected": "行业峰会",
+      "actual": "行业峰会",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "CRM数据导出_2024-12-01.md:12 姓名",
+      "evidence": "客户信息统计.md:表2行11、表3行11 姓名",
+      "expected": "王二",
+      "actual": "王二",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "CRM数据导出_2024-12-01.md:12 邮箱",
+      "evidence": "客户信息统计.md:表2行11、表3行11 邮箱",
+      "expected": "wanger@domain.com",
+      "actual": "wanger@domain.com",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "CRM数据导出_2024-12-01.md:12 电话",
+      "evidence": "客户信息统计.md:表2行11、表3行11 电话",
+      "expected": "13011111111",
+      "actual": "13011111111",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "CRM数据导出_2024-12-01.md:12 公司",
+      "evidence": "客户信息统计.md:表2行11、表3行11 公司",
+      "expected": "物流公司",
+      "actual": "物流公司",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "CRM数据导出_2024-12-01.md:12 职位",
+      "evidence": "客户信息统计.md:表2行11、表3行11 职位",
+      "expected": "调度员",
+      "actual": "调度员",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "CRM数据导出_2024-12-01.md:12 注册日期",
+      "evidence": "客户信息统计.md:表2行11、表3行11 注册日期",
+      "expected": "2024-10-10",
+      "actual": "2024-10-10",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "市场活动报名表_2025-02-20.md:8 姓名",
+      "evidence": "客户信息统计.md:表2行12、表3行12 姓名",
+      "expected": "李三",
+      "actual": "李三",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "市场活动报名表_2025-02-20.md:8 邮箱",
+      "evidence": "客户信息统计.md:表2行12、表3行12 邮箱",
+      "expected": "lisan@event.com",
+      "actual": "lisan@event.com",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "市场活动报名表_2025-02-20.md:8 电话",
+      "evidence": "客户信息统计.md:表2行12、表3行12 电话",
+      "expected": "13911111111",
+      "actual": "13911111111",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "市场活动报名表_2025-02-20.md:8 公司",
+      "evidence": "客户信息统计.md:表2行12、表3行12 公司",
+      "expected": "软件公司",
+      "actual": "软件公司",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "客服工单系统记录_2025-01-15.md:9 最近反馈",
+      "evidence": "客户信息统计.md:表2行12、表3行12 最近反馈",
+      "expected": "希望增加移动端",
+      "actual": "希望增加移动端",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "市场活动报名表_2025-02-20.md:8 职位",
+      "evidence": "客户信息统计.md:表2行12、表3行12 职位",
+      "expected": "产品经理",
+      "actual": "产品经理",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "市场活动报名表_2025-02-20.md:8 参与活动",
+      "evidence": "客户信息统计.md:表2行12、表3行12 参与活动",
+      "expected": "产品培训",
+      "actual": "产品培训",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "市场活动报名表_2025-02-20.md:9 姓名",
+      "evidence": "客户信息统计.md:表2行13、表3行13 姓名",
+      "expected": "陈四",
+      "actual": "陈四",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "市场活动报名表_2025-02-20.md:9 邮箱",
+      "evidence": "客户信息统计.md:表2行13、表3行13 邮箱",
+      "expected": "chensi@activity.com",
+      "actual": "chensi@activity.com",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "市场活动报名表_2025-02-20.md:9 电话",
+      "evidence": "客户信息统计.md:表2行13、表3行13 电话",
+      "expected": "13822222222",
+      "actual": "13822222222",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "市场活动报名表_2025-02-20.md:9 公司",
+      "evidence": "客户信息统计.md:表2行13、表3行13 公司",
+      "expected": "电商公司",
+      "actual": "电商公司",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "客服工单系统记录_2025-01-15.md:10 最近反馈",
+      "evidence": "客户信息统计.md:表2行13、表3行13 最近反馈",
+      "expected": "希望增加数据导出",
+      "actual": "希望增加数据导出",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "市场活动报名表_2025-02-20.md:9 职位",
+      "evidence": "客户信息统计.md:表2行13、表3行13 职位",
+      "expected": "运营主管",
+      "actual": "运营主管",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "市场活动报名表_2025-02-20.md:9 参与活动",
+      "evidence": "客户信息统计.md:表2行13、表3行13 参与活动",
+      "expected": "大促复盘",
+      "actual": "大促复盘",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "市场活动报名表_2025-02-20.md:10 姓名",
+      "evidence": "客户信息统计.md:表2行14、表3行14 姓名",
+      "expected": "刘五",
+      "actual": "刘五",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "市场活动报名表_2025-02-20.md:10 邮箱",
+      "evidence": "客户信息统计.md:表2行14、表3行14 邮箱",
+      "expected": "liuwu@register.com",
+      "actual": "liuwu@register.com",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "市场活动报名表_2025-02-20.md:10 电话",
+      "evidence": "客户信息统计.md:表2行14、表3行14 电话",
+      "expected": "13733333333",
+      "actual": "13733333333",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "市场活动报名表_2025-02-20.md:10 公司",
+      "evidence": "客户信息统计.md:表2行14、表3行14 公司",
+      "expected": "广告公司",
+      "actual": "广告公司",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "客服工单系统记录_2025-01-15.md:11 最近反馈",
+      "evidence": "客户信息统计.md:表2行14、表3行14 最近反馈",
+      "expected": "咨询付费版",
+      "actual": "咨询付费版",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "市场活动报名表_2025-02-20.md:10 职位",
+      "evidence": "客户信息统计.md:表2行14、表3行14 职位",
+      "expected": "市场专员",
+      "actual": "市场专员",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "市场活动报名表_2025-02-20.md:10 参与活动",
+      "evidence": "客户信息统计.md:表2行14、表3行14 参与活动",
+      "expected": "线上沙龙",
+      "actual": "线上沙龙",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "市场活动报名表_2025-02-20.md:11 姓名",
+      "evidence": "客户信息统计.md:表2行15、表3行15 姓名",
+      "expected": "杨六",
+      "actual": "杨六",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "市场活动报名表_2025-02-20.md:11 邮箱",
+      "evidence": "客户信息统计.md:表2行15、表3行15 邮箱",
+      "expected": "yangliu@event.com",
+      "actual": "yangliu@event.com",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "市场活动报名表_2025-02-20.md:11 电话",
+      "evidence": "客户信息统计.md:表2行15、表3行15 电话",
+      "expected": "13644444444",
+      "actual": "13644444444",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "市场活动报名表_2025-02-20.md:11 公司",
+      "evidence": "客户信息统计.md:表2行15、表3行15 公司",
+      "expected": "管理咨询",
+      "actual": "管理咨询",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "客服工单系统记录_2025-01-15.md:12 最近反馈",
+      "evidence": "客户信息统计.md:表2行15、表3行15 最近反馈",
+      "expected": "希望增加CRM集成",
+      "actual": "希望增加CRM集成",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "市场活动报名表_2025-02-20.md:11 职位",
+      "evidence": "客户信息统计.md:表2行15、表3行15 职位",
+      "expected": "客户经理",
+      "actual": "客户经理",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "市场活动报名表_2025-02-20.md:11 参与活动",
+      "evidence": "客户信息统计.md:表2行15、表3行15 参与活动",
+      "expected": "行业峰会",
+      "actual": "行业峰会",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "市场活动报名表_2025-02-20.md:12 姓名",
+      "evidence": "客户信息统计.md:表2行16、表3行16 姓名",
+      "expected": "朱七",
+      "actual": "朱七",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "市场活动报名表_2025-02-20.md:12 邮箱",
+      "evidence": "客户信息统计.md:表2行16、表3行16 邮箱",
+      "expected": "zhuqi@event.com",
+      "actual": "zhuqi@event.com",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "市场活动报名表_2025-02-20.md:12 电话",
+      "evidence": "客户信息统计.md:表2行16、表3行16 电话",
+      "expected": "13577777777",
+      "actual": "13577777777",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "市场活动报名表_2025-02-20.md:12 公司",
+      "evidence": "客户信息统计.md:表2行16、表3行16 公司",
+      "expected": "培训机构",
+      "actual": "培训机构",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "市场活动报名表_2025-02-20.md:12 职位",
+      "evidence": "客户信息统计.md:表2行16、表3行16 职位",
+      "expected": "培训师",
+      "actual": "培训师",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "市场活动报名表_2025-02-20.md:12 参与活动",
+      "evidence": "客户信息统计.md:表2行16、表3行16 参与活动",
+      "expected": "线上沙龙",
+      "actual": "线上沙龙",
+      "verdict": "pass"
+    }
+  ],
+  "unevaluated": [],
+  "detail": "按客户ID合并基本信息与活动表；姓名的原件尾注“(正确)”不算姓名字符。"
+}

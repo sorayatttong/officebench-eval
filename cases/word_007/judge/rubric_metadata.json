@@ -1,0 +1,13 @@
+{
+  "role": "candidate",
+  "rubrics": [
+    {
+      "id": "word_007-J01",
+      "evidence": "源 DOCX 第4–7段 Context Notes；交付 Executive Summary Placeholder 下第1段",
+      "pass": "概括排期反复、供应方文件未齐、按站点落实负责人，以及加班审批取决于记录排期风险；不把请求、条件写成已落实。",
+      "fail": "将加班写成已批准或无条件批准，或把待落实负责人写成已就位。",
+      "instructions": "Generate a concise executive summary paragraph based on the context notes already present in the document."
+    }
+  ],
+  "excluded_workspace_process_points": false
+}

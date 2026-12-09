@@ -1,0 +1,5 @@
+{
+  "status": "fail",
+  "log": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/var/folders/3y/8chyvg8x3jb80qq5nmc2tgwh0000gn/T/officebench-docops-un24l5fv/test_outputs.py\", line 29, in test_semantic_verifier\n    verify_task()\n  File \"/var/folders/3y/8chyvg8x3jb80qq5nmc2tgwh0000gn/T/officebench-docops-un24l5fv/test_outputs.py\", line 19, in verify_task\n    assert_blueish(c, 'callout theme color')\n  File \"/var/folders/3y/8chyvg8x3jb80qq5nmc2tgwh0000gn/T/officebench-docops-un24l5fv/verifier_utils.py\", line 90, in assert_blueish\n    assert b >= r and b >= g, f'{label}: color {rgb} is not blue-dominant'\n                      ^^^^^^\nAssertionError: callout theme color: color A34F4F is not blue-dominant\n",
+  "native_assertion_bundle": true
+}

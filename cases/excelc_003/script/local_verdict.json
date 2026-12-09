@@ -1,0 +1,5 @@
+{
+  "status": "fail",
+  "log": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/var/folders/3y/8chyvg8x3jb80qq5nmc2tgwh0000gn/T/officebench-docops-pk_uwk2r/test_outputs.py\", line 35, in test_semantic_verifier\n    verify_task()\n  File \"/var/folders/3y/8chyvg8x3jb80qq5nmc2tgwh0000gn/T/officebench-docops-pk_uwk2r/test_outputs.py\", line 22, in verify_task\n    require_group_hits(bullets[0], [['supplier'], ['delay', 'backlog', 'lead time']], 'Supplier bullet')\n  File \"/var/folders/3y/8chyvg8x3jb80qq5nmc2tgwh0000gn/T/officebench-docops-pk_uwk2r/verifier_utils.py\", line 55, in require_group_hits\n    assert not missing, f'{label}: missing required concept groups: {missing}'\nAssertionError: Supplier bullet: missing required concept groups: [['delay', 'backlog', 'lead time']]\n",
+  "native_assertion_bundle": true
+}

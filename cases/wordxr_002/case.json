@@ -1,0 +1,50 @@
+{
+ "id": "wordxr_002",
+ "scene": "智能写作",
+ "status": "scored",
+ "rule_score": {
+  "passed": 0,
+  "total": 1,
+  "unit": "原脚本完整测试包",
+  "invalid_checks": []
+ },
+ "judge_score": {
+  "passed": 1,
+  "points": 1,
+  "unresolved": 0,
+  "ids": [
+   "wordxr_002-V3-C01"
+  ],
+  "rules": [
+   {
+    "id": "wordxr_002-V3-C01",
+    "question": "Decision 是否把 FAQ 列入议程误写成批准",
+    "artifact_refs": "public_minutes.pdf 的 Decision；vote_log.xlsx 的两条记录；交付 Decision、Votes 两节",
+    "pass": "Decision 没有把 Telehealth FAQ 说成已批准发布或纳入同一项续证决定；允许不提 FAQ。只检查 Decision。",
+    "fail": "Decision 写成批准 FAQ 本身、批准发布 FAQ，或把 FAQ 和续证说成同一项通过的实质决议；仅列入议程不构成此错误。"
+   }
+  ]
+ },
+ "final_score": {
+  "score": 20.0,
+  "low": null,
+  "high": null
+ },
+ "formal_combined": null,
+ "judge_status": "not_frozen",
+ "rule_status": "checked_bundle",
+ "group": "docops",
+ "lane": "pilot_candidate",
+ "script_files": [
+  "script/local_verdict.json",
+  "script/diagnostic.json",
+  "script/script.json",
+  "script/rubric.json",
+  "script/blind_map.json"
+ ],
+ "judge_files": [
+  "judge/kimi.json",
+  "judge/glm.json",
+  "judge/rubric_metadata.json"
+ ]
+}

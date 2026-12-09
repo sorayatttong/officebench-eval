@@ -1,0 +1,28 @@
+{
+  "case": "pdfc_001",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217967183251821cf090e11a9bfabfa587f9990748ed824a3d3e",
+  "submission_sha256": "af787a4e73294d918bf42b83abe0048f2639789bc01f6aa78a29c25e2846c13f",
+  "elapsed_seconds": 6.316,
+  "usage": {
+    "completion_tokens": 155,
+    "prompt_tokens": 1095,
+    "total_tokens": 1250,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pdfc_001-R01",
+      "verdict": "evidence_error",
+      "location": "交付文件 /root/submission/pdfc_001_payment_conflict_highlight_seed.pdf 第1页；已提取文本仅显示 Clause 4.1、Schedule B 和 Late payment fee 三行，未提供高亮注释或视觉标记信息",
+      "reason": "题面要求仅对第1页造成付款时间矛盾的三行进行可视高亮且不改写文本。交付件保留了与原始材料一致的三行及其他文字，未见改写证据；但现有提取内容无法确认是否实际添加高亮，也无法确认高亮是否仅限这三行，因此缺少判定核心操作是否完成的证据。"
+    }
+  ]
+}

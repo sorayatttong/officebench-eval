@@ -1,0 +1,28 @@
+{
+  "case": "pptwf_001",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718440255e2aca61c0699dcb672961d88bba3ef36b91ed8",
+  "submission_sha256": "85b5795e7a296c7b87f5ea39a5ad87b63db71f192f8786dfbc9062411064adcd",
+  "elapsed_seconds": 8.003,
+  "usage": {
+    "completion_tokens": 333,
+    "prompt_tokens": 1936,
+    "total_tokens": 2269,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pptwf_001-R01",
+      "verdict": "pass",
+      "location": "/root/submission/pptwf_001_board_deck_locked_layout_finalize_seed.pptx：第1页Board Memo、第2页Metrics、第3页Decision Snapshot、第4页Action Tracker及表4、第5页Closing、第6页Layout Reference - Decision Card；对照原始材料第1—7页",
+      "reason": "题面要求清除可见“Draft:”前缀、删除Draft Parking Lot页、恢复从Board Memo到锁定参考页的直播页顺序、保持Action Tracker表值不变且不修改锁定参考页。交付件六页标题与正文均已去除该前缀，原第7页Draft Parking Lot已不存在，顺序为Board Memo、Metrics、Decision Snapshot、Action Tracker、Closing、Layout Reference - Decision Card。第4页表4仍为表头“Owner | Action | Due”，两行分别为“Mia Torres | Release FAQ | 2025-02-14”和“Devin Park | Post packet | 2025-02-15”，除按要求移除前缀外，人员、行动和日期值均未改变。第6页锁定参考页的标题、Decision A/B/C [Fill]、参考说明及“LOCKED LAYOUT FOOTER - use this spacing and style”与原始第1页一致，其显式RGB统计也均为{'444444': 4, '1F4E79': 1}；其余直播文字仅作题面允许的前缀清理，未见遗漏、改错对象或与原材料冲突。"
+    }
+  ]
+}

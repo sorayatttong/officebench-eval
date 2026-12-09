@@ -1,0 +1,28 @@
+{
+ "case": "L4-058",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "0217967162422419147904061828da2e34644a32f13ef27f8cb91",
+ "submission_sha256": "e326ac125b7e5dde621f86a76daad5556e3bb9a259b2d91bf5640956c04cf870",
+ "elapsed_seconds": 6.262,
+ "usage": {
+  "completion_tokens": 199,
+  "prompt_tokens": 3497,
+  "total_tokens": 3696,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 43
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "L4-058-J01",
+   "verdict": "pass",
+   "location": "交付 deck 第3页表1（Renewal Risk Table）、第4页表1（Action Register）；交付 xlsx 工作表 Action Register A2:G4",
+   "reason": "三处逐条一致：Northstar Bank=Watch/Priya Shah/Send cleared addendum to procurement；Zenith Foods=Hold/Mateo Cruz/Executive pricing review；Orion Logistics=Ready/Lena Ortiz/Confirm renewal packet。deck 第3页风险表与第4页行动表、xlsx 登记表在账户、负责人、行动、状态上完全对应，未混淆对象，也未将行动建议表述为已承诺结果。"
+  }
+ ]
+}

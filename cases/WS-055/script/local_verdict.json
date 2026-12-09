@@ -1,0 +1,20 @@
+{
+  "status": "pass",
+  "checks": [
+    {
+      "rule": "S01",
+      "source": "技术方案_消息处理规则.md §2.1",
+      "evidence": "产品侧校验清单及待办事项汇总.doc Push 方案",
+      "expected": "推荐但未定案",
+      "actual": [
+        [
+          213,
+          "Push结构新增 IsClearBadge 字段（备选方案一，推荐），端上据此判断是否特殊处理badge"
+        ]
+      ],
+      "verdict": "pass"
+    }
+  ],
+  "unevaluated": [],
+  "detail": ""
+}

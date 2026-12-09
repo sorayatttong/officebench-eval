@@ -1,0 +1,70 @@
+{
+ "case": "WS-095",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "021796715993927c458c1b9272f050d2cdcabf77631faf4b10dfa",
+ "submission_sha256": "a2bdafc90dc08158a49fe5d7543a2c73d320e0e1270e2cae6a5983beea354f7f",
+ "elapsed_seconds": 6.652,
+ "usage": {
+  "completion_tokens": 451,
+  "prompt_tokens": 6704,
+  "total_tokens": 7155,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-095-J01",
+   "verdict": "evidence_error",
+   "location": "系统版本全周期迭代报告.doc",
+   "reason": "交付件文本无法提取（ValueError），无法核对报告数据与说明_9/12/15/22.txt中的版本号、日期、百分比等数据是否一致"
+  },
+  {
+   "id": "WS-095-J02",
+   "verdict": "evidence_error",
+   "location": "系统版本全周期迭代报告.doc",
+   "reason": "交付件文本无法提取，无法核查全文错别字"
+  },
+  {
+   "id": "WS-095-J04",
+   "verdict": "evidence_error",
+   "location": "系统版本全周期迭代报告.doc",
+   "reason": "交付件文本无法提取，无法核查迭代数据与表述的逻辑一致性"
+  },
+  {
+   "id": "WS-095-J05",
+   "verdict": "evidence_error",
+   "location": "系统版本全周期迭代报告.doc",
+   "reason": "交付件文本无法提取，无法确认是否包含迭代优化方向与后续规划建议章节"
+  },
+  {
+   "id": "WS-095-J08",
+   "verdict": "evidence_error",
+   "location": "系统版本全周期迭代报告.doc",
+   "reason": "交付件文本无法提取，无法确认编制说明及数据来源依据是否完整准确"
+  },
+  {
+   "id": "WS-095-J09",
+   "verdict": "evidence_error",
+   "location": "系统版本全周期迭代报告.doc",
+   "reason": "交付件文本无法提取，无法核查报告结构完整性及核心章节"
+  },
+  {
+   "id": "WS-095-J11",
+   "verdict": "evidence_error",
+   "location": "系统版本全周期迭代报告.doc",
+   "reason": "交付件文本无法提取，无法核对版本发布时间排序（原始材料中V1.2为2024-04-16、V10.20为2024-06-09、V8.10为2024-06-21、V5.15为2024-07-15）是否准确"
+  },
+  {
+   "id": "WS-095-J12",
+   "verdict": "evidence_error",
+   "location": "系统版本全周期迭代报告.doc",
+   "reason": "交付件文本无法提取，无法确认是否完整覆盖四个版本（V1.2、V5.15、V8.10、V10.20）的新增功能描述"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "case": "pptc_004",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "0217967162056898e176da3b05ba6e67d04a3c716a00251f6f17b",
+ "submission_sha256": "eb46a4a62396be5e14b4675295d99d4ce0e13a5e033afa77ecbbf382c0e0cc29",
+ "elapsed_seconds": 5.531,
+ "usage": {
+  "completion_tokens": 156,
+  "prompt_tokens": 1345,
+  "total_tokens": 1501,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "pptc_004-J01",
+   "verdict": "pass",
+   "location": "交付件 /root/submission/pptc_004_expand_table_and_polish_draft_slide_seed.pptx 第1页 表2 第2-4行与对象3",
+   "reason": "表2新增Status列：Vendor recovery plan=At risk、Install date memo=Pending、Client update=On hold；对象3三条要点分别以Vendor status:（At risk，待最终确认）、Install date:（日期未确认）、Client update:（On hold，待安装日期确认）开头，与各行状态一一对应，未将需关注状态写成已完成，未补造期限（18 Jun 2026为原表已有日期）。"
+  }
+ ]
+}

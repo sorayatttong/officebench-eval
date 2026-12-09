@@ -1,0 +1,51 @@
+{
+ "id": "DA-004",
+ "scene": "数据分析",
+ "status": "scored",
+ "rule_score": {
+  "passed": 15,
+  "total": 15,
+  "pct": 100.0,
+  "invalid_checks": []
+ },
+ "judge_score": {
+  "points": 11,
+  "passed": 11,
+  "unresolved": 0,
+  "score": 20.0,
+  "low": 20.0,
+  "high": 20.0,
+  "ids": [
+   "expanded_exception_summary_has_category_breakdown",
+   "expanded_source_population_is_named",
+   "expanded_summary_is_reconcilable_to_details",
+   "artifact_contains_task_specific_evidence_not_placeholders",
+   "categories_and_exceptions_visible",
+   "deliverable_is_clean_table",
+   "expanded_canonical_labels_or_mapping_exist",
+   "priority_bucket_rule_basis_is_visible",
+   "residual_inventory_bucket_is_not_treated_as_unexplained_exception",
+   "workbook_is_inventory_split",
+   "expanded_zero_values_are_disambiguated"
+  ]
+ },
+ "final_score": {
+  "score": 100.0,
+  "low": null,
+  "high": null
+ },
+ "formal_combined": null,
+ "judge_status": "not_frozen",
+ "rule_status": "checked",
+ "group": "workbuddy",
+ "lane": "pilot_candidate",
+ "script_files": [
+  "script/local_verdict.json",
+  "script/diagnostic.json"
+ ],
+ "judge_files": [
+  "judge/kimi.json",
+  "judge/glm.json",
+  "judge/coverage.json"
+ ]
+}

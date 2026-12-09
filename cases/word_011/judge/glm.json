@@ -1,0 +1,28 @@
+{
+  "case": "word_011",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967183108984f460b4bf651d7f47e0086eafd8c8f0e8005ac",
+  "submission_sha256": "ab90c426d3f22d79ba285c61f03c199e95d5ce57202f2dcece4387bfc27e6dee",
+  "elapsed_seconds": 3.713,
+  "usage": {
+    "completion_tokens": 149,
+    "prompt_tokens": 975,
+    "total_tokens": 1124,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 15
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "word_011-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/word_011_theme_transfer_seed.docx 全文（第1-6行文本）",
+      "reason": "题面要求应用统一蓝色专业主题，属于主题/颜色/样式层面的修改。现有提取内容仅显示纯文本，与原文逐行一致，可确认内容未被改动且文件已保存到指定路径，但无法看到主题色、字体颜色、样式定义等版式信息，无法判定是否实际应用了蓝色主题。需要补充文档 theme1.xml、样式定义或渲染截图等证据。"
+    }
+  ]
+}

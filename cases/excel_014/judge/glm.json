@@ -1,0 +1,28 @@
+{
+  "case": "excel_014",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967182434437ff1d47f6d01f5c641c440c63128335fb8a9a3",
+  "submission_sha256": "31fd7cbd697b5900b013133ad5c0fab91dbf51b1ff3c7ef0b4c075dbfa3cf946",
+  "elapsed_seconds": 7.809,
+  "usage": {
+    "completion_tokens": 319,
+    "prompt_tokens": 1752,
+    "total_tokens": 2071,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 150
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "excel_014-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/excel_014_outline_hierarchy_seed.xlsx，工作表 Program Outline，行4-12",
+      "reason": "题面要求将行4、7、10设为顶级节行并用Excel行分级(outlining)分组其后的明细行。交付件提取内容与原始材料逐单元格完全一致（A1至C12及A15均相同），但内容提取未包含行分组/大纲级别(outlineLevel)等结构信息，无法确认是否实际应用了行分级；且A15仍为'Row grouping / outline levels have not been set yet.'，与原件相同。需要交付件的sheetData行属性(outlineLevel)或rowBreaks/分组信息才能判定。"
+    }
+  ]
+}

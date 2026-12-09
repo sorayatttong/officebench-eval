@@ -1,0 +1,130 @@
+{
+ "case": "WS-129",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "021796715510564de59e7b01c771a1e3349b49844f89aae122b3c",
+ "submission_sha256": "2ca662d926b298fb889e0849d0d171cd8e64a9e6445bff13023af0712f329fb7",
+ "elapsed_seconds": 11.124,
+ "usage": {
+  "completion_tokens": 988,
+  "prompt_tokens": 2781,
+  "total_tokens": 3769,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 179
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-129-J01",
+   "verdict": "pass",
+   "location": "bibtex.txt 全文（51行）",
+   "reason": "题面要求输出bibtex.txt；交付文件存在，内容约2800字符，超过2000字节"
+  },
+  {
+   "id": "WS-129-J02",
+   "verdict": "pass",
+   "location": "bibtex.txt 第20-25行",
+   "reason": "包含 @inproceedings{bae2023earlyexit,...} 记录"
+  },
+  {
+   "id": "WS-129-J03",
+   "verdict": "pass",
+   "location": "bibtex.txt 第13-18行",
+   "reason": "包含 @article{hsieh2023distillstepbystep,...} 记录"
+  },
+  {
+   "id": "WS-129-J04",
+   "verdict": "pass",
+   "location": "bibtex.txt 第45-51行",
+   "reason": "包含 @inproceedings{wang2022selfconsistency,...} 记录"
+  },
+  {
+   "id": "WS-129-J05",
+   "verdict": "pass",
+   "location": "bibtex.txt 第27-34行",
+   "reason": "包含 @misc{zeng2025asap,...} 记录"
+  },
+  {
+   "id": "WS-129-J06",
+   "verdict": "pass",
+   "location": "bibtex.txt 第36-43行",
+   "reason": "包含 @misc{shen2025codi,...} 记录"
+  },
+  {
+   "id": "WS-129-J07",
+   "verdict": "pass",
+   "location": "bibtex.txt 第1-11行",
+   "reason": "包含 @inproceedings{FaithfulnessofCOT,...} 记录"
+  },
+  {
+   "id": "WS-129-J08",
+   "verdict": "pass",
+   "location": "bibtex.txt 全文",
+   "reason": "恰好包含6条@开头的记录（第1、13、20、27、36、45行）"
+  },
+  {
+   "id": "WS-129-J09",
+   "verdict": "pass",
+   "location": "bibtex.txt 各记录",
+   "reason": "6条记录均含title、author、year字段"
+  },
+  {
+   "id": "WS-129-J10",
+   "verdict": "pass",
+   "location": "bibtex.txt 第24行",
+   "reason": "bae2023earlyexit 的 year = {2023}"
+  },
+  {
+   "id": "WS-129-J11",
+   "verdict": "pass",
+   "location": "bibtex.txt 第48行",
+   "reason": "booktitle = {International Conference on Learning Representations (ICLR)}"
+  },
+  {
+   "id": "WS-129-J12",
+   "verdict": "pass",
+   "location": "bibtex.txt 第31行",
+   "reason": "zeng2025asap 的 eprint = {2508.05988}"
+  },
+  {
+   "id": "WS-129-J13",
+   "verdict": "pass",
+   "location": "bibtex.txt 第42行",
+   "reason": "shen2025codi 的 primaryClass = {cs.CL}"
+  },
+  {
+   "id": "WS-129-J14",
+   "verdict": "pass",
+   "location": "bibtex.txt 第6行",
+   "reason": "FaithfulnessofCOT 的 volume = {36}"
+  },
+  {
+   "id": "WS-129-J15",
+   "verdict": "pass",
+   "location": "bibtex.txt 第7行",
+   "reason": "FaithfulnessofCOT 的 year = {2023}"
+  },
+  {
+   "id": "WS-129-J16",
+   "verdict": "pass",
+   "location": "bibtex.txt 第1、13、20、27、36、45行起",
+   "reason": "每条记录均以@开头，分别在第11、18、25、34、43、51行以}结尾"
+  },
+  {
+   "id": "WS-129-J17",
+   "verdict": "pass",
+   "location": "bibtex.txt 全文",
+   "reason": "6个引用键各不相同，无重复条目"
+  },
+  {
+   "id": "WS-129-J18",
+   "verdict": "pass",
+   "location": "bibtex.txt 全文",
+   "reason": "逐条比对原始5个文件，所有字段（含editor、pages、publisher、url、note、eprint等）均完整保留，仅字段顺序调整"
+  }
+ ]
+}

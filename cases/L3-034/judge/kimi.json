@@ -1,0 +1,28 @@
+{
+  "case": "L3-034",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217967183965813156a3d5251ec5fd1a9edbd2c8e75a9c3a3890",
+  "submission_sha256": "d3e3ad98b4f76b1fb7727a12043ee1e79094e1989ff6fa466d488a94dfcb87be",
+  "elapsed_seconds": 14.123,
+  "usage": {
+    "completion_tokens": 376,
+    "prompt_tokens": 3695,
+    "total_tokens": 4071,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L3-034-R01",
+      "verdict": "pass",
+      "location": "/root/submission/docops_v2_l3_034_pdf_permit_notice_packet_errata_repair_output.pdf 第1—6页；重点为第1页“Key Record Facts/Packet Contents”、第2页“Corrected Errata Register”、第3页“Applicant and Parcel Summary”、第4页“Inspection Schedule”、第5页“Fee and Condition Matrix”、第6页“Public Posting Checklist”；每页页脚",
+      "reason": "交付件按题面顺序重建了六个指定公共页面，第2页列明勘误及先勘误后重建的顺序，第1、3—6页落实了申请人 Arbor House Cooperative、宗地 P-2046-17B、地址 412 Cedar Avenue、公告日期 2026-08-14、听证日期 2026-09-18、检查日期 2026-08-29、费用 $1,850 和7项公共条件，并纠正了 Greenville、permit、public、address、inspection、receipt、condition 等用词；可见文本未保留 DRAFT、PRIVATE、scratch、duplicate-page、OCR-error、obsolete、do-not-post 等字样或旧错误值。六页均含指定页脚“Public Permit Notice Repair Packet | 2026”，第2页和第6页还分别声明已重建书签及公共元数据、书签含六个页面标题。文本提取无法直接核验 Letter 页面尺寸、页眉色值 234E70、强调色 F59E0B、实际 PDF 书签对象和元数据字段，但现有证据没有显示这些项目缺失或错误，且其余明确要求均有充分落实证据。"
+    }
+  ]
+}

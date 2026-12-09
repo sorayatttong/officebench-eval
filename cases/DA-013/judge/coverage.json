@@ -1,0 +1,28 @@
+{
+  "id": "DA-013",
+  "scene": "数据分析",
+  "input_hashes": {
+    "input/复权因子_20260619.csv": "a2a24ab1dbc81663b12b6ca914e754ce64be213e2f3aacfce1a9a4b3cd896606",
+    "input/报告模板.md": "3c25307a95de1ff0ff4a11efd4e524963d925f48317c2f4124ab9f73a8ff6849",
+    "input/数据批次说明.md": "a57591ee5930e152fe7f70578e6a8b2d26d24ecb529ff9892fcc545190ad77fe",
+    "input/每日指标_20260619.csv": "cc78ce4caa766b6586ef38387938d74b36b59a1a2a43523ab7a4553fb6b9d608",
+    "input/策略规则卡.md": "fcf2fa1a3658931586650f0042b2008a7873acf2ed0546e30981d5f8b37a52fc",
+    "input/股票基础信息.csv": "4dca506530e85567a1a15f2810dc8207ce41fb4665a972b9b9750a5652b54b4f",
+    "input/行情快照_20260619.csv": "3b9812f19376974e9c3b6a3ee3125ebeb61f5872e6e2c48a9d835c96e542be21",
+    "input/观察池.xlsx": "a6120c2a675ad3ec464b69e341fce1ce8f25c78edaeda79314eaf19fed24f94c"
+  },
+  "answer_hashes": {
+    "output/static_strategy_signal_report.xlsx": "666cba04de45523147bb6ada9a6aa0d001fc72fb7d3ce026de84cb599a83d47a",
+    "output/static_strategy_summary.md": "d3398c29ebf6941be95c939279b9c9a9b6db278b1fb882c0a8cb31537b7c78ff"
+  },
+  "rubric_count": 13,
+  "rubric_sha256": "46e9f3759ac9244d9f2c14f4f7d514a42c8881627d12ad703f54f0691c16e645",
+  "payload_chars": 86095,
+  "clipped_inputs": [
+    "input/行情快照_20260619.csv"
+  ],
+  "clipped_outputs": [],
+  "unreadable_inputs": [],
+  "unreadable_outputs": [],
+  "missing_outputs": []
+}

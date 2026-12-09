@@ -1,0 +1,18 @@
+{
+  "id": "L3-004",
+  "group": "docops",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/docops_v2_l3_004_docx_public_loan_agreement_copyedit_repair_output.docx": "bfb8472097d94d6898c6b8fd759492f07d2ede5d66c18ff20e21b971cf451d77"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 1,
+  "checks": 1,
+  "detail": "原版验证器 5 个测试入口；其中断言可能多条，遇首条失败即停止该入口。",
+  "elapsed_seconds": 4.825
+}

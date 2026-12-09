@@ -1,0 +1,28 @@
+{
+  "case": "L4-050",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718407852fd2367ab9d84aba0106fa01cb6cae01a35fe87",
+  "submission_sha256": "f2f439e36e02ebc1acde4ca9e6969f083c0dcc0a49c57b25905f19de0be0ada0",
+  "elapsed_seconds": 8.143,
+  "usage": {
+    "completion_tokens": 325,
+    "prompt_tokens": 9630,
+    "total_tokens": 9955,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 100
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L4-050-R01",
+      "verdict": "fail",
+      "location": "/root/submission 下三个交付文件名",
+      "reason": "题面明确要求输出文件名为 produced_exhibit_binder.pdf、production_privilege_log.xlsx、production_index_memo.docx，但交付件实际命名为 docops_v2_l4_050_..._exhibit_binder.pdf、..._privilege_log_workbook.xlsx、..._production_memo.docx，与指定文件名不符。此外，DOCX 备忘录第4-13行的目录为手工文本条目，未见真实 TOC 域证据；工作簿提取信息中也未见数据验证（data validation）存在的证据。内容层面（仅制作 PROD-001~004、Bates ACME-000001~000007 连续、PRIV-005~007 仅记录不泄露策略、NONRESP-008/009 排除、隐藏 Review Rules 与 Attorney Notes 表）基本符合，但文件名这一明确要求未落实，故判 fail。"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "excelc_008",
+  "group": "docops",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/excelc_008_reorder_tabs_and_apply_review_theme_seed.xlsx": "16e3f3483883bb48f199797a4b5c130e6a38c824b4851c20e8989da81d676ff4"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 1,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 3.947
+}

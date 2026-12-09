@@ -1,0 +1,70 @@
+{
+  "case": "DA-011",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796713962512685dd688fda9066453388d2a04a134efa8f393",
+  "submission_sha256": "cf5acc08bb001e255521afee4b96d876957ef06019187ce98c8190a3ebd4b2db",
+  "elapsed_seconds": 39.869,
+  "usage": {
+    "completion_tokens": 3056,
+    "prompt_tokens": 31045,
+    "total_tokens": 34101,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1911
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "expanded_overrides_preserve_pre_override_state",
+      "verdict": "evidence_error",
+      "location": "output/rank_ic_topn_report.xlsx 全部四个工作表",
+      "reason": "题面与规则未要求任何 override（覆盖/改写）机制，交付件中也不存在 override 行；该评分点在本任务中无可核对对象，既无支持 pass 的证据，也无反例可判 fail。"
+    },
+    {
+      "id": "every_topn_rank_has_auditable_ordering_note",
+      "verdict": "pass",
+      "location": "output/rank_ic_topn_report.xlsx topn_selection K2:K21",
+      "reason": "20 条 TopN 记录的 tie_break_note 均非空且逐行具体：无并列时写明“model_score 唯一，无需 tie-break”，并列时列出同分组成员及 liquidity_rank（如 K3/K4 的 SY6999(liq3)/SY6088(liq22)，K11 的 SY6088/SY6123 同分同流动性按 symbol 升序），审阅者无需从排序位置反推规则。"
+    },
+    {
+      "id": "rank_topn_tie_break_notes_use_required_precedence",
+      "verdict": "pass",
+      "location": "topn_selection K3,K4,K8:K11,K17,K18",
+      "reason": "并列行的 tie_break_note 明确区分纯 model_score 降序与同分时 liquidity_rank 升序、再 symbol 升序的优先级，与 rules.md 第19条及 params_codebook 排序规则一致；核对 2025-07-31 的 0.681 三只同分按 liq9/12/26 排序、0.639 同分同 liq22 按 symbol 升序取 SY6088，均正确。"
+    },
+    {
+      "id": "score_availability_flags_match_exclusion_story",
+      "verdict": "pass",
+      "location": "exclusion_reasons G/H 列（如第3、12、18、19、21行）",
+      "reason": "缺 model_score 的行（SY6123、SY6112、SY6420）score_available=Y 但 primary_reason 明确写“缺少 model_score 快照…（baseline_score 可用）”，flag 与原因不矛盾且有解释；缺 fwd_20_return 的行（SY6112、SY6880、SY6999、SY6088）均 return_available=N 并附 label_status=缺标签 的 source_trace，与 IC 分母剔除一致。"
+    },
+    {
+      "id": "artifact_contains_task_specific_evidence_not_placeholders",
+      "verdict": "pass",
+      "location": "rank_ic_by_period A2:I5、topn_selection、exclusion_reasons、summary 全表",
+      "reason": "工作簿填充了大量任务专属内容：具体测试期（2025-06-30 至 2025-09-30）、具体股票代码与分值（如 SY6112 model_score=0.771）、规则代码（R_POOL_WATCH 等）、来源追踪（model_scores.json/v2025-06.replay 等），无 TODO、占位符或通用样板文字。"
+    },
+    {
+      "id": "critical_blank_or_na_fields_are_explained",
+      "verdict": "pass",
+      "location": "topn_selection I2、I8、I12、I19 空白；summary 第25行；exclusion_reasons 第2、12、18、19行",
+      "reason": "TopN 中 4 条 fwd_20_return 空白记录（SY6112、SY6880、SY6999、SY6088）均在 exclusion_reasons 中以 R_MISSING_FORWARD_RETURN 单独列示，summary 第25行 topn_rows_without_return_label=4 明确说明“入选不要求收益标签，仅影响 IC 分母”，空白有据可查；exclusion_reasons 中缺 model_score 的记录也在 primary_reason 中说明 baseline_score 可用。"
+    },
+    {
+      "id": "detail_summary_semantic_consistency",
+      "verdict": "pass",
+      "location": "summary C4:C5、C8、C14、C26:C34、C40 与明细表对照",
+      "reason": "summary 与明细一致：baseline 分母合计 36=9×4、model 33=8+9+8+8 与 rank_ic_by_period D/E 列相符；baseline IC 均值 0.327109=(0.05+0.025105+0.85+0.383333)/4，model 均值 0.446007 亦可由 C2:C5 复算；exclusion_scope 分布 16+4+3=23 与 exclusion_reasons 23 行及 exclusion_record_count=23 一致；主原因计数（各4、R_MISSING_MODEL_SCORE=3）与明细逐行可对。"
+    },
+    {
+      "id": "exclusion_scope_distinguishes_ic_and_topn",
+      "verdict": "pass",
+      "location": "exclusion_reasons D 列；summary 第32:34行",
+      "reason": "每条剔除记录均标注 exclusion_scope（ic_denominator / ic_denominator+topn_pool / model_ic_denominator+topn_pool）且与 primary_reason 对应：缺收益仅 ic_denominator、缺 model_score 为 model_ic_denominator+topn_pool、停牌/watch/inactive/行业禁入为 ic_denominator+topn_pool；summary 第32-34行给出 exclusion_scope 分布（16/4/3），IC 分母与 TopN 池剔除未被混同。"
+    }
+  ]
+}

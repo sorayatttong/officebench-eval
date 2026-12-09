@@ -1,0 +1,26 @@
+{
+  "case": "excelc_008",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "items": [
+    {
+      "id": "excelc_008-R01",
+      "verdict": "evidence_error",
+      "location": "交付件 /root/submission/excelc_008_reorder_tabs_and_apply_review_theme_seed.xlsx：工作表顺序 Cover、Metrics、Risks、Notes；各表 A1 填充 rgb:FF4F81BD；原始材料同名文件原顺序 Notes、Risks、Cover、Metrics，各表 A1 原为 rgb:00E0E0E0",
+      "reason": "题面明确要求将标签重排为 Cover -> Metrics -> Risks -> Notes，并对 sheet title bands 和 visible tab colors 应用 muted blue theme。现有交付文本可确认工作表排列顺序正确，且四张表的 A1 标题单元格均由灰色改为统一的 FF4F81BD 蓝色；但提取内容没有各工作表 tabColor 属性，也没有 A1 所在标题带其他单元格或整行填充的信息，因此无法确认可见标签颜色及完整标题带均已应用协调的柔和蓝色主题。缺少交付件四张工作表的标签颜色属性，以及标题带实际覆盖范围和填充信息。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 245,
+    "prompt_tokens": 1414,
+    "total_tokens": 1659,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "elapsed_seconds": 10.286,
+  "attempts": []
+}

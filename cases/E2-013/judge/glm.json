@@ -1,0 +1,28 @@
+{
+  "case": "E2-013",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967182507943587b81e5d6fed80d7b8fbd8e8cb3fa6196c65",
+  "submission_sha256": "45803c540e1e35d7c80fda1dd6fa9376f9e93ed9f6b886c072a26b031c77719d",
+  "elapsed_seconds": 9.783,
+  "usage": {
+    "completion_tokens": 215,
+    "prompt_tokens": 33145,
+    "total_tokens": 33360,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 43
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-013-R01",
+      "verdict": "evidence_error",
+      "location": "edited.xlsx：Rates!B2、Summary!B4（交付件内容提取被截断，仅显示 Purchases 前156行及各表样式/数字格式摘要）",
+      "reason": "题面要求 Rates!B2 改为 6% 且 Summary!B4 同步为“常规采购适用税率 6%，例外单据按已批准税率结算。”，但交付件提取内容中未包含 Rates 与 Summary 工作表的单元格值（仅见 Rates!B2 数字格式 0.0% 和 Summary!A1/B1 填充色），无法核实目标格的值与文字是否按要求修改，需补充 edited.xlsx 中 Rates 与 Summary 的完整单元格内容。"
+    }
+  ]
+}

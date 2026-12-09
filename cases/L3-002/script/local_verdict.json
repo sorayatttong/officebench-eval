@@ -1,0 +1,33 @@
+{
+  "status": "fail",
+  "log": ".FFF.                                                                    [100%]\n=================================== FAILURES ===================================\n_______ test_headings_required_text_tables_and_forbidden_errors_removed ________\n<replay>/tests/test_outputs.py:143: in test_headings_required_text_tables_and_forbidden_errors_removed\n    assert visible_heading_sequence(doc) == EXPECT[\"headings\"]\nE   AssertionError: assert ['Public Meet...olution', ...] == ['Public Meet...alendar', ...]\nE     \nE     At index 1 diff: 'Public Meeting Minutes Repair Packet' != 'Correction Register Applied'\nE     Left contains one more item: 'Final Release Checklist'\nE     Use -v to get more diff\n___________________ test_style_layout_footer_and_page_breaks ___________________\n<replay>/tests/test_outputs.py:161: in test_style_layout_footer_and_page_breaks\n    assert effective_font_name(title, title_run) == style[\"title_font\"]\nE   AssertionError: assert 'Calibri' == 'Aptos Display'\nE     \nE     - Aptos Display\nE     + Calibri\n_________________________ test_public_metadata_applied _________________________\n<replay>/tests/test_outputs.py:183: in test_public_metadata_applied\n    assert core.author == EXPECT[\"metadata\"][\"author\"]\nE   AssertionError: assert 'Clerk of the... School Board' == 'Board Clerk Office'\nE     \nE     - Board Clerk Office\nE     + Clerk of the Board, Lakeside School Board\n- generated xml file: <replay>/result.xml -\n=========================== short test summary info ============================\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_headings_required_text_tables_and_forbidden_errors_removed\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_style_layout_footer_and_page_breaks\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_public_metadata_applied\n3 failed, 2 passed in 3.03s\n",
+  "checks": [
+    {
+      "name": "test_output_exists_and_is_docx",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_headings_required_text_tables_and_forbidden_errors_removed",
+      "verdict": "fail",
+      "detail": "AssertionError: assert ['Public Meet...olution', ...] == ['Public Meet...alendar', ...]\n  \n  At index 1 diff: 'Public Meeting Minutes Repair Packet' != 'Correction Register Applied'\n  Left contains one more item: 'Final Release Checklist'\n  Use -v to get more diff\n<replay>/tests/test_outputs.py:143: in test_headings_required_text_tables_and_forbidden_errors_removed\n    assert visible_heading_sequence(doc) == EXPECT[\"headings\"]\nE   AssertionError: assert ['Public Meet...olution', ...] == ['Public Meet...alendar', ...]\nE     \nE     At index 1 diff: 'Public Meeting Minutes Repair Packet' != 'Correction Register Applied'\nE     Left contains one more item: 'Final Release Checklist'\nE     Use -v to get more diff"
+    },
+    {
+      "name": "test_style_layout_footer_and_page_breaks",
+      "verdict": "fail",
+      "detail": "AssertionError: assert 'Calibri' == 'Aptos Display'\n  \n  - Aptos Display\n  + Calibri\n<replay>/tests/test_outputs.py:161: in test_style_layout_footer_and_page_breaks\n    assert effective_font_name(title, title_run) == style[\"title_font\"]\nE   AssertionError: assert 'Calibri' == 'Aptos Display'\nE     \nE     - Aptos Display\nE     + Calibri"
+    },
+    {
+      "name": "test_public_metadata_applied",
+      "verdict": "fail",
+      "detail": "AssertionError: assert 'Clerk of the... School Board' == 'Board Clerk Office'\n  \n  - Board Clerk Office\n  + Clerk of the Board, Lakeside School Board\n<replay>/tests/test_outputs.py:183: in test_public_metadata_applied\n    assert core.author == EXPECT[\"metadata\"][\"author\"]\nE   AssertionError: assert 'Clerk of the... School Board' == 'Board Clerk Office'\nE     \nE     - Board Clerk Office\nE     + Clerk of the Board, Lakeside School Board"
+    },
+    {
+      "name": "test_source_artifact_was_not_modified",
+      "verdict": "pass",
+      "detail": ""
+    }
+  ],
+  "native_assertion_bundle": true,
+  "detail": "原版验证器 5 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+}

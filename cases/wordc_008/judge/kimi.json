@@ -1,0 +1,28 @@
+{
+  "case": "wordc_008",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718346548c5962d2ff0c11c118c6b5d934e5fbaa18db016",
+  "submission_sha256": "3444607c8358b44e53df4b36ace63ccf1bd1b2b6303392cb52728b4923bcdbcd",
+  "elapsed_seconds": 7.132,
+  "usage": {
+    "completion_tokens": 217,
+    "prompt_tokens": 1050,
+    "total_tokens": 1267,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "wordc_008-R01",
+      "verdict": "evidence_error",
+      "location": "交付件 /root/submission/wordc_008_reorder_sections_and_apply_blue_heading_theme_seed.docx 第1-8行；原始材料 wordc_008_reorder_sections_and_apply_blue_heading_theme_seed.docx 第1-8行",
+      "reason": "题面明确要求将章节重排为“Executive Summary -> Findings -> Next Steps -> Appendix”，并对所有顶级章节标题应用蓝色标题主题。交付件第1-8行已按指定顺序排列，且各章节正文与原始材料对应内容一致，可确认重排要求已落实；但现有提取内容只有段落文本，没有标题样式、字体颜色或主题颜色信息，无法核实第1、3、5、7行的四个顶级标题是否均为蓝色。因此缺少完成整项判定所需的标题颜色证据。"
+    }
+  ]
+}

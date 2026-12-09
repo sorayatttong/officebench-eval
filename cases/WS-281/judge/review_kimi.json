@@ -1,0 +1,26 @@
+{
+  "case": "WS-281",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "items": [
+    {
+      "id": "WS-281-J01",
+      "verdict": "fail",
+      "location": "交付文件《凯马B2021年度经营深度分析报告.md.md》第1行、第9行、第22行、第56行、第81行、第106行、第136行、第172行、第204行、第223行、第284行、第304行",
+      "reason": "题面要求报告以Markdown格式保存，并包含清晰的多级标题结构、至少5个以上一级标题。交付内容确有Markdown多级标题，但第1行“# 恒天凯马……2021年度经营深度分析报告”是全文唯一一级标题；第9行“摘要”及第22、56、81、106、136、172、204、223、284、304行的第一至第十节均为“##”二级标题，其下再设“###”三级标题。因此一级标题仅1个，未达到5个以上，尽管文件内容采用Markdown格式，仍不满足该评分点。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 222,
+    "prompt_tokens": 12469,
+    "total_tokens": 12691,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "elapsed_seconds": 8.084,
+  "attempts": []
+}

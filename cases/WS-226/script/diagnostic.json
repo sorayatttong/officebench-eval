@@ -1,0 +1,18 @@
+{
+  "id": "WS-226",
+  "group": "workspace",
+  "scene": "研发专项（单列）",
+  "lane": "diagnostic",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "bug report.txt": "8c24687bd29e111042e84991577acad02caa2fcef334a516968bc3daf598ad0b"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked",
+  "passed": 3,
+  "checks": 4,
+  "detail": null,
+  "elapsed_seconds": 0.086
+}

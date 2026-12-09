@@ -1,0 +1,28 @@
+{
+  "case": "E2-027",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "02179671828470331ea6dc6600cd988fffc8a80c475ae42ec8e87",
+  "submission_sha256": "9101dbad1b503211fa05717c3b7953b7c2fb1540b77bc7832f1a1c96bdf15500",
+  "elapsed_seconds": 3.604,
+  "usage": {
+    "completion_tokens": 104,
+    "prompt_tokens": 6893,
+    "total_tokens": 6997,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-027-R01",
+      "verdict": "pass",
+      "location": "edited.pptx 第1页 对象4",
+      "reason": "题面要求将封面标题“服务工单培训”改为“一线服务工单培训”，其他内容不动。交付件第1页对象4已改为“一线服务工单培训”，第1页其余对象（对象5至对象10）及第2-12页全部文本与原件一致，无其他改动。"
+    }
+  ]
+}

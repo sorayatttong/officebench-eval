@@ -1,0 +1,259 @@
+{
+  "status": "fail",
+  "checks": [
+    {
+      "rule": "S01",
+      "source": "15-年度入职与离职人员统计.xlsx!Sheet1 C3:F12；净变动=入职−离职；不强接其他工作簿的不同维度",
+      "evidence": "analysis_resignation_results.xlsx 第 3 个表：键覆盖",
+      "expected": 10,
+      "actual": {
+        "提交行": 12,
+        "缺行": 0,
+        "多行": 2,
+        "重复": 0
+      },
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "15-年度入职与离职人员统计.xlsx!Sheet1 C3:F12；净变动=入职−离职；不强接其他工作簿的不同维度",
+      "evidence": "analysis_resignation_results.xlsx 第 3 个表 行4 入职人数",
+      "expected": "2",
+      "actual": "2",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "15-年度入职与离职人员统计.xlsx!Sheet1 C3:F12；净变动=入职−离职；不强接其他工作簿的不同维度",
+      "evidence": "analysis_resignation_results.xlsx 第 3 个表 行4 离职人数",
+      "expected": "0",
+      "actual": "0",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "15-年度入职与离职人员统计.xlsx!Sheet1 C3:F12；净变动=入职−离职；不强接其他工作簿的不同维度",
+      "evidence": "analysis_resignation_results.xlsx 第 3 个表 行4 人员变动数",
+      "expected": "2",
+      "actual": "2",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "15-年度入职与离职人员统计.xlsx!Sheet1 C3:F12；净变动=入职−离职；不强接其他工作簿的不同维度",
+      "evidence": "analysis_resignation_results.xlsx 第 3 个表 行5 入职人数",
+      "expected": "3",
+      "actual": "3",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "15-年度入职与离职人员统计.xlsx!Sheet1 C3:F12；净变动=入职−离职；不强接其他工作簿的不同维度",
+      "evidence": "analysis_resignation_results.xlsx 第 3 个表 行5 离职人数",
+      "expected": "1",
+      "actual": "1",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "15-年度入职与离职人员统计.xlsx!Sheet1 C3:F12；净变动=入职−离职；不强接其他工作簿的不同维度",
+      "evidence": "analysis_resignation_results.xlsx 第 3 个表 行5 人员变动数",
+      "expected": "2",
+      "actual": "2",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "15-年度入职与离职人员统计.xlsx!Sheet1 C3:F12；净变动=入职−离职；不强接其他工作簿的不同维度",
+      "evidence": "analysis_resignation_results.xlsx 第 3 个表 行6 入职人数",
+      "expected": "10",
+      "actual": "10",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "15-年度入职与离职人员统计.xlsx!Sheet1 C3:F12；净变动=入职−离职；不强接其他工作簿的不同维度",
+      "evidence": "analysis_resignation_results.xlsx 第 3 个表 行6 离职人数",
+      "expected": "4",
+      "actual": "4",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "15-年度入职与离职人员统计.xlsx!Sheet1 C3:F12；净变动=入职−离职；不强接其他工作簿的不同维度",
+      "evidence": "analysis_resignation_results.xlsx 第 3 个表 行6 人员变动数",
+      "expected": "6",
+      "actual": "6",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "15-年度入职与离职人员统计.xlsx!Sheet1 C3:F12；净变动=入职−离职；不强接其他工作簿的不同维度",
+      "evidence": "analysis_resignation_results.xlsx 第 3 个表 行7 入职人数",
+      "expected": "4",
+      "actual": "4",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "15-年度入职与离职人员统计.xlsx!Sheet1 C3:F12；净变动=入职−离职；不强接其他工作簿的不同维度",
+      "evidence": "analysis_resignation_results.xlsx 第 3 个表 行7 离职人数",
+      "expected": "5",
+      "actual": "5",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "15-年度入职与离职人员统计.xlsx!Sheet1 C3:F12；净变动=入职−离职；不强接其他工作簿的不同维度",
+      "evidence": "analysis_resignation_results.xlsx 第 3 个表 行7 人员变动数",
+      "expected": "-1",
+      "actual": "-1",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "15-年度入职与离职人员统计.xlsx!Sheet1 C3:F12；净变动=入职−离职；不强接其他工作簿的不同维度",
+      "evidence": "analysis_resignation_results.xlsx 第 3 个表 行8 入职人数",
+      "expected": "6",
+      "actual": "6",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "15-年度入职与离职人员统计.xlsx!Sheet1 C3:F12；净变动=入职−离职；不强接其他工作簿的不同维度",
+      "evidence": "analysis_resignation_results.xlsx 第 3 个表 行8 离职人数",
+      "expected": "3",
+      "actual": "3",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "15-年度入职与离职人员统计.xlsx!Sheet1 C3:F12；净变动=入职−离职；不强接其他工作簿的不同维度",
+      "evidence": "analysis_resignation_results.xlsx 第 3 个表 行8 人员变动数",
+      "expected": "3",
+      "actual": "3",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "15-年度入职与离职人员统计.xlsx!Sheet1 C3:F12；净变动=入职−离职；不强接其他工作簿的不同维度",
+      "evidence": "analysis_resignation_results.xlsx 第 3 个表 行9 入职人数",
+      "expected": "2",
+      "actual": "2",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "15-年度入职与离职人员统计.xlsx!Sheet1 C3:F12；净变动=入职−离职；不强接其他工作簿的不同维度",
+      "evidence": "analysis_resignation_results.xlsx 第 3 个表 行9 离职人数",
+      "expected": "4",
+      "actual": "4",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "15-年度入职与离职人员统计.xlsx!Sheet1 C3:F12；净变动=入职−离职；不强接其他工作簿的不同维度",
+      "evidence": "analysis_resignation_results.xlsx 第 3 个表 行9 人员变动数",
+      "expected": "-2",
+      "actual": "-2",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "15-年度入职与离职人员统计.xlsx!Sheet1 C3:F12；净变动=入职−离职；不强接其他工作簿的不同维度",
+      "evidence": "analysis_resignation_results.xlsx 第 3 个表 行10 入职人数",
+      "expected": "7",
+      "actual": "7",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "15-年度入职与离职人员统计.xlsx!Sheet1 C3:F12；净变动=入职−离职；不强接其他工作簿的不同维度",
+      "evidence": "analysis_resignation_results.xlsx 第 3 个表 行10 离职人数",
+      "expected": "5",
+      "actual": "5",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "15-年度入职与离职人员统计.xlsx!Sheet1 C3:F12；净变动=入职−离职；不强接其他工作簿的不同维度",
+      "evidence": "analysis_resignation_results.xlsx 第 3 个表 行10 人员变动数",
+      "expected": "2",
+      "actual": "2",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "15-年度入职与离职人员统计.xlsx!Sheet1 C3:F12；净变动=入职−离职；不强接其他工作簿的不同维度",
+      "evidence": "analysis_resignation_results.xlsx 第 3 个表 行11 入职人数",
+      "expected": "5",
+      "actual": "5",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "15-年度入职与离职人员统计.xlsx!Sheet1 C3:F12；净变动=入职−离职；不强接其他工作簿的不同维度",
+      "evidence": "analysis_resignation_results.xlsx 第 3 个表 行11 离职人数",
+      "expected": "1",
+      "actual": "1",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "15-年度入职与离职人员统计.xlsx!Sheet1 C3:F12；净变动=入职−离职；不强接其他工作簿的不同维度",
+      "evidence": "analysis_resignation_results.xlsx 第 3 个表 行11 人员变动数",
+      "expected": "4",
+      "actual": "4",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "15-年度入职与离职人员统计.xlsx!Sheet1 C3:F12；净变动=入职−离职；不强接其他工作簿的不同维度",
+      "evidence": "analysis_resignation_results.xlsx 第 3 个表 行12 入职人数",
+      "expected": "1",
+      "actual": "1",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "15-年度入职与离职人员统计.xlsx!Sheet1 C3:F12；净变动=入职−离职；不强接其他工作簿的不同维度",
+      "evidence": "analysis_resignation_results.xlsx 第 3 个表 行12 离职人数",
+      "expected": "0",
+      "actual": "0",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "15-年度入职与离职人员统计.xlsx!Sheet1 C3:F12；净变动=入职−离职；不强接其他工作簿的不同维度",
+      "evidence": "analysis_resignation_results.xlsx 第 3 个表 行12 人员变动数",
+      "expected": "1",
+      "actual": "1",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "15-年度入职与离职人员统计.xlsx!Sheet1 C3:F12；净变动=入职−离职；不强接其他工作簿的不同维度",
+      "evidence": "analysis_resignation_results.xlsx 第 3 个表 行13 入职人数",
+      "expected": "4",
+      "actual": "4",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "15-年度入职与离职人员统计.xlsx!Sheet1 C3:F12；净变动=入职−离职；不强接其他工作簿的不同维度",
+      "evidence": "analysis_resignation_results.xlsx 第 3 个表 行13 离职人数",
+      "expected": "2",
+      "actual": "2",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "15-年度入职与离职人员统计.xlsx!Sheet1 C3:F12；净变动=入职−离职；不强接其他工作簿的不同维度",
+      "evidence": "analysis_resignation_results.xlsx 第 3 个表 行13 人员变动数",
+      "expected": "2",
+      "actual": "2",
+      "verdict": "pass"
+    }
+  ],
+  "detail": null
+}

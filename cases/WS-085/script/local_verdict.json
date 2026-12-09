@@ -1,0 +1,67 @@
+{
+  "status": "fail",
+  "checks": [
+    {
+      "rule": "S01",
+      "source": "出差管理制度规范2.txt 第5–10行；住宿、餐费与市内交通按两类人员×三级城市分开",
+      "evidence": "员工出差及报销操作指南.doc 第 4 个表：键覆盖",
+      "expected": 6,
+      "actual": {
+        "提交行": 2,
+        "缺行": 4,
+        "多行": 0,
+        "重复": 0
+      },
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "出差管理制度规范2.txt 第5–10行；住宿、餐费与市内交通按两类人员×三级城市分开",
+      "evidence": "员工出差及报销操作指南.doc 第 4 个表 行2 住宿费",
+      "expected": "220",
+      "actual": "220",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "出差管理制度规范2.txt 第5–10行；住宿、餐费与市内交通按两类人员×三级城市分开",
+      "evidence": "员工出差及报销操作指南.doc 第 4 个表 行2 餐费",
+      "expected": "50",
+      "actual": "50",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "出差管理制度规范2.txt 第5–10行；住宿、餐费与市内交通按两类人员×三级城市分开",
+      "evidence": "员工出差及报销操作指南.doc 第 4 个表 行2 市内交通费",
+      "expected": "25",
+      "actual": "25",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "出差管理制度规范2.txt 第5–10行；住宿、餐费与市内交通按两类人员×三级城市分开",
+      "evidence": "员工出差及报销操作指南.doc 第 4 个表 行5 住宿费",
+      "expected": "180",
+      "actual": "180",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "出差管理制度规范2.txt 第5–10行；住宿、餐费与市内交通按两类人员×三级城市分开",
+      "evidence": "员工出差及报销操作指南.doc 第 4 个表 行5 餐费",
+      "expected": "35",
+      "actual": "35",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "出差管理制度规范2.txt 第5–10行；住宿、餐费与市内交通按两类人员×三级城市分开",
+      "evidence": "员工出差及报销操作指南.doc 第 4 个表 行5 市内交通费",
+      "expected": "20",
+      "actual": "20",
+      "verdict": "pass"
+    }
+  ],
+  "detail": null
+}

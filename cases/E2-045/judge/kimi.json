@@ -1,0 +1,28 @@
+{
+  "case": "E2-045",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718318831d834e9561d4e0ec1726929f79edd562a2956c3",
+  "submission_sha256": "980165b5f6fb8cfce18c8134ca709d7394be1265c2e6e63911ce81a9c83d05b6",
+  "elapsed_seconds": 4.389,
+  "usage": {
+    "completion_tokens": 138,
+    "prompt_tokens": 801,
+    "total_tokens": 939,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-045-R01",
+      "verdict": "pass",
+      "location": "edited.docx 第 1 张表第 1 行第 3 列（提取文本第 9 行）；对照 input.docx 第 9—12 行",
+      "reason": "题面要求仅将“Review status”改为“Incident review status”。交付件目标表头已显示“Incident review status”，原表头“Flight | Arrival delay”及第 10—12 行数据均保留，其余提取文本与原件一致，未见改动数据行、表结构或非目标文字。"
+    }
+  ]
+}

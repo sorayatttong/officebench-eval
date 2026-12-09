@@ -1,0 +1,28 @@
+{
+ "case": "E2-002",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "021796715459639226d55c1868491c89c6234734c8c3308359862",
+ "submission_sha256": "6dfe8d445b075e2803e0364900be5f775f550890ec55985c696de8d28df51d8a",
+ "elapsed_seconds": 4.952,
+ "usage": {
+  "completion_tokens": 105,
+  "prompt_tokens": 2631,
+  "total_tokens": 2736,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "E2-002-R01",
+   "verdict": "pass",
+   "location": "edited.xlsx Data!G4",
+   "reason": "题面要求为SO-103（第4行）补上Units×Price的公式；交付中G4==E4*F4，引用同行E4(Units)与F4(Price)，为动态公式而非硬编码，且其余单元格与原件一致，数字格式G4为¥#,##0.00与同列一致。"
+  }
+ ]
+}

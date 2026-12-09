@@ -1,0 +1,50 @@
+{
+ "id": "WS-328",
+ "scene": "文档处理",
+ "status": "scored",
+ "rule_score": {
+  "passed": 8,
+  "total": 8,
+  "unit": "新增脚本已冻结检查项；限记录列明的字段",
+  "invalid_checks": []
+ },
+ "judge_score": {
+  "passed": 1,
+  "points": 1,
+  "unresolved": 0,
+  "ids": [
+   "WS-328-V3-C01"
+  ],
+  "rules": [
+   {
+    "id": "WS-328-V3-C01",
+    "question": "是否明确说明行政部年度总数与月度明细不一致？",
+    "artifact_refs": "招聘总结 PPT 第6页年度图与第7页月度图；交付 CSV「年度与月度对账」段。",
+    "pass": "清楚告知行政部两图原数对不上。可以建议复核并区分全公司层面与部门层面。",
+    "fail": "遗漏不一致提示，或在对账结论里把行政部两套数字说成已核对一致，即使别处还保留不同数值。"
+   }
+  ]
+ },
+ "final_score": {
+  "score": 100.0,
+  "low": null,
+  "high": null
+ },
+ "formal_combined": null,
+ "judge_status": "not_frozen",
+ "rule_status": "checked",
+ "group": "workspace",
+ "lane": "pilot_candidate",
+ "script_files": [
+  "script/local_verdict.json",
+  "script/diagnostic.json",
+  "script/script.json",
+  "script/rubric.json",
+  "script/blind_map.json"
+ ],
+ "judge_files": [
+  "judge/kimi.json",
+  "judge/glm.json",
+  "judge/rubric_metadata.json"
+ ]
+}

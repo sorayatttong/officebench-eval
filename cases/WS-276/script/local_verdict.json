@@ -1,0 +1,528 @@
+{
+  "status": "pass",
+  "checks": [
+    {
+      "rule": "S01",
+      "source": "出差总结_21.txt:3",
+      "evidence": "出差总结汇总报告.txt SR-021 / 出差人",
+      "expected": "员工2",
+      "actual": [
+        [
+          2,
+          "员工2"
+        ],
+        [
+          2,
+          "员工2"
+        ],
+        [
+          2,
+          "员工2"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "出差总结_21.txt:4",
+      "evidence": "出差总结汇总报告.txt SR-021 / 出差地点",
+      "expected": "城市2",
+      "actual": [
+        [
+          2,
+          "城市2"
+        ],
+        [
+          5,
+          "城市2"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "出差总结_21.txt:5",
+      "evidence": "出差总结汇总报告.txt SR-021 / 出差日期",
+      "expected": "2024-02-05",
+      "actual": [
+        [
+          2,
+          "2024-02-05"
+        ],
+        [
+          5,
+          "2024-02-05"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "出差总结_21.txt:6",
+      "evidence": "出差总结汇总报告.txt SR-021 / 行程天数",
+      "expected": 2,
+      "actual": [
+        [
+          2,
+          "2"
+        ],
+        [
+          5,
+          "2"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "出差总结_21.txt:7",
+      "evidence": "出差总结汇总报告.txt SR-021 / 出差费用",
+      "expected": 141000,
+      "actual": [
+        [
+          2,
+          "¥141,000"
+        ],
+        [
+          2,
+          "¥141,000"
+        ],
+        [
+          2,
+          "¥141,000"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "出差总结_22.txt:3",
+      "evidence": "出差总结汇总报告.txt SR-022 / 出差人",
+      "expected": "员工3",
+      "actual": [
+        [
+          3,
+          "员工3"
+        ],
+        [
+          5,
+          "员工3"
+        ],
+        [
+          3,
+          "员工3"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "出差总结_22.txt:4",
+      "evidence": "出差总结汇总报告.txt SR-022 / 出差地点",
+      "expected": "城市3",
+      "actual": [
+        [
+          3,
+          "城市3"
+        ],
+        [
+          6,
+          "城市3"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "出差总结_22.txt:5",
+      "evidence": "出差总结汇总报告.txt SR-022 / 出差日期",
+      "expected": "2024-02-26",
+      "actual": [
+        [
+          3,
+          "2024-02-26"
+        ],
+        [
+          6,
+          "2024-02-26"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "出差总结_22.txt:6",
+      "evidence": "出差总结汇总报告.txt SR-022 / 行程天数",
+      "expected": 3,
+      "actual": [
+        [
+          3,
+          "3"
+        ],
+        [
+          6,
+          "3"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "出差总结_22.txt:7",
+      "evidence": "出差总结汇总报告.txt SR-022 / 出差费用",
+      "expected": 115000,
+      "actual": [
+        [
+          3,
+          "¥115,000"
+        ],
+        [
+          5,
+          "¥115,000"
+        ],
+        [
+          3,
+          "¥115,000"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "出差总结_23.txt:3",
+      "evidence": "出差总结汇总报告.txt SR-023 / 出差人",
+      "expected": "员工4",
+      "actual": [
+        [
+          4,
+          "员工4"
+        ],
+        [
+          6,
+          "员工4"
+        ],
+        [
+          4,
+          "员工4"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "出差总结_23.txt:4",
+      "evidence": "出差总结汇总报告.txt SR-023 / 出差地点",
+      "expected": "城市4",
+      "actual": [
+        [
+          4,
+          "城市4"
+        ],
+        [
+          3,
+          "城市4"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "出差总结_23.txt:5",
+      "evidence": "出差总结汇总报告.txt SR-023 / 出差日期",
+      "expected": "2024-01-22",
+      "actual": [
+        [
+          4,
+          "2024-01-22"
+        ],
+        [
+          3,
+          "2024-01-22"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "出差总结_23.txt:6",
+      "evidence": "出差总结汇总报告.txt SR-023 / 行程天数",
+      "expected": 4,
+      "actual": [
+        [
+          4,
+          "4"
+        ],
+        [
+          3,
+          "4"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "出差总结_23.txt:7",
+      "evidence": "出差总结汇总报告.txt SR-023 / 出差费用",
+      "expected": 85000,
+      "actual": [
+        [
+          4,
+          "¥85,000"
+        ],
+        [
+          6,
+          "¥85,000"
+        ],
+        [
+          4,
+          "¥85,000"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "出差总结_24.txt:3",
+      "evidence": "出差总结汇总报告.txt SR-024 / 出差人",
+      "expected": "员工5",
+      "actual": [
+        [
+          5,
+          "员工5"
+        ],
+        [
+          4,
+          "员工5"
+        ],
+        [
+          5,
+          "员工5"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "出差总结_24.txt:4",
+      "evidence": "出差总结汇总报告.txt SR-024 / 出差地点",
+      "expected": "城市5",
+      "actual": [
+        [
+          5,
+          "城市5"
+        ],
+        [
+          2,
+          "城市5"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "出差总结_24.txt:5",
+      "evidence": "出差总结汇总报告.txt SR-024 / 出差日期",
+      "expected": "2024-01-16",
+      "actual": [
+        [
+          5,
+          "2024-01-16"
+        ],
+        [
+          2,
+          "2024-01-16"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "出差总结_24.txt:6",
+      "evidence": "出差总结汇总报告.txt SR-024 / 行程天数",
+      "expected": 5,
+      "actual": [
+        [
+          5,
+          "5"
+        ],
+        [
+          2,
+          "5"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "出差总结_24.txt:7",
+      "evidence": "出差总结汇总报告.txt SR-024 / 出差费用",
+      "expected": 127000,
+      "actual": [
+        [
+          5,
+          "¥127,000"
+        ],
+        [
+          4,
+          "¥127,000"
+        ],
+        [
+          5,
+          "¥127,000"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "出差总结_25.txt:3",
+      "evidence": "出差总结汇总报告.txt SR-025 / 出差人",
+      "expected": "员工6",
+      "actual": [
+        [
+          6,
+          "员工6"
+        ],
+        [
+          3,
+          "员工6"
+        ],
+        [
+          6,
+          "员工6"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "出差总结_25.txt:4",
+      "evidence": "出差总结汇总报告.txt SR-025 / 出差地点",
+      "expected": "城市6",
+      "actual": [
+        [
+          6,
+          "城市6"
+        ],
+        [
+          4,
+          "城市6"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "出差总结_25.txt:5",
+      "evidence": "出差总结汇总报告.txt SR-025 / 出差日期",
+      "expected": "2024-01-22",
+      "actual": [
+        [
+          6,
+          "2024-01-22"
+        ],
+        [
+          4,
+          "2024-01-22"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "出差总结_25.txt:6",
+      "evidence": "出差总结汇总报告.txt SR-025 / 行程天数",
+      "expected": 6,
+      "actual": [
+        [
+          6,
+          "6"
+        ],
+        [
+          4,
+          "6"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "出差总结_25.txt:7",
+      "evidence": "出差总结汇总报告.txt SR-025 / 出差费用",
+      "expected": 139000,
+      "actual": [
+        [
+          6,
+          "¥139,000"
+        ],
+        [
+          3,
+          "¥139,000"
+        ],
+        [
+          6,
+          "¥139,000"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01-分项汇总",
+      "source": [
+        "出差总结_21.txt:9",
+        "出差总结_22.txt:9",
+        "出差总结_23.txt:9",
+        "出差总结_24.txt:9",
+        "出差总结_25.txt:9"
+      ],
+      "evidence": "出差总结汇总报告.txt 费用结构表行2 交通费",
+      "expected": 215000,
+      "actual": 215000,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01-分项汇总",
+      "source": [
+        "出差总结_21.txt:10",
+        "出差总结_22.txt:10",
+        "出差总结_23.txt:10",
+        "出差总结_24.txt:10",
+        "出差总结_25.txt:10"
+      ],
+      "evidence": "出差总结汇总报告.txt 费用结构表行3 住宿费",
+      "expected": 139000,
+      "actual": 139000,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01-分项汇总",
+      "source": [
+        "出差总结_21.txt:11",
+        "出差总结_22.txt:11",
+        "出差总结_23.txt:11",
+        "出差总结_24.txt:11",
+        "出差总结_25.txt:11"
+      ],
+      "evidence": "出差总结汇总报告.txt 费用结构表行4 餐饮费",
+      "expected": 90000,
+      "actual": 90000,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01-分项汇总",
+      "source": [
+        "出差总结_21.txt:12",
+        "出差总结_22.txt:12",
+        "出差总结_23.txt:12",
+        "出差总结_24.txt:12",
+        "出差总结_25.txt:12"
+      ],
+      "evidence": "出差总结汇总报告.txt 费用结构表行5 其他费用",
+      "expected": 31000,
+      "actual": 31000,
+      "verdict": "pass"
+    }
+  ],
+  "unevaluated": [],
+  "detail": "按题面按维度汇总；四类费用核对总额，不要求逐次展开分项。"
+}

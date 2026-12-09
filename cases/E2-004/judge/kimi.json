@@ -1,0 +1,28 @@
+{
+  "case": "E2-004",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217967182274086c7b67136913b8291adfcb1079846bf47df8c4",
+  "submission_sha256": "db87cfe918d8191159114e7a8ff9272c0464511156b8b504d10768ed902d9854",
+  "elapsed_seconds": 5.947,
+  "usage": {
+    "completion_tokens": 209,
+    "prompt_tokens": 2715,
+    "total_tokens": 2924,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-004-R01",
+      "verdict": "pass",
+      "location": "edited.xlsx 的 Assumptions!B3、Assumptions!B2/B4、Summary!B2/B4 及 Data!A1:H11；与 input.xlsx 对应位置核对",
+      "reason": "题面要求仅将 CNY/USD 假设值更新为 7.00，并保持 Summary 公式与其关联。交付件 Assumptions!B3 已由原件的 7.2 改为数值 7，且保留“0.00”数字格式，可显示为 7.00；Summary!B4 仍为 =Data!G2/Assumptions!B3，Summary!B2 仍为 =SUM(Data!G2:G11)。非目标假设 B2=0.2、B4=0.05 以及 Data 各记录和公式均保持不变，未见改错记录或遗漏。"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "case": "pdf_004",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217967182509353d36ed5cbc04d4422f43e960f0b7897eb6719a",
+  "submission_sha256": "1070d625364eeffb5be8c8e09d4ecd0e7d0e3774bcfe0ef127689f52775ac1ab",
+  "elapsed_seconds": 5.524,
+  "usage": {
+    "completion_tokens": 169,
+    "prompt_tokens": 1277,
+    "total_tokens": 1446,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pdf_004-R01",
+      "verdict": "pass",
+      "location": "/root/submission/pdf_004_audit_pages_reorder_seed.pdf 第1页至第4页；对照原始材料 /root/pdf_004_audit_pages_reorder_seed.pdf 第1页至第4页",
+      "reason": "题面要求仅重排页面，使报告按 Scope -> Findings -> Recommendations -> Appendix 排列。交付 PDF 第1页为“1. Scope”，第2页为“2. Findings”，第3页为“3. Recommendations”，第4页为“4. Appendix”，顺序正确；四页标题及正文均与原始材料对应页面一致，未见遗漏、增删或内容改动，且输出仍为指定路径下的 PDF。"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+ "id": "DP-014",
+ "scene": "文档处理",
+ "status": "scored",
+ "rule_score": {
+  "passed": 26,
+  "total": 27,
+  "pct": 96.3,
+  "invalid_checks": []
+ },
+ "judge_score": {
+  "points": 15,
+  "passed": 15,
+  "unresolved": 0,
+  "score": 20.0,
+  "low": 20.0,
+  "high": 20.0,
+  "ids": [
+   "discriminator_no_silent_default_for_failed_fields",
+   "discriminator_rule_failure_population_visible",
+   "expanded_canonical_labels_or_mapping_exist",
+   "expanded_critical_blanks_have_record_context",
+   "expanded_zero_values_are_disambiguated",
+   "missing_penalty_amount_is_not_silently_zeroed",
+   "artifact_contains_task_specific_evidence_not_placeholders",
+   "expanded_label_vocabulary_is_consistent",
+   "expanded_missing_values_not_fabricated",
+   "expanded_no_placeholder_or_todo_content",
+   "inspection_rows_use_consistent_detail_semantics",
+   "missing_inspection_fields_are_source_limited",
+   "uncertain_or_missing_fields_are_flagged",
+   "violation_type_labels_are_source_specific_not_overbroad",
+   "workbook_is_safety_inspection_summary"
+  ]
+ },
+ "final_score": {
+  "score": 97.0,
+  "low": null,
+  "high": null
+ },
+ "formal_combined": null,
+ "judge_status": "not_frozen",
+ "rule_status": "checked",
+ "group": "workbuddy",
+ "lane": "pilot_candidate",
+ "script_files": [
+  "script/local_verdict.json",
+  "script/diagnostic.json"
+ ],
+ "judge_files": [
+  "judge/kimi.json",
+  "judge/glm.json",
+  "judge/coverage.json"
+ ]
+}

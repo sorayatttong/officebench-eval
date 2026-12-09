@@ -1,0 +1,46 @@
+{
+ "case": "WS-102",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "0217967160009482d028257773b48b117f8c4bedc94f46b426d50",
+ "submission_sha256": "d46231c6f223799e14c61171e3b15288f4755cebb6d3938d77d811b14a10498b",
+ "elapsed_seconds": 8.142,
+ "usage": {
+  "completion_tokens": 342,
+  "prompt_tokens": 1377,
+  "total_tokens": 1719,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-102-J01",
+   "verdict": "evidence_error",
+   "location": "《办公运营成本节约规范汇总手册.doc》全文（文本提取失败：ValueError）",
+   "reason": "题面要求完整覆盖会议、差旅、接待、车辆、水电五大降本场景且举措可执行，但交付文件无法提取文本，无法核验各场景及具体管控举措是否完整。"
+  },
+  {
+   "id": "WS-102-J05",
+   "verdict": "evidence_error",
+   "location": "《办公运营成本节约规范汇总手册.doc》全文（文本提取失败：ValueError）",
+   "reason": "题面要求配套管理制度并明确监督检查及奖惩机制，但交付内容不可读取，无法确认对应制度、检查机制和奖惩规则是否存在及是否明确。"
+  },
+  {
+   "id": "WS-102-J06",
+   "verdict": "evidence_error",
+   "location": "《办公运营成本节约规范汇总手册.doc》全文（文本提取失败：ValueError）",
+   "reason": "题面要求明确全场景通用奖惩与问责规则，并覆盖违规支出、铺张浪费、超标消费、公车私用等处罚措施；交付文件无可用文本，无法核验。"
+  },
+  {
+   "id": "WS-102-J08",
+   "verdict": "evidence_error",
+   "location": "《办公运营成本节约规范汇总手册.doc》全文与《降本增效实操方案1 .docx》《降本增效实操方案2.docx》《降本增效实操方案3.docx》《降本增效实操方案4.docx》正文逐项比对范围",
+   "reason": "题面要求所有规则与原文件正文一致且无核心遗漏或偏差，但交付文件文本提取失败，无法开展逐条一致性比对。"
+  }
+ ]
+}

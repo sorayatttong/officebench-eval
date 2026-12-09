@@ -1,0 +1,247 @@
+{
+ "repairs": [],
+ "script": "officebench_docops_native_v4.py",
+ "script_sha256": "059466857a9ccc720352ddf34cccd2878a2288f4de10af0c3b5470fdb7f60711",
+ "runs": {
+  "original": {
+   "baseline": {
+    "status": "pass",
+    "log": "......                                                                   [100%]\n- generated xml file: <replay>/result.xml -\n6 passed in 2.15s\n",
+    "checks": [
+     {
+      "name": "test_output_exists_and_is_pptx",
+      "verdict": "pass",
+      "detail": ""
+     },
+     {
+      "name": "test_slide_order_and_private_material_removed",
+      "verdict": "pass",
+      "detail": ""
+     },
+     {
+      "name": "test_required_public_content_and_tables",
+      "verdict": "pass",
+      "detail": ""
+     },
+     {
+      "name": "test_speaker_notes_cleaned_and_preserved",
+      "verdict": "pass",
+      "detail": ""
+     },
+     {
+      "name": "test_style_migration_applied",
+      "verdict": "pass",
+      "detail": ""
+     },
+     {
+      "name": "test_source_artifact_was_not_modified",
+      "verdict": "pass",
+      "detail": ""
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 6 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "applied": {
+    "status": "pass",
+    "log": "......                                                                   [100%]\n- generated xml file: <replay>/result.xml -\n6 passed in 2.15s\n",
+    "checks": [
+     {
+      "name": "test_output_exists_and_is_pptx",
+      "verdict": "pass",
+      "detail": ""
+     },
+     {
+      "name": "test_slide_order_and_private_material_removed",
+      "verdict": "pass",
+      "detail": ""
+     },
+     {
+      "name": "test_required_public_content_and_tables",
+      "verdict": "pass",
+      "detail": ""
+     },
+     {
+      "name": "test_speaker_notes_cleaned_and_preserved",
+      "verdict": "pass",
+      "detail": ""
+     },
+     {
+      "name": "test_style_migration_applied",
+      "verdict": "pass",
+      "detail": ""
+     },
+     {
+      "name": "test_source_artifact_was_not_modified",
+      "verdict": "pass",
+      "detail": ""
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 6 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "artifact": "workbuddy_ark_runs/remaining376-dec06/L3-024/delta/submission/docops_v2_l3_024_pptx_hospital_evacuation_public_briefing_output.pptx",
+   "artifact_sha256": "c704b47854a9a9f1e3d83ad982af5af74f31f20c24769623950a4a2fc536dbf0"
+  },
+  "semantic_mutant": {
+   "baseline": {
+    "status": "pass",
+    "log": "......                                                                   [100%]\n- generated xml file: <replay>/result.xml -\n6 passed in 2.16s\n",
+    "checks": [
+     {
+      "name": "test_output_exists_and_is_pptx",
+      "verdict": "pass",
+      "detail": ""
+     },
+     {
+      "name": "test_slide_order_and_private_material_removed",
+      "verdict": "pass",
+      "detail": ""
+     },
+     {
+      "name": "test_required_public_content_and_tables",
+      "verdict": "pass",
+      "detail": ""
+     },
+     {
+      "name": "test_speaker_notes_cleaned_and_preserved",
+      "verdict": "pass",
+      "detail": ""
+     },
+     {
+      "name": "test_style_migration_applied",
+      "verdict": "pass",
+      "detail": ""
+     },
+     {
+      "name": "test_source_artifact_was_not_modified",
+      "verdict": "pass",
+      "detail": ""
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 6 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "applied": {
+    "status": "pass",
+    "log": "......                                                                   [100%]\n- generated xml file: <replay>/result.xml -\n6 passed in 2.16s\n",
+    "checks": [
+     {
+      "name": "test_output_exists_and_is_pptx",
+      "verdict": "pass",
+      "detail": ""
+     },
+     {
+      "name": "test_slide_order_and_private_material_removed",
+      "verdict": "pass",
+      "detail": ""
+     },
+     {
+      "name": "test_required_public_content_and_tables",
+      "verdict": "pass",
+      "detail": ""
+     },
+     {
+      "name": "test_speaker_notes_cleaned_and_preserved",
+      "verdict": "pass",
+      "detail": ""
+     },
+     {
+      "name": "test_style_migration_applied",
+      "verdict": "pass",
+      "detail": ""
+     },
+     {
+      "name": "test_source_artifact_was_not_modified",
+      "verdict": "pass",
+      "detail": ""
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 6 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "artifact": "workbuddy_ark_runs/scoring-adjudication-v2/formal-v3-replay/L3-024/fixtures/semantic_mutant/docops_v2_l3_024_pptx_hospital_evacuation_public_briefing_output.pptx",
+   "artifact_sha256": "6c49f09db147dfc57529cc6f90414cd185bd1459b9622393d1d700986888c1e5"
+  },
+  "correct": {
+   "baseline": {
+    "status": "pass",
+    "log": "......                                                                   [100%]\n- generated xml file: <replay>/result.xml -\n6 passed in 2.23s\n",
+    "checks": [
+     {
+      "name": "test_output_exists_and_is_pptx",
+      "verdict": "pass",
+      "detail": ""
+     },
+     {
+      "name": "test_slide_order_and_private_material_removed",
+      "verdict": "pass",
+      "detail": ""
+     },
+     {
+      "name": "test_required_public_content_and_tables",
+      "verdict": "pass",
+      "detail": ""
+     },
+     {
+      "name": "test_speaker_notes_cleaned_and_preserved",
+      "verdict": "pass",
+      "detail": ""
+     },
+     {
+      "name": "test_style_migration_applied",
+      "verdict": "pass",
+      "detail": ""
+     },
+     {
+      "name": "test_source_artifact_was_not_modified",
+      "verdict": "pass",
+      "detail": ""
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 6 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "applied": {
+    "status": "pass",
+    "log": "......                                                                   [100%]\n- generated xml file: <replay>/result.xml -\n6 passed in 2.23s\n",
+    "checks": [
+     {
+      "name": "test_output_exists_and_is_pptx",
+      "verdict": "pass",
+      "detail": ""
+     },
+     {
+      "name": "test_slide_order_and_private_material_removed",
+      "verdict": "pass",
+      "detail": ""
+     },
+     {
+      "name": "test_required_public_content_and_tables",
+      "verdict": "pass",
+      "detail": ""
+     },
+     {
+      "name": "test_speaker_notes_cleaned_and_preserved",
+      "verdict": "pass",
+      "detail": ""
+     },
+     {
+      "name": "test_style_migration_applied",
+      "verdict": "pass",
+      "detail": ""
+     },
+     {
+      "name": "test_source_artifact_was_not_modified",
+      "verdict": "pass",
+      "detail": ""
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 6 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "artifact": "workbuddy_ark_runs/remaining376-dec06/L3-024/delta/submission/docops_v2_l3_024_pptx_hospital_evacuation_public_briefing_output.pptx",
+   "artifact_sha256": "c704b47854a9a9f1e3d83ad982af5af74f31f20c24769623950a4a2fc536dbf0"
+  }
+ }
+}

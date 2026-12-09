@@ -1,0 +1,28 @@
+{
+  "case": "L4-076",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718491610dd9dab66571a19ac206abe666e98459fcc68e3",
+  "submission_sha256": "4bb86fa4bb2a4bfd33c6083988134ff51245c7102dd0cc5069c612ecedb4942b",
+  "elapsed_seconds": 6.388,
+  "usage": {
+    "completion_tokens": 395,
+    "prompt_tokens": 12631,
+    "total_tokens": 13026,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 76
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L4-076-R01",
+      "verdict": "fail",
+      "location": "/root/submission/docops_v2_l4_076_word_xlsx_vendor_bnotice_backup_withholding_packet_action_memo.docx 与 /root/submission/docops_v2_l4_076_word_xlsx_vendor_bnotice_backup_withholding_packet_withholding_tracker.xlsx",
+      "reason": "题面明确要求输出文件名为 vendor_bnotice_action_memo.docx 和 backup_withholding_tracker.xlsx 并保存到 /root/submission，但交付件使用了带前缀的文件名（docops_v2_..._action_memo.docx、docops_v2_..._withholding_tracker.xlsx），未按指定文件名交付。内容本身基本正确：备忘录第4-6节及工作簿 B-Notice Tracker 表正确更新 V-1042/V-3301 的更正 TIN（88-4519021、27-6401180），仅对 V-2198 Mesa Field Services 的 8,400 美元可报告付款按 24% 扣缴 2,016 美元（M7=ROUND($J7*$L7,2)），V-4410 公司付款不扣缴；工作簿含公式、Rules/Raw Data 隐藏表、BH_Rate 定义名称与数据验证控制列表；未泄露 internal_ap_risk_note.docx 中的内部风险言论。但文件名不符合明确要求，属于交付对象偏差。"
+    }
+  ]
+}

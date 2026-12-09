@@ -1,0 +1,26 @@
+{
+  "case": "L4-060",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "L4-060-R01",
+      "verdict": "fail",
+      "location": "/root/submission/docops_v2_l4_060_ppt_xlsx_conference_digital_signage_runofshow_deck.pptx（文件名）；对照题面 Required Outputs",
+      "reason": "题面明确要求 PPTX 输出文件名为 docops_v2_l4_060_ppt_xlsx_conference_digital_signage_runofshow_input.pptx，但交付件命名为 docops_v2_l4_060_ppt_xlsx_conference_digital_signage_runofshow_deck.pptx，未按指定文件名交付，属于对明确要求的偏离。内容层面交付基本符合：PPTX 共5页（封面、SIG-01/SIG-02/SIG-03 三个公开屏、第5页 Locked Screen-Safe Reference），全文无 OPS-99、VIP escort、green room、staff radio 内容；工作簿 Run of Show 表 A6 保留 OPS-99 且 H6=Do Not Publish，含公式（E/I列、C9:C16）、条件格式（A3:H6、I3:I6、D4:D11）、隐藏 Rules 表及 PublicSlots/PublicSlotCount 定义名称引用，Screen Checks C9 与 PPTX 一致为 SIG-01, SIG-02, SIG-03。但指定输出文件名未落实，故判 fail。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 419,
+    "prompt_tokens": 4778,
+    "total_tokens": 5197,
+    "prompt_tokens_details": {
+      "cached_tokens": 4672
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 119
+    }
+  },
+  "elapsed_seconds": 8.363,
+  "attempts": []
+}

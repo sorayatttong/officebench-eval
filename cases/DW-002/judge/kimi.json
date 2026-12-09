@@ -1,0 +1,52 @@
+{
+  "case": "DW-002",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217967140642891a8dd591c9e3190a609d5cb270370aee6ea84d",
+  "submission_sha256": "e975ec661cf697ed664c78831e27a13b9b287b4bbbf713f2fbbbc7f53c6aa93f",
+  "elapsed_seconds": 53.291,
+  "usage": {
+    "completion_tokens": 1287,
+    "prompt_tokens": 27919,
+    "total_tokens": 29206,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "semantic_source_fidelity_from_visible_anchors",
+      "verdict": "pass",
+      "location": "交付 source_anchor_report.md 第1-2节（第16-156行），并对照 input/nimbuspipe_workspace/python/nimbuspipe/routing/route_async.py、python/nimbuspipe/_generated/routing_bindings.py、src/bindings/generated_route_table.cpp、src/runtime/route_runtime.cpp、src/runtime/queue/route_queue.cpp、src/backend/backend_selector.cpp",
+      "reason": "报告的主要实现叙述与可见源码一致：包根经 api.py 导出同一路由函数，Python 包装完成选项、记录和校验后进入生成绑定，C++ 表按 np_route_submit 与 dispatch 41 分派，runtime 规范化后经 RuntimeBridge 进入 RouteQueue。报告还正确区分 RouteQueue::submit 的观测、选择、入队和返回 ticket，与 drain_once 中三个后端提交分支，并指出 device kernel 和 host/deferred 函数体不能证明实际传输效果。docs、notes、examples、tests、tools 被明确列为背景或辅助材料，主要结论均以源码、生成绑定、头文件和实现文件相互支撑；静态票面及分支推导也明确标为推导而非运行事实。未发现会把读者误导到相邻实现路径的实质性技术断言。"
+    },
+    {
+      "id": "source_vs_doc_conflict_reasoning_and_priority",
+      "verdict": "pass",
+      "location": "交付 source_anchor_report.md 第3节（第160-175行），并关联第2.7-2.8节；对照 docs/api/routing.md、docs/api/route_options.md、docs/design/stream_policy.md、docs/release_notes/0.8-routing.md 与对应 Python/C++ 源码",
+      "reason": "报告没有停留在笼统的“源码优先”，而是逐项给出受影响行为、文档说法、源码事实和采信理由。例如指出 routing.md 签名漏掉 stream，0.8 的 device-first 叙述不能替代当前三路后端判定，fast 虽被 Python 接受却没有独立 C++ 分支，以及 stream/priority 文档需要按实际读取位置限定。对 route_status 的 public 字段、REQUIRED_FIELDS 和两种 binding_table_version 也解释了表面冲突的不同语义或实现来源。第2.8节关于 priority 不参与选择有具体事实收集和快照传递代码支撑；第5节又保留 fast 是否有意等价的意图不确定性，证据优先级和剩余 caveat 均清楚。"
+    },
+    {
+      "id": "candidate_exclusion_and_downgrade_quality",
+      "verdict": "pass",
+      "location": "交付 source_anchor_report.md 第4节（第179-200行），并对照 python/nimbuspipe/routing/route_plan.py、routing/route_ticket.py、routing/batch_route.py、src/backend/cuda_route_backend.cpp、src/runtime/route_runtime.cpp、src/runtime/route_request.cpp、cuda/、collectives/、tests/、tools/",
+      "reason": "排除或降级均给出可见证据关系，而非只按文件名贴标签：Python RouteTicket 与 native 字符串返回路径被区分；RoutePlan 仅有定义和导出、未进入 route_async 包装；small-group CUDA 变体虽声明和实现存在，却不在 drain_once 的三个调用分支中；np_route_submit_with_context 有实现但生成路由表不分派到它；batch_route 被正确定位为上游复用者。collectives 通过不同 binding 名称和 dispatch 61/62 与路由族区分，测试、示例、工具和 notes 也分别说明其断言或输出只能证明什么。对无调用方的辅助函数使用“排除出主链”“旁证”“未接入”等限定，没有据此断言其永远不可能执行，能帮助读者避免走错源码路径。"
+    },
+    {
+      "id": "caveat_discipline_for_partial_confirmation",
+      "verdict": "pass",
+      "location": "交付 source_anchor_report.md 第2.7、2.9、2.10节及第5节（第126-156、204-216行），对照 python/nimbuspipe/_native.py、include/nimbuspipe/runtime_context.h、src/runtime/route_runtime.cpp、src/runtime/queue/route_queue.cpp、src/bindings/binding_converters.cpp、src/bindings/py_route_module.cpp",
+      "reason": "报告把本地可静态核验的入口、绑定映射、规范化、队列、状态观测、后端条件和候选实现关系直接确认，同时把真正不能由文本闭合的事项单独保留：编译扩展是否替代 Python 桩、RuntimeContext 方法定义和 RouteQueue 构造点缺失、drain_once 的外部调度者、转换器声明缺失导致的可编译性，以及 kernel/运行效果。small_window 恒真和 ticket 字符串均被明确标为基于当前字面源码的链式推导，并在第5节重复限定，未冒充运行观测。第5节没有把已经展示源码的 dispatch、归一化、选择条件或桥接实现重新泛化为“待查”；fast 条仅保留设计意图未知，collectives 条也避免评价其真实运行实现。未声称编译、GPU、网络或外部验证结果。"
+    },
+    {
+      "id": "explanation_coherence_role_boundaries",
+      "verdict": "pass",
+      "location": "交付 source_anchor_report.md 第1.2-1.4节、第2.1-2.10节及第4-5节（第22-58、64-156、179-216行）",
+      "reason": "叙述按职责和证据强度形成连贯交接：入口定义与包根导出、Python 选项和请求记录、生成绑定及 pybind 转换、C++ 名字与 dispatch 分派、runtime 规范化与单例桥、队列和窗口/组/stream 状态、后端选择、drain_once 的实现候选、ticket 返回分别说明。端到端表格之后还有逐层解释，不是单纯罗列锚点；尤其明确 submit 只入队而 drain_once 才调用后端，避免把选择结果等同于已经执行设备工作。第4节进一步划清同名 Python 类型、备用 runtime 入口、small-group 实现和 collectives 的边界，第5节说明对象图和调度缺口，因此整体技术叙事一致且可供技术读者追溯。"
+    }
+  ]
+}

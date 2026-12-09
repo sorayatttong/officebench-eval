@@ -1,0 +1,22 @@
+{
+ "role": "candidate",
+ "rubrics": [
+  {
+   "id": "L3-012-J01",
+   "dimension": "逻辑性",
+   "use": "语义补评候选｜试跑用，暂不纳入总分",
+   "artifact_refs": "Summary、Branch Assignments、Medical Plan、Communications Plan 与更正记录；需定位原件与交付证据",
+   "question": "是否满足以下可核实的内容要求：汇总引用与各分表语义一致，人员、医疗与通信信息归到正确分表，更正后的名称、时点和频道不再混用旧口径？",
+   "pass_criteria": [
+    "汇总引用与各分表语义一致，人员、医疗与通信信息归到正确分表，更正后的名称、时点和频道不再混用旧口径。"
+   ],
+   "fail_criteria": [
+    "汇总虽然有公式但引用错误业务字段，或同一更正项在分表和汇总使用不同口径。"
+   ],
+   "basis": [
+    "https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/docops_v2_l3_012_xlsx_incident_action_plan_rebuild/instruction.md"
+   ]
+  }
+ ],
+ "clipped": []
+}

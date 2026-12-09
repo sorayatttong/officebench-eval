@@ -1,0 +1,97 @@
+{
+ "repairs": [],
+ "script": "officebench_docops_native.py",
+ "script_sha256": "fc723774b46bc973c1dad3e319d59d59fbdded62a29ac6cc1a125c883fc53d22",
+ "runs": {
+  "original": {
+   "baseline": {
+    "status": "pass",
+    "log": ".                                                                        [100%]\n- generated xml file: <replay>/result.xml -\n1 passed in 7.96s\n",
+    "checks": [
+     {
+      "name": "test_semantic_verifier",
+      "verdict": "pass",
+      "detail": ""
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 1 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "applied": {
+    "status": "pass",
+    "log": ".                                                                        [100%]\n- generated xml file: <replay>/result.xml -\n1 passed in 7.96s\n",
+    "checks": [
+     {
+      "name": "test_semantic_verifier",
+      "verdict": "pass",
+      "detail": ""
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 1 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "artifact": "workbuddy_ark_runs/remaining376-dec06/ppt_001/delta/submission/ppt_001_generate_risk_points_seed.pptx",
+   "artifact_sha256": "9099969b3c4cbe06e61dec9c07e7cc40a895ae91c62d1b9b3ba43028cbb7397d"
+  },
+  "correct": {
+   "baseline": {
+    "status": "pass",
+    "log": ".                                                                        [100%]\n- generated xml file: <replay>/result.xml -\n1 passed in 11.63s\n",
+    "checks": [
+     {
+      "name": "test_semantic_verifier",
+      "verdict": "pass",
+      "detail": ""
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 1 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "applied": {
+    "status": "pass",
+    "log": ".                                                                        [100%]\n- generated xml file: <replay>/result.xml -\n1 passed in 11.63s\n",
+    "checks": [
+     {
+      "name": "test_semantic_verifier",
+      "verdict": "pass",
+      "detail": ""
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 1 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "artifact": ".officebench-scoring/docops-controls/ppt_001/correct/ppt_001_generate_risk_points_seed.pptx",
+   "artifact_sha256": "2c46dc742f74312c6642ecf711e47740f2fc175d34af949937ec9631153d6552"
+  },
+  "semantic_mutant": {
+   "baseline": {
+    "status": "pass",
+    "log": ".                                                                        [100%]\n- generated xml file: <replay>/result.xml -\n1 passed in 9.35s\n",
+    "checks": [
+     {
+      "name": "test_semantic_verifier",
+      "verdict": "pass",
+      "detail": ""
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 1 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "applied": {
+    "status": "pass",
+    "log": ".                                                                        [100%]\n- generated xml file: <replay>/result.xml -\n1 passed in 9.35s\n",
+    "checks": [
+     {
+      "name": "test_semantic_verifier",
+      "verdict": "pass",
+      "detail": ""
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 1 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "artifact": ".officebench-scoring/docops-controls/ppt_001/semantic_mutant/ppt_001_generate_risk_points_seed.pptx",
+   "artifact_sha256": "18bd064960c5f08f21737c37e12cc5d74d0782247fe12ac84e8727ac7b5efdf9"
+  }
+ }
+}

@@ -1,0 +1,5 @@
+{
+  "status": "fail",
+  "log": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/var/folders/3y/8chyvg8x3jb80qq5nmc2tgwh0000gn/T/officebench-docops-92xiigf8/test_outputs.py\", line 485, in test_semantic_verifier\n    verify_excel()\n  File \"/var/folders/3y/8chyvg8x3jb80qq5nmc2tgwh0000gn/T/officebench-docops-92xiigf8/test_outputs.py\", line 311, in verify_excel\n    assert expected in text, f'{ref}: expected comment containing {expected!r}, found {text!r}'\n           ^^^^^^^^^^^^^^^^\nAssertionError: Summary!A1: expected comment containing 'Budget review ready', found \"Reviewer note: the Q1 and Q2 totals are live SUM formulas fed by the 'Budget Q1' and 'Budget Q2' sheets. Re-check both tabs before this budget review pack is released.\"\n",
+  "native_assertion_bundle": true
+}

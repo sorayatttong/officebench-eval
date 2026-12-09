@@ -1,0 +1,22 @@
+{
+ "role": "candidate",
+ "rubrics": [
+  {
+   "id": "L3-037-J01",
+   "dimension": "逻辑性",
+   "use": "语义补评候选｜试跑用，暂不纳入总分",
+   "artifact_refs": "更正摘要、站点关闭与接驳矩阵、乘客通知时间线；需定位原件与交付证据",
+   "question": "是否满足以下可核实的内容要求：三处的路线、日期和接驳口径一致，并区分关闭起始与预计恢复？",
+   "pass_criteria": [
+    "三处的路线、日期和接驳口径一致，并区分关闭起始与预计恢复。"
+   ],
+   "fail_criteria": [
+    "把预计恢复写成保证、把关闭数当接驳班次，或不同页面沿用不同版本。"
+   ],
+   "basis": [
+    "https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/docops_v2_l3_037_pdf_bus_detour_notice_layout_repair/instruction.md"
+   ]
+  }
+ ],
+ "clipped": []
+}

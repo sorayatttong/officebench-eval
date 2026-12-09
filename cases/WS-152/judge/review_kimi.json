@@ -1,0 +1,26 @@
+{
+  "case": "WS-152",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "items": [
+    {
+      "id": "WS-152-J07",
+      "verdict": "evidence_error",
+      "location": "原始材料：科研绘图图标.png、科研绘图图标 (1).png 至 科研绘图图标 (4).png；匿名交付：问号-气泡.png、问号-人.png、表格-绿色.png、表格-蓝色.png、问号-灯泡.png",
+      "reason": "题面要求重命名后能清楚识别图标，评分点要求名称准确描述图标主要构成元素。交付中的五个文件名均包含内容或颜色描述，但所有原始 PNG 与交付 PNG 均显示“此文件无法提取文本：ValueError”，没有图标画面或可靠视觉描述，无法核对“问号”“气泡”“人”“灯泡”“表格”及颜色是否与实际图标一致，也无法确认五个交付文件与五个原始文件的对应关系。需补充各 PNG 的图像内容、视觉描述或原图与重命名文件的明确映射后才能判定。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 200,
+    "prompt_tokens": 525,
+    "total_tokens": 725,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "elapsed_seconds": 5.693,
+  "attempts": []
+}

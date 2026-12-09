@@ -1,0 +1,28 @@
+{
+ "case": "L3-005",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "021796716223007cd9ac3abd2c47e334a510ad7678f857edb79e1",
+ "submission_sha256": "12a5d38b45f588b663e3e2ad6831015e081e2294e5013335b8b21b9fb72ce5d1",
+ "elapsed_seconds": 12.954,
+ "usage": {
+  "completion_tokens": 386,
+  "prompt_tokens": 3332,
+  "total_tokens": 3718,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "L3-005-J01",
+   "verdict": "pass",
+   "location": "交付文件 /root/submission/docops_v2_l3_005_docx_resilience_playbook_release_output.docx：Release Summary（第11-15行）、Activation Criteria（第16-17、37-41行）、Role Matrix（第18-19、42-48行）、Site Operations（第20-30行）、Supply Kit Reconciliation（第31-32、49-54行）、Communications Tree（第33-34、55-60行）、Appendix A - Public Contact Directory（第35-36、61-65行）；对照源文件第4-8、15、18、22、25、27-30、33、35-39、41-46、48-57行",
+   "reason": "满足题面“行动、职责与适用场景相互一致，区分公开指引和原草稿内部信息”的要求。Activation Criteria 将高温、低温、停电和空气质量场景分别对应 Operations Lead、Site Coordinator、Communications Lead、Health Liaison，其开启 cooling room、warming corner、charging table、wellness-check desk、发放口罩等行动与源文件第27-30行一致；这些职责与 Role Matrix 的角色、无线电呼号及电话一致，Communications Tree 的五个步骤也按相同角色和渠道安排，Supply Kit Reconciliation 的缺口160、18、5、7、0及相应补货行动与源数量和补货说明一致。Site Operations 保留公开地点、无障碍支持和站点清单，Appendix 仅保留四个公开联系台。交付全文未保留源文件中的 donor、discipline、vendor、security code 或 private logistics 内容，也未发现不同章节对同一行动给出矛盾指示或新增未经确认的责任承诺。"
+  }
+ ]
+}

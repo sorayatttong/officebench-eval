@@ -1,0 +1,28 @@
+{
+ "case": "excel_005",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "021796716177055952cd98d4cbfe14737b7b0cd3357391ba92114",
+ "submission_sha256": "677927709b1c2ebe9672fc397c01be9103552264f536673c99940960aff1ea8c",
+ "elapsed_seconds": 4.957,
+ "usage": {
+  "completion_tokens": 140,
+  "prompt_tokens": 1411,
+  "total_tokens": 1551,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "excel_005-J01",
+   "verdict": "pass",
+   "location": "/root/submission/final_answer.txt 第1-4行",
+   "reason": "交付第1行指出Note: 1（即Ops Summary A3「North is the only region below target」的排他结论），第2-3行给出North actual 93 vs target 95、East actual 83 vs target 88，与Monthly Data B2/C2、B3/C3一致，第4行明确说明North并非唯一低于目标的地区，East也低于目标，满足用遗漏地区实际值与目标值说明排他结论被反例推翻的要求。"
+  }
+ ]
+}

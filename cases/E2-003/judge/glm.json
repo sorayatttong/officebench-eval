@@ -1,0 +1,28 @@
+{
+  "case": "E2-003",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718227409c023b1fb2f77c622a3f5432d0f6222681558ff",
+  "submission_sha256": "1e6d7b8b437fb67a7c0b3bbcdf64923d8f824edf9f958c944e8f0f4f0e2c5f1b",
+  "elapsed_seconds": 2.953,
+  "usage": {
+    "completion_tokens": 84,
+    "prompt_tokens": 2694,
+    "total_tokens": 2778,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-003-R01",
+      "verdict": "pass",
+      "location": "edited.xlsx Data!G5",
+      "reason": "G5 已由 =E5+F5 改为 =E5*F5，即该行 Units×Price；其余行（G2:G4、G6:G11）公式与原件一致，未改动非目标单元格。"
+    }
+  ]
+}

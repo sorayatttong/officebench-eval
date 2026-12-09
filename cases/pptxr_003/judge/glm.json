@@ -1,0 +1,28 @@
+{
+  "case": "pptxr_003",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967183622210ae72b855aef2dbc0c2680f9ad70d710597174",
+  "submission_sha256": "86da8a9797b12edc88126ab428ff3735e6d20a6070d093a993c00a96f397b8a0",
+  "elapsed_seconds": 7.098,
+  "usage": {
+    "completion_tokens": 225,
+    "prompt_tokens": 2310,
+    "total_tokens": 2535,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 37
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pptxr_003-R01",
+      "verdict": "pass",
+      "location": "交付件第1–9页",
+      "reason": "最终幻灯片顺序为 Policy Readout（第1页）、Summary（第2页，已填入 summary_note.docx 三行）、Risks（第3页，表格已按 control_status.xlsx 刷新为 Posting backlog/Devin Park、License packet QA/Mia Torres）、Evidence Divider（第4页）、Evidence Highlights（第5页，含 EVD-01/02/03 三条证据要点及来源ID）、Customer Answer Grid（第6页，三问已按 quote_note.pdf 与材料作答）、Closing（第7页），其后第8、9页为未改动的两张锁定参考页，内容与原件一致；主题色（384A5B 等）保持，符合题面全部明确要求。"
+    }
+  ]
+}

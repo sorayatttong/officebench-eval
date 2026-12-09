@@ -1,0 +1,28 @@
+{
+  "case": "ppt_012",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718290020dceccb6eac83fbed179ddd9eacafd80ee3de66",
+  "submission_sha256": "2a2c389e69cd2726c9c6f10c50e4a51272e946d614e2b440399ff0c49636930d",
+  "elapsed_seconds": 8.629,
+  "usage": {
+    "completion_tokens": 199,
+    "prompt_tokens": 1113,
+    "total_tokens": 1312,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "ppt_012-R01",
+      "verdict": "evidence_error",
+      "location": "交付文件 /root/submission/ppt_012_outline_hierarchy_seed.pptx 第1页对象2（Program Controls、Site Readiness、confirm vendor contact list、Mechanical Tasks、Drain reroute、Electrical Tasks、panel cleanup）；对照原始材料同名源文件第1页对象2",
+      "reason": "题面要求把任务级条目正确嵌套到父工作流下，并明确逻辑项目符号层级必须修正。现有交付提取仅逐行显示上述文字，与源文件提取相同，未提供各段落的实际层级（如段落 level/缩进层级）或其他可证明嵌套关系的结构信息，因此无法判断 confirm vendor contact list、Drain reroute、panel cleanup 是否已分别归入相应父项。需要交付文件第1页对象2各段落的逻辑层级数据。"
+    }
+  ]
+}

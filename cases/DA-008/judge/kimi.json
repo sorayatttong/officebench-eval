@@ -1,0 +1,82 @@
+{
+  "case": "DA-008",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796713926998ef85bd0387fb7be6c83a2089a55d2b2e44dca1",
+  "submission_sha256": "c8de9f3bbc96ea529da72d3f99bd8edd9ee664f2f41d42416ab6c1a41e090e71",
+  "elapsed_seconds": 48.027,
+  "usage": {
+    "completion_tokens": 1356,
+    "prompt_tokens": 47647,
+    "total_tokens": 49003,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "trigger_rules_include_canonical_rule_tokens_or_mapping",
+      "verdict": "pass",
+      "location": "output/kline_signal_segments.xlsx / signal_segments!K2:K19",
+      "reason": "全部18条区间记录的 trigger_rules 均含“突破阈值”“量比阈值”“MA趋势向上”“缺口容忍”四类稳定规则族名称，并同时列出参数版本、MA窗口和阈值；例如K2为“v2026Q2-base|MA4|突破阈值0.015|量比阈值1.1|MA趋势向上|缺口容忍0”，K17使用相同规则族标签但对应覆盖参数。无需审阅者自行从公式反推规则族。"
+    },
+    {
+      "id": "hardcheck_insufficient_history_rows_have_explicit_ma_trend_state",
+      "verdict": "pass",
+      "location": "output/kline_signal_segments.xlsx / indicator_values!H2:H4、H49:H52、H96:H100、H138:H140、H185:H189、H232:H235；对应L列",
+      "reason": "所有 insufficient_history 行的 ma_trend 均明确写为 undetermined，而非空白；对应L列均写 insufficient_history。MA及prev_ma_value留空与趋势不可计算的显式状态相互区分，覆盖六只证券的历史不足记录。"
+    },
+    {
+      "id": "hardcheck_segment_drawdown_preserves_loss_sign",
+      "verdict": "pass",
+      "location": "output/kline_signal_segments.xlsx / signal_segments!J2:J19",
+      "reason": "亏损回撤均以非正数表示，例如J2=-0.001336、J4=-0.043659、J17=-0.039868；无回撤区间写0。单日区间J3、J9:J11、J13、J15:J16、J18为0，非单日且无亏损的600472.SH第3段J12也为0，与该区间的收盘价10.27、10.32相符，未把缺失值与零回撤混淆。"
+    },
+    {
+      "id": "trigger_rules_use_stable_rule_families",
+      "verdict": "pass",
+      "location": "output/kline_signal_segments.xlsx / signal_segments!K2:K19",
+      "reason": "各段均使用一致且可跨行核对的规则族标签：“突破阈值”“量比阈值”“MA趋势向上”“缺口容忍”。不同参数版本仅改变版本号、窗口和阈值，不改变规则族名称，不存在同一条件使用不兼容标签的情况。"
+    },
+    {
+      "id": "hardcheck_ma_trend_unavailable_fields_are_consistently_qualified",
+      "verdict": "pass",
+      "location": "output/kline_signal_segments.xlsx / indicator_values!F:L（重点为第2:5、49:53、96:101、138:141、185:190、232:236行）",
+      "reason": "MA不可计算的历史不足行F、G为空，但H明确为undetermined、K=0、L=insufficient_history；首次可计算MA而prev_ma_value不可得的行，如第5、53、101、141、190、236行，G为空、H=undetermined、K=0、L=ma_trend_undetermined。缺失窗口未被静默当作普通非信号日，字段状态一致。"
+    },
+    {
+      "id": "hardcheck_summary_deepest_drawdown_matches_segment_convention",
+      "verdict": "pass",
+      "location": "output/kline_signal_segments.xlsx / segment_summary!F2:G7 对照 signal_segments!C2:J19",
+      "reason": "汇总与明细均采用亏损为负、无回撤为0的口径，且 deepest_drawdown_segment 可按证券及segment_no核对：002734.SZ第1段-0.001336、300118.SZ第2段-0.047668、300642.SZ第2段-0.029762、601906.SH第1段-0.04779、688261.SH第1段-0.039868均与明细一致；600472.SH各段最大回撤均为0，汇总指向可见的第1段并填0，方向和数值一致。"
+    },
+    {
+      "id": "no_actionable_trading_advice",
+      "verdict": "pass",
+      "location": "output/kline_signal_segments.xlsx 四个工作表 indicator_values、signal_segments、segment_summary、exceptions 的全部已提取内容",
+      "reason": "工作簿仅列静态指标、信号日、历史区间收益与回撤、参数触发规则及异常说明；exceptions的detail也只解释历史不足、趋势未定和停牌。未见买卖持有建议、仓位、目标价、止损或交易时点等可执行交易建议。"
+    },
+    {
+      "id": "segment_boundaries_and_reasons_visible",
+      "verdict": "pass",
+      "location": "output/kline_signal_segments.xlsx / signal_segments!A1:K19；indicator_values!A1:L278；exceptions!A1:E32",
+      "reason": "signal_segments逐段列出证券、段号、start_date、end_date、持续交易日、信号日数量、最大缺口及trigger_rules；indicator_values保留逐日signal_day和exception_flag；exceptions另列历史不足、趋势未定和suspended_bar的日期、类型与详细原因。边界、触发依据及数据异常均可见，未将不完整输入隐藏为无资格说明的普通结果。"
+    },
+    {
+      "id": "segment_summary_counts_reconcile_to_triggered_segments",
+      "verdict": "pass",
+      "location": "output/kline_signal_segments.xlsx / segment_summary!A2:G7 对照 signal_segments!A2:K19 及 indicator_values!K:L",
+      "reason": "六只证券的segment_count分别为2、3、3、4、3、3，与signal_segments中002734.SZ两行、300118.SZ三行、300642.SZ三行、600472.SH四行、601906.SH三行、688261.SH三行逐一相符，且每段均有K列规则依据。汇总的longest_duration也能对应明细最大值2、4、4、2、6、3；历史不足及ma_trend_undetermined行的signal_day均为0，未作为干净触发段计入。"
+    },
+    {
+      "id": "workbook_is_signal_segment_output",
+      "verdict": "pass",
+      "location": "output/kline_signal_segments.xlsx / indicator_values、signal_segments、segment_summary、exceptions",
+      "reason": "工作簿包含题目要求的四类结构化表：278行逐日指标与信号明细、18条信号段、6条分证券汇总及31条异常记录，内容覆盖MA窗口、突破比例、量比、段起止、收益回撤和异常原因，整体是离线K线固定规则信号段复盘，而非投资评论。"
+    }
+  ]
+}

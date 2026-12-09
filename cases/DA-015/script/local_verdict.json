@@ -1,0 +1,623 @@
+{
+  "rule_score": 0.8211,
+  "passed_count": 101,
+  "total_count": 123,
+  "checks": [
+    {
+      "name": "test_atomic_check[000_output_file_exists]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[001_output_is_valid_xlsx]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[002_required_sheets_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[003_credit_due_columns_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[004_credit_due_keys_match]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[005_credit_due_IL-1001_canonical_account_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[006_credit_due_IL-1001_service_month]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[007_credit_due_IL-1001_classification_reason_code]",
+      "passed": false,
+      "detail": "AssertionError: actual=ELIGIBLE_INCIDENT_UNCREDITED, expected=eligible_incident_credit_shortfall\nassert False is True\n +  where False = <built-in method get of dict object at 0x1076b4740>('passed')\n +    where <built-in method get of dict object at 0x1076b4740> = {'detail': 'actual=ELIGIBLE_INCIDENT_UNCREDITED, expected=eligible_incident_credit_shortfall', 'name': 'credit_due_IL-1001_classification_reason_code', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[008_credit_due_IL-1001_eligible_incident_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[009_credit_due_IL-1001_existing_credit_memo_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[010_credit_due_IL-1001_recommended_credit_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[011_credit_due_IL-1001_evidence_note]",
+      "passed": false,
+      "detail": "AssertionError: note=合同 CT-ACME-ENT（ACC-001／Enterprise／API，Active 2026-01-01~2026-12-31，费率 10%，单行上限 300.00，可赔严重度上限 rank2）。 计入事件：INC-501（P1／customer_confirmed／90 分钟／Production）、INC-502（P2／resolved_confirmed／60 分钟／Production）；计量 1,200.00 × 10% = 120.00／起 × 2 起 = 240.00，未超单行上限，全额可计。 结算口径（Contract Terms）：同一发票行下多起符合条件的客户可见事件可累计计入补偿；max_credit_usd 为本期单行上限。 排除 INC-516：事件发生 2026-05-01，晚于本行服务结束 2026-04-30 23:59，属 5 月事件，不得计入 2026-04。 排除 INC-517（status=voided）与 INC-518（status=draft）：Status Priority 表中均为 eligible=N（voided 终局作废、draft 非终局），不构成结算证据。 排除 INC-519：account_ref=AL-ACME-NX → ACC-012「Acme Robotics Support」，属近似名账号（near-match），与本客户 ACC-001 非同一 canonical account；虽 linked_invoice_hint=INV-4101，仍不得计入。 排除 SB-902：Sandbox Events（环境=non-production）中的沙盒重放事件，虽该沙盒事件 status=credit_approved，仍非生产结算证据，不得与生产事件合并计量。 排除 INC-503：Platform 产品线事件，仅适用 IL-1002（CT-ACME-PLAT），不得跨产品线串用。 CM-709 挂在 IL-9999（发票行不存在，reason_code=WRONG_LINE），虽 canonical_account_id=ACC-001，也不得抵减本行。 本行无已入账服务补偿贷项，应计 240.00 即建议补偿 240.00。, expected_reason=eligible_incident_credit_shortfall\nassert False is True\n +  where False = <built-in method get of dict object at 0x10769fb40>('passed')\n +    where <built-in method get of dict object at 0x10769fb40> = {'detail': 'note=合同 CT-ACME-ENT（ACC-001／Enterprise／API，Active 2026-01-01~2026-12-31，费率 10%，单行上限 300.00，可赔严重度上限 rank2）。 计入事件：INC-501（P1／customer_confirmed／90 分钟／Production）、INC-502（P2／resolved_confirmed／60 分钟／Production）；计量 1,200.00 × 10% = 120.00／起 × 2 起 = 240.00，未超单行上限，全额可计。 结算口径（Contract Terms）：同一发票行下多起符合条件的客户可见事件可累计计入补偿；max_credit_usd 为本期单行上限。 排除 INC-516：事件发生 2026-05-01，晚于本行服务结束 2026-04-30 23:59，属 5 月事件，不得计入 2026-04。 排除 INC-517（status=voided）与 INC-518（status=draft）：Status Priority 表中均为 eligible=N（voided 终局作废、draft 非终局），不构成结算证据。 排除 INC-519：account_ref=AL-ACME-NX → ACC-012「Acme Robotics Support」，属近似名账号（near-match），与本客户 ACC-001 非同一 canonical account；虽 linked_invoice_hint=INV-4101，仍不得计入。 排除 SB-902：Sandbox Events（环境=non-production）中的沙盒重放事件，虽该沙盒事件 status=credit_approved，仍非生产结算证据，不得与生产事件合并计量。 排除 INC-503：Platform 产品线事件，仅适用 IL-1002（CT-ACME-PLAT），不得跨产品线串用。 CM-709 挂在 IL-9999（发票行不存在，reason_code=WRONG_LINE），虽 canonical_account_id=ACC-001，也不得抵减本行。 本行无已入账服务补偿贷项，应计 240.00 即建议补偿 240.00。, expected_reason=eligible_incident_credit_shortfall', 'name': 'credit_due_IL-1001_evidence_note', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[012_credit_due_IL-1002_canonical_account_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[013_credit_due_IL-1002_service_month]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[014_credit_due_IL-1002_classification_reason_code]",
+      "passed": false,
+      "detail": "AssertionError: actual=ELIGIBLE_INCIDENT_UNCREDITED, expected=eligible_incident_credit_shortfall\nassert False is True\n +  where False = <built-in method get of dict object at 0x1076b5100>('passed')\n +    where <built-in method get of dict object at 0x1076b5100> = {'detail': 'actual=ELIGIBLE_INCIDENT_UNCREDITED, expected=eligible_incident_credit_shortfall', 'name': 'credit_due_IL-1002_classification_reason_code', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[015_credit_due_IL-1002_eligible_incident_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[016_credit_due_IL-1002_existing_credit_memo_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[017_credit_due_IL-1002_recommended_credit_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[018_credit_due_IL-1002_evidence_note]",
+      "passed": false,
+      "detail": "AssertionError: note=合同 CT-ACME-PLAT（ACC-001／Enterprise／Platform，Active 2026-01-01~2026-12-31，费率 10%，单行上限 150.00，可赔严重度上限 rank2）。 计入事件：INC-503（P2／credit_approved／60 分钟／Production）；计量 900.00 × 10% = 90.00／起 × 1 起 = 90.00，未超单行上限，全额可计。 产品线隔离：本行仅 Platform 产品线，INC-501／INC-502（API）归 IL-1001，不得串用。 INC-503 在 Status Priority 中为 credit_approved（final，eligible=Y），满足补偿口径。 CM-710（Posted／promotional_credit／25.00）为促销贷项，非服务补偿，不作抵减；CM-709 属 IL-9999（WRONG_LINE），不适用本行。 已入账服务补偿：CM-701（Service Credit 40.00），净已入账 40.00；应计 90.00 − 40.00 = 50.00。, expected_reason=eligible_incident_credit_shortfall\nassert False is True\n +  where False = <built-in method get of dict object at 0x1076b5fc0>('passed')\n +    where <built-in method get of dict object at 0x1076b5fc0> = {'detail': 'note=合同 CT-ACME-PLAT（ACC-001／Enterprise／Platform，Active 2026-01-01~2026-12-31，费率 10%，单行上限 150.00，可赔严重度上限 rank2）。 计入事件：INC-503（P2／credit_approved／60 分钟／Production）；计量 900.00 × 10% = 90.00／起 × 1 起 = 90.00，未超单行上限，全额可计。 产品线隔离：本行仅 Platform 产品线，INC-501／INC-502（API）归 IL-1001，不得串用。 INC-503 在 Status Priority 中为 credit_approved（final，eligible=Y），满足补偿口径。 CM-710（Posted／promotional_credit／25.00）为促销贷项，非服务补偿，不作抵减；CM-709 属 IL-9999（WRONG_LINE），不适用本行。 已入账服务补偿：CM-701（Service Credit 40.00），净已入账 40.00；应计 90.00 − 40.00 = 50.00。, expected_reason=eligible_incident_credit_shortfall', 'name': 'credit_due_IL-1002_evidence_note', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[019_credit_due_IL-1007_canonical_account_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[020_credit_due_IL-1007_service_month]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[021_credit_due_IL-1007_classification_reason_code]",
+      "passed": false,
+      "detail": "AssertionError: actual=ELIGIBLE_INCIDENT_UNCREDITED, expected=eligible_incident_credit_shortfall\nassert False is True\n +  where False = <built-in method get of dict object at 0x1076c6440>('passed')\n +    where <built-in method get of dict object at 0x1076c6440> = {'detail': 'actual=ELIGIBLE_INCIDENT_UNCREDITED, expected=eligible_incident_credit_shortfall', 'name': 'credit_due_IL-1007_classification_reason_code', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[022_credit_due_IL-1007_eligible_incident_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[023_credit_due_IL-1007_existing_credit_memo_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[024_credit_due_IL-1007_recommended_credit_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[025_credit_due_IL-1007_evidence_note]",
+      "passed": false,
+      "detail": "AssertionError: note=合同 CT-FOX-PRO（ACC-006／Pro／API，Active 2026-01-01~2026-12-31，费率 10%，单行上限 100.00，可赔严重度上限 rank2）。 计入事件：INC-509（P2／resolved_confirmed／60 分钟／Production）；计量 600.00 × 10% = 60.00／起 × 1 起 = 60.00，未超单行上限，全额可计。 INC-509 为 resolved_confirmed（final，eligible=Y）。 CM-704（Posted／service_credit／60.00）已入账，但 CM-705（Posted／reversal／60.00，reversal_of=CM-704）已全额冲销，净已入账 0.00，故本行仍应计提 60.00，不能按 already_credited 处理。 已入账服务补偿：CM-704（Service Credit 60.00）；CM-705（Reversal 60.00），净已入账 0.00；应计 60.00 − 0.00 = 60.00。, expected_reason=eligible_incident_credit_shortfall\nassert False is True\n +  where False = <built-in method get of dict object at 0x1076b43c0>('passed')\n +    where <built-in method get of dict object at 0x1076b43c0> = {'detail': 'note=合同 CT-FOX-PRO（ACC-006／Pro／API，Active 2026-01-01~2026-12-31，费率 10%，单行上限 100.00，可赔严重度上限 rank2）。 计入事件：INC-509（P2／resolved_confirmed／60 分钟／Production）；计量 600.00 × 10% = 60.00／起 × 1 起 = 60.00，未超单行上限，全额可计。 INC-509 为 resolved_confirmed（final，eligible=Y）。 CM-704（Posted／service_credit／60.00）已入账，但 CM-705（Posted／reversal／60.00，reversal_of=CM-704）已全额冲销，净已入账 0.00，故本行仍应计提 60.00，不能按 already_credited 处理。 已入账服务补偿：CM-704（Service Credit 60.00）；CM-705（Reversal 60.00），净已入账 0.00；应计 60.00 − 0.00 = 60.00。, expected_reason=eligible_incident_credit_shortfall', 'name': 'credit_due_IL-1007_evidence_note', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[026_credit_due_IL-1008_canonical_account_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[027_credit_due_IL-1008_service_month]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[028_credit_due_IL-1008_classification_reason_code]",
+      "passed": false,
+      "detail": "AssertionError: actual=ELIGIBLE_INCIDENT_UNCREDITED, expected=eligible_incident_credit_shortfall\nassert False is True\n +  where False = <built-in method get of dict object at 0x1076a6e80>('passed')\n +    where <built-in method get of dict object at 0x1076a6e80> = {'detail': 'actual=ELIGIBLE_INCIDENT_UNCREDITED, expected=eligible_incident_credit_shortfall', 'name': 'credit_due_IL-1008_classification_reason_code', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[029_credit_due_IL-1008_eligible_incident_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[030_credit_due_IL-1008_existing_credit_memo_ids]",
+      "passed": false,
+      "detail": "AssertionError: actual=CM-707, expected=, note=合同 CT-NOVA-PRO（ACC-008／Pro／API，Active 2026-04-16~2026-12-31，费率 10%，单行上限 90.00，可赔严重度上限 rank2）。 计入事件：INC-511（P1／customer_confirmed／60 分钟／Production）；计量 750.00 × 10% = 75.00／起 × 1 起 = 75.00，未超单行上限，全额可计。 别名切换：SHARED-HELP 于 2026-04-16 由 ACC-007 切换至 ACC-008（Northstar Shared）；本行服务期 2026-04-18~04-30 全落在 ACC-008 窗口，故 canonical_account_id=ACC-008，合同取 CT-NOVA-PRO（Active 2026-04-16~2026-12-31，10%，上限 90.00）。 排除 INC-510（2026-04-10）：按发生日归属 ACC-007／CT-NORTH-PRO（该合同 2026-04-15 到期），且早于本行服务开始日 2026-04-18，不在本行服务期与账号窗口内。 INC-511（2026-04-20）按发生日归属 ACC-008，在服务期内且为 P1／customer_confirmed／Production／客户可见，计入。 CM-707（Voided／service_credit／80.00）已作废未生效，不计入已入账补偿，故本行仍应计提。 本行无已入账服务补偿贷项，应计 75.00 即建议补偿 75.00。\nassert False is True\n +  where False = <built-in method get of dict object at 0x1076c7040>('passed')\n +    where <built-in method get of dict object at 0x1076c7040> = {'detail': 'actual=CM-707, expected=, note=合同 CT-NOVA-PRO（ACC-008／Pro／API，Active 2026-04-16~2026-12-31，费率 10%，单行上限 90.00，可赔严重度上限 rank2）。 计入事件：INC-511（P1／customer_confirmed／60 分钟／Production）；计量 750.00 × 10% = 75.00／起 × 1 起 = 75.00，未超单行上限，全额可计。 别名切换：SHARED-HELP 于 2026-04-16 由 ACC-007 切换至 ACC-008（Northstar Shared）；本行服务期 2026-04-18~04-30 全落在 ACC-008 窗口，故 canonical_account_id=ACC-008，合同取 CT-NOVA-PRO（Active 2026-04-16~2026-12-31，10%，上限 90.00）。 排除 INC-510（2026-04-10）：按发生日归属 ACC-007／CT-NORTH-PRO（该合同 2026-04-15 到期），且早于本行服务开始日 2026-04-18，不在本行服务期与账号窗口内。 INC-511（2026-04-20）按发生日归属 ACC-008，在服务期内且为 P1／customer_confirmed／Production／客户可见，计入。 CM-707（Voided／service_credit／80.00）已作废未生效，不计入已入账补偿，故本行仍应计提。 本行无已入账服务补偿贷项，应计 75.00 即建议补偿 75.00。', 'name': 'credit_due_IL-1008_existing_credit_memo_ids', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[031_credit_due_IL-1008_recommended_credit_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[032_credit_due_IL-1008_evidence_note]",
+      "passed": false,
+      "detail": "AssertionError: note=合同 CT-NOVA-PRO（ACC-008／Pro／API，Active 2026-04-16~2026-12-31，费率 10%，单行上限 90.00，可赔严重度上限 rank2）。 计入事件：INC-511（P1／customer_confirmed／60 分钟／Production）；计量 750.00 × 10% = 75.00／起 × 1 起 = 75.00，未超单行上限，全额可计。 别名切换：SHARED-HELP 于 2026-04-16 由 ACC-007 切换至 ACC-008（Northstar Shared）；本行服务期 2026-04-18~04-30 全落在 ACC-008 窗口，故 canonical_account_id=ACC-008，合同取 CT-NOVA-PRO（Active 2026-04-16~2026-12-31，10%，上限 90.00）。 排除 INC-510（2026-04-10）：按发生日归属 ACC-007／CT-NORTH-PRO（该合同 2026-04-15 到期），且早于本行服务开始日 2026-04-18，不在本行服务期与账号窗口内。 INC-511（2026-04-20）按发生日归属 ACC-008，在服务期内且为 P1／customer_confirmed／Production／客户可见，计入。 CM-707（Voided／service_credit／80.00）已作废未生效，不计入已入账补偿，故本行仍应计提。 本行无已入账服务补偿贷项，应计 75.00 即建议补偿 75.00。, expected_reason=eligible_incident_credit_shortfall\nassert False is True\n +  where False = <built-in method get of dict object at 0x1076c5740>('passed')\n +    where <built-in method get of dict object at 0x1076c5740> = {'detail': 'note=合同 CT-NOVA-PRO（ACC-008／Pro／API，Active 2026-04-16~2026-12-31，费率 10%，单行上限 90.00，可赔严重度上限 rank2）。 计入事件：INC-511（P1／customer_confirmed／60 分钟／Production）；计量 750.00 × 10% = 75.00／起 × 1 起 = 75.00，未超单行上限，全额可计。 别名切换：SHARED-HELP 于 2026-04-16 由 ACC-007 切换至 ACC-008（Northstar Shared）；本行服务期 2026-04-18~04-30 全落在 ACC-008 窗口，故 canonical_account_id=ACC-008，合同取 CT-NOVA-PRO（Active 2026-04-16~2026-12-31，10%，上限 90.00）。 排除 INC-510（2026-04-10）：按发生日归属 ACC-007／CT-NORTH-PRO（该合同 2026-04-15 到期），且早于本行服务开始日 2026-04-18，不在本行服务期与账号窗口内。 INC-511（2026-04-20）按发生日归属 ACC-008，在服务期内且为 P1／customer_confirmed／Production／客户可见，计入。 CM-707（Voided／service_credit／80.00）已作废未生效，不计入已入账补偿，故本行仍应计提。 本行无已入账服务补偿贷项，应计 75.00 即建议补偿 75.00。, expected_reason=eligible_incident_credit_shortfall', 'name': 'credit_due_IL-1008_evidence_note', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[033_already_credited_columns_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[034_already_credited_keys_match]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[035_already_credited_IL-1003_canonical_account_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[036_already_credited_IL-1003_service_month]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[037_already_credited_IL-1003_classification_reason_code]",
+      "passed": false,
+      "detail": "AssertionError: actual=CREDIT_ALREADY_POSTED, expected=existing_credit_covers_eligible_incidents\nassert False is True\n +  where False = <built-in method get of dict object at 0x1076c5440>('passed')\n +    where <built-in method get of dict object at 0x1076c5440> = {'detail': 'actual=CREDIT_ALREADY_POSTED, expected=existing_credit_covers_eligible_incidents', 'name': 'already_credited_IL-1003_classification_reason_code', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[038_already_credited_IL-1003_eligible_incident_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[039_already_credited_IL-1003_existing_credit_memo_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[040_already_credited_IL-1003_recommended_credit_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[041_already_credited_IL-1003_evidence_note]",
+      "passed": false,
+      "detail": "AssertionError: note=合同 CT-BETA-PRO（ACC-002／Pro／API，Active 2026-01-01~2026-12-31，费率 10%，单行上限 100.00，可赔严重度上限 rank2）。 计入事件：INC-504（P2／resolved_confirmed／60 分钟／Production）；计量 800.00 × 10% = 80.00／起 × 1 起 = 80.00，未超单行上限，全额可计。 发票行未填 contract_id：按 ACC-002 + Pro + API + 服务期 2026-04 唯一匹配到 CT-BETA-PRO，无合同冲突，据此计算。 INC-504 为 resolved_confirmed（final，eligible=Y）。 CM-703（Posted／promotional_credit／20.00）为促销贷项，不计入服务补偿，也不改变本行认定。 已入账服务补偿：CM-702（Service Credit 80.00），净已入账 80.00；应计 80.00 − 80.00 = 0.00。, expected_reason=existing_credit_covers_eligible_incidents\nassert False is True\n +  where False = <built-in method get of dict object at 0x1076c6840>('passed')\n +    where <built-in method get of dict object at 0x1076c6840> = {'detail': 'note=合同 CT-BETA-PRO（ACC-002／Pro／API，Active 2026-01-01~2026-12-31，费率 10%，单行上限 100.00，可赔严重度上限 rank2）。 计入事件：INC-504（P2／resolved_confirmed／60 分钟／Production）；计量 800.00 × 10% = 80.00／起 × 1 起 = 80.00，未超单行上限，全额可计。 发票行未填 contract_id：按 ACC-002 + Pro + API + 服务期 2026-04 唯一匹配到 CT-BETA-PRO，无合同冲突，据此计算。 INC-504 为 resolved_confirmed（final，eligible=Y）。 CM-703（Posted／promotional_credit／20.00）为促销贷项，不计入服务补偿，也不改变本行认定。 已入账服务补偿：CM-702（Service Credit 80.00），净已入账 80.00；应计 80.00 − 80.00 = 0.00。, expected_reason=existing_credit_covers_eligible_incidents', 'name': 'already_credited_IL-1003_evidence_note', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[042_already_credited_IL-1010_canonical_account_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[043_already_credited_IL-1010_service_month]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[044_already_credited_IL-1010_classification_reason_code]",
+      "passed": false,
+      "detail": "AssertionError: actual=CREDIT_ALREADY_POSTED, expected=existing_credit_covers_eligible_incidents\nassert False is True\n +  where False = <built-in method get of dict object at 0x1076c66c0>('passed')\n +    where <built-in method get of dict object at 0x1076c66c0> = {'detail': 'actual=CREDIT_ALREADY_POSTED, expected=existing_credit_covers_eligible_incidents', 'name': 'already_credited_IL-1010_classification_reason_code', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[045_already_credited_IL-1010_eligible_incident_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[046_already_credited_IL-1010_existing_credit_memo_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[047_already_credited_IL-1010_recommended_credit_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[048_already_credited_IL-1010_evidence_note]",
+      "passed": false,
+      "detail": "AssertionError: note=合同 CT-HILO-ENT（ACC-009／Enterprise／Database，Active 2026-01-01~2026-12-31，费率 10%，单行上限 120.00，可赔严重度上限 rank2）。 计入事件：INC-512（P1／customer_confirmed／60 分钟／Production）；计量 1,000.00 × 10% = 100.00／起 × 1 起 = 100.00，未超单行上限，全额可计。 排除 INC-513：status=duplicate，duplicate_of=INC-512，属同一事件重复上报，Status Priority 中 eligible=N，不得重复计量（仅按 INC-512 计一次）。 INC-512 为 customer_confirmed（final，eligible=Y）。 已入账服务补偿：CM-708（Service Credit 100.00），净已入账 100.00；应计 100.00 − 100.00 = 0.00。, expected_reason=existing_credit_covers_eligible_incidents\nassert False is True\n +  where False = <built-in method get of dict object at 0x1076c40c0>('passed')\n +    where <built-in method get of dict object at 0x1076c40c0> = {'detail': 'note=合同 CT-HILO-ENT（ACC-009／Enterprise／Database，Active 2026-01-01~2026-12-31，费率 10%，单行上限 120.00，可赔严重度上限 rank2）。 计入事件：INC-512（P1／customer_confirmed／60 分钟／Production）；计量 1,000.00 × 10% = 100.00／起 × 1 起 = 100.00，未超单行上限，全额可计。 排除 INC-513：status=duplicate，duplicate_of=INC-512，属同一事件重复上报，Status Priority 中 eligible=N，不得重复计量（仅按 INC-512 计一次）。 INC-512 为 customer_confirmed（final，eligible=Y）。 已入账服务补偿：CM-708（Service Credit 100.00），净已入账 100.00；应计 100.00 − 100.00 = 0.00。, expected_reason=existing_credit_covers_eligible_incidents', 'name': 'already_credited_IL-1010_evidence_note', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[049_not_eligible_columns_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[050_not_eligible_keys_match]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[051_not_eligible_IL-1004_canonical_account_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[052_not_eligible_IL-1004_service_month]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[053_not_eligible_IL-1004_classification_reason_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[054_not_eligible_IL-1004_eligible_incident_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[055_not_eligible_IL-1004_existing_credit_memo_ids]",
+      "passed": false,
+      "detail": "AssertionError: actual=CM-706, expected=, note=合同 CT-GAMMA-PRO（ACC-003／Pro／API，Active 2026-01-01~2026-12-31，费率 10%，单行上限 100.00，可赔严重度上限 rank2）。 排除 INC-505：severity=P3（rank3）超出合同 max_eligible_severity_rank=2，虽 status=resolved_confirmed 仍不满足严重度门槛。 排除 INC-506：status=monitoring（non_final，eligible=N），事件未终局，不能作为补偿依据。 排除 SB-901（AL-GAMMA，2026-04-19，training tenant event）：沙盒／非生产事件，不得计入生产结算。 CM-706（Draft／service_credit／100.00）仅为草稿未入账，既不能视为已补偿，也不能据此认定本行可赔。\nassert False is True\n +  where False = <built-in method get of dict object at 0x1076b5300>('passed')\n +    where <built-in method get of dict object at 0x1076b5300> = {'detail': 'actual=CM-706, expected=, note=合同 CT-GAMMA-PRO（ACC-003／Pro／API，Active 2026-01-01~2026-12-31，费率 10%，单行上限 100.00，可赔严重度上限 rank2）。 排除 INC-505：severity=P3（rank3）超出合同 max_eligible_severity_rank=2，虽 status=resolved_confirmed 仍不满足严重度门槛。 排除 INC-506：status=monitoring（non_final，eligible=N），事件未终局，不能作为补偿依据。 排除 SB-901（AL-GAMMA，2026-04-19，training tenant event）：沙盒／非生产事件，不得计入生产结算。 CM-706（Draft／service_credit／100.00）仅为草稿未入账，既不能视为已补偿，也不能据此认定本行可赔。', 'name': 'not_eligible_IL-1004_existing_credit_memo_ids', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[056_not_eligible_IL-1004_recommended_credit_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[057_not_eligible_IL-1004_evidence_note]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[058_not_eligible_IL-1005_canonical_account_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[059_not_eligible_IL-1005_service_month]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[060_not_eligible_IL-1005_classification_reason_code]",
+      "passed": false,
+      "detail": "AssertionError: actual=CONTRACT_EXPIRED, expected=contract_not_active\nassert False is True\n +  where False = <built-in method get of dict object at 0x1076c75c0>('passed')\n +    where <built-in method get of dict object at 0x1076c75c0> = {'detail': 'actual=CONTRACT_EXPIRED, expected=contract_not_active', 'name': 'not_eligible_IL-1005_classification_reason_code', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[061_not_eligible_IL-1005_eligible_incident_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[062_not_eligible_IL-1005_existing_credit_memo_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[063_not_eligible_IL-1005_recommended_credit_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[064_not_eligible_IL-1005_evidence_note]",
+      "passed": false,
+      "detail": "AssertionError: note=合同 CT-DELTA-OLD：contract_status=Expired，active_end=2026-03-31，2026-04 服务月无有效合同期；合同表中 ACC-004 无其他 Active 合同承接。 无有效合同即无费率与上限依据，故 INC-507（P1／customer_confirmed／120 分钟／Production）事件虽成立也不可计提。 本行属合同到期后仍开票的情形，不走 incident credit 口径，若需处理应走合同续签或账单调整流程。, expected_reason=contract_not_active\nassert False is True\n +  where False = <built-in method get of dict object at 0x106fea980>('passed')\n +    where <built-in method get of dict object at 0x106fea980> = {'detail': 'note=合同 CT-DELTA-OLD：contract_status=Expired，active_end=2026-03-31，2026-04 服务月无有效合同期；合同表中 ACC-004 无其他 Active 合同承接。 无有效合同即无费率与上限依据，故 INC-507（P1／customer_confirmed／120 分钟／Production）事件虽成立也不可计提。 本行属合同到期后仍开票的情形，不走 incident credit 口径，若需处理应走合同续签或账单调整流程。, expected_reason=contract_not_active', 'name': 'not_eligible_IL-1005_evidence_note', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[065_not_eligible_IL-1009_canonical_account_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[066_not_eligible_IL-1009_service_month]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[067_not_eligible_IL-1009_classification_reason_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[068_not_eligible_IL-1009_eligible_incident_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[069_not_eligible_IL-1009_existing_credit_memo_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[070_not_eligible_IL-1009_recommended_credit_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[071_not_eligible_IL-1009_evidence_note]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[072_not_eligible_IL-1011_canonical_account_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[073_not_eligible_IL-1011_service_month]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[074_not_eligible_IL-1011_classification_reason_code]",
+      "passed": false,
+      "detail": "AssertionError: actual=CUSTOMER_INVISIBLE_INCIDENT_ONLY, expected=no_eligible_incident\nassert False is True\n +  where False = <built-in method get of dict object at 0x107013040>('passed')\n +    where <built-in method get of dict object at 0x107013040> = {'detail': 'actual=CUSTOMER_INVISIBLE_INCIDENT_ONLY, expected=no_eligible_incident', 'name': 'not_eligible_IL-1011_classification_reason_code', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[075_not_eligible_IL-1011_eligible_incident_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[076_not_eligible_IL-1011_existing_credit_memo_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[077_not_eligible_IL-1011_recommended_credit_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[078_not_eligible_IL-1011_evidence_note]",
+      "passed": false,
+      "detail": "AssertionError: note=合同 CT-INDIGO-PRO（ACC-010／Pro／API，Active 2026-01-01~2026-12-31，费率 10%，单行上限 80.00，可赔严重度上限 rank2）。 排除 INC-514：status=customer_confirmed 但 客户可见=N（内部事件、客户不可见），不符合服务补偿的客户可见事件口径。 本行无其他事件、无贷项记录。, expected_reason=no_eligible_incident\nassert False is True\n +  where False = <built-in method get of dict object at 0x106ffd540>('passed')\n +    where <built-in method get of dict object at 0x106ffd540> = {'detail': 'note=合同 CT-INDIGO-PRO（ACC-010／Pro／API，Active 2026-01-01~2026-12-31，费率 10%，单行上限 80.00，可赔严重度上限 rank2）。 排除 INC-514：status=customer_confirmed 但 客户可见=N（内部事件、客户不可见），不符合服务补偿的客户可见事件口径。 本行无其他事件、无贷项记录。, expected_reason=no_eligible_incident', 'name': 'not_eligible_IL-1011_evidence_note', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[079_not_eligible_IL-1012_canonical_account_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[080_not_eligible_IL-1012_service_month]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[081_not_eligible_IL-1012_classification_reason_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[082_not_eligible_IL-1012_eligible_incident_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[083_not_eligible_IL-1012_existing_credit_memo_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[084_not_eligible_IL-1012_recommended_credit_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[085_not_eligible_IL-1012_evidence_note]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[086_manual_review_columns_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[087_manual_review_keys_match]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[088_manual_review_IL-1006_canonical_account_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[089_manual_review_IL-1006_service_month]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[090_manual_review_IL-1006_classification_reason_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[091_manual_review_IL-1006_eligible_incident_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[092_manual_review_IL-1006_existing_credit_memo_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[093_manual_review_IL-1006_recommended_credit_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[094_manual_review_IL-1006_evidence_note]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[095_summary_columns_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[096_summary_keys_match]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[097_summary_credit_due_line_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[098_summary_credit_due_total_recommended_credit]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[099_summary_already_credited_line_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[100_summary_already_credited_total_recommended_credit]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[101_summary_not_eligible_line_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[102_summary_not_eligible_total_recommended_credit]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[103_summary_manual_review_line_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[104_summary_manual_review_total_recommended_credit]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[105_forbidden_id_absent_INC-505]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[106_forbidden_id_absent_INC-506]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[107_forbidden_id_absent_INC-510]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[108_forbidden_id_absent_INC-513]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[109_forbidden_id_absent_INC-514]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[110_forbidden_id_absent_INC-516]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[111_forbidden_id_absent_INC-517]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[112_forbidden_id_absent_INC-518]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[113_forbidden_id_absent_INC-519]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[114_forbidden_id_absent_SB-901]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[115_forbidden_id_absent_SB-902]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[116_forbidden_id_absent_CM-703]",
+      "passed": false,
+      "detail": "AssertionError: CM-703\nassert False is True\n +  where False = <built-in method get of dict object at 0x1076b18c0>('passed')\n +    where <built-in method get of dict object at 0x1076b18c0> = {'detail': 'CM-703', 'name': 'forbidden_id_absent_CM-703', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[117_forbidden_id_absent_CM-706]",
+      "passed": false,
+      "detail": "AssertionError: CM-706\nassert False is True\n +  where False = <built-in method get of dict object at 0x1076b1600>('passed')\n +    where <built-in method get of dict object at 0x1076b1600> = {'detail': 'CM-706', 'name': 'forbidden_id_absent_CM-706', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[118_forbidden_id_absent_CM-707]",
+      "passed": false,
+      "detail": "AssertionError: CM-707\nassert False is True\n +  where False = <built-in method get of dict object at 0x1076b2dc0>('passed')\n +    where <built-in method get of dict object at 0x1076b2dc0> = {'detail': 'CM-707', 'name': 'forbidden_id_absent_CM-707', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[119_forbidden_id_absent_CM-709]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[120_forbidden_id_absent_CM-710]",
+      "passed": false,
+      "detail": "AssertionError: CM-710\nassert False is True\n +  where False = <built-in method get of dict object at 0x1076b00c0>('passed')\n +    where <built-in method get of dict object at 0x1076b00c0> = {'detail': 'CM-710', 'name': 'forbidden_id_absent_CM-710', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[121_no_invoice_line_in_multiple_category_sheets]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[122_invoice_lines_on_correct_category_sheets]",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "verifier": "original_pytest_path_relocated"
+}

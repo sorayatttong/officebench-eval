@@ -1,0 +1,28 @@
+{
+  "case": "pdf_001",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718244936ec6553b2bbb2bcb1bdf9627ab55f9f6458373e",
+  "submission_sha256": "5421871d44949fc9e4534a15b64859455c5df7752c16e1b7dc3f849277e3932b",
+  "elapsed_seconds": 2.668,
+  "usage": {
+    "completion_tokens": 115,
+    "prompt_tokens": 1510,
+    "total_tokens": 1625,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pdf_001-R01",
+      "verdict": "pass",
+      "location": "/root/submission/final_answer.txt 第1-6行",
+      "reason": "交付严格按6行模板输出，六个字段与PDF第1页内容一致：Vendor为Polar Mechanical Services Ltd.，Quote Ref为Q-7741-R2，含选项总额$54,400（表格'Quoted total including options'行），交付窗口、18个月质保及联系人邮箱均与原文相符，仅做信息提取，无冲突。"
+    }
+  ]
+}

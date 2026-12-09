@@ -1,0 +1,28 @@
+{
+  "case": "word_008",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718304645a55ca27c1f8284dab197b5d3e38acb65a587e4",
+  "submission_sha256": "20c41de0ce529a60754b776a9a7410838d910e2fb6728fecfb53e7265484dce2",
+  "elapsed_seconds": 5.155,
+  "usage": {
+    "completion_tokens": 214,
+    "prompt_tokens": 1423,
+    "total_tokens": 1637,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "word_008-R01",
+      "verdict": "pass",
+      "location": "/root/submission/final_answer.txt 第1-4行；对照原始材料 word_008_policy_conflict_reasoning_seed.docx 第3、5、7、9行",
+      "reason": "交付物严格使用题面要求的四行模板，依次为 Statement A、Statement B、Final rule、Why。第1行准确引用第5行的临时豁免声明，第2行准确引用第3行的财务审批规则并说明第7行供应商联系人名单要求，第4行准确引用第9行的最终更正。第3行据此明确最终规则：安装前必须完成财务审批，临时豁免不能替代审批，且供应商联系人名单也须完整。内容识别了豁免路径与财务审批前置要求之间的冲突，并以最终更正解决冲突，未超出文档一致性推理范围，与原始材料一致。"
+    }
+  ]
+}

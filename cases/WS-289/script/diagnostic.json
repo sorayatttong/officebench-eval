@@ -1,0 +1,18 @@
+{
+  "id": "WS-289",
+  "group": "workspace",
+  "scene": "智能写作",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "2015 年 Q1 服装电商运营全景分析报告.md": "40e867c43aa695c66d16a24c8f3cbe706fa226697cff1665563e4b1b0ca40563"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked",
+  "passed": 65,
+  "checks": 67,
+  "detail": null,
+  "elapsed_seconds": 0.056
+}

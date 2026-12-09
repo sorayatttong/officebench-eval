@@ -1,0 +1,40 @@
+{
+  "case": "DW-006",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217965535337370abef843717a049b367df527ee7bcb355442ca",
+  "submission_sha256": "3c299d11842f3ade54e3a2503366ca4ee9ec7e1dfe5d06fbe7d53e2be40f3bcf",
+  "elapsed_seconds": 26.354,
+  "usage": {
+    "completion_tokens": 921,
+    "prompt_tokens": 31116,
+    "total_tokens": 32037,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "operational_tips_are_evidence_grounded",
+      "verdict": "pass",
+      "location": "service_channel_daily_report.md 第92-103行“需要关注的运营提示”，并与第111-129行“明细审计表”、第139-168行排除记录表交叉核对",
+      "reason": "题面要求运营提示引用公开数据中的状态、进展、due/responded 字段、重复更新、状态反转、别名合并或排除原因，不得编造未公开 SLA 或 live-system 结论。交付的8条提示均指向具体工单、工单组或排除/别名情形：第96行列明 TCK-CS-3101、3116、3117 的窗口外回填及当日保留状态；第97行列明4个 resolved 后 reopened/继续处理工单；第98-100行给出等待居民/外部协同、due_at 与 last_responded_at 比对、first_response_at 为空的具体清单；第101-103行说明别名合并、近名服务台/通道排除和单条 closed 记录。时间方向与 CSV 可见事实一致，例如第99行 TCK-CS-3113 的 due_at 2026-05-18 17:00 早于 last_responded_at 18:20:00，TCK-CS-3117 的 due_at 22:00 早于 last_responded_at 22:31:00；第94、99行还明确不作 SLA 违约或罚分推导。建议复核、回访、协同跟进和核对漏填均能从所示事实直接支持，未引入隐藏阈值、外部系统事实或虚构处理主体。"
+    },
+    {
+      "id": "report_sections_are_state_consistent",
+      "verdict": "pass",
+      "location": "service_channel_daily_report.md 第17-37行“今日总览”、第57-90行“状态与进展摘要”、第92-103行运营提示、第109-129行明细审计表及第131-174行“排除与去重说明”",
+      "reason": "题面要求以窗口内末次合格更新确定当前状态和进展，窗口外 snapshot/CSV 更新只能作为排除或说明，别名须先并入 canonical key。交付各节对此保持一致：TCK-CS-3101 在摘要和明细中均为 resolved/100%，latest eligible update 均为 R-003（2026-05-18 17:40:03），R-004 的 reopened/70 仅列为窗口外记录；TCK-CS-3117 均为 pending_external/90%，R-052 closed 仅列为窗口外；TCK-CS-3116 均为 reopened/70%，末次均为 R-046（18:42:09），R-047 in_progress/80 未覆盖当日。别名说明在第101、113、135-136行一致采用 east-manual:TCK-CS-3116 并入 east:TCK-CS-3116，窗口内合格记录均为 R-043、R-044、R-045、R-046，canonical ticket_id 为 TCK-CS-3116。总览的19个唯一工单、14个未闭环类、3个 resolved、2个 closed 与第63-71行状态分布及明细相互吻合，未发现同一工单跨节状态、进展或末次更新无解释冲突。"
+    },
+    {
+      "id": "reader_ready_markdown_daily_report_style",
+      "verdict": "pass",
+      "location": "service_channel_daily_report.md 全文，重点为第1-17行标题与范围、第17-90行总览和汇总、第92-103行运营提示、第105-129行明细审计表、第131-174行排除与去重说明",
+      "reason": "题面要求输出中文 Markdown 日报，并按范围与数据来源、今日总览、分类汇总、状态与进展摘要、运营提示、明细审计表、排除与去重说明组织。交付采用完整的一级/二级/三级标题、项目符号和多张 Markdown 表格，先给范围与核心结论，再提供分类、状态、进展和优先级汇总，随后列出可执行提示、逐工单审计明细及分类排除表，层次清晰，便于运营读者先读总览再追溯 record_id/source_row。正文是最终日报，不含助手生成过程、工具调用叙述、调试记录、计算草稿、占位符或未完成模板残留。"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "case": "WS-386",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "WS-386-J05",
+      "verdict": "pass",
+      "location": "决策确认表.xlsx：工作表「决策确认表」H列（原文定位）、M列（支撑证据）；「风险登记」F/G列；「数字复核」D/E列；「说明与来源」A4:E11 来源索引表",
+      "reason": "决策确认表每条决策均在 H 列给出定位（如 DEC-01 H5='S1 L27–32'、DEC-06 H10='S2 L23–26'），M 列给出支撑证据来源（S4/S5/S6 对应数据）；风险登记与数字复核同样逐条标注 S1–S7 及行号/工作表名。S1–S7 编号在同一工作簿「说明与来源」表 A5:B11 中逐一映射到具体原始文件名（S1=D1_上午场_转写稿.txt、S4=DAU行为日志_2025Q4-2026Q1.xlsx 等），且部分条目直接写出完整文件名（如风险登记 H5 的 raw/analytics/技术性能日志_2026-02.csv、不可验证清单 C5 的 raw/meeting/D1_下午场_转写稿.txt）。因此每个结论均可通过工作簿内的来源索引回溯到具体原始文件名，满足评分点要求。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 455,
+    "prompt_tokens": 55528,
+    "total_tokens": 55983,
+    "prompt_tokens_details": {
+      "cached_tokens": 55296
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 162
+    }
+  },
+  "elapsed_seconds": 11.272,
+  "attempts": []
+}

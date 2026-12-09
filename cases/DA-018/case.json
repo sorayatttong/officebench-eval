@@ -1,0 +1,54 @@
+{
+ "id": "DA-018",
+ "scene": "数据分析",
+ "status": "scored",
+ "rule_score": {
+  "passed": 302,
+  "total": 342,
+  "pct": 88.3,
+  "invalid_checks": []
+ },
+ "judge_score": {
+  "points": 14,
+  "passed": 13,
+  "unresolved": 0,
+  "score": 18.6,
+  "low": 18.6,
+  "high": 18.6,
+  "ids": [
+   "allocation_note_text_contains_supplier_policy_ratio_and_adjustments",
+   "allocation_notes_name_policy_contract_and_supplier_context",
+   "detail_summary_semantic_consistency",
+   "warranty_summary_counts_include_recoverable_and_review_claims",
+   "expanded_summary_uses_same_scope_as_details",
+   "artifact_contains_task_specific_evidence_not_placeholders",
+   "excluded_or_duplicate_items_are_not_overclaimed",
+   "recovery_formula_components_are_visible",
+   "warranty_contract_override_application_order_visible",
+   "warranty_duplicate_recovery_uses_booked_only_and_routes_covered_claims_to_review",
+   "warranty_event_chain_closure_fields_visible_for_review_rows",
+   "warranty_nonadopted_supplier_evidence_is_excluded_from_allocation",
+   "warranty_split_allocations_show_supplier_cost_ratio_and_recovery",
+   "workbook_matches_recovery_allocation"
+  ]
+ },
+ "final_score": {
+  "score": 89.2,
+  "low": null,
+  "high": null
+ },
+ "formal_combined": null,
+ "judge_status": "not_frozen",
+ "rule_status": "checked",
+ "group": "workbuddy",
+ "lane": "pilot_candidate",
+ "script_files": [
+  "script/local_verdict.json",
+  "script/diagnostic.json"
+ ],
+ "judge_files": [
+  "judge/kimi.json",
+  "judge/glm.json",
+  "judge/coverage.json"
+ ]
+}

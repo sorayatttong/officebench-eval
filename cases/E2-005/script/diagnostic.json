@@ -1,0 +1,18 @@
+{
+  "id": "E2-005",
+  "group": "officeedit",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "edited.xlsx": "013530b223601fe8fa53f4c1db28719e2ac54fa3962e0c14fe286d5de173be05"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked",
+  "passed": 4,
+  "checks": 4,
+  "detail": "",
+  "elapsed_seconds": 0.033
+}

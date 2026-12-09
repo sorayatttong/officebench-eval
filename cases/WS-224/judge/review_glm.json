@@ -1,0 +1,26 @@
+{
+  "case": "WS-224",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "WS-224-J17",
+      "verdict": "pass",
+      "location": "保障进展.xlsx：总览!B10/C10、部门保障进展!G14/J14、D28/G28、G17/J17、J29",
+      "reason": "题面要求总结稳定性专项的问题。交付中：①大型项目X人力调整导致延迟——部门保障进展!J14「人力不足是多项工作延期（热点演练0%、工具B延迟、依赖治理停滞）的共性原因」、J15「大型项目X占用人力导致工具B延迟」；②Q1发生1例P级事故——D28「1例P级事故归因与整改」、G28完整归因（SaaS机房数据库代理负载临界叠加迁移与高峰流量致雪崩），总览!C10亦列明；③红蓝/热点演练完成率0%——G17「Q1 热点演练与强弱依赖演练完成率均为0%，因大型项目X人力占用整体推迟至Q2」、J17「Q1完成率0%」。此外还覆盖4个CaseStudy暴露的架构缺陷、限流预案缺失、监控缺失、演练SOP缺失（J29）、变更回滚/hotfix分析（J16）、人力瓶颈（J14）等，问题项数量与内容均满足「等8项问题」的覆盖要求。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 437,
+    "prompt_tokens": 44296,
+    "total_tokens": 44733,
+    "prompt_tokens_details": {
+      "cached_tokens": 44032
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 143
+    }
+  },
+  "elapsed_seconds": 8.309,
+  "attempts": []
+}

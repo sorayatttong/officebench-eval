@@ -1,0 +1,26 @@
+{
+  "case": "L4-070",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "L4-070-R01",
+      "verdict": "pass",
+      "location": "/root/submission/..._lease_abstract_memo.docx（第3、4、5、7、8节）与 ..._obligation_calendar.xlsx（Obligation Calendar、CAM Cap Review、Reconciliation、Rules、Internal Strategy 各表）",
+      "reason": "两份交付件均已写入 /root/submission。续约通知窗口已更正为 2028-07-01 至 2028-09-30（备忘录第3节及第21段；工作簿 Obligation Calendar!D4/D5、Reconciliation!E4），并明确 2028-10-31 为被取代的草稿日期。Obligation Calendar A4:A8 恰好列示五项公开义务（两个续约日期、CAM 异议截止 2026-08-15、保险证明 2027-01-15、销售报告 2026-07-10）。CAM Cap Review 表以公式计算上限 $44,100（B11=ROUND(CAM_Base_2024*(1+CAM_Cap_Rate),2)）并标记超限 $2,800（B13，含条件格式 B13 标红），与备忘录第5节一致。工作簿保留公式（I4:I8、J4:J8 等）、条件格式（I4:I8、H4:H8、B13）、隐藏的 Rules 与 Internal Strategy 表及定义名称（Report_Date、CAM_Base_2024 等）。公开表与备忘录均未出现 INT-900、$22,000 续约底线、walk-away、option leverage 或 landlord pressure plan 等内容，仅在隐藏 Internal Strategy 表中保留。数据验证与打印区域未在提取内容中直接体现，但其余全部明确要求均已核实且与原始材料一致，无冲突。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 572,
+    "prompt_tokens": 8124,
+    "total_tokens": 8696,
+    "prompt_tokens_details": {
+      "cached_tokens": 8000
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 169
+    }
+  },
+  "elapsed_seconds": 9.814,
+  "attempts": []
+}

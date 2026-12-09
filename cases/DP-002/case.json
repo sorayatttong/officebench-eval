@@ -1,0 +1,45 @@
+{
+ "id": "DP-002",
+ "scene": "文档处理",
+ "status": "scored",
+ "rule_score": {
+  "passed": 105,
+  "total": 120,
+  "pct": 87.5,
+  "invalid_checks": []
+ },
+ "judge_score": {
+  "points": 5,
+  "passed": 5,
+  "unresolved": 0,
+  "score": 20.0,
+  "low": 20.0,
+  "high": 20.0,
+  "ids": [
+   "triangulation_clarity_across_visible_artifacts",
+   "recommendation_actionability_grounded_in_visible_evidence",
+   "triage_consistency_and_handoff_clarity",
+   "unsupported_speculation_avoidance",
+   "unresolved_blocker_clarity"
+  ]
+ },
+ "final_score": {
+  "score": 90.0,
+  "low": null,
+  "high": null
+ },
+ "formal_combined": null,
+ "judge_status": "not_frozen",
+ "rule_status": "checked",
+ "group": "workbuddy",
+ "lane": "pilot_candidate",
+ "script_files": [
+  "script/local_verdict.json",
+  "script/diagnostic.json"
+ ],
+ "judge_files": [
+  "judge/kimi.json",
+  "judge/glm.json",
+  "judge/coverage.json"
+ ]
+}

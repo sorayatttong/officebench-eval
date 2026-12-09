@@ -1,0 +1,18 @@
+{
+  "id": "pptc_001",
+  "group": "docops",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/pptc_001_retheme_restyle_and_realign_seed.pptx": "77b531449f21d9052a41ee716821f7ce25fc2f73add0df12493246c257323691"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 0,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 3.094
+}

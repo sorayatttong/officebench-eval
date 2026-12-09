@@ -1,0 +1,28 @@
+{
+  "case": "L4-057",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718417710bfe35b6525b6a24c7ddbea7b420bd5584bd727",
+  "submission_sha256": "ad034dbbef4eeb27cdc3f68aed34696710ec705f922d8c29cf9abf84517b69cb",
+  "elapsed_seconds": 8.596,
+  "usage": {
+    "completion_tokens": 323,
+    "prompt_tokens": 2933,
+    "total_tokens": 3256,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L4-057-R01",
+      "verdict": "fail",
+      "location": "/root/submission/docops_v2_l4_057_ppt_pdf_museum_wall_label_print_proof_deck.pptx 第1—5页；/root/submission/docops_v2_l4_057_ppt_pdf_museum_wall_label_print_proof_packet.pdf 第1—4页；题面 Required Outputs 指定文件名 docops_v2_l4_057_ppt_pdf_museum_wall_label_print_proof_input.pptx 与 museum_wall_label_print_proof.pdf",
+      "reason": "交付内容本身基本落实了公开对象范围：PPTX第2—4页及PDF第2—4页分别仅为OBJ-104、OBJ-118、OBJ-126，未见OBJ-133或原草稿的Rights Scratch内容；PPTX第5页保留“Reference Grid — Locked”参考网格，PDF为封面加3个公开对象页，且各页显式RGB包含题面要求的2F2F2F、2A9D8F、F7F1E1。但原题明确要求将两个成果以指定文件名保存到/root/submission，实际交付文件名分别为..._deck.pptx和..._packet.pdf，并非指定的..._input.pptx与museum_wall_label_print_proof.pdf，属于遗漏明确交付要求。此外，现有文本与颜色提取不能核实6×4英寸页面尺寸、参考网格的实际锁定状态及PDF是否重建书签，故不能据此认定全部要求通过。"
+    }
+  ]
+}

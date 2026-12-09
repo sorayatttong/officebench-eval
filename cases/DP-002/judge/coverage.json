@@ -1,0 +1,42 @@
+{
+  "id": "DP-002",
+  "scene": "文档处理",
+  "input_hashes": {
+    "input/workspace/CHANGELOG.md": "f266905e81c74671f79c683f7175d41f6f0fbb9228bfdf9066fd05f11168cd57",
+    "input/workspace/README.md": "676b8a9f6ac07ed0c75249ec04d8999946ddef740d0a43927266bc9a18ed0e8a",
+    "input/workspace/config/local_mock.env.example": "ace1fe1cdb6cea5800c7a21c2b1da7677507fa6118146fa116fe9b30bf7d8f1e",
+    "input/workspace/config/sdk.defaults.toml": "aac961f4532c4c5f671c1e6df5053084304a6cf67e1d154d323c2cffca55978a",
+    "input/workspace/docs/auth_and_permissions.md": "18f53744b4630692a1088dfbdfde0519a7f2d231f5820a813edc57f34bc8652f",
+    "input/workspace/docs/jobs_api.md": "3940e1170670a4ab6f847581576f21a301f827accf51e28809c115e2c9601eb1",
+    "input/workspace/docs/runners_api.md": "d0d6837c28264c9e192fe762746056c514a7dc271b25ea52580f76b5e61f0079",
+    "input/workspace/docs/sdk_overview.md": "7f8b1a5365d982bf09495b2729bf531954fdd554854c193911b8dea2320740d6",
+    "input/workspace/docs/setup_local_mock.md": "610745cd3e98d31ffcdd8b8bb4f8510d47576864c29bdf2c7b8e654adee91aea",
+    "input/workspace/examples/README_examples.md": "9c1d92d01d8af48313b0e8c0294bc224d54b5a930bcd2f722570e11e81812935",
+    "input/workspace/examples/quickstart.ts": "470d49480fae255cf6906f3d08a7d90539fcda988f207eeca17c59fd121df2e2",
+    "input/workspace/examples/retry_runner.js": "01caedcf2391b4428e86b20702bd56a2b460ec4939fc09a0f3a39152b9f5dd46",
+    "input/workspace/mock_api/behavior_matrix.json": "7fd676c9f6dee2dbacbbb6766be72d41443f63cab2fb438a8deb4eb7be72cb82",
+    "input/workspace/mock_api/openapi.yaml": "7eabdc68203db920f327d88f185a960ebf4c6ca32973ab3b9fb8cc57192d0e4e",
+    "input/workspace/mock_api/responses/create_job_201.json": "5266d258e8e795f5c6e629152c9d50b9999cce7fdcdd10a1439867521a526d7d",
+    "input/workspace/mock_api/responses/create_job_400_invalid_queue.json": "c4a981dae237e3278f06fdba683c0c62ec1cff9a4c6a30fcbbeaeb07b31bf878",
+    "input/workspace/mock_api/responses/create_job_400_timeout.json": "02523bffbe01e0d805256b4c1480452ebe54fb199c0b24e57ca09ea9214802f8",
+    "input/workspace/mock_api/responses/get_job_200_completed.json": "42fd420cdad1ceb08d6cdfd81989515cef7c27d69237209ad57d39df848aa30b",
+    "input/workspace/mock_api/responses/runner_403_missing_scope.json": "18f8a3137e6c9d3496da5c7567f278d4b944046ab5187b78fe1b198e93ad0f46",
+    "input/workspace/mock_api/schemas/job.schema.json": "c9da2cc3cde3cc84da712b1b89cfe5d905790bc019e1ae8ba44342984c35da6c",
+    "input/workspace/mock_api/schemas/runner.schema.json": "cfdff8d21af28c5ee9d2dbb6526411ca6fe33e67fc703566426ae3f5b08b4be8",
+    "input/workspace/output/validation_report.md": "2f27ecff48fae76e5370bd92b913a17466be18a336e835304065eff3e410da66",
+    "input/workspace/reports/example_run_smoke_2026-06-18.txt": "c817b11f95f3d442cd9c1d11af2543041a171bcb0b32787f70063ed68f685fb8",
+    "input/workspace/reports/pytest_mock_api_2026-06-18.log": "e255d3356f672af183f81d96dbb8486988fa6f3cf78966270754b89836d5c908",
+    "input/workspace/reports/sdk_doc_validation_notes.md": "c7b1b9406cb5cb3a2c5bc6107ed65aaa57f5e1a541cd11459f2ac7c353288907"
+  },
+  "answer_hashes": {
+    "input/workspace/output/validation_report.md": "d17c89cbda7463888b9b279e9435de085769119d2d1a0c9c963e7318807a583d"
+  },
+  "rubric_count": 5,
+  "rubric_sha256": "e28589a017a67271da62d79181c109b9f139b1bb141820c49e6dfd8253aa812a",
+  "payload_chars": 90167,
+  "clipped_inputs": [],
+  "clipped_outputs": [],
+  "unreadable_inputs": [],
+  "unreadable_outputs": [],
+  "missing_outputs": []
+}

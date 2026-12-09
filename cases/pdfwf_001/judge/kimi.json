@@ -1,0 +1,28 @@
+{
+  "case": "pdfwf_001",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217967184329958df7a849f41ce9ab0b158347df2accb1c2b87c",
+  "submission_sha256": "53ee1dc920ee4497c16c2a7cb1ca8fb1671d8b2b48a37731d59b39ea77ecceae",
+  "elapsed_seconds": 7.748,
+  "usage": {
+    "completion_tokens": 212,
+    "prompt_tokens": 1046,
+    "total_tokens": 1258,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pdfwf_001-R01",
+      "verdict": "evidence_error",
+      "location": "交付文件 /root/submission/pdfwf_001_closeout_packet_single_file_refresh_seed.pdf 第1—6页；原始文件第1—8页",
+      "reason": "题面要求移除可见 Draft: 前缀、删除被取代页面、按 Cover 至 Reference Notes 恢复顺序，并为每个保留页面添加书签。交付文本显示第1—6页依次为 Cover、Status Summary、Approved Sheet A、Updated Sheet B、Appendix、Reference Notes，正文已去除 Draft: 前缀，原始第7页 Superseded Sheet B 和第8页 Old Divider 未再出现，且保留文字与原材料一致；但现有提取证据未包含 PDF 书签/大纲信息，无法确认是否为全部6个保留页面添加了书签，因此不能判定整个明确要求均已落实。"
+    }
+  ]
+}

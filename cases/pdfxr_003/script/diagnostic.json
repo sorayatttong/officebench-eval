@@ -1,0 +1,18 @@
+{
+  "id": "pdfxr_003",
+  "group": "docops",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/pdfxr_003_due_diligence_latest_uploads_packet_and_nested_bookmarks_seed.pdf": "c9ed876474c4c24ef57f5a5ed2b08e6590dd34003e9f32d2323948b3b1c260a6"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 1,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 2.924
+}

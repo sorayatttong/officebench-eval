@@ -1,0 +1,26 @@
+{
+  "case": "L3-032",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "items": [
+    {
+      "id": "L3-032-R01",
+      "verdict": "evidence_error",
+      "location": "题面“Single-PDF Workflow Instruction”“Atomic Scope”及交付文件 docops_v2_l3_032_pdf_hazmat_field_guide_rebuild_output.pdf 第1—8页；已核查第3—4页修正、第8页发布日志及各页页脚",
+      "reason": "文本证据足以确认内部页已移除、八个公开章节顺序正确，第3页将氨名称改为“Ammonia, anhydrous”、指南号改为125，第4页将氯小泄漏夜间行动距离改为1.1 mi、汽油初始隔离距离改为150 ft，第1页和第8页发布日期均为2026-07-15，公开表格和流程亦已重建，提取文本中未见题面要求排除的敏感内容。但该评分点还明确要求迁移深蓝、陶土、金色、绿色的分节页眉色带并设置公开的PDF元数据；现有交付提取仅有文字和页码，未覆盖实际颜色、版式及文档元数据，无法判定这些要求是否完成，因而不能对整体工作流判为pass。缺少输出PDF的页面渲染或颜色信息，以及标题、作者、主题、关键词等元数据内容。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 273,
+    "prompt_tokens": 3615,
+    "total_tokens": 3888,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "elapsed_seconds": 9.775,
+  "attempts": []
+}

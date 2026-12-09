@@ -1,0 +1,26 @@
+{
+  "case": "L3-015",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "items": [
+    {
+      "id": "L3-015-R01",
+      "verdict": "evidence_error",
+      "location": "已核对交付文件 /root/submission/docops_v2_l3_015_xlsx_reimbursement_workbook_formula_repair_output.xlsx 的 Repair Dashboard、Transaction Register、Category Rollup、Exception Log、Control Lists 全部已提取内容，以及各表填充、条件格式范围和数字格式摘要；源文件路径为 /root/docops_v2_l3_015_xlsx_reimbursement_workbook_formula_repair_input.xlsx",
+      "reason": "已提取内容能证明四项数据修正及主要公式已落实：Transaction Register!D2=Training，D3=Lobbying、F3=No，B5=2026-06-30，TX-007 保留在第4行；G2:G5、H2:H5、I2:I5 分别为季度、报销和状态公式，仪表盘及分类汇总也使用公式，表头填充和货币格式符合要求。但原题还明确要求审计批注、分类与资格列的列表验证、Repair Dashboard 上来自 Category Rollup 的条形图、Repair Dashboard 与 Control Lists 的工作表保护、工作簿结构保护、按元数据冻结窗格，以及恰好五张指定顺序的工作表、源文件未被修改。交付提取未包含批注、数据验证、图表、保护、冻结窗格、实际工作表顺序和源文件前后状态，且原始材料也没有提供所谓元数据中的冻结窗格规格；因此不能仅凭 A22:A23 的控制说明文字认定这些功能已经实现。现有证据不足以对原题全部明确要求作通过或不通过判定，需补充上述工作簿结构及功能对象的检查结果和源文件未改动证明。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 374,
+    "prompt_tokens": 5963,
+    "total_tokens": 6337,
+    "prompt_tokens_details": {
+      "cached_tokens": 5632
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "elapsed_seconds": 11.411,
+  "attempts": []
+}

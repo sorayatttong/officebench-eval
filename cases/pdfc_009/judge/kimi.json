@@ -1,0 +1,28 @@
+{
+ "case": "pdfc_009",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "02179671620235482fbdb39865d08dcb106487b8dd17a6dede6c9",
+ "submission_sha256": "3d656bcde091a6344feb22fb812f6788ad6b32df484d3de0f68132edb0d6cbe0",
+ "elapsed_seconds": 9.285,
+ "usage": {
+  "completion_tokens": 232,
+  "prompt_tokens": 1090,
+  "total_tokens": 1322,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "pdfc_009-J01",
+   "verdict": "pass",
+   "location": "交付件 /root/submission/pdfc_009_reason_and_rewrite_conflict_note_seed.pdf 第1页 Cover note；对照源 PDF 第1页 Clause 4.1、Schedule B 与 Late payment fee 三行",
+   "reason": "题面要求只重写封面摘要句，使其准确概括条款、时间表及滞纳金触发之间的付款时间矛盾。交付件以一句 Cover note 明确指出同一发票付款事项中，Clause 4.1 要求发票后30个日历日内付款，而 Schedule B 将目标写为收到发票后45天，并同时说明滞纳金从第46天开始；结尾的15天差距以“leaving”引出，属于依据前述数字作出的推断，没有冒充条款明文。该句具体指出了冲突双方及差异，且交付件保留下方三项原始付款内容，未把不冲突事项拼成矛盾。"
+  }
+ ]
+}

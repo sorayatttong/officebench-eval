@@ -1,0 +1,347 @@
+{
+  "status": "pass",
+  "checks": [
+    {
+      "rule": "S01",
+      "source": "评审_01.txt:3",
+      "evidence": "2024 年产品端 OKR 评审数据整合与推进优化建议报告.pdf OKRR-0001 / 评审期间",
+      "expected": "Q21",
+      "actual": [
+        [
+          4,
+          "Q21"
+        ],
+        [
+          4,
+          "Q21"
+        ],
+        [
+          4,
+          "Q21"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "评审_01.txt:18",
+      "evidence": "2024 年产品端 OKR 评审数据整合与推进优化建议报告.pdf OKRR-0001 / 目标完成度",
+      "expected": 35,
+      "actual": [
+        [
+          4,
+          "35%"
+        ],
+        [
+          4,
+          "35%"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "评审_01.txt:19",
+      "evidence": "2024 年产品端 OKR 评审数据整合与推进优化建议报告.pdf OKRR-0001 / 关键成果完成度",
+      "expected": 40,
+      "actual": [
+        [
+          4,
+          "40%"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "评审_01.txt:20",
+      "evidence": "2024 年产品端 OKR 评审数据整合与推进优化建议报告.pdf OKRR-0001 / 总体评分",
+      "expected": 99,
+      "actual": [
+        [
+          4,
+          "99"
+        ],
+        [
+          4,
+          "99"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "评审_02.txt:3",
+      "evidence": "2024 年产品端 OKR 评审数据整合与推进优化建议报告.pdf OKRR-0002 / 评审期间",
+      "expected": "Q31",
+      "actual": [
+        [
+          3,
+          "Q31"
+        ],
+        [
+          3,
+          "Q31"
+        ],
+        [
+          3,
+          "Q31"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "评审_02.txt:18",
+      "evidence": "2024 年产品端 OKR 评审数据整合与推进优化建议报告.pdf OKRR-0002 / 目标完成度",
+      "expected": 47,
+      "actual": [
+        [
+          3,
+          "47%"
+        ],
+        [
+          3,
+          "47%"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "评审_02.txt:19",
+      "evidence": "2024 年产品端 OKR 评审数据整合与推进优化建议报告.pdf OKRR-0002 / 关键成果完成度",
+      "expected": 70,
+      "actual": [
+        [
+          3,
+          "70%"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "评审_02.txt:20",
+      "evidence": "2024 年产品端 OKR 评审数据整合与推进优化建议报告.pdf OKRR-0002 / 总体评分",
+      "expected": 66,
+      "actual": [
+        [
+          3,
+          "66"
+        ],
+        [
+          3,
+          "66"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "评审_03.txt:3",
+      "evidence": "2024 年产品端 OKR 评审数据整合与推进优化建议报告.pdf OKRR-0003 / 评审期间",
+      "expected": "Q41",
+      "actual": [
+        [
+          6,
+          "Q41"
+        ],
+        [
+          6,
+          "Q41"
+        ],
+        [
+          6,
+          "Q41"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "评审_03.txt:18",
+      "evidence": "2024 年产品端 OKR 评审数据整合与推进优化建议报告.pdf OKRR-0003 / 目标完成度",
+      "expected": 22,
+      "actual": [
+        [
+          6,
+          "22%"
+        ],
+        [
+          6,
+          "22%"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "评审_03.txt:19",
+      "evidence": "2024 年产品端 OKR 评审数据整合与推进优化建议报告.pdf OKRR-0003 / 关键成果完成度",
+      "expected": 85,
+      "actual": [
+        [
+          6,
+          "85%"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "评审_03.txt:20",
+      "evidence": "2024 年产品端 OKR 评审数据整合与推进优化建议报告.pdf OKRR-0003 / 总体评分",
+      "expected": 95,
+      "actual": [
+        [
+          6,
+          "95"
+        ],
+        [
+          6,
+          "95"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "评审_04.txt:3",
+      "evidence": "2024 年产品端 OKR 评审数据整合与推进优化建议报告.pdf OKRR-0004 / 评审期间",
+      "expected": "Q11",
+      "actual": [
+        [
+          2,
+          "Q11"
+        ],
+        [
+          2,
+          "Q11"
+        ],
+        [
+          2,
+          "Q11"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "评审_04.txt:18",
+      "evidence": "2024 年产品端 OKR 评审数据整合与推进优化建议报告.pdf OKRR-0004 / 目标完成度",
+      "expected": 69,
+      "actual": [
+        [
+          2,
+          "69%"
+        ],
+        [
+          2,
+          "69%"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "评审_04.txt:19",
+      "evidence": "2024 年产品端 OKR 评审数据整合与推进优化建议报告.pdf OKRR-0004 / 关键成果完成度",
+      "expected": 30,
+      "actual": [
+        [
+          2,
+          "30%"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "评审_04.txt:20",
+      "evidence": "2024 年产品端 OKR 评审数据整合与推进优化建议报告.pdf OKRR-0004 / 总体评分",
+      "expected": 89,
+      "actual": [
+        [
+          2,
+          "89"
+        ],
+        [
+          2,
+          "89"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "评审_05.txt:3",
+      "evidence": "2024 年产品端 OKR 评审数据整合与推进优化建议报告.pdf OKRR-0005 / 评审期间",
+      "expected": "Q21",
+      "actual": [
+        [
+          5,
+          "Q21"
+        ],
+        [
+          5,
+          "Q21"
+        ],
+        [
+          5,
+          "Q21"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "评审_05.txt:18",
+      "evidence": "2024 年产品端 OKR 评审数据整合与推进优化建议报告.pdf OKRR-0005 / 目标完成度",
+      "expected": 13,
+      "actual": [
+        [
+          5,
+          "13%"
+        ],
+        [
+          5,
+          "13%"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "评审_05.txt:19",
+      "evidence": "2024 年产品端 OKR 评审数据整合与推进优化建议报告.pdf OKRR-0005 / 关键成果完成度",
+      "expected": 78,
+      "actual": [
+        [
+          5,
+          "78%"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "评审_05.txt:20",
+      "evidence": "2024 年产品端 OKR 评审数据整合与推进优化建议报告.pdf OKRR-0005 / 总体评分",
+      "expected": 87,
+      "actual": [
+        [
+          5,
+          "87"
+        ],
+        [
+          5,
+          "87"
+        ]
+      ],
+      "verdict": "pass"
+    }
+  ],
+  "unevaluated": [],
+  "detail": ""
+}

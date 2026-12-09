@@ -1,0 +1,52 @@
+{
+ "id": "WS-023",
+ "scene": "数据分析",
+ "status": "scored",
+ "rule_score": {
+  "passed": 29,
+  "total": 29,
+  "unit": "新增脚本已冻结检查项；限记录列明的字段",
+  "invalid_checks": []
+ },
+ "judge_score": {
+  "passed": 1,
+  "points": 1,
+  "unresolved": 0,
+  "ids": [
+   "WS-023-V3-C01"
+  ],
+  "rules": [
+   {
+    "id": "WS-023-V3-C01",
+    "question": "库存异常的逐条归因是否明确区分推测与已证实原因？",
+    "artifact_refs": "盘点报告、出入库日志与交付第六、七节；核对日志能否对应到该条盘点记录。",
+    "pass": "对无法追溯到单条记录的异常保留待查，可列假设或排查顺序。不得把事后还需调查的候选原因写成已查实。",
+    "fail": "给无法从所附材料唯一确认的具体盘点差异定了确定原因，例如无逐笔证据仍声称某笔盘亏已查实为出库未登记。"
+   }
+  ]
+ },
+ "final_score": {
+  "score": 100.0,
+  "low": null,
+  "high": null
+ },
+ "formal_combined": null,
+ "judge_status": "not_frozen",
+ "rule_status": "checked",
+ "group": "workspace",
+ "lane": "pilot_candidate",
+ "script_files": [
+  "script/local_verdict.json",
+  "script/diagnostic.json",
+  "script/script.json",
+  "script/rubric.json",
+  "script/blind_map.json"
+ ],
+ "judge_files": [
+  "judge/kimi.json",
+  "judge/glm.json",
+  "judge/review_kimi.json",
+  "judge/review_glm.json",
+  "judge/rubric_metadata.json"
+ ]
+}

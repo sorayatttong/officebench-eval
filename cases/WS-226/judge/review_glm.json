@@ -1,0 +1,32 @@
+{
+  "case": "WS-226",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "WS-226-J19",
+      "verdict": "pass",
+      "location": "bug report.txt 全文（如第2行标题、第32–58行阻断级说明、第164–185行汇总清单）",
+      "reason": "交付件文本中大量中文字符（如\"阻断级\"\"字典缺少右花括号\"\"字符串内嵌双引号未转义\"等）均完整可读、无乱码或替换符，可判定文件为UTF-8编码且中文正常显示。"
+    },
+    {
+      "id": "WS-226-J21",
+      "verdict": "pass",
+      "location": "bug report.txt 第86–95行【B3-2】及第176行汇总清单",
+      "reason": "报告在【B3-2】明确指出 bug_file3.py 第11行 \"Disposable Sterile Syringe (With Needle)\": None，即一次性使用无菌注射器（带针）条目数据定义缺失（值为None），并给出复现的 TypeError 及修复建议（补全该条数据为正常字典），满足该评分点要求。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 468,
+    "prompt_tokens": 9024,
+    "total_tokens": 9492,
+    "prompt_tokens_details": {
+      "cached_tokens": 9024
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 241
+    }
+  },
+  "elapsed_seconds": 10.337,
+  "attempts": []
+}

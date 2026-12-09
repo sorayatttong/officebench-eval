@@ -1,0 +1,28 @@
+{
+  "case": "excel_001",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718453838aef91fec3a81c53339a5720099214cde3c9555",
+  "submission_sha256": "023dbbe5e4083b88be82e632dfc1f525aa8cb2ba64d852eadb91a2ec902700e7",
+  "elapsed_seconds": 4.486,
+  "usage": {
+    "completion_tokens": 267,
+    "prompt_tokens": 3006,
+    "total_tokens": 3273,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 72
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "excel_001-R01",
+      "verdict": "pass",
+      "location": "/root/submission/excel_001_budget_bucket_totals_seed.xlsx，Cost Tracker!I3、I4、I5",
+      "reason": "题面要求用公式基于 Code Map 计算汇总区的 Maintenance 与 Operations 总额。交付中 I3=SUMPRODUCT(SUMIF($C$4:$C$14,'Code Map'!$A$2:$A$9,$D$4:$D$14)*('Code Map'!$B$2:$B$9=\"Maintenance\"))，I4 为对应的 Operations 公式，均引用 Code Map 映射且为公式驱动；按数据核算 Maintenance=9125、Operations=3385，公式逻辑正确。I5 保留 Grand Total=SUM(D4:D14)，主表与 Code Map 数据未被改动，范围仅限汇总计算，符合原子范围要求。"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "case": "word_009",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967183058085bf05a230eba2dfb3c75629cf63151ecf7ba08",
+  "submission_sha256": "0a1c6457aa3addb217846f62b36ad0b9a4105494873c3051f5f12a23ebc3d16d",
+  "elapsed_seconds": 4.636,
+  "usage": {
+    "completion_tokens": 192,
+    "prompt_tokens": 1097,
+    "total_tokens": 1289,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 27
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "word_009-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/word_009_clause_highlighting_seed.docx 第4行与第6行（Critical 行）",
+      "reason": "题面要求对明确标注为 Critical 的行（第4行“Critical: Supplier may suspend service…”与第6行“Critical: Customer data may not be transferred…”）进行视觉高亮。交付件文本内容与原文一致且保存为 .docx，但提供的提取内容仅含纯文本，无法反映高亮/底纹等格式信息，无法判定这两行是否被高亮以及其他行是否被过度高亮。需要交付件的 run 级格式信息（如 w:highlight 或底纹属性）才能判定。"
+    }
+  ]
+}

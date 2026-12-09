@@ -1,0 +1,26 @@
+{
+  "case": "word_001",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "items": [
+    {
+      "id": "word_001-R01",
+      "verdict": "pass",
+      "location": "交付文件 /root/submission/word_001_engineering_report_toc_hierarchy_seed.docx：目录第13—23行，正文标题第26、29、32、35、37、39、41、46、49、51、54行；重点为第18—19行及第39—41行。",
+      "reason": "题面明确要求修复一致的多级标题结构，将“2. Temporary bypass plan”下的小节由 c 重新从 a 开始，并同步修改手工目录。交付正文第41行已由原材料的“c. Isolation logic”改为“a. Isolation logic”，目录第19行也同步为“a. Isolation logic\t4”，与其父标题第18、39行“2. Temporary bypass plan”对应。正文标题序列保持为 A/I/1/a、b/2/a 以及 B/I/II 和附录，且第46行原材料粘连的“B.Retrofit Scope”已改为与目录第20行一致的“B. Retrofit Scope”。交付仍为指定路径下的 .docx，正文和表格内容未见超范围改动；所给文本证据已足以判定题面明确操作完成。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 296,
+    "prompt_tokens": 3518,
+    "total_tokens": 3814,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "elapsed_seconds": 10.399,
+  "attempts": []
+}

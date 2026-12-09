@@ -1,0 +1,18 @@
+{
+  "id": "pdf_003",
+  "group": "docops",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/pdf_003_budget_lines_highlighting_seed.pdf": "ca2da9e378c6c40aa3a7162b027002eaaf661e1bafbda3bf8d9d54dafd0429e6"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 0,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 3.078
+}

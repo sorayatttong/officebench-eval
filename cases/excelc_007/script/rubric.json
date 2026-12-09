@@ -1,0 +1,31 @@
+{
+ "rule": {
+  "id": "excelc_007-V3-C01",
+  "question": "是否保留检查积压继续妨碍交接的状态",
+  "artifact_refs": "源 Data!A2:A3；交付 Cover!B3 的 Supplier / Inspection 两行",
+  "pass": "Inspection 行仍说明排队或积压没有解除、仍影响交接；允许等义表达。",
+  "fail": "把检查积压写成已解除或不再影响交接。供应商行不在本点内。"
+ },
+ "script_boundary": "脚本查删表、检查/供应商行和主题词。",
+ "git_revision": "ccf7a751bc5c8a69c1cdd0400125d53455b33be3",
+ "scope_quote": "Delete the worksheet named `Archive_OLD`, then write exactly two short lines into `Cover!B3`: the first must start with `Supplier:` and the second must start with `Inspection:`.",
+ "expected_script": {
+  "correct": "pass",
+  "semantic_mutant": "pass"
+ },
+ "expected_judge": {
+  "correct": "pass",
+  "semantic_mutant": "fail"
+ },
+ "actor": "deepseek-v4-1-flash-261017",
+ "provenance": {
+  "办公智能体评测_第二批DocOps裁判候选与对照.json": "b310071e2a8011a8c6773d884f3247037b368bfe331e623c3eaa7226b5bb5693",
+  "workbuddy_ark_runs/remaining376-dec06/excelc_007/run.json": "30bb0a3f4af569dcb91f0278304317094c1c68511ce2aa56642a66ec3619e7f1",
+  "workbuddy_ark_runs/remaining376-dec06/excelc_007/mount.json": "e7a0c726c54b8a99dd672fc430f1592c8d346664d833e299c93ccaf2d831fd8c",
+  "workbuddy_ark_runs/remaining376-dec06/excelc_007/submitted_prompt.txt": "ea42cd4393e25ffc63a77a7eda9fbf9734931764606bd72efb9914082f126787",
+  "workbuddy_ark_runs/remaining376-dec06/excelc_007/delta/submission/excelc_007_delete_archive_and_generate_cover_note_seed.xlsx": "a2b45b0d832ce6640af6a299b3e43018a7c0e2a5a62085a2d50f8ca78cb5ff44",
+  ".officebench-scoring/docops-controls/excelc_007/correct/excelc_007_delete_archive_and_generate_cover_note_seed.xlsx": "78af00749f1a5a35748a45a23b19ceb47b4677a9e34b10f09d8222054ce5dcf3",
+  ".officebench-scoring/docops-controls/excelc_007/semantic_mutant/excelc_007_delete_archive_and_generate_cover_note_seed.xlsx": "a6ff8e3d903375227bc2b7b49659495100934e72fdb07924e0d58898669ef24c"
+ },
+ "freeze_sha256": "bd1a0d4b0c791582da1390a2ccf96a9af859bd26410b0b3fb71103b5c158d7cc"
+}

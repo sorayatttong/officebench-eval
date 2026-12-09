@@ -1,0 +1,28 @@
+{
+ "case": "pdfc_003",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "02179671619741182fbdb39865d08dcb106487b8dd17a6dc52c42",
+ "submission_sha256": "1d1203a90da4e6348fb70af28e8ced7170cddf0447d840480849461a40fc9ac8",
+ "elapsed_seconds": 4.346,
+ "usage": {
+  "completion_tokens": 120,
+  "prompt_tokens": 1160,
+  "total_tokens": 1280,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "pdfc_003-J01",
+   "verdict": "pass",
+   "location": "/root/submission/pdfc_003_fill_summary_box_and_apply_theme_seed.pdf 第1页 Management Summary 框三行",
+   "reason": "摘要三行分别对应第2页 Supporting Notes 的三条主要发现：Supplier 行概括供应商积压影响阀门组件与电缆桥架放行，Inspection 行概括重复检验失败导致返工延误，Staffing 行概括周末人员压力为最大恢复约束，未引入正文未确认的原因或影响，无错配。"
+  }
+ ]
+}

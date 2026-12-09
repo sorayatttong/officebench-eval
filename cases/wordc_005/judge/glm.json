@@ -1,0 +1,28 @@
+{
+  "case": "wordc_005",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718345771b79d8748f7bc7d5b56cf6863add8bd06db4524",
+  "submission_sha256": "39761e86d9dc06b5b559c838a8257906fa058c4060a7a4f28151dcee6ec65be4",
+  "elapsed_seconds": 4.8,
+  "usage": {
+    "completion_tokens": 198,
+    "prompt_tokens": 1075,
+    "total_tokens": 1273,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 33
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "wordc_005-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/wordc_005_extract_fields_into_cover_table_and_highlight_seed.docx 第6-7行（封面表）与第2-3行（正文证据行）",
+      "reason": "封面表已正确填写：第6行“Shutdown date | 28 June 2026”、第7行“Action owner | Elena Park”，与正文第2-3行一致，且未改动其他内容。但题面还要求“highlight only the two evidence lines in the body”，交付件的文本提取不包含高亮（highlight）格式信息，无法确认第2-3行是否被高亮、以及其他行是否未被高亮，故该项证据不足。"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "case": "E2-026",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718280968d3c2e618d7484aa1e725a14aca115cd7fece24",
+  "submission_sha256": "b99febc308cdca337378dfbf1a7177c47e9d270bb00e2b68026da65e0bb34b21",
+  "elapsed_seconds": 5.537,
+  "usage": {
+    "completion_tokens": 150,
+    "prompt_tokens": 6866,
+    "total_tokens": 7016,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-026-R01",
+      "verdict": "pass",
+      "location": "edited.pptx 第1页对象4；对照 input.pptx 第1页对象4及第1—12页全部对象、第7页对象9图1",
+      "reason": "题面要求将封面标题“季度服务简报”改为“第三季度服务简报”，其他内容不动。交付件第1页对象4已准确改为“第三季度服务简报”，未保留旧措辞；第1页其余对象及第2—12页文字与原件一致，第7页图表分类和序列数值也保持不变，各页显式RGB统计一致，未见保留内容被改变。"
+    }
+  ]
+}

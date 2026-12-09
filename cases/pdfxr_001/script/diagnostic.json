@@ -1,0 +1,18 @@
+{
+  "id": "pdfxr_001",
+  "group": "docops",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/pdfxr_001_board_packet_cover_appendix_refresh_and_bookmarks_seed.pdf": "5241d7791691445f5af6202287a8158bb29aec931019615f9c4e0474d75b09e3"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 0,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 3.062
+}

@@ -1,0 +1,28 @@
+{
+  "case": "E2-030",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967182896649d3331a59ba1b3963d68ff5ec76c85c45e9fee",
+  "submission_sha256": "f4d7e337fa91497a1fc44fa92b59f0c97c730c6aaf253a400faaaa772beae98c",
+  "elapsed_seconds": 3.942,
+  "usage": {
+    "completion_tokens": 117,
+    "prompt_tokens": 6678,
+    "total_tokens": 6795,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-030-R01",
+      "verdict": "pass",
+      "location": "edited.pptx 第3页 对象6",
+      "reason": "交付件第3页对象6第二句已由「不同年份分别计算，不能混入地区聚合。」准确替换为「各年份应分别计算，不应混入地区聚合值。」，第一句「均值是批准成员国家的 GDP 算术平均。」及其余页面文字、第4页表11数值、第6页图表数据均与原件一致，未见改动。"
+    }
+  ]
+}

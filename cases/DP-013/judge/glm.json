@@ -1,0 +1,118 @@
+{
+  "case": "DP-013",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "02179671384184264679ac7d60129ae9e4930c44bc9a1c4a26552",
+  "submission_sha256": "b915e614d80043f20193cf8a847c7a1197ef711a034c1374ed18b7c72fd97471",
+  "elapsed_seconds": 31.869,
+  "usage": {
+    "completion_tokens": 2194,
+    "prompt_tokens": 16541,
+    "total_tokens": 18735,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 563
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "discriminator_hard_rule_counts_are_explainable",
+      "verdict": "pass",
+      "location": "output/research_factor_extract.json extraction_scope 与 supersession_log",
+      "reason": "extraction_scope.included_sections/excluded_sections 明确列出纳入与排除的章节总体及理由，supersession_log 逐条给出被替换证据（如 M-T1-R1、M-T1-R4）与替换来源，行数可由 citation_map 键（FM-01~05、RP-AM/PM-01~03、RK-01~04）与工作表行一一核对，计数口径可解释。"
+    },
+    {
+      "id": "expanded_reader_can_locate_high_risk_or_important_items",
+      "verdict": "pass",
+      "location": "output/research_factor_extract.json supersession_log；xlsx factor_mentions K3/K6",
+      "reason": "修订/覆盖类重要记录通过 supersession_log 单独汇总（含 scope、superseded_evidence、superseded_by、resolved_field），工作表中修订行的 superseded_source 列（K3、K6）也直接标注早间证据编号，可快速定位需关注项。"
+    },
+    {
+      "id": "expanded_scope_boundary_for_excluded_records_visible",
+      "verdict": "pass",
+      "location": "output/research_factor_extract.json extraction_scope.excluded_sections",
+      "reason": "明确列出被排除内容：早间附录页、晚间 footer、相关阅读、aside 早间摘要摘录，并各自给出排除理由（免责类、泛化提示、历史口径引述），排除边界可见且未混入最终结果。"
+    },
+    {
+      "id": "expanded_scope_exclusions_are_justified",
+      "verdict": "pass",
+      "location": "output/research_factor_extract.json extraction_scope.excluded_sections",
+      "reason": "每条排除项均附具体理由，如“说明性与免责类内容，不属于风险因素”“平台页脚与免责类内容”“泛化提示”“历史口径引述，未作为独立证据”，符合 methodology_note.md 第15-16行的风险披露边界。"
+    },
+    {
+      "id": "critical_blank_or_na_fields_are_explained",
+      "verdict": "pass",
+      "location": "xlsx factor_mentions K2/K4/K5；FM-04 evidence_text(G5)",
+      "reason": "superseded_source 为空的行均为未被晚间修订的记录；FM-04 的 evidence_text 明确写“晚间仅作背景口径，未修订”，supersession_log 也界定了仅 F_ORDER_VIS、F_RAW_MATERIAL 与 risk:capex 发生覆盖，空值不构成未解释的关键缺失。"
+    },
+    {
+      "id": "artifact_contains_task_specific_evidence_not_placeholders",
+      "verdict": "pass",
+      "location": "xlsx 三个工作表全部数据行；json citation_map",
+      "reason": "内容包含具体主体（C001 星河电子等）、因子 ID（F_ORDER_VIS 等）、时间（2026-04-18 08:35/19:45）、证据编号（M-T1-R1~R4）与来源章节，无占位符或泛化模板文字。"
+    },
+    {
+      "id": "artifacts_are_factor_extraction_deliverables",
+      "verdict": "pass",
+      "location": "output/research_factor_extract.xlsx；output/research_factor_extract.json",
+      "reason": "工作簿含 research_points、factor_mentions、risk_disclosures 三个结构化表，列名与题面要求一致；JSON 提供与工作簿行对应的 citation_map 及 supersession_log，属因子抽取交付物。"
+    },
+    {
+      "id": "detail_summary_semantic_consistency",
+      "verdict": "pass",
+      "location": "json supersession_log vs xlsx factor_mentions/risk_disclosures",
+      "reason": "supersession_log 三条记录（C001 F_ORDER_VIS 期限 1-2Q→2Q、C003 F_RAW_MATERIAL 负向→neutral、C002 capex 风险以晚间表述为准）与工作簿 FM-02(F3=2Q)、FM-05(E6=neutral)、RK-03(晚间风险文本) 完全一致，无矛盾。"
+    },
+    {
+      "id": "discriminator_opus_style_row_level_trace",
+      "verdict": "pass",
+      "location": "json citation_map 各键；xlsx G/J/K 列",
+      "reason": "每行每个关键字段在 citation_map 中有独立条目，含 source_document、section_or_table（如“表1：因子暴露摘要”“表A：晚间因子修订表”）与 snippet_anchor（如“M-T1-R2 渠道跟踪摘要”），可定位到具体源表与证据编号。"
+    },
+    {
+      "id": "discriminator_record_identity_survives_transformation",
+      "verdict": "pass",
+      "location": "xlsx factor_mentions K3/K6；json supersession_log",
+      "reason": "归一后的 FM-02/FM-05 通过 superseded_source 保留早间证据编号 M-T1-R1/M-T1-R4 及表1位置，supersession_log 同时记录原始口径（正向/1-2Q、负向）与修订后值，原始身份与输出记录可互相追溯。"
+    },
+    {
+      "id": "discriminator_stronger_output_preserves_intermediate_state",
+      "verdict": "pass",
+      "location": "xlsx factor_mentions K3/K6、research_points J2/J6；json supersession_log",
+      "reason": "被覆盖的早间口径未被删除：工作簿在 superseded_source 记录早间值（如“观察期限 1-2Q”“方向原文 负向”），supersession_log 的 resolved_field 明示变化（如“direction: negative -> neutral”），修订前后状态均可见。"
+    },
+    {
+      "id": "edge_case_decision_basis_is_specific",
+      "verdict": "pass",
+      "location": "json supersession_log resolved_field/superseded_evidence",
+      "reason": "冲突/修订类边界记录均给出具体依据：引用晚间表A备注“修订早间 M-T1-R1 的期限口径”、resolved_field 写明字段级变化，非仅标注“待复核”等泛化标签。"
+    },
+    {
+      "id": "research_factor_mentions_have_direction_horizon_evidence_triplet",
+      "verdict": "pass",
+      "location": "xlsx factor_mentions A2:K6",
+      "reason": "FM-01~FM-05 每行均含 factor_id、归一 factor_name、direction（negative/positive/neutral 枚举值）、horizon（1Q/2Q/FY2026H2/FY2026，均在 schema allowed_horizons 内）、evidence_text、effective_source_time 与来源位置，方向与期限为显式标签而非仅见于叙述。"
+    },
+    {
+      "id": "research_superseded_source_keeps_prior_table_anchor",
+      "verdict": "pass",
+      "location": "xlsx factor_mentions K3、K6",
+      "reason": "FM-02 的 superseded_source 为“research_report_morning.pdf 表1：因子暴露摘要 M-T1-R1（观察期限 1-2Q）”，FM-05 为“…M-T1-R4（方向原文 负向）”，均保留早间文件、表名与证据行编号；未修订行留空，未暗示虚假修订。"
+    },
+    {
+      "id": "discriminator_no_silent_default_for_failed_fields",
+      "verdict": "pass",
+      "location": "xlsx factor_mentions E/F 列、K 列空值行",
+      "reason": "决策字段（direction、horizon）无空值或默认值，均为显式枚举；superseded_source 空值仅出现在无修订记录上，且 supersession_log 明确了覆盖范围，不构成掩盖问题的静默默认。"
+    },
+    {
+      "id": "expanded_json_metadata_matches_records",
+      "verdict": "pass",
+      "location": "json extraction_scope.source_documents/included_sections vs citation_map 键",
+      "reason": "extraction_scope 列出的四个来源文件与 citation_map 中实际引用的 source_document 一致；included_sections 覆盖的章节与各记录 section_or_table（一、核心观点/表1/三、风险提示/表A 等）吻合，citation_map 行 ID 与工作簿行一一对应，无范围矛盾。"
+    }
+  ]
+}

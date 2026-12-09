@@ -1,0 +1,18 @@
+{
+  "id": "WS-340",
+  "group": "workspace",
+  "scene": "智能写作",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "员工生日会全流程筹备与执行落地表.csv": "1f61003aa1870907566c03dc24d8ef7b81d7a5d0b88ac0cd4c200b85d1025b94"
+  },
+  "capture_status": "verified",
+  "rule_status": "no_supported_script",
+  "passed": null,
+  "checks": null,
+  "detail": "已校验原卷，暂无适用于实际挂载版本的可运行脚本",
+  "elapsed_seconds": 1.136
+}

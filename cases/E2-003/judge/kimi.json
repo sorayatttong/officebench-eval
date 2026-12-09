@@ -1,0 +1,28 @@
+{
+  "case": "E2-003",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217967182274109353385fe630b7f14ffad7effd7fdaec51d9aa",
+  "submission_sha256": "1e6d7b8b437fb67a7c0b3bbcdf64923d8f824edf9f958c944e8f0f4f0e2c5f1b",
+  "elapsed_seconds": 5.113,
+  "usage": {
+    "completion_tokens": 182,
+    "prompt_tokens": 2716,
+    "total_tokens": 2898,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-003-R01",
+      "verdict": "pass",
+      "location": "edited.xlsx 工作表 Data!G5；对照 input.xlsx Data!G5 及 Data!G2:G11",
+      "reason": "题面要求将 SO-104 所在 Data 第5行的 Revenue 改为本行 Units × Price，并保持其他订单不变。交付件 edited.xlsx 的 Data!G5 为公式 =E5*F5，正确引用本行 E5=20 与 F5=100；Data!G2:G4、G6:G11 仍分别为 =E2*F2、=E3*F3、=E4*F4、=E6*F6 至 =E11*F11，与原件一致，未见改到非目标位置。"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "case": "L3-006",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "items": [
+    {
+      "id": "L3-006-R01",
+      "verdict": "evidence_error",
+      "location": "题面 Single-Document Workflow Instruction 与 Output Requirements；交付 /root/submission/docops_v2_l3_006_docx_grant_closeout_release_output.docx 第1—75行（标题第1行、目录第4—11行、各节第13—34行、表格第35—75行）",
+      "reason": "文本证据可确认交付标题已改为指定名称，公开成果与六类表格内容基本保留，预算差异按“批准预算减最终实际”计算且总计为$1,150，节顺序和附录内容也符合文本要求，未见原稿中的内部备注。但题面还明确要求保留真实 Word TOC 域、将页眉统一为“Riverbend Grant Closeout | Public Release 2026-10-15”、加入页码页脚、使用原生 Word 表格、令 Appendix A 另起一页，并保存为未覆盖源文件的 .docx。当前提取仅显示“Contents”及带页码的静态文本，未提供 DOCX 域代码、页眉页脚、分页符、表格 XML 或实际文件属性，无法确认这些关键操作是否完成，也不足以仅据纯文本表现判定其必然未完成；需补充文档结构及页眉页脚、分页和文件保存信息。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 297,
+    "prompt_tokens": 4186,
+    "total_tokens": 4483,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "elapsed_seconds": 10.14,
+  "attempts": []
+}

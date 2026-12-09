@@ -1,0 +1,28 @@
+{
+  "case": "wordwf_004",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "02179671845025231e1d510e5c1b47783e4e525aa3e82ead2e9b2",
+  "submission_sha256": "7a10e3417ee668471d21f8fc667985ef913a0539526b05343ec00b7594799c4e",
+  "elapsed_seconds": 6.118,
+  "usage": {
+    "completion_tokens": 219,
+    "prompt_tokens": 1219,
+    "total_tokens": 1438,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 39
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "wordwf_004-R01",
+      "verdict": "pass",
+      "location": "/root/submission/wordwf_004_contract_schedule_cleanup_seed.docx 全文（第1-22行）",
+      "reason": "交付件已移除全部 Draft: 前缀（如第1行“Contract Schedule”、第9行正文），章节顺序恢复为 Contract Overview→Clause Hierarchy→Schedule→Conflict Note→Appendix，删除了 Obsolete Draft Notes 草稿节；第2-6行为真实目录条目（含页码，Appendix 在第3页，表明另起新页）；表格第20-22行单元格值 Milestone A|Ops|On track、Milestone B|Legal|Pending 与原值一致且无前缀；正文措辞未改写，符合题面全部明确要求。"
+    }
+  ]
+}

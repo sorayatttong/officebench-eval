@@ -1,0 +1,28 @@
+{
+ "case": "excelc_007",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "021796716196508d3c2e618d7484aa1e725a14aca115cd79396e7",
+ "submission_sha256": "6a1c8c39e7c322d14da3aeb4af7995452817a20af0c6d5b39e669b72e1cd1c1e",
+ "elapsed_seconds": 5.482,
+ "usage": {
+  "completion_tokens": 191,
+  "prompt_tokens": 1245,
+  "total_tokens": 1436,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "excelc_007-J01",
+   "verdict": "pass",
+   "location": "交付文件 /root/submission/excelc_007_delete_archive_and_generate_cover_note_seed.xlsx：Cover!B3、Data!A2:A3；工作表列表仅含 Cover、Data",
+   "reason": "题面要求删除 Archive_OLD，并在 Cover!B3 写两行审阅说明，分别以 Supplier: 和 Inspection: 开头。交付的 Cover!B3 写明“Supplier: delay carries over into the next window. / Inspection: backlog still blocks turnover.”，分别概括 Data!A2 的供应商延期和 Data!A3 的检验积压；交付工作表列表已无 Archive_OLD，说明文字未把旧归档称为当前材料，也未承诺工作簿没有的内容，符合审阅说明准确反映交付范围且不依赖已移除归档页的要求。"
+  }
+ ]
+}

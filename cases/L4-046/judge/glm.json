@@ -1,0 +1,28 @@
+{
+  "case": "L4-046",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967185114059b1488eec0d5219e5416f4f9704340f216b309",
+  "submission_sha256": "2115331e160df97c745f7aa0325e8decbd4fc857ec3cc02f6ded6e04bed8d8c9",
+  "elapsed_seconds": 7.072,
+  "usage": {
+    "completion_tokens": 418,
+    "prompt_tokens": 3488,
+    "total_tokens": 3906,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 138
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L4-046-R01",
+      "verdict": "fail",
+      "location": "/root/submission/docops_v2_l4_046_pdf_word_campus_evacuation_signage_runbook_packet.pdf（文件名）；/root/submission/docops_v2_l4_046_pdf_word_campus_evacuation_signage_runbook_document.docx",
+      "reason": "内容层面基本符合：公开PDF仅含Z-1A/Z-2B/Z-3C（第1页PUBLISHED ZONES表及第2-4页分区页），无Radio 99、无Z-4D；DOCX保留全部四个分区（第63-68行Zone Register含Z-4D/Radio 99）、含目录（第6-17行CONTENTS）及高风险演练注记（第34-37行）。但交付的PDF文件名为 docops_v2_l4_046_pdf_word_campus_evacuation_signage_runbook_packet.pdf，与题面明确要求的输出文件名 docops_v2_l4_046_pdf_word_campus_evacuation_signage_runbook_input.pdf 不一致，属未按指定对象/范围交付；此外文本提取无法证明PDF书签、DOCX横向版式及高风险注记的高亮格式，这些明确格式要求缺乏证据支持。"
+    }
+  ]
+}

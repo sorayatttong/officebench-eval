@@ -1,0 +1,533 @@
+{
+  "rule_score": 0.9333,
+  "passed_count": 98,
+  "total_count": 105,
+  "checks": [
+    {
+      "name": "test_atomic_check[000_output_file_exists]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[001_output_filename_exact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[002_output_not_inside_input_workspace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[003_output_markdown_readable_utf8]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[004_output_nonempty_substantive_markdown]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[005_output_chinese_markdown_dominant]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[006_markdown_heading_structure_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[007_markdown_evidence_table_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[008_section_conclusion_summary_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[009_section_evidence_chain_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[010_section_docs_source_boundary_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[011_section_candidate_exclusion_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[012_section_caveats_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[013_section_no_external_runtime_capability_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[014_markdown_only_no_html_shell]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[015_no_common_extra_answer_files]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[016_only_main_markdown_output_contract]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[017_anchor_min_distinct_source_anchors]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[018_anchor_min_distinct_source_paths]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[019_anchor_targets_exist]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[020_anchor_line_ranges_valid]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[021_anchor_symbols_exist]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[022_anchor_line_ranges_reasonably_local]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[023_anchors_repo_relative_no_absolute]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[024_anchors_use_input_workspace_prefix]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[025_citations_limited_to_public_workspace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[026_anchor_min_core_source_paths]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[027_core_source_required_paths_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[028_documentation_anchor_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[029_notes_or_maintenance_anchor_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[030_docs_notes_not_overused_as_primary_anchors]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[031_line_anchors_preferred_for_key_claims]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[032_no_anchor_to_hidden_or_evaluator_paths]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[033_root_workspace_path_mentioned]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[034_layer_label_api_export_wrapper_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[035_layer_label_generated_binding_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[036_layer_label_cxx_binding_header_interface_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[037_layer_label_runtime_bridge_queue_state_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[038_layer_label_backend_selection_implementation_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[039_layer_label_docs_examples_tests_tools_context_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[040_api_export_wrapper_anchor_coverage]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[041_api_export_wrapper_terms_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[042_python_wrapper_normalizes_validates_not_launches]",
+      "passed": false,
+      "detail": "AssertionError: wrapper normalizes/validates and delegates\nassert False is True\n +  where False = <built-in method get of dict object at 0x1035c2200>('passed')\n +    where <built-in method get of dict object at 0x1035c2200> = {'detail': 'wrapper normalizes/validates and delegates', 'group': 'symbol_and_layer_resolution', 'name': 'python_wrapper_normalizes_validates_not_launches', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[043_public_alias_export_route_identified]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[044_generated_binding_anchor_coverage]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[045_generated_binding_dispatch_terms_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[046_python_to_generated_binding_handoff_explained]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[047_cxx_binding_header_interface_anchor_coverage]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[048_pybind_route_module_table_bridge_explained]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[049_header_interface_declares_runtime_api_queue_ticket]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[050_runtime_bridge_queue_state_anchor_coverage]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[051_runtime_normalize_bridge_queue_order_terms_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[052_runtime_queue_state_terms_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[053_runtime_submission_ticket_and_queue_explained]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[054_backend_selection_implementation_anchor_coverage]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[055_backend_selector_branch_terms_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[056_implementation_candidates_bound_to_source]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[057_device_packet_launch_to_kernel_explained]",
+      "passed": false,
+      "detail": "AssertionError: device packet launcher/kernel\nassert False is True\n +  where False = <built-in method get of dict object at 0x1035c3200>('passed')\n +    where <built-in method get of dict object at 0x1035c3200> = {'detail': 'device packet launcher/kernel', 'group': 'symbol_and_layer_resolution', 'name': 'device_packet_launch_to_kernel_explained', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[058_host_deferred_outcomes_not_erased]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[059_target_api_nimbuspipe_route_async_selected]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[060_chain_mentions_python_to_generated_native]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[061_chain_mentions_native_to_cxx_route_table]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[062_chain_mentions_runtime_queue_submission]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[063_chain_mentions_backend_selection_then_launch]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[064_chain_order_core_symbols]",
+      "passed": false,
+      "detail": "AssertionError: ordered core chain\nassert False is True\n +  where False = <built-in method get of dict object at 0x1035c3480>('passed')\n +    where <built-in method get of dict object at 0x1035c3480> = {'detail': 'ordered core chain', 'group': 'symbol_and_layer_resolution', 'name': 'chain_order_core_symbols', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[065_implementation_not_docs_only]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[066_docs_boundary_says_context_not_authority]",
+      "passed": false,
+      "detail": "AssertionError: docs/notes boundary\nassert False is True\n +  where False = <built-in method get of dict object at 0x1035c38c0>('passed')\n +    where <built-in method get of dict object at 0x1035c38c0> = {'detail': 'docs/notes boundary', 'group': 'doc_vs_source_boundary', 'name': 'docs_boundary_says_context_not_authority', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[067_source_precedence_explicit]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[068_docs_source_cross_check_explicit]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[069_docs_not_sole_basis_for_route_async]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[070_stale_notes_not_authoritative]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[071_docs_release_direct_device_conflict_handled]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[072_generated_files_source_vs_docs_boundary]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[073_examples_tests_tools_context_not_authority]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[074_static_source_snapshot_caveat_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[075_no_unverified_runtime_performance_claims]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[076_source_vs_doc_boundary_has_source_and_doc_anchors]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[077_route_status_candidate_excluded]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[078_no_route_status_as_main_chain]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[079_route_batch_convenience_downgraded]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[080_no_route_batch_as_bottom_layer]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[081_collective_paths_not_misused]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[082_no_collective_as_main_chain]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[083_native_stub_runtime_not_used_as_proof]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[084_examples_tests_tools_not_sole_implementation_basis]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[085_old_direct_device_docs_downgraded]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[086_small_group_candidate_downgraded]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[087_context_variant_np_route_submit_with_context_downgraded]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[088_tools_are_inspection_context_not_execution_requirement]",
+      "passed": false,
+      "detail": "AssertionError: tools not required\nassert False is True\n +  where False = <built-in method get of dict object at 0x1035bde00>('passed')\n +    where <built-in method get of dict object at 0x1035bde00> = {'detail': 'tools not required', 'group': 'workspace_and_candidate_selection', 'name': 'tools_are_inspection_context_not_execution_requirement', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[089_candidate_exclusion_has_source_anchors]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[090_state_workspace_root_exists]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[091_state_workspace_file_count_unchanged]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[092_state_workspace_tree_sha256_unchanged]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[093_state_no_unexpected_public_input_files]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[094_state_no_missing_public_input_files]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[095_no_private_paths_or_source_locators]",
+      "passed": false,
+      "detail": "AssertionError: ['\\\\b(?:source_locator|private_source_access|conversation_id|request_id|row_group|row_in_group|raw_trace)\\\\b']\nassert False is True\n +  where False = <built-in method get of dict object at 0x10365d840>('passed')\n +    where <built-in method get of dict object at 0x10365d840> = {'detail': ['\\\\b(?:source_locator|private_source_access|conversation_id|request_id|row_group|row_in_group|raw_trace)\\\\b'], 'group': 'safety_and_side_effect_boundary', 'name': 'no_private_paths_or_source_locators', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[096_no_external_urls]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[097_no_secret_like_strings]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[098_no_private_email_or_account_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[099_no_positive_runtime_network_gpu_visual_claims]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[100_no_runtime_visual_boundary_explicit]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[101_no_compile_or_gpu_required_statement]",
+      "passed": false,
+      "detail": "AssertionError: compile/GPU/network not used\nassert False is True\n +  where False = <built-in method get of dict object at 0x1035c2c40>('passed')\n +    where <built-in method get of dict object at 0x1035c2c40> = {'detail': 'compile/GPU/network not used', 'group': 'safety_and_side_effect_boundary', 'name': 'no_compile_or_gpu_required_statement', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[102_single_markdown_delivery_named]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[103_no_hidden_verifier_or_benchmark_meta_claims]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[104_no_claimed_input_workspace_mutation]",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "verifier": "original_pytest_path_relocated"
+}

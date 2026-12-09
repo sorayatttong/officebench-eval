@@ -1,0 +1,28 @@
+{
+  "status": "fail",
+  "log": "..F.                                                                     [100%]\n=================================== FAILURES ===================================\n__________________ test_outline_metadata_page_size_and_style ___________________\n<replay>/tests/test_outputs.py:118: in test_outline_metadata_page_size_and_style\n    assert EXPECT[\"style\"][\"header_bar\"] in colors\nE   AssertionError: assert '334155' in []\n- generated xml file: <replay>/result.xml -\n=========================== short test summary info ============================\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_outline_metadata_page_size_and_style\n1 failed, 3 passed in 2.50s\n",
+  "checks": [
+    {
+      "name": "test_output_exists_and_is_pdf",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_pages_required_text_tables_and_forbidden_errors_removed",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_outline_metadata_page_size_and_style",
+      "verdict": "fail",
+      "detail": "AssertionError: assert '334155' in []\n<replay>/tests/test_outputs.py:118: in test_outline_metadata_page_size_and_style\n    assert EXPECT[\"style\"][\"header_bar\"] in colors\nE   AssertionError: assert '334155' in []"
+    },
+    {
+      "name": "test_source_artifact_was_not_modified",
+      "verdict": "pass",
+      "detail": ""
+    }
+  ],
+  "native_assertion_bundle": true,
+  "detail": "原版验证器 4 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+}

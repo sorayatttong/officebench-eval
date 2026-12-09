@@ -1,0 +1,28 @@
+{
+  "case": "pptc_005",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "02179671833876072ef85a6275c3d23ad0e45d46a442cf7992b41",
+  "submission_sha256": "5eb496b28fd67a00b6fad486aa9397788a78d6ad9811aaee9b88fe71f2c0eb2c",
+  "elapsed_seconds": 3.393,
+  "usage": {
+    "completion_tokens": 177,
+    "prompt_tokens": 1228,
+    "total_tokens": 1405,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 20
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pptc_005-R01",
+      "verdict": "pass",
+      "location": "交付件 /root/submission/pptc_005_extract_launch_fields_and_emphasize_source_seed.pptx 第1页对象2、对象3；第2页对象2",
+      "reason": "第1页两个摘要标注已由 TBD 填为“Launch date: 25 July”和“Owner: Elena Park”，与第2页“Final launch date confirmed as 25 July. Final action owner: Elena Park.”一致；第2页显式RGB新增 FFFFF00（黄色高亮）1处，表明来源行已被视觉强调；文件保存于指定路径且保持 .pptx 格式，未超出请求范围。"
+    }
+  ]
+}

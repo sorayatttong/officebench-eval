@@ -1,0 +1,18 @@
+{
+  "id": "excelxr_005",
+  "group": "docops",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/excelxr_005_due_diligence_folder_import_numbering_and_owners_seed.xlsx": "6e1fb0d4e1820df22d8d44245de569d3ba1874d810dab918cad68450e8fc97ea"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 1,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 2.698
+}

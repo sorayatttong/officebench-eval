@@ -1,0 +1,50 @@
+{
+ "id": "DA-008",
+ "scene": "数据分析",
+ "status": "scored",
+ "rule_score": {
+  "passed": 2534,
+  "total": 2814,
+  "pct": 90.0,
+  "invalid_checks": []
+ },
+ "judge_score": {
+  "points": 10,
+  "passed": 10,
+  "unresolved": 0,
+  "score": 20.0,
+  "low": 20.0,
+  "high": 20.0,
+  "ids": [
+   "trigger_rules_include_canonical_rule_tokens_or_mapping",
+   "hardcheck_insufficient_history_rows_have_explicit_ma_trend_state",
+   "hardcheck_segment_drawdown_preserves_loss_sign",
+   "trigger_rules_use_stable_rule_families",
+   "hardcheck_ma_trend_unavailable_fields_are_consistently_qualified",
+   "hardcheck_summary_deepest_drawdown_matches_segment_convention",
+   "no_actionable_trading_advice",
+   "segment_boundaries_and_reasons_visible",
+   "segment_summary_counts_reconcile_to_triggered_segments",
+   "workbook_is_signal_segment_output"
+  ]
+ },
+ "final_score": {
+  "score": 92.0,
+  "low": null,
+  "high": null
+ },
+ "formal_combined": null,
+ "judge_status": "not_frozen",
+ "rule_status": "checked",
+ "group": "workbuddy",
+ "lane": "pilot_candidate",
+ "script_files": [
+  "script/local_verdict.json",
+  "script/diagnostic.json"
+ ],
+ "judge_files": [
+  "judge/kimi.json",
+  "judge/glm.json",
+  "judge/coverage.json"
+ ]
+}

@@ -1,0 +1,28 @@
+{
+  "case": "excelxr_004",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "02179671835058879d2e7c3cf49a9962db0730ac2d5dd137dd6bd",
+  "submission_sha256": "7d0b9cb93c1628058157a898a99735480891edf787258d3563d000fb9b6f065f",
+  "elapsed_seconds": 3.071,
+  "usage": {
+    "completion_tokens": 139,
+    "prompt_tokens": 2596,
+    "total_tokens": 2735,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "excelxr_004-R01",
+      "verdict": "pass",
+      "location": "Security Questionnaire!D2:G4；Questionnaire Template；Summary!B2:B5；Lookup",
+      "reason": "CQ-01至CQ-03三行按followup_note.docx与evidence_index.xlsx填入状态（Provided/Provided/Partial）、证据ID（SEC-12/INF-07/IAM-03）、页码（p12/p27/p33）及备注，与材料完全一致；CQ-04非必填行保持原样，模板表、Summary公式与Lookup表均未改动。"
+    }
+  ]
+}

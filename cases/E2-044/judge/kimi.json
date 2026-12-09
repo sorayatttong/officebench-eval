@@ -1,0 +1,28 @@
+{
+  "case": "E2-044",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "02179671831743641609daff26ab0794397d3d17654db7f6cb491",
+  "submission_sha256": "f9e954d7916951924a71e312f4076ad28fa6e09dd8269d26fe2a69472e904164",
+  "elapsed_seconds": 5.662,
+  "usage": {
+    "completion_tokens": 163,
+    "prompt_tokens": 803,
+    "total_tokens": 966,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-044-R01",
+      "verdict": "pass",
+      "location": "edited.docx 第 9–12 行（第 1 张表表头及数据行），与 input.docx 第 9–12 行对照",
+      "reason": "题面要求仅将检查程序表第三列表头由“First step”改为“Initial response”，并保持响应数据行不变。交付件第 9 行已为“Observation | Review trigger | Initial response”，第 10–12 行的“Repeat measurement”“Isolate area”“Log work order”等数据行与原件一致；第 1–8 行非目标文字亦保留，未见改错列、表或改动数据行。"
+    }
+  ]
+}

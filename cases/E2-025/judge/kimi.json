@@ -1,0 +1,28 @@
+{
+  "case": "E2-025",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718279963e28a43f868cac88f2cf2873497029e3ae239fc",
+  "submission_sha256": "20c79c56a97aa5514c31c465f44fe5ffacfb2fcce83e3cb497f136ad8124b33f",
+  "elapsed_seconds": 4.794,
+  "usage": {
+    "completion_tokens": 188,
+    "prompt_tokens": 2103,
+    "total_tokens": 2291,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-025-R01",
+      "verdict": "pass",
+      "location": "edited.pptx 第5页对象4（原第5页含「2  Accelerate hiring」的文本框）；对照检查第5页对象3、对象5及全稿其余对象",
+      "reason": "题面要求将第5页第二个行动项改为「2  Accelerate support hiring」，并保留其位置及其他行动项。交付件第5页对象4已准确显示「2  Accelerate support hiring」，旧措辞「2  Accelerate hiring」不再出现；对象3仍为「1  Protect customer renewals」，对象5仍为「3  Close top customer gaps」，对象编号与顺序未变，其他页面文字、表格、图表数据及第5页颜色统计亦与原件一致，未见保留内容被改动或替换文字被遮挡的证据。"
+    }
+  ]
+}

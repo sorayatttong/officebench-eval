@@ -1,0 +1,18 @@
+{
+  "id": "pptc_010",
+  "group": "docops",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/pptc_010_add_owner_column_from_notes_seed.pptx": "e9e6931253a8b66d60876182a942d00ff1e4e57ed9fe2e22595d5a559f914cfc"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 0,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 3.97
+}

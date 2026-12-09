@@ -1,0 +1,28 @@
+{
+  "case": "wordwf_002",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718446327aef91fec3a81c53339a5720099214cdee6217f",
+  "submission_sha256": "8b0703cd30bd8f250505393bad3d1524fc1020677f1b0e2a50072b2c527173b3",
+  "elapsed_seconds": 10.244,
+  "usage": {
+    "completion_tokens": 271,
+    "prompt_tokens": 1218,
+    "total_tokens": 1489,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "wordwf_002-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/wordwf_002_policy_manual_resection_and_numbering_seed.docx 第1-21行（文本提取范围）；需核查该文件的实际 Word 域代码、分页符/分节符及页眉页脚",
+      "reason": "文本提取显示已移除可见“Draft:”前缀，并按“Policy Scope”“Safety Procedures”“Incident Reporting”“Appendix A - Forms”重排；第19-21行表格值保留为“Reference | Purpose”“A-1 | Incident log”“A-2 | Supervisor review”，第16-18行原草稿说明已删除，这些方面与题面一致。但原题明确要求“Replace the placeholder table of contents with a real Word table-of-contents field”“make Appendix A - Forms start on a fresh page”，第2-5行仅能证明存在目录文字及页码，不能证明其为真实 Word TOC 域；第16行“Appendix A - Forms”也不能证明另起一页。此外，“Normalize the header and footer”无法由当前文本核实。缺少 DOCX 的域代码、分页/分节及页眉页脚证据，故不能判定这些明确要求是否全部落实。"
+    }
+  ]
+}

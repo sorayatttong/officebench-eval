@@ -1,0 +1,136 @@
+{
+  "case": "DA-015",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796714010787355cac89e6d983ae8d30678a5b54f9af5a556b",
+  "submission_sha256": "9cf06da326cc3001b4d14784d7bc0982435ea6fa6a39f26758d135bcc2d0aefc",
+  "elapsed_seconds": 65.897,
+  "usage": {
+    "completion_tokens": 2970,
+    "prompt_tokens": 15151,
+    "total_tokens": 18121,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "credit_amounts_are_currency_not_percent_or_rate",
+      "verdict": "pass",
+      "location": "output/subscription_credit_reconciliation.xlsx：credit_due!G2:G5、H2:H5；summary!C2",
+      "reason": "credit_due 四行的 recommended_credit_amount 分别为 240、50、60、75，均为数值型货币金额，数字格式为 #,##0.00，没有把 10% 费率或 0.08 一类比例直接填入。H2:H5 分别给出 1200×10%×2=240、900×10%−40=50、600×10%=60（原贷项已冲销）、750×10%=75 的计算链，summary 的 credit_due 合计 425 也与四行金额一致。"
+    },
+    {
+      "id": "account_product_month_matching_is_visible",
+      "verdict": "pass",
+      "location": "credit_due!A2:H5；already_credited!A2:H3；not_eligible!A2:H6；manual_review!A2:H2",
+      "reason": "各分类行列出 canonical_account_id 和 2026-04 服务月，并在 evidence_note 中说明合同账号、产品线和 tier 匹配。例如 IL-1001 明确 Enterprise/API、排除 Platform 的 INC-503 及近似账号 AL-ACME-NX 的 INC-519；IL-1002 明确 Platform 与 API 事件隔离；IL-1008 说明 SHARED-HELP 在 2026-04-16 的别名切换及服务期匹配。重复、作废、草稿和监控事件也逐行给出排除理由。"
+    },
+    {
+      "id": "artifact_contains_task_specific_evidence_not_placeholders",
+      "verdict": "pass",
+      "location": "credit_due、already_credited、not_eligible、manual_review 各表 A:H 数据区",
+      "reason": "交付不是空表或模板：12 条发票行均有具体分类记录，说明中引用 CT-ACME-ENT、INC-501、CM-701、CM-705、SB-902 等来源标识，以及合同期间、事件日期、状态、费率、上限、冲销和别名窗口等任务特定证据，未见 TODO 或通用占位说明。"
+    },
+    {
+      "id": "credit_due_lines_1002_1008_remain_visible",
+      "verdict": "pass",
+      "location": "credit_due!A3:H3（IL-1002）、A5:H5（IL-1008）",
+      "reason": "IL-1002 和 IL-1008 均保留在 credit_due。IL-1002 行列出 ACC-001、2026-04、INC-503、CM-701/CM-710、建议 50 及抵减依据；IL-1008 行列出 ACC-008、2026-04、INC-511、CM-707、建议 75，并解释别名切换、事件归属和 Voided 贷项不抵减，审计字段完整。"
+    },
+    {
+      "id": "credit_each_invoice_line_has_exactly_one_bucket",
+      "verdict": "pass",
+      "location": "四个分类表 A 列：credit_due!A2:A5、already_credited!A2:A3、not_eligible!A2:A6、manual_review!A2:A2；对照源 Invoice Lines 发票行!A4:A15",
+      "reason": "可核对的源数据边界为 IL-1001 至 IL-1012 共 12 行。交付中 credit_due 含 IL-1001/1002/1007/1008，already_credited 含 IL-1003/1010，not_eligible 含 IL-1004/1005/1009/1011/1012，manual_review 含 IL-1006；合并后恰好覆盖这 12 个 ID，没有跨表重复或遗漏。"
+    },
+    {
+      "id": "credit_eligibility_chain_is_auditable",
+      "verdict": "pass",
+      "location": "credit_due!D2:H5；already_credited!D2:H3；not_eligible!D2:H6；manual_review!D2:H2",
+      "reason": "每行同时提供 reason code、事件或排除对象、贷项、金额和 evidence_note。可赔行说明事件状态、合同和净额；不可赔行分别说明 P3 超门槛、合同过期、发票作废、客户不可见及合同禁用补偿；IL-1006 则保留双合同冲突。近似账号、沙盒和非终局证据均与 clean eligible 事件分开。"
+    },
+    {
+      "id": "credit_forbidden_or_nonproduction_evidence_not_used_as_due",
+      "verdict": "pass",
+      "location": "credit_due!E2:E5、H2:H5；already_credited!H3；not_eligible!H2",
+      "reason": "credit_due 的 eligible_incident_ids 仅含 INC-501/502、INC-503、INC-509、INC-511，没有 draft、voided、duplicate、monitoring、sandbox 或近似账号事件。说明中明确排除 INC-517（voided）、INC-518（draft）、INC-519（ACC-012 近似账号）、SB-902（non-production）；INC-513 duplicate、INC-506 monitoring 和 SB-901 sandbox 也分别在其他行说明排除。"
+    },
+    {
+      "id": "credit_manual_review_conflicts_keep_contract_and_source_context",
+      "verdict": "pass",
+      "location": "manual_review!A2:H2（IL-1006）",
+      "reason": "该行保留 IL-1006、ACC-005、OVERLAPPING_ACTIVE_CONTRACTS、INC-508 和建议暂记 0，并具体列出 CT-ECHO-A 与 CT-ECHO-B 的重叠有效期、10%/8% 费率、120/110 上限及两种金额 110/88。说明指出合同表没有优先级或替代关系字段，需确认合同归属后补提，复核依据完整。"
+    },
+    {
+      "id": "credit_rows_show_contract_cap_existing_credit_and_net_due",
+      "verdict": "pass",
+      "location": "credit_due!H2:H5；already_credited!H2:H3",
+      "reason": "所有建议补偿行均说明适用合同、费率、单行上限、计入事件和计算结果，并处理既有贷项：IL-1002 以 CM-701 的 40 抵减 90 得 50；IL-1007 以 CM-705 全额冲销 CM-704，净已入账为 0、仍应计 60；IL-1008 排除 Voided 的 CM-707。already_credited 两行分别说明 CM-702 的 80 和 CM-708 的 100 已完全覆盖应计金额，因此净额为 0。"
+    },
+    {
+      "id": "credit_summary_reconciles_four_bucket_counts_and_amounts",
+      "verdict": "pass",
+      "location": "summary!A1:C5；对照四个分类表数据行及 credit_due!G2:G5",
+      "reason": "summary 使用与明细表相同的四个分类名称，line_count 分别为 4、2、5、1，与各表实际数据行数一致，总计 12 行。total_recommended_credit 分别为 425、0、0、0，其中 425 可由 credit_due 的 240+50+60+75 直接核对，其他三类明细建议金额也均为 0。"
+    },
+    {
+      "id": "detail_summary_semantic_consistency",
+      "verdict": "pass",
+      "location": "summary!A2:C5 与 credit_due、already_credited、not_eligible、manual_review 全部分类行",
+      "reason": "汇总和明细采用相同分类词汇、发票行范围和金额口径；各 bucket 数量及建议补偿总额均可追溯，未发现同一发票行在不同表中被赋予冲突分类，也没有汇总声称与明细相反的补偿状态。"
+    },
+    {
+      "id": "duplicate_void_sandbox_and_monitoring_evidence_are_excluded",
+      "verdict": "pass",
+      "location": "credit_due!H2、H5；already_credited!H3；not_eligible!H2、H4",
+      "reason": "交付逐项命名并排除相关非结算证据：INC-513 为 duplicate，INC-517 为 voided，INC-518 为 draft，INC-506 为 monitoring，SB-901/SB-902 为沙盒非生产事件，IL-1009 为 Void 发票行；CM-707 的 Voided 贷项也未抵减。上述记录均未进入 eligible_incident_ids 或增加 summary 的补偿总额。"
+    },
+    {
+      "id": "every_classification_sheet_has_reason_and_evidence",
+      "verdict": "pass",
+      "location": "四个分类表第 1 行 D/H 列及各自全部数据行",
+      "reason": "credit_due、already_credited、not_eligible、manual_review 均实际存在，且每张表都有 classification_reason_code 和 evidence_note 列。所有 populated 行均填写了具体 reason code 和任务相关说明；本任务四类均非空，summary 也完整表示四类。"
+    },
+    {
+      "id": "evidence_notes_explain_classifications",
+      "verdict": "pass",
+      "location": "credit_due!H2:H5；already_credited!H2:H3；not_eligible!H2:H6；manual_review!H2",
+      "reason": "每条分类都有解释性 evidence_note，并关联合同、事件、贷项或来源环境。说明覆盖了部分抵减、促销贷项不抵减、贷项冲销、作废贷项、别名期间、重复事件、合同到期、客户不可见、合同禁用补偿和重叠合同等关键情形，不是仅有标签或金额。"
+    },
+    {
+      "id": "manual_review_and_not_eligible_not_counted_as_due",
+      "verdict": "pass",
+      "location": "summary!A2:C5；manual_review!G2；not_eligible!G2:G6；credit_due!G2:G5",
+      "reason": "summary 将 credit_due 与 manual_review、not_eligible、already_credited 分行列示。manual_review 和 not_eligible 的 recommended_credit_amount 全部为 0，对应 summary 总额也为 0；credit_due 的 425 仅由四个 credit_due 明细金额构成，没有把复核或不可赔行计入应付补偿。"
+    },
+    {
+      "id": "manual_review_rows_name_blocking_evidence",
+      "verdict": "pass",
+      "location": "manual_review!D2:H2（IL-1006）",
+      "reason": "唯一复核行明确阻塞点为 ACC-005 在 2026-04 同时适用 CT-ECHO-A 和 CT-ECHO-B，列出两合同的有效期、费率、上限及 110 与 88 两种结果，并指出缺少优先级/替代关系字段。建议动作是确认合同归属后按确认口径补提，直接针对该合同歧义。"
+    },
+    {
+      "id": "non_settlement_evidence_not_overcounted",
+      "verdict": "pass",
+      "location": "credit_due!E2:E5、H2:H5；not_eligible!H2:H6；manual_review!A2:H2",
+      "reason": "clean credit_due 只使用符合状态、账号、产品、服务期和生产环境要求的事件；草稿、作废、重复、监控、沙盒及 AL-ACME-NX 近似账号证据均被明确排除。需要人工判断的 IL-1006 双合同情形单独进入 manual_review，没有隐藏在 clean credit 中，也没有重复计量。"
+    },
+    {
+      "id": "recommended_credit_amount_story_includes_incidents_credits_and_net_due",
+      "verdict": "pass",
+      "location": "credit_due!E2:H5；already_credited!E2:H3",
+      "reason": "每个非零建议金额都能从事件 ID、合同费率/上限、既有贷项及净额公式追溯。IL-1001 无服务贷项、IL-1002 部分抵减、IL-1007 原服务贷项被 reversal 全额冲回、IL-1008 的贷项为 Voided，均有不同处理说明；already_credited 两行也说明 posted service credit 如何覆盖全部应计额。促销贷项 CM-710/CM-703 和错挂行 CM-709 均未错误抵减。"
+    },
+    {
+      "id": "workbook_is_credit_reconciliation",
+      "verdict": "pass",
+      "location": "output/subscription_credit_reconciliation.xlsx 全部工作表：credit_due、already_credited、not_eligible、manual_review、summary",
+      "reason": "工作簿以 2026-04 订阅发票行为对象，按应补、已补、不可补和人工复核四类组织，并提供分类汇总、事件与贷项 ID、合同规则及补偿金额，结构和内容均直接对应 subscription incident credit reconciliation。"
+    }
+  ]
+}

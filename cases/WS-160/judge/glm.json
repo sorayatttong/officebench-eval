@@ -1,0 +1,130 @@
+{
+ "case": "WS-160",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "021796715655115911e8ed2ab1522906e8f4201ada88c1c28a298",
+ "submission_sha256": "c84722bbe23ca7d94e890363b12766593e55ae7a4c64eb872b89a6168d17715b",
+ "elapsed_seconds": 10.812,
+ "usage": {
+  "completion_tokens": 1023,
+  "prompt_tokens": 5079,
+  "total_tokens": 6102,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 109
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-160-J01",
+   "verdict": "pass",
+   "location": "客户信息统计.md 第二节表（第22–36行）",
+   "reason": "汇总表含ID001–ID015共15条客户记录，第38行注明合计15位客户。"
+  },
+  {
+   "id": "WS-160-J02",
+   "verdict": "pass",
+   "location": "客户信息统计.md 第22行",
+   "reason": "ID001邮箱zhangsan@latest.com、公司云创科技集团、职位高级经理，与最新渠道一致。"
+  },
+  {
+   "id": "WS-160-J03",
+   "verdict": "fail",
+   "location": "客户信息统计.md 第23行",
+   "reason": "评分点要求ID002电话为13811111111，交付取客服工单新值13922222222；职位技术总监、注册日期2024-02-15正确，但电话不符。"
+  },
+  {
+   "id": "WS-160-J04",
+   "verdict": "pass",
+   "location": "客户信息统计.md 第24、46行",
+   "reason": "ID003参与活动为设计分享会（第46行），公司创新设计室、职位设计总监（第24行）。"
+  },
+  {
+   "id": "WS-160-J05",
+   "verdict": "pass",
+   "location": "客户信息统计.md 第25、47行",
+   "reason": "ID004最近反馈为希望增加工时统计，邮箱zhaoliu@new.com。"
+  },
+  {
+   "id": "WS-160-J06",
+   "verdict": "pass",
+   "location": "客户信息统计.md 第26、48行",
+   "reason": "ID005邮箱qianqi@event.com，参与活动线上沙龙。"
+  },
+  {
+   "id": "WS-160-J07",
+   "verdict": "pass",
+   "location": "客户信息统计.md 第27、49行",
+   "reason": "ID006邮箱sunba@service.com，最近反馈需要API支持。"
+  },
+  {
+   "id": "WS-160-J08",
+   "verdict": "pass",
+   "location": "客户信息统计.md 第28、50行",
+   "reason": "ID007职位资深策划，参与活动新品发布。"
+  },
+  {
+   "id": "WS-160-J09",
+   "verdict": "fail",
+   "location": "客户信息统计.md 第29行及第78行说明",
+   "reason": "评分点要求姓名为吴十(正确)，交付去除标注统一为吴十；邮箱wushi@support.com正确，但姓名不符。"
+  },
+  {
+   "id": "WS-160-J10",
+   "verdict": "pass",
+   "location": "客户信息统计.md 第30、52行",
+   "reason": "ID009电话13000000000、公司进出口集团、参与活动行业峰会。"
+  },
+  {
+   "id": "WS-160-J11",
+   "verdict": "pass",
+   "location": "客户信息统计.md 第31行",
+   "reason": "ID010注册日期2024-10-10，公司物流公司。"
+  },
+  {
+   "id": "WS-160-J12",
+   "verdict": "pass",
+   "location": "客户信息统计.md 第32、54行",
+   "reason": "ID011职位产品经理，参与活动产品培训。"
+  },
+  {
+   "id": "WS-160-J13",
+   "verdict": "pass",
+   "location": "客户信息统计.md 第33、55行",
+   "reason": "ID012邮箱chensi@activity.com，最近反馈希望增加数据导出。"
+  },
+  {
+   "id": "WS-160-J14",
+   "verdict": "pass",
+   "location": "客户信息统计.md 第34、56行",
+   "reason": "ID013公司广告公司，参与活动线上沙龙。"
+  },
+  {
+   "id": "WS-160-J15",
+   "verdict": "pass",
+   "location": "客户信息统计.md 第35、57行",
+   "reason": "ID014职位客户经理、公司管理咨询、参与活动行业峰会。"
+  },
+  {
+   "id": "WS-160-J16",
+   "verdict": "pass",
+   "location": "客户信息统计.md 第36行",
+   "reason": "ID015存在，邮箱zhuqi@event.com，职位培训师。"
+  },
+  {
+   "id": "WS-160-J17",
+   "verdict": "pass",
+   "location": "客户信息统计.md 第38行及第65行",
+   "reason": "第38行注明合计15位客户，第65行统计摘要去重后客户总数15位。"
+  },
+  {
+   "id": "WS-160-J19",
+   "verdict": "pass",
+   "location": "客户信息统计.md 第二节表（第20行）与第三节表（第42行）",
+   "reason": "文件包含客户ID、姓名、邮箱、电话、公司、职位、注册日期（第二节）及最近反馈、参与活动（第三节），所有列均覆盖。"
+  }
+ ]
+}

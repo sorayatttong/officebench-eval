@@ -1,0 +1,5779 @@
+{
+  "status": "fail",
+  "checks": [
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表：键覆盖",
+      "expected": 120,
+      "actual": {
+        "提交行": 120,
+        "缺行": 0,
+        "多行": 0,
+        "重复": 0
+      },
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行2 分配人",
+      "expected": "开发工程师2",
+      "actual": "开发工程师2",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行2 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行2 风险评级",
+      "expected": "低",
+      "actual": "高",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行2 当前进度",
+      "expected": "0.01",
+      "actual": "0.01",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行2 开发开始",
+      "expected": "2024-12-28",
+      "actual": "2024-12-28",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行2 开发完成",
+      "expected": "2024-09-01",
+      "actual": "2024-09-01",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行3 分配人",
+      "expected": "开发工程师3",
+      "actual": "开发工程师3",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行3 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行3 风险评级",
+      "expected": "低",
+      "actual": "低",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行3 当前进度",
+      "expected": "0.4",
+      "actual": "0.4",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行3 开发开始",
+      "expected": "2024-01-22",
+      "actual": "2024-01-22",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行3 开发完成",
+      "expected": "2024-03-17",
+      "actual": "2024-03-17",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行4 分配人",
+      "expected": "开发工程师4",
+      "actual": "开发工程师4",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行4 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行4 风险评级",
+      "expected": "低",
+      "actual": "中",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行4 当前进度",
+      "expected": "0.38",
+      "actual": "0.38",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行4 开发开始",
+      "expected": "2024-05-01",
+      "actual": "2024-05-01",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行4 开发完成",
+      "expected": "2024-09-13",
+      "actual": "2024-09-13",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行5 分配人",
+      "expected": "开发工程师5",
+      "actual": "开发工程师5",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行5 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行5 风险评级",
+      "expected": "低",
+      "actual": "低",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行5 当前进度",
+      "expected": "0.48",
+      "actual": "0.48",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行5 开发开始",
+      "expected": "2024-10-18",
+      "actual": "2024-10-18",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行5 开发完成",
+      "expected": "2024-11-18",
+      "actual": "2024-11-18",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行6 分配人",
+      "expected": "开发工程师6",
+      "actual": "开发工程师6",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行6 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行6 风险评级",
+      "expected": "低",
+      "actual": "高",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行6 当前进度",
+      "expected": "0.3",
+      "actual": "0.3",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行6 开发开始",
+      "expected": "2024-09-26",
+      "actual": "2024-09-26",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行6 开发完成",
+      "expected": "2024-04-20",
+      "actual": "2024-04-20",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行7 分配人",
+      "expected": "开发工程师7",
+      "actual": "开发工程师7",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行7 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行7 风险评级",
+      "expected": "低",
+      "actual": "高",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行7 当前进度",
+      "expected": "0.13",
+      "actual": "0.13",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行7 开发开始",
+      "expected": "2024-05-21",
+      "actual": "2024-05-21",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行7 开发完成",
+      "expected": "2024-04-13",
+      "actual": "2024-04-13",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行8 分配人",
+      "expected": "开发工程师8",
+      "actual": "开发工程师8",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行8 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行8 风险评级",
+      "expected": "低",
+      "actual": "中",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行8 当前进度",
+      "expected": "0.89",
+      "actual": "0.89",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行8 开发开始",
+      "expected": "2024-10-20",
+      "actual": "2024-10-20",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行8 开发完成",
+      "expected": "2024-04-02",
+      "actual": "2024-04-02",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行9 分配人",
+      "expected": "开发工程师9",
+      "actual": "开发工程师9",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行9 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行9 风险评级",
+      "expected": "低",
+      "actual": "低",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行9 当前进度",
+      "expected": "0.65",
+      "actual": "0.65",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行9 开发开始",
+      "expected": "2024-07-10",
+      "actual": "2024-07-10",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行9 开发完成",
+      "expected": "2024-12-09",
+      "actual": "2024-12-09",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行10 分配人",
+      "expected": "开发工程师10",
+      "actual": "开发工程师10",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行10 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行10 风险评级",
+      "expected": "低",
+      "actual": "中",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行10 当前进度",
+      "expected": "0.15",
+      "actual": "0.15",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行10 开发开始",
+      "expected": "2024-04-26",
+      "actual": "2024-04-26",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行10 开发完成",
+      "expected": "2024-10-06",
+      "actual": "2024-10-06",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行11 分配人",
+      "expected": "开发工程师11",
+      "actual": "开发工程师11",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行11 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行11 风险评级",
+      "expected": "低",
+      "actual": "高",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行11 当前进度",
+      "expected": "0.83",
+      "actual": "0.83",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行11 开发开始",
+      "expected": "2024-12-18",
+      "actual": "2024-12-18",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行11 开发完成",
+      "expected": "2024-11-01",
+      "actual": "2024-11-01",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行12 分配人",
+      "expected": "开发工程师12",
+      "actual": "开发工程师12",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行12 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行12 风险评级",
+      "expected": "低",
+      "actual": "低",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行12 当前进度",
+      "expected": "0.66",
+      "actual": "0.66",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行12 开发开始",
+      "expected": "2024-09-24",
+      "actual": "2024-09-24",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行12 开发完成",
+      "expected": "2024-11-04",
+      "actual": "2024-11-04",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行13 分配人",
+      "expected": "开发工程师1",
+      "actual": "开发工程师1",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行13 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行13 风险评级",
+      "expected": "低",
+      "actual": "中",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行13 当前进度",
+      "expected": "0.53",
+      "actual": "0.53",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行13 开发开始",
+      "expected": "2024-08-25",
+      "actual": "2024-08-25",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行13 开发完成",
+      "expected": "2024-04-15",
+      "actual": "2024-04-15",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行14 分配人",
+      "expected": "开发工程师2",
+      "actual": "开发工程师2",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行14 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行14 风险评级",
+      "expected": "低",
+      "actual": "中",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行14 当前进度",
+      "expected": "0.42",
+      "actual": "0.42",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行14 开发开始",
+      "expected": "2024-09-15",
+      "actual": "2024-09-15",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行14 开发完成",
+      "expected": "2024-07-12",
+      "actual": "2024-07-12",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行15 分配人",
+      "expected": "开发工程师3",
+      "actual": "开发工程师3",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行15 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行15 风险评级",
+      "expected": "低",
+      "actual": "高",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行15 当前进度",
+      "expected": "0.4",
+      "actual": "0.4",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行15 开发开始",
+      "expected": "2024-09-18",
+      "actual": "2024-09-18",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行15 开发完成",
+      "expected": "2024-07-14",
+      "actual": "2024-07-14",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行16 分配人",
+      "expected": "开发工程师4",
+      "actual": "开发工程师4",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行16 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行16 风险评级",
+      "expected": "低",
+      "actual": "中",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行16 当前进度",
+      "expected": "0.86",
+      "actual": "0.86",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行16 开发开始",
+      "expected": "2024-05-21",
+      "actual": "2024-05-21",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行16 开发完成",
+      "expected": "2024-04-04",
+      "actual": "2024-04-04",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行17 分配人",
+      "expected": "开发工程师5",
+      "actual": "开发工程师5",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行17 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行17 风险评级",
+      "expected": "低",
+      "actual": "中",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行17 当前进度",
+      "expected": "0.94",
+      "actual": "0.94",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行17 开发开始",
+      "expected": "2024-04-26",
+      "actual": "2024-04-26",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行17 开发完成",
+      "expected": "2024-01-08",
+      "actual": "2024-01-08",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行18 分配人",
+      "expected": "开发工程师6",
+      "actual": "开发工程师6",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行18 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行18 风险评级",
+      "expected": "低",
+      "actual": "高",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行18 当前进度",
+      "expected": "0.19",
+      "actual": "0.19",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行18 开发开始",
+      "expected": "2024-08-23",
+      "actual": "2024-08-23",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行18 开发完成",
+      "expected": "2024-05-01",
+      "actual": "2024-05-01",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行19 分配人",
+      "expected": "开发工程师7",
+      "actual": "开发工程师7",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行19 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行19 风险评级",
+      "expected": "低",
+      "actual": "中",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行19 当前进度",
+      "expected": "0.14",
+      "actual": "0.14",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行19 开发开始",
+      "expected": "2024-06-13",
+      "actual": "2024-06-13",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行19 开发完成",
+      "expected": "2024-11-04",
+      "actual": "2024-11-04",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行20 分配人",
+      "expected": "开发工程师8",
+      "actual": "开发工程师8",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行20 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行20 风险评级",
+      "expected": "低",
+      "actual": "中",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行20 当前进度",
+      "expected": "0.31",
+      "actual": "0.31",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行20 开发开始",
+      "expected": "2024-06-01",
+      "actual": "2024-06-01",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行20 开发完成",
+      "expected": "2024-06-12",
+      "actual": "2024-06-12",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行21 分配人",
+      "expected": "开发工程师9",
+      "actual": "开发工程师9",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行21 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行21 风险评级",
+      "expected": "低",
+      "actual": "低",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行21 当前进度",
+      "expected": "0.7",
+      "actual": "0.7",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行21 开发开始",
+      "expected": "2024-04-02",
+      "actual": "2024-04-02",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行21 开发完成",
+      "expected": "2024-06-03",
+      "actual": "2024-06-03",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行22 分配人",
+      "expected": "开发工程师10",
+      "actual": "开发工程师10",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行22 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行22 风险评级",
+      "expected": "低",
+      "actual": "高",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行22 当前进度",
+      "expected": "0.15",
+      "actual": "0.15",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行22 开发开始",
+      "expected": "2024-12-20",
+      "actual": "2024-12-20",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行22 开发完成",
+      "expected": "2024-02-07",
+      "actual": "2024-02-07",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行23 分配人",
+      "expected": "开发工程师11",
+      "actual": "开发工程师11",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行23 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行23 风险评级",
+      "expected": "低",
+      "actual": "中",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行23 当前进度",
+      "expected": "0.78",
+      "actual": "0.78",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行23 开发开始",
+      "expected": "2024-03-23",
+      "actual": "2024-03-23",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行23 开发完成",
+      "expected": "2024-03-06",
+      "actual": "2024-03-06",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行24 分配人",
+      "expected": "开发工程师12",
+      "actual": "开发工程师12",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行24 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行24 风险评级",
+      "expected": "低",
+      "actual": "中",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行24 当前进度",
+      "expected": "0.34",
+      "actual": "0.34",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行24 开发开始",
+      "expected": "2024-08-21",
+      "actual": "2024-08-21",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行24 开发完成",
+      "expected": "2024-09-14",
+      "actual": "2024-09-14",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行25 分配人",
+      "expected": "开发工程师1",
+      "actual": "开发工程师1",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行25 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行25 风险评级",
+      "expected": "低",
+      "actual": "低",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行25 当前进度",
+      "expected": "0.05",
+      "actual": "0.05",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行25 开发开始",
+      "expected": "2024-01-27",
+      "actual": "2024-01-27",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行25 开发完成",
+      "expected": "2024-02-28",
+      "actual": "2024-02-28",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行26 分配人",
+      "expected": "开发工程师2",
+      "actual": "开发工程师2",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行26 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行26 风险评级",
+      "expected": "低",
+      "actual": "高",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行26 当前进度",
+      "expected": "0.89",
+      "actual": "0.89",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行26 开发开始",
+      "expected": "2024-05-20",
+      "actual": "2024-05-20",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行26 开发完成",
+      "expected": "2024-04-25",
+      "actual": "2024-04-25",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行27 分配人",
+      "expected": "开发工程师3",
+      "actual": "开发工程师3",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行27 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行27 风险评级",
+      "expected": "低",
+      "actual": "低",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行27 当前进度",
+      "expected": "0.5",
+      "actual": "0.5",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行27 开发开始",
+      "expected": "2024-01-23",
+      "actual": "2024-01-23",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行27 开发完成",
+      "expected": "2024-02-16",
+      "actual": "2024-02-16",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行28 分配人",
+      "expected": "开发工程师4",
+      "actual": "开发工程师4",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行28 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行28 风险评级",
+      "expected": "低",
+      "actual": "中",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行28 当前进度",
+      "expected": "0.6",
+      "actual": "0.6",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行28 开发开始",
+      "expected": "2024-10-24",
+      "actual": "2024-10-24",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行28 开发完成",
+      "expected": "2024-09-19",
+      "actual": "2024-09-19",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行29 分配人",
+      "expected": "开发工程师5",
+      "actual": "开发工程师5",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行29 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行29 风险评级",
+      "expected": "低",
+      "actual": "低",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行29 当前进度",
+      "expected": "0.96",
+      "actual": "0.96",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行29 开发开始",
+      "expected": "2024-02-04",
+      "actual": "2024-02-04",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行29 开发完成",
+      "expected": "2024-07-18",
+      "actual": "2024-07-18",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行30 分配人",
+      "expected": "开发工程师6",
+      "actual": "开发工程师6",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行30 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行30 风险评级",
+      "expected": "低",
+      "actual": "高",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行30 当前进度",
+      "expected": "0.03",
+      "actual": "0.03",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行30 开发开始",
+      "expected": "2024-09-02",
+      "actual": "2024-09-02",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行30 开发完成",
+      "expected": "2024-04-19",
+      "actual": "2024-04-19",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行31 分配人",
+      "expected": "开发工程师7",
+      "actual": "开发工程师7",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行31 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行31 风险评级",
+      "expected": "低",
+      "actual": "中",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行31 当前进度",
+      "expected": "0.77",
+      "actual": "0.77",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行31 开发开始",
+      "expected": "2024-02-16",
+      "actual": "2024-02-16",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行31 开发完成",
+      "expected": "2024-12-25",
+      "actual": "2024-12-25",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行32 分配人",
+      "expected": "开发工程师8",
+      "actual": "开发工程师8",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行32 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行32 风险评级",
+      "expected": "低",
+      "actual": "低",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行32 当前进度",
+      "expected": "0.74",
+      "actual": "0.74",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行32 开发开始",
+      "expected": "2024-02-17",
+      "actual": "2024-02-17",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行32 开发完成",
+      "expected": "2024-03-20",
+      "actual": "2024-03-20",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行33 分配人",
+      "expected": "开发工程师9",
+      "actual": "开发工程师9",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行33 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行33 风险评级",
+      "expected": "低",
+      "actual": "高",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行33 当前进度",
+      "expected": "0.19",
+      "actual": "0.19",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行33 开发开始",
+      "expected": "2024-08-02",
+      "actual": "2024-08-02",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行33 开发完成",
+      "expected": "2024-03-20",
+      "actual": "2024-03-20",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行34 分配人",
+      "expected": "开发工程师10",
+      "actual": "开发工程师10",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行34 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行34 风险评级",
+      "expected": "低",
+      "actual": "高",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行34 当前进度",
+      "expected": "0.93",
+      "actual": "0.93",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行34 开发开始",
+      "expected": "2024-07-03",
+      "actual": "2024-07-03",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行34 开发完成",
+      "expected": "2024-06-26",
+      "actual": "2024-06-26",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行35 分配人",
+      "expected": "开发工程师11",
+      "actual": "开发工程师11",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行35 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行35 风险评级",
+      "expected": "低",
+      "actual": "高",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行35 当前进度",
+      "expected": "0.18",
+      "actual": "0.18",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行35 开发开始",
+      "expected": "2024-12-10",
+      "actual": "2024-12-10",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行35 开发完成",
+      "expected": "2024-11-03",
+      "actual": "2024-11-03",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行36 分配人",
+      "expected": "开发工程师12",
+      "actual": "开发工程师12",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行36 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行36 风险评级",
+      "expected": "低",
+      "actual": "中",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行36 当前进度",
+      "expected": "0.17",
+      "actual": "0.17",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行36 开发开始",
+      "expected": "2024-02-04",
+      "actual": "2024-02-04",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行36 开发完成",
+      "expected": "2024-09-13",
+      "actual": "2024-09-13",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行37 分配人",
+      "expected": "开发工程师1",
+      "actual": "开发工程师1",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行37 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行37 风险评级",
+      "expected": "低",
+      "actual": "中",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行37 当前进度",
+      "expected": "0.76",
+      "actual": "0.76",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行37 开发开始",
+      "expected": "2024-09-11",
+      "actual": "2024-09-11",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行37 开发完成",
+      "expected": "2024-01-11",
+      "actual": "2024-01-11",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行38 分配人",
+      "expected": "开发工程师2",
+      "actual": "开发工程师2",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行38 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行38 风险评级",
+      "expected": "低",
+      "actual": "高",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行38 当前进度",
+      "expected": "0.36",
+      "actual": "0.36",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行38 开发开始",
+      "expected": "2024-06-13",
+      "actual": "2024-06-13",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行38 开发完成",
+      "expected": "2024-04-23",
+      "actual": "2024-04-23",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行39 分配人",
+      "expected": "开发工程师3",
+      "actual": "开发工程师3",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行39 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行39 风险评级",
+      "expected": "低",
+      "actual": "高",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行39 当前进度",
+      "expected": "0.23",
+      "actual": "0.23",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行39 开发开始",
+      "expected": "2024-07-14",
+      "actual": "2024-07-14",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行39 开发完成",
+      "expected": "2024-03-11",
+      "actual": "2024-03-11",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行40 分配人",
+      "expected": "开发工程师4",
+      "actual": "开发工程师4",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行40 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行40 风险评级",
+      "expected": "低",
+      "actual": "低",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行40 当前进度",
+      "expected": "0.26",
+      "actual": "0.26",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行40 开发开始",
+      "expected": "2024-11-28",
+      "actual": "2024-11-28",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行40 开发完成",
+      "expected": "2024-12-16",
+      "actual": "2024-12-16",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行41 分配人",
+      "expected": "开发工程师5",
+      "actual": "开发工程师5",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行41 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行41 风险评级",
+      "expected": "低",
+      "actual": "高",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行41 当前进度",
+      "expected": "0.34",
+      "actual": "0.34",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行41 开发开始",
+      "expected": "2024-09-07",
+      "actual": "2024-09-07",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行41 开发完成",
+      "expected": "2024-07-23",
+      "actual": "2024-07-23",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行42 分配人",
+      "expected": "开发工程师6",
+      "actual": "开发工程师6",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行42 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行42 风险评级",
+      "expected": "低",
+      "actual": "高",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行42 当前进度",
+      "expected": "0.34",
+      "actual": "0.34",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行42 开发开始",
+      "expected": "2024-02-09",
+      "actual": "2024-02-09",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行42 开发完成",
+      "expected": "2024-02-01",
+      "actual": "2024-02-01",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行43 分配人",
+      "expected": "开发工程师7",
+      "actual": "开发工程师7",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行43 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行43 风险评级",
+      "expected": "低",
+      "actual": "高",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行43 当前进度",
+      "expected": "0.31",
+      "actual": "0.31",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行43 开发开始",
+      "expected": "2024-02-04",
+      "actual": "2024-02-04",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行43 开发完成",
+      "expected": "2024-01-01",
+      "actual": "2024-01-01",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行44 分配人",
+      "expected": "开发工程师8",
+      "actual": "开发工程师8",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行44 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行44 风险评级",
+      "expected": "低",
+      "actual": "中",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行44 当前进度",
+      "expected": "0.26",
+      "actual": "0.26",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行44 开发开始",
+      "expected": "2024-04-17",
+      "actual": "2024-04-17",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行44 开发完成",
+      "expected": "2024-12-22",
+      "actual": "2024-12-22",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行45 分配人",
+      "expected": "开发工程师9",
+      "actual": "开发工程师9",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行45 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行45 风险评级",
+      "expected": "低",
+      "actual": "低",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行45 当前进度",
+      "expected": "0.11",
+      "actual": "0.11",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行45 开发开始",
+      "expected": "2024-01-12",
+      "actual": "2024-01-12",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行45 开发完成",
+      "expected": "2024-02-18",
+      "actual": "2024-02-18",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行46 分配人",
+      "expected": "开发工程师10",
+      "actual": "开发工程师10",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行46 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行46 风险评级",
+      "expected": "低",
+      "actual": "低",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行46 当前进度",
+      "expected": "0.33",
+      "actual": "0.33",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行46 开发开始",
+      "expected": "2024-05-15",
+      "actual": "2024-05-15",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行46 开发完成",
+      "expected": "2024-10-17",
+      "actual": "2024-10-17",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行47 分配人",
+      "expected": "开发工程师11",
+      "actual": "开发工程师11",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行47 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行47 风险评级",
+      "expected": "低",
+      "actual": "中",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行47 当前进度",
+      "expected": "0.89",
+      "actual": "0.89",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行47 开发开始",
+      "expected": "2024-12-08",
+      "actual": "2024-12-08",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行47 开发完成",
+      "expected": "2024-07-20",
+      "actual": "2024-07-20",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行48 分配人",
+      "expected": "开发工程师12",
+      "actual": "开发工程师12",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行48 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行48 风险评级",
+      "expected": "低",
+      "actual": "高",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行48 当前进度",
+      "expected": "0.51",
+      "actual": "0.51",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行48 开发开始",
+      "expected": "2024-10-10",
+      "actual": "2024-10-10",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行48 开发完成",
+      "expected": "2024-04-16",
+      "actual": "2024-04-16",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行49 分配人",
+      "expected": "开发工程师1",
+      "actual": "开发工程师1",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行49 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行49 风险评级",
+      "expected": "低",
+      "actual": "低",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行49 当前进度",
+      "expected": "0.56",
+      "actual": "0.56",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行49 开发开始",
+      "expected": "2024-09-20",
+      "actual": "2024-09-20",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行49 开发完成",
+      "expected": "2024-12-14",
+      "actual": "2024-12-14",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行50 分配人",
+      "expected": "开发工程师2",
+      "actual": "开发工程师2",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行50 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行50 风险评级",
+      "expected": "低",
+      "actual": "高",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行50 当前进度",
+      "expected": "0.76",
+      "actual": "0.76",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行50 开发开始",
+      "expected": "2024-12-11",
+      "actual": "2024-12-11",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行50 开发完成",
+      "expected": "2024-07-24",
+      "actual": "2024-07-24",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行51 分配人",
+      "expected": "开发工程师3",
+      "actual": "开发工程师3",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行51 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行51 风险评级",
+      "expected": "低",
+      "actual": "中",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行51 当前进度",
+      "expected": "0.69",
+      "actual": "0.69",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行51 开发开始",
+      "expected": "2024-07-23",
+      "actual": "2024-07-23",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行51 开发完成",
+      "expected": "2024-12-18",
+      "actual": "2024-12-18",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行52 分配人",
+      "expected": "开发工程师4",
+      "actual": "开发工程师4",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行52 技术栈",
+      "expected": "Java / React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行52 风险评级",
+      "expected": "低",
+      "actual": "高",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行52 当前进度",
+      "expected": "0.13",
+      "actual": "0.13",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行52 开发开始",
+      "expected": "2024-06-21",
+      "actual": "2024-06-21",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行52 开发完成",
+      "expected": "2024-02-27",
+      "actual": "2024-02-27",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行53 分配人",
+      "expected": "开发工程师5",
+      "actual": "开发工程师5",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行53 技术栈",
+      "expected": "Java / React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行53 风险评级",
+      "expected": "低",
+      "actual": "中",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行53 当前进度",
+      "expected": "0.34",
+      "actual": "0.34",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行53 开发开始",
+      "expected": "2024-03-22",
+      "actual": "2024-03-22",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行53 开发完成",
+      "expected": "2024-06-02",
+      "actual": "2024-06-02",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行54 分配人",
+      "expected": "开发工程师6",
+      "actual": "开发工程师6",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行54 技术栈",
+      "expected": "Java / React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行54 风险评级",
+      "expected": "低",
+      "actual": "低",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行54 当前进度",
+      "expected": "0.73",
+      "actual": "0.73",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行54 开发开始",
+      "expected": "2024-08-11",
+      "actual": "2024-08-11",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行54 开发完成",
+      "expected": "2024-09-20",
+      "actual": "2024-09-20",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行55 分配人",
+      "expected": "开发工程师7",
+      "actual": "开发工程师7",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行55 技术栈",
+      "expected": "Java / React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行55 风险评级",
+      "expected": "低",
+      "actual": "高",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行55 当前进度",
+      "expected": "0.68",
+      "actual": "0.68",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行55 开发开始",
+      "expected": "2024-08-20",
+      "actual": "2024-08-20",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行55 开发完成",
+      "expected": "2024-02-27",
+      "actual": "2024-02-27",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行56 分配人",
+      "expected": "开发工程师8",
+      "actual": "开发工程师8",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行56 技术栈",
+      "expected": "Java / React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行56 风险评级",
+      "expected": "低",
+      "actual": "中",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行56 当前进度",
+      "expected": "0.65",
+      "actual": "0.65",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行56 开发开始",
+      "expected": "2024-04-25",
+      "actual": "2024-04-25",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行56 开发完成",
+      "expected": "2024-12-12",
+      "actual": "2024-12-12",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行57 分配人",
+      "expected": "开发工程师9",
+      "actual": "开发工程师9",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行57 技术栈",
+      "expected": "Java / React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行57 风险评级",
+      "expected": "低",
+      "actual": "中",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行57 当前进度",
+      "expected": "0.8",
+      "actual": "0.8",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行57 开发开始",
+      "expected": "2024-08-01",
+      "actual": "2024-08-01",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行57 开发完成",
+      "expected": "2024-07-05",
+      "actual": "2024-07-05",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行58 分配人",
+      "expected": "开发工程师10",
+      "actual": "开发工程师10",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行58 技术栈",
+      "expected": "Java / React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行58 风险评级",
+      "expected": "低",
+      "actual": "中",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行58 当前进度",
+      "expected": "0.91",
+      "actual": "0.91",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行58 开发开始",
+      "expected": "2024-07-20",
+      "actual": "2024-07-20",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行58 开发完成",
+      "expected": "2024-01-09",
+      "actual": "2024-01-09",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行59 分配人",
+      "expected": "开发工程师11",
+      "actual": "开发工程师11",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行59 技术栈",
+      "expected": "Java / React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行59 风险评级",
+      "expected": "低",
+      "actual": "中",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行59 当前进度",
+      "expected": "0.67",
+      "actual": "0.67",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行59 开发开始",
+      "expected": "2024-01-24",
+      "actual": "2024-01-24",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行59 开发完成",
+      "expected": "2024-09-20",
+      "actual": "2024-09-20",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行60 分配人",
+      "expected": "开发工程师12",
+      "actual": "开发工程师12",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行60 技术栈",
+      "expected": "Java / React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行60 风险评级",
+      "expected": "低",
+      "actual": "中",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行60 当前进度",
+      "expected": "0.82",
+      "actual": "0.82",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行60 开发开始",
+      "expected": "2024-09-24",
+      "actual": "2024-09-24",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行60 开发完成",
+      "expected": "2024-11-21",
+      "actual": "2024-11-21",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行61 分配人",
+      "expected": "开发工程师1",
+      "actual": "开发工程师1",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行61 技术栈",
+      "expected": "Java / React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行61 风险评级",
+      "expected": "低",
+      "actual": "低",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行61 当前进度",
+      "expected": "0.92",
+      "actual": "0.92",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行61 开发开始",
+      "expected": "2024-09-20",
+      "actual": "2024-09-20",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行61 开发完成",
+      "expected": "2024-11-28",
+      "actual": "2024-11-28",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行62 分配人",
+      "expected": "开发工程师2",
+      "actual": "开发工程师2",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行62 技术栈",
+      "expected": "Java / React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行62 风险评级",
+      "expected": "低",
+      "actual": "中",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行62 当前进度",
+      "expected": "0.22",
+      "actual": "0.22",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行62 开发开始",
+      "expected": "2024-06-12",
+      "actual": "2024-06-12",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行62 开发完成",
+      "expected": "2024-07-28",
+      "actual": "2024-07-28",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行63 分配人",
+      "expected": "开发工程师3",
+      "actual": "开发工程师3",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行63 技术栈",
+      "expected": "Java / React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行63 风险评级",
+      "expected": "低",
+      "actual": "低",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行63 当前进度",
+      "expected": "0.82",
+      "actual": "0.82",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行63 开发开始",
+      "expected": "2024-04-20",
+      "actual": "2024-04-20",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行63 开发完成",
+      "expected": "2024-11-05",
+      "actual": "2024-11-05",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行64 分配人",
+      "expected": "开发工程师4",
+      "actual": "开发工程师4",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行64 技术栈",
+      "expected": "Java / React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行64 风险评级",
+      "expected": "低",
+      "actual": "低",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行64 当前进度",
+      "expected": "0.68",
+      "actual": "0.68",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行64 开发开始",
+      "expected": "2024-06-15",
+      "actual": "2024-06-15",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行64 开发完成",
+      "expected": "2024-09-18",
+      "actual": "2024-09-18",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行65 分配人",
+      "expected": "开发工程师5",
+      "actual": "开发工程师5",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行65 技术栈",
+      "expected": "Java / React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行65 风险评级",
+      "expected": "低",
+      "actual": "中",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行65 当前进度",
+      "expected": "0.41",
+      "actual": "0.41",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行65 开发开始",
+      "expected": "2024-03-04",
+      "actual": "2024-03-04",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行65 开发完成",
+      "expected": "2024-08-23",
+      "actual": "2024-08-23",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行66 分配人",
+      "expected": "开发工程师6",
+      "actual": "开发工程师6",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行66 技术栈",
+      "expected": "Java / React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行66 风险评级",
+      "expected": "低",
+      "actual": "低",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行66 当前进度",
+      "expected": "0.1",
+      "actual": "0.1",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行66 开发开始",
+      "expected": "2024-02-20",
+      "actual": "2024-02-20",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行66 开发完成",
+      "expected": "2024-10-13",
+      "actual": "2024-10-13",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行67 分配人",
+      "expected": "开发工程师7",
+      "actual": "开发工程师7",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行67 技术栈",
+      "expected": "Java / React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行67 风险评级",
+      "expected": "低",
+      "actual": "中",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行67 当前进度",
+      "expected": "0.05",
+      "actual": "0.05",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行67 开发开始",
+      "expected": "2024-02-15",
+      "actual": "2024-02-15",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行67 开发完成",
+      "expected": "2024-10-20",
+      "actual": "2024-10-20",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行68 分配人",
+      "expected": "开发工程师8",
+      "actual": "开发工程师8",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行68 技术栈",
+      "expected": "Java / React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行68 风险评级",
+      "expected": "低",
+      "actual": "中",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行68 当前进度",
+      "expected": "0.9",
+      "actual": "0.9",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行68 开发开始",
+      "expected": "2024-04-02",
+      "actual": "2024-04-02",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行68 开发完成",
+      "expected": "2024-05-11",
+      "actual": "2024-05-11",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行69 分配人",
+      "expected": "开发工程师9",
+      "actual": "开发工程师9",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行69 技术栈",
+      "expected": "Java / React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行69 风险评级",
+      "expected": "低",
+      "actual": "中",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行69 当前进度",
+      "expected": "0.03",
+      "actual": "0.03",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行69 开发开始",
+      "expected": "2024-05-15",
+      "actual": "2024-05-15",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行69 开发完成",
+      "expected": "2024-04-05",
+      "actual": "2024-04-05",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行70 分配人",
+      "expected": "开发工程师10",
+      "actual": "开发工程师10",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行70 技术栈",
+      "expected": "Java / React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行70 风险评级",
+      "expected": "低",
+      "actual": "中",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行70 当前进度",
+      "expected": "0.45",
+      "actual": "0.45",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行70 开发开始",
+      "expected": "2024-01-23",
+      "actual": "2024-01-23",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行70 开发完成",
+      "expected": "2024-10-27",
+      "actual": "2024-10-27",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行71 分配人",
+      "expected": "开发工程师11",
+      "actual": "开发工程师11",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行71 技术栈",
+      "expected": "Java / React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行71 风险评级",
+      "expected": "低",
+      "actual": "高",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行71 当前进度",
+      "expected": "0.9",
+      "actual": "0.9",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行71 开发开始",
+      "expected": "2024-11-16",
+      "actual": "2024-11-16",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行71 开发完成",
+      "expected": "2024-07-22",
+      "actual": "2024-07-22",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行72 分配人",
+      "expected": "开发工程师12",
+      "actual": "开发工程师12",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行72 技术栈",
+      "expected": "Java / React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行72 风险评级",
+      "expected": "低",
+      "actual": "低",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行72 当前进度",
+      "expected": "0.44",
+      "actual": "0.44",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行72 开发开始",
+      "expected": "2024-08-04",
+      "actual": "2024-08-04",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行72 开发完成",
+      "expected": "2024-11-28",
+      "actual": "2024-11-28",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行73 分配人",
+      "expected": "开发工程师1",
+      "actual": "开发工程师1",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行73 技术栈",
+      "expected": "Java / React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行73 风险评级",
+      "expected": "低",
+      "actual": "中",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行73 当前进度",
+      "expected": "0.25",
+      "actual": "0.25",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行73 开发开始",
+      "expected": "2024-03-11",
+      "actual": "2024-03-11",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行73 开发完成",
+      "expected": "2024-09-28",
+      "actual": "2024-09-28",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行74 分配人",
+      "expected": "开发工程师2",
+      "actual": "开发工程师2",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行74 技术栈",
+      "expected": "Java / React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行74 风险评级",
+      "expected": "低",
+      "actual": "低",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行74 当前进度",
+      "expected": "0.82",
+      "actual": "0.82",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行74 开发开始",
+      "expected": "2024-02-27",
+      "actual": "2024-02-27",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行74 开发完成",
+      "expected": "2024-04-11",
+      "actual": "2024-04-11",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行75 分配人",
+      "expected": "开发工程师3",
+      "actual": "开发工程师3",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行75 技术栈",
+      "expected": "Java / React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行75 风险评级",
+      "expected": "低",
+      "actual": "低",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行75 当前进度",
+      "expected": "0.54",
+      "actual": "0.54",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行75 开发开始",
+      "expected": "2024-07-28",
+      "actual": "2024-07-28",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行75 开发完成",
+      "expected": "2024-10-06",
+      "actual": "2024-10-06",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行76 分配人",
+      "expected": "开发工程师4",
+      "actual": "开发工程师4",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行76 技术栈",
+      "expected": "Java / React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行76 风险评级",
+      "expected": "低",
+      "actual": "低",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行76 当前进度",
+      "expected": "0.64",
+      "actual": "0.64",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行76 开发开始",
+      "expected": "2024-07-12",
+      "actual": "2024-07-12",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行76 开发完成",
+      "expected": "2024-12-13",
+      "actual": "2024-12-13",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行77 分配人",
+      "expected": "开发工程师5",
+      "actual": "开发工程师5",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行77 技术栈",
+      "expected": "Java / React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行77 风险评级",
+      "expected": "低",
+      "actual": "低",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行77 当前进度",
+      "expected": "0.86",
+      "actual": "0.86",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行77 开发开始",
+      "expected": "2024-06-25",
+      "actual": "2024-06-25",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行77 开发完成",
+      "expected": "2024-11-13",
+      "actual": "2024-11-13",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行78 分配人",
+      "expected": "开发工程师6",
+      "actual": "开发工程师6",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行78 技术栈",
+      "expected": "Java / React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行78 风险评级",
+      "expected": "低",
+      "actual": "低",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行78 当前进度",
+      "expected": "0.83",
+      "actual": "0.83",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行78 开发开始",
+      "expected": "2024-03-23",
+      "actual": "2024-03-23",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行78 开发完成",
+      "expected": "2024-08-19",
+      "actual": "2024-08-19",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行79 分配人",
+      "expected": "开发工程师7",
+      "actual": "开发工程师7",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行79 技术栈",
+      "expected": "Java / React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行79 风险评级",
+      "expected": "低",
+      "actual": "中",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行79 当前进度",
+      "expected": "0.87",
+      "actual": "0.87",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行79 开发开始",
+      "expected": "2024-11-07",
+      "actual": "2024-11-07",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行79 开发完成",
+      "expected": "2024-02-13",
+      "actual": "2024-02-13",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行80 分配人",
+      "expected": "开发工程师8",
+      "actual": "开发工程师8",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行80 技术栈",
+      "expected": "Java / React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行80 风险评级",
+      "expected": "低",
+      "actual": "低",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行80 当前进度",
+      "expected": "0.36",
+      "actual": "0.36",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行80 开发开始",
+      "expected": "2024-02-16",
+      "actual": "2024-02-16",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行80 开发完成",
+      "expected": "2024-07-13",
+      "actual": "2024-07-13",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行81 分配人",
+      "expected": "开发工程师9",
+      "actual": "开发工程师9",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行81 技术栈",
+      "expected": "Java / React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行81 风险评级",
+      "expected": "低",
+      "actual": "中",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行81 当前进度",
+      "expected": "0.15",
+      "actual": "0.15",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行81 开发开始",
+      "expected": "2024-08-20",
+      "actual": "2024-08-20",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行81 开发完成",
+      "expected": "2024-01-22",
+      "actual": "2024-01-22",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行82 分配人",
+      "expected": "开发工程师10",
+      "actual": "开发工程师10",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行82 技术栈",
+      "expected": "Java / React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行82 风险评级",
+      "expected": "低",
+      "actual": "低",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行82 当前进度",
+      "expected": "0.55",
+      "actual": "0.55",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行82 开发开始",
+      "expected": "2024-04-04",
+      "actual": "2024-04-04",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行82 开发完成",
+      "expected": "2024-04-07",
+      "actual": "2024-04-07",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行83 分配人",
+      "expected": "开发工程师11",
+      "actual": "开发工程师11",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行83 技术栈",
+      "expected": "Java / React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行83 风险评级",
+      "expected": "低",
+      "actual": "高",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行83 当前进度",
+      "expected": "0.77",
+      "actual": "0.77",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行83 开发开始",
+      "expected": "2024-10-23",
+      "actual": "2024-10-23",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行83 开发完成",
+      "expected": "2024-10-05",
+      "actual": "2024-10-05",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行84 分配人",
+      "expected": "开发工程师12",
+      "actual": "开发工程师12",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行84 技术栈",
+      "expected": "Java / React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行84 风险评级",
+      "expected": "低",
+      "actual": "高",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行84 当前进度",
+      "expected": "0.2",
+      "actual": "0.2",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行84 开发开始",
+      "expected": "2024-06-11",
+      "actual": "2024-06-11",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行84 开发完成",
+      "expected": "2024-06-08",
+      "actual": "2024-06-08",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行85 分配人",
+      "expected": "开发工程师1",
+      "actual": "开发工程师1",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行85 技术栈",
+      "expected": "Java / React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行85 风险评级",
+      "expected": "低",
+      "actual": "高",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行85 当前进度",
+      "expected": "0.04",
+      "actual": "0.04",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行85 开发开始",
+      "expected": "2024-12-12",
+      "actual": "2024-12-12",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行85 开发完成",
+      "expected": "2024-10-22",
+      "actual": "2024-10-22",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行86 分配人",
+      "expected": "开发工程师2",
+      "actual": "开发工程师2",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行86 技术栈",
+      "expected": "Java / React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行86 风险评级",
+      "expected": "低",
+      "actual": "中",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行86 当前进度",
+      "expected": "0.13",
+      "actual": "0.13",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行86 开发开始",
+      "expected": "2024-02-14",
+      "actual": "2024-02-14",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行86 开发完成",
+      "expected": "2024-11-28",
+      "actual": "2024-11-28",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行87 分配人",
+      "expected": "开发工程师3",
+      "actual": "开发工程师3",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行87 技术栈",
+      "expected": "Java / React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行87 风险评级",
+      "expected": "低",
+      "actual": "中",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行87 当前进度",
+      "expected": "0.34",
+      "actual": "0.34",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行87 开发开始",
+      "expected": "2024-04-28",
+      "actual": "2024-04-28",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行87 开发完成",
+      "expected": "2024-02-02",
+      "actual": "2024-02-02",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行88 分配人",
+      "expected": "开发工程师4",
+      "actual": "开发工程师4",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行88 技术栈",
+      "expected": "Java / React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行88 风险评级",
+      "expected": "低",
+      "actual": "中",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行88 当前进度",
+      "expected": "0.23",
+      "actual": "0.23",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行88 开发开始",
+      "expected": "2024-03-11",
+      "actual": "2024-03-11",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行88 开发完成",
+      "expected": "2024-02-15",
+      "actual": "2024-02-15",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行89 分配人",
+      "expected": "开发工程师5",
+      "actual": "开发工程师5",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行89 技术栈",
+      "expected": "Java / React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行89 风险评级",
+      "expected": "低",
+      "actual": "低",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行89 当前进度",
+      "expected": "0.67",
+      "actual": "0.67",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行89 开发开始",
+      "expected": "2024-11-21",
+      "actual": "2024-11-21",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行89 开发完成",
+      "expected": "2024-12-08",
+      "actual": "2024-12-08",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行90 分配人",
+      "expected": "开发工程师6",
+      "actual": "开发工程师6",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行90 技术栈",
+      "expected": "Java / React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行90 风险评级",
+      "expected": "低",
+      "actual": "中",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行90 当前进度",
+      "expected": "0.88",
+      "actual": "0.88",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行90 开发开始",
+      "expected": "2024-08-01",
+      "actual": "2024-08-01",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行90 开发完成",
+      "expected": "2024-10-13",
+      "actual": "2024-10-13",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行91 分配人",
+      "expected": "开发工程师7",
+      "actual": "开发工程师7",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行91 技术栈",
+      "expected": "Java / React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行91 风险评级",
+      "expected": "低",
+      "actual": "低",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行91 当前进度",
+      "expected": "0.59",
+      "actual": "0.59",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行91 开发开始",
+      "expected": "2024-04-16",
+      "actual": "2024-04-16",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行91 开发完成",
+      "expected": "2024-10-07",
+      "actual": "2024-10-07",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行92 分配人",
+      "expected": "开发工程师8",
+      "actual": "开发工程师8",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行92 技术栈",
+      "expected": "Java / React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行92 风险评级",
+      "expected": "低",
+      "actual": "低",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行92 当前进度",
+      "expected": "0.99",
+      "actual": "0.99",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行92 开发开始",
+      "expected": "2024-03-13",
+      "actual": "2024-03-13",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行92 开发完成",
+      "expected": "2024-09-13",
+      "actual": "2024-09-13",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行93 分配人",
+      "expected": "开发工程师9",
+      "actual": "开发工程师9",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行93 技术栈",
+      "expected": "Java / React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行93 风险评级",
+      "expected": "低",
+      "actual": "低",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行93 当前进度",
+      "expected": "0.77",
+      "actual": "0.77",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行93 开发开始",
+      "expected": "2024-06-06",
+      "actual": "2024-06-06",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行93 开发完成",
+      "expected": "2024-10-07",
+      "actual": "2024-10-07",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行94 分配人",
+      "expected": "开发工程师10",
+      "actual": "开发工程师10",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行94 技术栈",
+      "expected": "Java / React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行94 风险评级",
+      "expected": "低",
+      "actual": "低",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行94 当前进度",
+      "expected": "0.92",
+      "actual": "0.92",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行94 开发开始",
+      "expected": "2024-08-08",
+      "actual": "2024-08-08",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行94 开发完成",
+      "expected": "2024-11-10",
+      "actual": "2024-11-10",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行95 分配人",
+      "expected": "开发工程师11",
+      "actual": "开发工程师11",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行95 技术栈",
+      "expected": "Java / React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行95 风险评级",
+      "expected": "低",
+      "actual": "中",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行95 当前进度",
+      "expected": "0.53",
+      "actual": "0.53",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行95 开发开始",
+      "expected": "2024-10-05",
+      "actual": "2024-10-05",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行95 开发完成",
+      "expected": "2024-01-26",
+      "actual": "2024-01-26",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行96 分配人",
+      "expected": "开发工程师12",
+      "actual": "开发工程师12",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行96 技术栈",
+      "expected": "Java / React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行96 风险评级",
+      "expected": "低",
+      "actual": "低",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行96 当前进度",
+      "expected": "0.87",
+      "actual": "0.87",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行96 开发开始",
+      "expected": "2024-09-28",
+      "actual": "2024-09-28",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行96 开发完成",
+      "expected": "2024-10-05",
+      "actual": "2024-10-05",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行97 分配人",
+      "expected": "开发工程师1",
+      "actual": "开发工程师1",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行97 技术栈",
+      "expected": "Java / React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行97 风险评级",
+      "expected": "低",
+      "actual": "高",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行97 当前进度",
+      "expected": "0.55",
+      "actual": "0.55",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行97 开发开始",
+      "expected": "2024-12-05",
+      "actual": "2024-12-05",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行97 开发完成",
+      "expected": "2024-07-18",
+      "actual": "2024-07-18",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行98 分配人",
+      "expected": "开发工程师2",
+      "actual": "开发工程师2",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行98 技术栈",
+      "expected": "Java / React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行98 风险评级",
+      "expected": "低",
+      "actual": "低",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行98 当前进度",
+      "expected": "0.82",
+      "actual": "0.82",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行98 开发开始",
+      "expected": "2024-08-27",
+      "actual": "2024-08-27",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行98 开发完成",
+      "expected": "2024-11-13",
+      "actual": "2024-11-13",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行99 分配人",
+      "expected": "开发工程师3",
+      "actual": "开发工程师3",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行99 技术栈",
+      "expected": "Java / React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行99 风险评级",
+      "expected": "低",
+      "actual": "中",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行99 当前进度",
+      "expected": "0.05",
+      "actual": "0.05",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行99 开发开始",
+      "expected": "2024-12-03",
+      "actual": "2024-12-03",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行99 开发完成",
+      "expected": "2024-02-05",
+      "actual": "2024-02-05",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行100 分配人",
+      "expected": "开发工程师4",
+      "actual": "开发工程师4",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行100 技术栈",
+      "expected": "Java / React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行100 风险评级",
+      "expected": "低",
+      "actual": "低",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行100 当前进度",
+      "expected": "0.5",
+      "actual": "0.5",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行100 开发开始",
+      "expected": "2024-06-19",
+      "actual": "2024-06-19",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行100 开发完成",
+      "expected": "2024-12-11",
+      "actual": "2024-12-11",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行101 分配人",
+      "expected": "开发工程师5",
+      "actual": "开发工程师5",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行101 技术栈",
+      "expected": "Java / React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行101 风险评级",
+      "expected": "低",
+      "actual": "低",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行101 当前进度",
+      "expected": "0.75",
+      "actual": "0.75",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行101 开发开始",
+      "expected": "2024-04-04",
+      "actual": "2024-04-04",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行101 开发完成",
+      "expected": "2024-06-08",
+      "actual": "2024-06-08",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行102 分配人",
+      "expected": "开发工程师6",
+      "actual": "开发工程师6",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行102 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行102 风险评级",
+      "expected": "低",
+      "actual": "中",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行102 当前进度",
+      "expected": "0.06",
+      "actual": "0.06",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行102 开发开始",
+      "expected": "2024-05-09",
+      "actual": "2024-05-09",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行102 开发完成",
+      "expected": "2024-02-16",
+      "actual": "2024-02-16",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行103 分配人",
+      "expected": "开发工程师7",
+      "actual": "开发工程师7",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行103 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行103 风险评级",
+      "expected": "低",
+      "actual": "中",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行103 当前进度",
+      "expected": "0.3",
+      "actual": "0.3",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行103 开发开始",
+      "expected": "2024-01-06",
+      "actual": "2024-01-06",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行103 开发完成",
+      "expected": "2024-06-11",
+      "actual": "2024-06-11",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行104 分配人",
+      "expected": "开发工程师8",
+      "actual": "开发工程师8",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行104 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行104 风险评级",
+      "expected": "低",
+      "actual": "中",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行104 当前进度",
+      "expected": "0.09",
+      "actual": "0.09",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行104 开发开始",
+      "expected": "2024-08-26",
+      "actual": "2024-08-26",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行104 开发完成",
+      "expected": "2024-03-10",
+      "actual": "2024-03-10",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行105 分配人",
+      "expected": "开发工程师9",
+      "actual": "开发工程师9",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行105 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行105 风险评级",
+      "expected": "低",
+      "actual": "低",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行105 当前进度",
+      "expected": "0.73",
+      "actual": "0.73",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行105 开发开始",
+      "expected": "2024-01-09",
+      "actual": "2024-01-09",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行105 开发完成",
+      "expected": "2024-07-04",
+      "actual": "2024-07-04",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行106 分配人",
+      "expected": "开发工程师10",
+      "actual": "开发工程师10",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行106 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行106 风险评级",
+      "expected": "低",
+      "actual": "中",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行106 当前进度",
+      "expected": "0.46",
+      "actual": "0.46",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行106 开发开始",
+      "expected": "2024-11-12",
+      "actual": "2024-11-12",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行106 开发完成",
+      "expected": "2024-04-09",
+      "actual": "2024-04-09",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行107 分配人",
+      "expected": "开发工程师11",
+      "actual": "开发工程师11",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行107 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行107 风险评级",
+      "expected": "低",
+      "actual": "高",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行107 当前进度",
+      "expected": "0.87",
+      "actual": "0.87",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行107 开发开始",
+      "expected": "2024-09-27",
+      "actual": "2024-09-27",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行107 开发完成",
+      "expected": "2024-07-03",
+      "actual": "2024-07-03",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行108 分配人",
+      "expected": "开发工程师12",
+      "actual": "开发工程师12",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行108 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行108 风险评级",
+      "expected": "低",
+      "actual": "中",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行108 当前进度",
+      "expected": "0.22",
+      "actual": "0.22",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行108 开发开始",
+      "expected": "2024-08-10",
+      "actual": "2024-08-10",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行108 开发完成",
+      "expected": "2024-11-06",
+      "actual": "2024-11-06",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行109 分配人",
+      "expected": "开发工程师1",
+      "actual": "开发工程师1",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行109 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行109 风险评级",
+      "expected": "低",
+      "actual": "中",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行109 当前进度",
+      "expected": "0.83",
+      "actual": "0.83",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行109 开发开始",
+      "expected": "2024-06-04",
+      "actual": "2024-06-04",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行109 开发完成",
+      "expected": "2024-05-05",
+      "actual": "2024-05-05",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行110 分配人",
+      "expected": "开发工程师2",
+      "actual": "开发工程师2",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行110 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行110 风险评级",
+      "expected": "低",
+      "actual": "中",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行110 当前进度",
+      "expected": "0.05",
+      "actual": "0.05",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行110 开发开始",
+      "expected": "2024-05-13",
+      "actual": "2024-05-13",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行110 开发完成",
+      "expected": "2024-06-22",
+      "actual": "2024-06-22",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行111 分配人",
+      "expected": "开发工程师3",
+      "actual": "开发工程师3",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行111 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行111 风险评级",
+      "expected": "低",
+      "actual": "中",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行111 当前进度",
+      "expected": "0.72",
+      "actual": "0.72",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行111 开发开始",
+      "expected": "2024-04-23",
+      "actual": "2024-04-23",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行111 开发完成",
+      "expected": "2024-01-12",
+      "actual": "2024-01-12",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行112 分配人",
+      "expected": "开发工程师4",
+      "actual": "开发工程师4",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行112 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行112 风险评级",
+      "expected": "低",
+      "actual": "中",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行112 当前进度",
+      "expected": "0.56",
+      "actual": "0.56",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行112 开发开始",
+      "expected": "2024-06-10",
+      "actual": "2024-06-10",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行112 开发完成",
+      "expected": "2024-06-08",
+      "actual": "2024-06-08",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行113 分配人",
+      "expected": "开发工程师5",
+      "actual": "开发工程师5",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行113 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行113 风险评级",
+      "expected": "低",
+      "actual": "中",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行113 当前进度",
+      "expected": "0.4",
+      "actual": "0.4",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行113 开发开始",
+      "expected": "2024-06-22",
+      "actual": "2024-06-22",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行113 开发完成",
+      "expected": "2024-12-12",
+      "actual": "2024-12-12",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行114 分配人",
+      "expected": "开发工程师6",
+      "actual": "开发工程师6",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行114 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行114 风险评级",
+      "expected": "低",
+      "actual": "低",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行114 当前进度",
+      "expected": "0.68",
+      "actual": "0.68",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行114 开发开始",
+      "expected": "2024-06-28",
+      "actual": "2024-06-28",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行114 开发完成",
+      "expected": "2024-09-14",
+      "actual": "2024-09-14",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行115 分配人",
+      "expected": "开发工程师7",
+      "actual": "开发工程师7",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行115 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行115 风险评级",
+      "expected": "低",
+      "actual": "中",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行115 当前进度",
+      "expected": "0.57",
+      "actual": "0.57",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行115 开发开始",
+      "expected": "2024-04-01",
+      "actual": "2024-04-01",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行115 开发完成",
+      "expected": "2024-07-23",
+      "actual": "2024-07-23",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行116 分配人",
+      "expected": "开发工程师8",
+      "actual": "开发工程师8",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行116 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行116 风险评级",
+      "expected": "低",
+      "actual": "高",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行116 当前进度",
+      "expected": "0.29",
+      "actual": "0.29",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行116 开发开始",
+      "expected": "2024-07-26",
+      "actual": "2024-07-26",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行116 开发完成",
+      "expected": "2024-07-20",
+      "actual": "2024-07-20",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行117 分配人",
+      "expected": "开发工程师9",
+      "actual": "开发工程师9",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行117 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行117 风险评级",
+      "expected": "低",
+      "actual": "低",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行117 当前进度",
+      "expected": "0.61",
+      "actual": "0.61",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行117 开发开始",
+      "expected": "2024-09-25",
+      "actual": "2024-09-25",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行117 开发完成",
+      "expected": "2024-11-12",
+      "actual": "2024-11-12",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行118 分配人",
+      "expected": "开发工程师10",
+      "actual": "开发工程师10",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行118 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行118 风险评级",
+      "expected": "低",
+      "actual": "高",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行118 当前进度",
+      "expected": "0.19",
+      "actual": "0.19",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行118 开发开始",
+      "expected": "2024-10-01",
+      "actual": "2024-10-01",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行118 开发完成",
+      "expected": "2024-01-25",
+      "actual": "2024-01-25",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行119 分配人",
+      "expected": "开发工程师11",
+      "actual": "开发工程师11",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行119 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行119 风险评级",
+      "expected": "低",
+      "actual": "中",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行119 当前进度",
+      "expected": "0.13",
+      "actual": "0.13",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行119 开发开始",
+      "expected": "2024-04-20",
+      "actual": "2024-04-20",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行119 开发完成",
+      "expected": "2024-11-07",
+      "actual": "2024-11-07",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行120 分配人",
+      "expected": "开发工程师12",
+      "actual": "开发工程师12",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行120 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行120 风险评级",
+      "expected": "低",
+      "actual": "中",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行120 当前进度",
+      "expected": "0.48",
+      "actual": "0.48",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行120 开发开始",
+      "expected": "2024-08-21",
+      "actual": "2024-08-21",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行120 开发完成",
+      "expected": "2024-06-20",
+      "actual": "2024-06-20",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行121 分配人",
+      "expected": "开发工程师1",
+      "actual": "开发工程师1",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行121 技术栈",
+      "expected": "Java/React",
+      "actual": "Java/React",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行121 风险评级",
+      "expected": "低",
+      "actual": "中",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行121 当前进度",
+      "expected": "0.75",
+      "actual": "0.75",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行121 开发开始",
+      "expected": "2024-01-16",
+      "actual": "2024-01-16",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "开发任务清单、开发任务 2、开发任务 3：逐行；不把原表异常时间顺序改为已确认日期",
+      "evidence": "DevTask_Dashboard.html 第 5 个表 行121 开发完成",
+      "expected": "2024-02-26",
+      "actual": "2024-02-26",
+      "verdict": "pass"
+    }
+  ],
+  "detail": null
+}

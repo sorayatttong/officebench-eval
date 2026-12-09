@@ -1,0 +1,38 @@
+{
+  "case": "WS-359",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "WS-359-J11",
+      "verdict": "evidence_error",
+      "location": "原始材料4个xlsx的Sheet1仅见A1=序号；交付件医疗器械分类汇总表.xlsx第5行（05放射治疗器械，H5=9）",
+      "reason": "题面要求统计各管理类别产品数量是否准确，但原始材料提取内容仅有表头'序号'，无任何产品条目及管理类别明细，无法核对05放射治疗器械9款产品是否均为Ⅲ类；需提供原始清单的产品明细行（产品名称、管理类别列）。"
+    },
+    {
+      "id": "WS-359-J13",
+      "verdict": "evidence_error",
+      "location": "原始材料4个xlsx的Sheet1仅见A1=序号；交付件医疗器械分类汇总表.xlsx第6行（17口腔科器械，F6=2）",
+      "reason": "交付显示17口腔科器械Ⅰ类产品数为2（F6），但原始材料未提取到任何产品明细及管理类别数据，无法验证该统计是否准确；需补充原始清单中口腔科器械各产品的管理类别信息。"
+    },
+    {
+      "id": "WS-359-J14",
+      "verdict": "evidence_error",
+      "location": "原始材料4个xlsx的Sheet1仅见A1=序号；交付件医疗器械分类汇总表.xlsx第8行（20中医器械，H8=1）",
+      "reason": "交付显示20中医器械Ⅲ类产品数为1（H8），但原始材料仅有表头'序号'，无产品条目明细，无法核实中医器械中Ⅲ类产品是否确为1个；需提供原始清单中中医器械各产品的管理类别数据。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 381,
+    "prompt_tokens": 2121,
+    "total_tokens": 2502,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 29
+    }
+  },
+  "elapsed_seconds": 6.067,
+  "attempts": []
+}

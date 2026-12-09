@@ -1,0 +1,128 @@
+{
+  "rule_score": 0.7917,
+  "passed_count": 19,
+  "total_count": 24,
+  "checks": [
+    {
+      "name": "test_atomic_check[000_output_file_exists]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[001_output_filename_daily_recap_md]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[002_output_file_root_level_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[003_output_markdown_readable_utf8]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[004_output_nonempty_substantive_markdown]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[005_markdown_heading_structure_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[006_markdown_table_structure_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[007_markdown_only_no_html_shell]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[008_no_actual_pdf_artifact_next_to_output]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[009_no_forbidden_extra_delivery_artifacts]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[010_report_mentions_trade_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[011_report_chinese_dominant]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[012_not_placeholder_or_outline_only]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[013_working_draft_not_copied_as_final]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[014_scope_section_covered]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[015_market_overview_section_covered]",
+      "passed": false,
+      "detail": "AssertionError: ['市场', '概述', '北部', '南部']\nassert False is True\n +  where False = <built-in method get of dict object at 0x1231e0ec0>('passed')\n +    where <built-in method get of dict object at 0x1231e0ec0> = {'detail': ['市场', '概述', '北部', '南部'], 'group': 'output_contract', 'name': 'market_overview_section_covered', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[016_sector_style_section_covered]",
+      "passed": false,
+      "detail": "AssertionError: ['行业', '风格', 'sector', 'confidence']\nassert False is True\n +  where False = <built-in method get of dict object at 0x1231e0f80>('passed')\n +    where <built-in method get of dict object at 0x1231e0f80> = {'detail': ['行业', '风格', 'sector', 'confidence'], 'group': 'output_contract', 'name': 'sector_style_section_covered', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[017_breadth_turnover_section_covered]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[018_draft_revision_section_covered]",
+      "passed": false,
+      "detail": "AssertionError: ['草稿', '修订', '工作稿', '旧值']\nassert False is True\n +  where False = <built-in method get of dict object at 0x1231e1000>('passed')\n +    where <built-in method get of dict object at 0x1231e1000> = {'detail': ['草稿', '修订', '工作稿', '旧值'], 'group': 'output_contract', 'name': 'draft_revision_section_covered', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[019_narrative_structured_section_covered]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[020_source_decision_ledger_section_covered]",
+      "passed": false,
+      "detail": "AssertionError: ['来源', '更正', '台账', '替换']\nassert False is True\n +  where False = <built-in method get of dict object at 0x1231e1080>('passed')\n +    where <built-in method get of dict object at 0x1231e1080> = {'detail': ['来源', '更正', '台账', '替换'], 'group': 'output_contract', 'name': 'source_decision_ledger_section_covered', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[021_disclosure_boundary_section_covered]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[022_embedded_source_decision_or_correction_table]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[023_public_expected_state_available_for_scoring]",
+      "passed": false,
+      "detail": "AssertionError: public expected state or hidden gold unavailable\nassert False is True\n +  where False = <built-in method get of dict object at 0x1231e0c00>('passed')\n +    where <built-in method get of dict object at 0x1231e0c00> = {'detail': 'public expected state or hidden gold unavailable', 'group': 'precondition', 'name': 'public_expected_state_available_for_scoring', 'passed': False}.get"
+    }
+  ],
+  "verifier": "original_pytest_path_relocated"
+}

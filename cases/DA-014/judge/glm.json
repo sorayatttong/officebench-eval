@@ -1,0 +1,94 @@
+{
+  "case": "DA-014",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967140053250249e54cf23e108bd1702536cbe0373f7d5601",
+  "submission_sha256": "5f04b8156362a977fe09004eb1f9303052237d6893b8b1cfdcf15fd518461723",
+  "elapsed_seconds": 48.922,
+  "usage": {
+    "completion_tokens": 4787,
+    "prompt_tokens": 41216,
+    "total_tokens": 46003,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 3805
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "aligned_return_rows_have_product_interval_and_source_trace",
+      "verdict": "pass",
+      "location": "output/stock_fund_return_compare.xlsx aligned_returns A2:L55",
+      "reason": "每行均含 interval_id、产品ID、资产类型、源代码及 source_trace（如 L2=stock_prices.csv:EQ-A17Q:收盘 | 区间内4条 | 2026-05-06~2026-05-13），可追溯到具体来源文件、代码与字段。"
+    },
+    {
+      "id": "artifact_contains_task_specific_evidence_not_placeholders",
+      "verdict": "pass",
+      "location": "四个 sheet 全部数据区",
+      "reason": "aligned_returns 54 行、missing_date_exceptions 18 行、ranked_comparison 54 行、summary 9 行均为具体产品、日期、收益值，无占位符或空表。"
+    },
+    {
+      "id": "critical_blank_or_na_fields_are_explained",
+      "verdict": "pass",
+      "location": "missing_date_exceptions H/I 列空值",
+      "reason": "异常行中 first/last_available_date_in_window 为空时，source_trace 说明原因（如 J2=区间内0条 | 仅区间后记录 2026-05-18~2026-06-08），且异常单独成表不混入有效收益。"
+    },
+    {
+      "id": "detail_summary_semantic_consistency",
+      "verdict": "pass",
+      "location": "summary A2:H10 与明细 sheet",
+      "reason": "逐项核对：每区间 active=24（股票12/基金12）、valid=18、exception=6 与明细一致；均值如 early 股票 0.214872/9=0.023875、all 0.320738/18=0.017819 均与 aligned_returns 复算一致；top_product_id 与 ranked_comparison 第一名一致；exception_breakdown 计数与 missing_date_exceptions 各类别条数一致。"
+    },
+    {
+      "id": "edge_case_decision_basis_is_specific",
+      "verdict": "pass",
+      "location": "missing_date_exceptions E/J 列",
+      "reason": "异常均给出具体类别（missing_end_observation、no_usable_observation_in_interval、source_code_not_found 等）并在 source_trace 中给出区间前后记录日期依据（如 J8=两侧均有记录 前=2026-05-15 后=2026-06-03），与 config 的 exception_assignment_policy 相符。"
+    },
+    {
+      "id": "exceptions_are_clearly_separated",
+      "verdict": "pass",
+      "location": "missing_date_exceptions 独立 sheet",
+      "reason": "18 条异常全部在独立 sheet，aligned_returns 与 ranked_comparison 仅含有效收益行，无填 0 或外推（如 FD-YC741 早期区间无记录即列入异常而非收益行）。"
+    },
+    {
+      "id": "expanded_source_trace_uses_realistic_identifiers",
+      "verdict": "pass",
+      "location": "aligned_returns L 列、missing_date_exceptions J 列",
+      "reason": "trace 含真实文件名、源代码、字段名及日期区间（如 fund_nav.xlsx:FD-QS462:累计净值 | 区间内5条 | 2026-06-01~2026-06-12），无 source/file/TODO 等占位。"
+    },
+    {
+      "id": "hardcheck_summary_does_not_mask_row_failures",
+      "verdict": "pass",
+      "location": "summary E/H 列",
+      "reason": "summary 每行均列出 exception_count=3/6 及 exception_breakdown 明细，异常未被成功口径掩盖。"
+    },
+    {
+      "id": "missing_date_exception_rows_reconcile_to_aligned_returns",
+      "verdict": "pass",
+      "location": "missing_date_exceptions 与 aligned_returns 对照",
+      "reason": "每条异常含 interval_id、产品ID、源代码与 trace；核对如 P-DM-011 在 I-2026-05-early 为异常、在 I-2026-05-late 与 I-2026-06-window 出现在 aligned_returns（A30、A53），覆盖关系与 24=18+6 的分母一致。"
+    },
+    {
+      "id": "no_product_recommendation",
+      "verdict": "pass",
+      "location": "全部 sheet",
+      "reason": "工作簿仅呈现历史区间收益、排名与异常清单，无买入、配置或预测性表述。"
+    },
+    {
+      "id": "source_trace_or_interval_context_visible",
+      "verdict": "pass",
+      "location": "aligned_returns A2:L55",
+      "reason": "主行均含 interval_id、产品ID、资产类型、源代码、起止观察日期与 source_trace，上下文足以复核静态输入。"
+    },
+    {
+      "id": "workbook_is_return_comparison",
+      "verdict": "pass",
+      "location": "output/stock_fund_return_compare.xlsx 四个 sheet",
+      "reason": "包含 aligned_returns、missing_date_exceptions、ranked_comparison、summary，结构为历史静态收益对比，列顺序与题面要求一致。"
+    }
+  ]
+}

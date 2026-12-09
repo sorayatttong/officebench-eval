@@ -1,0 +1,130 @@
+{
+  "case": "WS-108",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796553561148d292863b1adbee03dbeedb2ceca54d48c7d677",
+  "submission_sha256": "cba17f0c95f9db2a1bb88ad3809a20b0b96307faf1844b713812753cdce88a4e",
+  "elapsed_seconds": 14.06,
+  "usage": {
+    "completion_tokens": 1088,
+    "prompt_tokens": 17048,
+    "total_tokens": 18136,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 79
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "WS-108-J01",
+      "verdict": "pass",
+      "location": "Regional_Sales_Analysis_Report.md 全文（第98-279行）",
+      "reason": "报告已生成，含第四章Category×Region、第五章Category×Segment交叉汇总、第六章利润率极值、第七章高折扣订单亏损分析，完整覆盖任务要求。"
+    },
+    {
+      "id": "WS-108-J02",
+      "verdict": "pass",
+      "location": "第100-125行 4.1/4.2/4.3 表",
+      "reason": "三张表均为3个Category×4个Region共12个交叉分组，分别给出销售额、利润、订单数。"
+    },
+    {
+      "id": "WS-108-J03",
+      "verdict": "pass",
+      "location": "第106行与第115行",
+      "reason": "Furniture–Central 销售额163,797.16、利润−2,871.05，与参考值一致。"
+    },
+    {
+      "id": "WS-108-J04",
+      "verdict": "pass",
+      "location": "第104行与第122行",
+      "reason": "Technology–West 销售额251,991.83、去重订单数490，与参考值一致。"
+    },
+    {
+      "id": "WS-108-J05",
+      "verdict": "pass",
+      "location": "第146-171行 5.1/5.2/5.3 表",
+      "reason": "三张表均为3个Category×3个Segment共9个交叉分组，含销售额、利润、订单数。"
+    },
+    {
+      "id": "WS-108-J06",
+      "verdict": "pass",
+      "location": "第159行与第168行",
+      "reason": "Technology–Consumer 利润70,797.81、去重订单数809，与参考值一致。"
+    },
+    {
+      "id": "WS-108-J08",
+      "verdict": "pass",
+      "location": "第13行、第193行、第197行",
+      "reason": "明确指出利润率最高为Technology，17.40%。"
+    },
+    {
+      "id": "WS-108-J09",
+      "verdict": "pass",
+      "location": "第13行、第195行、第199行",
+      "reason": "明确指出利润率最低为Furniture，2.49%（约2.5%）。"
+    },
+    {
+      "id": "WS-108-J10",
+      "verdict": "pass",
+      "location": "第85行、第194行",
+      "reason": "Office Supplies 利润率显示为17.04%，约17.0%。"
+    },
+    {
+      "id": "WS-108-J11",
+      "verdict": "pass",
+      "location": "第15行、第231-241行",
+      "reason": "第七章分析折扣≥50%订单，明确去重订单数729。"
+    },
+    {
+      "id": "WS-108-J12",
+      "verdict": "pass",
+      "location": "第241行",
+      "reason": "明确'729/729 个订单（100.0%）为净亏损'，亏损占比100%。"
+    },
+    {
+      "id": "WS-108-J13",
+      "verdict": "pass",
+      "location": "第15行、第229行、第241行、第286行",
+      "reason": "明确结论'折扣≥50%的订单全部亏损'，利润−$97,065.48，利润率−78.82%。"
+    },
+    {
+      "id": "WS-108-J14",
+      "verdict": "pass",
+      "location": "第4行、第65行、第82-87行",
+      "reason": "列出去重订单数5,009，并含Furniture、Office Supplies、Technology三个品类。"
+    },
+    {
+      "id": "WS-108-J15",
+      "verdict": "pass",
+      "location": "第72-78行、第91-96行",
+      "reason": "列出East/West/Central/South四个区域及Consumer/Corporate/Home Office三个客户细分。"
+    },
+    {
+      "id": "WS-108-J16",
+      "verdict": "pass",
+      "location": "第98行第四章、第144行第五章",
+      "reason": "同时包含Category×Region与Category×Segment两个维度的交叉汇总表。"
+    },
+    {
+      "id": "WS-108-J17",
+      "verdict": "pass",
+      "location": "第100-180行各交叉表",
+      "reason": "抽查各单元格数值（如Furniture–Central、Technology–West、Technology–Consumer等）均与脚本复算参考值一致，Markdown表格结构清晰、维度完整。"
+    },
+    {
+      "id": "WS-108-J20",
+      "verdict": "pass",
+      "location": "第231-243行 7.1节",
+      "reason": "对比表将折扣≥50%与折扣<50%及全公司并列，指出高折扣订单占销售额5.36%却抵消33.89%利润，剔除后利润率可达17.64%。"
+    },
+    {
+      "id": "WS-108-J21",
+      "verdict": "pass",
+      "location": "第38行 2.2节",
+      "reason": "明确标注'利润率 = 利润 / 销售额'的统一计算口径，与要求的利润÷销售额×100%等价，全文比率均按此计算。"
+    }
+  ]
+}

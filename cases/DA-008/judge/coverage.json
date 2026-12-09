@@ -1,0 +1,21 @@
+{
+  "id": "DA-008",
+  "scene": "数据分析",
+  "input_hashes": {
+    "input/kline_ohlcv.csv": "427aae6949aeaa04d6be58a363a51d6c0f01c339abd6f8125c26bbd746190039",
+    "input/segment_rules.md": "19d241dab02bf23622996fff0d099ffdc3c8e77524bea87b9debe0c7edadad92",
+    "input/signal_params.xlsx": "7462bc431cde18c8f26191cf08a5d3caaf36d6bd3280bc5f2be695480c7075b2",
+    "input/trading_calendar.csv": "42dfa6cc00e209ca27704cdb05f56398d85141fa6a0c803e0ac2aad468abbf62"
+  },
+  "answer_hashes": {
+    "output/kline_signal_segments.xlsx": "bb35956e75366fc3046a97d628feeb6c608716709497305ab243c2cc233b6326"
+  },
+  "rubric_count": 10,
+  "rubric_sha256": "15e05d48775c38a78da10061584d09e979c8338d4b7eb4fc020cc5c86f49a4c8",
+  "payload_chars": 88488,
+  "clipped_inputs": [],
+  "clipped_outputs": [],
+  "unreadable_inputs": [],
+  "unreadable_outputs": [],
+  "missing_outputs": []
+}

@@ -1,0 +1,76 @@
+{
+  "case": "DP-009",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967138429783fcbbbc46c102ed6c897f6f1babf6393f3bfff",
+  "submission_sha256": "e0f825ac22c88528609f6aeca65c8bfcb0384fa5ba9e1b24def96404904ce0fb",
+  "elapsed_seconds": 23.977,
+  "usage": {
+    "completion_tokens": 1713,
+    "prompt_tokens": 13743,
+    "total_tokens": 15456,
+    "prompt_tokens_details": {
+      "cached_tokens": 13696
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1020
+    }
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "seconds": 25.369,
+      "error": ""
+    }
+  ],
+  "items": [
+    {
+      "id": "expanded_clean_and_exception_populations_separated",
+      "verdict": "pass",
+      "location": "output/报价表.xlsx 工作表 报价明细 A2:E81",
+      "reason": "本任务源数据无缺失价格、排除项等异常记录，80行报价均为干净记录，全部完整呈现于报价明细表，不存在异常混入或隐藏问题。"
+    },
+    {
+      "id": "expanded_status_reason_source_triplet_present",
+      "verdict": "pass",
+      "location": "output/报价表.xlsx 报价明细 B列编号、E列报价",
+      "reason": "每行均含编号（如HQ-001）作为来源标识、报价数值及类别归属，题面未要求额外的状态-理由-来源三元组，交付内容与源材料逐行对应可追溯。"
+    },
+    {
+      "id": "artifact_contains_task_specific_evidence_not_placeholders",
+      "verdict": "pass",
+      "location": "output/报价表.xlsx 报价明细 A2:E81、类别汇总 A2:B6",
+      "reason": "工作簿含80条具体服务项目（如HQ-052 移动端健康管理App 25万元）及5类小计（11.13/23.92/85.5/150.2/104.8），均为任务专属内容，无占位符或空表。"
+    },
+    {
+      "id": "detail_summary_semantic_consistency",
+      "verdict": "pass",
+      "location": "output/报价表.xlsx 类别汇总 B2:B6 与 报价明细 E列",
+      "reason": "逐类核算：一类11.13、二类23.92、三类85.5、四类150.2、五类104.8，与明细逐行加总完全一致；类别名称与明细A列一致。"
+    },
+    {
+      "id": "every_visible_quote_module_has_detail_rows",
+      "verdict": "pass",
+      "location": "output/报价表.xlsx 报价明细 A2:A81",
+      "reason": "五个大类在汇总表出现的同时，明细表均有对应行：一类HQ-001~016（行2-17）、二类HQ-017~032（行18-33）、三类HQ-033~048（行34-49）、四类HQ-049~064（行50-65）、五类HQ-065~080（行66-81），无仅有小计的模块。"
+    },
+    {
+      "id": "no_medical_or_policy_overreach",
+      "verdict": "pass",
+      "location": "output/报价表.xlsx 全部工作表",
+      "reason": "交付仅含报价明细与类别汇总两个表格，未添加医疗建议、政策承诺或题面之外的说明文字。"
+    },
+    {
+      "id": "source_text_anomalies_are_preserved_without_guessing",
+      "verdict": "pass",
+      "location": "output/报价表.xlsx 报价明细 D81",
+      "reason": "源文件第87行HQ-080详细说明末尾截断于“运营维”，交付D81原样保留为“…礼品采购(年度预算5万内)、运营维”，未自行补全。"
+    },
+    {
+      "id": "expanded_summary_rollups_preserve_minor_but_material_exceptions",
+      "verdict": "pass",
+      "location": "output/报价表.xlsx 类别汇总 A2:B6",
+      "reason": "源数据无价格缺失或排除类异常行，汇总5行小计与明细完全对应，未因聚合隐藏任何异常。"
+    }
+  ]
+}

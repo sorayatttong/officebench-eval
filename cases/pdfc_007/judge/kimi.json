@@ -1,0 +1,28 @@
+{
+  "case": "pdfc_007",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718332946764cb85af6e95477278739ec97beec4b7838a9",
+  "submission_sha256": "7ad8e85b7a1b53b4f997fd734bb449b7cc2fecbf15634cfa7108d1dab5b5e636",
+  "elapsed_seconds": 8.191,
+  "usage": {
+    "completion_tokens": 195,
+    "prompt_tokens": 1021,
+    "total_tokens": 1216,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pdfc_007-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/pdfc_007_delete_superseded_page_and_refresh_theme_seed.pdf 第1—2页（文本提取范围）；原要求为删除标题为“Superseded Rate Card”的页面，并将其余标题栏和标注框统一为蓝灰配色。",
+      "reason": "交付文本显示原第2页已删除：输出仅剩第1页“Report Overview”和第2页“Findings”，且未再出现“Superseded Rate Card”或“This page should be deleted.”。但现有提取材料未提供原始或交付 PDF 中标题栏、标注框的颜色、填充或其他视觉属性，无法核实是否完成题面明确要求的蓝灰主题转换，故不能判定整项通过或失败；需补充两版 PDF 的相关页面渲染图或对象颜色信息。"
+    }
+  ]
+}

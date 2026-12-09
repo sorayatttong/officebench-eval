@@ -1,0 +1,22 @@
+{
+ "role": "candidate_overlap",
+ "rubrics": [
+  {
+   "id": "pptc_001-R01",
+   "dimension": "准确性",
+   "use": "原要求复核｜与脚本重合诊断",
+   "question": "交付物是否落实原题明确要求：Apply a unified navy professional theme across the deck, make slide titles and card/body text stylistically consistent, and align the three workstream cards on Slide 2 onto one even horizontal line with equal spacing.；Only the deck-wide theming, style consistency, and Slide 2 card alignment are explicitly requested.；A revised .pptx deck with coherent theme, consistent styling, and corrected card alignment.",
+   "pass_criteria": [
+    "在原题指定的对象和范围内完成明确要求的操作，结果与题面、原始材料一致。"
+   ],
+   "fail_criteria": [
+    "遗漏明确要求、改错对象或范围，或交付内容与原始材料冲突。"
+   ],
+   "basis": [
+    "Apply a unified navy professional theme across the deck, make slide titles and card/body text stylistically consistent, and align the three workstream cards on Slide 2 onto one even horizontal line with equal spacing.；Only the deck-wide theming, style consistency, and Slide 2 card alignment are explicitly requested.；A revised .pptx deck with coherent theme, consistent styling, and corrected card alignment."
+   ]
+  }
+ ],
+ "clipped": [],
+ "missing": []
+}

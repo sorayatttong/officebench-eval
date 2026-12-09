@@ -1,0 +1,28 @@
+{
+ "case": "wordc_006",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "021796716211458301882a34d7ebe490413419f66f1eeee7377ad",
+ "submission_sha256": "68b16505fb6444b68d8269f9c61915c2891d7473a11beba25c5477fc77235c6c",
+ "elapsed_seconds": 6.405,
+ "usage": {
+  "completion_tokens": 217,
+  "prompt_tokens": 1074,
+  "total_tokens": 1291,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "wordc_006-J01",
+   "verdict": "pass",
+   "location": "交付文件 /root/submission/wordc_006_rewrite_letter_and_match_body_style_seed.docx 第2段（Draft opening 正文）与第4段（Draft ask 正文）；对照源文件同名文件第2、4段",
+   "reason": "题面要求两处改写均保留源信件的事实和条件，并采用适合对客户发布的专业措辞。第2段保留了供应商再次晚于约定日期交付、导致工作延误的事实，将“we are still kind of stuck”等口语及责备性表述改为客观说明，未添加新的赔付、完成日期等承诺；第4段保留了请求批准额外班次以及借此在下周恢复进度的条件关系，以“We would be grateful if you could approve...”礼貌提出请求，并将“maybe catch up”明确为“bring the schedule back on track next week”，未删去批准这一前提或作出未经授权的保证。两处措辞均专业、客户适当。"
+  }
+ ]
+}

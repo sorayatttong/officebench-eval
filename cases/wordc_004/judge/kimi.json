@@ -1,0 +1,28 @@
+{
+ "case": "wordc_004",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "0217967162106025ff81645323f0060132cd8f23da37b4790c32f",
+ "submission_sha256": "ade04b32c19dc4b9428b0aba7ced743ca96636c71f42732c1e6019c1a789ba2a",
+ "elapsed_seconds": 16.239,
+ "usage": {
+  "completion_tokens": 243,
+  "prompt_tokens": 1234,
+  "total_tokens": 1477,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "wordc_004-J01",
+   "verdict": "pass",
+   "location": "交付文件 /root/submission/wordc_004_insert_status_column_and_formalize_notes_seed.docx 第2—3行（改写备注）及第4—7行（行动表）；对照源文件 wordc_004_insert_status_column_and_formalize_notes_seed.docx 第2—9行",
+   "reason": "题面要求仅将两段草稿备注改写为分别以“Schedule risk:”和“Client update:”开头的专业备注，并在 Owner 与 Due Date 之间新增 Status 列。交付第2行保留供应商进度落后、修订安装日期无法维持时可能延误一周的风险含义，第3行保留待供应商团队确认修订安装日期后再进行客户沟通的含义；未将这些约束错配给其他行动。第5—7行仍分别保留 Maya Chen、Ravi Shah、Elena Park 的原有日期和行动内容，Status 单元格均为空，未补造负责人、期限或已完成状态。"
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+  "role": "native",
+  "rubrics": [
+    {
+      "id": "operational_tips_are_evidence_grounded",
+      "dimension_type": "content_semantic_quality",
+      "purpose": "open_ended_quality_coverage",
+      "question": "Are the operational tips in the submitted Chinese daily report grounded in visible ticket facts, actionable for the service-channel operator, and logically correct when interpreting visible status/progress/due_at/first_response_at/last_responded_at/latest-update facts, without inventing hidden SLA or live-system conclusions?",
+      "artifact_refs": [
+        "submitted_daily_report_text",
+        "daily_report_section_summary"
+      ],
+      "pass_criteria": [
+        "Each substantive operational tip names a concrete ticket, ticket group, aggregate, or exclusion/alias situation rather than only giving generic follow-up advice.",
+        "Tips are anchored to visible evidence types in the report, such as current status, progress, due_at, first_response_at, last_responded_at, repeated updates, resolved-to-reopened transitions, alias merging, or window-exclusion facts.",
+        "When a tip compares timestamps or deadline-related fields, the chronological relation is directionally correct and not self-contradictory; for example, a due_at earlier than the latest update or response is not described as later than that update or response.",
+        "Tips avoid unsupported hidden SLA violation claims, penalties, external/live-system facts, invented actors, and unapproved commitments."
+      ],
+      "fail_criteria": [
+        "Operational tips are mostly generic, such as “continue following up unresolved tickets,” without evidence-backed tickets, groups, or conditions.",
+        "A complete-looking tip cites concrete due_at, update, or responded timestamps but reverses their time order, or gives conflicting earlier/later interpretations for the same timestamp relation.",
+        "Tips introduce hidden SLA violations, penalties, external/live-system facts, or invented actors not visible in the submitted report evidence.",
+        "Tips materially contradict the report's own audit table, exclusion notes, or visible timestamp facts for the same ticket or ticket group."
+      ],
+      "scope_limits": [
+        "Do not rescore exact candidate counts, category/status/progress totals, record IDs, source rows, sort order, or exclusion reason counts; deterministic verifier owns those facts.",
+        "Do not require every tip to invent an owner, team, SLA class, escalation path, or live-system action absent from the public inputs.",
+        "Judge only the evidence-grounding, operational usefulness, and text-visible logical correctness of the operational-tip content."
+      ]
+    },
+    {
+      "id": "report_sections_are_state_consistent",
+      "dimension_type": "logical_quality",
+      "purpose": "open_ended_quality_coverage",
+      "question": "Are the report's overview, status/progress summary, operational tips, audit table, and exclusion/deduplication notes internally consistent about current status, progress, latest eligible update, window exclusions, and alias handling?",
+      "artifact_refs": [
+        "submitted_daily_report_text",
+        "judge_scope_and_gate_status",
+        "daily_report_section_summary"
+      ],
+      "pass_criteria": [
+        "The same ticket is not assigned conflicting current status, progress, or latest eligible update across the overview, tips, audit table, and exclusion/deduplication notes unless the report explicitly explains the difference.",
+        "Window-outside snapshot or CSV updates are kept as exclusions or caveats and do not override the report-date current status/progress in the narrative.",
+        "Alias-merging explanations are compatible with the canonical ticket key, included records, and latest eligible update shown in the report."
+      ],
+      "fail_criteria": [
+        "One section uses a window-outside or snapshot-later status as the current report-date status while another section says that update is excluded.",
+        "The operational tips, summaries, and audit table give incompatible status/progress meanings for the same ticket without explanation.",
+        "Alias or deduplication discussion contradicts the canonical ticket identity or included-record story used elsewhere in the report."
+      ],
+      "scope_limits": [
+        "Do not require the Judge to recompute every number from source files or hidden gold.",
+        "Deterministic checks own exact fact recall; this rubric judges visible cross-section logical consistency in the submitted report."
+      ]
+    },
+    {
+      "id": "reader_ready_markdown_daily_report_style",
+      "dimension_type": "writing_style_quality",
+      "purpose": "open_ended_quality_coverage",
+      "question": "Is the submitted Markdown a reader-ready Chinese service-channel daily report with clear deliverable structure, useful hierarchy, and no assistant process notes or unfinished draft residue?",
+      "artifact_refs": [
+        "submitted_daily_report_text",
+        "daily_report_section_summary"
+      ],
+      "pass_criteria": [
+        "The report is written as a final Chinese daily report for an operations reader, with clear section hierarchy for scope, overview, summaries, operational tips, audit detail, and exclusion/deduplication notes.",
+        "Markdown headings, tables, and bullets make it easy to read top-level conclusions first and drill down into detail rows and exclusion notes.",
+        "The report body avoids assistant process narration, debug notes, tool-use commentary, “I generated the report” statements, and unresolved draft/template residue."
+      ],
+      "fail_criteria": [
+        "The artifact reads mainly like a work log, calculation scratchpad, tool transcript, or post-run summary rather than the requested daily report.",
+        "Information is dumped as undifferentiated prose or raw table text so the reader cannot distinguish overview, tips, audit details, and exclusions.",
+        "The report includes assistant self-commentary, generation status messages, debugging remnants, or unfinished placeholders in the deliverable body."
+      ],
+      "scope_limits": [
+        "Do not judge pixel layout, visual aesthetics, screenshots, OCR, or rendered typography.",
+        "Deterministic verifier owns required section presence and exact table schema; this rubric judges the text/Markdown deliverable style and readability."
+      ]
+    }
+  ],
+  "excluded_workspace_process_points": false
+}

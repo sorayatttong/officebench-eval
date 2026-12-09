@@ -1,0 +1,28 @@
+{
+  "case": "excel_003",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718227407a2a01932f8660c245d7665ce97d575e2feea70",
+  "submission_sha256": "13db71196dd9f7658c2285ab116b7e5bfca6048e70cf5f31f12c550f3cf33e39",
+  "elapsed_seconds": 8.453,
+  "usage": {
+    "completion_tokens": 237,
+    "prompt_tokens": 2000,
+    "total_tokens": 2237,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "excel_003-R01",
+      "verdict": "pass",
+      "location": "/root/submission/excel_003_risk_highlighting_seed.xlsx，工作表 Tracker 的第5行（A5:F5，OPS-103，E5=91）和第8行（A8:F8，OPS-106，E8=96），条件格式范围 A3:F8",
+      "reason": "题面要求“Visually highlight all rows where the Risk Score is greater than or equal to 85”，且仅要求高亮。原始材料中达到阈值的只有 E5=91 和 E8=96；交付件对这两行的 A:F 单元格均设置了 FFFFC7CE 实色填充，并保留 A3:F8 条件格式范围。其余数据行（E3=82、E4=35、E6=67、E7=74）未新增高亮，表头原有 005B9BD5 填充保持不变，单元格内容与原始材料一致，符合指定对象、范围及仅做高亮的要求。"
+    }
+  ]
+}

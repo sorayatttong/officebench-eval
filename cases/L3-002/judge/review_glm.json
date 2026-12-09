@@ -1,0 +1,26 @@
+{
+  "case": "L3-002",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "L3-002-R01",
+      "verdict": "pass",
+      "location": "/root/submission/docops_v2_l3_002_docx_meeting_minutes_public_repair_output.docx 全文（行1-93）",
+      "reason": "题面要求的七个标题均按序出现（行1/6、9、12、16、20、23、27）；全部更正值已落实：Lakeside School Board（行2等）、2026-04-21（行2、34）、5 members present（行13、15、42）、4-1（行19、43、66）、$1,275,000（行21、44、69）、Policy 6145（行21、45、70）、8:42 PM（行46、90）、2026-05-06（行24、47、76-81）；六个拼写错误均已更正（行48-53）；全文无 DRAFT、PRIVATE、TODO 及旧值（2026-04-12、3-2、$1,257,000、Policy 6154、8:24 PM、2026-05-16）残留，与原始材料及题面一致。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 322,
+    "prompt_tokens": 2506,
+    "total_tokens": 2828,
+    "prompt_tokens_details": {
+      "cached_tokens": 2368
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 66
+    }
+  },
+  "elapsed_seconds": 7.607,
+  "attempts": []
+}

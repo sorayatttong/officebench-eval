@@ -1,0 +1,64 @@
+{
+ "case": "WS-044",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "0217967155730293b5dce2a5bc21667aa7f64302f04be08d455ce",
+ "submission_sha256": "feab8e057cce2f126d91f68f0a0628a919ab5ce501e70787d3092baba39f5756",
+ "elapsed_seconds": 23.356,
+ "usage": {
+  "completion_tokens": 910,
+  "prompt_tokens": 41901,
+  "total_tokens": 42811,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-044-J01",
+   "verdict": "pass",
+   "location": "匿名交付/DevTask_Dashboard.html（第1行起为完整HTML文档）",
+   "reason": "题面要求生成综合性HTML可视化看板“DevTask_Dashboard.html”并保存到/项目管理/目录/下；交付清单中存在同名HTML文件，内容以<!DOCTYPE html>和<html lang=\"zh-CN\">开头，满足文件存在性检查。"
+  },
+  {
+   "id": "WS-044-J11",
+   "verdict": "fail",
+   "location": "DevTask_Dashboard.html：任务概览<section id=\"overview\">中的“优先级分布”卡片，以及“当前进度分布”卡片",
+   "reason": "评分点要求标题为“📋 任务概览 - 优先级分布”的模块并使用环形图展示；交付中的实际标题仅为“优先级分布”，没有指定emoji和完整标题，且该模块使用.brow-track/.brow-fill横向进度条（P1 33条、P2 23条等），不是环形图。虽然CSS定义了.donut样式，但未在该优先级模块中看到实际环形图内容。"
+  },
+  {
+   "id": "WS-044-J12",
+   "verdict": "fail",
+   "location": "DevTask_Dashboard.html：<section id=\"people\" class=\"panel\">“人员分配”及“工作量构成（按优先级拆分，单位：人天）”卡片",
+   "reason": "评分点要求标题为“👥 人员分配统计”的模块并使用柱状图展示；交付中人员视图标题为“人员分配”，工作量模块标题为“工作量构成（按优先级拆分，单位：人天）”，均不是指定标题；其实现采用.load-row/.load-track的横向堆叠负载条，而非柱状图。"
+  },
+  {
+   "id": "WS-044-J13",
+   "verdict": "evidence_error",
+   "location": "DevTask_Dashboard.html：导航中data-target=\"stack\"的“技术栈分布”入口；交付文本在人员分配部分后截断，未覆盖<section id=\"stack\">实体内容",
+   "reason": "评分点要求标题为“💻 技术栈分布”的模块并使用横向柱状图展示。现有提取只能证明导航存在“技术栈分布”入口，不能证明该模块的实际完整标题及图形类型；缺少该section的HTML内容，无法判定是否满足指定标题和横向柱状图要求。"
+  },
+  {
+   "id": "WS-044-J14",
+   "verdict": "fail",
+   "location": "DevTask_Dashboard.html：<head>内全部已提取CSS，以及概览、人员模块的HTML实现；全文可见部分未见Chart.js引用",
+   "reason": "评分点要求使用Chart.js 4.4.0库实现数据可视化；交付采用手写CSS/SVG式组件（如.hist、.hbar、.brow-fill、.load-track、.donut-svg等）实现图形，已提取内容没有Chart.js 4.4.0的script引用、Chart构造函数或版本标识，不符合指定库要求。"
+  },
+  {
+   "id": "WS-044-J15",
+   "verdict": "evidence_error",
+   "location": "DevTask_Dashboard.html：已提取的“优先级分布”“当前进度分布”“人员分配/工作量构成”模块，以及导航中的“技术栈分布”“风险预警”；风险、复杂度和技术栈实体图表区域未被提取覆盖",
+   "reason": "评分点要求同时包含优先级、人员、技术栈、风险、复杂度5个图表。现有内容可证明优先级和人员相关可视化，但不能确认技术栈与风险是否以图表实现；尤其源数据和已提取内容均显示复杂度全部为“简单”，尚未看到独立复杂度图表。交付HTML在2535行中仅提供前496行，缺少后续图表实体，无法确认五类图表是否同时存在。"
+  },
+  {
+   "id": "WS-044-J16",
+   "verdict": "evidence_error",
+   "location": "DevTask_Dashboard.html：导航中data-target=\"timeline\"的“时间轴视图”入口及.gantt相关CSS；<section id=\"timeline\">及任务排序脚本未在已提取文本中出现",
+   "reason": "评分点要求时间轴中的任务按开发开始日期升序排列。当前提取仅有甘特图样式（.g-row、.g-bar、.g-scroll等）和时间轴导航，未提供实际任务行生成顺序或排序JavaScript，无法核对任务是否按开发开始日期升序排列；需补充时间轴section及数据渲染脚本。"
+  }
+ ]
+}

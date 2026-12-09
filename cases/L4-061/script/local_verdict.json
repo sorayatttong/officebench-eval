@@ -1,0 +1,32 @@
+{
+  "status": "partial",
+  "log": ".FFFF                                                                    [100%]\n=================================== FAILURES ===================================\n___________________ test_pptx_structure_content_and_privacy ____________________\n<replay>/tests/test_outputs.py:112: in test_pptx_structure_content_and_privacy\n    assert titles == EXPECT[\"slide_titles\"]\nE   AssertionError: assert ['UTILITY REB...ON READINESS'] == ['Utility Reb...acy Boundary']\nE     \nE     At index 0 diff: 'UTILITY REBATE PACKET' != 'Utility Rebate M&V Summary'\nE     Use -v to get more diff\n__________________ test_workbook_structure_formulas_controls ___________________\n<replay>/tests/test_outputs.py:119: in test_workbook_structure_formulas_controls\n    assert wb.sheetnames == EXPECT[\"sheet_order\"]\nE   AssertionError: assert ['Summary', '...aseline', ...] == ['Project Sum... Inputs', ...]\nE     \nE     At index 0 diff: 'Summary' != 'Project Summary'\nE     Use -v to get more diff\n_______________________ test_workbook_values_and_privacy _______________________\n<replay>/tests/test_outputs.py:141: in test_workbook_values_and_privacy\n    assert _rows(wb[\"Project Summary\"], 1, 11, 4) == _expected(EXPECT[\"summary_rows\"])\n/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/openpyxl/workbook/workbook.py:287: in __getitem__\n    raise KeyError(\"Worksheet {0} does not exist.\".format(key))\nE   KeyError: 'Worksheet Project Summary does not exist.'\n________________________ test_cross_output_consistency _________________________\n<replay>/tests/test_outputs.py:157: in test_cross_output_consistency\n    assert anchor in _sheet_text(wb, [\"Project Summary\", \"Measure Calculations\", \"Eligibility Review\", \"Submission Checklist\"])\n<replay>/tests/test_outputs.py:95: in _sheet_text\n    for row in wb[sheet].iter_rows():\n/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/openpyxl/workbook/workbook.py:287: in __getitem__\n    raise KeyError(\"Worksheet {0} does not exist.\".format(key))\nE   KeyError: 'Worksheet Project Summary does not exist.'\n- generated xml file: <replay>/result.xml -\n=========================== short test summary info ============================\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_pptx_structure_content_and_privacy\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_workbook_structure_formulas_controls\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_workbook_values_and_privacy\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_cross_output_consistency\n4 failed, 1 passed in 3.00s\n",
+  "checks": [
+    {
+      "name": "test_outputs_exist",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_pptx_structure_content_and_privacy",
+      "verdict": "fail",
+      "detail": "AssertionError: assert ['UTILITY REB...ON READINESS'] == ['Utility Reb...acy Boundary']\n  \n  At index 0 diff: 'UTILITY REBATE PACKET' != 'Utility Rebate M&V Summary'\n  Use -v to get more diff\n<replay>/tests/test_outputs.py:112: in test_pptx_structure_content_and_privacy\n    assert titles == EXPECT[\"slide_titles\"]\nE   AssertionError: assert ['UTILITY REB...ON READINESS'] == ['Utility Reb...acy Boundary']\nE     \nE     At index 0 diff: 'UTILITY REBATE PACKET' != 'Utility Rebate M&V Summary'\nE     Use -v to get more diff"
+    },
+    {
+      "name": "test_workbook_structure_formulas_controls",
+      "verdict": "fail",
+      "detail": "AssertionError: assert ['Summary', '...aseline', ...] == ['Project Sum... Inputs', ...]\n  \n  At index 0 diff: 'Summary' != 'Project Summary'\n  Use -v to get more diff\n<replay>/tests/test_outputs.py:119: in test_workbook_structure_formulas_controls\n    assert wb.sheetnames == EXPECT[\"sheet_order\"]\nE   AssertionError: assert ['Summary', '...aseline', ...] == ['Project Sum... Inputs', ...]\nE     \nE     At index 0 diff: 'Summary' != 'Project Summary'\nE     Use -v to get more diff"
+    },
+    {
+      "name": "test_workbook_values_and_privacy",
+      "verdict": "verifier_error",
+      "detail": "KeyError: 'Worksheet Project Summary does not exist.'\n<replay>/tests/test_outputs.py:141: in test_workbook_values_and_privacy\n    assert _rows(wb[\"Project Summary\"], 1, 11, 4) == _expected(EXPECT[\"summary_rows\"])\n/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/openpyxl/workbook/workbook.py:287: in __getitem__\n    raise KeyError(\"Worksheet {0} does not exist.\".format(key))\nE   KeyError: 'Worksheet Project Summary does not exist.'"
+    },
+    {
+      "name": "test_cross_output_consistency",
+      "verdict": "verifier_error",
+      "detail": "KeyError: 'Worksheet Project Summary does not exist.'\n<replay>/tests/test_outputs.py:157: in test_cross_output_consistency\n    assert anchor in _sheet_text(wb, [\"Project Summary\", \"Measure Calculations\", \"Eligibility Review\", \"Submission Checklist\"])\n<replay>/tests/test_outputs.py:95: in _sheet_text\n    for row in wb[sheet].iter_rows():\n/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/openpyxl/workbook/workbook.py:287: in __getitem__\n    raise KeyError(\"Worksheet {0} does not exist.\".format(key))\nE   KeyError: 'Worksheet Project Summary does not exist.'"
+    }
+  ],
+  "detail": "部分原测试未完成；详见逐项日志。"
+}

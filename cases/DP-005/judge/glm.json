@@ -1,0 +1,124 @@
+{
+  "case": "DP-005",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796713768095fd280565c323e19e5728dcbc5219bc74142d5e",
+  "submission_sha256": "4a4875825fd869bfa6f0e2bed1acb67225975062703ffc3a5b0943331db49355",
+  "elapsed_seconds": 34.032,
+  "usage": {
+    "completion_tokens": 2357,
+    "prompt_tokens": 23712,
+    "total_tokens": 26069,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 550
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "detail_summary_semantic_consistency",
+      "verdict": "pass",
+      "location": "output/effective_sop.json metadata.conflict_resolutions 与 effective_sections/inactive_steps",
+      "reason": "冲突裁决条目（温控20分钟、双书面批准、双人见证、APP-D强制、N1/N2/N3时限、保存期）与 S3/S4/S5 有效步骤及 inactive_steps 中的失效条目一一对应，状态标签（regulator_notice/signed_addendum/base_sop/faq_clarification、archive/draft）使用一致。"
+    },
+    {
+      "id": "expanded_json_metadata_matches_records",
+      "verdict": "pass",
+      "location": "metadata.source_docs_used / source_docs_excluded 与各数组",
+      "reason": "source_docs_used 列 8 个文件且 source_documents_used_count=8；排除清单列出归档旧版、未签署草案与说明文件，与 inactive_steps 中 archive/draft 来源一致；source_files_count=11 与输入文件总数（formal1+addendum1+notice1+faq1+appendix4+archive2+misc1）相符。"
+    },
+    {
+      "id": "sop_inactive_steps_keep_original_source_and_replacement_target",
+      "verdict": "pass",
+      "location": "inactive_steps 数组 16 条",
+      "reason": "每条均含 step_id、original_section、具体 inactive_reason、原始 source_doc（如 BASE-S3.2 指向 input/formal/base_sop_QS-SOP-034_v2.md，ADD-EAST-S3.2 指向签署附录）及 replaced_by；BASE-S5.2、LEGACY-v1-S5.1、ARCH-S5.1、两条草案为 null 并在 reason 中说明无同粒度直接替代，未虚构替代。"
+    },
+    {
+      "id": "sop_summary_counts_reconcile_to_effective_and_inactive_arrays",
+      "verdict": "pass",
+      "location": "summary 与各明细数组",
+      "reason": "逐项核对：section_count=5、active_step_count=15（3+2+4+3+3）、warning_count=5（1+2+1+1）、section_table_reference_count=8（1+2+2+2+1）、appendix_binding_count=4、inactive_step_count=16、archive_or_draft_excluded_count=8（归档6+草案2）、faq_clarification_count=4、source_documents_used_count=8，均与可见数组一致，且 metric_definitions 给出计数口径。"
+    },
+    {
+      "id": "expanded_row_level_evidence_keys_present",
+      "verdict": "pass",
+      "location": "effective_sections[].steps / warnings / appendix_bindings",
+      "reason": "每个 step 含 step_id、source_doc（相对路径）、authority_level；warning 含 warning_id 与 source_doc；appendix_bindings 含 table_id、source_doc、required_rows/excluded_rows，证据键附着在行级而非仅全局说明。"
+    },
+    {
+      "id": "sop_appendix_c_binds_to_temperature_and_escalation_sections",
+      "verdict": "pass",
+      "location": "appendix_bindings 中 APP-C 条目",
+      "reason": "APP-C bound_sections=[\"S3\",\"S5\"]，binding_notes 说明 N2-REPEAT-30D（重复温控偏差→CAPA）与 N3-LINE-STOP（越界/隔离拟放行→暂停+2小时通知）为 S3/S5 升级判定依据，与监管通知“附录影响”段一致。"
+    },
+    {
+      "id": "expanded_counts_have_named_denominators",
+      "verdict": "pass",
+      "location": "summary 与 metric_definitions",
+      "reason": "各聚合计数标签本身指明总体（active_step、warning、inactive_step、archive_or_draft_excluded 等），metric_definitions 进一步定义每个计数的统计范围，排除项（归档/草案/说明文件）在 source_docs_excluded 中单独列示，未混入 used 计数。"
+    },
+    {
+      "id": "appendix_bindings_are_explainable",
+      "verdict": "pass",
+      "location": "appendix_bindings 四条与 effective_sections[].tables",
+      "reason": "每个绑定含 table_id、bound_sections、required_rows 与具体 binding_notes（如 APP-D 仅用于 S4 冷链交接字段、不参与 S3 温控隔离判定），且与各 section 的 tables 数组相互对应（S1→APP-A，S2→APP-B/APP-A，S3→APP-B/APP-C，S4→APP-A/APP-D，S5→APP-C）。"
+    },
+    {
+      "id": "artifact_contains_task_specific_evidence_not_placeholders",
+      "verdict": "pass",
+      "location": "全文",
+      "reason": "内容为具体任务证据：步骤文本逐字对应源文件（如 NOTICE-S3.1 的 ≤2°C/>8°C/20 分钟规则）、具体 ID（BASE-/ADD-EAST-/NOTICE-/LEGACY-v1-）、日期（2026-07-15、2026-07-01 生效）与相对路径，无占位符或通用样板。"
+    },
+    {
+      "id": "edge_case_decision_basis_is_specific",
+      "verdict": "pass",
+      "location": "inactive_steps 中 replaced_by=null 条目及 conflict_resolutions",
+      "reason": "无直接替代的条目（BASE-S5.2、LEGACY-v1-S5.1、ARCH-S5.1、DRAFT-ADD-S4.4/S3.4）均给出具体依据（WARN-S5-A、NOTICE-S3.3 双书面批准、WARN-S4-A 禁止截图替代），非仅标注“例外/待查”。"
+    },
+    {
+      "id": "effective_sections_are_reconstructive",
+      "verdict": "pass",
+      "location": "effective_sections S1–S5",
+      "reason": "每个 section 含 section_id、title、带 ID/文本/来源/权限的 steps、warnings、tables、applicable_region、replaced_steps，构成合并后的有效 SOP 状态而非文件清单。"
+    },
+    {
+      "id": "inactive_steps_are_retained_with_reason",
+      "verdict": "pass",
+      "location": "inactive_steps 16 条",
+      "reason": "被取代的基础步骤（BASE-S2.2/S3.2/S3.3/S4.2/S5.1/S5.2）、附录步骤（ADD-EAST-S3.2）、FAQ 旧口径（FAQ-Q4）、归档步骤（LEGACY-v1-*、ARCH-S5.1）与草案建议（DRAFT-ADD-*）均保留并附具体失效原因与来源。"
+    },
+    {
+      "id": "sop_appendix_required_rows_exclude_inactive_or_other_scope_rows",
+      "verdict": "pass",
+      "location": "appendix_bindings[].required_rows / excluded_rows",
+      "reason": "APP-A required_rows 仅含 effective 岗位行，LEGACY-v1 行列入 excluded_rows；APP-B required_rows 不含 B-TEMP-BASE/B-TEMP-OLD/LEGACY 行；APP-D 仅含 D-HANDOFF-01~03，干仓/冷冻/受控温区等 other_scope 行被排除并在 notes 说明。"
+    },
+    {
+      "id": "sop_faq_clarifications_are_not_treated_as_hard_rule_overrides",
+      "verdict": "pass",
+      "location": "faq_clarifications 数组与 inactive_steps 中 FAQ-Q4",
+      "reason": "保留的 4 条 FAQ（Q2/Q3/Q11/Q17）均标注 faq_clarification 且 effect 为 record_format_only/terminology_only，未改变抽样、见证、温控或批准硬性规则；FAQ-Q4 的 45 分钟旧示例进入 inactive_steps，replaced_by=NOTICE-S3.1。"
+    },
+    {
+      "id": "sop_notice_override_binding_status_is_visible",
+      "verdict": "pass",
+      "location": "APP-B 与 APP-C 的 binding_notes",
+      "reason": "APP-B notes 明示温控阈值以 B-TEMP-NOTICE（监管通知）为当前唯一有效口径、B-TEMP-BASE 为 inactive_when_notice_applies；APP-C notes 引用监管通知“附录影响”指定 N2/N3 行为升级依据，可区分通知权限与基础/附录权限（authority_level 亦分别标为 regulator_notice/base_sop）。"
+    },
+    {
+      "id": "sop_target_region_scope_is_not_overbroad",
+      "verdict": "pass",
+      "location": "effective_sections[].applicable_region",
+      "reason": "S2–S5 的 applicable_region 均为“华东二仓”；S1 标注“全国（含华东二仓）”作为未被区域覆盖的基础背景，metadata.target_region=“华东二仓”，可区分全国默认与区域覆盖。"
+    },
+    {
+      "id": "expanded_label_vocabulary_is_consistent",
+      "verdict": "pass",
+      "location": "全文状态与权限标签",
+      "reason": "权限标签统一使用 regulator_notice/signed_addendum/base_sop/faq_clarification，排除状态统一为 archive/draft（含 draft_unsigned 来源在 superseded_authority_level 中标为 draft），各处标签可一一对应，无同义混用。"
+    }
+  ]
+}

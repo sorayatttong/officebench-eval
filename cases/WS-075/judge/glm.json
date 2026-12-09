@@ -1,0 +1,124 @@
+{
+ "case": "WS-075",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "02179671595619661cb36e62aadce658f95d5278275176f8a481c",
+ "submission_sha256": "f978e446f179c04ba843361c903d0e7085ff2621efbc2f3af213159d83433a5b",
+ "elapsed_seconds": 7.611,
+ "usage": {
+  "completion_tokens": 750,
+  "prompt_tokens": 3103,
+  "total_tokens": 3853,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-075-J01",
+   "verdict": "evidence_error",
+   "location": "员工入职破冰团建执行手册.doc",
+   "reason": "交付文件文本提取失败（ValueError），无法查看内容，无法判定神秘人物游戏规则是否完整"
+  },
+  {
+   "id": "WS-075-J02",
+   "verdict": "evidence_error",
+   "location": "员工入职破冰团建执行手册.doc",
+   "reason": "文件无法提取文本，无法核实神秘人物游戏目标表述"
+  },
+  {
+   "id": "WS-075-J03",
+   "verdict": "evidence_error",
+   "location": "员工入职破冰团建执行手册.doc",
+   "reason": "文件无法提取文本，无法核实环节顺序与时长标注"
+  },
+  {
+   "id": "WS-075-J04",
+   "verdict": "evidence_error",
+   "location": "员工入职破冰团建执行手册.doc",
+   "reason": "文件无法提取文本，无法核实大风吹口令流程"
+  },
+  {
+   "id": "WS-075-J05",
+   "verdict": "evidence_error",
+   "location": "员工入职破冰团建执行手册.doc",
+   "reason": "文件无法提取文本，无法核实大风吹环节顺序与时长"
+  },
+  {
+   "id": "WS-075-J06",
+   "verdict": "evidence_error",
+   "location": "员工入职破冰团建执行手册.doc",
+   "reason": "文件无法提取文本，无法核实对对碰'人对人'规则"
+  },
+  {
+   "id": "WS-075-J08",
+   "verdict": "evidence_error",
+   "location": "员工入职破冰团建执行手册.doc",
+   "reason": "文件无法提取文本，无法核实对对碰环节顺序与时长"
+  },
+  {
+   "id": "WS-075-J09",
+   "verdict": "evidence_error",
+   "location": "员工入职破冰团建执行手册.doc",
+   "reason": "文件无法提取文本，无法核实寻宝游戏分组与物品清单"
+  },
+  {
+   "id": "WS-075-J10",
+   "verdict": "evidence_error",
+   "location": "员工入职破冰团建执行手册.doc",
+   "reason": "文件无法提取文本，无法核实寻宝游戏环节顺序与时长"
+  },
+  {
+   "id": "WS-075-J12",
+   "verdict": "evidence_error",
+   "location": "员工入职破冰团建执行手册.doc",
+   "reason": "文件无法提取文本，无法核实流程表格六列内容"
+  },
+  {
+   "id": "WS-075-J14",
+   "verdict": "evidence_error",
+   "location": "员工入职破冰团建执行手册.doc",
+   "reason": "文件无法提取文本，无法核实对对碰注意事项"
+  },
+  {
+   "id": "WS-075-J15",
+   "verdict": "evidence_error",
+   "location": "员工入职破冰团建执行手册.doc",
+   "reason": "文件无法提取文本，无法核实物料准备清单"
+  },
+  {
+   "id": "WS-075-J16",
+   "verdict": "evidence_error",
+   "location": "员工入职破冰团建执行手册.doc",
+   "reason": "文件无法提取文本，无法核实总时间管控表"
+  },
+  {
+   "id": "WS-075-J17",
+   "verdict": "evidence_error",
+   "location": "员工入职破冰团建执行手册.doc",
+   "reason": "文件无法提取文本，无法核实总活动时长"
+  },
+  {
+   "id": "WS-075-J19",
+   "verdict": "evidence_error",
+   "location": "员工入职破冰团建执行手册.doc",
+   "reason": "文件无法提取文本，无法核实寻宝游戏讨论问题"
+  },
+  {
+   "id": "WS-075-J20",
+   "verdict": "evidence_error",
+   "location": "员工入职破冰团建执行手册.doc",
+   "reason": "文件无法提取文本，无法核实神秘人物变体规则"
+  },
+  {
+   "id": "WS-075-J21",
+   "verdict": "evidence_error",
+   "location": "员工入职破冰团建执行手册.doc",
+   "reason": "文件无法提取文本，无法核实对对碰原始信息完整性"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+  "status": "fail",
+  "log": "..FF.                                                                    [100%]\n=================================== FAILURES ===================================\n____________________ test_public_tables_summary_and_formats ____________________\n<replay>/tests/test_outputs.py:206: in test_public_tables_summary_and_formats\n    assert_public_tables_and_workflow(wb)\n<replay>/tests/test_outputs.py:139: in assert_public_tables_and_workflow\n    assert_summary(wb[\"Evaluation Summary\"])\n<replay>/tests/test_outputs.py:64: in assert_summary\n    assert formulas, \"Evaluation Summary must contain formulas linked to rebuilt public sheets\"\nE   AssertionError: Evaluation Summary must contain formulas linked to rebuilt public sheets\nE   assert []\n_______________ test_named_range_data_validation_and_hyperlinks ________________\n<replay>/tests/test_outputs.py:224: in test_named_range_data_validation_and_hyperlinks\n    assert (item[\"sqref\"], item[\"formula1\"]) in refs\nE   AssertionError: assert ('B2:B16', '=VendorIDs') in {('B2:B16', 'VendorIDs')}\n- generated xml file: <replay>/result.xml -\n=========================== short test summary info ============================\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_public_tables_summary_and_formats\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_named_range_data_validation_and_hyperlinks\n2 failed, 3 passed in 2.55s\n",
+  "checks": [
+    {
+      "name": "test_output_exists_and_is_xlsx",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_sheets_tab_colors_and_private_material_removed",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_public_tables_summary_and_formats",
+      "verdict": "fail",
+      "detail": "AssertionError: Evaluation Summary must contain formulas linked to rebuilt public sheets\nassert []\n<replay>/tests/test_outputs.py:206: in test_public_tables_summary_and_formats\n    assert_public_tables_and_workflow(wb)\n<replay>/tests/test_outputs.py:139: in assert_public_tables_and_workflow\n    assert_summary(wb[\"Evaluation Summary\"])\n<replay>/tests/test_outputs.py:64: in assert_summary\n    assert formulas, \"Evaluation Summary must contain formulas linked to rebuilt public sheets\"\nE   AssertionError: Evaluation Summary must contain formulas linked to rebuilt public sheets\nE   assert []"
+    },
+    {
+      "name": "test_named_range_data_validation_and_hyperlinks",
+      "verdict": "fail",
+      "detail": "AssertionError: assert ('B2:B16', '=VendorIDs') in {('B2:B16', 'VendorIDs')}\n<replay>/tests/test_outputs.py:224: in test_named_range_data_validation_and_hyperlinks\n    assert (item[\"sqref\"], item[\"formula1\"]) in refs\nE   AssertionError: assert ('B2:B16', '=VendorIDs') in {('B2:B16', 'VendorIDs')}"
+    },
+    {
+      "name": "test_source_artifact_was_not_modified",
+      "verdict": "pass",
+      "detail": ""
+    }
+  ],
+  "native_assertion_bundle": true,
+  "detail": "原版验证器 5 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+}

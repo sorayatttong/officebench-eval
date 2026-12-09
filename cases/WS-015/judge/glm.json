@@ -1,0 +1,106 @@
+{
+ "case": "WS-015",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "0217967155449303472b452131530d7d1d28285be3fe78befb777",
+ "submission_sha256": "09880aa59357e1dfb6cd86b35f7725d9e4f83727cbf4b2efbc5b3cf3ec982d9e",
+ "elapsed_seconds": 21.599,
+ "usage": {
+  "completion_tokens": 1198,
+  "prompt_tokens": 14401,
+  "total_tokens": 15599,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 407
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-015-J01",
+   "verdict": "pass",
+   "location": "重点支出分析!A2；每月营业费用!A2",
+   "reason": "交付说明中明确引用了《4财务报表-收入支出看板.xlsx》Expense Details、《5财务报表-收入支出利润表_可视化图表_.xlsx》及《6财务报表-收支数据可视化图表.xlsx》Sheet1 三个源文件并使用了其数据。"
+  },
+  {
+   "id": "WS-015-J02",
+   "verdict": "pass",
+   "location": "交付文件名",
+   "reason": "交付文件命名为“财务报表 - 重点支出分析简版.xlsx”，符合要求。"
+  },
+  {
+   "id": "WS-015-J03",
+   "verdict": "fail",
+   "location": "工作簿工作表列表",
+   "reason": "工作簿仅含“重点支出分析”和“每月营业费用”两个工作表，不存在名为“Top5 支出项目对比表”的工作表。"
+  },
+  {
+   "id": "WS-015-J06",
+   "verdict": "pass",
+   "location": "重点支出分析!D6",
+   "reason": "收入支出看板 Top1 为 Project 2，金额 534，符合。"
+  },
+  {
+   "id": "WS-015-J07",
+   "verdict": "pass",
+   "location": "重点支出分析!D7",
+   "reason": "收入支出看板 Top2 为 Project 4，金额 476，符合。"
+  },
+  {
+   "id": "WS-015-J08",
+   "verdict": "fail",
+   "location": "重点支出分析!D6:D10",
+   "reason": "交付前五金额为 534、476、436、424、291，第二位为 476 而非评分点要求的 576，与评分点序列不符。"
+  },
+  {
+   "id": "WS-015-J09",
+   "verdict": "fail",
+   "location": "重点支出分析、每月营业费用工作表",
+   "reason": "交付未对《6财务报表-收支数据可视化图表.xlsx》做支出项目排名，全表无 3200 这一 Top1 支出金额记录。"
+  },
+  {
+   "id": "WS-015-J10",
+   "verdict": "fail",
+   "location": "重点支出分析、每月营业费用工作表",
+   "reason": "交付中不存在 3200、2800、2500、1900 的 Top4 支出金额序列，未对该文件做项目排名。"
+  },
+  {
+   "id": "WS-015-J11",
+   "verdict": "pass",
+   "location": "重点支出分析!C12:D12",
+   "reason": "收入支出利润表 Top1 为 Project 2，金额 3000，符合。"
+  },
+  {
+   "id": "WS-015-J12",
+   "verdict": "pass",
+   "location": "重点支出分析!C13:D13",
+   "reason": "收入支出利润表 Top2 为 Project 3，金额 1700，符合。"
+  },
+  {
+   "id": "WS-015-J13",
+   "verdict": "evidence_error",
+   "location": "重点支出分析工作表",
+   "reason": "内容提取未包含图表对象信息，无法确认工作表中是否存在条形图，需检查 xlsx 内 chart 部件。"
+  },
+  {
+   "id": "WS-015-J14",
+   "verdict": "evidence_error",
+   "location": "重点支出分析工作表",
+   "reason": "提取内容不含图表标题与图形信息，无法判定条形图标题是否为“各文件Top5支出项目金额对比”。"
+  },
+  {
+   "id": "WS-015-J15",
+   "verdict": "evidence_error",
+   "location": "重点支出分析工作表",
+   "reason": "提取内容不含图表类型信息，无法判定是否为横向条形图（类别在Y轴、数值在X轴）。"
+  },
+  {
+   "id": "WS-015-J16",
+   "verdict": "evidence_error",
+   "location": "重点支出分析工作表",
+   "reason": "提取仅见表格数据（A20:C28 为图表数据区），无图表位置与版式信息，无法判定表格与图表是否同表上下布局。"
+  }
+ ]
+}

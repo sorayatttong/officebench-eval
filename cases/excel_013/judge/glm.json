@@ -1,0 +1,28 @@
+{
+  "case": "excel_013",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718240670685dd688fda9066453388d2a04a134efb0d102",
+  "submission_sha256": "654467e67b7d5f1b098530bc2442a486db4db74c53a51c3a166f9951ec01e482",
+  "elapsed_seconds": 4.245,
+  "usage": {
+    "completion_tokens": 102,
+    "prompt_tokens": 1491,
+    "total_tokens": 1593,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "excel_013-R01",
+      "verdict": "pass",
+      "location": "/root/submission/excel_013_workbook_reorder_seed.xlsx 工作表顺序",
+      "reason": "交付件工作表顺序为 Instructions、Lookup、Detail_Q1、Detail_Q2、Summary，与题面要求的标签顺序完全一致；各表内容（A1、A3）与原始材料一致，未发生内容改动，且保存为 .xlsx 到指定路径。"
+    }
+  ]
+}

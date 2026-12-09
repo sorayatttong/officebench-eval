@@ -1,0 +1,28 @@
+{
+ "case": "wordxr_005",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "021796716222152e9cb6370e1c023d3432663e680fc5c2974f633",
+ "submission_sha256": "9daeab154ce352d275625c9b7ef9f550ece2105f0c4a088b318f22ebf148e449",
+ "elapsed_seconds": 9.65,
+ "usage": {
+  "completion_tokens": 287,
+  "prompt_tokens": 1371,
+  "total_tokens": 1658,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "wordxr_005-J01",
+   "verdict": "pass",
+   "location": "交付件 /root/submission/wordxr_005_closeout_exception_memo_from_om_index_punchlist_and_warranty_log_seed.docx 第7-12行（Turnover Summary、Owner Preconditions、Exception Watch 三个正文小节）；对照 handover_extract.pdf 第1页",
+   "reason": "题面要求将结案例外归入对应正文小节并保留材料确认的状态与限制。交付件第8行在 Turnover Summary 下写入“Transmit the final closeout set after the warranty and O&M appendix is complete.”，完整保留 handover_extract.pdf 第1页 Turnover Summary 中“在保修与 O&M 附录完成后再移交”的前提条件；第10行在 Owner Preconditions 下写入“Reserve five business days for owner review before archive release.”，保留了归档发布前需预留五个工作日供业主审查的限制；第12行在 Exception Watch 下写入“Do not issue the unsigned startup letter in the appendix set.”，保留了不得签发未签字启动函的例外条件。三项均与原材料逐句对应，未出现错配、遗漏例外条件或把未结事项写成已关闭的情况。"
+  }
+ ]
+}

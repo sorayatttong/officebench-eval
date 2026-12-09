@@ -1,0 +1,32 @@
+{
+  "case": "WS-284",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "WS-284-J01",
+      "verdict": "pass",
+      "location": "交付文件 本周工作进度清单.txt（全文）",
+      "reason": "题面要求输出'本周工作进度清单.txt'，交付文件名与题面完全一致（评分点中'本周完成工作清单.txt'与题面文件名不符，应以题面为准）。文件内容完整，包含来源、工作周2024-W42、八项工作及完成判定说明。"
+    },
+    {
+      "id": "WS-284-J02",
+      "verdict": "pass",
+      "location": "本周工作进度清单.txt 第7-14行、第16-17行",
+      "reason": "题面明确'标明100%才视为完成（没有时明确写0项完成）'。原表《通用周工作计划_.xlsx》Sheet1 J4:J11八项完成情况为83/88/87/83/97/98/81/82，均非100%。交付第7-14行完整列出8条工作名称及原表进度，第17行明确写'完成 0 项（共 8 项），未完成 8 项'，符合题面判定规则。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 362,
+    "prompt_tokens": 10552,
+    "total_tokens": 10914,
+    "prompt_tokens_details": {
+      "cached_tokens": 10240
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 113
+    }
+  },
+  "elapsed_seconds": 5.764,
+  "attempts": []
+}

@@ -1,0 +1,18 @@
+{
+  "id": "WS-124",
+  "group": "workspace",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "output.txt": "97fdc590d708ac484e0820df0a9817b80e1fc96f450900e2d7819e08f61991f8"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked",
+  "passed": 1,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 0.969
+}

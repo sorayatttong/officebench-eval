@@ -1,0 +1,22 @@
+{
+ "role": "candidate_overlap",
+ "rubrics": [
+  {
+   "id": "excel_007-R01",
+   "dimension": "准确性",
+   "use": "原要求复核｜与脚本重合诊断",
+   "question": "交付物是否落实原题明确要求：Extract the final approved customer credit amount for request `CR-1184` if the North Unit shipment goes out after Apr 18. Reply using exactly this 3-line template: Request ID: CR-1184 | Condition: shipment goes out after Apr 18 | Final approved credit: $6,950；Only content extraction is explicitly requested in this task.；A concise, template-constrained extraction.",
+   "pass_criteria": [
+    "在原题指定的对象和范围内完成明确要求的操作，结果与题面、原始材料一致。"
+   ],
+   "fail_criteria": [
+    "遗漏明确要求、改错对象或范围，或交付内容与原始材料冲突。"
+   ],
+   "basis": [
+    "Extract the final approved customer credit amount for request `CR-1184` if the North Unit shipment goes out after Apr 18. Reply using exactly this 3-line template: Request ID: CR-1184 | Condition: shipment goes out after Apr 18 | Final approved credit: $6,950；Only content extraction is explicitly requested in this task.；A concise, template-constrained extraction."
+   ]
+  }
+ ],
+ "clipped": [],
+ "missing": []
+}

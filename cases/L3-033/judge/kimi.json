@@ -1,0 +1,28 @@
+{
+  "case": "L3-033",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718396378588022a43ae333bc02487ccce5f6a1284c418c",
+  "submission_sha256": "29af33fd44396d1fb95c3ea3067dc772a78ff98919284f1d521c3781ff14d062",
+  "elapsed_seconds": 10.036,
+  "usage": {
+    "completion_tokens": 288,
+    "prompt_tokens": 4310,
+    "total_tokens": 4598,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L3-033-R01",
+      "verdict": "pass",
+      "location": "/root/submission/docops_v2_l3_033_pdf_ev_charging_reliability_public_report_output.pdf 第1—10页；重点为第1页修订说明、第2页Reliability Summary、第3页Station Uptime Register、第4页Outage Event Timeline、第5页Maintenance Action Log、第6页Equity Access Commitments、第7页Payment System Incident Review、第8页Public Communications Timeline、第9页Publication Style Guide、第10页Appendix Release Register",
+      "reason": "交付件按题面要求重建为恰好10页且顺序正确，各页均有规定页脚及“Page X of 10”编号，表格采用竖线分隔。已落实Station C-71、97.2%、2026-02-08、Nia Rowan、2026-03-10等更正，保留42个站点及其余原始公共表格事实；文本提取范围内未见DRAFT、PRIVATE、INTERNAL、scratch或要求排除的供应商处罚、投诉电话、网络安全例外、法律保全、内部SLA争议和私人收入内容。第9页记录了40点页眉带、各页配色及标题、主题、作者、关键词等元数据要求，与题面指定的公开样式迁移一致。"
+    }
+  ]
+}

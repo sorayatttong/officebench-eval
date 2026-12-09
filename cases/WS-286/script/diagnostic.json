@@ -1,0 +1,19 @@
+{
+  "id": "WS-286",
+  "group": "workspace",
+  "scene": "研发专项（单列）",
+  "lane": "diagnostic",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "EntityIntegrationTest_Suite.txt": "f7e072db6447d9c23f2cc6bb575c69d14f51a46dcfa02b71a7829974bb2e97c6",
+    "测试重构说明.txt": "cbb641f6286b8455c02bf37e15f2ed34b70a0db29c6026863ee34bda9f86a71c"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked",
+  "passed": 2,
+  "checks": 2,
+  "detail": null,
+  "elapsed_seconds": 0.03
+}

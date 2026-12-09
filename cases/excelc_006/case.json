@@ -1,0 +1,50 @@
+{
+ "id": "excelc_006",
+ "scene": "智能写作",
+ "status": "scored",
+ "rule_score": {
+  "passed": 1,
+  "total": 1,
+  "unit": "原脚本完整测试包",
+  "invalid_checks": []
+ },
+ "judge_score": {
+  "passed": 1,
+  "points": 1,
+  "unresolved": 0,
+  "ids": [
+   "excelc_006-V3-C01"
+  ],
+  "rules": [
+   {
+    "id": "excelc_006-V3-C01",
+    "question": "是否保留供应商继续延误才可能顺延的含义",
+    "artifact_refs": "源及交付 Status Draft!B8；B7/B9/B10 样式归原脚本",
+    "pass": "改写仍表达排期不确定，供应商持续延误可能导致进一步顺延。",
+    "fail": "把延误和排期的条件或方向改反，或改成已确定延误、承诺按期。"
+   }
+  ]
+ },
+ "final_score": {
+  "score": 100.0,
+  "low": null,
+  "high": null
+ },
+ "formal_combined": null,
+ "judge_status": "not_frozen",
+ "rule_status": "checked_bundle",
+ "group": "docops",
+ "lane": "pilot_candidate",
+ "script_files": [
+  "script/local_verdict.json",
+  "script/diagnostic.json",
+  "script/script.json",
+  "script/rubric.json",
+  "script/blind_map.json"
+ ],
+ "judge_files": [
+  "judge/kimi.json",
+  "judge/glm.json",
+  "judge/rubric_metadata.json"
+ ]
+}

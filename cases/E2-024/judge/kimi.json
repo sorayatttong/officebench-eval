@@ -1,0 +1,28 @@
+{
+  "case": "E2-024",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "02179671827790231c26a7cf9ea611aa30972127acb8017b9c56f",
+  "submission_sha256": "2b120f50fca27ddb83d206d6cb29c41e1c67cc0c0cbdf7ab813daabe0935b795",
+  "elapsed_seconds": 6.765,
+  "usage": {
+    "completion_tokens": 158,
+    "prompt_tokens": 2116,
+    "total_tokens": 2274,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-024-R01",
+      "verdict": "pass",
+      "location": "edited.pptx 第4页 表2（Performance Table）第4行第3列（含表头）；对照 input.pptx 同位置及全稿文本",
+      "reason": "题面要求将第4页可编辑表格中 APAC 的 Q2 改为128，仅修改该单元格并保持表格可编辑。交付件第4页表2第4行为“APAC | 110 | 128 | 125”，目标单元格已由118改为128，且仍以原生表格“表2”呈现；其余表格单元格及各页文本、图表数据与原件一致，未见其他改动。"
+    }
+  ]
+}

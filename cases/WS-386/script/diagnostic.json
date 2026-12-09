@@ -1,0 +1,20 @@
+{
+  "id": "WS-386",
+  "group": "workspace",
+  "scene": "数据分析",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "战略转型决策报告.pptx": "81b01bcdeda5f04852679dbfa3d4cd5b841827a169cd275d7c43cb27bad37805",
+    "文件关系图谱.json": "49d1e4ee715ad874b3e965cc0f8837ef99275b99277bb515a8f105d7f6dfb640",
+    "决策确认表.xlsx": "176a068d9b5f8748ef7bcaf1dce33cf98d54e4aaf896f8aa30b131e55f5287bc"
+  },
+  "capture_status": "verified",
+  "rule_status": "no_supported_script",
+  "passed": null,
+  "checks": null,
+  "detail": "已校验原卷，暂无适用于实际挂载版本的可运行脚本",
+  "elapsed_seconds": 0.046
+}

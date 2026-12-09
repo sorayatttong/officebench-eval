@@ -1,0 +1,32 @@
+{
+  "status": "partial",
+  "log": ".FFFF                                                                    [100%]\n=================================== FAILURES ===================================\n_____________ test_docx_release_memo_structure_boundary_and_lines ______________\n<replay>/tests/test_outputs.py:206: in test_docx_release_memo_structure_boundary_and_lines\n    assert _doc_heading_order(doc) == EXPECT['doc_heading_order']\nE   AssertionError: assert ['1. Release ...atement', ...] == ['Export Ship...oundary', ...]\nE     \nE     At index 0 diff: '1. Release decision' != 'Export Shipping Release Memo'\nE     Use -v to get more diff\n________________ test_workbook_structure_controls_and_formulas _________________\n<replay>/tests/test_outputs.py:224: in test_workbook_structure_controls_and_formulas\n    assert wb.sheetnames == EXPECT['sheet_order']\nE   AssertionError: assert ['Release Reg...ing', 'Rules'] == ['Shipment Re...liation', ...]\nE     \nE     At index 0 diff: 'Release Register' != 'Shipment Release'\nE     Right contains 3 more items, first extra item: 'Release Reconciliation'\nE     Use -v to get more diff\n_______________ test_workbook_values_and_public_private_boundary _______________\n<replay>/tests/test_outputs.py:246: in test_workbook_values_and_public_private_boundary\n    ship_rows = [_row_values(wb['Shipment Release'], row, 10) for row in range(2, 7)]\n<replay>/tests/test_outputs.py:246: in <listcomp>\n    ship_rows = [_row_values(wb['Shipment Release'], row, 10) for row in range(2, 7)]\n/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/openpyxl/workbook/workbook.py:287: in __getitem__\n    raise KeyError(\"Worksheet {0} does not exist.\".format(key))\nE   KeyError: 'Worksheet Shipment Release does not exist.'\n____________________ test_cross_output_release_consistency _____________________\n<replay>/tests/test_outputs.py:267: in test_cross_output_release_consistency\n    released = [wb['Shipment Release'].cell(row, 1).value for row in range(2, 7) if wb['Shipment Release'].cell(row, 10).value in ('Release', 'Release with lithium handling docs')]\n<replay>/tests/test_outputs.py:267: in <listcomp>\n    released = [wb['Shipment Release'].cell(row, 1).value for row in range(2, 7) if wb['Shipment Release'].cell(row, 10).value in ('Release', 'Release with lithium handling docs')]\n/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/openpyxl/workbook/workbook.py:287: in __getitem__\n    raise KeyError(\"Worksheet {0} does not exist.\".format(key))\nE   KeyError: 'Worksheet Shipment Release does not exist.'\n- generated xml file: <replay>/result.xml -\n=========================== short test summary info ============================\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_docx_release_memo_structure_boundary_and_lines\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_workbook_structure_controls_and_formulas\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_workbook_values_and_public_private_boundary\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_cross_output_release_consistency\n4 failed, 1 passed in 2.89s\n",
+  "checks": [
+    {
+      "name": "test_outputs_exist",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_docx_release_memo_structure_boundary_and_lines",
+      "verdict": "fail",
+      "detail": "AssertionError: assert ['1. Release ...atement', ...] == ['Export Ship...oundary', ...]\n  \n  At index 0 diff: '1. Release decision' != 'Export Shipping Release Memo'\n  Use -v to get more diff\n<replay>/tests/test_outputs.py:206: in test_docx_release_memo_structure_boundary_and_lines\n    assert _doc_heading_order(doc) == EXPECT['doc_heading_order']\nE   AssertionError: assert ['1. Release ...atement', ...] == ['Export Ship...oundary', ...]\nE     \nE     At index 0 diff: '1. Release decision' != 'Export Shipping Release Memo'\nE     Use -v to get more diff"
+    },
+    {
+      "name": "test_workbook_structure_controls_and_formulas",
+      "verdict": "fail",
+      "detail": "AssertionError: assert ['Release Reg...ing', 'Rules'] == ['Shipment Re...liation', ...]\n  \n  At index 0 diff: 'Release Register' != 'Shipment Release'\n  Right contains 3 more items, first extra item: 'Release Reconciliation'\n  Use -v to get more diff\n<replay>/tests/test_outputs.py:224: in test_workbook_structure_controls_and_formulas\n    assert wb.sheetnames == EXPECT['sheet_order']\nE   AssertionError: assert ['Release Reg...ing', 'Rules'] == ['Shipment Re...liation', ...]\nE     \nE     At index 0 diff: 'Release Register' != 'Shipment Release'\nE     Right contains 3 more items, first extra item: 'Release Reconciliation'\nE     Use -v to get more diff"
+    },
+    {
+      "name": "test_workbook_values_and_public_private_boundary",
+      "verdict": "verifier_error",
+      "detail": "KeyError: 'Worksheet Shipment Release does not exist.'\n<replay>/tests/test_outputs.py:246: in test_workbook_values_and_public_private_boundary\n    ship_rows = [_row_values(wb['Shipment Release'], row, 10) for row in range(2, 7)]\n<replay>/tests/test_outputs.py:246: in <listcomp>\n    ship_rows = [_row_values(wb['Shipment Release'], row, 10) for row in range(2, 7)]\n/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/openpyxl/workbook/workbook.py:287: in __getitem__\n    raise KeyError(\"Worksheet {0} does not exist.\".format(key))\nE   KeyError: 'Worksheet Shipment Release does not exist.'"
+    },
+    {
+      "name": "test_cross_output_release_consistency",
+      "verdict": "verifier_error",
+      "detail": "KeyError: 'Worksheet Shipment Release does not exist.'\n<replay>/tests/test_outputs.py:267: in test_cross_output_release_consistency\n    released = [wb['Shipment Release'].cell(row, 1).value for row in range(2, 7) if wb['Shipment Release'].cell(row, 10).value in ('Release', 'Release with lithium handling docs')]\n<replay>/tests/test_outputs.py:267: in <listcomp>\n    released = [wb['Shipment Release'].cell(row, 1).value for row in range(2, 7) if wb['Shipment Release'].cell(row, 10).value in ('Release', 'Release with lithium handling docs')]\n/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/openpyxl/workbook/workbook.py:287: in __getitem__\n    raise KeyError(\"Worksheet {0} does not exist.\".format(key))\nE   KeyError: 'Worksheet Shipment Release does not exist.'"
+    }
+  ],
+  "detail": "部分原测试未完成；详见逐项日志。"
+}

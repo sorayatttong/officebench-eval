@@ -1,0 +1,28 @@
+{
+  "case": "L3-027",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718391316a27e7864c44f7b8eec4115790316fa6e332807",
+  "submission_sha256": "ea4bab1f1bdff7e97c1bdc53b5ecb5f00ff7d52c4b1da1756595bd494eac0516",
+  "elapsed_seconds": 8.326,
+  "usage": {
+    "completion_tokens": 342,
+    "prompt_tokens": 4296,
+    "total_tokens": 4638,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L3-027-R01",
+      "verdict": "fail",
+      "location": "/root/submission/docops_v2_l3_027_pptx_food_recall_public_briefing_repair_output.pptx：第1—7页标题及正文；第2页表10、第3页表10、第5页表10、第6页表10、第7页表10；交付内容提取未提供任何演讲者备注文本",
+      "reason": "题面要求删除内部/私密页和机密备注、应用更正、重建公开表格及公开演讲者备注，并清除 DRAFT、PRIVATE、INTERNAL、peanut、FR-2407-D、2026-08-12、162 stores、555-0100、do not publish。已提取的7页标题顺序与题面完全一致，原8页中的私密/内部页未作为独立页面保留；第1页对象2、7、8及第2页表10第2—7行给出正确日期2026-08-22、批次FR-2407-B、126家门店、undeclared sesame、热线1-888-555-0134和公开网址，第3、5、6、7页也使用这些更正事实，已展示正文未出现禁用旧值。但交付提取没有任何一页的 speaker notes 内容，无法核实“rebuild public speaker notes”是否实际完成，也无法确认机密备注已删除；第7页表10第5行仅自称“Public speaker notes rebuilt…Complete”，不能替代备注本体证据。因此不能认定全部明确操作均已完成。"
+    }
+  ]
+}

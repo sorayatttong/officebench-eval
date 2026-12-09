@@ -1,0 +1,18 @@
+{
+  "id": "WS-358",
+  "group": "workspace",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "待办事项.csv": "704fc478d394e1ac4c622c0d46a47afbcaa5a695f0923bdd4210a00f8c771639"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked",
+  "passed": 28,
+  "checks": 28,
+  "detail": "",
+  "elapsed_seconds": 0.022
+}

@@ -1,0 +1,51 @@
+{
+ "id": "DP-010",
+ "scene": "文档处理",
+ "status": "scored",
+ "rule_score": {
+  "passed": 114,
+  "total": 131,
+  "pct": 87.0,
+  "invalid_checks": []
+ },
+ "judge_score": {
+  "points": 11,
+  "passed": 11,
+  "unresolved": 0,
+  "score": 20.0,
+  "low": 20.0,
+  "high": 20.0,
+  "ids": [
+   "metadata_source_counts_reconcile_to_unmatched_files",
+   "discriminator_review_items_have_failure_mode_and_next_step",
+   "notice_effective_source_file_is_relative_project_path",
+   "project_records_preserve_notice_requirement_fields",
+   "artifact_contains_task_specific_evidence_not_placeholders",
+   "formal_recheck_and_rectification_precedence_is_explicit",
+   "notice_conflict_notes_explain_formal_over_supplement_or_draft",
+   "notice_resolution_rules_are_explicit_in_metadata",
+   "notice_superseded_sources_include_draft_formal_and_supplement_context",
+   "project_status_is_provenance_oriented",
+   "source_inventory_includes_unmatched_and_noncurrent_files"
+  ]
+ },
+ "final_score": {
+  "score": 89.6,
+  "low": null,
+  "high": null
+ },
+ "formal_combined": null,
+ "judge_status": "not_frozen",
+ "rule_status": "checked",
+ "group": "workbuddy",
+ "lane": "pilot_candidate",
+ "script_files": [
+  "script/local_verdict.json",
+  "script/diagnostic.json"
+ ],
+ "judge_files": [
+  "judge/kimi.json",
+  "judge/glm.json",
+  "judge/coverage.json"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+  "case": "excel_011",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "items": [
+    {
+      "id": "excel_011-R01",
+      "verdict": "evidence_error",
+      "location": "交付文件 /root/submission/excel_011_theme_transfer_seed.xlsx 的 Pipeline、Risks、Staffing 三表：A1:C1 与 A3:C3 填充信息；原始材料对应三表的 A1:E5 内容及 A3:C3 填充信息",
+      "reason": "题面要求对所有可见工作表实施 muted navy-and-steel 主题，明确包括 section headers 和 tab colors，同时保持内容不变。交付中三表内容与原稿一致，且 A3:C3 均统一为 FF2E4A66、A1:C1 均统一为 FFE8EDF1，可证明跨表表头填充已统一；但交付证据未提供任何工作表标签颜色，也未提供工作表可见性，无法核实 tab colors 是否落实及是否覆盖全部可见表。因此缺少三表 sheet tab color 和 visible/hidden 状态的证据，不能判定完整通过。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 225,
+    "prompt_tokens": 2033,
+    "total_tokens": 2258,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "elapsed_seconds": 6.276,
+  "attempts": []
+}

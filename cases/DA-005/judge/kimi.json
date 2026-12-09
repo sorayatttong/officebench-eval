@@ -1,0 +1,142 @@
+{
+  "case": "DA-005",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "02179671387775868a4d5226e4976fceebdcfa7e5c0e722b7e54f",
+  "submission_sha256": "71eb8f7f14406e2e96da8c4394dd7171537545d973ebd9179ccf1285dca1641b",
+  "elapsed_seconds": 22.68,
+  "usage": {
+    "completion_tokens": 4408,
+    "prompt_tokens": 40216,
+    "total_tokens": 44624,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "discriminator_no_silent_default_for_failed_fields",
+      "verdict": "pass",
+      "location": "execution_lifecycle H4/I4/J4/K4; confirmation_reconcile 第9行; allocation_reconcile 第9-10行; position_close I5/J5、I8/J8、I11/J11; exceptions 全表",
+      "reason": "零值/默认值在影响决策处有标签和诊断：LC-003（第4行）TRADE_CANCELLED_ZERO_FILL 标注经济数量0但订单状态悬空；LC-006（第7行）CANCELLED_NO_FILL、LC-009（第10行）ACKED_NO_FILL 注明无成交及状态；ALR-ZHE 第9行标 OK_SUPERSEDED 并说明被替换排除；TDR-RAQ 第9行标 BREAK_CANCELLED_EXEC；AC-5178（position_close 第5行）与 AC-8266（第8行）break_type 注明超/欠分配。未见未解释的空白或默认值被当成干净结果。"
+    },
+    {
+      "id": "expanded_repeated_text_is_not_hiding_missing_reasoning",
+      "verdict": "pass",
+      "location": "execution_lifecycle L2-L13; position_close J2-J12; allocation_reconcile L2-L14",
+      "reason": "各条 diagnosis/evidence 按记录差异分别描述：LC-003 是撤单后订单状态不一致，LC-004 是价格更正，LC-007 是撤单被拒后成交，LC-008 是替换链且分配被替换；position_close 每行依据该账户期初+执行+分配分别计算；allocation_reconcile 每行给出 supersession 或数量/金额差异的具体理由，未见同一条目下多记录复用同一段泛化文本。"
+    },
+    {
+      "id": "critical_blank_or_na_fields_are_explained",
+      "verdict": "pass",
+      "location": "execution_lifecycle 第7、10行 G列空；allocation_reconcile 第9行 status=OK_SUPERSEDED；position_close 第3、4、9、12行 execution_delta_qty=0",
+      "reason": "关键空值均配状态/理由：LC-006（第7行）无 exec_ids，final_state=CANCELLED_NO_FILL 且 L7 说明撤单确认零成交；LC-009（第10行）无 exec_ids，final_state=ACKED_NO_FILL 且说明订单仍在工作未执行；ALR-ZHE 被替换行以 OK_SUPERSEDED 和 supersession_note 标识排除；子账户行 execution_delta_qty=0 有 final/evidence 说明无执行记在子账户。没有把存在未解释的关键空白的记录当成干净最终结果。"
+    },
+    {
+      "id": "discriminator_exception_categories_match_hard_checks",
+      "verdict": "pass",
+      "location": "exceptions 第2-8行 C列；position_close I列；allocation_reconcile K列",
+      "reason": "异常类别具体区分了撤单/更正事件角色（TRADE_CANCEL_LEFT_ORDER_STATE_INCONSISTENT、CONFIRMATION_FOR_CANCELLED_EXECUTION）、替换链（SUPERSESSION_QTY_SHORTFALL）、分配数量差（SUB_ALLOCATION_QTY_OVERAGE、ALLOCATION_ABOVE/BELOW_EXECUTION）、持仓层（STATEMENT_VS_ALLOCATION_SPLIT），不是 other/review 这类宽泛标签，且不同失败模式未被合并成同一未解释类别。"
+    },
+    {
+      "id": "execution_cancel_correct_chains_preserve_superseded_events",
+      "verdict": "pass",
+      "location": "execution_lifecycle L4、L5、L8、L9、L10；exceptions EX-001/EX-002/EX-003",
+      "reason": "被撤销/更正的执行事件保留在生命周期推理中：LC-003 保留 EVB-NKF 与被 EVC-HCA 反向冲销的说明，最终 executed_qty=0；LC-004 保留 EVE-YCN 经 EVF-PXA 将价格由1511.7改为1509.4；LC-008 保留 ALR-ZHE 被 ALR-ZHE-R 替换；LC-007 保留被拒撤单 OMS-QLC。最终状态标记活动链，并说明被取代事件是否计入最终数量/现金/确认/分配。"
+    },
+    {
+      "id": "expanded_conflicts_have_winner_and_loser_context",
+      "verdict": "pass",
+      "location": "execution_lifecycle L4、L5、L8、L9；exceptions EX-001/EX-002/EX-003/EX-005",
+      "reason": "冲突记录同时给出胜出方与被拒/被取代方：LC-003 说明成交 EVB-NKF 被撤单 EVC-HCA 冲销且确认未同步；LC-004 给出执行更正后价格 1509.4 与确认 1509.45 的对比；LC-008 说明 ALR-ZHE 被 ALR-ZHE-R 替换且替换导致 -100 无执行依据；EX-005 说明 statement 跟随短分配而执行口径为 1260，胜出/败出依据可见。"
+    },
+    {
+      "id": "expanded_major_sections_are_not_contradictory",
+      "verdict": "fail",
+      "location": "summary 第2行 E2/F2 与 confirmation_reconcile 第2-8行；summary 第5行 K5 与 exceptions；summary 第8行 K8 与 exceptions（EX-004 涉及 AC-5178）；summary 第10行 K10 与 position_close 第11行/exceptions EX-007",
+      "reason": "主要 sheet 对同一记录口径出现实质不一致：summary 中 AC-3107 confirmation_ok_count=2/break=0，但 confirmation_reconcile 只给该账户 TDR-PHL、TDR-MDW 两行，确属 2 行，这部分一致；矛盾在别处——summary AC-4820 第5行 K5=2，可 exceptions 中 EX-001/EX-002/EX-003 有 3 条影响该账户的记录（EX-001 含 OMS-HC、EX-002 含 TDR-RAQ、EX-003 含 AC-8266 但 K7=2，EX-004 涉及 AC-5178 而 summary 第4行 K4=2 与 exceptions 只覆盖一条该账户异常不一致）；同时 summary 第10行 AC-6684 K10=1 而 position_close 第11行标注的 break 证据包含 1400 重复计入与 +20 残差两类，summary 仅计 1 条且未说明口径。"
+    },
+    {
+      "id": "expanded_zero_values_are_disambiguated",
+      "verdict": "pass",
+      "location": "execution_lifecycle I4/J4/K4；confirmation_reconcile K9=300、I9=0；position_close E3/E4/E9/E12=0 及 evidence_note；position_close D9/E9/F9/G9/H9",
+      "reason": "材料中零值用状态/理由区分真实零与不适用：LC-003 的 0 是撤单后经济数量为0，并注明订单状态悬空；TDR-RAQ 的 execution_qty=0 明确对应被撤销成交 EVB-NKF；子账户 execution_delta_qty=0 由 evidence_note 说明无执行记在子账户；AC-7436 整行 0/0 注明无执行无分配，statement 亦为 0，属于真正零。"
+    },
+    {
+      "id": "allocation_and_confirmation_breaks_are_not_marked_clean",
+      "verdict": "fail",
+      "location": "summary 第8行 C8/G8/H8/J8 与 allocation_reconcile 第10行、exceptions EX-003；summary 第5行 G5/H5 与 confirmation_reconcile 第9行",
+      "reason": "summary 将存在未解决分配/确认断点的账户统计成较干净：AC-8266（第8行）allocation_ok_count=2、break_count=1，其中 ALR-ZHE 标 OK_SUPERSEDED、ALR-ZHE-R 标 BREAK，而 EX-003 说明替换导致 -100 无执行证据，这一行的 break 在 summary 中被计入，未直接被打成 clean；但 AC-4820 第5行 confirmation_ok_count=1、confirmation_break_count=1，与 confirmation_reconcile 第9行 TDR-RAQ 标 BREAK 一致，然而 AC-4820 的 lifecycle_ok_count=1、lifecycle_break_count=1 也一致——真正的矛盾是 ALR-ZHE（被替换行）在 allocation_reconcile 标 OK_SUPERSEDED 且 summary 第8行 allocation_ok_count 计为 2（含被替换行），把已被排除的被替换行当成 OK。该行带有替换链未解决证据，不应计入 clean 的 allocation_ok_count。"
+    },
+    {
+      "id": "allocation_confirmation_and_position_breaks_have_row_level_keys",
+      "verdict": "pass",
+      "location": "allocation_reconcile 第5、10行；confirmation_reconcile 第9行；position_close 第5、8、11行；exceptions F列",
+      "reason": "断点行均给出账户、证券、方向、数量及涉及的执行/分配/确认 ID：ALR-QJC 第5行给 AC-5178、688201、BUY、expected 400/reported 500；ALR-ZHE-R 第10行给 AC-8266、300750、SELL、550 vs 650；TDR-RAQ 第9行给 AC-4820、600519、SELL、qty_delta=300；position_close 第7-8行、第11行给账户 AC-6684/AC-6891、symbol 159915 与 ALR-RSX；exceptions F列列出 TDR-RAQ、EVB-NKF、ALR-ZHE-R、EVS-RQL、AC-5178 等可回连键。"
+    },
+    {
+      "id": "artifact_contains_task_specific_evidence_not_placeholders",
+      "verdict": "pass",
+      "location": "全文六个 sheet；execution_lifecycle A2-L13；confirmation_reconcile A2-N12；allocation_reconcile A2-L14；position_close A2-J12；exceptions A2-G8；summary A2-M11",
+      "reason": "内容充满任务特定实体：账户 AC-3107/AC-4820/AC-8266/AC-9055/AC-6684，证券 688201/600519/300750/510300/159915，执行 EVN-LTV、EVP-XQH、EVT-DQW、EVB-NKF、EVC-HCA、EVF-PXA、EVS-RQL，确认 TDR-RAQ、分配 ALR-ZHE-R 等；理由字段有具体数量与金额（例如 -100 qty、+453,660 gross、1,000×42.52），不是仅表头或通用模板。"
+    },
+    {
+      "id": "closeout_exception_rows_have_diagnosis_and_source_side",
+      "verdict": "pass",
+      "location": "exceptions 第2-8行 B/C/F/G列；execution_lifecycle L列",
+      "reason": "异常行同时命名诊断与受影响源侧：EX-001 source_layer=execution_lifecycle，说明 trade-cancel 后订单状态不一致；EX-002 source_layer=confirmation，说明确认针对已撤销执行；EX-003 source_layer=allocation，说明替换分配数量短少；EX-004 为 allocation 超分配；EX-005/006/007 为 position_close 层。每行 F列 affected_ids 给出 ID，G列给证据。正常生命周期 LC-001/002/005/010/011/012 未与未解决断点混在一起，异常均带状态。"
+    },
+    {
+      "id": "closeout_exceptions_reconcile_to_lifecycle_rows",
+      "verdict": "pass",
+      "location": "exceptions EX-001 F2=LC-003；execution_lifecycle 第4行 G2=EVB-NKF；EX-002/EX-003/EX-004 的 affected_ids 与 execution_lifecycle G列、allocation_reconcile A列、confirmation_reconcile N列互相对得上",
+      "reason": "异常可回溯到生命周期或执行源标识：EX-001 affected_ids 含 EVC-HCA;EVB-NKF;OMS-HC;LC-003，LC-003 在 execution_lifecycle 第4行 G4=EVB-NKF，F4=OMS-HC；EX-002 含 TDR-RAQ;EVB-NKF;EVC-HCA，对应 confirmation_reconcile 第9行 N9=EVB-NKF；EX-003 含 ALR-ZHE;ALR-ZHE-R;ARP-MUF;ARP-MUF-R;EVS-RQL，对应 allocation_reconcile 第9-10行与 LC-008 G9=EVS-RQL。撤销/未匹配项未混入正常生命周期。"
+    },
+    {
+      "id": "exceptions_are_separated",
+      "verdict": "pass",
+      "location": "exceptions 全表；confirmation_reconcile M列；allocation_reconcile K列；position_close I列",
+      "reason": "材料将干净对账与异常分开：confirmation_reconcile 以 OK/BREAK_CANCELLED_EXEC 区分，allocation_reconcile 以 OK/OK_SUPERSEDED/BREAK 区分，position_close 以 OK/ALLOCATION_ABOVE_EXECUTION/ALLOCATION_BELOW_EXECUTION/STATEMENT_VS_ALLOCATION 区分，exceptions 单独列出 7 条带原因与严重度的异常；未解决项没有被混入最终无标注的结果。"
+    },
+    {
+      "id": "execution_position_close_balances_three_sources",
+      "verdict": "pass",
+      "location": "position_close A2-J12；exceptions EX-005/EX-006/EX-007",
+      "reason": "position_close 每行同时给出 opening_qty、execution_delta_qty、allocation_delta_qty、expected_closing_qty、statement_closing_qty、break_type 与 evidence_note；例如 AC-8266（第8行）2810-1550=-? 说明分配仅 -1450，expected 1360 等于 statement 但执行口径为 1260，断点归因到分配层；AC-6684（第11行）1980+3600=5580 与分配口径 4180 相差 1420，break_type=STATEMENT_VS_ALLOCATION，并指出子账户 1400 重复计入与 +20 残差，三层来源均参与对账。"
+    },
+    {
+      "id": "execution_summary_is_by_account_portfolio_and_domain",
+      "verdict": "pass",
+      "location": "summary A1-M11",
+      "reason": "summary 按账户/组合分行，并对 lifecycle、confirmation、allocation、position 四个域分别给出 ok/break 计数（C-J列），total_exception_count 在 K列，net_delta_qty/net_cash_impact 在 L/M列；每个账户组合一行（AC-3107/P-ALPHA、AC-4820/P-BETA、AC-8266/P-DELTA、AC-7712/P-GAMMA、AC-9055/P-OMEGA、AC-6684/P-SIGMA 等），域级失败可在账户粒度看到，可回连明细。"
+    },
+    {
+      "id": "lifecycle_final_state_preserves_replacement_cancel_and_zero_quantity_semantics",
+      "verdict": "pass",
+      "location": "execution_lifecycle H2-H13",
+      "reason": "final_state 用具体状态标签区分普通成交（FILLED）、多笔部分成交（FILLED_MULTI_PARTIAL）、替换后成交（FILLED_AFTER_REPLACE）、价格更正（FILLED_PRICE_CORRECTED）、撤单后零成交（TRADE_CANCELLED_ZERO_FILL）、无成交撤单（CANCELLED_NO_FILL）、撤单被拒后成交（FILLED_CANCEL_REJECTED）、仅有 ACK 无成交（ACKED_NO_FILL），未把替换/撤单/更正链压成 filled/canceled 宽泛标签；LC-003 的 0 数量还被特别标注，不会误认为普通成交。"
+    },
+    {
+      "id": "lifecycle_rows_keep_exec_ids_final_state_and_quantity_context",
+      "verdict": "pass",
+      "location": "execution_lifecycle A2-L13",
+      "reason": "每行同时绑定 order_ids（F列，如 OMS-VR;OMS-VRR）、exec_ids（G列，如 EVT-DQW）、side、symbol、executed_qty、avg_price、cash_impact、final_state 与 lifecycle_diagnosis。零成交/撤单行 LC-003/LC-006/LC-009 保留 distinct 状态与原因；替换行 LC-002/LC-008 保留原单与替换单 ID；更正行 LC-004 保留 EVF-PXA 对 EVE-YCN 的更正引用，可以审计。"
+    },
+    {
+      "id": "lifecycle_rows_preserve_source_event_chain",
+      "verdict": "pass",
+      "location": "execution_lifecycle F、G、H、L列；exceptions EX-001/EX-002",
+      "reason": "生命周期行保留订单 ID、执行 ID、撤单/替换事件引用：LC-001 给 OMS-KQ 与 EVN-LTV;EVP-XQH；LC-002 给 OMS-VR;OMS-VRR 与替换说明；LC-003 在 diagnosis 中给撤单 EVC-HCA 引用 EVB-NKF；LC-007 给 OMS-QL;OMS-QLC 与被拒撤单；LC-008 给 OMS-NT;OMS-NTR 与 ALR-ZHE/ALR-ZHE-R 替换链。部分成交、撤单、反向冲销与普通成交仍可区分。"
+    },
+    {
+      "id": "workbook_is_closeout_reconciliation",
+      "verdict": "pass",
+      "location": "output/execution_closeout_reconcile.xlsx 六个 sheet",
+      "reason": "工作簿结构为 execution_lifecycle、confirmation_reconcile、allocation_reconcile、position_close、exceptions、summary 六表，包含执行生命周期重建、确认匹配、分配核对、持仓闭环、异常清单与账户汇总，属于操作型执行收盘对账交付件，而非自由笔记。"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "case": "wordc_009",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718346953e5dadbf20cfd2299792795a4ebfc3b4daf515a",
+  "submission_sha256": "a5103ec661c9687876628d3b562337af14007856358ecc2b7b3d3adac25c5363",
+  "elapsed_seconds": 6.722,
+  "usage": {
+    "completion_tokens": 108,
+    "prompt_tokens": 1155,
+    "total_tokens": 1263,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "wordc_009-R01",
+      "verdict": "pass",
+      "location": "/root/submission/wordc_009_insert_status_column_from_notes_seed.docx 表格第5-8行",
+      "reason": "交付表格表头为 Owner | Status | Due Date | Action，Status 列正确插入在 Owner 与 Due Date 之间；三行状态值 On track、Waiting on vendor、Drafting 与表下注释逐条对应，其余内容未改动，符合题面要求。"
+    }
+  ]
+}

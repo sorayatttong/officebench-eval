@@ -1,0 +1,23 @@
+{
+ "role": "duplicate_rule_diagnostic_only",
+ "rubrics": [
+  {
+   "id": "E2-048-R01",
+   "dimension": "准确性",
+   "use": "原要求复核｜不重复计分",
+   "artifact_refs": "input.docx（原件）↔ edited.docx（交付件）：正文第 8 个段落",
+   "question": "正文第 8 个段落是否准确反映指定的新标题或行动文字？",
+   "pass_criteria": [
+    "在目标 Word 段落完成题面指定替换，其他措辞、原段落样式和非目标内容保持。"
+   ],
+   "fail_criteria": [
+    "改错段落、仍有旧标题或行动、替换不完整，或改动题面要求保留的文字、样式。"
+   ],
+   "basis": [
+    "The data editor's next step is now to verify source coverage, not publication dates. In the Action paragraph, replace 'verify publication dates' with 'verify source coverage'. Leave the data and other text unchanged."
+   ]
+  }
+ ],
+ "clipped": [],
+ "missing": []
+}

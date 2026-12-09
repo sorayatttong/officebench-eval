@@ -1,0 +1,28 @@
+{
+  "case": "L4-044",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718407373d3a5eaea6011fe6a16a81478091c7293f924e2",
+  "submission_sha256": "65e5a2ed27cf919b0b8aee165ef08c1f91d3da3c5c210af752e76c1ab257fdaa",
+  "elapsed_seconds": 9.209,
+  "usage": {
+    "completion_tokens": 285,
+    "prompt_tokens": 4177,
+    "total_tokens": 4462,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 68
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L4-044-R01",
+      "verdict": "pass",
+      "location": "/root/submission/docops_v2_l4_044_excel_vendor_onboarding_tracker_from_policy_pack_output.xlsx：Cover!B4、Vendor Tracker!A2:J7、Summary!B3:B8、Rules 表",
+      "reason": "Cover!B4 已设为 Ready for Release；Vendor Tracker 第2、3、4、6、7行按政策包/证据索引/所有者目录填入正确的所有者（Ava Chen、Noah Patel、Rosa Iyer、Marcus Lee、Lina Morgan）、状态、证据ID、源页码和逐字评审备注；Delta Foods 第5行保持不变；J2:J4、J6:J7 为实时 IF 公式而非硬编码；第4行（Partial）与第7行（Missing）有直接填充高亮；Summary!B3:B8 保留 COUNTIF 公式；Rules 表与 Tracker Template 表内容与原文件一致。"
+    }
+  ]
+}

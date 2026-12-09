@@ -1,0 +1,156 @@
+{
+  "role": "native",
+  "rubrics": [
+    {
+      "id": "detail_summary_semantic_consistency",
+      "question": "If the artifact contains summaries, rollups, metadata, or narrative conclusions, are they semantically consistent with the detailed records visible in the artifact?",
+      "artifact_refs": [
+        "procurement_workbook"
+      ],
+      "pass_criteria": [
+        "Summary, rollup, metadata, or narrative sections use the same material scope, entities, status labels, and decision categories that appear in detailed records.",
+        "Minor wording differences are acceptable when row counts, core categories, and material decisions remain aligned."
+      ],
+      "fail_criteria": [
+        "A summary or narrative makes a material claim about counts, statuses, categories, findings, or scope that is contradicted by detailed artifact evidence.",
+        "Different sheets, sections, or artifacts assign materially incompatible decision labels to the same record without explanation."
+      ]
+    },
+    {
+      "id": "expanded_major_sections_are_not_contradictory",
+      "question": "Do major sections avoid material contradictions about the same records, counts, or decisions?",
+      "artifact_refs": [
+        "procurement_workbook"
+      ],
+      "pass_criteria": [
+        "Major workbook/JSON/markdown sections agree on material row counts, entities, statuses, periods, and decision categories, allowing for clearly labeled section-specific scope.",
+        "Duplicate or repeated records are acceptable only when their purpose or distinct scope is visible."
+      ],
+      "fail_criteria": [
+        "Two major sections give materially conflicting counts, statuses, entities, periods, or decisions for the same scope without explanation.",
+        "The same record appears in incompatible clean/exception populations or with contradictory categories without a visible reason."
+      ]
+    },
+    {
+      "id": "expanded_summary_uses_same_scope_as_details",
+      "question": "Do summary, rollup, or metadata sections use the same entity, period, status, and inclusion scope as the detail records they summarize?",
+      "artifact_refs": [
+        "procurement_workbook"
+      ],
+      "pass_criteria": [
+        "Summary counts, totals, statuses, or conclusions align with visible detail sections by entity, period/window, inclusion/exclusion scope, and decision labels.",
+        "If a summary intentionally uses a different scope, the difference is explicitly labeled."
+      ],
+      "fail_criteria": [
+        "A summary/rollup appears to count or conclude over a different population than the visible details without saying so.",
+        "Summary labels or statuses conflict with detail-row labels for the same records."
+      ]
+    },
+    {
+      "id": "summary_counts_reconcile_to_exception_sheets",
+      "question": "Do summary counts state their category denominator and any overlap with exception sheets?",
+      "artifact_refs": [
+        "procurement_workbook"
+      ],
+      "pass_criteria": [
+        "Summary counts for quantity differences, amount differences, missing receipts, and orphan receipts identify the corresponding sheet, section, or status category.",
+        "If one order can appear in multiple issue categories, the summary visibly states that categories are non-exclusive or keeps those counts separate from unique unresolved-order totals."
+      ],
+      "fail_criteria": [
+        "Summary totals mix quantity, amount, missing-receipt, and orphan-receipt populations without naming the denominator.",
+        "Category counts are presented as a unique exception total even though detailed rows show overlapping issue categories."
+      ]
+    },
+    {
+      "id": "amount_and_quantity_variances_keep_separate_evidence",
+      "question": "Do amount and quantity variance rows keep their numerical evidence separate rather than collapsing both into one generic mismatch?",
+      "artifact_refs": [
+        "procurement_workbook"
+      ],
+      "pass_criteria": [
+        "Quantity variance rows show ordered, received, or delta quantity context.",
+        "Amount variance rows show order amount, receipt amount, invoice amount, paid amount, or amount delta context."
+      ],
+      "fail_criteria": [
+        "Amount-only and quantity-only issues are merged into one generic mismatch row with no field-specific evidence.",
+        "A reviewer cannot tell whether a variance is driven by quantity, amount, or both."
+      ]
+    },
+    {
+      "id": "differences_and_review_items_visible",
+      "question": "Are differences, unmatched records, or review-needed items visible and explained?",
+      "artifact_refs": [
+        "procurement_workbook"
+      ],
+      "pass_criteria": [
+        "Difference or exception rows include reasons, related IDs, or review notes.",
+        "Settled and unresolved items are distinguishable."
+      ],
+      "fail_criteria": [
+        "Unmatched or differing items are hidden or mixed into final totals.",
+        "Review rows lack reasons."
+      ]
+    },
+    {
+      "id": "required_issue_categories_are_present_and_distinct",
+      "question": "Are the required procurement issue categories present as distinct sections or sheets?",
+      "artifact_refs": [
+        "procurement_workbook"
+      ],
+      "pass_criteria": [
+        "The artifact has distinct visible categories for quantity differences, amount differences, missing receipts, orphan receipts, and summary.",
+        "Empty categories are still represented with a clear zero/none status rather than disappearing."
+      ],
+      "fail_criteria": [
+        "Amount or quantity differences are missing as a distinct category.",
+        "Missing receipts, orphan receipts, or summary are absent or merged into one generic exception bucket."
+      ]
+    },
+    {
+      "id": "source_identifiers_support_audit",
+      "question": "Do reconciliation rows include source identifiers sufficient for audit?",
+      "artifact_refs": [
+        "procurement_workbook"
+      ],
+      "pass_criteria": [
+        "Rows include PO, invoice, receipt, supplier, payment, or source record identifiers.",
+        "Identifiers are concrete enough to trace the reconciliation."
+      ],
+      "fail_criteria": [
+        "Most rows lack source identifiers.",
+        "Identifiers are generic placeholders."
+      ]
+    },
+    {
+      "id": "unmatched_side_is_not_ambiguous",
+      "question": "Do unmatched procurement rows make clear which source side is missing or orphaned?",
+      "artifact_refs": [
+        "procurement_workbook"
+      ],
+      "pass_criteria": [
+        "Missing-receipt rows preserve the order id and indicate no matching receipt or warehouse record.",
+        "Orphan-receipt rows preserve the receipt id and indicate no matching order."
+      ],
+      "fail_criteria": [
+        "Unmatched rows use generic labels without revealing whether the missing side is order or receipt.",
+        "Orphan receipts and unreceived orders are mixed together with no source-side distinction."
+      ]
+    },
+    {
+      "id": "workbook_is_procurement_reconciliation",
+      "question": "Does the workbook read as a procurement reconciliation report?",
+      "artifact_refs": [
+        "procurement_workbook"
+      ],
+      "pass_criteria": [
+        "Visible sheets or tables cover purchase orders, receipts, invoices, payments, differences, or summaries.",
+        "The workbook is structured for reconciliation review."
+      ],
+      "fail_criteria": [
+        "The workbook is unrelated to procurement reconciliation.",
+        "It lacks structured reconciliation rows or summaries."
+      ]
+    }
+  ],
+  "excluded_workspace_process_points": false
+}

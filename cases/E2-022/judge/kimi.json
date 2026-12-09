@@ -1,0 +1,28 @@
+{
+  "case": "E2-022",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217967182711259d3331a59ba1b3963d68ff5ec76c85c4d5bc60",
+  "submission_sha256": "c41d71861d5d1c886bbfaa09d834ecd94f7d3b6ae2965132dab9260fbcbfac6c",
+  "elapsed_seconds": 7.108,
+  "usage": {
+    "completion_tokens": 164,
+    "prompt_tokens": 2109,
+    "total_tokens": 2273,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-022-R01",
+      "verdict": "pass",
+      "location": "edited.pptx 第2页对象2；对照 input.pptx 第2页对象2及第1—5页其余对象、表格和图表",
+      "reason": "题面要求在第2页将业务回顾句中的“Revenue increased”替换为“Revenue grew”，并保留句子的其余部分及版式。交付件第2页对象2为“Revenue grew across segments despite softer enterprise customer demand.”，目标措辞已准确替换，旧措辞未保留，句子的其余文字与原件一致；第2页其他对象以及其余页面的文本、表格、图表和已提取的颜色信息均未变化，未发现改变保留内容的证据。"
+    }
+  ]
+}

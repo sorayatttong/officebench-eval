@@ -1,0 +1,28 @@
+{
+  "case": "word_001",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718293615c03100eb43b2c5f2b8bc80f756d3dfefa01ddf",
+  "submission_sha256": "a5509a262632c58fd7c78c97a333038904577043176c80346248c93c830ce858",
+  "elapsed_seconds": 2.831,
+  "usage": {
+    "completion_tokens": 118,
+    "prompt_tokens": 3443,
+    "total_tokens": 3561,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "word_001-R01",
+      "verdict": "pass",
+      "location": "/root/submission/word_001_engineering_report_toc_hierarchy_seed.docx 第41行正文标题与第19行目录条目",
+      "reason": "正文第41行已由“c. Isolation logic”改为“a. Isolation logic”，在“2. Temporary bypass plan”下正确从a重新编号；目录第19行同步改为“a. Isolation logic\t4”，与正文匹配。其余内容与原文一致，未越界修改。"
+    }
+  ]
+}

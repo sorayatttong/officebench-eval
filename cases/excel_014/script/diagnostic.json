@@ -1,0 +1,18 @@
+{
+  "id": "excel_014",
+  "group": "docops",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/excel_014_outline_hierarchy_seed.xlsx": "9575ab80fd61c13c170c400ae12c29a009abe78a84dc61a6eb4d0b5eade9b2b4"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 1,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 3.561
+}

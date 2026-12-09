@@ -1,0 +1,28 @@
+{
+  "case": "excelxr_004",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217967183495563b1efaefedc80320ce9d044f8a4375a91572da",
+  "submission_sha256": "7d0b9cb93c1628058157a898a99735480891edf787258d3563d000fb9b6f065f",
+  "elapsed_seconds": 12.673,
+  "usage": {
+    "completion_tokens": 342,
+    "prompt_tokens": 2585,
+    "total_tokens": 2927,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "excelxr_004-R01",
+      "verdict": "pass",
+      "location": "交付文件 /root/submission/excelxr_004_security_questionnaire_evidence_fill_from_policy_pack_seed.xlsx：Security Questionnaire!A2:G5、Questionnaire Template!A1:G2、Summary!B2:B5、Lookup!A1:A4；对照 followup_note.docx 第1-3行、evidence_index.xlsx 的 Evidence Index!A2:C4 及原始工作簿对应区域",
+      "reason": "题面要求仅填写 Security Questionnaire 中未作答的必填行，并准确保留预填非必填行、模板表、汇总公式及 Lookup 表。交付中 CQ-01 至 CQ-03 的 D2:G4 分别完整填入与支持材料一致的状态、证据编号、来源页和说明：D2=Provided、E2=SEC-12、F2=p12、G2=Centralized access logs retained 365 days.；D3=Provided、E3=INF-07、F3=p27、G3=Backup archives encrypted with AES-256.；D4=Partial、E4=IAM-03、F4=p33、G4=Legacy vendor review cadence still being completed.。预填非必填行 CQ-04 的 A5:G5 与原件一致，Questionnaire Template 内容未变，Summary!B2:B5 仍为原 COUNTIF 公式而非硬编码值，Lookup 表内容亦保留；现有提取证据未发现遗漏、错改或与原始材料冲突。"
+    }
+  ]
+}

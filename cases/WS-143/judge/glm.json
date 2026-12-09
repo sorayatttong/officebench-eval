@@ -1,0 +1,160 @@
+{
+ "case": "WS-143",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "021796715628736322de7e6e5ca2c4770340b38d79315cf76a756",
+ "submission_sha256": "af72a4412b4de889d3e0925ea1eb7564538cd9aa5c1ef8f913db28b4c2bac4eb",
+ "elapsed_seconds": 26.353,
+ "usage": {
+  "completion_tokens": 1790,
+  "prompt_tokens": 37106,
+  "total_tokens": 38896,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 678
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-143-J01",
+   "verdict": "fail",
+   "location": "social-media-post-summary.md 第5行",
+   "reason": "报告写明收录100/100条（严格JSON 67条+容错33条），并非仅67条被成功分析"
+  },
+  {
+   "id": "WS-143-J02",
+   "verdict": "pass",
+   "location": "social-media-post-summary.md 第2节平台对比表（第23-27行）",
+   "reason": "表格包含instagram（80条）与facebook（20条）两行数据"
+  },
+  {
+   "id": "WS-143-J03",
+   "verdict": "fail",
+   "location": "第2节表格第27行",
+   "reason": "报告Facebook平均互动率（源字段）为6.19%，非6.94%"
+  },
+  {
+   "id": "WS-143-J04",
+   "verdict": "fail",
+   "location": "第2节表格第26行",
+   "reason": "报告Instagram平均互动率（源字段）为5.38%，非5.66%"
+  },
+  {
+   "id": "WS-143-J05",
+   "verdict": "fail",
+   "location": "第2节表格第27行",
+   "reason": "报告Facebook平均点赞为1,186,865，与约1,026,200不符"
+  },
+  {
+   "id": "WS-143-J06",
+   "verdict": "fail",
+   "location": "第2节表格第26行",
+   "reason": "报告Instagram平均点赞为1,685,101，与约1,645,666不符"
+  },
+  {
+   "id": "WS-143-J07",
+   "verdict": "fail",
+   "location": "全文（第1-9节）",
+   "reason": "报告未给出任何按平台的平均曝光量指标，无法找到140,861,428或154,450,566等数值"
+  },
+  {
+   "id": "WS-143-J08",
+   "verdict": "fail",
+   "location": "全文",
+   "reason": "报告未计算Instagram总新增粉丝数，无70,152,300相关数值"
+  },
+  {
+   "id": "WS-143-J09",
+   "verdict": "fail",
+   "location": "全文",
+   "reason": "报告未计算Facebook总新增粉丝数，无16,823,500相关数值"
+  },
+  {
+   "id": "WS-143-J10",
+   "verdict": "fail",
+   "location": "第5节第59行",
+   "reason": "报告虽提到源字段下Facebook 6.19%高于Instagram，但明确结论为两种口径排序翻转、'哪个平台互动率更高不可靠'，未指出Facebook是互动率最高的平台"
+  },
+  {
+   "id": "WS-143-J11",
+   "verdict": "fail",
+   "location": "第2节表格第26行",
+   "reason": "报告Instagram帖子数为80条，并非53篇，且未作'发文最多53篇'的表述"
+  },
+  {
+   "id": "WS-143-J12",
+   "verdict": "pass",
+   "location": "第3节内容类型表（第31-36行）",
+   "reason": "表格包含image（34条）与text（33条）两行数据（另有image+video行）"
+  },
+  {
+   "id": "WS-143-J13",
+   "verdict": "pass",
+   "location": "第3节表格第36行",
+   "reason": "text平均互动率（源字段）为5.97%，与评分点一致"
+  },
+  {
+   "id": "WS-143-J14",
+   "verdict": "pass",
+   "location": "第3节表格第34行",
+   "reason": "image平均互动率（源字段）为5.90%，与评分点一致"
+  },
+  {
+   "id": "WS-143-J15",
+   "verdict": "pass",
+   "location": "第3节表格第36行",
+   "reason": "text平均点赞为1,612,994，与约1,612,993基本一致"
+  },
+  {
+   "id": "WS-143-J16",
+   "verdict": "fail",
+   "location": "全文",
+   "reason": "报告未给出Image类型平均曝光量，无约149,520,000的数值"
+  },
+  {
+   "id": "WS-143-J17",
+   "verdict": "fail",
+   "location": "全文",
+   "reason": "报告未给出Text类型平均曝光量，无约153,765,454的数值"
+  },
+  {
+   "id": "WS-143-J18",
+   "verdict": "fail",
+   "location": "第5节第60行",
+   "reason": "报告称text与image互动率'基本持平'，且派生口径下image最高，未指出Text是互动率最高的内容类型"
+  },
+  {
+   "id": "WS-143-J19",
+   "verdict": "pass",
+   "location": "第3节表格第34-36行",
+   "reason": "表格显示image为34条，高于image+video（33）与text（33），可看出Image发文最多为34篇"
+  },
+  {
+   "id": "WS-143-J20",
+   "verdict": "fail",
+   "location": "第5节第58-63行",
+   "reason": "报告结论明确表示平台互动率排序'不可靠、不宜对外引用'，未明确给出效果最好的平台与内容类型"
+  },
+  {
+   "id": "WS-143-J22",
+   "verdict": "pass",
+   "location": "social-media-post-summary.md 全文",
+   "reason": "文件为有效markdown，含多级标题（#、##）与多个表格"
+  },
+  {
+   "id": "WS-143-J23",
+   "verdict": "fail",
+   "location": "全文",
+   "reason": "报告未给出Facebook平均评论数，无约714,982的数值"
+  },
+  {
+   "id": "WS-143-J24",
+   "verdict": "fail",
+   "location": "全文",
+   "reason": "报告未给出Instagram平均分享数，无约343,135的数值"
+  }
+ ]
+}

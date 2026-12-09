@@ -1,0 +1,18 @@
+{
+  "id": "excel_001",
+  "group": "docops",
+  "scene": "数据分析",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/excel_001_budget_bucket_totals_seed.xlsx": "3609a9be6bc8835d3224d0bc94ca149ba3319d71a45ee47c583e981a20000bfa"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 1,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 3.43
+}

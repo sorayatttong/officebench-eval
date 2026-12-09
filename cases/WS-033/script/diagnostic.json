@@ -1,0 +1,18 @@
+{
+  "id": "WS-033",
+  "group": "workspace",
+  "scene": "数据分析",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "公立医院等级分布统计.xlsx": "5220c14a62027551af1d54052ed40d9eb8d95ee2e315ca38544e2ac1504f6c2f"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked",
+  "passed": 13,
+  "checks": 13,
+  "detail": "",
+  "elapsed_seconds": 0.129
+}

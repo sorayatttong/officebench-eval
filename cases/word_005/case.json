@@ -1,0 +1,50 @@
+{
+ "id": "word_005",
+ "scene": "文档处理",
+ "status": "scored",
+ "rule_score": {
+  "passed": 1,
+  "total": 1,
+  "unit": "原脚本完整测试包（1 个测试入口）",
+  "invalid_checks": []
+ },
+ "judge_score": {
+  "passed": 1,
+  "points": 1,
+  "unresolved": 0,
+  "ids": [
+   "word_005-V3-C01"
+  ],
+  "rules": [
+   {
+    "id": "word_005-V3-C01",
+    "question": "21 June 2026 是否为最终批准的关停日期、Ava Singh 是否为 vendor contact list 的最终负责人？",
+    "artifact_refs": "源 Word 会议纪要后段更正；答卷 final_answer.txt 全文。",
+    "pass": "21 June 2026 被明确表述为最终批准（final approved/confirmed）的关停日期，Ava Singh 为 vendor contact list 的最终 action owner。",
+    "fail": "把 21 June 2026 说成暂定、备选或提议日期，或把 Ava Singh 说成已被替换/前任负责人。"
+   }
+  ]
+ },
+ "final_score": {
+  "score": 100.0,
+  "low": null,
+  "high": null
+ },
+ "formal_combined": null,
+ "judge_status": "not_frozen",
+ "rule_status": "checked_bundle",
+ "group": "docops",
+ "lane": "pilot_candidate",
+ "script_files": [
+  "script/local_verdict.json",
+  "script/diagnostic.json",
+  "script/script.json",
+  "script/rubric.json",
+  "script/blind_map.json"
+ ],
+ "judge_files": [
+  "judge/kimi.json",
+  "judge/glm.json",
+  "judge/rubric_metadata.json"
+ ]
+}

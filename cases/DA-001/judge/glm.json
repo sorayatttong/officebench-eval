@@ -1,0 +1,94 @@
+{
+  "case": "DA-001",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796553486196beabf2da32de8288dd26a2be1ddd6126c1d4c8",
+  "submission_sha256": "b95aac20d5738b979657684afe57830f7d1ae8fa56e0222599f8e4f3b106a728",
+  "elapsed_seconds": 21.809,
+  "usage": {
+    "completion_tokens": 1348,
+    "prompt_tokens": 44488,
+    "total_tokens": 45836,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 319
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "cleaning_and_comparison_context_visible",
+      "verdict": "fail",
+      "location": "output/result.xlsx 两个工作表（结算_26Q1环比25Q4、回款_26Q1同比25Q1）",
+      "reason": "题面要求先去重并过滤QUARTER空值行再汇总；交付中两个sheet仅有汇总对比表，表名虽标明对比期间与指标族，但没有任何关于重复行、QUARTER空值行被剔除的说明、标记或单独列示，无法看出脏数据是否已从汇总中分离。"
+    },
+    {
+      "id": "expanded_counts_have_named_denominators",
+      "verdict": "pass",
+      "location": "结算sheet E/I/L/P列、回款sheet E/I/M/Q列",
+      "reason": "各变化率列均以对应基期指标命名（如GMV变化率对应25Q4/25Q1 GMV，佣金率列J/K明确为佣金率），订单量、人数合计等计数列标签均指明所计对象，分母口径清晰。"
+    },
+    {
+      "id": "channel_change_values_have_before_after_basis",
+      "verdict": "pass",
+      "location": "结算sheet B/C/D列、回款sheet B/C/D列等",
+      "reason": "每行均同时给出基期值、本期值与变化额（如结算A5锦绣生活馆 B5=1569231、C5=1787311.03、D5=218080.03），正负号保留（如结算A4万家好物联盟 D4=-262361.02）。"
+    },
+    {
+      "id": "channel_metric_comparison_keeps_entity_period_metric_together",
+      "verdict": "pass",
+      "location": "结算sheet A1:P22、回款sheet A1:Q22",
+      "reason": "每行以渠道商开头，同一行内包含两期指标值与变化字段，列头标明指标与期间，渠道-期间-指标绑定完整可审计。"
+    },
+    {
+      "id": "channel_payment_yoy_metric_family_complete",
+      "verdict": "pass",
+      "location": "回款_26Q1同比25Q1 sheet B1:Q21",
+      "reason": "回款sheet包含25Q1与26Q1两期的GMV、营收、B端收益汇总、人数合计及对应变化额/变化率（如A2优享全球购 B2:Q2），指标族完整且未混入结算指标。"
+    },
+    {
+      "id": "channel_required_spot_channels_have_metric_family_rows",
+      "verdict": "pass",
+      "location": "结算sheet A5（锦绣生活馆）、A2（优享全球购）；回款sheet A4（锦绣生活馆）、A2（优享全球购）",
+      "reason": "锦绣生活馆与优享全球购在结算和回款两个sheet中均有独立行，核心指标单元格均为具体数值，无空白或n/a。"
+    },
+    {
+      "id": "channel_settlement_and_payment_scopes_stay_separate",
+      "verdict": "pass",
+      "location": "sheet名 结算_26Q1环比25Q4 与 回款_26Q1同比25Q1",
+      "reason": "结算与回款分属两个sheet，sheet名标明来源与对比期间（结算26Q1 vs 25Q4，回款26Q1 vs 25Q1），口径不混淆。"
+    },
+    {
+      "id": "channel_settlement_qoq_metric_family_complete",
+      "verdict": "pass",
+      "location": "结算_26Q1环比25Q4 sheet B1:P21",
+      "reason": "结算sheet每行包含25Q4与26Q1两期的GMV、营收、佣金率、订单量及变化字段（如A19凯瑞电商 B19:P19），指标族完整且绑定同一渠道行。"
+    },
+    {
+      "id": "comparison_rows_show_period_pair_and_direction",
+      "verdict": "pass",
+      "location": "两sheet列头 B1/C1、F1/G1 等",
+      "reason": "列头明确标注基期（25Q4/25Q1）与本期（26Q1），变化额与变化率带正负号，方向含义一致无歧义。"
+    },
+    {
+      "id": "metric_cells_have_metric_specific_context",
+      "verdict": "pass",
+      "location": "两sheet第1行表头",
+      "reason": "所有数值列均有具体指标名（GMV、营收、佣金率、订单量、B端收益汇总、人数合计等），变化列也标明所属指标，无裸数字列。"
+    },
+    {
+      "id": "settlement_and_payment_metrics_remain_separate",
+      "verdict": "pass",
+      "location": "结算sheet 与 回款sheet",
+      "reason": "结算指标（佣金率、订单量）与回款指标（B端收益汇总、人数）分属不同sheet，同一渠道可在两个口径下分别审阅，delta归属清晰。"
+    },
+    {
+      "id": "workbook_is_channel_period_comparison",
+      "verdict": "pass",
+      "location": "output/result.xlsx 两个工作表",
+      "reason": "工作簿为按渠道商组织的两期对比表，分别覆盖结算环比与回款同比，结构化对比表符合交付要求。"
+    }
+  ]
+}

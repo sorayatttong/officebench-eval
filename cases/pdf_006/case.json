@@ -1,0 +1,50 @@
+{
+ "id": "pdf_006",
+ "scene": "智能写作",
+ "status": "scored",
+ "rule_score": {
+  "passed": 1,
+  "total": 1,
+  "unit": "原脚本完整测试包（修正标签差异等义表述）",
+  "invalid_checks": []
+ },
+ "judge_score": {
+  "passed": 1,
+  "points": 1,
+  "unresolved": 0,
+  "ids": [
+   "pdf_006-V3-C01"
+  ],
+  "rules": [
+   {
+    "id": "pdf_006-V3-C01",
+    "question": "摘要是否写对签批延误的原因",
+    "artifact_refs": "源 PDF 第2页 Controllers at two regions；交付第1页 Management Summary 的审批段。",
+    "pass": "管理摘要将滞后的签批归因于送到了过期的审批人名单，而非两地财务控制人员检查拖延。",
+    "fail": "管理摘要颠倒原因、说签批按时或明确说未因过期名单而延迟。"
+   }
+  ]
+ },
+ "final_score": {
+  "score": 100.0,
+  "low": null,
+  "high": null
+ },
+ "formal_combined": null,
+ "judge_status": "not_frozen",
+ "rule_status": "checked_bundle",
+ "group": "docops",
+ "lane": "pilot_candidate",
+ "script_files": [
+  "script/local_verdict.json",
+  "script/diagnostic.json",
+  "script/script.json",
+  "script/rubric.json",
+  "script/blind_map.json"
+ ],
+ "judge_files": [
+  "judge/kimi.json",
+  "judge/glm.json",
+  "judge/rubric_metadata.json"
+ ]
+}

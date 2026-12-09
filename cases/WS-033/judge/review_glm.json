@@ -1,0 +1,26 @@
+{
+  "case": "WS-033",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "WS-033-J19",
+      "verdict": "pass",
+      "location": "交付件《公立医院等级分布统计.xlsx》工作表“编制说明”A2",
+      "reason": "题面要求输出文件的数据说明工作表注明数据来源为《1-2 2023年各地区医疗卫生机构数》和《1-12 2023年各地区按床位数分组的社区卫生服务中心(站)数》。交付件“编制说明”A2写明“数据来源：本次任务挂载的《1-2 2023年各地区医疗卫生机构数》《1-12 2023年各地区按床位数分组的社区卫生服务中心(站)数》《1-3 2023年各类医疗卫生机构数》”，两份指定来源文件均已列明，满足要求。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 182,
+    "prompt_tokens": 38640,
+    "total_tokens": 38822,
+    "prompt_tokens_details": {
+      "cached_tokens": 37888
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 15
+    }
+  },
+  "elapsed_seconds": 3.341,
+  "attempts": []
+}

@@ -1,0 +1,28 @@
+{
+  "case": "L4-080",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718431961c65202e590747a44f6b901a7b0655cff3c958a",
+  "submission_sha256": "900d42193b50794c2c8e78a337e802020f77ad561f0e4db0c04b71855425010c",
+  "elapsed_seconds": 8.632,
+  "usage": {
+    "completion_tokens": 214,
+    "prompt_tokens": 2560,
+    "total_tokens": 2774,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L4-080-R01",
+      "verdict": "fail",
+      "location": "/root/submission 目录下的两个交付文件：docops_v2_l4_080_xlsx_pdf_budget_print_packet_workbook.xlsx 与 docops_v2_l4_080_xlsx_pdf_budget_print_packet_packet.pdf",
+      "reason": "原题明确要求输出文件名为 xlsxpdfsf_012_budget_print_packet_seed_styled_register.xlsx 与 xlsxpdfsf_012_budget_print_packet_seed_styled_packet.pdf，但 /root/submission 中交付的两个文件均使用了不同命名（docops_v2_l4_080_xlsx_pdf_budget_print_packet_workbook.xlsx 与 ..._packet.pdf），未按指定的 Required Outputs 文件名保存，属于遗漏明确要求。内容层面（主色 7B2CBF、强调色 F4A261、去除草稿材料、source_rows 数据一致、最终状态）在交付内容中已落实，但文件命名不符导致该评分点不满足。"
+    }
+  ]
+}

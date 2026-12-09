@@ -1,0 +1,22 @@
+{
+ "role": "candidate",
+ "rubrics": [
+  {
+   "id": "pdfc_009-J01",
+   "dimension": "逻辑性",
+   "use": "语义补评候选｜试跑用，暂不纳入总分",
+   "artifact_refs": "更正后的合同摘要句；源 PDF 相关付款条款和时间表；需定位原件与交付证据",
+   "question": "是否满足以下可核实的内容要求：一句话准确说明哪两处付款信息在同一适用范围内冲突，区分已写明事实与推断？",
+   "pass_criteria": [
+    "一句话准确说明哪两处付款信息在同一适用范围内冲突，区分已写明事实与推断。"
+   ],
+   "fail_criteria": [
+    "只说存在冲突却没有指出冲突是什么，或将不冲突的付款事项拼成矛盾。"
+   ],
+   "basis": [
+    "https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/composite_same_type__pdfc_009_reason_and_rewrite_conflict_note_seed/instruction.md"
+   ]
+  }
+ ],
+ "clipped": []
+}

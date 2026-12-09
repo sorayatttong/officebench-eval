@@ -1,0 +1,28 @@
+{
+  "case": "E2-012",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718249200a28a523199212da973704da21f2917eb70bc6b",
+  "submission_sha256": "3ebbfc953b9bbc995c8554c33a59e6fb80b0ff6599ec6b100f751db01ce5a282",
+  "elapsed_seconds": 14.679,
+  "usage": {
+    "completion_tokens": 209,
+    "prompt_tokens": 30382,
+    "total_tokens": 30591,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 37
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-012-R01",
+      "verdict": "pass",
+      "location": "edited.xlsx：Requests!B2 及 Requests 前5行数字格式列表",
+      "reason": "题面要求将 SR-00001 的 Opened 转为真实 Excel 日期 2026-01-01 并显示 yyyy-mm-dd，且其他工单不改。交付件中 Requests!B2 由原文本 \"2026/01/01\" 变为日期值 \"2026-01-01 00:00:00\"，且数字格式列表显示 B2 格式为 yyyy-mm-dd；对比可见 B3 起其他行（如 B3=Jan 02 2026、B4=2026年1月3日等）均与原件一致，未连带改动。"
+    }
+  ]
+}

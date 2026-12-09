@@ -1,0 +1,28 @@
+{
+  "case": "pdfc_005",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967183315662bbef52b8030dbcfb1b140243411abf2a78e3b",
+  "submission_sha256": "a7e758086e36b7c3e1108d2d9f24f8b688d775c36418b4e315b0000efb5f134c",
+  "elapsed_seconds": 2.299,
+  "usage": {
+    "completion_tokens": 126,
+    "prompt_tokens": 1099,
+    "total_tokens": 1225,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pdfc_005-R01",
+      "verdict": "pass",
+      "location": "/root/submission/pdfc_005_extract_vendor_fields_into_summary_panel_seed.pdf 第1页 Key Facts 面板",
+      "reason": "封面 Key Facts 四个字段均已填入：Vendor: Polar Mechanical Services Ltd.、Quote: Q-7741-R2、Total incl. options: 54,400、Delivery window: 28 May 2026，与第2页 Detailed Quote 内容一致；第2页原文未改动，范围仅限四个字段，符合题面要求。"
+    }
+  ]
+}

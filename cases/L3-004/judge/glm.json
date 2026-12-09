@@ -1,0 +1,28 @@
+{
+  "case": "L3-004",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718369169e5dadbf20cfd2299792795a4ebfc3b4d1ea121",
+  "submission_sha256": "14bdcaa6e059b5c78cc6083b92b79e5c2278c8684820d5084a40ce2de77d2766",
+  "elapsed_seconds": 5.968,
+  "usage": {
+    "completion_tokens": 316,
+    "prompt_tokens": 3563,
+    "total_tokens": 3879,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 54
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L3-004-R01",
+      "verdict": "pass",
+      "location": "交付件 /root/submission/docops_v2_l3_004_docx_public_loan_agreement_copyedit_repair_output.docx 全文（第1-88行）",
+      "reason": "七个指定标题按顺序出现（第1、5、9、13、17、28、35行）；组织名统一为 Riverbend Museum 与 Northstar Gallery；对象数42、保险值$240,000、日期2026-09-30/2026-10-02/2026-10-15/2027-01-20、环境68-72 F and 45-55% RH 在叙述、表格、工作流、清单、附录中一致（如第3、19-27、39-49、50-59、60-67、68-77、78-88行）；拼写错误已修正（第49、87行列出 receive, environment, accommodation, insurance, liability, temperature, security）；无 DRAFT/PRIVATE/TODO/不确定注记残留。样式、页边距、页脚、元数据等版式信息在文本提取中不可见，但可核验的内容要求全部满足。"
+    }
+  ]
+}

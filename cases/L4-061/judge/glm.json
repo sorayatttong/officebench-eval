@@ -1,0 +1,28 @@
+{
+ "case": "L4-061",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "021796716182118bed15afc0092f915eb01246432c6f7b620b4da",
+ "submission_sha256": "ec4f780f2449a504c7fd89a3761db08cfc2e386f1fbbd04fa3eaa49790f16727",
+ "elapsed_seconds": 7.827,
+ "usage": {
+  "completion_tokens": 509,
+  "prompt_tokens": 12213,
+  "total_tokens": 12722,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 171
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "L4-061-J01",
+   "verdict": "pass",
+   "location": "PPTX 第4页表8（Measure Economics）与 XLSX 'Measure Calculator'!J6:O10、'Summary'!B10:B16、'Exclusions'!D8:D9",
+   "reason": "两份交付口径一致：L-101 年节电 32,141 kWh、毛补贴 $2,571.26、50%封顶 $12,090、批准额 $2,571.26、净成本 $21,609；H-202 为 32,115 kWh、$3,600/$9,450/$3,600/$15,300；L-102 为 6,770 kWh、$541.63/$3,570/$541.63/$6,598；合计 71,027 kWh、毛补贴 $6,712.90、封顶 $25,110、批准额 $6,712.90、净成本 $43,507.10，PPT 第2页与工作簿 Summary 公式引用值完全对应。批准额均取 MIN(毛补贴, 50%封顶)（Measure Calculator!N6:N8），未把封顶前激励当作批准款。排除项 X-01 车库楼梯间传感器（仅控制、无灯具功率降低）与 B-01 东翼 BAS（规范强制）在 PPT 第3页表8和 Exclusions 表中均标为 Excluded，未计入任何节电或补贴总额。"
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "role": "native_artifact_only",
+ "rubrics": [
+  {
+   "id": "WS-373-J01",
+   "check": "Logistics_Dept_Summary.md 中是否包含标题为“物流部业务运行情况汇总”的一级标题？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-373-J02",
+   "check": "Logistics_Dept_Summary.md 中总体统计部分是否显示共检索到物流部业务记录 55 条？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-373-J03",
+   "check": "Logistics_Dept_Summary.md 中总体统计部分是否显示涉及相关人员 16 人？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-373-J04",
+   "check": "Logistics_Dept_Summary.md 中按状态分组统计表是否包含“已批准”状态且计数为 15？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-373-J05",
+   "check": "Logistics_Dept_Summary.md 中按状态分组统计表是否包含“待处理”状态且计数为 15？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-373-J06",
+   "check": "Logistics_Dept_Summary.md 中按状态分组统计表是否包含“进行中”状态且计数为 15？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-373-J07",
+   "check": "Logistics_Dept_Summary.md 中按状态分组统计表是否包含“完成”状态且计数为 10？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-373-J08",
+   "check": "Logistics_Dept_Summary.md 中按状态分组统计表是否包含占比百分比计算，已批准、待处理、进行中各占 27.3%，完成占 18.2%？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-373-J09",
+   "check": "Logistics_Dept_Summary.md 中人员名单部分是否按顺序排列且共包含 16 个不重复姓名？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-373-J10",
+   "check": "人员名单中是否包含“张丽”这个姓名？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-373-J11",
+   "check": "人员名单中是否包含“李明”这个姓名？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-373-J12",
+   "check": "人员名单中是否包含“张三”这个姓名？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-373-J13",
+   "check": "人员名单中是否包含“郑十”这个姓名？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-373-J14",
+   "check": "人员名单中是否包含“黄欢”这个姓名？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-373-J16",
+   "check": "Logistics_Dept_Summary.md 是否包含“总体统计”、“按状态分组统计”、“涉及人员名单”三个主要章节？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-373-J17",
+   "check": "按状态分组统计表格是否使用 Markdown 表格格式展示，包含三列（业务状态、记录数量、占比）？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-373-J20",
+   "check": "人员名单是否按字母（拼音）顺序排序？",
+   "category": "结果评估"
+  }
+ ],
+ "clipped": []
+}

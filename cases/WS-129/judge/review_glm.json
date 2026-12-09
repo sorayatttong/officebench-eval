@@ -1,0 +1,38 @@
+{
+  "case": "WS-129",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "WS-129-J02",
+      "verdict": "pass",
+      "location": "bibtex.txt 第20-25行",
+      "reason": "交付bibtex.txt第20-25行包含@inproceedings{bae2023earlyexit,...}完整记录，与原始材料一致（注：该记录实际来自bibtex(3).txt，评分点中来源文件标注有误，但记录本身已正确合并）。"
+    },
+    {
+      "id": "WS-129-J04",
+      "verdict": "pass",
+      "location": "bibtex.txt 第45-51行",
+      "reason": "交付bibtex.txt第45-51行包含@inproceedings{wang2022selfconsistency,...}完整记录，含note={arXiv:2203.11171}，与原始材料一致（注：该记录实际来自bibtex(5).txt，评分点来源标注有误，但记录已正确合并）。"
+    },
+    {
+      "id": "WS-129-J07",
+      "verdict": "pass",
+      "location": "bibtex.txt 第1-11行",
+      "reason": "交付bibtex.txt第1-11行包含@inproceedings{FaithfulnessofCOT,...}完整记录，含全部字段，与原始材料一致（注：该记录实际来自bibtex(1).txt，评分点来源标注有误，但记录已正确合并）。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 360,
+    "prompt_tokens": 2279,
+    "total_tokens": 2639,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 71
+    }
+  },
+  "elapsed_seconds": 5.841,
+  "attempts": []
+}

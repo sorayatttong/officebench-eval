@@ -1,0 +1,28 @@
+{
+ "case": "L4-067",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "021796716244724953f584df703753d1068e2d4c6b117bc37d638",
+ "submission_sha256": "e76451ecd52b936e7c5977fdcd73f836be7e8cf91ee45f8a5cc7ea29ebcaece1",
+ "elapsed_seconds": 8.959,
+ "usage": {
+  "completion_tokens": 356,
+  "prompt_tokens": 5886,
+  "total_tokens": 6242,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "L4-067-J01",
+   "verdict": "pass",
+   "location": "回复函第17-18、21、29-32、38-41段；tracker 的 Commitment Tracker!A2:L5（尤其 G/H/I/J/L 列）及 Rules!G4:H4",
+   "reason": "题面要求对外承诺可与内部事项核对、区分已完成与计划动作且不扩大承诺。回复函第29段将 OBS-01 的培训、job aid 重发和人员再说明写为已完成，第17段则把记录核对、roster 确认和 CAP-101 关闭列为 Priya Shah 于 2026-08-15 前完成且当前 Open 的紧急承诺；第31段仅称 addendum 已送 QA 签字，第18、21段明确签字、向 sponsor 提供签署版及 CAP-102 关闭仍待完成，没有把 pending QA signature 写成已落实。OBS-04 的已指定 backup reviewer 与 2026-09-05 目标日期也分别表述。三项对外事项 CMT-01、CMT-02、CMT-04 的观察号、CAPA、负责人和日期均能在 tracker 第2、3、5行核对，tracker 的 H2/H3/H5 为 Publishable、H4 为 Internal Only，I/L 公式据此区分 Included in letter 与 Internal tracker only；Rules!G4:H4 也仅将 OBS-01、OBS-02 标为紧急，未见两份交付对同一整改结论相互矛盾或将 OBS-03 的内部建议写成对外承诺。"
+  }
+ ]
+}

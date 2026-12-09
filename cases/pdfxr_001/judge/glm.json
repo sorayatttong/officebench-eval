@@ -1,0 +1,28 @@
+{
+  "case": "pdfxr_001",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718353667d00378be2a8c958738c9545ab4acbd0b538d2f",
+  "submission_sha256": "121d80ae25f5b3f16b4b31774f68b5e84dc3d4ebfa2b9bdf66f9dc959722bcf4",
+  "elapsed_seconds": 6.133,
+  "usage": {
+    "completion_tokens": 339,
+    "prompt_tokens": 967,
+    "total_tokens": 1306,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 129
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pdfxr_001-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/pdfxr_001_board_packet_cover_appendix_refresh_and_bookmarks_seed.pdf 全文（第1-4页）",
+      "reason": "可见内容均符合要求：第2页旧附录（Old Appendix）已删除，封面第1页更新为 Meeting Date: January 13, 2025、Approved Motions: 2、Appendix Pages: 1，并新增 Attendance: see Public Minutes；第4页 Finance Appendix 两行已按 finance_memo.docx 填写（Operating variance held below 2 percent / Reserve balance remains above policy minimum），页序为 Cover、Public Minutes、Public Agenda、Finance Appendix，页标题未改且未增加页数。但题面明确要求重建 Agenda、Minutes、Finance Appendix、Attendance 四个顶级书签，提取文本不包含 PDF 大纲/书签信息，无法验证该项是否完成，故证据不足。"
+    }
+  ]
+}

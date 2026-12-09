@@ -1,0 +1,16 @@
+{
+  "status": "pass",
+  "checks": [
+    {
+      "rule": "S01",
+      "source": "降本增效实操方案3 第1表「优化接待流程」，原文500元以上",
+      "evidence": "办公运营成本节约规范汇总手册.doc：接待费报行政部门申请",
+      "expected": "above 500元",
+      "actual": [
+        ">= 500元"
+      ],
+      "verdict": "pass"
+    }
+  ],
+  "detail": null
+}

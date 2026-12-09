@@ -1,0 +1,25 @@
+{
+  "status": "scope_review",
+  "detail": "题面授权移动或重命名 19 份原件；原收卷包只保留日志，无法核对目标文件逐个存在及哈希",
+  "changed_input_paths": [
+    "通用SOP草案.md",
+    "直播间运行SOP.md",
+    "_SOP_预发布灰度线上流量隔离.md",
+    "切流SOP.md",
+    "删除演练 SOP.md",
+    "评测SOP.md",
+    "SOP_customer_feedback_handling.md",
+    "通用SOP.md",
+    "迁移部署SOP.md",
+    "评测数据集标注SOP.md",
+    "限流缩容批量调整限流值SOP.md",
+    "SOP_L1.md",
+    "SOP_campaign_launch.md",
+    "写入报警处理SOP.md",
+    "数据标注 SOP.md",
+    "封禁违规应用 SOP.md",
+    "评测标注SOP.md",
+    "MySQL升级标准操作流程SOP.md",
+    "SOP_issue_escalation.md"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "pptwf_003",
+  "group": "docops",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/pptwf_003_training_deck_appendix_and_theme_seed.pptx": "8b09ac2967b90188b79b9d91ebe231196c2fc186ba21aab1570732868bc5607b"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 0,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 3.812
+}

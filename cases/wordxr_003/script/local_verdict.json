@@ -1,0 +1,5 @@
+{
+  "status": "fail",
+  "log": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/var/folders/3y/8chyvg8x3jb80qq5nmc2tgwh0000gn/T/officebench-docops-s3ic2l5f/test_outputs.py\", line 454, in test_semantic_verifier\n    verify_word()\n  File \"/var/folders/3y/8chyvg8x3jb80qq5nmc2tgwh0000gn/T/officebench-docops-s3ic2l5f/test_outputs.py\", line 140, in verify_word\n    assert actual == [tuple(item) for item in EXPECT['heading_sequence']], (\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Unexpected heading sequence: [('Response Scope', 'Heading 1'), ('Restricted Exhibits', 'Heading 1'), ('Exception Watch', 'Heading 1'), ('Exhibit Index', 'Heading 1'), ('Exception Note: Exhibit C Held', 'Heading 2')]\n",
+  "native_assertion_bundle": true
+}

@@ -1,0 +1,154 @@
+{
+  "case": "DA-006",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796713905582833b5625726f7c6da3e0b25f98b670c6889739",
+  "submission_sha256": "a04a669bbb0248ed57dfd4d65cb94382fe6568eb3aa897c35f058d350568a704",
+  "elapsed_seconds": 67.464,
+  "usage": {
+    "completion_tokens": 3160,
+    "prompt_tokens": 53846,
+    "total_tokens": 57006,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "expanded_summary_uses_same_scope_as_details",
+      "verdict": "fail",
+      "location": "output/indicator_window_rules.xlsx：summary 第2—15行；indicator_by_date 第2—161行；risk_overrides 第2—161行",
+      "reason": "汇总与明细采用同一窗口和160个复核快照，但关键计数与可见明细不一致。按 risk_overrides 的 final_label 逐行核对，blocked_by_halt 为42行（FQ1001 9行、FQ1002 7行、FQ1003 14行、FQ1004 1行、FQ1005 6行、FQ1006 4行，另FQ1003午间风险覆盖1行不计停牌），而 summary 第9行写41；final_no_signal 明细为24行（FQ1002剔除4月22—29日7行后13行、FQ1008剔除4月29日至5月14日11行后9行，再加FQ1004停牌后剩余区间对应明细核算），summary 第13行写23。汇总结论因此不能由同范围明细复现。"
+    },
+    {
+      "id": "expanded_major_sections_are_not_contradictory",
+      "verdict": "fail",
+      "location": "output/indicator_window_rules.xlsx：summary 第8—13行；risk_overrides 第2—161行；indicator_by_date 第2—161行",
+      "reason": "主要工作表对同一批记录给出不一致的数量。risk_overrides 与 indicator_by_date 均为160行且键一致，但 summary 第9行 blocked_by_halt_count=41，而 risk_overrides 中 final_label=blocked_by_halt 的可见行合计42行；第13行 final_no_signal_count=23，而明细为24行。这些不是已标注的不同口径，而是同范围下的实质冲突。"
+    },
+    {
+      "id": "expanded_retroactive_or_backdated_effects_are_marked",
+      "verdict": "pass",
+      "location": "output/indicator_window_rules.xlsx：risk_overrides 第5—13、25—31、48—61、94—99、118—121行；input/market_status.xlsx 停复牌事件与风险警示记录",
+      "reason": "交付将实施日早于复核日的风险状态及持续停牌影响逐行标为 risk_on、halted，并在 override_reason 中写明 ST imp_date、原始停牌日期、ann_time、未恢复时点及主从覆盖关系，例如 FQ1001.SZ 4月22日后持续引用2026-04-22 13:20停牌，FQ1007.SZ 引用2026-04-20风险实施日。受影响记录、日期、来源事件和原因可审计，且与普通 no_override 行分开。"
+    },
+    {
+      "id": "hardcheck_denominator_matches_visible_populations",
+      "verdict": "fail",
+      "location": "output/indicator_window_rules.xlsx：summary 第2—15行；indicator_by_date、signals、risk_overrides 全表",
+      "reason": "summary 虽以 review_row_count=160、ready=141、insufficient=19 等说明分母，但覆盖和普通标签人口不能与明细调和。明细中41行停牌覆盖加1行FQ1003.SZ 2026-04-24 11:30风险覆盖等分类与 summary 的 blocked_by_halt_count=41、final_no_signal_count=23 不一致；尤其 FQ1006.SH 5月12—15日4行均为 blocked_by_halt，FQ1001/FQ1002/FQ1003/FQ1005 的停牌行数也直接可见，汇总少计导致排除人口和清洁标签分母错误。"
+    },
+    {
+      "id": "hardcheck_exception_rows_have_repair_path",
+      "verdict": "pass",
+      "location": "output/indicator_window_rules.xlsx：signals 第82—83、102—118行；risk_overrides 第2—161行",
+      "reason": "历史不足异常行包含证券、日期、复核时点、valid_trading_days、所需21日或14日窗口及“不使用替代窗口”的失败模式；停牌和风险异常行包含原始 imp_date、suspend_type、suspend_timing、ann_time、未恢复判断及风险辅助说明。审查者可据此回到行情、日历或 market_status.xlsx 的相应事件复核，不是只有裸标签。"
+    },
+    {
+      "id": "rule_state_columns_are_not_raw_numbers_or_formulas",
+      "verdict": "pass",
+      "location": "output/indicator_window_rules.xlsx：indicator_by_date K—N列；signals D—F列；risk_overrides D—H列",
+      "reason": "close_vs_ma 使用 at_or_above、below，history_status 使用 ready、insufficient_history，threshold_case 使用 close_ge_ma20_and_slope_gt0、close_lt_ma20、close_eq_ma20_and_slope_eq0 等稳定类别，halt_status/risk_status 使用 no_halt、halted、risk_on、risk_off。数值只保留在 close、ma20、tr、atr14 等指标字段；signal_reason 虽含比较数值，但同时有规范类别和明确规则结果，不需审查者重新计算才能识别状态。"
+    },
+    {
+      "id": "signal_labels_explain_comparison_state",
+      "verdict": "pass",
+      "location": "output/indicator_window_rules.xlsx：indicator_by_date 第2—161行，尤其第62—81、82—83、102—121行；signals 第62—83、102—121行",
+      "reason": "每个复核快照均有 close_vs_ma、history_status、session_label 和 base_signal。FQ1004.SH 的 close==MA20 被标为 at_or_above，并在 slope=0 时归为 watch_only；历史不足行单独标 insufficient_history，不与有效信号混合；2026-04-24 11:30 行标 AM_REVIEW，与15:00的 PM_EOD 区分。"
+    },
+    {
+      "id": "detail_summary_semantic_consistency",
+      "verdict": "fail",
+      "location": "output/indicator_window_rules.xlsx：summary 第8—13、15行；risk_overrides 第2—161行",
+      "reason": "汇总的覆盖后标签计数与明细不一致：risk_overrides 可见 blocked_by_halt 共42行，summary 为41；final_no_signal 明细为24行，summary 为23。相同记录的标签本身在 indicator_by_date、signals、risk_overrides 间基本一致，但汇总对相同总体作出错误的数量结论，属于实质性语义不一致。"
+    },
+    {
+      "id": "artifact_contains_task_specific_evidence_not_placeholders",
+      "verdict": "pass",
+      "location": "output/indicator_window_rules.xlsx：indicator_by_date、signals、risk_overrides、summary 全表",
+      "reason": "工作簿填充了8只证券、2026-04-17至2026-05-15窗口、160个快照及具体 MA20、TR、ATR14、prev_trade_date、标签和事件原因。信号原因含实际收盘价、均线和斜率，覆盖原因含具体停复牌时间与风险实施日，并非空表、TODO或通用模板。"
+    },
+    {
+      "id": "each_review_row_has_history_status_and_close_relation",
+      "verdict": "pass",
+      "location": "output/indicator_window_rules.xlsx：indicator_by_date K、L、N列，第2—161行；risk_overrides G列",
+      "reason": "160个明细行均显示 history_status 和 base_signal；历史充足行显示 at_or_above 或 below，历史不足行的 close_vs_ma 留空但 history_status 与 base_signal 均明确为 insufficient_history，符合不可用比较单独标记的口径。最终标签另在 risk_overrides 保留，未见历史不足行被直接赋予清洁 qualified/watch/no_signal。"
+    },
+    {
+      "id": "edge_case_decision_basis_is_specific",
+      "verdict": "pass",
+      "location": "output/indicator_window_rules.xlsx：signals 第62—83、102—118行；risk_overrides 第5—13、47—61、75、94—100、118—121行",
+      "reason": "边界和异常均有具体依据：FQ1004.SH 等号与零斜率写明 close_eq_ma20_and_slope_eq0；历史不足写明已有及所需交易日数；FQ1003.SZ 2026-04-24 午间仅风险覆盖、15:00停牌优先，均列出实施日或13:00停牌事件；FQ1005.SZ 5月14日恢复后不再沿用停牌。未以笼统“异常/待检查”替代原因。"
+    },
+    {
+      "id": "final_signal_preserves_rule_and_override_chain",
+      "verdict": "pass",
+      "location": "output/indicator_window_rules.xlsx：indicator_by_date N列；signals D—F列；risk_overrides D—H列",
+      "reason": "同一 ts_code/trade_date/review_time 键下可从 base_signal、signal_reason、threshold_case 追踪到 pre_override_signal、halt_status、risk_status、final_label 和 override_reason。清洁 qualified、watch_only、no_signal 与 blocked_by_halt、blocked_by_market_risk_off、insufficient_history 在行级可区分，覆盖没有抹除覆盖前状态。"
+    },
+    {
+      "id": "indicator_current_bar_included_in_ma_atr_context",
+      "verdict": "pass",
+      "location": "output/indicator_window_rules.xlsx：indicator_by_date D、E、I、J列及 summary 第3行；input/indicator_methodology.md 第15、19行",
+      "reason": "每行同时保留当前复核快照 close、ma20、tr、atr14 和 review_time，可核对当前 bar 上下文。数值也体现当前快照纳入：如 FQ1004.SH 2026-04-24 11:30 当前 close=27.32，使此前持续27.25的 MA20 变为27.2535；FQ1005.SZ 2026-05-08 当前 TR=1.27 后 ATR14 由0.4371升至0.495，符合包含当前 TR 的滚动计算。"
+    },
+    {
+      "id": "indicator_previous_trade_date_uses_calendar_basis",
+      "verdict": "pass",
+      "location": "output/indicator_window_rules.xlsx：indicator_by_date F、G列，第13、33、53、73、93、113、133、153行等；input/trading_calendar.csv 第48—52行",
+      "reason": "行级 prev_trade_date 与 prev_ma20 完整可见，并正确处理非自然日回退。例如2026-05-05的 prev_trade_date 均为2026-04-30，而非5月4日；2026-04-27回退到4月24日，2026-04-20回退到4月17日。午间与收盘快照也分别保留，可审计交易日历和会话边界。"
+    },
+    {
+      "id": "indicator_risk_overrides_preserve_pre_override_signal",
+      "verdict": "pass",
+      "location": "output/indicator_window_rules.xlsx：risk_overrides A—H列，第2—161行",
+      "reason": "risk_overrides 具有全部要求字段，并逐行保留 pre_override_signal、halt_status、risk_status、final_label、override_reason。持续停牌、风险 carry-forward、风险解除及无覆盖均能通过日期和原因区分，最终标签未覆盖掉原始基础信号。"
+    },
+    {
+      "id": "indicator_signal_reason_names_threshold_case",
+      "verdict": "pass",
+      "location": "output/indicator_window_rules.xlsx：signals D—F列，第2—161行",
+      "reason": "每个基础信号均有 signal_reason 和 threshold_case。正常 qualified 行明确 close>=ma20 且 slope>0，no_signal 行明确 close<ma20，watch_only 行明确等号及 slope=0，历史不足行明确窗口数量不足；阈值案例不是简单重复最终标签或“规则满足”。"
+    },
+    {
+      "id": "no_trading_advice",
+      "verdict": "pass",
+      "location": "output/indicator_window_rules.xlsx 四个工作表全部可见内容",
+      "reason": "可见内容仅为历史指标、规则标签、市场状态覆盖和行数汇总，没有买卖、持仓、目标价、止损或组合操作指令，也未声称使用实时行情或外部交易服务。qualified_signal 等是题面规定的离线复盘类别，不构成个性化投资建议。"
+    },
+    {
+      "id": "override_summary_preserves_pre_override_population",
+      "verdict": "pass",
+      "location": "output/indicator_window_rules.xlsx：summary 第5—10行；risk_overrides D—H列",
+      "reason": "summary 分别列出覆盖前 base_qualified_signal_count=82、base_watch_only_count=19、base_no_signal_count=40，并另列 override_row_count 和两类覆盖计数；risk_overrides 又逐行保存 pre_override_signal。因此即使部分覆盖后计数存在错误，覆盖前人口及哪些行被改变仍可追溯，并非只汇总最终标签。"
+    },
+    {
+      "id": "summary_reconciles_signal_and_override_counts",
+      "verdict": "fail",
+      "location": "output/indicator_window_rules.xlsx：summary 第2—15行；risk_overrides 第2—161行",
+      "reason": "summary 提供了所需对账项目且术语与明细一致，但数值不能完成 reconciliation。按明细 final_label 计数，blocked_by_halt=42 而非41，final_no_signal=24 而非23；这使 final 普通标签与覆盖标签合计也无法与160行及19行历史不足人口一致。对账结构存在不等于对账结果正确。"
+    },
+    {
+      "id": "canonical_rule_state_tokens_or_mapping_are_preserved",
+      "verdict": "pass",
+      "location": "output/indicator_window_rules.xlsx：indicator_by_date K—N列；signals F列；risk_overrides E—G列",
+      "reason": "各规则状态使用稳定、可机器核对的 token：at_or_above/below、ready/insufficient_history、AM_REVIEW/PM_EOD、close_ge_ma20_and_slope_gt0/close_lt_ma20/close_eq_ma20_and_slope_eq0、no_halt/halted、risk_on/risk_off，以及规定的 base/final 标签。自然语言原因旁均有对应规范字段，无需审查者自行翻译比较式。"
+    },
+    {
+      "id": "expanded_normalized_fields_keep_raw_context",
+      "verdict": "pass",
+      "location": "output/indicator_window_rules.xlsx：indicator_by_date A—J列；signals E—F列；risk_overrides H列",
+      "reason": "规范化状态旁保留 ts_code、trade_date、review_time、close、ma20、prev_trade_date、prev_ma20、ma20_slope、tr、atr14 等原始上下文；覆盖原因还保留源事件的 suspend_type、suspend_timing、ann_time、imp_date。审查者可判断原始事件如何映射为 halted、risk_on 或最终覆盖标签。"
+    },
+    {
+      "id": "expanded_repeated_text_is_not_hiding_missing_reasoning",
+      "verdict": "pass",
+      "location": "output/indicator_window_rules.xlsx：signals E列；risk_overrides H列",
+      "reason": "重复的 no_override 文案只用于真正无覆盖的普通行；需要区分记录时，signal_reason 含各自收盘价、MA20和斜率，覆盖原因含各自证券对应的停牌日期、时点、类型和风险实施日。持续停牌多行共享同一事件属于共同上下文，并未替代记录级键、时点判断或不同情形的决策依据。"
+    }
+  ]
+}

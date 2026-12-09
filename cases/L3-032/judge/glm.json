@@ -1,0 +1,28 @@
+{
+  "case": "L3-032",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718506387d38ec89fb114dc9e58913aa9b82b31466b2df6",
+  "submission_sha256": "15d7e31b533b6c3122427abbb1d1b6c1baa408afcdffce48331d0a94ea6b1b8d",
+  "elapsed_seconds": 5.834,
+  "usage": {
+    "completion_tokens": 296,
+    "prompt_tokens": 3541,
+    "total_tokens": 3837,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 40
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L3-032-R01",
+      "verdict": "pass",
+      "location": "/root/submission/docops_v2_l3_032_pdf_hazmat_field_guide_rebuild_output.pdf 全文8页",
+      "reason": "交付件为8页PDF，页序与题面要求完全一致（第1页封面至第8页Public Release Log）；内部页（原第1、3、7页等）已移除，DRAFT/PRIVATE/INTERNAL/scratch/谣言/电话/不发布语言均未出现；五项更正全部落实：第3页Substance Index中'Ammonia, anhydrous'且Guide为125，第4页氯小泄漏夜间行动1.1 mi、汽油初始隔离150 ft，第1页与第8页发布日期2026-07-15；各节表格重建为公开版本，页脚含'Capstone Harbor HazMat Field Guide | Public Release 2026-07-15'及'Page X of 8'页码；公开事实（氯大泄漏800 ft/1.7 mi/4.2 mi、PPE矩阵、隔离区、去污流程）与原始材料一致。"
+    }
+  ]
+}

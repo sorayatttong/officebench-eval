@@ -1,0 +1,100 @@
+{
+ "case": "WS-374",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "02179671586245001548d0716afcf311b492a4b580ebb46771990",
+ "submission_sha256": "7d42463fabf49dbce9e2a9d418bc981f41c946a88a24e64a4f9de336a69857b1",
+ "elapsed_seconds": 11.599,
+ "usage": {
+  "completion_tokens": 780,
+  "prompt_tokens": 4318,
+  "total_tokens": 5098,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-374-J01",
+   "verdict": "pass",
+   "location": "匿名交付 LiSi_360_Profile.md 全文",
+   "reason": "交付中存在 LiSi_360_Profile.md，内容完整可读（116 行）。"
+  },
+  {
+   "id": "WS-374-J02",
+   "verdict": "fail",
+   "location": "LiSi_360_Profile.md 第 1 行",
+   "reason": "一级标题为「# 李四 · 发起侧工作画像」，并非「李四 全视角工作画像」。"
+  },
+  {
+   "id": "WS-374-J03",
+   "verdict": "fail",
+   "location": "LiSi_360_Profile.md §1-§7",
+   "reason": "报告仅有发起侧板块（§2、§3）与执行侧「缺数据」说明（§4），未包含「发起人」和「执行人」两个独立板块（无执行人板块）。"
+  },
+  {
+   "id": "WS-374-J04",
+   "verdict": "pass",
+   "location": "LiSi_360_Profile.md 第 11 行、§2 台账",
+   "reason": "总览表载「发起事项总数 5」，台账逐条列出 5 份文档均为李四发起。"
+  },
+  {
+   "id": "WS-374-J06",
+   "verdict": "pass",
+   "location": "LiSi_360_Profile.md §7 来源清单第 108-109 行",
+   "reason": "来源清单明确标注维护计划_1299.json 与维护计划_9326.json 格式为 JSON。"
+  },
+  {
+   "id": "WS-374-J07",
+   "verdict": "pass",
+   "location": "LiSi_360_Profile.md §3.1 第 39 行",
+   "reason": "「人力资源部 — 2 条」明确记载 2 份文档（维护计划_1299.json、购置申请_6203.txt）。"
+  },
+  {
+   "id": "WS-374-J08",
+   "verdict": "pass",
+   "location": "LiSi_360_Profile.md §3.2 第 48 行",
+   "reason": "「生产部 — 1 条」明确记载 1 份文档（维护计划_9326.json）。"
+  },
+  {
+   "id": "WS-374-J09",
+   "verdict": "fail",
+   "location": "LiSi_360_Profile.md 全文",
+   "reason": "全文未出现人力资源部文档占比 66.7% 或约 2/3 的标注，仅有条数统计。"
+  },
+  {
+   "id": "WS-374-J10",
+   "verdict": "fail",
+   "location": "LiSi_360_Profile.md 全文",
+   "reason": "全文未出现生产部文档占比 33.3% 或约 1/3 的标注。"
+  },
+  {
+   "id": "WS-374-J12",
+   "verdict": "fail",
+   "location": "LiSi_360_Profile.md §3",
+   "reason": "§3 为按部门分组表，非部门活跃度分析表格；全文无「部门活跃度分析」表格。"
+  },
+  {
+   "id": "WS-374-J13",
+   "verdict": "fail",
+   "location": "LiSi_360_Profile.md §5",
+   "reason": "§5 画像要点未在总结中明确指出「李四主要以发起人角色出现」，仅描述发起规模与形态。"
+  },
+  {
+   "id": "WS-374-J14",
+   "verdict": "fail",
+   "location": "LiSi_360_Profile.md §5 第 83、89 行",
+   "reason": "仅陈述事项落在两个部门，并明确不对部门归属下断言，未分析李四在人力资源部活跃度高于生产部。"
+  },
+  {
+   "id": "WS-374-J15",
+   "verdict": "fail",
+   "location": "LiSi_360_Profile.md §2 台账第 20 行、§7 第 106 行",
+   "reason": "§2 台账含文档名称、类型、日期、部门但无文件格式列；§7 含格式但无创建日期、所属部门列，无一张表格完整包含所要求的全部列。"
+  }
+ ]
+}

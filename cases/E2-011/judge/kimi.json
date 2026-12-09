@@ -1,0 +1,28 @@
+{
+  "case": "E2-011",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217967182451224ca67e9480bca887386e68bd4f0aad868cf00d",
+  "submission_sha256": "c81bb0ff2574555d9e4b276d3406ccaae772a4564c33392b617eeb548c64afd1",
+  "elapsed_seconds": 5.618,
+  "usage": {
+    "completion_tokens": 223,
+    "prompt_tokens": 2725,
+    "total_tokens": 2948,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-011-R01",
+      "verdict": "pass",
+      "location": "edited.xlsx：工作表“汇总”B2；对照 input.xlsx 的“汇总”B2 及其他单元格、“明细”G2:G11，并核对工作表名称",
+      "reason": "题面要求“汇总”页收入总额求和“明细”页 G2:G11、修复公式并保持原工作表名称。交付件 edited.xlsx 的“汇总”B2 为 =SUM('明细'!G2:G11)，求和列、起止行及运算口径均正确，且仍为公式而非硬编码或文本。与 input.xlsx 相比，目标单元格原为 =SUM('明细'!E2:E11)，本次仅修正了该引用范围；所示其他单元格内容保持原样，“汇总”“明细”“Assumptions”“Lists”工作表名称也均未改变。"
+    }
+  ]
+}

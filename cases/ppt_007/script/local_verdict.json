@@ -1,0 +1,5 @@
+{
+  "status": "fail",
+  "log": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/var/folders/3y/8chyvg8x3jb80qq5nmc2tgwh0000gn/T/officebench-docops-0i3yrrtx/test_outputs.py\", line 29, in test_semantic_verifier\n    verify_task()\n  File \"/var/folders/3y/8chyvg8x3jb80qq5nmc2tgwh0000gn/T/officebench-docops-0i3yrrtx/test_outputs.py\", line 23, in verify_task\n    forbid_any(text, ['15 July', 'Karl Meyer'], TASK_ID)\n  File \"/var/folders/3y/8chyvg8x3jb80qq5nmc2tgwh0000gn/T/officebench-docops-0i3yrrtx/verifier_utils.py\", line 55, in forbid_any\n    assert not hits, f'{label}: forbidden phrases still present: {hits}'\nAssertionError: ppt_007: forbidden phrases still present: ['15 July', 'Karl Meyer']\n",
+  "native_assertion_bundle": true
+}

@@ -1,0 +1,28 @@
+{
+  "case": "E2-008",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967182391347dd244b6caaa2409295dae72fd71f6795544a5",
+  "submission_sha256": "1e6d7b8b437fb67a7c0b3bbcdf64923d8f824edf9f958c944e8f0f4f0e2c5f1b",
+  "elapsed_seconds": 4.29,
+  "usage": {
+    "completion_tokens": 99,
+    "prompt_tokens": 2682,
+    "total_tokens": 2781,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-008-R01",
+      "verdict": "pass",
+      "location": "edited.xlsx Summary!B2",
+      "reason": "B2 由 =SUM(Data!E2:E11)（Units列）改为 =SUM(Data!G2:G11)，正确引用 Data 的 Revenue 列（G列），行范围2-11与数据一致；Data 表订单明细（A2:H11）与原件完全一致，未改动其他单元格。"
+    }
+  ]
+}

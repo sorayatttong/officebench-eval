@@ -1,0 +1,28 @@
+{
+  "case": "L4-041",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718406408035772df07ab2d666278dcdeb9c281b23e1f4c",
+  "submission_sha256": "8ad43f8436e28dbf14391cde87976ac5e1d4b6106b15d9b2882da80baf543f37",
+  "elapsed_seconds": 7.401,
+  "usage": {
+    "completion_tokens": 247,
+    "prompt_tokens": 13830,
+    "total_tokens": 14077,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 62
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L4-041-R01",
+      "verdict": "fail",
+      "location": "/root/submission/ 下三个交付文件名",
+      "reason": "题面明确要求输出文件名为 episode_07_caption_transcript_packet.docx、episode_07_public_show_notes.pdf、episode_07_timing_qc.xlsx，但实际交付文件名为 docops_v2_l4_041_docx_pdf_xlsx_podcast_caption_delivery_packet_caption_packet.docx、..._show_notes.pdf、..._timing_qc.xlsx，未按指定文件名保存。虽然内容上时间码已规范化为 HH:MM:SS.mmm、无原始说话人标签、含公开节目说明和 QC 工作簿并排除了私有编辑/赞助/未授权音乐备注（Private Notes 表仅作隐藏审计），但文件名与题面明确要求不符，属于未落实明确要求。"
+    }
+  ]
+}

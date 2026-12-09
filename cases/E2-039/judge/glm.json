@@ -1,0 +1,28 @@
+{
+  "case": "E2-039",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718308836f79d90d738734a45cb3eac38ebc4a074cf85cf",
+  "submission_sha256": "0e8a62575106932d2f91ee6a843a6fb7702b1c37a71d25fb9b86b9408bb88228",
+  "elapsed_seconds": 4.043,
+  "usage": {
+    "completion_tokens": 98,
+    "prompt_tokens": 7587,
+    "total_tokens": 7685,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-039-R01",
+      "verdict": "pass",
+      "location": "edited.pptx 第1页 对象4",
+      "reason": "第1页对象4已由「一线服务工单培训」改为「一线服务工单培训 2026 秋季」，与题面要求一致；第1页其余对象（对象5-10）及第2-15页全部文本与原件逐项一致，无其他改动。"
+    }
+  ]
+}

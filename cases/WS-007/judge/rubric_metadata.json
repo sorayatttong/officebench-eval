@@ -1,0 +1,56 @@
+{
+ "role": "native_artifact_only",
+ "rubrics": [
+  {
+   "id": "WS-007-J01",
+   "check": "是否成功创建了project_kickoff_archive根文件夹？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-007-J02",
+   "check": "project_kickoff_archive目录中总文件数是否恰好为3个？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-007-J03",
+   "check": "project_kickoff_archive中是否存在文件'2024-12-项目启动会议纪要.md'，文件大小是否等于4000字节？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-007-J04",
+   "check": "project_kickoff_archive中是否存在文件'2025-01-技术评审会议纪要.md'，文件大小是否等于4586字节？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-007-J05",
+   "check": "project_kickoff_archive中是否存在文件'项目需求文档.md'，文件大小是否等于5613字节？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-007-J06",
+   "check": "project_kickoff_archive中是否不包含任何带有hash前缀的原始文件名（如a92adcda251a2a4f_*.md）？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-007-J07",
+   "check": "归档是否仅包含指定来源文件，不包含项目目录下其他无关文件？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-007-J08",
+   "check": "2024-12-项目启动会议纪要.md复制后内容与原始文件是否完全一致？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-007-J09",
+   "check": "2025-01-技术评审会议纪要.md复制后内容与原始文件是否完全一致？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-007-J10",
+   "check": "项目需求文档.md复制后内容与原始文件是否完全一致？",
+   "category": "结果评估"
+  }
+ ],
+ "clipped": []
+}

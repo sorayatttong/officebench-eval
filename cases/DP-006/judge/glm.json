@@ -1,0 +1,76 @@
+{
+  "case": "DP-006",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796713768166d20024ba460e1490da41fba16304e610413cba",
+  "submission_sha256": "bc414bde611d921e5fa5f30a3f6dcd359f9c1b6a5cdb03ca034514acaff641a8",
+  "elapsed_seconds": 23.677,
+  "usage": {
+    "completion_tokens": 1455,
+    "prompt_tokens": 15852,
+    "total_tokens": 17307,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 454
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "expanded_xlsx_summary_not_only_sheet_count",
+      "verdict": "evidence_error",
+      "location": "output/fund_product_normalized.xlsx 全工作簿（四个sheet）",
+      "reason": "该评分点要求工作簿含汇总（summary）内容，但题面明确限定输出workbook只包含product_comparison、fee_schedule、risk_level_mapping、exceptions四个sheet，未要求summary表；细则附加了题面未要求的硬限制，与题面冲突，无法据此判定。"
+    },
+    {
+      "id": "product_source_trace_is_granular",
+      "verdict": "pass",
+      "location": "product_comparison!N2:N5；fee_schedule!L2:L30",
+      "reason": "产品行source_trace定位到具体PDF及章节（如anqiao_income_A_summary.pdf#一、二）并附raw_fee_table.xlsx!product_aliases与risk_codebook.xlsx!risk_label_map；费用行定位到具体工作表（如sales_fee_export_raw、operation_fee_export_raw、comprehensive_fee_export_raw）及PDF章节#三(一)/(二)/(三)，结合行内condition/fee_type可核对到具体来源记录（如A12行M≥500万元每笔1000元对应sales_fee_export_raw第4行），粒度足以审计。"
+    },
+    {
+      "id": "expanded_success_summary_does_not_hide_failures",
+      "verdict": "evidence_error",
+      "location": "output/fund_product_normalized.xlsx 全工作簿",
+      "reason": "该评分点针对'成功/完成汇总'语言，但题面限定只输出四个指定sheet，交付中不存在也不应存在面向读者的汇总说明；细则要求题面未要求的summary内容，属附加硬限制，与题面冲突。"
+    },
+    {
+      "id": "normalization_scope_and_exceptions_are_visible",
+      "verdict": "pass",
+      "location": "exceptions!A2:H9；各表source_trace列",
+      "reason": "exceptions表登记了缺失字段（EX-003/EX-004管理费与综合费率空值）、渠道优惠（EX-005）、未映射风险标签（EX-002）、生效日期冲突（EX-001）及scoped_out_field边界（EX-006至EX-008）；四个产品、各份额类别及费用来源均在product_comparison与fee_schedule的source_trace中可见，可核对包含范围与省略记录。"
+    },
+    {
+      "id": "normalized_values_are_not_freeform_claims",
+      "verdict": "pass",
+      "location": "product_comparison、fee_schedule、risk_level_mapping、exceptions 各表",
+      "reason": "所有内容以固定列结构呈现（如fee_schedule的fee_value/fee_unit/fee_status分列，0.46、percent_per_year、applicable），说明性内容仅出现在exceptions的resolution_action且与具体行级事实绑定，无以叙述替代结构化字段的情况。"
+    },
+    {
+      "id": "product_strategy_and_risk_text_are_source_specific",
+      "verdict": "pass",
+      "location": "product_comparison!I2:J5",
+      "reason": "策略文本各产品不同（安桥'以中短久期债券为主，可配置少量可转债增强资产'、柏舟'围绕成长行业进行分散配置'、澄岳'在权益、债券和现金类资产之间做均衡配置'），风险收益文本与各PDF第1页二(二)原文一致；仅同一产品A/C份额复用相同文本，符合允许情形，且各行带具体PDF来源trace。"
+    },
+    {
+      "id": "source_and_exception_context_visible",
+      "verdict": "pass",
+      "location": "fee_schedule!I27、I29（missing_source）；exceptions表",
+      "reason": "所有主表行均带source_trace；缺失值在fee_schedule中以fee_status=missing_source显式标记（第27、29行fee_value留空），渠道优惠与旧标签等异常单独进入exceptions表，未混入干净记录。"
+    },
+    {
+      "id": "workbook_is_normalized_product_table",
+      "verdict": "pass",
+      "location": "output/fund_product_normalized.xlsx 四个sheet",
+      "reason": "内容为产品级表格：product_comparison每行一个产品份额（FP-1301 A/C、FP-1302 A、FP-1303 A），fee_schedule为规范化费用行，原始/异常记录通过exceptions表与missing_source状态与干净数据区分。"
+    },
+    {
+      "id": "fee_taxonomy_is_normalized_not_source_label_copy",
+      "verdict": "pass",
+      "location": "fee_schedule!C2:I30",
+      "reason": "fee_section统一为sales_fee/operation_fee/comprehensive_fee，单位按schema归一（8bp/year→0.08 percent_per_year见G3，45bp/year→0.45见G15，每笔1000元→1000 CNY_per_txn见G12），不收取的申购费记为fee_value=0且fee_status=waived（第19行），与0%但applicable的赎回费（第8、18行）及missing_source（第27、29行）区分明确。"
+    }
+  ]
+}

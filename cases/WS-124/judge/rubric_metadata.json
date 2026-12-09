@@ -1,0 +1,73 @@
+{
+ "role": "native_artifact_only",
+ "rubrics": [
+  {
+   "id": "WS-124-J01",
+   "check": "output.txt文件中是否包含论文标题 \"CL-BENCH: A BENCHMARK FOR CONTEXT LEARNING\"？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-124-J02",
+   "check": "output.txt文件中是否包含完整的ABSTRACT章节标题？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-124-J03",
+   "check": "output.txt中提取的摘要开头是否为 \"Current language models (LMs) excel at reasoning over prompts using pre-trained knowledge\"？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-124-J04",
+   "check": "摘要内容是否提到CL-bench包含500个复杂上下文、1899个任务和31607个验证标准？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-124-J05",
+   "check": "摘要中是否提到评估结果：十个前沿语言模型平均只解决了17.2%的任务？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-124-J06",
+   "check": "摘要中是否提到最佳表现模型GPT-5.1只解决了23.7%的任务？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-124-J07",
+   "check": "摘要结尾是否提到CL-bench是构建具备上下文学习能力语言模型的一步，推进其在真实场景部署？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-124-J10",
+   "check": "提取的摘要内容是否完整覆盖原论文摘要的所有段落，没有遗漏关键信息？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-124-J11",
+   "check": "提取的摘要是否准确陈述了上下文学习(context learning)是人类自然具备但被当前研究 largely overlooked 的关键能力？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-124-J12",
+   "check": "摘要是否准确说明解决CL-bench中的任务需要模型从上下文中学习训练数据中没有的新知识、规则系统和复杂程序？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-124-J15",
+   "check": "是否成功以txt格式输出提取的摘要内容？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-124-J16",
+   "check": "摘要是否明确区分了CL-bench远超出长上下文任务和传统上下文学习任务的范围？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-124-J17",
+   "check": "摘要中是否提到所有任务和评估标准都是由经验丰富的领域专家设计的？",
+   "category": "结果评估"
+  }
+ ],
+ "clipped": [
+  "CL-Bench.pdf"
+ ]
+}

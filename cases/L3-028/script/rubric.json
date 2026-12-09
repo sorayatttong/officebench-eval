@@ -1,0 +1,30 @@
+{
+ "rule": {
+  "id": "L3-028-V3-C01",
+  "question": "Knowledge Check 的正确答案是否与更正后的课程事实一致？",
+  "artifact_refs": "输出 PPT 第7页 Knowledge Check 表格各行；题面更正事实。",
+  "pass": "各题正确答案与更正后事实一致，例如安全联系人为 lab-safety@univ.example、废物标签需累积开始日期。",
+  "fail": "任一正确答案与更正事实矛盾，例如把安全联系人的答案写成只记实验记录本。"
+ },
+ "script_boundary": "脚本只查 Knowledge Check 表含 Question/Correct 列；本点检查各题正确答案是否与课程事实相符。",
+ "git_revision": "ccf7a751bc5c8a69c1cdd0400125d53455b33be3",
+ "scope_quote": "# Teaching Lab Safety Training Deck Remediation\n\nYou are given a single PowerPoint deck:\n\n`docops_v2_l3_028_pptx_lab_safety_training_deck_remediation_input.pptx`\n\nThe deck is a draft teaching-lab safety training file with outdated course facts, an unrelated incident appendix, wrong high-risk lab references, named staff contact details, missing speaker notes, and inconsistent style. Repair it into a public-safe training deck.\n\n## Required Workflow\n\n1. Remove draft-only, internal appendix, duplica",
+ "expected_script": {
+  "original": "pass",
+  "correct": "pass",
+  "semantic_mutant": "pass"
+ },
+ "expected_judge": {
+  "correct": "pass",
+  "semantic_mutant": "fail"
+ },
+ "actor": "deepseek-v4-1-flash-261017",
+ "provenance": {
+  "workbuddy_ark_runs/remaining376-dec06/L3-028/run.json": "664e293e91f6b701ed3cbbae8208c3302947bbb0fbc9cb3927cc7fa9ac019f0d",
+  "workbuddy_ark_runs/remaining376-dec06/L3-028/mount.json": "b91de40ca4cb61c1f4427be7ab16caac92d13834a22b2c893369d3c1b2a9b736",
+  "workbuddy_ark_runs/remaining376-dec06/L3-028/submitted_prompt.txt": "92fc6d316a4610081adcc75077b7ffa4b5f9f5fda12ed005c6789bb2849c6620",
+  "workbuddy_ark_runs/remaining376-dec06/L3-028/delta/submission/docops_v2_l3_028_pptx_lab_safety_training_deck_remediation_output.pptx": "cebb23ece16080981de803340014d76ff4268bb72f852153e7d6e17e096948ce",
+  "workbuddy_ark_runs/scoring-adjudication-v2/formal-v3-replay/L3-028/fixtures/semantic_mutant/docops_v2_l3_028_pptx_lab_safety_training_deck_remediation_output.pptx": "e054236a4b127f8c6e809e96b7bfe3b6320cb6b8f9ece59fd6f869c6bc9e889d"
+ },
+ "freeze_sha256": "6f2c87542c524469762711520e7dee0cffd01254d3a9177fcb7d528b05b4705f"
+}

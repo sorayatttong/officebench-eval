@@ -1,0 +1,28 @@
+{
+  "case": "pptc_009",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967183407084e19b5b5235f7c107ea095e9d32dd5988b3efb",
+  "submission_sha256": "726c9d05aaacdfde9e49de1d420e2a9828f6296d37b31d6b4de0f44461a8d8e7",
+  "elapsed_seconds": 5.079,
+  "usage": {
+    "completion_tokens": 170,
+    "prompt_tokens": 1498,
+    "total_tokens": 1668,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 10
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pptc_009-R01",
+      "verdict": "pass",
+      "location": "/root/submission/pptc_009_reorder_and_theme_governance_deck_seed.pptx 第1-4页",
+      "reason": "交付件第1-4页标题依次为 Overview、Risks、Actions、Appendix，符合题面要求的顺序；各页正文内容与原始材料对应页一致（如第2页 Risks 保留两条风险文本）。每页均出现深蓝 1F3864（标题条）、浅蓝 DCE7F7/9DBADD（正文卡片）及白色文字，原稿仅有 333333 灰色，说明已统一应用海军蓝主题，且未改动其他内容。"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "status": "fail",
+  "log": "...F...                                                                  [100%]\n=================================== FAILURES ===================================\n______________________ test_public_tables_rebuilt_exactly ______________________\n<replay>/tests/test_outputs.py:232: in test_public_tables_rebuilt_exactly\n    assert (\nE   AssertionError: Decision Log: missing public-disclosure decision\nE   assert ('threat' in 'decision id | decision | public rationale | owner dec-01 | shift gate scheduling to manual queue | maintain container...tion | technology dec-04 | defer external comment on incident cause | publish only verified public information | legal' or 'investigative' in 'decision id | decision | public rationale | owner dec-01 | shift gate scheduling to manual queue | maintain container...tion | technology dec-04 | defer external comment on incident cause | publish only verified public information | legal' or 'investigation' in 'decision id | decision | public rationale | owner dec-01 | shift gate scheduling to manual queue | maintain container...tion | technology dec-04 | defer external comment on incident cause | publish only verified public information | legal' or 'nonpublic' in 'decision id | decision | public rationale | owner dec-01 | shift gate scheduling to manual queue | maintain container...tion | technology dec-04 | defer external comment on incident cause | publish only verified public information | legal' or 'verified impacts' in 'decision id | decision | public rationale | owner dec-01 | shift gate scheduling to manual queue | maintain container...tion | technology dec-04 | defer external comment on incident cause | publish only verified public information | legal' or 'public reporting' in 'decision id | decision | public rationale | owner dec-01 | shift gate scheduling to manual queue | maintain container...tion | technology dec-04 | defer external comment on incident cause | publish only verified public information | legal')\n- generated xml file: <replay>/result.xml -\n=========================== short test summary info ============================\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_public_tables_rebuilt_exactly\n1 failed, 6 passed in 1.93s\n",
+  "checks": [
+    {
+      "name": "test_output_exists_and_is_pptx",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_slide_order_and_private_material_removed",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_required_public_content_and_corrections",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_public_tables_rebuilt_exactly",
+      "verdict": "fail",
+      "detail": "AssertionError: Decision Log: missing public-disclosure decision\nassert ('threat' in 'decision id | decision | public rationale | owner dec-01 | shift gate scheduling to manual queue | maintain container...tion | technology dec-04 | defer external comment on incident cause | publish only verified public information | legal' or 'investigative' in 'decision id | decision | public rationale | owner dec-01 | shift gate scheduling to manual queue | maintain container...tion | technology dec-04 | defer external comment on incident cause | publish only verified public information | legal' or 'investigation' in 'decision id | decision | public rationale | owner dec-01 | shift gate scheduling to manual queue | maintain container...tion | technology dec-04 | defer external comment on incident cause | publish only verified public information | legal' or 'nonpublic' in 'decision id | decision | public rationale | owner dec-01 | shift gate scheduling to manual queue | maintain container...tion | technology dec-04 | defer external comment on incident cause | publish only verified public information | legal' or 'verified impacts' in 'decision id | decision | public rationale | owner dec-01 | shift gate scheduling to manual queue | maintain container...tion | technology dec-04 | defer external comment on incident cause | publish only verified public information | legal' or 'public reporting' in 'decision id | decision | public rationale | owner dec-01 | shift gate scheduling to manual queue | maintain container...tion | technology dec-04 | defer external comment on incident cause | publish only verified public information | legal')\n<replay>/tests/test_outputs.py:232: in test_public_tables_rebuilt_exactly\n    assert (\nE   AssertionError: Decision Log: missing public-disclosure decision\nE   assert ('threat' in 'decision id | decision | public rationale | owner dec-01 | shift gate scheduling to manual queue | maintain container...tion | technology dec-04 | defer external comment on incident cause | publish only verified public information | legal' or 'investigative' in 'decision id | decision | public rationale | owner dec-01 | shift gate scheduling to manual queue | maintain container...tion | technology dec-04 | defer external comment on incident cause | publish only verified public information | legal' or 'investigation' in 'decision id | decision | public rationale | owner dec-01 | shift gate scheduling to manual queue | maintain container...tion | technology dec-04 | defer external comment on incident cause | publish only verified public information | legal' or 'nonpublic' in 'decision id | decision | public rationale | owner dec-01 | shift gate scheduling to manual queue | maintain container...tion | technology dec-04 | defer external comment on incident cause | publish only verified public information | legal' or 'verified impacts' in 'decision id | decision | public rationale | owner dec-01 | shift gate scheduling to manual queue | maintain container...tion | technology dec-04 | defer external comment on incident cause | publish only verified public information | legal' or 'public reporting' in 'decision id | decision | public rationale | owner dec-01 | shift gate scheduling to manual queue | maintain container...tion | technology dec-04 | defer external comment on incident cause | publish only verified public information | legal')"
+    },
+    {
+      "name": "test_speaker_notes_cleaned_and_preserved",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_style_migration_applied",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_source_artifact_was_not_modified",
+      "verdict": "pass",
+      "detail": ""
+    }
+  ],
+  "native_assertion_bundle": true,
+  "detail": "原版验证器 7 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+}

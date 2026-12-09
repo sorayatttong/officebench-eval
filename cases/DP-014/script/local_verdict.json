@@ -1,0 +1,143 @@
+{
+  "rule_score": 0.963,
+  "passed_count": 26,
+  "total_count": 27,
+  "checks": [
+    {
+      "name": "test_atomic_check[000_output_is_valid_xlsx]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[001_correct_row_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[002_correct_column_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[003_all_report_ids_correct]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[004_header_row_correct]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[005_project_name_doc1_correct]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[006_project_name_doc2_correct]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[007_project_name_doc3_correct]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[008_project_name_doc4_correct]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[009_project_name_doc5_correct]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[010_builder_name_doc1_correct]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[011_builder_name_doc2_correct]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[012_builder_name_doc3_correct]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[013_builder_name_doc4_correct]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[014_builder_name_doc5_correct]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[015_contractor_doc1_correct]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[016_contractor_doc4_correct]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[017_date_doc1_correct]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[018_date_doc2_chinese_uppercase_parsed]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[019_date_doc4_missing_handled]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[020_violation_types_doc1_correct]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[021_violation_types_doc5_multi_correct]",
+      "passed": false,
+      "detail": "AssertionError: got: 危大工程管理不到位、现场作业防护不到位、安全教育培训不到位, gold: 危大工程管理、现场作业管理、安全教育与制度执行\nassert False is True\n +  where False = <built-in method get of dict object at 0x10802f740>('passed')\n +    where <built-in method get of dict object at 0x10802f740> = {'detail': 'got: 危大工程管理不到位、现场作业防护不到位、安全教育培训不到位, gold: 危大工程管理、现场作业管理、安全教育与制度执行', 'name': 'violation_types_doc5_multi_correct', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[022_amount_doc1_wan_parsed]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[023_amount_doc2_chinese_uppercase_parsed]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[024_amount_doc3_missing_handled]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[025_amount_doc5_complex_parsed]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[026_deadline_doc2_missing_handled]",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "verifier": "original_pytest_path_relocated"
+}

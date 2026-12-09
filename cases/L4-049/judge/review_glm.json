@@ -1,0 +1,26 @@
+{
+  "case": "L4-049",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "L4-049-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/ 下三个交付件：notice_pdf.pdf（第1-4页）、reconciliation_workbook.xlsx（Notice Reconciliation!A6:J13、Customer Response Matrix!A6:K12、Rules、Internal Notes）、cover_memo.docx（第5-13行目录、第24-26行）",
+      "reason": "可验证部分均符合：PDF四页仅发布FA-01至FA-06（第2页表格），无FA-INT-07/FA-LEGAL-08/PILOT-77/LOT-2199X/客户名/客户ID/open-unit等敏感内容；工作簿Notice Reconciliation!A12:A13保留两条内部行，G6:G13、E17:E22等为公式，Publication Summary引用tblPublicNoticeRows/tblCustomerResponse原生表，Rules与Internal Notes表存在且含规则和内部备注；备忘录第25行声明三份交付物一致同意FA-01至FA-06为唯一公开行，第5-13行有带页码的目录条目。但以下题面明确要求在现有文本提取中无法证实或证伪：①DOCX目录是否为真实TOC域（仅见目录文本，无域代码信息）；②Rules与Internal Notes是否为隐藏工作表（无sheet隐藏状态信息）；③打印区域、数据验证对象、定义名称是否存在（提取未覆盖）；④PDF书签（summary/affected products/customer actions/response form）是否存在（提取未覆盖书签）。需补充XLSX的workbook.xml/definedNames/printArea/dataValidation、sheet state，DOCX的TOC域代码，以及PDF大纲/书签信息后方可判定。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 791,
+    "prompt_tokens": 11126,
+    "total_tokens": 11917,
+    "prompt_tokens_details": {
+      "cached_tokens": 11008
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 411
+    }
+  },
+  "elapsed_seconds": 15.98,
+  "attempts": []
+}

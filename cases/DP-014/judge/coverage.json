@@ -1,0 +1,23 @@
+{
+  "id": "DP-014",
+  "scene": "文档处理",
+  "input_hashes": {
+    "input/安全检查通报_2026001.pdf": "f1bc97b6d7f0d0a1724769f6106660fce62600d0e9b0fef15682275396626c1f",
+    "input/安全检查通报_2026002.pdf": "771a2c1b5d14886ba4b212b5bdffd4d1d2dafade1e03349aa82731752055d3fd",
+    "input/安全检查通报_2026003.pdf": "17aef670892e3f007d73b885c33dc9c3d98316c6880d790178354a37bc34381c",
+    "input/安全检查通报_2026004.pdf": "be1741b036e8e1f6aa6b4616a677e6f674aa6f574e71082e656ecc850fe8d40e",
+    "input/安全检查通报_2026005.pdf": "e50382d521dec55b0e5aa4c36453443431fd71a82ca3a02e8eb8e5890bcb11c5",
+    "input/安全检查通报汇总.xlsx": "8e1ad8ae490e22ea03469565b77813cdfd9641b7c209c99fb0f78d43842f96d3"
+  },
+  "answer_hashes": {
+    "output/安全检查通报汇总.xlsx": "ae19d2de3a5176d91e14c0ad17712f6f7fb6e2086e0f0ef3384bd4fc22753ba5"
+  },
+  "rubric_count": 15,
+  "rubric_sha256": "08bc401ec3849fb8607ff203f346d84e1e8b8992303a4ff29c3f5cd81d0d686a",
+  "payload_chars": 19444,
+  "clipped_inputs": [],
+  "clipped_outputs": [],
+  "unreadable_inputs": [],
+  "unreadable_outputs": [],
+  "missing_outputs": []
+}

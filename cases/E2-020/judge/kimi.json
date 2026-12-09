@@ -1,0 +1,28 @@
+{
+  "case": "E2-020",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217967182685816ccf9412c566ef0a3e60cd40e04646758d431b",
+  "submission_sha256": "aa7654d301402fbd590acf49025b460a06edd10b10c0ff8396368957cff2443a",
+  "elapsed_seconds": 9.345,
+  "usage": {
+    "completion_tokens": 204,
+    "prompt_tokens": 32490,
+    "total_tokens": 32694,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-020-R01",
+      "verdict": "evidence_error",
+      "location": "查找范围为 edited.xlsx 的 Assumptions!B5、Cost_Estimate 成本估算公式及 State_Monthly 原始州数据；现有提取仅显示 Assumptions!B5 数字格式为 0.00，State_Monthly 可见至第274行，未覆盖2024年6月记录。",
+      "reason": "题面要求仅将 Assumptions 中加州住宅电价更新为33.24美分/kWh，并保留成本估算公式和原始州数据。交付提取未给出 Assumptions!B5 的实际值，也未显示 Cost_Estimate 的公式与引用；State_Monthly 在7月数据处截断，无法核对6月CA记录及其余原始州数据是否保持。因此缺少判定目标值、公式保留和非目标数据未改所需的证据。"
+    }
+  ]
+}

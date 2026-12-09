@@ -1,0 +1,28 @@
+{
+  "case": "pdfc_005",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217967183315152fd371616c426ef2ef1e8283345b07ab7b3f87",
+  "submission_sha256": "a7e758086e36b7c3e1108d2d9f24f8b688d775c36418b4e315b0000efb5f134c",
+  "elapsed_seconds": 9.429,
+  "usage": {
+    "completion_tokens": 189,
+    "prompt_tokens": 1110,
+    "total_tokens": 1299,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pdfc_005-R01",
+      "verdict": "pass",
+      "location": "交付文件 /root/submission/pdfc_005_extract_vendor_fields_into_summary_panel_seed.pdf 第1页 Key Facts 面板；对照原始材料第2页 Detailed Quote",
+      "reason": "原题要求将详细报价页提取的供应商名称、报价编号、含选项总价和交付窗口四项填入封面 Key Facts 面板，且仅要求这四项。交付件第1页已将 Vendor 填为 Polar Mechanical Services Ltd.、Quote 填为 Q-7741-R2、Total incl. options 填为 54,400、Delivery window 填为 28 May 2026，四项均与原始材料第2页对应内容一致，未见遗漏或冲突。"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "wordxr_005",
+  "group": "docops",
+  "scene": "智能写作",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/wordxr_005_closeout_exception_memo_from_om_index_punchlist_and_warranty_log_seed.docx": "e40947d057c55b4033923768157d8784035a6afd194d087dc5b770e31aba7472"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 0,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 3.958
+}

@@ -1,0 +1,70 @@
+{
+  "case": "WS-178",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796553567585947f67a0e62911d843d72b83fab1f50f1c04c3",
+  "submission_sha256": "89b7be524eee10afc3e4ad6e5b4e2d36598364ebc94083d76e1392639936797e",
+  "elapsed_seconds": 8.112,
+  "usage": {
+    "completion_tokens": 640,
+    "prompt_tokens": 3708,
+    "total_tokens": 4348,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 25
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "WS-178-J01",
+      "verdict": "pass",
+      "location": "工作表 工单信息汇总 A4:A8",
+      "reason": "题面要求汇总各临时工单；表中序号1～5对应TEMP-TASK-001～005，共5条记录，无增删。"
+    },
+    {
+      "id": "WS-178-J02",
+      "verdict": "pass",
+      "location": "工作表 工单信息汇总 第8行（B8、F8、G8、H8、I8）",
+      "reason": "B8=TEMP-TASK-005，F8=38649，G8=5，H8=19，I8=员工6，与原始工单005的预算¥38649、人员需求5人、工作量19小时、指定负责人员工6一致。"
+    },
+    {
+      "id": "WS-178-J03",
+      "verdict": "pass",
+      "location": "工作表 工单信息汇总 E8、P8、L8",
+      "reason": "E8=1（涉及部门1个），P8=未开始，L8=2024-02-26，与工单005原文一致。"
+    },
+    {
+      "id": "WS-178-J04",
+      "verdict": "pass",
+      "location": "工作表 工单信息汇总 D3、D4:D8",
+      "reason": "D3为任务内容列，D4～D8均为“采购办公椅0把”，与5份工单原文一致。"
+    },
+    {
+      "id": "WS-178-J05",
+      "verdict": "pass",
+      "location": "工作表 工单信息汇总 C4:C8、P4:P8",
+      "reason": "任务类型列C4～C8均为“采购申请”，完成状态列P4～P8均为“未开始”，与原文一致。"
+    },
+    {
+      "id": "WS-178-J07",
+      "verdict": "pass",
+      "location": "工作表 工单信息汇总 第3行表头",
+      "reason": "表头含任务编号(B3)、任务内容(D3)、涉及部门(E3)、预算即资金占用(F3)、人员需求(G3)、工作量(H3)、指定负责人/执行小组成员(I3、J3)、发布日期(L3)、启动时间(M3)、完成期限(N3)、检查验收(O3)、完成状态(P3)，关键字段齐全。"
+    },
+    {
+      "id": "WS-178-J09",
+      "verdict": "fail",
+      "location": "工作表名称",
+      "reason": "评分点要求工作表名称为“工单汇总”，交付中工作表名为“工单信息汇总”（另有“统计说明”），名称不符。"
+    },
+    {
+      "id": "WS-178-J10",
+      "verdict": "pass",
+      "location": "工作表 工单信息汇总 F4:H8",
+      "reason": "逐条核对：预算36873/18731/38650/26918/38649，人员需求2/3/3/5/5，工作量37/18/25/11/19，均与5份原始工单完全一致。"
+    }
+  ]
+}

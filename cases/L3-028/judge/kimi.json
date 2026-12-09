@@ -1,0 +1,28 @@
+{
+ "case": "L3-028",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "021796716142350650a0d96b6fbb24f32d06e91e8669805b02b1e",
+ "submission_sha256": "a6d0710637774236635fbbda697ddf6359faf0e8e6a59387b5f80df5837f5d03",
+ "elapsed_seconds": 9.131,
+ "usage": {
+  "completion_tokens": 265,
+  "prompt_tokens": 6156,
+  "total_tokens": 6421,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "L3-028-J01",
+   "verdict": "evidence_error",
+   "location": "已核查交付件 /root/submission/docops_v2_l3_028_pptx_lab_safety_training_deck_remediation_output.pptx 第1—8页可见正文、表格及第5页 Spill Response Decision Tree；讲者备注未在提取材料中提供",
+   "reason": "题面要求各页范围统一为 Teaching labs B214 and B216，且讲者备注和流程图不得重新引入被移除的高风险场景。可见内容中，第1页对象2、第2页表3及第3页表3均围绕 B214/B216；第5页对象3—25的溢漏决策树仅按人员暴露、规模/挥发性/未知物及处置能力分流，未出现 BSL-3、hydrofluoric acid、animal colony 等排除场景，各页也未见范围冲突。但第8页表3第6行虽声称“Speaker notes complete and public-safe on all eight slides”，这只是交付件自述，不能证明八页备注的实际内容；现有提取完全缺少备注文本，无法核实备注是否引入排除范围指引，故整体证据不足。"
+  }
+ ]
+}

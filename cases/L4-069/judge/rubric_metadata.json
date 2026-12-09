@@ -1,0 +1,22 @@
+{
+ "role": "candidate",
+ "rubrics": [
+  {
+   "id": "L4-069-J01",
+   "dimension": "准确性",
+   "use": "语义补评候选｜试跑用，暂不纳入总分",
+   "artifact_refs": "认证自评回复、证据矩阵和来源；需定位原件与交付证据",
+   "question": "是否满足以下可核实的内容要求：回复中的主张可定位到证据矩阵同一指标的材料，并区分充分证明与仍待补证？",
+   "pass_criteria": [
+    "回复中的主张可定位到证据矩阵同一指标的材料，并区分充分证明与仍待补证。"
+   ],
+   "fail_criteria": [
+    "用不相干的证据支持指标、把待补证写成已验证，或扩大结论范围。"
+   ],
+   "basis": [
+    "https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/docops_v2_l4_069_word_xlsx_accreditation_self_study_evidence_matrix/instruction.md"
+   ]
+  }
+ ],
+ "clipped": []
+}

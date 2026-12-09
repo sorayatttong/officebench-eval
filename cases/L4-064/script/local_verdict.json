@@ -1,0 +1,28 @@
+{
+  "status": "fail",
+  "log": ".F..                                                                     [100%]\n=================================== FAILURES ===================================\n_______________________ test_memo_structure_and_content ________________________\n<replay>/tests/test_outputs.py:311: in test_memo_structure_and_content\n    assert len(doc.sections) >= EXPECT['section_count_min']\nE   assert 1 >= 2\nE    +  where 1 = len(<docx.section.Sections object at 0x107b30390>)\nE    +    where <docx.section.Sections object at 0x107b30390> = <docx.document.Document object at 0x107b32150>.sections\n- generated xml file: <replay>/result.xml -\n=========================== short test summary info ============================\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_memo_structure_and_content\n1 failed, 3 passed in 1.34s\n",
+  "checks": [
+    {
+      "name": "test_outputs_exist",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_memo_structure_and_content",
+      "verdict": "fail",
+      "detail": "assert 1 >= 2\n +  where 1 = len(<docx.section.Sections object at 0x107b30390>)\n +    where <docx.section.Sections object at 0x107b30390> = <docx.document.Document object at 0x107b32150>.sections\n<replay>/tests/test_outputs.py:311: in test_memo_structure_and_content\n    assert len(doc.sections) >= EXPECT['section_count_min']\nE   assert 1 >= 2\nE    +  where 1 = len(<docx.section.Sections object at 0x107b30390>)\nE    +    where <docx.section.Sections object at 0x107b30390> = <docx.document.Document object at 0x107b32150>.sections"
+    },
+    {
+      "name": "test_public_pdf_appendix",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_cross_output_public_exception_ids",
+      "verdict": "pass",
+      "detail": ""
+    }
+  ],
+  "native_assertion_bundle": true,
+  "detail": "原版验证器 4 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+}

@@ -1,0 +1,28 @@
+{
+  "case": "L3-016",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "02179671847227053d6ccd6c87f6638f3cd2525e8826483f1ec0e",
+  "submission_sha256": "62c5d2ee39ede95515db9fedaf9cff5b2481a3168a98aa16d7eb8af1d5833c2a",
+  "elapsed_seconds": 9.099,
+  "usage": {
+    "completion_tokens": 567,
+    "prompt_tokens": 4608,
+    "total_tokens": 5175,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 261
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L3-016-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/docops_v2_l3_016_xlsx_forecast_driver_cascade_output.xlsx 全工作簿",
+      "reason": "可验证部分均符合：工作表顺序为 Dashboard、Forecast Model、Exception Review、Assumptions、Demand Raw、Archive；Forecast Model 含全部9列且 D-I 列均为由 Assumptions!B5 驱动的 INDEX/MATCH 公式，Dashboard 公式使用 ForecastModel[...] 结构化引用（暗示原生表存在）；Stress 情景下 Aug(999.1>980)、Sep(1057.3>980) 为超载月，Exception Review A2:A3 恰为 Aug、Sep 且含 Issue/Forecast Units/Capacity/Overage 公式；Dashboard!A1 为含情景名的标题公式，B6:B16 均为模型公式；Forecast Model 与 Exception Review 存在条件格式范围（A2:I5、I2:I5 等）用于高亮超载。但提取内容未包含：①Demand Raw 与 Archive 工作表的隐藏状态（题面明确要求 hide）；②Assumptions!B5 的数据验证（scenario validation）；③原生表 ForecastModel 的表定义元数据。这三项无法从现有证据判定，需补充工作表 visible 属性、数据验证及 table 定义信息。"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "case": "ppt_010",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "items": [
+    {
+      "id": "ppt_010-R01",
+      "verdict": "evidence_error",
+      "location": "题面 Single-Step Benchmark Instruction 与 Atomic Scope；原始材料及匿名交付 /root/submission/ppt_010_style_consistency_seed.pptx 的第1—3页对象1、对象2文本及各页显式RGB统计",
+      "reason": "题面要求统一整套幻灯片的标题、正文和卡片外观。交付件的三页显式RGB已一致为 B4B4B4×2、141414×2、FFFFFF×1、FAF0D2×1，且三页标题和正文文字未变，可证明卡片/背景配色已按同一套颜色归一；但现有提取没有标题与正文的字体、字号、字重、对齐方式，也没有卡片填充与具体形状、边框、圆角等对应关系。仅凭各页RGB种类和次数相同，不能确认题面明确点名的 titles、body text 和 card appearance 均已统一，故不足以判定通过；需补充三页标题/正文 runs 的字体与段落属性及卡片形状样式对照。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 244,
+    "prompt_tokens": 1461,
+    "total_tokens": 1705,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "elapsed_seconds": 9.585,
+  "attempts": []
+}

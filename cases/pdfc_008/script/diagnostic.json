@@ -1,0 +1,18 @@
+{
+  "id": "pdfc_008",
+  "group": "docops",
+  "scene": "智能写作",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/pdfc_008_reorder_pages_and_add_cover_summary_seed.pdf": "82bf6635a556348f240e0d6668308192a13ebcce1f4aeb7992d4be32175f53ef"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 1,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 4.039
+}

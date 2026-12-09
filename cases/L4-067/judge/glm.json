@@ -1,0 +1,28 @@
+{
+ "case": "L4-067",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "021796716244789588022a43ae333bc02487ccce5f6a1282c1267",
+ "submission_sha256": "e76451ecd52b936e7c5977fdcd73f836be7e8cf91ee45f8a5cc7ea29ebcaece1",
+ "elapsed_seconds": 6.455,
+ "usage": {
+  "completion_tokens": 343,
+  "prompt_tokens": 5955,
+  "total_tokens": 6298,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 106
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "L4-067-J01",
+   "verdict": "pass",
+   "location": "回复函第17-18、21、29-32、38-41段；tracker Commitment Tracker!A2:L5、Evidence Review!A2:F6",
+   "reason": "对外承诺与内部tracker可逐项核对：函中承诺表CMT-01/02/04的负责人（Priya Shah、Mateo Cruz、Lena Ortiz）与到期日（15 Aug 2026、22 Aug 2026、5 Sep 2026）与tracker D2/D3/D5、E2/E3/E5一致；OBS-03/CMT-03仅在tracker（H4=Internal Only），未出现在函中。函清楚区分已完成与计划动作：OBS-01培训已完成但CAP-101关闭为计划（第17段状态Open），OBS-02明确披露QA签名待完成（第21、31段），与tracker J2/J3=Open、J5=Watch一致，未将待办描述为已落实，两份交付结论一致，无扩大承诺。"
+  }
+ ]
+}

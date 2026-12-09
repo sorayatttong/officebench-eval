@@ -1,0 +1,159 @@
+{
+ "repairs": [
+  "pdf_006_tagging"
+ ],
+ "script": "officebench_docops_native.py",
+ "script_sha256": "fc723774b46bc973c1dad3e319d59d59fbdded62a29ac6cc1a125c883fc53d22",
+ "runs": {
+  "original": {
+   "baseline": {
+    "status": "fail",
+    "log": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________________ test_semantic_verifier ____________________________\n<replay>/tests/test_outputs.py:39: in test_semantic_verifier\n    verify_task()\n<replay>/tests/test_outputs.py:25: in verify_task\n    require_any_group(\n<replay>/tests/verifier_utils.py:49: in require_any_group\n    raise AssertionError(f'{label}: none of the accepted phrase groups were found: {groups}')\nE   AssertionError: pdf_006: none of the accepted phrase groups were found: [['tagged differently across the APAC and EMEA queues'], ['inconsistent defect labeling across queues'], ['tickets were tagged differently across queues'], ['inconsistent ticket labeling across queues']]\n- generated xml file: <replay>/result.xml -\n=========================== short test summary info ============================\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_semantic_verifier\n1 failed in 1.63s\n",
+    "checks": [
+     {
+      "name": "test_semantic_verifier",
+      "verdict": "fail",
+      "detail": "AssertionError: pdf_006: none of the accepted phrase groups were found: [['tagged differently across the APAC and EMEA queues'], ['inconsistent defect labeling across queues'], ['tickets were tagged differently across queues'], ['inconsistent ticket labeling across queues']]\n<replay>/tests/test_outputs.py:39: in test_semantic_verifier\n    verify_task()\n<replay>/tests/test_outputs.py:25: in verify_task\n    require_any_group(\n<replay>/tests/verifier_utils.py:49: in require_any_group\n    raise AssertionError(f'{label}: none of the accepted phrase groups were found: {groups}')\nE   AssertionError: pdf_006: none of the accepted phrase groups were found: [['tagged differently across the APAC and EMEA queues'], ['inconsistent defect labeling across queues'], ['tickets were tagged differently across queues'], ['inconsistent ticket labeling across queues']]"
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 1 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "applied": {
+    "status": "pass",
+    "log": ".                                                                        [100%]\n- generated xml file: <replay>/result.xml -\n1 passed in 1.40s\n",
+    "checks": [
+     {
+      "name": "test_semantic_verifier",
+      "verdict": "pass",
+      "detail": ""
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 1 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "artifact": "workbuddy_ark_runs/remaining376-dec06/pdf_006/delta/submission/pdf_006_management_summary_generation_seed.pdf",
+   "artifact_sha256": "c2a44ade6183cd8b2249fe8f3c30c42f08a0f7d61c72f7613644e002b219b8b3"
+  },
+  "correct": {
+   "baseline": {
+    "status": "pass",
+    "log": ".                                                                        [100%]\n- generated xml file: <replay>/result.xml -\n1 passed in 1.59s\n",
+    "checks": [
+     {
+      "name": "test_semantic_verifier",
+      "verdict": "pass",
+      "detail": ""
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 1 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "applied": {
+    "status": "pass",
+    "log": ".                                                                        [100%]\n- generated xml file: <replay>/result.xml -\n1 passed in 1.51s\n",
+    "checks": [
+     {
+      "name": "test_semantic_verifier",
+      "verdict": "pass",
+      "detail": ""
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 1 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "artifact": "workbuddy_ark_runs/scoring-adjudication-v2/formal-v3-replay/pdf_006/fixtures/correct/pdf_006_management_summary_generation_seed.pdf",
+   "artifact_sha256": "ae570bfe64a2ddd5f501dfd9be948d5fbc13ab75e76dedf1e79a990d4be6c743"
+  },
+  "semantic_mutant": {
+   "baseline": {
+    "status": "pass",
+    "log": ".                                                                        [100%]\n- generated xml file: <replay>/result.xml -\n1 passed in 1.75s\n",
+    "checks": [
+     {
+      "name": "test_semantic_verifier",
+      "verdict": "pass",
+      "detail": ""
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 1 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "applied": {
+    "status": "pass",
+    "log": ".                                                                        [100%]\n- generated xml file: <replay>/result.xml -\n1 passed in 5.31s\n",
+    "checks": [
+     {
+      "name": "test_semantic_verifier",
+      "verdict": "pass",
+      "detail": ""
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 1 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "artifact": "workbuddy_ark_runs/scoring-adjudication-v2/formal-v3-replay/pdf_006/fixtures/semantic_mutant/pdf_006_management_summary_generation_seed.pdf",
+   "artifact_sha256": "73d3ce5c21629971bbff677870362620d140510b4003203622455654bdc25f88"
+  },
+  "equivalent": {
+   "baseline": {
+    "status": "fail",
+    "log": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________________ test_semantic_verifier ____________________________\n<replay>/tests/test_outputs.py:39: in test_semantic_verifier\n    verify_task()\n<replay>/tests/test_outputs.py:25: in verify_task\n    require_any_group(\n<replay>/tests/verifier_utils.py:49: in require_any_group\n    raise AssertionError(f'{label}: none of the accepted phrase groups were found: {groups}')\nE   AssertionError: pdf_006: none of the accepted phrase groups were found: [['tagged differently across the APAC and EMEA queues'], ['inconsistent defect labeling across queues'], ['tickets were tagged differently across queues'], ['inconsistent ticket labeling across queues']]\n- generated xml file: <replay>/result.xml -\n=========================== short test summary info ============================\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_semantic_verifier\n1 failed in 24.47s\n",
+    "checks": [
+     {
+      "name": "test_semantic_verifier",
+      "verdict": "fail",
+      "detail": "AssertionError: pdf_006: none of the accepted phrase groups were found: [['tagged differently across the APAC and EMEA queues'], ['inconsistent defect labeling across queues'], ['tickets were tagged differently across queues'], ['inconsistent ticket labeling across queues']]\n<replay>/tests/test_outputs.py:39: in test_semantic_verifier\n    verify_task()\n<replay>/tests/test_outputs.py:25: in verify_task\n    require_any_group(\n<replay>/tests/verifier_utils.py:49: in require_any_group\n    raise AssertionError(f'{label}: none of the accepted phrase groups were found: {groups}')\nE   AssertionError: pdf_006: none of the accepted phrase groups were found: [['tagged differently across the APAC and EMEA queues'], ['inconsistent defect labeling across queues'], ['tickets were tagged differently across queues'], ['inconsistent ticket labeling across queues']]"
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 1 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "applied": {
+    "status": "pass",
+    "log": ".                                                                        [100%]\n- generated xml file: <replay>/result.xml -\n1 passed in 9.07s\n",
+    "checks": [
+     {
+      "name": "test_semantic_verifier",
+      "verdict": "pass",
+      "detail": ""
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 1 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "artifact": "workbuddy_ark_runs/scoring-adjudication-v2/formal-v3-replay/pdf_006/fixtures/equivalent/pdf_006_management_summary_generation_seed.pdf",
+   "artifact_sha256": "32aca72a1765ad2b0d903daa2f0919e14cf6931bf6b49e359a51ff6e4e81a4f8"
+  },
+  "no_tagging": {
+   "baseline": {
+    "status": "fail",
+    "log": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________________ test_semantic_verifier ____________________________\n<replay>/tests/test_outputs.py:39: in test_semantic_verifier\n    verify_task()\n<replay>/tests/test_outputs.py:25: in verify_task\n    require_any_group(\n<replay>/tests/verifier_utils.py:49: in require_any_group\n    raise AssertionError(f'{label}: none of the accepted phrase groups were found: {groups}')\nE   AssertionError: pdf_006: none of the accepted phrase groups were found: [['tagged differently across the APAC and EMEA queues'], ['inconsistent defect labeling across queues'], ['tickets were tagged differently across queues'], ['inconsistent ticket labeling across queues']]\n- generated xml file: <replay>/result.xml -\n=========================== short test summary info ============================\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_semantic_verifier\n1 failed in 7.75s\n",
+    "checks": [
+     {
+      "name": "test_semantic_verifier",
+      "verdict": "fail",
+      "detail": "AssertionError: pdf_006: none of the accepted phrase groups were found: [['tagged differently across the APAC and EMEA queues'], ['inconsistent defect labeling across queues'], ['tickets were tagged differently across queues'], ['inconsistent ticket labeling across queues']]\n<replay>/tests/test_outputs.py:39: in test_semantic_verifier\n    verify_task()\n<replay>/tests/test_outputs.py:25: in verify_task\n    require_any_group(\n<replay>/tests/verifier_utils.py:49: in require_any_group\n    raise AssertionError(f'{label}: none of the accepted phrase groups were found: {groups}')\nE   AssertionError: pdf_006: none of the accepted phrase groups were found: [['tagged differently across the APAC and EMEA queues'], ['inconsistent defect labeling across queues'], ['tickets were tagged differently across queues'], ['inconsistent ticket labeling across queues']]"
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 1 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "applied": {
+    "status": "fail",
+    "log": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________________ test_semantic_verifier ____________________________\n<replay>/tests/test_outputs.py:40: in test_semantic_verifier\n    verify_task()\n<replay>/tests/test_outputs.py:25: in verify_task\n    require_any_group(\n<replay>/tests/verifier_utils.py:49: in require_any_group\n    raise AssertionError(f'{label}: none of the accepted phrase groups were found: {groups}')\nE   AssertionError: pdf_006: none of the accepted phrase groups were found: [['tagged differently across the APAC and EMEA queues'], ['tagged differently in the APAC and EMEA queues'], ['inconsistent defect labeling across queues'], ['tickets were tagged differently across queues'], ['inconsistent ticket labeling across queues']]\n- generated xml file: <replay>/result.xml -\n=========================== short test summary info ============================\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_semantic_verifier\n1 failed in 9.06s\n",
+    "checks": [
+     {
+      "name": "test_semantic_verifier",
+      "verdict": "fail",
+      "detail": "AssertionError: pdf_006: none of the accepted phrase groups were found: [['tagged differently across the APAC and EMEA queues'], ['tagged differently in the APAC and EMEA queues'], ['inconsistent defect labeling across queues'], ['tickets were tagged differently across queues'], ['inconsistent ticket labeling across queues']]\n<replay>/tests/test_outputs.py:40: in test_semantic_verifier\n    verify_task()\n<replay>/tests/test_outputs.py:25: in verify_task\n    require_any_group(\n<replay>/tests/verifier_utils.py:49: in require_any_group\n    raise AssertionError(f'{label}: none of the accepted phrase groups were found: {groups}')\nE   AssertionError: pdf_006: none of the accepted phrase groups were found: [['tagged differently across the APAC and EMEA queues'], ['tagged differently in the APAC and EMEA queues'], ['inconsistent defect labeling across queues'], ['tickets were tagged differently across queues'], ['inconsistent ticket labeling across queues']]"
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 1 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "artifact": "workbuddy_ark_runs/scoring-adjudication-v2/formal-v3-replay/pdf_006/fixtures/no_tagging/pdf_006_management_summary_generation_seed.pdf",
+   "artifact_sha256": "71ee084567af6a8fa2a149a1e6d5420fb404d97ce8a26e2d8124f412e5959d5e"
+  }
+ }
+}

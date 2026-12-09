@@ -1,0 +1,28 @@
+{
+  "status": "fail",
+  "log": ".F..                                                                     [100%]\n=================================== FAILURES ===================================\n__________________ test_workbook_structure_formulas_and_rows ___________________\n<replay>/tests/test_outputs.py:360: in test_workbook_structure_formulas_and_rows\n    _formula_has(summary['B3'].value, 'B3 revenue formula', 'Clean Transactions', 'Revenue')\n<replay>/tests/test_outputs.py:211: in _formula_has\n    assert norm.startswith('='), f'{label}: expected live formula, found {value!r}'\nE   AssertionError: B3 revenue formula: expected live formula, found 25900\nE   assert False\nE    +  where False = <built-in method startswith of str object at 0x121e7cd30>('=')\nE    +    where <built-in method startswith of str object at 0x121e7cd30> = '25900'.startswith\n- generated xml file: <replay>/result.xml -\n=========================== short test summary info ============================\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_workbook_structure_formulas_and_rows\n1 failed, 3 passed in 1.99s\n",
+  "checks": [
+    {
+      "name": "test_outputs_exist",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_workbook_structure_formulas_and_rows",
+      "verdict": "fail",
+      "detail": "AssertionError: B3 revenue formula: expected live formula, found 25900\nassert False\n +  where False = <built-in method startswith of str object at 0x121e7cd30>('=')\n +    where <built-in method startswith of str object at 0x121e7cd30> = '25900'.startswith\n<replay>/tests/test_outputs.py:360: in test_workbook_structure_formulas_and_rows\n    _formula_has(summary['B3'].value, 'B3 revenue formula', 'Clean Transactions', 'Revenue')\n<replay>/tests/test_outputs.py:211: in _formula_has\n    assert norm.startswith('='), f'{label}: expected live formula, found {value!r}'\nE   AssertionError: B3 revenue formula: expected live formula, found 25900\nE   assert False\nE    +  where False = <built-in method startswith of str object at 0x121e7cd30>('=')\nE    +    where <built-in method startswith of str object at 0x121e7cd30> = '25900'.startswith"
+    },
+    {
+      "name": "test_pdf_packet_content_and_outline",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_cross_output_exception_consistency",
+      "verdict": "pass",
+      "detail": ""
+    }
+  ],
+  "native_assertion_bundle": true,
+  "detail": "原版验证器 4 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+}

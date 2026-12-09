@@ -1,0 +1,1718 @@
+{
+  "rule_score": 0.883,
+  "passed_count": 302,
+  "total_count": 342,
+  "checks": [
+    {
+      "name": "test_atomic_check[000_output_file_exists]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[001_output_is_valid_xlsx]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[002_required_sheets_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[003_detail_columns_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[004_detail_keys_match]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[005_detail_WR-033-001_\\u661f\\u6865\\u7535\\u5b50_event_chain_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[006_detail_WR-033-001_\\u661f\\u6865\\u7535\\u5b50_policy_version]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[007_detail_WR-033-001_\\u661f\\u6865\\u7535\\u5b50_contract_exception]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[008_detail_WR-033-001_\\u661f\\u6865\\u7535\\u5b50_ratio]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[009_detail_WR-033-001_\\u661f\\u6865\\u7535\\u5b50_repair_cost]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[010_detail_WR-033-001_\\u661f\\u6865\\u7535\\u5b50_already_recovered]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[011_detail_WR-033-001_\\u661f\\u6865\\u7535\\u5b50_current_recovery]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[012_detail_WR-033-001_\\u661f\\u6865\\u7535\\u5b50_allocation_note]",
+      "passed": false,
+      "detail": "AssertionError: actual=默认分摊 100%；PV1-2026Q1 政策比例 62%（1800.00×0.62=1116.00）, expected tokens=['星桥电子', '政策比例']\nassert False is True\n +  where False = <built-in method get of dict object at 0x110de8a40>('passed')\n +    where <built-in method get of dict object at 0x110de8a40> = {'detail': \"actual=默认分摊 100%；PV1-2026Q1 政策比例 62%（1800.00×0.62=1116.00）, expected tokens=['星桥电子', '政策比例']\", 'name': 'detail_WR-033-001_星桥电子_allocation_note', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[013_detail_WR-033-002_\\u661f\\u6865\\u7535\\u5b50_event_chain_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[014_detail_WR-033-002_\\u661f\\u6865\\u7535\\u5b50_policy_version]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[015_detail_WR-033-002_\\u661f\\u6865\\u7535\\u5b50_contract_exception]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[016_detail_WR-033-002_\\u661f\\u6865\\u7535\\u5b50_ratio]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[017_detail_WR-033-002_\\u661f\\u6865\\u7535\\u5b50_repair_cost]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[018_detail_WR-033-002_\\u661f\\u6865\\u7535\\u5b50_already_recovered]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[019_detail_WR-033-002_\\u661f\\u6865\\u7535\\u5b50_current_recovery]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[020_detail_WR-033-002_\\u661f\\u6865\\u7535\\u5b50_allocation_note]",
+      "passed": false,
+      "detail": "AssertionError: actual=默认分摊 100%；PV2-2026Q2 政策比例 78%（2000.00×0.78=1560.00）, expected tokens=['星桥电子', '政策比例']\nassert False is True\n +  where False = <built-in method get of dict object at 0x110dd0400>('passed')\n +    where <built-in method get of dict object at 0x110dd0400> = {'detail': \"actual=默认分摊 100%；PV2-2026Q2 政策比例 78%（2000.00×0.78=1560.00）, expected tokens=['星桥电子', '政策比例']\", 'name': 'detail_WR-033-002_星桥电子_allocation_note', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[021_detail_WR-033-003_\\u5c9a\\u5ddd\\u7ec4\\u4ef6_event_chain_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[022_detail_WR-033-003_\\u5c9a\\u5ddd\\u7ec4\\u4ef6_policy_version]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[023_detail_WR-033-003_\\u5c9a\\u5ddd\\u7ec4\\u4ef6_contract_exception]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[024_detail_WR-033-003_\\u5c9a\\u5ddd\\u7ec4\\u4ef6_ratio]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[025_detail_WR-033-003_\\u5c9a\\u5ddd\\u7ec4\\u4ef6_repair_cost]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[026_detail_WR-033-003_\\u5c9a\\u5ddd\\u7ec4\\u4ef6_already_recovered]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[027_detail_WR-033-003_\\u5c9a\\u5ddd\\u7ec4\\u4ef6_current_recovery]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[028_detail_WR-033-003_\\u5c9a\\u5ddd\\u7ec4\\u4ef6_allocation_note]",
+      "passed": false,
+      "detail": "AssertionError: actual=默认分摊 100%；PV1-2026Q1 政策比例 55%（1500.00×0.55=825.00）, expected tokens=['岚川组件', '政策比例']\nassert False is True\n +  where False = <built-in method get of dict object at 0x110dead80>('passed')\n +    where <built-in method get of dict object at 0x110dead80> = {'detail': \"actual=默认分摊 100%；PV1-2026Q1 政策比例 55%（1500.00×0.55=825.00）, expected tokens=['岚川组件', '政策比例']\", 'name': 'detail_WR-033-003_岚川组件_allocation_note', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[029_detail_WR-033-004_\\u5c9a\\u5ddd\\u7ec4\\u4ef6_event_chain_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[030_detail_WR-033-004_\\u5c9a\\u5ddd\\u7ec4\\u4ef6_policy_version]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[031_detail_WR-033-004_\\u5c9a\\u5ddd\\u7ec4\\u4ef6_contract_exception]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[032_detail_WR-033-004_\\u5c9a\\u5ddd\\u7ec4\\u4ef6_ratio]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[033_detail_WR-033-004_\\u5c9a\\u5ddd\\u7ec4\\u4ef6_repair_cost]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[034_detail_WR-033-004_\\u5c9a\\u5ddd\\u7ec4\\u4ef6_already_recovered]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[035_detail_WR-033-004_\\u5c9a\\u5ddd\\u7ec4\\u4ef6_current_recovery]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[036_detail_WR-033-004_\\u5c9a\\u5ddd\\u7ec4\\u4ef6_allocation_note]",
+      "passed": false,
+      "detail": "AssertionError: actual=默认分摊 100%；PV2-2026Q2 政策比例 65%（1600.00×0.65=1040.00）, expected tokens=['岚川组件', '政策比例']\nassert False is True\n +  where False = <built-in method get of dict object at 0x110de58c0>('passed')\n +    where <built-in method get of dict object at 0x110de58c0> = {'detail': \"actual=默认分摊 100%；PV2-2026Q2 政策比例 65%（1600.00×0.65=1040.00）, expected tokens=['岚川组件', '政策比例']\", 'name': 'detail_WR-033-004_岚川组件_allocation_note', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[037_detail_WR-033-005_\\u5357\\u8861\\u4f20\\u52a8_event_chain_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[038_detail_WR-033-005_\\u5357\\u8861\\u4f20\\u52a8_policy_version]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[039_detail_WR-033-005_\\u5357\\u8861\\u4f20\\u52a8_contract_exception]",
+      "passed": false,
+      "detail": "AssertionError: actual=CAP_AMOUNT(CE-CAP-NH-PUMP), expected=CAP_AMOUNT:CE-CAP-NH-PUMP\nassert False is True\n +  where False = <built-in method get of dict object at 0x110dd0fc0>('passed')\n +    where <built-in method get of dict object at 0x110dd0fc0> = {'detail': 'actual=CAP_AMOUNT(CE-CAP-NH-PUMP), expected=CAP_AMOUNT:CE-CAP-NH-PUMP', 'name': 'detail_WR-033-005_南衡传动_contract_exception', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[040_detail_WR-033-005_\\u5357\\u8861\\u4f20\\u52a8_ratio]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[041_detail_WR-033-005_\\u5357\\u8861\\u4f20\\u52a8_repair_cost]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[042_detail_WR-033-005_\\u5357\\u8861\\u4f20\\u52a8_already_recovered]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[043_detail_WR-033-005_\\u5357\\u8861\\u4f20\\u52a8_current_recovery]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[044_detail_WR-033-005_\\u5357\\u8861\\u4f20\\u52a8_allocation_note]",
+      "passed": false,
+      "detail": "AssertionError: actual=默认分摊 100%；PV2-2026Q2 政策比例 74%（2400.00×0.74=1776.00）；合同封顶 CE-CAP-NH-PUMP 上限 1500.00，按 1500.00 计, expected tokens=['南衡传动', '政策比例', '封顶']\nassert False is True\n +  where False = <built-in method get of dict object at 0x110de61c0>('passed')\n +    where <built-in method get of dict object at 0x110de61c0> = {'detail': \"actual=默认分摊 100%；PV2-2026Q2 政策比例 74%（2400.00×0.74=1776.00）；合同封顶 CE-CAP-NH-PUMP 上限 1500.00，按 1500.00 计, expected tokens=['南衡传动', '政策比例', '封顶']\", 'name': 'detail_WR-033-005_南衡传动_allocation_note', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[045_detail_WR-033-006_\\u5317\\u9646\\u6750\\u6599_event_chain_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[046_detail_WR-033-006_\\u5317\\u9646\\u6750\\u6599_policy_version]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[047_detail_WR-033-006_\\u5317\\u9646\\u6750\\u6599_contract_exception]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[048_detail_WR-033-006_\\u5317\\u9646\\u6750\\u6599_ratio]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[049_detail_WR-033-006_\\u5317\\u9646\\u6750\\u6599_repair_cost]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[050_detail_WR-033-006_\\u5317\\u9646\\u6750\\u6599_already_recovered]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[051_detail_WR-033-006_\\u5317\\u9646\\u6750\\u6599_current_recovery]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[052_detail_WR-033-006_\\u5317\\u9646\\u6750\\u6599_allocation_note]",
+      "passed": false,
+      "detail": "AssertionError: actual=默认分摊 100%；PV1-2026Q1 政策比例 60%（1300.00×0.60=780.00）, expected tokens=['北陆材料', '政策比例']\nassert False is True\n +  where False = <built-in method get of dict object at 0x107a797c0>('passed')\n +    where <built-in method get of dict object at 0x107a797c0> = {'detail': \"actual=默认分摊 100%；PV1-2026Q1 政策比例 60%（1300.00×0.60=780.00）, expected tokens=['北陆材料', '政策比例']\", 'name': 'detail_WR-033-006_北陆材料_allocation_note', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[053_detail_WR-033-007_\\u5317\\u9646\\u6750\\u6599_event_chain_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[054_detail_WR-033-007_\\u5317\\u9646\\u6750\\u6599_policy_version]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[055_detail_WR-033-007_\\u5317\\u9646\\u6750\\u6599_contract_exception]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[056_detail_WR-033-007_\\u5317\\u9646\\u6750\\u6599_ratio]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[057_detail_WR-033-007_\\u5317\\u9646\\u6750\\u6599_repair_cost]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[058_detail_WR-033-007_\\u5317\\u9646\\u6750\\u6599_already_recovered]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[059_detail_WR-033-007_\\u5317\\u9646\\u6750\\u6599_current_recovery]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[060_detail_WR-033-007_\\u5317\\u9646\\u6750\\u6599_allocation_note]",
+      "passed": false,
+      "detail": "AssertionError: actual=默认分摊 100%；PV2-2026Q2 政策比例 72%（1900.00×0.72=1368.00）；扣减已入账历史追偿 400.00, expected tokens=['北陆材料', '政策比例', '扣减']\nassert False is True\n +  where False = <built-in method get of dict object at 0x110dba3c0>('passed')\n +    where <built-in method get of dict object at 0x110dba3c0> = {'detail': \"actual=默认分摊 100%；PV2-2026Q2 政策比例 72%（1900.00×0.72=1368.00）；扣减已入账历史追偿 400.00, expected tokens=['北陆材料', '政策比例', '扣减']\", 'name': 'detail_WR-033-007_北陆材料_allocation_note', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[061_detail_WR-033-008_\\u4e91\\u5cb1\\u6a21\\u7ec4_event_chain_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[062_detail_WR-033-008_\\u4e91\\u5cb1\\u6a21\\u7ec4_policy_version]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[063_detail_WR-033-008_\\u4e91\\u5cb1\\u6a21\\u7ec4_contract_exception]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[064_detail_WR-033-008_\\u4e91\\u5cb1\\u6a21\\u7ec4_ratio]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[065_detail_WR-033-008_\\u4e91\\u5cb1\\u6a21\\u7ec4_repair_cost]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[066_detail_WR-033-008_\\u4e91\\u5cb1\\u6a21\\u7ec4_already_recovered]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[067_detail_WR-033-008_\\u4e91\\u5cb1\\u6a21\\u7ec4_current_recovery]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[068_detail_WR-033-008_\\u4e91\\u5cb1\\u6a21\\u7ec4_allocation_note]",
+      "passed": false,
+      "detail": "AssertionError: actual=默认分摊 100%；PV2-2026Q2 政策比例 58%（2100.00×0.58=1218.00）, expected tokens=['云岱模组', '政策比例']\nassert False is True\n +  where False = <built-in method get of dict object at 0x110dba740>('passed')\n +    where <built-in method get of dict object at 0x110dba740> = {'detail': \"actual=默认分摊 100%；PV2-2026Q2 政策比例 58%（2100.00×0.58=1218.00）, expected tokens=['云岱模组', '政策比例']\", 'name': 'detail_WR-033-008_云岱模组_allocation_note', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[069_detail_WR-033-009_\\u5357\\u8861\\u4f20\\u52a8_event_chain_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[070_detail_WR-033-009_\\u5357\\u8861\\u4f20\\u52a8_policy_version]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[071_detail_WR-033-009_\\u5357\\u8861\\u4f20\\u52a8_contract_exception]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[072_detail_WR-033-009_\\u5357\\u8861\\u4f20\\u52a8_ratio]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[073_detail_WR-033-009_\\u5357\\u8861\\u4f20\\u52a8_repair_cost]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[074_detail_WR-033-009_\\u5357\\u8861\\u4f20\\u52a8_already_recovered]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[075_detail_WR-033-009_\\u5357\\u8861\\u4f20\\u52a8_current_recovery]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[076_detail_WR-033-009_\\u5357\\u8861\\u4f20\\u52a8_allocation_note]",
+      "passed": false,
+      "detail": "AssertionError: actual=默认分摊 100%；PV1-2026Q1 政策比例 66%（2200.00×0.66=1452.00）, expected tokens=['南衡传动', '政策比例']\nassert False is True\n +  where False = <built-in method get of dict object at 0x10766ec80>('passed')\n +    where <built-in method get of dict object at 0x10766ec80> = {'detail': \"actual=默认分摊 100%；PV1-2026Q1 政策比例 66%（2200.00×0.66=1452.00）, expected tokens=['南衡传动', '政策比例']\", 'name': 'detail_WR-033-009_南衡传动_allocation_note', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[077_detail_WR-033-011_\\u5c9a\\u5ddd\\u7ec4\\u4ef6_event_chain_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[078_detail_WR-033-011_\\u5c9a\\u5ddd\\u7ec4\\u4ef6_policy_version]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[079_detail_WR-033-011_\\u5c9a\\u5ddd\\u7ec4\\u4ef6_contract_exception]",
+      "passed": false,
+      "detail": "AssertionError: actual=SPLIT_OVERRIDE(CE-SPLIT-GX7-CTRL), expected=SPLIT_OVERRIDE:CE-SPLIT-GX7-CTRL\nassert False is True\n +  where False = <built-in method get of dict object at 0x110db3880>('passed')\n +    where <built-in method get of dict object at 0x110db3880> = {'detail': 'actual=SPLIT_OVERRIDE(CE-SPLIT-GX7-CTRL), expected=SPLIT_OVERRIDE:CE-SPLIT-GX7-CTRL', 'name': 'detail_WR-033-011_岚川组件_contract_exception', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[080_detail_WR-033-011_\\u5c9a\\u5ddd\\u7ec4\\u4ef6_ratio]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[081_detail_WR-033-011_\\u5c9a\\u5ddd\\u7ec4\\u4ef6_repair_cost]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[082_detail_WR-033-011_\\u5c9a\\u5ddd\\u7ec4\\u4ef6_already_recovered]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[083_detail_WR-033-011_\\u5c9a\\u5ddd\\u7ec4\\u4ef6_current_recovery]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[084_detail_WR-033-011_\\u5c9a\\u5ddd\\u7ec4\\u4ef6_allocation_note]",
+      "passed": false,
+      "detail": "AssertionError: actual=合同改写分摊 30%（CE-SPLIT-GX7-CTRL，覆盖默认 40%）；PV2-2026Q2 政策比例 65%（900.00×0.65=585.00）, expected tokens=['岚川组件', '政策比例', '合同改写']\nassert False is True\n +  where False = <built-in method get of dict object at 0x110db3400>('passed')\n +    where <built-in method get of dict object at 0x110db3400> = {'detail': \"actual=合同改写分摊 30%（CE-SPLIT-GX7-CTRL，覆盖默认 40%）；PV2-2026Q2 政策比例 65%（900.00×0.65=585.00）, expected tokens=['岚川组件', '政策比例', '合同改写']\", 'name': 'detail_WR-033-011_岚川组件_allocation_note', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[085_detail_WR-033-011_\\u661f\\u6865\\u7535\\u5b50_event_chain_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[086_detail_WR-033-011_\\u661f\\u6865\\u7535\\u5b50_policy_version]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[087_detail_WR-033-011_\\u661f\\u6865\\u7535\\u5b50_contract_exception]",
+      "passed": false,
+      "detail": "AssertionError: actual=SPLIT_OVERRIDE(CE-SPLIT-GX7-CTRL), expected=SPLIT_OVERRIDE:CE-SPLIT-GX7-CTRL\nassert False is True\n +  where False = <built-in method get of dict object at 0x110db35c0>('passed')\n +    where <built-in method get of dict object at 0x110db35c0> = {'detail': 'actual=SPLIT_OVERRIDE(CE-SPLIT-GX7-CTRL), expected=SPLIT_OVERRIDE:CE-SPLIT-GX7-CTRL', 'name': 'detail_WR-033-011_星桥电子_contract_exception', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[088_detail_WR-033-011_\\u661f\\u6865\\u7535\\u5b50_ratio]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[089_detail_WR-033-011_\\u661f\\u6865\\u7535\\u5b50_repair_cost]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[090_detail_WR-033-011_\\u661f\\u6865\\u7535\\u5b50_already_recovered]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[091_detail_WR-033-011_\\u661f\\u6865\\u7535\\u5b50_current_recovery]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[092_detail_WR-033-011_\\u661f\\u6865\\u7535\\u5b50_allocation_note]",
+      "passed": false,
+      "detail": "AssertionError: actual=合同改写分摊 70%（CE-SPLIT-GX7-CTRL，覆盖默认 60%）；PV2-2026Q2 政策比例 78%（2100.00×0.78=1638.00）, expected tokens=['星桥电子', '政策比例', '合同改写']\nassert False is True\n +  where False = <built-in method get of dict object at 0x110db3900>('passed')\n +    where <built-in method get of dict object at 0x110db3900> = {'detail': \"actual=合同改写分摊 70%（CE-SPLIT-GX7-CTRL，覆盖默认 60%）；PV2-2026Q2 政策比例 78%（2100.00×0.78=1638.00）, expected tokens=['星桥电子', '政策比例', '合同改写']\", 'name': 'detail_WR-033-011_星桥电子_allocation_note', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[093_detail_WR-033-012_\\u5c9a\\u5ddd\\u7ec4\\u4ef6_event_chain_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[094_detail_WR-033-012_\\u5c9a\\u5ddd\\u7ec4\\u4ef6_policy_version]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[095_detail_WR-033-012_\\u5c9a\\u5ddd\\u7ec4\\u4ef6_contract_exception]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[096_detail_WR-033-012_\\u5c9a\\u5ddd\\u7ec4\\u4ef6_ratio]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[097_detail_WR-033-012_\\u5c9a\\u5ddd\\u7ec4\\u4ef6_repair_cost]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[098_detail_WR-033-012_\\u5c9a\\u5ddd\\u7ec4\\u4ef6_already_recovered]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[099_detail_WR-033-012_\\u5c9a\\u5ddd\\u7ec4\\u4ef6_current_recovery]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[100_detail_WR-033-012_\\u5c9a\\u5ddd\\u7ec4\\u4ef6_allocation_note]",
+      "passed": false,
+      "detail": "AssertionError: actual=默认分摊 40%；合同改写 CE-SPLIT-GX7-CTRL 自 2026-04-01 生效，故障日期 2026-02-18 不适用；PV1-2026Q1 政策比例 55%（1120.00×0.55=616.00）, expected tokens=['岚川组件', '政策比例']\nassert False is True\n +  where False = <built-in method get of dict object at 0x110db3280>('passed')\n +    where <built-in method get of dict object at 0x110db3280> = {'detail': \"actual=默认分摊 40%；合同改写 CE-SPLIT-GX7-CTRL 自 2026-04-01 生效，故障日期 2026-02-18 不适用；PV1-2026Q1 政策比例 55%（1120.00×0.55=616.00）, expected tokens=['岚川组件', '政策比例']\", 'name': 'detail_WR-033-012_岚川组件_allocation_note', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[101_detail_WR-033-012_\\u661f\\u6865\\u7535\\u5b50_event_chain_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[102_detail_WR-033-012_\\u661f\\u6865\\u7535\\u5b50_policy_version]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[103_detail_WR-033-012_\\u661f\\u6865\\u7535\\u5b50_contract_exception]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[104_detail_WR-033-012_\\u661f\\u6865\\u7535\\u5b50_ratio]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[105_detail_WR-033-012_\\u661f\\u6865\\u7535\\u5b50_repair_cost]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[106_detail_WR-033-012_\\u661f\\u6865\\u7535\\u5b50_already_recovered]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[107_detail_WR-033-012_\\u661f\\u6865\\u7535\\u5b50_current_recovery]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[108_detail_WR-033-012_\\u661f\\u6865\\u7535\\u5b50_allocation_note]",
+      "passed": false,
+      "detail": "AssertionError: actual=默认分摊 60%；合同改写 CE-SPLIT-GX7-CTRL 自 2026-04-01 生效，故障日期 2026-02-18 不适用；PV1-2026Q1 政策比例 62%（1680.00×0.62=1041.60）, expected tokens=['星桥电子', '政策比例']\nassert False is True\n +  where False = <built-in method get of dict object at 0x11061d780>('passed')\n +    where <built-in method get of dict object at 0x11061d780> = {'detail': \"actual=默认分摊 60%；合同改写 CE-SPLIT-GX7-CTRL 自 2026-04-01 生效，故障日期 2026-02-18 不适用；PV1-2026Q1 政策比例 62%（1680.00×0.62=1041.60）, expected tokens=['星桥电子', '政策比例']\", 'name': 'detail_WR-033-012_星桥电子_allocation_note', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[109_detail_WR-033-013_\\u5317\\u9646\\u6750\\u6599_event_chain_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[110_detail_WR-033-013_\\u5317\\u9646\\u6750\\u6599_policy_version]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[111_detail_WR-033-013_\\u5317\\u9646\\u6750\\u6599_contract_exception]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[112_detail_WR-033-013_\\u5317\\u9646\\u6750\\u6599_ratio]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[113_detail_WR-033-013_\\u5317\\u9646\\u6750\\u6599_repair_cost]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[114_detail_WR-033-013_\\u5317\\u9646\\u6750\\u6599_already_recovered]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[115_detail_WR-033-013_\\u5317\\u9646\\u6750\\u6599_current_recovery]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[116_detail_WR-033-013_\\u5317\\u9646\\u6750\\u6599_allocation_note]",
+      "passed": false,
+      "detail": "AssertionError: actual=默认分摊 25%；PV2-2026Q2 政策比例 50%（900.00×0.50=450.00）, expected tokens=['北陆材料', '政策比例']\nassert False is True\n +  where False = <built-in method get of dict object at 0x1075ce640>('passed')\n +    where <built-in method get of dict object at 0x1075ce640> = {'detail': \"actual=默认分摊 25%；PV2-2026Q2 政策比例 50%（900.00×0.50=450.00）, expected tokens=['北陆材料', '政策比例']\", 'name': 'detail_WR-033-013_北陆材料_allocation_note', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[117_detail_WR-033-013_\\u5357\\u8861\\u4f20\\u52a8_event_chain_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[118_detail_WR-033-013_\\u5357\\u8861\\u4f20\\u52a8_policy_version]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[119_detail_WR-033-013_\\u5357\\u8861\\u4f20\\u52a8_contract_exception]",
+      "passed": false,
+      "detail": "AssertionError: actual=CAP_AMOUNT(CE-CAP-NH-PUMP), expected=CAP_AMOUNT:CE-CAP-NH-PUMP\nassert False is True\n +  where False = <built-in method get of dict object at 0x1100af680>('passed')\n +    where <built-in method get of dict object at 0x1100af680> = {'detail': 'actual=CAP_AMOUNT(CE-CAP-NH-PUMP), expected=CAP_AMOUNT:CE-CAP-NH-PUMP', 'name': 'detail_WR-033-013_南衡传动_contract_exception', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[120_detail_WR-033-013_\\u5357\\u8861\\u4f20\\u52a8_ratio]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[121_detail_WR-033-013_\\u5357\\u8861\\u4f20\\u52a8_repair_cost]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[122_detail_WR-033-013_\\u5357\\u8861\\u4f20\\u52a8_already_recovered]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[123_detail_WR-033-013_\\u5357\\u8861\\u4f20\\u52a8_current_recovery]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[124_detail_WR-033-013_\\u5357\\u8861\\u4f20\\u52a8_allocation_note]",
+      "passed": false,
+      "detail": "AssertionError: actual=默认分摊 75%；PV2-2026Q2 政策比例 74%（2700.00×0.74=1998.00）；合同封顶 CE-CAP-NH-PUMP 上限 1500.00，按 1500.00 计, expected tokens=['南衡传动', '政策比例', '封顶']\nassert False is True\n +  where False = <built-in method get of dict object at 0x110dcefc0>('passed')\n +    where <built-in method get of dict object at 0x110dcefc0> = {'detail': \"actual=默认分摊 75%；PV2-2026Q2 政策比例 74%（2700.00×0.74=1998.00）；合同封顶 CE-CAP-NH-PUMP 上限 1500.00，按 1500.00 计, expected tokens=['南衡传动', '政策比例', '封顶']\", 'name': 'detail_WR-033-013_南衡传动_allocation_note', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[125_detail_WR-033-014_\\u5c9a\\u5ddd\\u7ec4\\u4ef6_event_chain_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[126_detail_WR-033-014_\\u5c9a\\u5ddd\\u7ec4\\u4ef6_policy_version]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[127_detail_WR-033-014_\\u5c9a\\u5ddd\\u7ec4\\u4ef6_contract_exception]",
+      "passed": false,
+      "detail": "AssertionError: actual=SPLIT_OVERRIDE(CE-SPLIT-GX7-CTRL), expected=SPLIT_OVERRIDE:CE-SPLIT-GX7-CTRL\nassert False is True\n +  where False = <built-in method get of dict object at 0x110dcc340>('passed')\n +    where <built-in method get of dict object at 0x110dcc340> = {'detail': 'actual=SPLIT_OVERRIDE(CE-SPLIT-GX7-CTRL), expected=SPLIT_OVERRIDE:CE-SPLIT-GX7-CTRL', 'name': 'detail_WR-033-014_岚川组件_contract_exception', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[128_detail_WR-033-014_\\u5c9a\\u5ddd\\u7ec4\\u4ef6_ratio]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[129_detail_WR-033-014_\\u5c9a\\u5ddd\\u7ec4\\u4ef6_repair_cost]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[130_detail_WR-033-014_\\u5c9a\\u5ddd\\u7ec4\\u4ef6_already_recovered]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[131_detail_WR-033-014_\\u5c9a\\u5ddd\\u7ec4\\u4ef6_current_recovery]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[132_detail_WR-033-014_\\u5c9a\\u5ddd\\u7ec4\\u4ef6_allocation_note]",
+      "passed": false,
+      "detail": "AssertionError: actual=合同改写分摊 30%（CE-SPLIT-GX7-CTRL，覆盖默认 40%）；PV2-2026Q2 政策比例 65%（780.00×0.65=507.00）；草稿历史追偿 200.00（HR-033-014B）不扣减, expected tokens=['岚川组件', '政策比例', '合同改写']\nassert False is True\n +  where False = <built-in method get of dict object at 0x110df7b80>('passed')\n +    where <built-in method get of dict object at 0x110df7b80> = {'detail': \"actual=合同改写分摊 30%（CE-SPLIT-GX7-CTRL，覆盖默认 40%）；PV2-2026Q2 政策比例 65%（780.00×0.65=507.00）；草稿历史追偿 200.00（HR-033-014B）不扣减, expected tokens=['岚川组件', '政策比例', '合同改写']\", 'name': 'detail_WR-033-014_岚川组件_allocation_note', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[133_detail_WR-033-014_\\u661f\\u6865\\u7535\\u5b50_event_chain_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[134_detail_WR-033-014_\\u661f\\u6865\\u7535\\u5b50_policy_version]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[135_detail_WR-033-014_\\u661f\\u6865\\u7535\\u5b50_contract_exception]",
+      "passed": false,
+      "detail": "AssertionError: actual=SPLIT_OVERRIDE(CE-SPLIT-GX7-CTRL), expected=SPLIT_OVERRIDE:CE-SPLIT-GX7-CTRL\nassert False is True\n +  where False = <built-in method get of dict object at 0x110df77c0>('passed')\n +    where <built-in method get of dict object at 0x110df77c0> = {'detail': 'actual=SPLIT_OVERRIDE(CE-SPLIT-GX7-CTRL), expected=SPLIT_OVERRIDE:CE-SPLIT-GX7-CTRL', 'name': 'detail_WR-033-014_星桥电子_contract_exception', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[136_detail_WR-033-014_\\u661f\\u6865\\u7535\\u5b50_ratio]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[137_detail_WR-033-014_\\u661f\\u6865\\u7535\\u5b50_repair_cost]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[138_detail_WR-033-014_\\u661f\\u6865\\u7535\\u5b50_already_recovered]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[139_detail_WR-033-014_\\u661f\\u6865\\u7535\\u5b50_current_recovery]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[140_detail_WR-033-014_\\u661f\\u6865\\u7535\\u5b50_allocation_note]",
+      "passed": false,
+      "detail": "AssertionError: actual=合同改写分摊 70%（CE-SPLIT-GX7-CTRL，覆盖默认 60%）；PV2-2026Q2 政策比例 78%（1820.00×0.78=1419.60）；扣减已入账历史追偿 500.00, expected tokens=['星桥电子', '政策比例', '合同改写', '扣减']\nassert False is True\n +  where False = <built-in method get of dict object at 0x110df7700>('passed')\n +    where <built-in method get of dict object at 0x110df7700> = {'detail': \"actual=合同改写分摊 70%（CE-SPLIT-GX7-CTRL，覆盖默认 60%）；PV2-2026Q2 政策比例 78%（1820.00×0.78=1419.60）；扣减已入账历史追偿 500.00, expected tokens=['星桥电子', '政策比例', '合同改写', '扣减']\", 'name': 'detail_WR-033-014_星桥电子_allocation_note', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[141_detail_WR-033-019_\\u5357\\u8861\\u4f20\\u52a8_event_chain_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[142_detail_WR-033-019_\\u5357\\u8861\\u4f20\\u52a8_policy_version]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[143_detail_WR-033-019_\\u5357\\u8861\\u4f20\\u52a8_contract_exception]",
+      "passed": false,
+      "detail": "AssertionError: actual=CAP_AMOUNT(CE-CAP-NH-PUMP), expected=CAP_AMOUNT:CE-CAP-NH-PUMP\nassert False is True\n +  where False = <built-in method get of dict object at 0x110df59c0>('passed')\n +    where <built-in method get of dict object at 0x110df59c0> = {'detail': 'actual=CAP_AMOUNT(CE-CAP-NH-PUMP), expected=CAP_AMOUNT:CE-CAP-NH-PUMP', 'name': 'detail_WR-033-019_南衡传动_contract_exception', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[144_detail_WR-033-019_\\u5357\\u8861\\u4f20\\u52a8_ratio]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[145_detail_WR-033-019_\\u5357\\u8861\\u4f20\\u52a8_repair_cost]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[146_detail_WR-033-019_\\u5357\\u8861\\u4f20\\u52a8_already_recovered]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[147_detail_WR-033-019_\\u5357\\u8861\\u4f20\\u52a8_current_recovery]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[148_detail_WR-033-019_\\u5357\\u8861\\u4f20\\u52a8_allocation_note]",
+      "passed": false,
+      "detail": "AssertionError: actual=默认分摊 100%；PV2-2026Q2 政策比例 74%（3000.00×0.74=2220.00）；合同封顶 CE-CAP-NH-PUMP 上限 1500.00，按 1500.00 计, expected tokens=['南衡传动', '政策比例', '封顶']\nassert False is True\n +  where False = <built-in method get of dict object at 0x110df4240>('passed')\n +    where <built-in method get of dict object at 0x110df4240> = {'detail': \"actual=默认分摊 100%；PV2-2026Q2 政策比例 74%（3000.00×0.74=2220.00）；合同封顶 CE-CAP-NH-PUMP 上限 1500.00，按 1500.00 计, expected tokens=['南衡传动', '政策比例', '封顶']\", 'name': 'detail_WR-033-019_南衡传动_allocation_note', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[149_detail_WR-033-020_\\u661f\\u6865\\u7535\\u5b50_event_chain_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[150_detail_WR-033-020_\\u661f\\u6865\\u7535\\u5b50_policy_version]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[151_detail_WR-033-020_\\u661f\\u6865\\u7535\\u5b50_contract_exception]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[152_detail_WR-033-020_\\u661f\\u6865\\u7535\\u5b50_ratio]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[153_detail_WR-033-020_\\u661f\\u6865\\u7535\\u5b50_repair_cost]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[154_detail_WR-033-020_\\u661f\\u6865\\u7535\\u5b50_already_recovered]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[155_detail_WR-033-020_\\u661f\\u6865\\u7535\\u5b50_current_recovery]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[156_detail_WR-033-020_\\u661f\\u6865\\u7535\\u5b50_allocation_note]",
+      "passed": false,
+      "detail": "AssertionError: actual=默认分摊 100%；PV1-2026Q1 政策比例 62%（1750.00×0.62=1085.00）, expected tokens=['星桥电子', '政策比例']\nassert False is True\n +  where False = <built-in method get of dict object at 0x110dcef00>('passed')\n +    where <built-in method get of dict object at 0x110dcef00> = {'detail': \"actual=默认分摊 100%；PV1-2026Q1 政策比例 62%（1750.00×0.62=1085.00）, expected tokens=['星桥电子', '政策比例']\", 'name': 'detail_WR-033-020_星桥电子_allocation_note', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[157_detail_WR-033-021_\\u661f\\u6865\\u7535\\u5b50_event_chain_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[158_detail_WR-033-021_\\u661f\\u6865\\u7535\\u5b50_policy_version]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[159_detail_WR-033-021_\\u661f\\u6865\\u7535\\u5b50_contract_exception]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[160_detail_WR-033-021_\\u661f\\u6865\\u7535\\u5b50_ratio]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[161_detail_WR-033-021_\\u661f\\u6865\\u7535\\u5b50_repair_cost]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[162_detail_WR-033-021_\\u661f\\u6865\\u7535\\u5b50_already_recovered]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[163_detail_WR-033-021_\\u661f\\u6865\\u7535\\u5b50_current_recovery]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[164_detail_WR-033-021_\\u661f\\u6865\\u7535\\u5b50_allocation_note]",
+      "passed": false,
+      "detail": "AssertionError: actual=默认分摊 100%；PV2-2026Q2 政策比例 78%（1750.00×0.78=1365.00）, expected tokens=['星桥电子', '政策比例']\nassert False is True\n +  where False = <built-in method get of dict object at 0x110df5400>('passed')\n +    where <built-in method get of dict object at 0x110df5400> = {'detail': \"actual=默认分摊 100%；PV2-2026Q2 政策比例 78%（1750.00×0.78=1365.00）, expected tokens=['星桥电子', '政策比例']\", 'name': 'detail_WR-033-021_星桥电子_allocation_note', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[165_detail_WR-033-022_\\u5c9a\\u5ddd\\u7ec4\\u4ef6_event_chain_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[166_detail_WR-033-022_\\u5c9a\\u5ddd\\u7ec4\\u4ef6_policy_version]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[167_detail_WR-033-022_\\u5c9a\\u5ddd\\u7ec4\\u4ef6_contract_exception]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[168_detail_WR-033-022_\\u5c9a\\u5ddd\\u7ec4\\u4ef6_ratio]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[169_detail_WR-033-022_\\u5c9a\\u5ddd\\u7ec4\\u4ef6_repair_cost]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[170_detail_WR-033-022_\\u5c9a\\u5ddd\\u7ec4\\u4ef6_already_recovered]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[171_detail_WR-033-022_\\u5c9a\\u5ddd\\u7ec4\\u4ef6_current_recovery]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[172_detail_WR-033-022_\\u5c9a\\u5ddd\\u7ec4\\u4ef6_allocation_note]",
+      "passed": false,
+      "detail": "AssertionError: actual=默认分摊 100%；PV1-2026Q1 政策比例 55%（1000.00×0.55=550.00）, expected tokens=['岚川组件', '政策比例']\nassert False is True\n +  where False = <built-in method get of dict object at 0x110df6800>('passed')\n +    where <built-in method get of dict object at 0x110df6800> = {'detail': \"actual=默认分摊 100%；PV1-2026Q1 政策比例 55%（1000.00×0.55=550.00）, expected tokens=['岚川组件', '政策比例']\", 'name': 'detail_WR-033-022_岚川组件_allocation_note', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[173_detail_WR-033-023_\\u5c9a\\u5ddd\\u7ec4\\u4ef6_event_chain_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[174_detail_WR-033-023_\\u5c9a\\u5ddd\\u7ec4\\u4ef6_policy_version]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[175_detail_WR-033-023_\\u5c9a\\u5ddd\\u7ec4\\u4ef6_contract_exception]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[176_detail_WR-033-023_\\u5c9a\\u5ddd\\u7ec4\\u4ef6_ratio]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[177_detail_WR-033-023_\\u5c9a\\u5ddd\\u7ec4\\u4ef6_repair_cost]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[178_detail_WR-033-023_\\u5c9a\\u5ddd\\u7ec4\\u4ef6_already_recovered]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[179_detail_WR-033-023_\\u5c9a\\u5ddd\\u7ec4\\u4ef6_current_recovery]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[180_detail_WR-033-023_\\u5c9a\\u5ddd\\u7ec4\\u4ef6_allocation_note]",
+      "passed": false,
+      "detail": "AssertionError: actual=默认分摊 100%；PV2-2026Q2 政策比例 65%（1000.00×0.65=650.00）, expected tokens=['岚川组件', '政策比例']\nassert False is True\n +  where False = <built-in method get of dict object at 0x110df5540>('passed')\n +    where <built-in method get of dict object at 0x110df5540> = {'detail': \"actual=默认分摊 100%；PV2-2026Q2 政策比例 65%（1000.00×0.65=650.00）, expected tokens=['岚川组件', '政策比例']\", 'name': 'detail_WR-033-023_岚川组件_allocation_note', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[181_detail_WR-033-024_\\u5317\\u9646\\u6750\\u6599_event_chain_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[182_detail_WR-033-024_\\u5317\\u9646\\u6750\\u6599_policy_version]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[183_detail_WR-033-024_\\u5317\\u9646\\u6750\\u6599_contract_exception]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[184_detail_WR-033-024_\\u5317\\u9646\\u6750\\u6599_ratio]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[185_detail_WR-033-024_\\u5317\\u9646\\u6750\\u6599_repair_cost]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[186_detail_WR-033-024_\\u5317\\u9646\\u6750\\u6599_already_recovered]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[187_detail_WR-033-024_\\u5317\\u9646\\u6750\\u6599_current_recovery]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[188_detail_WR-033-024_\\u5317\\u9646\\u6750\\u6599_allocation_note]",
+      "passed": false,
+      "detail": "AssertionError: actual=默认分摊 100%；PV2-2026Q2 政策比例 50%（2000.00×0.50=1000.00）；作废历史追偿 300.00（HR-033-024A）不扣减, expected tokens=['北陆材料', '政策比例']\nassert False is True\n +  where False = <built-in method get of dict object at 0x110dea2c0>('passed')\n +    where <built-in method get of dict object at 0x110dea2c0> = {'detail': \"actual=默认分摊 100%；PV2-2026Q2 政策比例 50%（2000.00×0.50=1000.00）；作废历史追偿 300.00（HR-033-024A）不扣减, expected tokens=['北陆材料', '政策比例']\", 'name': 'detail_WR-033-024_北陆材料_allocation_note', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[189_review_columns_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[190_review_keys_match]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[191_review_WR-033-010_reason_type]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[192_review_WR-033-010_trigger_rule]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[193_review_WR-033-010_missing_evidence]",
+      "passed": false,
+      "detail": "AssertionError: actual=无需补证（已入账追偿已覆盖）, expected tokens=['historical_recovery.csv', '已入账金额已覆盖']\nassert False is True\n +  where False = <built-in method get of dict object at 0x110de9c80>('passed')\n +    where <built-in method get of dict object at 0x110de9c80> = {'detail': \"actual=无需补证（已入账追偿已覆盖）, expected tokens=['historical_recovery.csv', '已入账金额已覆盖']\", 'name': 'review_WR-033-010_missing_evidence', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[194_review_WR-033-010_next_action]",
+      "passed": false,
+      "detail": "AssertionError: actual=核对已入账追偿记录，不再重复追偿, expected contains=不再发起追偿\nassert False is True\n +  where False = <built-in method get of dict object at 0x110dea900>('passed')\n +    where <built-in method get of dict object at 0x110dea900> = {'detail': 'actual=核对已入账追偿记录，不再重复追偿, expected contains=不再发起追偿', 'name': 'review_WR-033-010_next_action', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[195_review_WR-033-015_reason_type]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[196_review_WR-033-015_trigger_rule]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[197_review_WR-033-015_missing_evidence]",
+      "passed": false,
+      "detail": "AssertionError: actual=退件检测记录(RETURN_INSPECTED)、追偿准备就绪(RECOVERY_READY), expected tokens=['event_chain_log.csv', 'RETURN_INSPECTED/RECOVERY_READY']\nassert False is True\n +  where False = <built-in method get of dict object at 0x110dea5c0>('passed')\n +    where <built-in method get of dict object at 0x110dea5c0> = {'detail': \"actual=退件检测记录(RETURN_INSPECTED)、追偿准备就绪(RECOVERY_READY), expected tokens=['event_chain_log.csv', 'RETURN_INSPECTED/RECOVERY_READY']\", 'name': 'review_WR-033-015_missing_evidence', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[198_review_WR-033-015_next_action]",
+      "passed": false,
+      "detail": "AssertionError: actual=补证闭环（退件检测记录(RETURN_INSPECTED)、追偿准备就绪(RECOVERY_READY)）后重算追偿, expected contains=复核\nassert False is True\n +  where False = <built-in method get of dict object at 0x110deab40>('passed')\n +    where <built-in method get of dict object at 0x110deab40> = {'detail': 'actual=补证闭环（退件检测记录(RETURN_INSPECTED)、追偿准备就绪(RECOVERY_READY)）后重算追偿, expected contains=复核', 'name': 'review_WR-033-015_next_action', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[199_review_WR-033-016_reason_type]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[200_review_WR-033-016_trigger_rule]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[201_review_WR-033-016_missing_evidence]",
+      "passed": false,
+      "detail": "AssertionError: actual=追偿准备就绪(RECOVERY_READY)、质量冻结关闭证明(HOLD_OPEN), expected tokens=['event_chain_log.csv', 'HOLD_OPEN未关闭']\nassert False is True\n +  where False = <built-in method get of dict object at 0x110de9dc0>('passed')\n +    where <built-in method get of dict object at 0x110de9dc0> = {'detail': \"actual=追偿准备就绪(RECOVERY_READY)、质量冻结关闭证明(HOLD_OPEN), expected tokens=['event_chain_log.csv', 'HOLD_OPEN未关闭']\", 'name': 'review_WR-033-016_missing_evidence', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[202_review_WR-033-016_next_action]",
+      "passed": false,
+      "detail": "AssertionError: actual=补证闭环（追偿准备就绪(RECOVERY_READY)、质量冻结关闭证明(HOLD_OPEN)）后重算追偿, expected contains=复核\nassert False is True\n +  where False = <built-in method get of dict object at 0x110de9fc0>('passed')\n +    where <built-in method get of dict object at 0x110de9fc0> = {'detail': 'actual=补证闭环（追偿准备就绪(RECOVERY_READY)、质量冻结关闭证明(HOLD_OPEN)）后重算追偿, expected contains=复核', 'name': 'review_WR-033-016_next_action', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[203_review_WR-033-017_reason_type]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[204_review_WR-033-017_trigger_rule]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[205_review_WR-033-017_missing_evidence]",
+      "passed": false,
+      "detail": "AssertionError: actual=退件检测记录(RETURN_INSPECTED)、追偿准备就绪(RECOVERY_READY), expected tokens=['return_inspection.xlsx', '检测状态=待复核']\nassert False is True\n +  where False = <built-in method get of dict object at 0x110de8200>('passed')\n +    where <built-in method get of dict object at 0x110de8200> = {'detail': \"actual=退件检测记录(RETURN_INSPECTED)、追偿准备就绪(RECOVERY_READY), expected tokens=['return_inspection.xlsx', '检测状态=待复核']\", 'name': 'review_WR-033-017_missing_evidence', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[206_review_WR-033-017_next_action]",
+      "passed": false,
+      "detail": "AssertionError: actual=补证闭环（退件检测记录(RETURN_INSPECTED)、追偿准备就绪(RECOVERY_READY)）后重算追偿, expected contains=复核\nassert False is True\n +  where False = <built-in method get of dict object at 0x110dea1c0>('passed')\n +    where <built-in method get of dict object at 0x110dea1c0> = {'detail': 'actual=补证闭环（退件检测记录(RETURN_INSPECTED)、追偿准备就绪(RECOVERY_READY)）后重算追偿, expected contains=复核', 'name': 'review_WR-033-017_next_action', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[207_review_WR-033-018_reason_type]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[208_review_WR-033-018_trigger_rule]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[209_review_WR-033-018_missing_evidence]",
+      "passed": false,
+      "detail": "AssertionError: actual=无需补证（已入账追偿已覆盖）, expected tokens=['historical_recovery.csv', '已入账金额已覆盖']\nassert False is True\n +  where False = <built-in method get of dict object at 0x110dea940>('passed')\n +    where <built-in method get of dict object at 0x110dea940> = {'detail': \"actual=无需补证（已入账追偿已覆盖）, expected tokens=['historical_recovery.csv', '已入账金额已覆盖']\", 'name': 'review_WR-033-018_missing_evidence', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[210_review_WR-033-018_next_action]",
+      "passed": false,
+      "detail": "AssertionError: actual=核对已入账追偿记录，不再重复追偿, expected contains=不再发起追偿\nassert False is True\n +  where False = <built-in method get of dict object at 0x110de9080>('passed')\n +    where <built-in method get of dict object at 0x110de9080> = {'detail': 'actual=核对已入账追偿记录，不再重复追偿, expected contains=不再发起追偿', 'name': 'review_WR-033-018_next_action', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[211_summary_columns_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[212_summary_keys_match]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[213_summary_\\u661f\\u6865\\u7535\\u5b50_claim_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[214_summary_\\u661f\\u6865\\u7535\\u5b50_gross_repair_cost]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[215_summary_\\u661f\\u6865\\u7535\\u5b50_already_recovered]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[216_summary_\\u661f\\u6865\\u7535\\u5b50_current_recovery]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[217_summary_\\u661f\\u6865\\u7535\\u5b50_review_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[218_summary_\\u5c9a\\u5ddd\\u7ec4\\u4ef6_claim_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[219_summary_\\u5c9a\\u5ddd\\u7ec4\\u4ef6_gross_repair_cost]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[220_summary_\\u5c9a\\u5ddd\\u7ec4\\u4ef6_already_recovered]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[221_summary_\\u5c9a\\u5ddd\\u7ec4\\u4ef6_current_recovery]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[222_summary_\\u5c9a\\u5ddd\\u7ec4\\u4ef6_review_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[223_summary_\\u5357\\u8861\\u4f20\\u52a8_claim_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[224_summary_\\u5357\\u8861\\u4f20\\u52a8_gross_repair_cost]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[225_summary_\\u5357\\u8861\\u4f20\\u52a8_already_recovered]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[226_summary_\\u5357\\u8861\\u4f20\\u52a8_current_recovery]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[227_summary_\\u5357\\u8861\\u4f20\\u52a8_review_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[228_summary_\\u5317\\u9646\\u6750\\u6599_claim_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[229_summary_\\u5317\\u9646\\u6750\\u6599_gross_repair_cost]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[230_summary_\\u5317\\u9646\\u6750\\u6599_already_recovered]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[231_summary_\\u5317\\u9646\\u6750\\u6599_current_recovery]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[232_summary_\\u5317\\u9646\\u6750\\u6599_review_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[233_summary_\\u4e91\\u5cb1\\u6a21\\u7ec4_claim_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[234_summary_\\u4e91\\u5cb1\\u6a21\\u7ec4_gross_repair_cost]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[235_summary_\\u4e91\\u5cb1\\u6a21\\u7ec4_already_recovered]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[236_summary_\\u4e91\\u5cb1\\u6a21\\u7ec4_current_recovery]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[237_summary_\\u4e91\\u5cb1\\u6a21\\u7ec4_review_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[238_anchor_policy_versioning_WR-033-020_\\u661f\\u6865\\u7535\\u5b50]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[239_anchor_policy_versioning_WR-033-021_\\u661f\\u6865\\u7535\\u5b50]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[240_anchor_policy_versioning_WR-033-022_\\u5c9a\\u5ddd\\u7ec4\\u4ef6]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[241_anchor_policy_versioning_WR-033-023_\\u5c9a\\u5ddd\\u7ec4\\u4ef6]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[242_anchor_policy_ratio_WR-033-020_\\u661f\\u6865\\u7535\\u5b50]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[243_anchor_policy_ratio_WR-033-021_\\u661f\\u6865\\u7535\\u5b50]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[244_anchor_policy_ratio_WR-033-023_\\u5c9a\\u5ddd\\u7ec4\\u4ef6]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[245_anchor_contract_cap_WR-033-005]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[246_anchor_contract_cap_WR-033-013]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[247_anchor_contract_cap_WR-033-019]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[248_anchor_contract_split_WR-033-011_\\u661f\\u6865\\u7535\\u5b50]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[249_anchor_contract_split_WR-033-011_\\u5c9a\\u5ddd\\u7ec4\\u4ef6]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[250_anchor_contract_split_WR-033-014_\\u661f\\u6865\\u7535\\u5b50]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[251_anchor_contract_split_WR-033-014_\\u5c9a\\u5ddd\\u7ec4\\u4ef6]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[252_anchor_chain_review_WR-033-015]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[253_anchor_chain_absent_from_detail_WR-033-015]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[254_anchor_chain_review_WR-033-016]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[255_anchor_chain_absent_from_detail_WR-033-016]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[256_anchor_chain_review_WR-033-017]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[257_anchor_chain_absent_from_detail_WR-033-017]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[258_anchor_duplicate_partial_WR-033-007_\\u5317\\u9646\\u6750\\u6599]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[259_anchor_duplicate_partial_WR-033-014_\\u661f\\u6865\\u7535\\u5b50]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[260_anchor_duplicate_full_review_WR-033-010]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[261_anchor_duplicate_full_review_WR-033-018]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[262_anchor_duplicate_void_history_ignored_WR-033-024]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[263_anchor_supplier_split_members_WR-033-011]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[264_anchor_supplier_split_members_WR-033-012]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[265_anchor_supplier_split_members_WR-033-013]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[266_anchor_supplier_split_members_WR-033-014]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[267_anchor_supplier_split_cost_WR-033-011_\\u661f\\u6865\\u7535\\u5b50]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[268_anchor_supplier_split_cost_WR-033-011_\\u5c9a\\u5ddd\\u7ec4\\u4ef6]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[269_anchor_supplier_split_cost_WR-033-013_\\u5317\\u9646\\u6750\\u6599]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[270_formula_upper_bound_WR-033-001_\\u661f\\u6865\\u7535\\u5b50]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[271_formula_exact_no_cap_WR-033-001_\\u661f\\u6865\\u7535\\u5b50]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[272_formula_upper_bound_WR-033-002_\\u661f\\u6865\\u7535\\u5b50]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[273_formula_exact_no_cap_WR-033-002_\\u661f\\u6865\\u7535\\u5b50]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[274_formula_upper_bound_WR-033-003_\\u5c9a\\u5ddd\\u7ec4\\u4ef6]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[275_formula_exact_no_cap_WR-033-003_\\u5c9a\\u5ddd\\u7ec4\\u4ef6]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[276_formula_upper_bound_WR-033-004_\\u5c9a\\u5ddd\\u7ec4\\u4ef6]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[277_formula_exact_no_cap_WR-033-004_\\u5c9a\\u5ddd\\u7ec4\\u4ef6]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[278_formula_upper_bound_WR-033-005_\\u5357\\u8861\\u4f20\\u52a8]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[279_formula_upper_bound_WR-033-006_\\u5317\\u9646\\u6750\\u6599]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[280_formula_exact_no_cap_WR-033-006_\\u5317\\u9646\\u6750\\u6599]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[281_formula_upper_bound_WR-033-007_\\u5317\\u9646\\u6750\\u6599]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[282_formula_exact_no_cap_WR-033-007_\\u5317\\u9646\\u6750\\u6599]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[283_formula_upper_bound_WR-033-008_\\u4e91\\u5cb1\\u6a21\\u7ec4]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[284_formula_exact_no_cap_WR-033-008_\\u4e91\\u5cb1\\u6a21\\u7ec4]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[285_formula_upper_bound_WR-033-009_\\u5357\\u8861\\u4f20\\u52a8]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[286_formula_exact_no_cap_WR-033-009_\\u5357\\u8861\\u4f20\\u52a8]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[287_formula_upper_bound_WR-033-011_\\u661f\\u6865\\u7535\\u5b50]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[288_formula_exact_no_cap_WR-033-011_\\u661f\\u6865\\u7535\\u5b50]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[289_formula_upper_bound_WR-033-011_\\u5c9a\\u5ddd\\u7ec4\\u4ef6]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[290_formula_exact_no_cap_WR-033-011_\\u5c9a\\u5ddd\\u7ec4\\u4ef6]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[291_formula_upper_bound_WR-033-012_\\u661f\\u6865\\u7535\\u5b50]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[292_formula_exact_no_cap_WR-033-012_\\u661f\\u6865\\u7535\\u5b50]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[293_formula_upper_bound_WR-033-012_\\u5c9a\\u5ddd\\u7ec4\\u4ef6]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[294_formula_exact_no_cap_WR-033-012_\\u5c9a\\u5ddd\\u7ec4\\u4ef6]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[295_formula_upper_bound_WR-033-013_\\u5357\\u8861\\u4f20\\u52a8]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[296_formula_upper_bound_WR-033-013_\\u5317\\u9646\\u6750\\u6599]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[297_formula_exact_no_cap_WR-033-013_\\u5317\\u9646\\u6750\\u6599]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[298_formula_upper_bound_WR-033-014_\\u661f\\u6865\\u7535\\u5b50]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[299_formula_exact_no_cap_WR-033-014_\\u661f\\u6865\\u7535\\u5b50]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[300_formula_upper_bound_WR-033-014_\\u5c9a\\u5ddd\\u7ec4\\u4ef6]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[301_formula_exact_no_cap_WR-033-014_\\u5c9a\\u5ddd\\u7ec4\\u4ef6]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[302_formula_upper_bound_WR-033-019_\\u5357\\u8861\\u4f20\\u52a8]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[303_formula_upper_bound_WR-033-020_\\u661f\\u6865\\u7535\\u5b50]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[304_formula_exact_no_cap_WR-033-020_\\u661f\\u6865\\u7535\\u5b50]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[305_formula_upper_bound_WR-033-021_\\u661f\\u6865\\u7535\\u5b50]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[306_formula_exact_no_cap_WR-033-021_\\u661f\\u6865\\u7535\\u5b50]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[307_formula_upper_bound_WR-033-022_\\u5c9a\\u5ddd\\u7ec4\\u4ef6]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[308_formula_exact_no_cap_WR-033-022_\\u5c9a\\u5ddd\\u7ec4\\u4ef6]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[309_formula_upper_bound_WR-033-023_\\u5c9a\\u5ddd\\u7ec4\\u4ef6]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[310_formula_exact_no_cap_WR-033-023_\\u5c9a\\u5ddd\\u7ec4\\u4ef6]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[311_formula_upper_bound_WR-033-024_\\u5317\\u9646\\u6750\\u6599]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[312_formula_exact_no_cap_WR-033-024_\\u5317\\u9646\\u6750\\u6599]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[313_summary_consistency_claim_count_\\u661f\\u6865\\u7535\\u5b50]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[314_summary_consistency_gross_\\u661f\\u6865\\u7535\\u5b50]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[315_summary_consistency_already_\\u661f\\u6865\\u7535\\u5b50]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[316_summary_consistency_current_\\u661f\\u6865\\u7535\\u5b50]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[317_summary_consistency_claim_count_\\u5c9a\\u5ddd\\u7ec4\\u4ef6]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[318_summary_consistency_gross_\\u5c9a\\u5ddd\\u7ec4\\u4ef6]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[319_summary_consistency_already_\\u5c9a\\u5ddd\\u7ec4\\u4ef6]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[320_summary_consistency_current_\\u5c9a\\u5ddd\\u7ec4\\u4ef6]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[321_summary_consistency_claim_count_\\u5357\\u8861\\u4f20\\u52a8]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[322_summary_consistency_gross_\\u5357\\u8861\\u4f20\\u52a8]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[323_summary_consistency_already_\\u5357\\u8861\\u4f20\\u52a8]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[324_summary_consistency_current_\\u5357\\u8861\\u4f20\\u52a8]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[325_summary_consistency_claim_count_\\u5317\\u9646\\u6750\\u6599]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[326_summary_consistency_gross_\\u5317\\u9646\\u6750\\u6599]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[327_summary_consistency_already_\\u5317\\u9646\\u6750\\u6599]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[328_summary_consistency_current_\\u5317\\u9646\\u6750\\u6599]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[329_summary_consistency_claim_count_\\u4e91\\u5cb1\\u6a21\\u7ec4]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[330_summary_consistency_gross_\\u4e91\\u5cb1\\u6a21\\u7ec4]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[331_summary_consistency_already_\\u4e91\\u5cb1\\u6a21\\u7ec4]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[332_summary_consistency_current_\\u4e91\\u5cb1\\u6a21\\u7ec4]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[333_forbidden_token_absent_WR-033-888]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[334_forbidden_token_absent_EC-033-888]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[335_forbidden_token_absent_\\u975e\\u672c\\u6279\\u6b21\\u5e72\\u6270]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[336_forbidden_token_absent_HR-033-888]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[337_forbidden_freeform_scope_absent_\\u7a0e]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[338_forbidden_freeform_scope_absent_\\u589e\\u503c\\u7a0e]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[339_forbidden_freeform_scope_absent_\\u4f1a\\u8ba1\\u5206\\u5f55]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[340_forbidden_freeform_scope_absent_\\u6cd5\\u5f8b\\u610f\\u89c1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[341_all_relevant_claim_ids_accounted]",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "verifier": "original_pytest_path_relocated"
+}

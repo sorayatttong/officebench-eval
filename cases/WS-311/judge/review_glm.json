@@ -1,0 +1,26 @@
+{
+  "case": "WS-311",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "WS-311-J21",
+      "verdict": "pass",
+      "location": "电商团队文件权限分配表.csv 第2-6行（序号1-5各文件行）",
+      "reason": "同类型文件权限分配保持一致：两份Word考核类文件（_团队考核_电商各岗位KPI绩效考核表及工作职责.doc、_团队考核_电商部各岗位考核表.doc）均为店长可编辑、其余五岗只读，规则一致；三份Excel文件权限虽不同，但差异均有源文档依据并在“权限判定说明”列逐行说明（考勤表为全员人事数据故全员只读、店长审签可编辑；进度表按各岗在项目中的职责给运营可编辑、推广/美工只读、客服/售后无权限；培训表按培训路径覆盖岗位给店长/运营可编辑、推广只读、其余无权限），符合“仅可访问自身相关文件”规则，同类岗位在同类型文件下无相互矛盾的判定。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 335,
+    "prompt_tokens": 19930,
+    "total_tokens": 20265,
+    "prompt_tokens_details": {
+      "cached_tokens": 19456
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 115
+    }
+  },
+  "elapsed_seconds": 8.543,
+  "attempts": []
+}

@@ -1,0 +1,19 @@
+{
+  "id": "L4-076",
+  "group": "docops",
+  "scene": "数据分析",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/docops_v2_l4_076_word_xlsx_vendor_bnotice_backup_withholding_packet_action_memo.docx": "0536177085a73e89161956136a612a4a3cc504fe93adb17ccd152fdbc7a982f7",
+    "submission/docops_v2_l4_076_word_xlsx_vendor_bnotice_backup_withholding_packet_withholding_tracker.xlsx": "a9eb41a1cc2c208781077a953a6a369ab423b70d2d7b0aa5b9bd69f30553b96a"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 0,
+  "checks": 1,
+  "detail": "原版验证器 5 个测试入口；其中断言可能多条，遇首条失败即停止该入口。",
+  "elapsed_seconds": 4.146
+}

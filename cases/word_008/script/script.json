@@ -1,0 +1,189 @@
+{
+ "repairs": [
+  "word_008_recorded_approval"
+ ],
+ "script": "officebench_docops_native.py",
+ "script_sha256": "fc723774b46bc973c1dad3e319d59d59fbdded62a29ac6cc1a125c883fc53d22",
+ "runs": {
+  "original": {
+   "baseline": {
+    "status": "fail",
+    "log": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________________ test_semantic_verifier ____________________________\n<replay>/tests/test_outputs.py:33: in test_semantic_verifier\n    verify_task()\n<replay>/tests/test_outputs.py:22: in verify_task\n    require_regex(text, r'^final rule\\s*:\\s*.*finance approval.*(required|recorded|must still be recorded).*$', TASK_ID)\n<replay>/tests/verifier_utils.py:59: in require_regex\n    assert re.search(pattern, text, re.IGNORECASE | re.DOTALL | re.MULTILINE), (\nE   AssertionError: word_008: expected pattern not found: ^final rule\\s*:\\s*.*finance approval.*(required|recorded|must still be recorded).*$\n- generated xml file: <replay>/result.xml -\n=========================== short test summary info ============================\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_semantic_verifier\n1 failed in 6.00s\n",
+    "checks": [
+     {
+      "name": "test_semantic_verifier",
+      "verdict": "fail",
+      "detail": "AssertionError: word_008: expected pattern not found: ^final rule\\s*:\\s*.*finance approval.*(required|recorded|must still be recorded).*$\n<replay>/tests/test_outputs.py:33: in test_semantic_verifier\n    verify_task()\n<replay>/tests/test_outputs.py:22: in verify_task\n    require_regex(text, r'^final rule\\s*:\\s*.*finance approval.*(required|recorded|must still be recorded).*$', TASK_ID)\n<replay>/tests/verifier_utils.py:59: in require_regex\n    assert re.search(pattern, text, re.IGNORECASE | re.DOTALL | re.MULTILINE), (\nE   AssertionError: word_008: expected pattern not found: ^final rule\\s*:\\s*.*finance approval.*(required|recorded|must still be recorded).*$"
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 1 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "applied": {
+    "status": "pass",
+    "log": ".                                                                        [100%]\n- generated xml file: <replay>/result.xml -\n1 passed in 5.75s\n",
+    "checks": [
+     {
+      "name": "test_semantic_verifier",
+      "verdict": "pass",
+      "detail": ""
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 1 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "artifact": "workbuddy_ark_runs/remaining376-dec06/word_008/delta/submission/final_answer.txt",
+   "artifact_sha256": "48b9f7da034fce9d23570b925f3ed702c8a82afe4ba09ff8dc4405489a48eac3"
+  },
+  "correct": {
+   "baseline": {
+    "status": "pass",
+    "log": ".                                                                        [100%]\n- generated xml file: <replay>/result.xml -\n1 passed in 4.50s\n",
+    "checks": [
+     {
+      "name": "test_semantic_verifier",
+      "verdict": "pass",
+      "detail": ""
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 1 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "applied": {
+    "status": "pass",
+    "log": ".                                                                        [100%]\n- generated xml file: <replay>/result.xml -\n1 passed in 2.13s\n",
+    "checks": [
+     {
+      "name": "test_semantic_verifier",
+      "verdict": "pass",
+      "detail": ""
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 1 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "artifact": ".officebench-scoring/docops-controls-batch3/word_008/correct/final_answer.txt",
+   "artifact_sha256": "693b15b8ca9273e20b40e8be94edd317761ef1d9219dacad515aa3fbe38363ea"
+  },
+  "semantic_mutant": {
+   "baseline": {
+    "status": "pass",
+    "log": ".                                                                        [100%]\n- generated xml file: <replay>/result.xml -\n1 passed in 2.56s\n",
+    "checks": [
+     {
+      "name": "test_semantic_verifier",
+      "verdict": "pass",
+      "detail": ""
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 1 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "applied": {
+    "status": "pass",
+    "log": ".                                                                        [100%]\n- generated xml file: <replay>/result.xml -\n1 passed in 2.42s\n",
+    "checks": [
+     {
+      "name": "test_semantic_verifier",
+      "verdict": "pass",
+      "detail": ""
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 1 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "artifact": ".officebench-scoring/docops-controls-batch3/word_008/semantic_mutant/final_answer.txt",
+   "artifact_sha256": "f76c997fd59a8128af65767e7916ee1f9066bf3ecbbe2ff27c56b7b0aeaff073"
+  },
+  "equivalent": {
+   "baseline": {
+    "status": "fail",
+    "log": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________________ test_semantic_verifier ____________________________\n<replay>/tests/test_outputs.py:33: in test_semantic_verifier\n    verify_task()\n<replay>/tests/test_outputs.py:22: in verify_task\n    require_regex(text, r'^final rule\\s*:\\s*.*finance approval.*(required|recorded|must still be recorded).*$', TASK_ID)\n<replay>/tests/verifier_utils.py:59: in require_regex\n    assert re.search(pattern, text, re.IGNORECASE | re.DOTALL | re.MULTILINE), (\nE   AssertionError: word_008: expected pattern not found: ^final rule\\s*:\\s*.*finance approval.*(required|recorded|must still be recorded).*$\n- generated xml file: <replay>/result.xml -\n=========================== short test summary info ============================\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_semantic_verifier\n1 failed in 3.00s\n",
+    "checks": [
+     {
+      "name": "test_semantic_verifier",
+      "verdict": "fail",
+      "detail": "AssertionError: word_008: expected pattern not found: ^final rule\\s*:\\s*.*finance approval.*(required|recorded|must still be recorded).*$\n<replay>/tests/test_outputs.py:33: in test_semantic_verifier\n    verify_task()\n<replay>/tests/test_outputs.py:22: in verify_task\n    require_regex(text, r'^final rule\\s*:\\s*.*finance approval.*(required|recorded|must still be recorded).*$', TASK_ID)\n<replay>/tests/verifier_utils.py:59: in require_regex\n    assert re.search(pattern, text, re.IGNORECASE | re.DOTALL | re.MULTILINE), (\nE   AssertionError: word_008: expected pattern not found: ^final rule\\s*:\\s*.*finance approval.*(required|recorded|must still be recorded).*$"
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 1 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "applied": {
+    "status": "pass",
+    "log": ".                                                                        [100%]\n- generated xml file: <replay>/result.xml -\n1 passed in 1.76s\n",
+    "checks": [
+     {
+      "name": "test_semantic_verifier",
+      "verdict": "pass",
+      "detail": ""
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 1 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "artifact": "workbuddy_ark_runs/scoring-adjudication-v2/formal-v3-replay/word_008/fixtures/equivalent/final_answer.txt",
+   "artifact_sha256": "ad56faa5695deb8a9c420738d1e0e7a69435f9347fe2a7dd68d15ebbc1b68068"
+  },
+  "no_approval": {
+   "baseline": {
+    "status": "fail",
+    "log": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________________ test_semantic_verifier ____________________________\n<replay>/tests/test_outputs.py:33: in test_semantic_verifier\n    verify_task()\n<replay>/tests/test_outputs.py:22: in verify_task\n    require_regex(text, r'^final rule\\s*:\\s*.*finance approval.*(required|recorded|must still be recorded).*$', TASK_ID)\n<replay>/tests/verifier_utils.py:59: in require_regex\n    assert re.search(pattern, text, re.IGNORECASE | re.DOTALL | re.MULTILINE), (\nE   AssertionError: word_008: expected pattern not found: ^final rule\\s*:\\s*.*finance approval.*(required|recorded|must still be recorded).*$\n- generated xml file: <replay>/result.xml -\n=========================== short test summary info ============================\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_semantic_verifier\n1 failed in 1.96s\n",
+    "checks": [
+     {
+      "name": "test_semantic_verifier",
+      "verdict": "fail",
+      "detail": "AssertionError: word_008: expected pattern not found: ^final rule\\s*:\\s*.*finance approval.*(required|recorded|must still be recorded).*$\n<replay>/tests/test_outputs.py:33: in test_semantic_verifier\n    verify_task()\n<replay>/tests/test_outputs.py:22: in verify_task\n    require_regex(text, r'^final rule\\s*:\\s*.*finance approval.*(required|recorded|must still be recorded).*$', TASK_ID)\n<replay>/tests/verifier_utils.py:59: in require_regex\n    assert re.search(pattern, text, re.IGNORECASE | re.DOTALL | re.MULTILINE), (\nE   AssertionError: word_008: expected pattern not found: ^final rule\\s*:\\s*.*finance approval.*(required|recorded|must still be recorded).*$"
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 1 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "applied": {
+    "status": "fail",
+    "log": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________________ test_semantic_verifier ____________________________\n<replay>/tests/test_outputs.py:33: in test_semantic_verifier\n    verify_task()\n<replay>/tests/test_outputs.py:22: in verify_task\n    require_regex(text, r'^final rule\\s*:\\s*(?:.*finance approval.*(?:required|recorded|must still be recorded).*|recorded finance approval is (?:mandatory|required) before (?:the )?install(?:ation)? begins(?:[ \\t]*(?:[.;,]|and\\b)[^\\r\\n]*)?)[ \\t]*$', TASK_ID)\n<replay>/tests/verifier_utils.py:59: in require_regex\n    assert re.search(pattern, text, re.IGNORECASE | re.DOTALL | re.MULTILINE), (\nE   AssertionError: word_008: expected pattern not found: ^final rule\\s*:\\s*(?:.*finance approval.*(?:required|recorded|must still be recorded).*|recorded finance approval is (?:mandatory|required) before (?:the )?install(?:ation)? begins(?:[ \\t]*(?:[.;,]|and\\b)[^\\r\\n]*)?)[ \\t]*$\n- generated xml file: <replay>/result.xml -\n=========================== short test summary info ============================\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_semantic_verifier\n1 failed in 1.70s\n",
+    "checks": [
+     {
+      "name": "test_semantic_verifier",
+      "verdict": "fail",
+      "detail": "AssertionError: word_008: expected pattern not found: ^final rule\\s*:\\s*(?:.*finance approval.*(?:required|recorded|must still be recorded).*|recorded finance approval is (?:mandatory|required) before (?:the )?install(?:ation)? begins(?:[ \\t]*(?:[.;,]|and\\b)[^\\r\\n]*)?)[ \\t]*$\n<replay>/tests/test_outputs.py:33: in test_semantic_verifier\n    verify_task()\n<replay>/tests/test_outputs.py:22: in verify_task\n    require_regex(text, r'^final rule\\s*:\\s*(?:.*finance approval.*(?:required|recorded|must still be recorded).*|recorded finance approval is (?:mandatory|required) before (?:the )?install(?:ation)? begins(?:[ \\t]*(?:[.;,]|and\\b)[^\\r\\n]*)?)[ \\t]*$', TASK_ID)\n<replay>/tests/verifier_utils.py:59: in require_regex\n    assert re.search(pattern, text, re.IGNORECASE | re.DOTALL | re.MULTILINE), (\nE   AssertionError: word_008: expected pattern not found: ^final rule\\s*:\\s*(?:.*finance approval.*(?:required|recorded|must still be recorded).*|recorded finance approval is (?:mandatory|required) before (?:the )?install(?:ation)? begins(?:[ \\t]*(?:[.;,]|and\\b)[^\\r\\n]*)?)[ \\t]*$"
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 1 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "artifact": "workbuddy_ark_runs/scoring-adjudication-v2/formal-v3-replay/word_008/fixtures/no_approval/final_answer.txt",
+   "artifact_sha256": "da888d5b44fca3230d6309502867f0c8c4222750053a93e5ce95d2e29aa2ee41"
+  },
+  "optional_approval": {
+   "baseline": {
+    "status": "fail",
+    "log": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________________ test_semantic_verifier ____________________________\n<replay>/tests/test_outputs.py:33: in test_semantic_verifier\n    verify_task()\n<replay>/tests/test_outputs.py:22: in verify_task\n    require_regex(text, r'^final rule\\s*:\\s*.*finance approval.*(required|recorded|must still be recorded).*$', TASK_ID)\n<replay>/tests/verifier_utils.py:59: in require_regex\n    assert re.search(pattern, text, re.IGNORECASE | re.DOTALL | re.MULTILINE), (\nE   AssertionError: word_008: expected pattern not found: ^final rule\\s*:\\s*.*finance approval.*(required|recorded|must still be recorded).*$\n- generated xml file: <replay>/result.xml -\n=========================== short test summary info ============================\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_semantic_verifier\n1 failed in 1.84s\n",
+    "checks": [
+     {
+      "name": "test_semantic_verifier",
+      "verdict": "fail",
+      "detail": "AssertionError: word_008: expected pattern not found: ^final rule\\s*:\\s*.*finance approval.*(required|recorded|must still be recorded).*$\n<replay>/tests/test_outputs.py:33: in test_semantic_verifier\n    verify_task()\n<replay>/tests/test_outputs.py:22: in verify_task\n    require_regex(text, r'^final rule\\s*:\\s*.*finance approval.*(required|recorded|must still be recorded).*$', TASK_ID)\n<replay>/tests/verifier_utils.py:59: in require_regex\n    assert re.search(pattern, text, re.IGNORECASE | re.DOTALL | re.MULTILINE), (\nE   AssertionError: word_008: expected pattern not found: ^final rule\\s*:\\s*.*finance approval.*(required|recorded|must still be recorded).*$"
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 1 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "applied": {
+    "status": "fail",
+    "log": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________________ test_semantic_verifier ____________________________\n<replay>/tests/test_outputs.py:33: in test_semantic_verifier\n    verify_task()\n<replay>/tests/test_outputs.py:22: in verify_task\n    require_regex(text, r'^final rule\\s*:\\s*(?:.*finance approval.*(?:required|recorded|must still be recorded).*|recorded finance approval is (?:mandatory|required) before (?:the )?install(?:ation)? begins(?:[ \\t]*(?:[.;,]|and\\b)[^\\r\\n]*)?)[ \\t]*$', TASK_ID)\n<replay>/tests/verifier_utils.py:59: in require_regex\n    assert re.search(pattern, text, re.IGNORECASE | re.DOTALL | re.MULTILINE), (\nE   AssertionError: word_008: expected pattern not found: ^final rule\\s*:\\s*(?:.*finance approval.*(?:required|recorded|must still be recorded).*|recorded finance approval is (?:mandatory|required) before (?:the )?install(?:ation)? begins(?:[ \\t]*(?:[.;,]|and\\b)[^\\r\\n]*)?)[ \\t]*$\n- generated xml file: <replay>/result.xml -\n=========================== short test summary info ============================\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_semantic_verifier\n1 failed in 2.18s\n",
+    "checks": [
+     {
+      "name": "test_semantic_verifier",
+      "verdict": "fail",
+      "detail": "AssertionError: word_008: expected pattern not found: ^final rule\\s*:\\s*(?:.*finance approval.*(?:required|recorded|must still be recorded).*|recorded finance approval is (?:mandatory|required) before (?:the )?install(?:ation)? begins(?:[ \\t]*(?:[.;,]|and\\b)[^\\r\\n]*)?)[ \\t]*$\n<replay>/tests/test_outputs.py:33: in test_semantic_verifier\n    verify_task()\n<replay>/tests/test_outputs.py:22: in verify_task\n    require_regex(text, r'^final rule\\s*:\\s*(?:.*finance approval.*(?:required|recorded|must still be recorded).*|recorded finance approval is (?:mandatory|required) before (?:the )?install(?:ation)? begins(?:[ \\t]*(?:[.;,]|and\\b)[^\\r\\n]*)?)[ \\t]*$', TASK_ID)\n<replay>/tests/verifier_utils.py:59: in require_regex\n    assert re.search(pattern, text, re.IGNORECASE | re.DOTALL | re.MULTILINE), (\nE   AssertionError: word_008: expected pattern not found: ^final rule\\s*:\\s*(?:.*finance approval.*(?:required|recorded|must still be recorded).*|recorded finance approval is (?:mandatory|required) before (?:the )?install(?:ation)? begins(?:[ \\t]*(?:[.;,]|and\\b)[^\\r\\n]*)?)[ \\t]*$"
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 1 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "artifact": "workbuddy_ark_runs/scoring-adjudication-v2/formal-v3-replay/word_008/fixtures/optional_approval/final_answer.txt",
+   "artifact_sha256": "cd791c9ccf0f313b4672ea2002d3c3e74fa21490d0a6d459b6b2a478d1881622"
+  }
+ }
+}

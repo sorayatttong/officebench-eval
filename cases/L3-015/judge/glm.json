@@ -1,0 +1,33 @@
+{
+  "case": "L3-015",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "02179671848290671d2d7782a50b7ea346c54ee56b86b3b1bdd5c",
+  "submission_sha256": "b99edf455e07e2709f0a177853a472b80c28306284ee25a55199834315174c6e",
+  "elapsed_seconds": 10.787,
+  "usage": {
+    "completion_tokens": 493,
+    "prompt_tokens": 5975,
+    "total_tokens": 6468,
+    "prompt_tokens_details": {
+      "cached_tokens": 5952
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 127
+    }
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "error": "ValueError: invalid rubric result fields"
+    }
+  ],
+  "items": [
+    {
+      "id": "L3-015-R01",
+      "verdict": "pass",
+      "location": "交付件 /root/submission/docops_v2_l3_015_xlsx_reimbursement_workbook_formula_repair_output.xlsx 全部五个工作表",
+      "reason": "交付件包含且仅包含题面要求的五个工作表且顺序正确（Repair Dashboard、Transaction Register、Category Rollup、Exception Log、Control Lists），已移除 DRAFT_Reimbursement_Scratch、Correction_Log_PRIVATE、obsolete external-link notes 等草稿/私有/废弃表。明确要求的更正均已落实：Transaction Register!D2=Training（TX-004）、D3=Lobbying 且 F3=No（TX-006）、B5=2026-06-30（TX-008）、TX-007 保留为独立有效行（第4行，J4=No）。公式而非硬编码：G2:G5 季度公式由 Service Date 推导（ROUNDUP(MONTH/3)），H2:H5 报销公式仅在 Eligible=Yes 时返回金额否则 0，I2:I5 审计状态公式区分 Exception/Corrected/Ready；Dashboard B5:B16 与 Category Rollup B4:E8 均为公式。样式符合要求：各表表头填充 rgb:FF305496，金额列使用 $#,##0;($#,##0);- 格式；Transaction Register 与 Category Rollup 存在条件格式范围（I2:I5、H2:H5、D4:D7）。Exception Log 以 VLOOKUP 公式从更正后的登记表重建四条异常记录。可见证据与题面一致，无冲突。"
+    }
+  ]
+}

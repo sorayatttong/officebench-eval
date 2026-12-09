@@ -1,0 +1,28 @@
+{
+ "case": "L4-061",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "0217967161820739ef299c750278aff859a2ad68462f46a466af1",
+ "submission_sha256": "ec4f780f2449a504c7fd89a3761db08cfc2e386f1fbbd04fa3eaa49790f16727",
+ "elapsed_seconds": 11.005,
+ "usage": {
+  "completion_tokens": 437,
+  "prompt_tokens": 12045,
+  "total_tokens": 12482,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "L4-061-J01",
+   "verdict": "pass",
+   "location": "交付PPTX《docops_v2_l4_061_pptx_xlsx_utility_rebate_mv_packet_summary_deck.pptx》第3页表8第2—6行、第4页表8第2—5行及对象10；交付工作簿《docops_v2_l4_061_pptx_xlsx_utility_rebate_mv_packet_calculation_tracker.xlsx》Measure Calculator!A6:P8、J10:O10，Exclusions!A5:F9，Summary!A19:H23；规则依据brightgrid_rebate_guide.pdf第1页",
+   "reason": "三项合格措施L-101、H-202、L-102在PPTX第3页和工作簿Exclusions第5—7行均标为Eligible，并在两份交付中采用相同成本与激励口径：PPTX第4页分别列出毛激励、50%成本封顶、批准激励和净成本，工作簿Measure Calculator第6—8行以L—O列分别计算这些金额，N列用MIN(毛激励,封顶额)确定批准额，O列用安装成本减批准额确定净成本。两者数值一致：L-101毛/批准激励$2,571.26、H-202为$3,600.00、L-102为$541.63，总安装成本$50,220、总批准激励$6,712.90、总净成本$43,507.10；PPTX表格的净成本为整数显示，未改变计算口径。X-01车库楼梯间传感器和B-01东翼BAS scheduling在PPTX第3页表8第5—6行及工作簿Exclusions第8—9行均明确标为Excluded，分别因controls-only无灯具功率降低和租户装修后code-required而排除；二者未进入Measure Calculator第6—8行或任何节省、激励、净成本合计，未被写成可申报措施。"
+  }
+ ]
+}

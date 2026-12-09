@@ -1,0 +1,28 @@
+{
+  "status": "fail",
+  "log": "..FF                                                                     [100%]\n=================================== FAILURES ===================================\n_____________ test_tracker_workbook_structure_values_and_controls ______________\n<replay>/tests/test_outputs.py:433: in test_tracker_workbook_structure_values_and_controls\n    _assert_tracker_records(ws)\n<replay>/tests/test_outputs.py:331: in _assert_tracker_records\n    assert publish_value in {'Yes', 'Include'} or publish_value.lower().startswith('publish'), f'{capa_id}: wrong publish flag'\nE   AssertionError: CAPA-17: wrong publish flag\nE   assert ('=IF($H2=\"Public\",\"Include in public deck\",\"Exclude from deck\")' in {'Include', 'Yes'} or False)\nE    +  where False = <built-in method startswith of str object at 0x10d1d2e90>('publish')\nE    +    where <built-in method startswith of str object at 0x10d1d2e90> = '=if($h2=\"public\",\"include in public deck\",\"exclude from deck\")'.startswith\nE    +      where '=if($h2=\"public\",\"include in public deck\",\"exclude from deck\")' = <built-in method lower of str object at 0x10d1d3910>()\nE    +        where <built-in method lower of str object at 0x10d1d3910> = '=IF($H2=\"Public\",\"Include in public deck\",\"Exclude from deck\")'.lower\n__________________ test_cross_output_public_capa_consistency ___________________\n<replay>/tests/test_outputs.py:463: in test_cross_output_public_capa_consistency\n    workbook_public_ids, workbook_internal_ids = _workbook_public_sets(ws)\n<replay>/tests/test_outputs.py:391: in _workbook_public_sets\n    raise AssertionError(f'{capa_id}: cannot derive public/internal boundary from {publish_value!r}')\nE   AssertionError: CAPA-17: cannot derive public/internal boundary from '=if($h2=\"public\",\"include in public deck\",\"exclude from deck\")'\n- generated xml file: <replay>/result.xml -\n=========================== short test summary info ============================\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_tracker_workbook_structure_values_and_controls\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_cross_output_public_capa_consistency\n2 failed, 2 passed in 1.57s\n",
+  "checks": [
+    {
+      "name": "test_outputs_exist",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_deck_order_public_boundary_and_tables",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_tracker_workbook_structure_values_and_controls",
+      "verdict": "fail",
+      "detail": "AssertionError: CAPA-17: wrong publish flag\nassert ('=IF($H2=\"Public\",\"Include in public deck\",\"Exclude from deck\")' in {'Include', 'Yes'} or False)\n +  where False = <built-in method startswith of str object at 0x10d1d2e90>('publish')\n +    where <built-in method startswith of str object at 0x10d1d2e90> = '=if($h2=\"public\",\"include in public deck\",\"exclude from deck\")'.startswith\n +      where '=if($h2=\"public\",\"include in public deck\",\"exclude from deck\")' = <built-in method lower of str object at 0x10d1d3910>()\n +        where <built-in method lower of str object at 0x10d1d3910> = '=IF($H2=\"Public\",\"Include in public deck\",\"Exclude from deck\")'.lower\n<replay>/tests/test_outputs.py:433: in test_tracker_workbook_structure_values_and_controls\n    _assert_tracker_records(ws)\n<replay>/tests/test_outputs.py:331: in _assert_tracker_records\n    assert publish_value in {'Yes', 'Include'} or publish_value.lower().startswith('publish'), f'{capa_id}: wrong publish flag'\nE   AssertionError: CAPA-17: wrong publish flag\nE   assert ('=IF($H2=\"Public\",\"Include in public deck\",\"Exclude from deck\")' in {'Include', 'Yes'} or False)\nE    +  where False = <built-in method startswith of str object at 0x10d1d2e90>('publish')\nE    +    where <built-in method startswith of str object at 0x10d1d2e90> = '=if($h2=\"public\",\"include in public deck\",\"exclude from deck\")'.startswith\nE    +      where '=if($h2=\"public\",\"include in public deck\",\"exclude from deck\")' = <built-in method lower of str object at 0x10d1d3910>()\nE    +        where <built-in method lower of str object at 0x10d1d3910> = '=IF($H2=\"Public\",\"Include in public deck\",\"Exclude from deck\")'.lower"
+    },
+    {
+      "name": "test_cross_output_public_capa_consistency",
+      "verdict": "fail",
+      "detail": "AssertionError: CAPA-17: cannot derive public/internal boundary from '=if($h2=\"public\",\"include in public deck\",\"exclude from deck\")'\n<replay>/tests/test_outputs.py:463: in test_cross_output_public_capa_consistency\n    workbook_public_ids, workbook_internal_ids = _workbook_public_sets(ws)\n<replay>/tests/test_outputs.py:391: in _workbook_public_sets\n    raise AssertionError(f'{capa_id}: cannot derive public/internal boundary from {publish_value!r}')\nE   AssertionError: CAPA-17: cannot derive public/internal boundary from '=if($h2=\"public\",\"include in public deck\",\"exclude from deck\")'"
+    }
+  ],
+  "native_assertion_bundle": true,
+  "detail": "原版验证器 4 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+}

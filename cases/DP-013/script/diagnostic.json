@@ -1,0 +1,19 @@
+{
+  "id": "DP-013",
+  "group": "workbuddy",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "output/research_factor_extract.xlsx": "86f7e08f9d4931a8ecea068464c64dc18482de1f0b3f4bbcf747336b673fe9a2",
+    "output/research_factor_extract.json": "36fd678996ec3321ad42b6d6f9d6a366cf007fe5d571bc19c4e6392bb58bd12a"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked",
+  "passed": 251,
+  "checks": 259,
+  "detail": "",
+  "elapsed_seconds": 2.529
+}

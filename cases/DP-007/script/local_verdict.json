@@ -1,0 +1,83 @@
+{
+  "rule_score": 0.8667,
+  "passed_count": 13,
+  "total_count": 15,
+  "checks": [
+    {
+      "name": "test_atomic_check[000_output_file_exists]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[001_no_raw_section_headers]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[002_has_process_section]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[003_has_tips_section]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[004_has_material_list]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[005_process_step_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[006_process_step_order_correct]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[007_material_coverage]",
+      "passed": false,
+      "detail": "AssertionError: 覆盖 7/12 种材料. 缺失: ['180目砂纸', '240目砂纸', '400目砂纸', '3寸羊毛刷', 'TSP清洁剂']\nassert False is True\n +  where False = <built-in method get of dict object at 0x103a03580>('passed')\n +    where <built-in method get of dict object at 0x103a03580> = {'detail': \"覆盖 7/12 种材料. 缺失: ['180目砂纸', '240目砂纸', '400目砂纸', '3寸羊毛刷', 'TSP清洁剂']\", 'name': 'material_coverage', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[008_specific_material_sandpaper]",
+      "passed": false,
+      "detail": "AssertionError: 找到砂纸规格: [], 期望: ['180目', '240目', '400目']\nassert False is True\n +  where False = <built-in method get of dict object at 0x103a03680>('passed')\n +    where <built-in method get of dict object at 0x103a03680> = {'detail': \"找到砂纸规格: [], 期望: ['180目', '240目', '400目']\", 'name': 'specific_material_sandpaper', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[009_specific_material_primer]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[010_specific_material_topcoat]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[011_specific_material_clearcoat]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[012_no_disassembly_content]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[013_no_repair_content]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[014_material_table_format]",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "verifier": "original_pytest_path_relocated"
+}

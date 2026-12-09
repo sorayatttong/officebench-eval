@@ -1,0 +1,50 @@
+{
+ "id": "DP-001",
+ "scene": "文档处理",
+ "status": "scored",
+ "rule_score": {
+  "passed": 286,
+  "total": 300,
+  "pct": 95.3,
+  "invalid_checks": []
+ },
+ "judge_score": {
+  "points": 10,
+  "passed": 10,
+  "unresolved": 0,
+  "score": 20.0,
+  "low": 20.0,
+  "high": 20.0,
+  "ids": [
+   "expanded_major_sections_are_not_contradictory",
+   "expanded_summary_uses_same_scope_as_details",
+   "expanded_json_source_lists_do_not_replace_row_trace",
+   "expanded_summary_is_reconcilable_to_details",
+   "forecast_missing_fields_are_not_inferred_from_context",
+   "forecast_rows_bind_metric_period_and_source",
+   "forecast_source_trace_preserves_table_or_section_origin",
+   "metadata_summarizes_normalization_contract",
+   "source_trace_is_visible",
+   "workbook_matches_forecast_deliverable"
+  ]
+ },
+ "final_score": {
+  "score": 96.3,
+  "low": null,
+  "high": null
+ },
+ "formal_combined": null,
+ "judge_status": "not_frozen",
+ "rule_status": "checked",
+ "group": "workbuddy",
+ "lane": "pilot_candidate",
+ "script_files": [
+  "script/local_verdict.json",
+  "script/diagnostic.json"
+ ],
+ "judge_files": [
+  "judge/kimi.json",
+  "judge/glm.json",
+  "judge/coverage.json"
+ ]
+}

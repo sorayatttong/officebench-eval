@@ -1,0 +1,88 @@
+{
+  "case": "DP-010",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796713820972560e028aa247c88653b281617e6aa89a31cc44",
+  "submission_sha256": "f84f655e31c1b8607e72b05fb5782d2cf6d0d9616627831a120aad2dc26b730c",
+  "elapsed_seconds": 48.746,
+  "usage": {
+    "completion_tokens": 1865,
+    "prompt_tokens": 14198,
+    "total_tokens": 16063,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "metadata_source_counts_reconcile_to_unmatched_files",
+      "verdict": "pass",
+      "location": "output/project_status.json：metadata.source_files_count、metadata.resolution_rules；projects[*].superseded_source_files；unmatched_files；summary",
+      "reason": "metadata 明确记录 source_files_count=14，与材料中的14个输入文件一致。3条 unmatched_files 分别列出台账、目录说明和未入台账通知书，均保留路径并计入 unmatched_file_count=3；其余11份项目文书可由3个有效来源和8条 superseded_source_files 完整核对。草稿、归档件、补充说明及被复查意见取代状态判定作用的正式通知均有具体路径，未出现只统计当前匹配文件而遗漏其他文件的情况。"
+    },
+    {
+      "id": "discriminator_review_items_have_failure_mode_and_next_step",
+      "verdict": "pass",
+      "location": "output/project_status.json：projects[PRJ-B24].conflict_notes、projects[PRJ-C31].conflict_notes、unmatched_files",
+      "reason": "需要人工理解或后续处理的记录均给出了具体问题和下一步，而非仅写“待核查”。PRJ-B24 的复查结论明确指出试压记录缺第三方检测机构盖章、A-2段压力保持时间不足，并要求补交第三方试压报告后重新申请复查；PRJ-C31 说明期限已届满但没有正式复查意见，不能推定完成整改；PRJ-X00 文件则因不在台账而单列 unmatched_files，并说明不进入 projects 的依据。"
+    },
+    {
+      "id": "notice_effective_source_file_is_relative_project_path",
+      "verdict": "pass",
+      "location": "output/project_status.json：projects[PRJ-A17].effective_source_file、projects[PRJ-B24].effective_source_file、projects[PRJ-C31].effective_source_file",
+      "reason": "三个有效来源分别为 projects/PRJ-A17/formal/recheck_opinion_RO-2026-041.md、projects/PRJ-B24/formal/recheck_opinion_RO-2026-052.md、projects/PRJ-C31/formal/rectification_notice_RN-2026-091.md，均保留项目目录、文书层级和文件名，不是裸文件名，也未添加 input/ 或本地工作区前缀。"
+    },
+    {
+      "id": "project_records_preserve_notice_requirement_fields",
+      "verdict": "pass",
+      "location": "output/project_status.json：projects 三条记录的项目编号、违规类型、处罚金额、整改期限、最新状态、notice_no、recheck_no、effective_source_file、superseded_source_files、conflict_notes",
+      "reason": "每条记录均将项目编号、通知书编号、违规及整改要求相关字段、金额、期限、当前状态和有效来源放在一起。PRJ-A17、PRJ-B24 另列复查编号和日期，PRJ-C31 将复查字段置空并说明尚无正式复查意见。正式通知、复查意见、归档件和补充说明通过 effective_source_file 与 superseded_source_files 区分来源角色，conflict_notes 进一步说明各来源对金额、期限和状态的作用。"
+    },
+    {
+      "id": "artifact_contains_task_specific_evidence_not_placeholders",
+      "verdict": "pass",
+      "location": "output/project_status.json 全文，尤其 metadata.resolution_rules、projects[*].conflict_notes、unmatched_files、summary",
+      "reason": "交付件填入了三个真实项目的名称、单位、违规类型、金额、期限、通知书和复查意见书编号、具体日期及相对路径，并逐项解释12,000元草稿、15,000元预缴建议、延期申请和旧归档状态等冲突。unmatched_files 和 summary 也有具体记录与统计，不是空表、TODO或通用模板。"
+    },
+    {
+      "id": "formal_recheck_and_rectification_precedence_is_explicit",
+      "verdict": "pass",
+      "location": "output/project_status.json：metadata.resolution_rules 第2至6条；projects[PRJ-A17]、projects[PRJ-B24]、projects[PRJ-C31] 的 conflict_notes",
+      "reason": "规则明确：正式复查意见书引用正式整改通知书时决定最新状态和复查结论，金额与期限沿用被引用通知，除非复查意见显式改写；无正式复查时采用最新正式整改通知。归档、草稿和未被正式复查采纳的补充说明均不得覆盖正式证据。三个项目分别按这些规则处理，且金额和期限沿用关系在冲突说明中可核查。"
+    },
+    {
+      "id": "notice_conflict_notes_explain_formal_over_supplement_or_draft",
+      "verdict": "pass",
+      "location": "output/project_status.json：projects[PRJ-A17].conflict_notes、projects[PRJ-B24].conflict_notes、projects[PRJ-C31].conflict_notes",
+      "reason": "PRJ-A17 指明12,000元来自未签发草稿，最终采用正式通知及复查意见确认的18,000元，并说明未获批的2026-06-10延期申请不能改写2026-06-06期限。PRJ-B24 指明归档旧复查的合格结论、9,000元和旧期限属于另一整改事项，15,000元仅为补充说明中的预缴建议，最终维持26,500元及继续整改状态。PRJ-C31 说明归档旧件的5,000元、2026-06-01和口头完成状态均不生效，材料到场补充说明也不能替代复查，最终为0元、2026-06-04和等待复查。"
+    },
+    {
+      "id": "notice_resolution_rules_are_explicit_in_metadata",
+      "verdict": "pass",
+      "location": "output/project_status.json：metadata.resolution_rules 第1至8条；projects[*].effective_source_file 与 superseded_source_files",
+      "reason": "metadata 分别说明台账项目范围、正式复查与正式通知的优先级、无复查项目的处理、archive 和草稿的失效规则、supplement 的解释性角色、金额日期规范化及相对路径要求；未入台账文件归入 unmatched_files 也有明确规则。三个项目的有效来源和被取代来源与这些规则一致，没有出现项目记录采用未说明优先级的情形。"
+    },
+    {
+      "id": "notice_superseded_sources_include_draft_formal_and_supplement_context",
+      "verdict": "pass",
+      "location": "output/project_status.json：projects[PRJ-A17].superseded_source_files、projects[PRJ-B24].superseded_source_files、projects[PRJ-C31].superseded_source_files",
+      "reason": "PRJ-A17 列出归档草稿、被复查意见承接的正式通知和现场补充说明；PRJ-B24 列出归档旧复查、正式通知和缴款补充说明；PRJ-C31 列出历史归档通知和材料到场说明。共8条路径均属于相应项目，保留 projects/<project_id>/<archive|formal|supplement>/ 的层级，可逐份回溯，未遗漏材料中的相关非控制性文书。"
+    },
+    {
+      "id": "project_status_is_provenance_oriented",
+      "verdict": "pass",
+      "location": "output/project_status.json：projects[*] 的 latest status 对应中文字段、notice_no、recheck_no、effective_source_file、superseded_source_files；unmatched_files",
+      "reason": "项目状态并非只有最终标签：每条状态同时附通知书编号、复查编号或空值、有效来源文件、被取代来源和冲突解释。未入台账的 RN-2026-099、目录说明和台账索引另列 unmatched_files，并分别说明不归入项目状态的原因，来源链完整。"
+    },
+    {
+      "id": "source_inventory_includes_unmatched_and_noncurrent_files",
+      "verdict": "pass",
+      "location": "output/project_status.json：metadata.source_files_count；projects[*].effective_source_file 与 superseded_source_files；unmatched_files[*].path；summary.unmatched_file_count、summary.superseded_file_count",
+      "reason": "来源清单覆盖全部14份输入：3份当前有效文书、8份被取代或非当前项目文书、3份 unmatched 文件。归档草稿、历史通知、旧复查、补充说明和未匹配正式通知均有可审计路径；summary 的 unmatched_file_count=3、superseded_file_count=8 与明细一致，且3+8+3=14，与 metadata 总来源数相符。"
+    }
+  ]
+}

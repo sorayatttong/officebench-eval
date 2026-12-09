@@ -1,0 +1,38 @@
+{
+  "case": "WS-129",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "items": [
+    {
+      "id": "WS-129-J02",
+      "verdict": "fail",
+      "location": "交付文件 bibtex.txt 第20-25行；原始材料 bibtex(3).txt 第1-6行；原始材料 bibtex(1).txt 第1-11行",
+      "reason": "评分点要求记录来自 bibtex(1).txt，但该文件实际包含的是 FaithfulnessofCOT 记录；bae2023earlyexit 实际位于 bibtex(3).txt。虽然交付文件 bibtex.txt 第20-25行包含 bae2023earlyexit，但其来源与评分点指定来源不符，因此按指定评分点判为 fail。"
+    },
+    {
+      "id": "WS-129-J04",
+      "verdict": "fail",
+      "location": "交付文件 bibtex.txt 第45-51行；原始材料 bibtex(5).txt 第1-7行；原始材料 bibtex(3).txt 第1-6行",
+      "reason": "评分点要求记录来自 bibtex(3).txt，但该文件实际包含的是 bae2023earlyexit 记录；wang2022selfconsistency 实际位于 bibtex(5).txt。交付文件 bibtex.txt 第45-51行虽包含 wang2022selfconsistency，但来源与评分点指定来源不符，因此按指定评分点判为 fail。"
+    },
+    {
+      "id": "WS-129-J07",
+      "verdict": "fail",
+      "location": "交付文件 bibtex.txt 第1-11行；原始材料 bibtex(1).txt 第1-11行；原始材料 bibtex(5).txt 第1-7行",
+      "reason": "评分点要求记录来自 bibtex(5).txt，但该文件实际包含的是 wang2022selfconsistency 记录；FaithfulnessofCOT 实际位于 bibtex(1).txt。交付文件 bibtex.txt 第1-11行虽包含 FaithfulnessofCOT，但来源与评分点指定来源不符，因此按指定评分点判为 fail。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 477,
+    "prompt_tokens": 2197,
+    "total_tokens": 2674,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "elapsed_seconds": 7.827,
+  "attempts": []
+}

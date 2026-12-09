@@ -1,0 +1,18 @@
+{
+  "id": "excel_009",
+  "group": "docops",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/excel_009_body_style_consistency_seed.xlsx": "51a540407337e7cafe4736c043f1855bdd53171d1fb48dd13538e0f472b76ba9"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 1,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 3.564
+}

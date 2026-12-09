@@ -1,0 +1,18 @@
+{
+  "id": "excelxr_003",
+  "group": "docops",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/excelxr_003_rfp_traceability_matrix_from_rfp_and_outline_seed.xlsx": "02a147f3964209453c5697293c40b3f6e8dcc3353c304e35d9e88ce26d478fca"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 1,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 2.974
+}

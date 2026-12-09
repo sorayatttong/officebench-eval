@@ -1,0 +1,28 @@
+{
+  "case": "E2-033",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718295583e9038f11093823e26b5d7613430baa41766335",
+  "submission_sha256": "03c5fcb559024f60b4d4651d15adc36f1caede1b1b5d20445d02ee343ca5257d",
+  "elapsed_seconds": 5.375,
+  "usage": {
+    "completion_tokens": 136,
+    "prompt_tokens": 8015,
+    "total_tokens": 8151,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-033-R01",
+      "verdict": "pass",
+      "location": "edited.pptx 第1页对象4；并与 input.pptx 第1页对象4及第1—15页全部提取内容对照",
+      "reason": "题面要求仅将封面标题“退款复盘”改为“零售退款复盘”，其他内容不动。交付件第1页对象4已准确显示“零售退款复盘”，未留下旧标题；第1页对象5—10及其余各页文本、表格、图表缓存和已提取颜色信息均与原件一致，未见保留内容被改变。"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "pdf_010",
+  "group": "docops",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/pdf_010_appendix_delete_seed.pdf": "5c192de454b1e0e9a5a8cdeeaa860a10425ccc373b2ef7486d6acde1ec8fe8a9"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 1,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 3.403
+}

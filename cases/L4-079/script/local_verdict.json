@@ -1,0 +1,33 @@
+{
+  "status": "fail",
+  "log": ".F.F.                                                                    [100%]\n=================================== FAILURES ===================================\n______________________ test_minutes_structure_and_content ______________________\n<replay>/tests/test_outputs.py:270: in test_minutes_structure_and_content\n    assert _para_highlighted(_watch_item_paragraph(doc)), 'Expected highlighted Watch item paragraph'\nE   AssertionError: Expected highlighted Watch item paragraph\nE   assert False\nE    +  where False = _para_highlighted(<docx.text.paragraph.Paragraph object at 0x10c196c50>)\nE    +    where <docx.text.paragraph.Paragraph object at 0x10c196c50> = _watch_item_paragraph(<docx.document.Document object at 0x10c100b90>)\n_________________ test_register_workbook_structure_and_values __________________\n<replay>/tests/test_outputs.py:291: in test_register_workbook_structure_and_values\n    _assert_source_motion_check_formula(ws[cell].value, int(cell[1:]), cell)\n<replay>/tests/test_outputs.py:236: in _assert_source_motion_check_formula\n    assert f'F{row}' in norm, f'{label}: formula must check source motion cell F{row}, found {formula!r}'\nE   AssertionError: G2: formula must check source motion cell F2, found '=IF($E2=\"Watch\",\"Counsel review required\",\"Standard follow-up\")'\nE   assert 'F2' in '=IF($E2=\"WATCH\",\"COUNSELREVIEWREQUIRED\",\"STANDARDFOLLOW-UP\")'\n- generated xml file: <replay>/result.xml -\n=========================== short test summary info ============================\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_minutes_structure_and_content\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_register_workbook_structure_and_values\n2 failed, 3 passed in 1.58s\n",
+  "checks": [
+    {
+      "name": "test_outputs_exist",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_minutes_structure_and_content",
+      "verdict": "fail",
+      "detail": "AssertionError: Expected highlighted Watch item paragraph\nassert False\n +  where False = _para_highlighted(<docx.text.paragraph.Paragraph object at 0x10c196c50>)\n +    where <docx.text.paragraph.Paragraph object at 0x10c196c50> = _watch_item_paragraph(<docx.document.Document object at 0x10c100b90>)\n<replay>/tests/test_outputs.py:270: in test_minutes_structure_and_content\n    assert _para_highlighted(_watch_item_paragraph(doc)), 'Expected highlighted Watch item paragraph'\nE   AssertionError: Expected highlighted Watch item paragraph\nE   assert False\nE    +  where False = _para_highlighted(<docx.text.paragraph.Paragraph object at 0x10c196c50>)\nE    +    where <docx.text.paragraph.Paragraph object at 0x10c196c50> = _watch_item_paragraph(<docx.document.Document object at 0x10c100b90>)"
+    },
+    {
+      "name": "test_minutes_tables",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_register_workbook_structure_and_values",
+      "verdict": "fail",
+      "detail": "AssertionError: G2: formula must check source motion cell F2, found '=IF($E2=\"Watch\",\"Counsel review required\",\"Standard follow-up\")'\nassert 'F2' in '=IF($E2=\"WATCH\",\"COUNSELREVIEWREQUIRED\",\"STANDARDFOLLOW-UP\")'\n<replay>/tests/test_outputs.py:291: in test_register_workbook_structure_and_values\n    _assert_source_motion_check_formula(ws[cell].value, int(cell[1:]), cell)\n<replay>/tests/test_outputs.py:236: in _assert_source_motion_check_formula\n    assert f'F{row}' in norm, f'{label}: formula must check source motion cell F{row}, found {formula!r}'\nE   AssertionError: G2: formula must check source motion cell F2, found '=IF($E2=\"Watch\",\"Counsel review required\",\"Standard follow-up\")'\nE   assert 'F2' in '=IF($E2=\"WATCH\",\"COUNSELREVIEWREQUIRED\",\"STANDARDFOLLOW-UP\")'"
+    },
+    {
+      "name": "test_cross_output_action_consistency",
+      "verdict": "pass",
+      "detail": ""
+    }
+  ],
+  "native_assertion_bundle": true,
+  "detail": "原版验证器 5 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+}

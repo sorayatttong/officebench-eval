@@ -1,0 +1,45 @@
+{
+  "status": "pass",
+  "checks": [
+    {
+      "rule": "S01",
+      "source": "科研绘图图标 (1).png",
+      "evidence": "科研绘图图标/问号-气泡.png",
+      "expected": "25922e9f59cc3712b25fefc8f32b796508df5e60f6dd4b457791a764b3622ae6",
+      "actual": "25922e9f59cc3712b25fefc8f32b796508df5e60f6dd4b457791a764b3622ae6",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "科研绘图图标 (2).png",
+      "evidence": "科研绘图图标/问号-人.png",
+      "expected": "3d8aeac09388b84f8813acaed7db796b76244c09e056108ae6791a5f6279e252",
+      "actual": "3d8aeac09388b84f8813acaed7db796b76244c09e056108ae6791a5f6279e252",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "科研绘图图标 (3).png",
+      "evidence": "科研绘图图标/表格-绿色.png",
+      "expected": "d31faf9d57ab257e9744cf2371d7aa007112692bf82a7fb22bf6598b6e54255c",
+      "actual": "d31faf9d57ab257e9744cf2371d7aa007112692bf82a7fb22bf6598b6e54255c",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "科研绘图图标 (4).png",
+      "evidence": "科研绘图图标/表格-蓝色.png",
+      "expected": "bcb815138c03fc3f3a89afbf283816fd6a885d2d0db705c3326af22a6e19472d",
+      "actual": "bcb815138c03fc3f3a89afbf283816fd6a885d2d0db705c3326af22a6e19472d",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "科研绘图图标.png",
+      "evidence": "科研绘图图标/问号-灯泡.png",
+      "expected": "3da594ab0c3cdb5012a15c2737d53d9416989b5e192e7d1f1fefad0121fbee0d",
+      "actual": "3da594ab0c3cdb5012a15c2737d53d9416989b5e192e7d1f1fefad0121fbee0d",
+      "verdict": "pass"
+    }
+  ]
+}

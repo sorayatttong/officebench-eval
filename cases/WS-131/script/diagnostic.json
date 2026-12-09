@@ -1,0 +1,18 @@
+{
+  "id": "WS-131",
+  "group": "workspace",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "output.md": "72de7bade05382fd3a0313d717cd49990aa047b777f330d1737f4374aa1fef38"
+  },
+  "capture_status": "verified",
+  "rule_status": "missing",
+  "passed": null,
+  "checks": null,
+  "detail": "backup",
+  "elapsed_seconds": 0.025
+}

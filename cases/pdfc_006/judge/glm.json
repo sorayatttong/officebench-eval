@@ -1,0 +1,28 @@
+{
+ "case": "pdfc_006",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "02179671620012138521d8aeb1173234c174f01c4d2f3c16e10d0",
+ "submission_sha256": "ecbce5fe2f247bece2125d0de93be6675ba792bb31e78e4e671df88e0ff477f1",
+ "elapsed_seconds": 2.214,
+ "usage": {
+  "completion_tokens": 90,
+  "prompt_tokens": 1009,
+  "total_tokens": 1099,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "pdfc_006-J01",
+   "verdict": "pass",
+   "location": "交付 PDF 第1页第4段（原目标段落位置）",
+   "reason": "交付将原句改写为“The supplier has again missed two promised dates, and the team is increasingly frustrated.”，语气更正式，保留了供应商两次错过承诺日期、团队不满的事件与状态，未加入新承诺或改变因果含义。"
+  }
+ ]
+}

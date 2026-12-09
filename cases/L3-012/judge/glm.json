@@ -1,0 +1,28 @@
+{
+ "case": "L3-012",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "021796716062182387f6448b05c0841f65d41c4cef73388e8cf9c",
+ "submission_sha256": "462431b5a0bc402b942273661c2edf50959a557dec326a57cb91c7b1924cc2b9",
+ "elapsed_seconds": 4.865,
+ "usage": {
+  "completion_tokens": 274,
+  "prompt_tokens": 6799,
+  "total_tokens": 7073,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 16
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "L3-012-J01",
+   "verdict": "pass",
+   "location": "Summary!B5:B15、Branch Assignments!F2:F7、Medical Plan!E2、Communications Plan!B4、Incident Objectives!C6/D6、Organization Assignments!B3",
+   "reason": "汇总公式引用语义正确：Summary!B5=COUNTA('Branch Assignments'!A2:A7) 统计分支数，B6/B7/B8 分别汇总 Field Teams、Support Staff、Total Staff，B10/B11 引用 Medical Plan 的资产与 Capacity，B12-B14 引用 Communications Plan 的 Channel 与 Priority，B15 统计 Correction Log 已应用项，均与分表字段一致。更正项全量落地且口径统一：North Cooling Center（Incident Objectives!C6、Branch Assignments!C2/C6、Medical Plan!B2）、Marisol Silva（Organization Assignments!B3）、Medical（Incident Objectives!D6、Branch Assignments!B6）、TAC-7（Communications Plan!B4）、1900（Medical Plan!E2），各分表与汇总均无旧口径残留。"
+  }
+ ]
+}

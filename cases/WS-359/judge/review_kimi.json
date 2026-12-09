@@ -1,0 +1,38 @@
+{
+  "case": "WS-359",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "items": [
+    {
+      "id": "WS-359-J11",
+      "verdict": "evidence_error",
+      "location": "原始材料 _医疗器械分类目录_70_.xlsx Sheet1 与交付 医疗器械分类汇总表.xlsx 第5行",
+      "reason": "题面要求核对05放射治疗器械9款产品的管理类别统计，交付中E5=9、H5=9显示该类全部计为Ⅲ类，但原始材料仅提供各文件Sheet1的表头（A1=序号）及首行填充色，未含任何产品条目级数据（一级类别、管理类别字段），无法验证统计是否准确。缺少原始明细数据。"
+    },
+    {
+      "id": "WS-359-J13",
+      "verdict": "evidence_error",
+      "location": "原始材料 _医疗器械分类目录_21_.xlsx 等各 Sheet1 与交付 医疗器械分类汇总表.xlsx 第6行",
+      "reason": "交付中F6=2显示17口腔科器械统计为2个Ⅰ类产品，但原始材料各文件仅含表头行（A1=序号）与填充色信息，无产品条目的类别与管理级别明细，无法核对2这一数字是否准确。缺少原始明细数据。"
+    },
+    {
+      "id": "WS-359-J14",
+      "verdict": "evidence_error",
+      "location": "原始材料 _医疗器械分类目录_75_.xlsx 等各 Sheet1 与交付 医疗器械分类汇总表.xlsx 第8行",
+      "reason": "交付中H8=1显示20中医器械统计为1个Ⅲ类产品，但原始材料仅提供表头（A1=序号）及单元格填充色，未含任何逐条产品的管理类别信息，无法验证统计准确性。缺少原始明细数据。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 361,
+    "prompt_tokens": 2103,
+    "total_tokens": 2464,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "elapsed_seconds": 9.669,
+  "attempts": []
+}

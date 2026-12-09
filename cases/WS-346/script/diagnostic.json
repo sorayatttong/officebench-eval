@@ -1,0 +1,18 @@
+{
+  "id": "WS-346",
+  "group": "workspace",
+  "scene": "数据分析",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "固定资产全流程管理闭环表格.csv": "6542e7bcee5f0d9aa259ca9062732c24b372a3b0ecee3a6816966a879487645c"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked",
+  "passed": 2,
+  "checks": 2,
+  "detail": null,
+  "elapsed_seconds": 0.053
+}

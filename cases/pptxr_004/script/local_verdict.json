@@ -1,0 +1,5 @@
+{
+  "status": "fail",
+  "log": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/var/folders/3y/8chyvg8x3jb80qq5nmc2tgwh0000gn/T/officebench-docops-n_svb6fl/test_outputs.py\", line 456, in test_semantic_verifier\n    verify_ppt()\n  File \"/var/folders/3y/8chyvg8x3jb80qq5nmc2tgwh0000gn/T/officebench-docops-n_svb6fl/test_outputs.py\", line 385, in verify_ppt\n    assert actual == expected, (\n           ^^^^^^^^^^^^^^^^^^\nAssertionError: Unexpected table cell on Owner Escalations[1,0]: 'A'\n",
+  "native_assertion_bundle": true
+}

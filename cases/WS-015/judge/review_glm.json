@@ -1,0 +1,26 @@
+{
+  "case": "WS-015",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "WS-015-J01",
+      "verdict": "pass",
+      "location": "交付件《财务报表 - 重点支出分析简版.xlsx》工作表“重点支出分析”A2；工作表“每月营业费用”A2",
+      "reason": "交付在“重点支出分析”A2明确引用《4财务报表-收入支出看板.xlsx》Expense Details 工作表（C列支出项目、E列金额）和《5财务报表-收入支出利润表_可视化图表_.xlsx》Income Expense Details 工作表（Category=Expense 部分的 D 列项目、E 列金额），并在“每月营业费用”A2引用《6财务报表-收支数据可视化图表.xlsx》Sheet1 的 Operating Expense 列；且交付数据（如看板 Project 2=534、营业费用各月 200/300/400…合计 2800）与原始材料一致，表明三个源文件均被成功定位并读取。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 270,
+    "prompt_tokens": 13821,
+    "total_tokens": 14091,
+    "prompt_tokens_details": {
+      "cached_tokens": 13312
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 61
+    }
+  },
+  "elapsed_seconds": 5.156,
+  "attempts": []
+}

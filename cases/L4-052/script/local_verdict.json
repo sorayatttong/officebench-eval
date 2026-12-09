@@ -1,0 +1,28 @@
+{
+  "status": "pass",
+  "log": "....                                                                     [100%]\n- generated xml file: <replay>/result.xml -\n4 passed in 4.87s\n",
+  "checks": [
+    {
+      "name": "test_outputs_exist",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_pdf_binder_content_and_outline",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_tracker_structure_and_values",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_cross_output_consistency",
+      "verdict": "pass",
+      "detail": ""
+    }
+  ],
+  "native_assertion_bundle": true,
+  "detail": "原版验证器 4 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+}

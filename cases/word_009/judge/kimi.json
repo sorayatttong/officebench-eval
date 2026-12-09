@@ -1,0 +1,28 @@
+{
+  "case": "word_009",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217967183055719ef299c750278aff859a2ad68462f46ab47051",
+  "submission_sha256": "0a1c6457aa3addb217846f62b36ad0b9a4105494873c3051f5f12a23ebc3d16d",
+  "elapsed_seconds": 34.551,
+  "usage": {
+    "completion_tokens": 217,
+    "prompt_tokens": 1105,
+    "total_tokens": 1322,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "word_009-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/word_009_clause_highlighting_seed.docx，第4行“Critical: Supplier may suspend service after two unpaid invoices.”和第6行“Critical: Customer data may not be transferred outside the named region without approval.”；查找范围为该交付文档的高亮或强调格式记录",
+      "reason": "原题要求仅对明确标记为 Critical 的行进行视觉高亮，并交付正确高亮的 .docx 文档。现有交付件提取仅显示正文文字，且与原始材料的7行文字一致，未提供任何高亮、底纹或其他强调格式信息，因此无法判断第4行和第6行是否已高亮，也无法排除其他行被过度高亮。需要交付文档的格式提取结果（如各段落或文本 run 的 highlight/shading 属性）才能判定。"
+    }
+  ]
+}

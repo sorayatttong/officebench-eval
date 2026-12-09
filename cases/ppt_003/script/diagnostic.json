@@ -1,0 +1,18 @@
+{
+  "id": "ppt_003",
+  "group": "docops",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/ppt_003_theme_transfer_seed.pptx": "874981309235a9b414aca8123d58895c9b359c5771946d14794950895932ee56"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 0,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 4.08
+}

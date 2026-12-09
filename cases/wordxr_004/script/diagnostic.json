@@ -1,0 +1,18 @@
+{
+  "id": "wordxr_004",
+  "group": "docops",
+  "scene": "智能写作",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/wordxr_004_mou_template_scope_term_and_contacts_seed.docx": "68cd1d62c666ed9c6ad3de03797ac33ea445897fde4da10d3442e55b9e8b4bbf"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 1,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 4.001
+}

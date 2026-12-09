@@ -1,0 +1,26 @@
+{
+  "case": "excel_006",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "excel_006-J01",
+      "verdict": "pass",
+      "location": "交付件 /root/submission/excel_006_summary_generation_seed.xlsx 工作表 Executive Summary A5、A6、A7",
+      "reason": "三条摘要分别对应可由多条记录支撑的主题：A5 文档控制类合并 Paperwork 两条（Incident Log 第2、7行）与 Comms 一条（第5行），共3条记录；A6 调度类对应第3、6行两条 Scheduling 记录；A7 聚焦高严重度事件在 Store 1 与 Store 3 的分布（第2、4、6行三条 High 记录），均有日志支撑。三条主题相互区分，未逐行摘抄原文，也未把单一事件扩写为普遍结论（A7 中工程师不可用仅作为 High 事件的例证，主结论基于三条 High 记录的站点分布）。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 376,
+    "prompt_tokens": 2086,
+    "total_tokens": 2462,
+    "prompt_tokens_details": {
+      "cached_tokens": 1984
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 170
+    }
+  },
+  "elapsed_seconds": 6.951,
+  "attempts": []
+}

@@ -1,0 +1,28 @@
+{
+  "case": "pdf_008",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718260532a5f7f353bde1da5db62ca0b3bf37282ea20e4f",
+  "submission_sha256": "57d18b0a6cc8523e21b76aa636caf0cc6de8295d4f4759f173e52b443130a63b",
+  "elapsed_seconds": 5.324,
+  "usage": {
+    "completion_tokens": 209,
+    "prompt_tokens": 1187,
+    "total_tokens": 1396,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pdf_008-R01",
+      "verdict": "evidence_error",
+      "location": "题面 Single-Step Benchmark Instruction；交付文件 /root/submission/pdf_008_milestone_layout_control_seed.pdf 第1页（现有提取文本仅含标题、三个里程碑框文字及说明文字）",
+      "reason": "题面要求将三个里程碑框重排为标题下方等间距的一行，且不改框内文字。现有文本提取显示交付件保留了“Milestone 1 / Freeze scope / and confirm owners”“Milestone 2 / Run pilot / collect defects / triage fixes”“Milestone 3 / Publish / client-ready pack”等文字，但文本提取不包含三个框的坐标、尺寸、间距或是否位于同一水平行的信息，因此无法判定几何对齐与等间距要求是否落实。需要交付 PDF 第1页三个框及其文字的位置坐标或带坐标的版面提取结果；仅凭现有证据不能判定 pass 或 fail。"
+    }
+  ]
+}

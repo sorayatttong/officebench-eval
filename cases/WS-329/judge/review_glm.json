@@ -1,0 +1,26 @@
+{
+  "case": "WS-329",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "WS-329-J01",
+      "verdict": "pass",
+      "location": "公司薪酬数据汇总核对及优化建议清单.xlsx 工作表「1_年度表A_2020-2024」A6:M11（2021–2024年对应第8–11行）",
+      "reason": "该汇总工作表完整包含2021–2024共4个年度数据（A8=2021、A9=2022、A10=2023、A11=2024），且每行均含年份（A列）、在职人数（B列）、年度薪酬支出（C列）、月均人均薪酬（F列）、公司业绩（G列）、业绩增长%（H列）六列数据，数值与原始年度表口径一致（如2024年：96人、8,487,936元、7,368元、69,046,000元、65.06%），满足评分点要求。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 579,
+    "prompt_tokens": 27580,
+    "total_tokens": 28159,
+    "prompt_tokens_details": {
+      "cached_tokens": 26624
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 373
+    }
+  },
+  "elapsed_seconds": 12.75,
+  "attempts": []
+}

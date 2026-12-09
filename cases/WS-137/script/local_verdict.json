@@ -1,0 +1,1738 @@
+{
+  "status": "pass",
+  "checks": [
+    {
+      "rule": "S01",
+      "source": [
+        "partner_agreement_1.md",
+        "partner_agreement_10.md",
+        "partner_agreement_11.md",
+        "partner_agreement_12.md",
+        "partner_agreement_13.md",
+        "partner_agreement_14.md",
+        "partner_agreement_15.md",
+        "partner_agreement_16.md",
+        "partner_agreement_17.md",
+        "partner_agreement_18.md",
+        "partner_agreement_19.md",
+        "partner_agreement_2.md",
+        "partner_agreement_20.md",
+        "partner_agreement_21.md",
+        "partner_agreement_22.md",
+        "partner_agreement_23.md",
+        "partner_agreement_24.md",
+        "partner_agreement_25.md",
+        "partner_agreement_26.md",
+        "partner_agreement_27.md",
+        "partner_agreement_28.md",
+        "partner_agreement_29.md",
+        "partner_agreement_3.md",
+        "partner_agreement_30.md",
+        "partner_agreement_31.md",
+        "partner_agreement_32.md",
+        "partner_agreement_33.md",
+        "partner_agreement_34.md",
+        "partner_agreement_35.md",
+        "partner_agreement_36.md",
+        "partner_agreement_37.md",
+        "partner_agreement_38.md",
+        "partner_agreement_39.md",
+        "partner_agreement_4.md",
+        "partner_agreement_40.md",
+        "partner_agreement_5.md",
+        "partner_agreement_6.md",
+        "partner_agreement_7.md",
+        "partner_agreement_8.md",
+        "partner_agreement_9.md"
+      ],
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总",
+      "expected": {
+        "1": 1,
+        "10": 1,
+        "11": 1,
+        "12": 1,
+        "13": 1,
+        "14": 1,
+        "15": 1,
+        "16": 1,
+        "17": 1,
+        "18": 1,
+        "19": 1,
+        "2": 1,
+        "20": 1,
+        "21": 1,
+        "22": 1,
+        "23": 1,
+        "24": 1,
+        "25": 1,
+        "26": 1,
+        "27": 1,
+        "28": 1,
+        "29": 1,
+        "3": 1,
+        "30": 1,
+        "31": 1,
+        "32": 1,
+        "33": 1,
+        "34": 1,
+        "35": 1,
+        "36": 1,
+        "37": 1,
+        "38": 1,
+        "39": 1,
+        "4": 1,
+        "40": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 1,
+        "9": 1
+      },
+      "actual": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 1,
+        "9": 1,
+        "10": 1,
+        "11": 1,
+        "12": 1,
+        "13": 1,
+        "14": 1,
+        "15": 1,
+        "16": 1,
+        "17": 1,
+        "18": 1,
+        "19": 1,
+        "20": 1,
+        "21": 1,
+        "22": 1,
+        "23": 1,
+        "24": 1,
+        "25": 1,
+        "26": 1,
+        "27": 1,
+        "28": 1,
+        "29": 1,
+        "30": 1,
+        "31": 1,
+        "32": 1,
+        "33": 1,
+        "34": 1,
+        "35": 1,
+        "36": 1,
+        "37": 1,
+        "38": 1,
+        "39": 1,
+        "40": 1
+      },
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_1.md:5",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:2 合作伙伴公司名称",
+      "expected": "Partner_1_Company",
+      "actual": "Partner_1_Company",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_1.md:8",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:2 协议期限",
+      "expected": 12.0,
+      "actual": 12.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_1.md:25",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:2 推荐佣金",
+      "expected": 24.0,
+      "actual": 24.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_1.md:26",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:2 最小订单价值",
+      "expected": 2526000.0,
+      "actual": 2526000.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_1.md:37",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:2 年度承诺金额",
+      "expected": 254680000.0,
+      "actual": 254680000.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_2.md:5",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:3 合作伙伴公司名称",
+      "expected": "Partner_2_Company",
+      "actual": "Partner_2_Company",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_2.md:8",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:3 协议期限",
+      "expected": 12.0,
+      "actual": 12.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_2.md:25",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:3 推荐佣金",
+      "expected": 38.0,
+      "actual": 38.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_2.md:26",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:3 最小订单价值",
+      "expected": 3122200.0,
+      "actual": 3122200.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_2.md:37",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:3 年度承诺金额",
+      "expected": 177030000.0,
+      "actual": 177030000.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_3.md:5",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:4 合作伙伴公司名称",
+      "expected": "Partner_3_Company",
+      "actual": "Partner_3_Company",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_3.md:8",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:4 协议期限",
+      "expected": 12.0,
+      "actual": 12.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_3.md:25",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:4 推荐佣金",
+      "expected": 29.0,
+      "actual": 29.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_3.md:26",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:4 最小订单价值",
+      "expected": 1000500.0,
+      "actual": 1000500.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_3.md:37",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:4 年度承诺金额",
+      "expected": 131940000.0,
+      "actual": 131940000.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_4.md:5",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:5 合作伙伴公司名称",
+      "expected": "Partner_4_Company",
+      "actual": "Partner_4_Company",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_4.md:8",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:5 协议期限",
+      "expected": 12.0,
+      "actual": 12.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_4.md:25",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:5 推荐佣金",
+      "expected": 34.0,
+      "actual": 34.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_4.md:26",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:5 最小订单价值",
+      "expected": 232400.0,
+      "actual": 232400.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_4.md:37",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:5 年度承诺金额",
+      "expected": 118310000.0,
+      "actual": 118310000.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_5.md:5",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:6 合作伙伴公司名称",
+      "expected": "Partner_5_Company",
+      "actual": "Partner_5_Company",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_5.md:8",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:6 协议期限",
+      "expected": 12.0,
+      "actual": 12.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_5.md:25",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:6 推荐佣金",
+      "expected": 21.0,
+      "actual": 21.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_5.md:26",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:6 最小订单价值",
+      "expected": 2240100.0,
+      "actual": 2240100.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_5.md:37",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:6 年度承诺金额",
+      "expected": 290200000.0,
+      "actual": 290200000.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_6.md:5",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:7 合作伙伴公司名称",
+      "expected": "Partner_6_Company",
+      "actual": "Partner_6_Company",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_6.md:8",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:7 协议期限",
+      "expected": 12.0,
+      "actual": 12.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_6.md:25",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:7 推荐佣金",
+      "expected": 26.0,
+      "actual": 26.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_6.md:26",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:7 最小订单价值",
+      "expected": 2130700.0,
+      "actual": 2130700.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_6.md:37",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:7 年度承诺金额",
+      "expected": 205050000.0,
+      "actual": 205050000.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_7.md:5",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:8 合作伙伴公司名称",
+      "expected": "Partner_7_Company",
+      "actual": "Partner_7_Company",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_7.md:8",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:8 协议期限",
+      "expected": 12.0,
+      "actual": 12.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_7.md:25",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:8 推荐佣金",
+      "expected": 11.0,
+      "actual": 11.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_7.md:26",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:8 最小订单价值",
+      "expected": 2460800.0,
+      "actual": 2460800.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_7.md:37",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:8 年度承诺金额",
+      "expected": 92250000.0,
+      "actual": 92250000.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_8.md:5",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:9 合作伙伴公司名称",
+      "expected": "Partner_8_Company",
+      "actual": "Partner_8_Company",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_8.md:8",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:9 协议期限",
+      "expected": 12.0,
+      "actual": 12.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_8.md:25",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:9 推荐佣金",
+      "expected": 25.0,
+      "actual": 25.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_8.md:26",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:9 最小订单价值",
+      "expected": 2501300.0,
+      "actual": 2501300.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_8.md:37",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:9 年度承诺金额",
+      "expected": 308010000.0,
+      "actual": 308010000.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_9.md:5",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:10 合作伙伴公司名称",
+      "expected": "Partner_9_Company",
+      "actual": "Partner_9_Company",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_9.md:8",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:10 协议期限",
+      "expected": 12.0,
+      "actual": 12.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_9.md:25",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:10 推荐佣金",
+      "expected": 26.0,
+      "actual": 26.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_9.md:26",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:10 最小订单价值",
+      "expected": 2945800.0,
+      "actual": 2945800.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_9.md:37",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:10 年度承诺金额",
+      "expected": 151010000.0,
+      "actual": 151010000.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_10.md:5",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:11 合作伙伴公司名称",
+      "expected": "Partner_10_Company",
+      "actual": "Partner_10_Company",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_10.md:8",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:11 协议期限",
+      "expected": 12.0,
+      "actual": 12.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_10.md:25",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:11 推荐佣金",
+      "expected": 25.0,
+      "actual": 25.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_10.md:26",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:11 最小订单价值",
+      "expected": 2720700.0,
+      "actual": 2720700.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_10.md:37",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:11 年度承诺金额",
+      "expected": 62490000.0,
+      "actual": 62490000.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_11.md:5",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:12 合作伙伴公司名称",
+      "expected": "Partner_11_Company",
+      "actual": "Partner_11_Company",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_11.md:8",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:12 协议期限",
+      "expected": 12.0,
+      "actual": 12.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_11.md:25",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:12 推荐佣金",
+      "expected": 28.0,
+      "actual": 28.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_11.md:26",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:12 最小订单价值",
+      "expected": 2613100.0,
+      "actual": 2613100.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_11.md:37",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:12 年度承诺金额",
+      "expected": 124000000.0,
+      "actual": 124000000.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_12.md:5",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:13 合作伙伴公司名称",
+      "expected": "Partner_12_Company",
+      "actual": "Partner_12_Company",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_12.md:8",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:13 协议期限",
+      "expected": 12.0,
+      "actual": 12.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_12.md:25",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:13 推荐佣金",
+      "expected": 11.0,
+      "actual": 11.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_12.md:26",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:13 最小订单价值",
+      "expected": 2237600.0,
+      "actual": 2237600.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_12.md:37",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:13 年度承诺金额",
+      "expected": 74420000.0,
+      "actual": 74420000.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_13.md:5",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:14 合作伙伴公司名称",
+      "expected": "Partner_13_Company",
+      "actual": "Partner_13_Company",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_13.md:8",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:14 协议期限",
+      "expected": 12.0,
+      "actual": 12.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_13.md:25",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:14 推荐佣金",
+      "expected": 11.0,
+      "actual": 11.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_13.md:26",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:14 最小订单价值",
+      "expected": 79100.0,
+      "actual": 79100.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_13.md:37",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:14 年度承诺金额",
+      "expected": 193610000.0,
+      "actual": 193610000.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_14.md:5",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:15 合作伙伴公司名称",
+      "expected": "Partner_14_Company",
+      "actual": "Partner_14_Company",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_14.md:8",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:15 协议期限",
+      "expected": 12.0,
+      "actual": 12.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_14.md:25",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:15 推荐佣金",
+      "expected": 29.0,
+      "actual": 29.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_14.md:26",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:15 最小订单价值",
+      "expected": 1498000.0,
+      "actual": 1498000.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_14.md:37",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:15 年度承诺金额",
+      "expected": 143280000.0,
+      "actual": 143280000.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_15.md:5",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:16 合作伙伴公司名称",
+      "expected": "Partner_15_Company",
+      "actual": "Partner_15_Company",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_15.md:8",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:16 协议期限",
+      "expected": 12.0,
+      "actual": 12.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_15.md:25",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:16 推荐佣金",
+      "expected": 24.0,
+      "actual": 24.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_15.md:26",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:16 最小订单价值",
+      "expected": 3063600.0,
+      "actual": 3063600.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_15.md:37",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:16 年度承诺金额",
+      "expected": 104650000.0,
+      "actual": 104650000.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_16.md:5",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:17 合作伙伴公司名称",
+      "expected": "Partner_16_Company",
+      "actual": "Partner_16_Company",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_16.md:8",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:17 协议期限",
+      "expected": 12.0,
+      "actual": 12.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_16.md:25",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:17 推荐佣金",
+      "expected": 33.0,
+      "actual": 33.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_16.md:26",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:17 最小订单价值",
+      "expected": 726600.0,
+      "actual": 726600.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_16.md:37",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:17 年度承诺金额",
+      "expected": 37680000.0,
+      "actual": 37680000.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_17.md:5",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:18 合作伙伴公司名称",
+      "expected": "Partner_17_Company",
+      "actual": "Partner_17_Company",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_17.md:8",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:18 协议期限",
+      "expected": 12.0,
+      "actual": 12.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_17.md:25",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:18 推荐佣金",
+      "expected": 26.0,
+      "actual": 26.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_17.md:26",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:18 最小订单价值",
+      "expected": 574600.0,
+      "actual": 574600.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_17.md:37",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:18 年度承诺金额",
+      "expected": 247200000.0,
+      "actual": 247200000.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_18.md:5",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:19 合作伙伴公司名称",
+      "expected": "Partner_18_Company",
+      "actual": "Partner_18_Company",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_18.md:8",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:19 协议期限",
+      "expected": 12.0,
+      "actual": 12.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_18.md:25",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:19 推荐佣金",
+      "expected": 39.0,
+      "actual": 39.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_18.md:26",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:19 最小订单价值",
+      "expected": 679200.0,
+      "actual": 679200.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_18.md:37",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:19 年度承诺金额",
+      "expected": 32870000.0,
+      "actual": 32870000.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_19.md:5",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:20 合作伙伴公司名称",
+      "expected": "Partner_19_Company",
+      "actual": "Partner_19_Company",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_19.md:8",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:20 协议期限",
+      "expected": 12.0,
+      "actual": 12.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_19.md:25",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:20 推荐佣金",
+      "expected": 31.0,
+      "actual": 31.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_19.md:26",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:20 最小订单价值",
+      "expected": 2370300.0,
+      "actual": 2370300.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_19.md:37",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:20 年度承诺金额",
+      "expected": 97460000.0,
+      "actual": 97460000.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_20.md:5",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:21 合作伙伴公司名称",
+      "expected": "Partner_20_Company",
+      "actual": "Partner_20_Company",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_20.md:8",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:21 协议期限",
+      "expected": 12.0,
+      "actual": 12.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_20.md:25",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:21 推荐佣金",
+      "expected": 33.0,
+      "actual": 33.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_20.md:26",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:21 最小订单价值",
+      "expected": 1066400.0,
+      "actual": 1066400.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_20.md:37",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:21 年度承诺金额",
+      "expected": 121120000.0,
+      "actual": 121120000.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_21.md:5",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:22 合作伙伴公司名称",
+      "expected": "Partner_21_Company",
+      "actual": "Partner_21_Company",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_21.md:8",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:22 协议期限",
+      "expected": 12.0,
+      "actual": 12.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_21.md:25",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:22 推荐佣金",
+      "expected": 23.0,
+      "actual": 23.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_21.md:26",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:22 最小订单价值",
+      "expected": 30100.0,
+      "actual": 30100.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_21.md:37",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:22 年度承诺金额",
+      "expected": 215750000.0,
+      "actual": 215750000.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_22.md:5",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:23 合作伙伴公司名称",
+      "expected": "Partner_22_Company",
+      "actual": "Partner_22_Company",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_22.md:8",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:23 协议期限",
+      "expected": 12.0,
+      "actual": 12.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_22.md:25",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:23 推荐佣金",
+      "expected": 16.0,
+      "actual": 16.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_22.md:26",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:23 最小订单价值",
+      "expected": 1585700.0,
+      "actual": 1585700.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_22.md:37",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:23 年度承诺金额",
+      "expected": 217970000.0,
+      "actual": 217970000.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_23.md:5",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:24 合作伙伴公司名称",
+      "expected": "Partner_23_Company",
+      "actual": "Partner_23_Company",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_23.md:8",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:24 协议期限",
+      "expected": 12.0,
+      "actual": 12.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_23.md:25",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:24 推荐佣金",
+      "expected": 15.0,
+      "actual": 15.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_23.md:26",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:24 最小订单价值",
+      "expected": 2205000.0,
+      "actual": 2205000.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_23.md:37",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:24 年度承诺金额",
+      "expected": 50860000.0,
+      "actual": 50860000.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_24.md:5",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:25 合作伙伴公司名称",
+      "expected": "Partner_24_Company",
+      "actual": "Partner_24_Company",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_24.md:8",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:25 协议期限",
+      "expected": 12.0,
+      "actual": 12.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_24.md:25",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:25 推荐佣金",
+      "expected": 16.0,
+      "actual": 16.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_24.md:26",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:25 最小订单价值",
+      "expected": 2152200.0,
+      "actual": 2152200.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_24.md:37",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:25 年度承诺金额",
+      "expected": 138790000.0,
+      "actual": 138790000.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_25.md:5",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:26 合作伙伴公司名称",
+      "expected": "Partner_25_Company",
+      "actual": "Partner_25_Company",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_25.md:8",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:26 协议期限",
+      "expected": 12.0,
+      "actual": 12.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_25.md:25",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:26 推荐佣金",
+      "expected": 12.0,
+      "actual": 12.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_25.md:26",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:26 最小订单价值",
+      "expected": 1950300.0,
+      "actual": 1950300.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_25.md:37",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:26 年度承诺金额",
+      "expected": 90190000.0,
+      "actual": 90190000.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_26.md:5",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:27 合作伙伴公司名称",
+      "expected": "Partner_26_Company",
+      "actual": "Partner_26_Company",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_26.md:8",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:27 协议期限",
+      "expected": 12.0,
+      "actual": 12.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_26.md:25",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:27 推荐佣金",
+      "expected": 33.0,
+      "actual": 33.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_26.md:26",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:27 最小订单价值",
+      "expected": 1992400.0,
+      "actual": 1992400.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_26.md:37",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:27 年度承诺金额",
+      "expected": 276650000.0,
+      "actual": 276650000.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_27.md:5",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:28 合作伙伴公司名称",
+      "expected": "Partner_27_Company",
+      "actual": "Partner_27_Company",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_27.md:8",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:28 协议期限",
+      "expected": 12.0,
+      "actual": 12.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_27.md:25",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:28 推荐佣金",
+      "expected": 11.0,
+      "actual": 11.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_27.md:26",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:28 最小订单价值",
+      "expected": 3191100.0,
+      "actual": 3191100.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_27.md:37",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:28 年度承诺金额",
+      "expected": 27620000.0,
+      "actual": 27620000.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_28.md:5",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:29 合作伙伴公司名称",
+      "expected": "Partner_28_Company",
+      "actual": "Partner_28_Company",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_28.md:8",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:29 协议期限",
+      "expected": 12.0,
+      "actual": 12.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_28.md:25",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:29 推荐佣金",
+      "expected": 14.0,
+      "actual": 14.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_28.md:26",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:29 最小订单价值",
+      "expected": 1300000.0,
+      "actual": 1300000.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_28.md:37",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:29 年度承诺金额",
+      "expected": 245180000.0,
+      "actual": 245180000.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_29.md:5",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:30 合作伙伴公司名称",
+      "expected": "Partner_29_Company",
+      "actual": "Partner_29_Company",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_29.md:8",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:30 协议期限",
+      "expected": 12.0,
+      "actual": 12.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_29.md:25",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:30 推荐佣金",
+      "expected": 14.0,
+      "actual": 14.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_29.md:26",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:30 最小订单价值",
+      "expected": 94000.0,
+      "actual": 94000.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_29.md:37",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:30 年度承诺金额",
+      "expected": 2160000.0,
+      "actual": 2160000.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_30.md:5",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:31 合作伙伴公司名称",
+      "expected": "Partner_30_Company",
+      "actual": "Partner_30_Company",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_30.md:8",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:31 协议期限",
+      "expected": 12.0,
+      "actual": 12.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_30.md:25",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:31 推荐佣金",
+      "expected": 27.0,
+      "actual": 27.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_30.md:26",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:31 最小订单价值",
+      "expected": 2503200.0,
+      "actual": 2503200.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_30.md:37",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:31 年度承诺金额",
+      "expected": 210910000.0,
+      "actual": 210910000.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_31.md:5",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:32 合作伙伴公司名称",
+      "expected": "Partner_31_Company",
+      "actual": "Partner_31_Company",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_31.md:8",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:32 协议期限",
+      "expected": 12.0,
+      "actual": 12.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_31.md:25",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:32 推荐佣金",
+      "expected": 19.0,
+      "actual": 19.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_31.md:26",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:32 最小订单价值",
+      "expected": 1178700.0,
+      "actual": 1178700.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_31.md:37",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:32 年度承诺金额",
+      "expected": 238760000.0,
+      "actual": 238760000.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_32.md:5",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:33 合作伙伴公司名称",
+      "expected": "Partner_32_Company",
+      "actual": "Partner_32_Company",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_32.md:8",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:33 协议期限",
+      "expected": 12.0,
+      "actual": 12.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_32.md:25",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:33 推荐佣金",
+      "expected": 32.0,
+      "actual": 32.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_32.md:26",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:33 最小订单价值",
+      "expected": 3048900.0,
+      "actual": 3048900.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_32.md:37",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:33 年度承诺金额",
+      "expected": 194940000.0,
+      "actual": 194940000.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_33.md:5",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:34 合作伙伴公司名称",
+      "expected": "Partner_33_Company",
+      "actual": "Partner_33_Company",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_33.md:8",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:34 协议期限",
+      "expected": 12.0,
+      "actual": 12.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_33.md:25",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:34 推荐佣金",
+      "expected": 39.0,
+      "actual": 39.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_33.md:26",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:34 最小订单价值",
+      "expected": 2876600.0,
+      "actual": 2876600.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_33.md:37",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:34 年度承诺金额",
+      "expected": 72280000.0,
+      "actual": 72280000.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_34.md:5",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:35 合作伙伴公司名称",
+      "expected": "Partner_34_Company",
+      "actual": "Partner_34_Company",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_34.md:8",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:35 协议期限",
+      "expected": 12.0,
+      "actual": 12.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_34.md:25",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:35 推荐佣金",
+      "expected": 17.0,
+      "actual": 17.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_34.md:26",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:35 最小订单价值",
+      "expected": 2210800.0,
+      "actual": 2210800.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_34.md:37",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:35 年度承诺金额",
+      "expected": 281630000.0,
+      "actual": 281630000.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_35.md:5",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:36 合作伙伴公司名称",
+      "expected": "Partner_35_Company",
+      "actual": "Partner_35_Company",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_35.md:8",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:36 协议期限",
+      "expected": 12.0,
+      "actual": 12.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_35.md:25",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:36 推荐佣金",
+      "expected": 36.0,
+      "actual": 36.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_35.md:26",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:36 最小订单价值",
+      "expected": 2594000.0,
+      "actual": 2594000.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_35.md:37",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:36 年度承诺金额",
+      "expected": 189030000.0,
+      "actual": 189030000.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_36.md:5",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:37 合作伙伴公司名称",
+      "expected": "Partner_36_Company",
+      "actual": "Partner_36_Company",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_36.md:8",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:37 协议期限",
+      "expected": 12.0,
+      "actual": 12.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_36.md:25",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:37 推荐佣金",
+      "expected": 38.0,
+      "actual": 38.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_36.md:26",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:37 最小订单价值",
+      "expected": 833400.0,
+      "actual": 833400.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_36.md:37",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:37 年度承诺金额",
+      "expected": 71840000.0,
+      "actual": 71840000.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_37.md:5",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:38 合作伙伴公司名称",
+      "expected": "Partner_37_Company",
+      "actual": "Partner_37_Company",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_37.md:8",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:38 协议期限",
+      "expected": 12.0,
+      "actual": 12.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_37.md:25",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:38 推荐佣金",
+      "expected": 13.0,
+      "actual": 13.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_37.md:26",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:38 最小订单价值",
+      "expected": 3272200.0,
+      "actual": 3272200.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_37.md:37",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:38 年度承诺金额",
+      "expected": 44210000.0,
+      "actual": 44210000.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_38.md:5",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:39 合作伙伴公司名称",
+      "expected": "Partner_38_Company",
+      "actual": "Partner_38_Company",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_38.md:8",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:39 协议期限",
+      "expected": 12.0,
+      "actual": 12.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_38.md:25",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:39 推荐佣金",
+      "expected": 19.0,
+      "actual": 19.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_38.md:26",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:39 最小订单价值",
+      "expected": 2470900.0,
+      "actual": 2470900.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_38.md:37",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:39 年度承诺金额",
+      "expected": 199680000.0,
+      "actual": 199680000.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_39.md:5",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:40 合作伙伴公司名称",
+      "expected": "Partner_39_Company",
+      "actual": "Partner_39_Company",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_39.md:8",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:40 协议期限",
+      "expected": 12.0,
+      "actual": 12.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_39.md:25",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:40 推荐佣金",
+      "expected": 26.0,
+      "actual": 26.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_39.md:26",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:40 最小订单价值",
+      "expected": 1651900.0,
+      "actual": 1651900.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_39.md:37",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:40 年度承诺金额",
+      "expected": 142420000.0,
+      "actual": 142420000.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_40.md:5",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:41 合作伙伴公司名称",
+      "expected": "Partner_40_Company",
+      "actual": "Partner_40_Company",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_40.md:8",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:41 协议期限",
+      "expected": 12.0,
+      "actual": 12.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_40.md:25",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:41 推荐佣金",
+      "expected": 37.0,
+      "actual": 37.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_40.md:26",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:41 最小订单价值",
+      "expected": 42900.0,
+      "actual": 42900.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "partner_agreement_40.md:37",
+      "evidence": "partner_agreement_summary.xlsx!合作伙伴汇总:41 年度承诺金额",
+      "expected": 282730000.0,
+      "actual": 282730000.0,
+      "verdict": "pass"
+    }
+  ],
+  "unevaluated": [],
+  "detail": ""
+}

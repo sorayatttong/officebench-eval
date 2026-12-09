@@ -1,0 +1,16 @@
+{
+  "status": "pass",
+  "checks": [
+    {
+      "rule": "S01",
+      "source": "行政管理制度3 第21行",
+      "evidence": "员工行为规范手册.doc：手机丢失或换号报前台",
+      "expected": "<= 240分钟",
+      "actual": [
+        "<= 240分钟"
+      ],
+      "verdict": "pass"
+    }
+  ],
+  "detail": null
+}

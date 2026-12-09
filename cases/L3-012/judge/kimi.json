@@ -1,0 +1,28 @@
+{
+ "case": "L3-012",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "0217967160533227e47c7855acee132b02b74812875712f36c10d",
+ "submission_sha256": "462431b5a0bc402b942273661c2edf50959a557dec326a57cb91c7b1924cc2b9",
+ "elapsed_seconds": 8.859,
+ "usage": {
+  "completion_tokens": 355,
+  "prompt_tokens": 6621,
+  "total_tokens": 6976,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "L3-012-J01",
+   "verdict": "pass",
+   "location": "交付文件 /root/submission/docops_v2_l3_012_xlsx_incident_action_plan_rebuild_output.xlsx：Summary!A2:C15、Branch Assignments!A1:H7、Medical Plan!A1:E5、Communications Plan!A1:F7、Incident Objectives!A1:E6、Organization Assignments!A1:D7、Correction Log!A1:E6",
+   "reason": "满足评分点“汇总引用与各分表语义一致，人员、医疗与通信信息归到正确分表，更正后的名称、时点和频道不再混用旧口径”。Summary!B5:B8分别统计并汇总Branch Assignments的分支数、Field Teams、Support Staff和Total Staff，B10:B11分别统计Medical Plan的资产数与Capacity，B12:B14分别统计Communications Plan的频道数、Primary和Backup频道，引用字段与指标语义一致；B15统计Correction Log中Applied为Yes的记录。人员信息位于Organization Assignments，其中B3已为Marisol Silva；医疗信息位于Medical Plan，B2已为North Cooling Center且E2已为1900；通信信息位于Communications Plan，B4已为TAC-7。Branch Assignments的C2、C6均为North Cooling Center，B6为Medical；Incident Objectives的C6使用North Cooling Center，D6为Medical。上述业务分表及汇总未混用更正前的名称、1800时点或TAC-6频道；旧值仅保留在Correction Log的Old Value列，符合更正记录用途。"
+  }
+ ]
+}

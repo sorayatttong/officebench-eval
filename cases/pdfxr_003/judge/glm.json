@@ -1,0 +1,28 @@
+{
+  "case": "pdfxr_003",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967183551344e2842eb712e854fa24899212a4999309393a7",
+  "submission_sha256": "864ef4ab51625a9d9657f0d8a25ee813c0a1950ec0ad54019eb1b1ef5a50474d",
+  "elapsed_seconds": 9.696,
+  "usage": {
+    "completion_tokens": 415,
+    "prompt_tokens": 1236,
+    "total_tokens": 1651,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 209
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pdfxr_003-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/pdfxr_003_due_diligence_latest_uploads_packet_and_nested_bookmarks_seed.pdf 全文6页",
+      "reason": "可见内容均符合要求：封面第1页 Room: Northline Diligence、Inserted Pages: 2、Latest Uploads: 3 与 cover_values.xlsx 一致；第2页三条规则与 upload_rules.docx 一致；第3-4页按序插入 Upload Log、Folder Map；原第4页 Stale Request Index 已删除；第5-6页保留 Evidence Folder A/B，页序正确。但题面明确要求“build nested bookmarks that mirror the request-list hierarchy”（对应 bookmark_plan.docx 的层级大纲），提取内容中不含任何书签/大纲信息，无法验证嵌套书签是否已按层级构建，需补充该 PDF 的书签树（outline）数据方可判定。"
+    }
+  ]
+}

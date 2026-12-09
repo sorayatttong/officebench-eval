@@ -1,0 +1,18 @@
+{
+  "id": "WS-139",
+  "group": "workspace",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "行程安排.md": "f4c885780173140db8ad217df5847cef9df59f85d018e085f583c079e9d5a685"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked",
+  "passed": 60,
+  "checks": 60,
+  "detail": "",
+  "elapsed_seconds": 0.747
+}

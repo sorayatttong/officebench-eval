@@ -1,0 +1,26 @@
+{
+  "case": "WS-047",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "WS-047-J03",
+      "verdict": "pass",
+      "location": "交付文件名：员工档案_包括可视图版_.xlsx",
+      "reason": "评分点要求检查是否生成了名为'员工档案_包括可视图版_.xlsx'的文件，交付件文件名与该名称完全一致（题面原文使用中文括号'员工档案（包括可视图版）.xlsx'，交付以英文下划线替代括号，但与评分点所列名称逐字相符），故按评分点判定为通过。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 200,
+    "prompt_tokens": 8385,
+    "total_tokens": 8585,
+    "prompt_tokens_details": {
+      "cached_tokens": 8192
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 82
+    }
+  },
+  "elapsed_seconds": 3.755,
+  "attempts": []
+}

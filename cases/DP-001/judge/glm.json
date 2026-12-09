@@ -1,0 +1,82 @@
+{
+  "case": "DP-001",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967137680912ed1cec50adc32004fbc5d33f366676094e7ca",
+  "submission_sha256": "b58deaadacc515727992f1be449da58e809a9478a1ea53a1e94e0265d80cceb0",
+  "elapsed_seconds": 12.887,
+  "usage": {
+    "completion_tokens": 857,
+    "prompt_tokens": 9665,
+    "total_tokens": 10522,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 36
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "expanded_major_sections_are_not_contradictory",
+      "verdict": "pass",
+      "location": "output/analyst_forecast_extract.json sheet_row_counts 与 xlsx 各 sheet",
+      "reason": "JSON 声明 forecast_fields=8、rating_changes=5、target_price_table=5、missing_fields=8，与工作簿各表数据行数（A2:A9、A2:A6、A2:A6、A2:A9）逐一吻合，实体、状态、期间均一致，无矛盾。"
+    },
+    {
+      "id": "expanded_summary_uses_same_scope_as_details",
+      "verdict": "pass",
+      "location": "analyst_forecast_extract.json sheet_row_counts 与 normalization_contract.sheet_row_counts_basis",
+      "reason": "JSON 明确标注计数口径为不含表头的数据行，且排除范围（非目标公司、滚动统计等）与 missing_fields 中记录一致，范围与明细对齐。"
+    },
+    {
+      "id": "expanded_json_source_lists_do_not_replace_row_trace",
+      "verdict": "pass",
+      "location": "forecast_fields!H 列、missing_fields!E/F 列",
+      "reason": "JSON 仅作全局契约说明，行级追溯由工作簿承担：forecast_fields H 列给出 forecast_detail_export 行号及摘要校验段，missing_fields 附原文证据与源文件，可逐行回溯。"
+    },
+    {
+      "id": "expanded_summary_is_reconcilable_to_details",
+      "verdict": "pass",
+      "location": "json sheet_row_counts 与各 sheet",
+      "reason": "各计数可按 sheet 直接核对：8 条预测行、5 条评级行、5 条目标价行、8 条缺失/例外行均可在对应表中逐行点数验证。"
+    },
+    {
+      "id": "forecast_missing_fields_are_not_inferred_from_context",
+      "verdict": "pass",
+      "location": "missing_fields!A2:A9；forecast_fields 无关口证券行",
+      "reason": "关口证券缺数行（—/—）未进入 forecast_fields，仅以 missing_numeric_forecast 记录；北岭、飞隼缺失目标价在 target_price_table 中 D 列留空且 status=missing；海岚机场服务与滚动统计行均只出现在 missing_fields，未补猜数值。"
+    },
+    {
+      "id": "forecast_rows_bind_metric_period_and_source",
+      "verdict": "pass",
+      "location": "forecast_fields!A2:H9",
+      "reason": "每行含机构、报告日期、canonical_company、四位 fiscal_year、净利润与 EPS 数值及来源定位（如 H2=forecast_detail_export!row 2），指标、期间与来源绑定完整。"
+    },
+    {
+      "id": "forecast_source_trace_preserves_table_or_section_origin",
+      "verdict": "pass",
+      "location": "forecast_fields!G/H 列；rating_changes!G 列；target_price_table!F 列",
+      "reason": "预测行给出源文件加工作表行号（如 forecast_detail_export!row 10 序号 9），评级与目标价行给出具体摘要文件名，可定位到输入的具体行/段落。"
+    },
+    {
+      "id": "metadata_summarizes_normalization_contract",
+      "verdict": "pass",
+      "location": "analyst_forecast_extract.json normalization_contract",
+      "reason": "JSON 含 case_id、workbook、target_company、sheet_row_counts 及 normalization_contract，说明别名来源（active=Y）、codebook 版本、日期/年度/单位规则，全部基于静态文件，无外部查询。"
+    },
+    {
+      "id": "source_trace_is_visible",
+      "verdict": "pass",
+      "location": "各 sheet 的 source_file 列",
+      "reason": "所有事实行与例外行均填写指向 input/ 下实际文件的 source_file，且 forecast_fields 额外给出工作表行号，追溯字段非空且与提供的静态输入对应。"
+    },
+    {
+      "id": "workbook_matches_forecast_deliverable",
+      "verdict": "pass",
+      "location": "analyst_forecast_extract.xlsx 四个 sheet",
+      "reason": "工作簿含 forecast_fields、rating_changes、target_price_table、missing_fields 四表，列名与题面要求顺序一致，事实与例外分表组织，是结构化抽取记录而非笔记。"
+    }
+  ]
+}

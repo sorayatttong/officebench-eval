@@ -1,0 +1,76 @@
+{
+ "case": "WS-242",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "021796715676158650199c56ec016826a8a57eb1bcd9630bead37",
+ "submission_sha256": "162bf5f8355f55b6eeb1190fe5c526a3579d6aed34f4c475a5acb743c21a1801",
+ "elapsed_seconds": 12.19,
+ "usage": {
+  "completion_tokens": 956,
+  "prompt_tokens": 6264,
+  "total_tokens": 7220,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 269
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-242-J01",
+   "verdict": "pass",
+   "location": "流量指标对比.xlsx 工作表“帖子流量指标”A5:A9",
+   "reason": "A5~A9依次为POST_1至POST_5，共5行帖子数据，与原始材料5个post_id一一对应。"
+  },
+  {
+   "id": "WS-242-J02",
+   "verdict": "pass",
+   "location": "工作表“帖子流量指标”F9、E9；工作表“帖子互动指标”F9",
+   "reason": "POST_5行：触达量F9=164790000，曝光量E9=299200000，收藏F9=3000600，与post_5.json的reach、impressions、saves一致。"
+  },
+  {
+   "id": "WS-242-J03",
+   "verdict": "fail",
+   "location": "工作表“帖子流量指标”与“帖子互动指标”",
+   "reason": "7个指标虽均出现在工作簿中，但被拆分到两张表：reach/impressions/followers_gained在“帖子流量指标”，likes/comments/shares/saves在“帖子互动指标”，没有任何一张数据表同时包含这7个流量指标列。"
+  },
+  {
+   "id": "WS-242-J04",
+   "verdict": "pass",
+   "location": "工作表“帖子互动指标”F8；工作表“帖子流量指标”H8",
+   "reason": "POST_4收藏F8=1418600，新增粉丝H8=345200，与post_4.json一致。"
+  },
+  {
+   "id": "WS-242-J05",
+   "verdict": "pass",
+   "location": "工作表“帖子互动指标”C5:C9",
+   "reason": "POST_2点赞C6=2135200，其余帖子点赞为1608100、1304200、1250100、577900，POST_2为最高。"
+  },
+  {
+   "id": "WS-242-J10",
+   "verdict": "pass",
+   "location": "流量指标对比.xlsx 全部工作表",
+   "reason": "交付内容可正常解析，含说明、帖子流量指标、帖子互动指标、平台汇总、图表对比、原始数据6个工作表，数据可读取。"
+  },
+  {
+   "id": "WS-242-J11",
+   "verdict": "fail",
+   "location": "工作表“帖子流量指标”A4:J4、工作表“帖子互动指标”A4:H4",
+   "reason": "列顺序为帖子ID、平台、内容类型、发布日期、曝光量、触达量……（曝光在触达之前，且插入多个其他列），互动指标另表排列，不符合post_id、reach、impressions、likes、comments、shares、saves、followers_gained的规定顺序。"
+  },
+  {
+   "id": "WS-242-J12",
+   "verdict": "pass",
+   "location": "工作表“帖子互动指标”E5、E9",
+   "reason": "POST_1分享E5=450440，POST_5分享E9=449660，与原始数据一致。"
+  },
+  {
+   "id": "WS-242-J13",
+   "verdict": "pass",
+   "location": "工作表“帖子互动指标”D7、D9",
+   "reason": "POST_3评论D7=820850，POST_5评论D9=220150，与原始数据一致。"
+  }
+ ]
+}

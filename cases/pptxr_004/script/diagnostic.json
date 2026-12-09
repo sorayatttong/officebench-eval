@@ -1,0 +1,18 @@
+{
+  "id": "pptxr_004",
+  "group": "docops",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/pptxr_004_handover_owner_matrix_from_closeout_logs_seed.pptx": "917624a165713ee5c9bca9896b7cd803c4affba17810af455bd87d04db20201e"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 0,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 3.786
+}

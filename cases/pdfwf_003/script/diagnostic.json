@@ -1,0 +1,18 @@
+{
+  "id": "pdfwf_003",
+  "group": "docops",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/pdfwf_003_policy_appendix_rebuild_seed.pdf": "5e07398c1676c593962ab2a8c35327c973ce5fa65cbe275ad1315c1110e39022"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 1,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 3.728
+}

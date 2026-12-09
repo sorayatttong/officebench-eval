@@ -1,0 +1,83 @@
+{
+  "rule_score": 1.0,
+  "passed_count": 15,
+  "total_count": 15,
+  "checks": [
+    {
+      "name": "test_atomic_check[000_output_is_valid_xlsx]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[001_has_3_sheets]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[002_all_records_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[003_no_cross_sheet_duplicates]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[004_outbound_sheet_recall]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[005_outbound_sheet_precision]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[006_priority_sheet_all_have_expiry_lt_3]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[007_priority_sheet_contains_class_core]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[008_priority_sheet_contains_n_prefix]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[009_priority_sheet_contains_guoyao_vendor]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[010_priority_sheet_contains_huarun_vendor]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[011_priority_sheet_contains_jicai_exact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[012_priority_sheet_excludes_jicaizhigong]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[013_priority_sheet_excludes_all_or_miss]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[014_columns_preserved_all_sheets]",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "verifier": "original_pytest_path_relocated"
+}

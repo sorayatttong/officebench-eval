@@ -1,0 +1,28 @@
+{
+  "case": "wordc_001",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217967183421019888986ffb34c69cf48a5af66589c30c6fd080",
+  "submission_sha256": "91dab758e83c40e5fb54dd7205231a44787653e861614a62287eee2637f0f77b",
+  "elapsed_seconds": 4.837,
+  "usage": {
+    "completion_tokens": 178,
+    "prompt_tokens": 1374,
+    "total_tokens": 1552,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "wordc_001-R01",
+      "verdict": "evidence_error",
+      "location": "交付文件 /root/submission/wordc_001_repair_hierarchy_and_standardize_styles_seed.docx 第4-16行；原始文件 wordc_001_repair_hierarchy_and_standardize_styles_seed.docx 第1-23行",
+      "reason": "层级修复已有文本证据：第11行已改为“a. Isolation logic”，其后依次为“b. Ventilation constraints”“c. Access path”。但题面同时明确要求“standardize same-level heading styles and body paragraph formatting across the report”，现有提取内容只有纯文本，未提供标题样式、字体、段落间距等格式信息，无法判断同级标题和正文格式是否已统一，因此不能对整项要求作通过或失败判定。"
+    }
+  ]
+}

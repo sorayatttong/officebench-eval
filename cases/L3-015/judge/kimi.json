@@ -1,0 +1,28 @@
+{
+  "case": "L3-015",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217967184704527b02a4bcb1d2da67b1c108aebe31174d668958",
+  "submission_sha256": "b99edf455e07e2709f0a177853a472b80c28306284ee25a55199834315174c6e",
+  "elapsed_seconds": 28.406,
+  "usage": {
+    "completion_tokens": 286,
+    "prompt_tokens": 5886,
+    "total_tokens": 6172,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L3-015-R01",
+      "verdict": "evidence_error",
+      "location": "交付文件 /root/submission/docops_v2_l3_015_xlsx_reimbursement_workbook_formula_repair_output.xlsx：Repair Dashboard、Transaction Register、Category Rollup、Exception Log、Control Lists 全表及所附格式摘要",
+      "reason": "现有证据可确认五张工作表及其内容顺序，且主要数据修正和公式符合题面：Transaction Register!D2=Training、D3=Lobbying、F3=No、B5=2026-06-30，TX-007保留在第4行；G/H/I列、Repair Dashboard!B5:B16/B20及Category Rollup!B4:E8均为公式，Exception Log第2—5行覆盖四笔复核事项。但评分点要求完整落实原题全部明确操作，证据未提供源文件是否未被修改，也未覆盖数据验证、审计批注、Repair Dashboard的Category Rollup条形图、Repair Dashboard与Control Lists及工作簿结构保护、白色粗体表头、Aptos 11号正文字体和冻结窗格；这些不能仅凭工作表文字或填充色推定。需补充上述对象及其属性的提取结果，并核验源文件未被原地修改，才能判定完整交付是否通过。"
+    }
+  ]
+}

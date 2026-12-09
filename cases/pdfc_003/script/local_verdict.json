@@ -1,0 +1,5 @@
+{
+  "status": "fail",
+  "log": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/var/folders/3y/8chyvg8x3jb80qq5nmc2tgwh0000gn/T/officebench-docops-_1dzdgac/test_outputs.py\", line 38, in test_semantic_verifier\n    verify_task()\n  File \"/var/folders/3y/8chyvg8x3jb80qq5nmc2tgwh0000gn/T/officebench-docops-_1dzdgac/test_outputs.py\", line 22, in verify_task\n    require_group_hits(page1, [\n  File \"/var/folders/3y/8chyvg8x3jb80qq5nmc2tgwh0000gn/T/officebench-docops-_1dzdgac/verifier_utils.py\", line 55, in require_group_hits\n    assert not missing, f'{label}: missing required concept groups: {missing}'\nAssertionError: Management Summary box: missing required concept groups: [['re-inspection', 'reinspection', 'repeat inspection', 'repeat failures']]\n",
+  "native_assertion_bundle": true
+}

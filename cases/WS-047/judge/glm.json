@@ -1,0 +1,130 @@
+{
+ "case": "WS-047",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "0217967155926179353385fe630b7f14ffad7effd7fdaecaa8ead",
+ "submission_sha256": "b9a9a21cd767c663f11be8ca77629a1bf7ff8189d6ef629e1c8a900c575b4e5a",
+ "elapsed_seconds": 13.335,
+ "usage": {
+  "completion_tokens": 1053,
+  "prompt_tokens": 9031,
+  "total_tokens": 10084,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 145
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-047-J01",
+   "verdict": "pass",
+   "location": "交付件 员工档案_包括可视图版_.xlsx Sheet1 A1:S31",
+   "reason": "交付内容与源文件员工档案.xlsx完全一致，说明成功读取了源文件"
+  },
+  {
+   "id": "WS-047-J02",
+   "verdict": "pass",
+   "location": "Sheet1 J列（工资等级）、N列（年假天数）",
+   "reason": "交付件保留了J列工资等级与N列年假天数数据，与源文件一致，表明相关列被读取"
+  },
+  {
+   "id": "WS-047-J03",
+   "verdict": "fail",
+   "location": "交付文件名",
+   "reason": "题面要求文件名为'员工档案（包括可视图版）.xlsx'，交付文件名为'员工档案_包括可视图版_.xlsx'，名称不符"
+  },
+  {
+   "id": "WS-047-J04",
+   "verdict": "pass",
+   "location": "Sheet1 A2:S31",
+   "reason": "交付件保留EMP-1001至EMP-1030共30条员工记录，与源文件逐条一致"
+  },
+  {
+   "id": "WS-047-J05",
+   "verdict": "evidence_error",
+   "location": "交付件全表",
+   "reason": "内容提取未显示任何图表对象或图表数据区域，无法确认是否存在工资等级分布图"
+  },
+  {
+   "id": "WS-047-J06",
+   "verdict": "evidence_error",
+   "location": "Sheet1 A35附近",
+   "reason": "提取内容止于第31行且无图表锚点信息，无法确认可视图是否放置在A35下方"
+  },
+  {
+   "id": "WS-047-J09",
+   "verdict": "evidence_error",
+   "location": "图表区域（未提取到）",
+   "reason": "无图表数据证据，无法确认工资等级6是否显示为6人"
+  },
+  {
+   "id": "WS-047-J10",
+   "verdict": "evidence_error",
+   "location": "图表区域（未提取到）",
+   "reason": "无图表数据证据，无法确认年假16-20天区间是否显示16人"
+  },
+  {
+   "id": "WS-047-J11",
+   "verdict": "evidence_error",
+   "location": "图表区域（未提取到）",
+   "reason": "提取内容中无'员工工资等级分布图'或'员工年假天数分布图'标题，也无图表对象信息，无法确认"
+  },
+  {
+   "id": "WS-047-J12",
+   "verdict": "pass",
+   "location": "Sheet1 J2:J31",
+   "reason": "工资等级列最大值为9（如J5、J10），最小值为3（如J14、J17），符合要求"
+  },
+  {
+   "id": "WS-047-J13",
+   "verdict": "pass",
+   "location": "Sheet1 N2:N31",
+   "reason": "年假天数列最大值为24（N23、N26、N27），最小值为15（N17），符合要求"
+  },
+  {
+   "id": "WS-047-J14",
+   "verdict": "evidence_error",
+   "location": "图表区域（未提取到）",
+   "reason": "无图表对象及数据标签信息，无法确认柱状图是否标注数值"
+  },
+  {
+   "id": "WS-047-J15",
+   "verdict": "pass",
+   "location": "Sheet1 A1:S31",
+   "reason": "交付件保留员工编号至生日奖励共19列（A-S列）全部数据，与源文件一致"
+  },
+  {
+   "id": "WS-047-J16",
+   "verdict": "evidence_error",
+   "location": "图表区域（未提取到）",
+   "reason": "无图表数据证据，无法确认工资等级3是否显示为4人"
+  },
+  {
+   "id": "WS-047-J17",
+   "verdict": "evidence_error",
+   "location": "图表区域（未提取到）",
+   "reason": "无图表数据证据，无法确认工资等级7是否显示为4人"
+  },
+  {
+   "id": "WS-047-J18",
+   "verdict": "evidence_error",
+   "location": "图表区域（未提取到）",
+   "reason": "无图表数据证据，无法确认年假11-15天区间是否显示为1人"
+  },
+  {
+   "id": "WS-047-J19",
+   "verdict": "evidence_error",
+   "location": "图表区域（未提取到）",
+   "reason": "无图表数据证据，无法确认年假21-25天区间是否显示为13人"
+  },
+  {
+   "id": "WS-047-J20",
+   "verdict": "evidence_error",
+   "location": "图表区域（未提取到）",
+   "reason": "无图表对象信息，无法确认柱状图是否包含等级3-9共7个柱子"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+  "case": "E2-021",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718521222851c6674979656280acb89444bc1bcee7b0984",
+  "submission_sha256": "57655398ae2932fb55fb70b36f3c531807a75e8b347f3dbf567565902c602bfd",
+  "elapsed_seconds": 2.005,
+  "usage": {
+    "completion_tokens": 92,
+    "prompt_tokens": 2098,
+    "total_tokens": 2190,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-021-R01",
+      "verdict": "pass",
+      "location": "edited.pptx 第1页 对象1",
+      "reason": "第1页对象1已由「Q1 Business Review」改为「Q2 Business Review」，其余对象（第1页对象2-4及第2-5页全部文本、表格、图表数据与颜色统计）与原件一致，未改动其他内容。"
+    }
+  ]
+}

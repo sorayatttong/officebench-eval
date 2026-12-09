@@ -1,0 +1,33 @@
+{
+  "case": "L3-006",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718384879849871fb1e27dce4ca5f831ffedf1be912863b",
+  "submission_sha256": "e124c349d6d26b9236890a88f08090878554131624d4f887727591f48be8b521",
+  "elapsed_seconds": 6.419,
+  "usage": {
+    "completion_tokens": 362,
+    "prompt_tokens": 4173,
+    "total_tokens": 4535,
+    "prompt_tokens_details": {
+      "cached_tokens": 4160
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 140
+    }
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "error": "ValueError: invalid rubric result fields"
+    }
+  ],
+  "items": [
+    {
+      "id": "L3-006-R01",
+      "verdict": "fail",
+      "location": "交付件 /root/submission/docops_v2_l3_006_docx_grant_closeout_release_output.docx 第2-3行（文档头部区域）",
+      "reason": "题面明确要求将发布页眉规范化为 'Riverbend Grant Closeout | Public Release 2026-10-15'，但交付件头部为 'Coastal Community Foundation | Award RFG-2026-14 | Period 2026-01-01 to 2026-06-30' 及 'Public release date: 2026-10-15'，未出现规定的页眉文本，属遗漏明确要求。其余项（章节顺序、六张表格、差异计算如 -$775/-$75、总计 $1,150、EV-001~EV-006 排序、私有材料清除、成果语言保留）基本符合，但页眉规范化未落实，且提取内容中无法确认页码页脚存在。"
+    }
+  ]
+}

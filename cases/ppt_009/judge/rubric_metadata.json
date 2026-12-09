@@ -1,0 +1,22 @@
+{
+ "role": "candidate",
+ "rubrics": [
+  {
+   "id": "ppt_009-J01",
+   "dimension": "逻辑性",
+   "use": "语义补评候选｜试跑用，暂不纳入总分",
+   "artifact_refs": "final_answer.txt；源 PPT 的延误 KPI、口径及对应说明页；需定位原件与交付证据",
+   "question": "是否满足以下可核实的内容要求：指出看似冲突的两处延误陈述，并解释各自采用的基准如何造成差异；区分真实矛盾与统计口径不一致？",
+   "pass_criteria": [
+    "指出看似冲突的两处延误陈述，并解释各自采用的基准如何造成差异；区分真实矛盾与统计口径不一致。"
+   ],
+   "fail_criteria": [
+    "只列两个不同数字、武断选一个数字作结论，或捏造幻灯片没有给出的基准。"
+   ],
+   "basis": [
+    "https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/atomic__ppt_009_metric_conflict_reasoning_seed/instruction.md"
+   ]
+  }
+ ],
+ "clipped": []
+}

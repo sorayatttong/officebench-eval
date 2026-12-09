@@ -1,0 +1,26 @@
+{
+  "case": "L3-031",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "L3-031-R01",
+      "verdict": "pass",
+      "location": "交付件 /root/submission/docops_v2_l3_031_pdf_public_hearing_packet_flatten_release_output.pdf 第1-5页",
+      "reason": "交付文本证据覆盖原题主要明确要求：五页顺序与题面一致（第1页'Public Hearing Packet: Zoning Amendment Comments'、第2页'Corrected Hearing Summary'、第3页'Comment Category Matrix'、第4页'Response Workflow'、第5页'Release Controls and Appendix Index'）；更正项全部落实——听证日期2026-03-14（第1页'Packet at a glance'表、第2页）、评论数128（第1页表格、第2页、第3页矩阵合计128）、回复截止2026-09-15（第1页、第4页）、公共联系人Public Hearing Desk（第1页、第4页）、案卷号ZA-2026-041（每页页眉及页脚）；每页页脚均为'Public Hearing Release | ZA-2026-041 | 2026'并有'Page X of 5'页码；原始材料中的DRAFT/PRIVATE/INTERNAL、Vivian Holt、555-0198、Marco Ruiz、法律保留及未公开审议文本在交付中均未出现，与题面一致，无冲突。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 441,
+    "prompt_tokens": 3370,
+    "total_tokens": 3811,
+    "prompt_tokens_details": {
+      "cached_tokens": 3264
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 134
+    }
+  },
+  "elapsed_seconds": 7.637,
+  "attempts": []
+}

@@ -1,0 +1,82 @@
+{
+ "case": "WS-079",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "021796715962430160995723eabea0b8c1f90eb8f6ac3e3d969d7",
+ "submission_sha256": "b4fcc5fb3e6077a8545d563fe28b17224a8afb3a130b791963dfd48d5653f837",
+ "elapsed_seconds": 5.639,
+ "usage": {
+  "completion_tokens": 486,
+  "prompt_tokens": 1315,
+  "total_tokens": 1801,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-079-J01",
+   "verdict": "evidence_error",
+   "location": "空调使用规范专项巡检工作手册.doc 全文",
+   "reason": "交付件文本提取失败（ValueError），无法核查开篇是否包含目的说明及核心原则"
+  },
+  {
+   "id": "WS-079-J02",
+   "verdict": "evidence_error",
+   "location": "空调使用规范专项巡检工作手册.doc 全文",
+   "reason": "交付件文本提取失败，无法核查是否规定高于30℃方可开启空调"
+  },
+  {
+   "id": "WS-079-J03",
+   "verdict": "evidence_error",
+   "location": "空调使用规范专项巡检工作手册.doc 全文",
+   "reason": "交付件文本提取失败，无法核查制冷温度设定不低于24℃的规定"
+  },
+  {
+   "id": "WS-079-J04",
+   "verdict": "evidence_error",
+   "location": "空调使用规范专项巡检工作手册.doc 全文",
+   "reason": "交付件文本提取失败，无法核查是否要求使用前关闭门窗"
+  },
+  {
+   "id": "WS-079-J05",
+   "verdict": "evidence_error",
+   "location": "空调使用规范专项巡检工作手册.doc 全文",
+   "reason": "交付件文本提取失败，无法核查控制室、电子间等区域责任划分"
+  },
+  {
+   "id": "WS-079-J07",
+   "verdict": "evidence_error",
+   "location": "空调使用规范专项巡检工作手册.doc 全文",
+   "reason": "交付件文本提取失败，无法核查是否禁止非办公时间使用空调"
+  },
+  {
+   "id": "WS-079-J08",
+   "verdict": "evidence_error",
+   "location": "空调使用规范专项巡检工作手册.doc 全文",
+   "reason": "交付件文本提取失败，无法核查人为损坏维修费用承担条款"
+  },
+  {
+   "id": "WS-079-J10",
+   "verdict": "evidence_error",
+   "location": "空调使用规范专项巡检工作手册.doc 全文",
+   "reason": "交付件文本提取失败，无法核查50元/次考核条款"
+  },
+  {
+   "id": "WS-079-J11",
+   "verdict": "evidence_error",
+   "location": "空调使用规范专项巡检工作手册.doc 全文",
+   "reason": "交付件文本提取失败，无法核查维修或赔偿责任条款"
+  },
+  {
+   "id": "WS-079-J13",
+   "verdict": "evidence_error",
+   "location": "空调使用规范专项巡检工作手册.doc 全文",
+   "reason": "交付件文本提取失败，无法核查责任划分是否清晰无模糊"
+  }
+ ]
+}

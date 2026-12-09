@@ -1,0 +1,28 @@
+{
+ "case": "L4-058",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "021796716240966de59e7b01c771a1e3349b49844f89aaef9d01d",
+ "submission_sha256": "e326ac125b7e5dde621f86a76daad5556e3bb9a259b2d91bf5640956c04cf870",
+ "elapsed_seconds": 6.263,
+ "usage": {
+  "completion_tokens": 289,
+  "prompt_tokens": 3539,
+  "total_tokens": 3828,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "L4-058-J01",
+   "verdict": "pass",
+   "location": "交付 PPTX 第3页表1第2—4行、第4页表1第2—4行及第5页对象1—2；交付 XLSX 的 Action Register 工作表 A2:G4；对照 finance_exception_notice.pdf 第1页、account_owner_notes.docx 第4—6行及 renewal_risk_source.xlsx 的 Renewal Source 工作表",
+   "reason": "题面要求演示文稿的续约风险、状态及后续动作与登记表逐条对应，且不得混淆对象。Northstar Bank 在 PPTX 风险表为 Watch、$2.10M，行动表为“Send cleared addendum to procurement”、Priya Shah、Watch，与 XLSX 第2行一致，并符合财务通知将 Hold 改为 Watch 的要求；Zenith Foods 在两处均为 $1.40M、Hold、Mateo Cruz、“Executive pricing review”，与 XLSX 第3行一致；Orion Logistics 在两处均为 Ready、Lena Ortiz、“Confirm renewal packet”，与 XLSX 第4行一致。第5页风险说明也与上述状态和行动一致，未出现同一对象在两处风险或行动相反、或将建议行动写成已承诺结果的情形。"
+  }
+ ]
+}

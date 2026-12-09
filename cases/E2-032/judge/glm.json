@@ -1,0 +1,28 @@
+{
+  "case": "E2-032",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967182944450477e7d991a1abd211e987ddddb28cab1f6792",
+  "submission_sha256": "9bb44bd8083eaf63252fb65a4ed25b68f1a20715503d9957fb1eb3ef9127da1f",
+  "elapsed_seconds": 4.639,
+  "usage": {
+    "completion_tokens": 82,
+    "prompt_tokens": 6995,
+    "total_tokens": 7077,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-032-R01",
+      "verdict": "pass",
+      "location": "edited.pptx 第1页 对象4",
+      "reason": "第1页对象4已由「月度能源汇报」改为「月度电力销售汇报」，其余对象（对象5-10）及第2-13页内容、图表数据与原件一致，未见改动。"
+    }
+  ]
+}

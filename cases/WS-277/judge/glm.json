@@ -1,0 +1,106 @@
+{
+ "case": "WS-277",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "021796715712243b41cdf8444809c3dc7e829c918a03a8057c8dc",
+ "submission_sha256": "64911d42d75f62a41d5bcae1d11aeca33229ca14c6350e21222317d648336396",
+ "elapsed_seconds": 17.694,
+ "usage": {
+  "completion_tokens": 1174,
+  "prompt_tokens": 30027,
+  "total_tokens": 31201,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 270
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-277-J01",
+   "verdict": "pass",
+   "location": "运营分析报告.md 第12行、第66行；Excel 核心指标!C7",
+   "reason": "报告明确销售额 1,233,140 元，Excel 核心指标 C7=1233140，符合要求。"
+  },
+  {
+   "id": "WS-277-J02",
+   "verdict": "pass",
+   "location": "运营分析报告.md 第12行、第65行；Excel 核心指标!C5",
+   "reason": "报告写明销售报表共 66 条记录，Excel C5=66，符合 66 单。"
+  },
+  {
+   "id": "WS-277-J03",
+   "verdict": "pass",
+   "location": "运营分析报告.md 第12行、第65行；Excel 核心指标!C6",
+   "reason": "报告销售 4,285 件，Excel C6=4285，符合要求。"
+  },
+  {
+   "id": "WS-277-J04",
+   "verdict": "fail",
+   "location": "运营分析报告.md 第12行、第68行；Excel 核心指标!C13",
+   "reason": "报告毛利率为 29.79%（Excel C13=0.297883…），与评分点要求的 29.81% 不符。"
+  },
+  {
+   "id": "WS-277-J05",
+   "verdict": "pass",
+   "location": "运营分析报告.md 第69行；Excel 核心指标!C14",
+   "reason": "报告写明参与销售人员 10 人 / 3 个部门，Excel C14=10，符合要求。"
+  },
+  {
+   "id": "WS-277-J06",
+   "verdict": "fail",
+   "location": "Excel 核心指标工作表 A4:A31",
+   "reason": "核心指标表列示序号 1~28 共 28 项指标，并非评分点要求的 11 项指标记录。"
+  },
+  {
+   "id": "WS-277-J07",
+   "verdict": "pass",
+   "location": "Excel 销售人员业绩工作表 A3:K13",
+   "reason": "存在“销售人员业绩”工作表，销售额从 192500 逐行降至 84800，按销售额降序排列。"
+  },
+  {
+   "id": "WS-277-J08",
+   "verdict": "pass",
+   "location": "Excel 部门业绩工作表 A1:I7",
+   "reason": "存在“部门业绩”工作表，含三个部门销售额、人均、占比及合计行。"
+  },
+  {
+   "id": "WS-277-J09",
+   "verdict": "pass",
+   "location": "Excel 商品销售汇总工作表 A1:M14",
+   "reason": "存在“商品销售汇总”工作表，含 10 种商品的销量、销售额、库存、可售天数等。"
+  },
+  {
+   "id": "WS-277-J10",
+   "verdict": "fail",
+   "location": "Excel 销售人员业绩!B4/G4；报告第128行",
+   "reason": "销售额第一名是赵强（192,500 元），不是周静，且 192,500 元未超过 20 万元，两点均不符。"
+  },
+  {
+   "id": "WS-277-J11",
+   "verdict": "pass",
+   "location": "Excel 部门业绩!B4:F6；报告第144-146行",
+   "reason": "销售一部 557,650 元高于二部 373,190 元和三部 302,300 元，为最高部门。"
+  },
+  {
+   "id": "WS-277-J13",
+   "verdict": "fail",
+   "location": "运营分析报告.md 全文（第170-223行商品分析）",
+   "reason": "报告仅给出可售天数、库存状态与销售贡献分析，未明确指出滞销商品数量。"
+  },
+  {
+   "id": "WS-277-J15",
+   "verdict": "pass",
+   "location": "Excel 商品盈利!H4:H14（数字格式 0.00%）；报告第194-204行",
+   "reason": "商品盈利表毛利率列设置为 0.00% 百分比格式（如 31.06%、30.00%），报告表格同样保留两位小数。"
+  },
+  {
+   "id": "WS-277-J16",
+   "verdict": "pass",
+   "location": "Excel 进货汇总工作表 A4:A8；报告第233-237行",
+   "reason": "进货分类统计包含上衣、外套、裤子、裙子、鞋类共 5 个商品类别的进货信息。"
+  }
+ ]
+}

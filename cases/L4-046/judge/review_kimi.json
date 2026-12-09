@@ -1,0 +1,26 @@
+{
+  "case": "L4-046",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "items": [
+    {
+      "id": "L4-046-R01",
+      "verdict": "fail",
+      "location": "交付文件 /root/submission/docops_v2_l4_046_pdf_word_campus_evacuation_signage_runbook_packet.pdf 与 /root/submission/docops_v2_l4_046_pdf_word_campus_evacuation_signage_runbook_document.docx；DOCX 段落 78 及全文",
+      "reason": "题面要求两项交付且 DOCX 需横向、含实时 TOC、保留全部区域与电台/内部备注并高亮高风险演练说明。交付中 PDF 仅含 Z-1A、Z-2B、Z-3C 且无电台码，符合公开部分；DOCX 虽保留 Z-4D 与 Radio 99、All-clear 等内部备注，但内容提取无法证明其页面方向为横向，仅见段落 78 自述“runbook must be landscape”；同时交付中没有可核验的实时 TOC 域、高风险说明高亮标记等版式证据，证据不足以判定该版式项全部满足，故按明确要求整体判 fail。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 247,
+    "prompt_tokens": 3561,
+    "total_tokens": 3808,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "elapsed_seconds": 5.747,
+  "attempts": []
+}

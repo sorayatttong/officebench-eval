@@ -1,0 +1,26 @@
+{
+  "case": "L3-006",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "L3-006-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/docops_v2_l3_006_docx_grant_closeout_release_output.docx 全文（行1-75）",
+      "reason": "文本提取可确认：标题已改为 Riverbend Food Resilience Grant Closeout Packet（行1），章节顺序正确（行13/19/21/25/28/30/33），DRAFT/PRIVATE/INTERNAL/scratch/parking lot 及桥贷、迟到发票、捐赠人压力等私有内容均已清除，六张表均已重建且预算差额计算正确（行51-57，含总计行 $1,150），成果语言保留（行15-16、22-23）。但以下要求无法从提取文本判定：1) 规范化页眉 'Riverbend Grant Closeout | Public Release 2026-10-15' 未出现在提取文本中（行2-3 为其他页眉文字），若页眉在 header 部件中则提取未覆盖；2) 是否保留真实 Word TOC 域（行4-11 仅有目录文本，无法确认是域还是静态文本）；3) 是否含页码页脚；4) Appendix A 是否从新页开始（行33 前无分页信息）；5) 表格是否为原生 Word 表格。需提供 docx 的 header/footer XML、域代码（fldChar/instrText）及分页符信息方可判定。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 567,
+    "prompt_tokens": 4255,
+    "total_tokens": 4822,
+    "prompt_tokens_details": {
+      "cached_tokens": 4160
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 243
+    }
+  },
+  "elapsed_seconds": 9.575,
+  "attempts": []
+}

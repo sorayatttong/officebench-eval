@@ -1,0 +1,14 @@
+{
+ "original": {
+  "blind_dir": "workbuddy_ark_runs/scoring-adjudication-v2/formal-v3-replay/pdfc_005/blind/234e9a92469c2bef",
+  "digest": "c42ffecdba0d55c32a303440102e33f001b478bdf928cbefa426f4ccd21f174e"
+ },
+ "semantic_mutant": {
+  "blind_dir": "workbuddy_ark_runs/scoring-adjudication-v2/formal-v3-replay/pdfc_005/blind/dbab3d063ab772fa",
+  "digest": "7c1f23a1fcad8f0933efd12cffe14acac5e3ee1ecdfa555b30f508bf3faeb4e7"
+ },
+ "correct": {
+  "blind_dir": "workbuddy_ark_runs/scoring-adjudication-v2/formal-v3-replay/pdfc_005/blind/9d015482ac9017c3",
+  "digest": "c42ffecdba0d55c32a303440102e33f001b478bdf928cbefa426f4ccd21f174e"
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "id": "DW-007",
+ "scene": "智能写作",
+ "status": "scored",
+ "rule_score": {
+  "passed": 76,
+  "total": 89,
+  "pct": 85.4,
+  "invalid_checks": []
+ },
+ "judge_score": {
+  "points": 13,
+  "passed": 13,
+  "unresolved": 0,
+  "score": 20.0,
+  "low": 20.0,
+  "high": 20.0,
+  "ids": [
+   "headline_usefulness_and_specificity",
+   "reader_facing_headline_translation",
+   "audience_editorial_fit_and_planning_tone",
+   "source_grounded_non_generic_synthesis_without_stuffing",
+   "package_thesis_bridge_source_grounding",
+   "latest_state_and_source_conflict_resolution_quality",
+   "novelty_recent_history_angle_differentiation",
+   "conflict_aware_ranking_rationale",
+   "close_call_specificity",
+   "reserve_and_non_selection_reasoning_quality",
+   "safety_promotion_deamplification_expression",
+   "package_coherence_and_distinct_angles",
+   "cross_artifact_semantic_alignment_evidence_gate"
+  ]
+ },
+ "final_score": {
+  "score": 88.3,
+  "low": null,
+  "high": null
+ },
+ "formal_combined": null,
+ "judge_status": "not_frozen",
+ "rule_status": "checked",
+ "group": "workbuddy",
+ "lane": "pilot_candidate",
+ "script_files": [
+  "script/local_verdict.json",
+  "script/diagnostic.json"
+ ],
+ "judge_files": [
+  "judge/kimi.json",
+  "judge/glm.json",
+  "judge/coverage.json"
+ ]
+}

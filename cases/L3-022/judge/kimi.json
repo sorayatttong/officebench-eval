@@ -1,0 +1,28 @@
+{
+ "case": "L3-022",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "02179671622689853952e287ddd1b7d9109cd0048896ba0ac3f18",
+ "submission_sha256": "8968eae71ec32802543d3562b2f0833003aa2342fed30a044ee290eaded4f6d8",
+ "elapsed_seconds": 8.729,
+ "usage": {
+  "completion_tokens": 343,
+  "prompt_tokens": 5356,
+  "total_tokens": 5699,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "L3-022-J01",
+   "verdict": "pass",
+   "location": "交付文件 /root/submission/docops_v2_l3_022_pptx_port_cyber_ttx_public_deck_output.pptx：第1页对象3—6，第2页对象4、6—16，第3页表4及对象5，第4页表4及对象5，第5页表4及对象5，第6页表4及对象5，第7页对象6—14，第8页表4及对象5；对照原始材料第3页更正日志、第4—6页及第8—12页",
+   "reason": "题面要求保留公开演练事实、应用更正并将复盘内容重建为公开 deck。交付第1页明确为“Tabletop Exercise”，第2页将内容标为“Scenario”及“simulated cyber incident”，并以“One-day discussion-based tabletop”说明形式，未把演练假设包装成现实网络攻击；第3—5页按时间线、决策记录和影响矩阵呈现演练记录，且“Terminal 2”“47 minutes”“11:05”等均与原始更正日志一致，未新增未经材料证实的事件结论；第6页以“Recovery Priorities”及“Recovery target: 24 hours”列出后续事项，第7页使用“to be compressed”“to be published”等未来表述，第8页以“After-Action Commitments”和后续汇报说明区分改进承诺与已观测记录。现有正文证据能够支持情景、演练记录和后续改进三者的清楚区分。"
+  }
+ ]
+}

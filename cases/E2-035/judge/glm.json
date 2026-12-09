@@ -1,0 +1,28 @@
+{
+  "case": "E2-035",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967185222628a3884a21a15d86e034982e8477ecac625ff8f",
+  "submission_sha256": "80ef051dc27abff0fdf43ae6f5362a4b94602d0a73de81e5ca6af63d500d90bd",
+  "elapsed_seconds": 2.194,
+  "usage": {
+    "completion_tokens": 96,
+    "prompt_tokens": 7016,
+    "total_tokens": 7112,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-035-R01",
+      "verdict": "pass",
+      "location": "edited.pptx 第3页 对象6",
+      "reason": "交付件第3页对象6已将原文「到期柱按当前批准日期分组。」替换为「到期柱按当前获批的到期日分组。」，同框内「同一合同只计入一个季度。」及其余各页内容、图表数据均与原件一致，未见改动。"
+    }
+  ]
+}

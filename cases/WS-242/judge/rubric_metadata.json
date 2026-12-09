@@ -1,0 +1,51 @@
+{
+ "role": "native_artifact_only",
+ "rubrics": [
+  {
+   "id": "WS-242-J01",
+   "check": "输出文件流量指标对比.xlsx中是否包含5行帖子数据，分别对应POST_1、POST_2、POST_3、POST_4、POST_5五个post_id？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-242-J02",
+   "check": "流量指标对比.xlsx中POST_5的reach是否等于164790000，impressions是否等于299200000，saves是否等于3000600？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-242-J03",
+   "check": "流量指标对比.xlsx的数据表中是否包含7个流量指标列：reach、impressions、likes、comments、shares、saves、followers_gained？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-242-J04",
+   "check": "POST_4的saves数值是否等于1418600，followers_gained数值是否等于345200？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-242-J05",
+   "check": "POST_2的likes数值是否等于2135200，是所有帖子中最高的？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-242-J10",
+   "check": "输出文件流量指标对比.xlsx是否可以正常打开并读取数据？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-242-J11",
+   "check": "数据表格中的列顺序是否为post_id、reach、impressions、likes、comments、shares、saves、followers_gained？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-242-J12",
+   "check": "POST_1的shares是否等于450440，POST_5的shares是否等于449660？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-242-J13",
+   "check": "POST_3的comments是否等于820850，POST_5的comments是否等于220150？",
+   "category": "结果评估"
+  }
+ ],
+ "clipped": []
+}

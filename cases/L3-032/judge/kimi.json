@@ -1,0 +1,28 @@
+{
+  "case": "L3-032",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718506387024308930c9cd2045e280adee16650f7443072",
+  "submission_sha256": "15d7e31b533b6c3122427abbb1d1b6c1baa408afcdffce48331d0a94ea6b1b8d",
+  "elapsed_seconds": 14.612,
+  "usage": {
+    "completion_tokens": 215,
+    "prompt_tokens": 3538,
+    "total_tokens": 3753,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L3-032-R01",
+      "verdict": "evidence_error",
+      "location": "交付件 /root/submission/docops_v2_l3_032_pdf_hazmat_field_guide_rebuild_output.pdf 第1—8页文本；原题“Apply the public field-guide style”及“set public PDF metadata”要求",
+      "reason": "文本证据可确认交付件按指定顺序重建八个公开页面，落实氨名称及指南号、氯夜间行动距离、汽油初始隔离距离和发布日期等修正，且提取文本未出现原内部草稿、谣言、责任说明、个人电话及禁止发布内容；但题面还明确要求深蓝封面/页眉、陶土色快速行动页眉、金色参考章节页眉、绿色行动章节页眉等色带迁移，并设置公开PDF元数据。当前材料仅为逐页文本，未提供任何颜色、版式或PDF元数据内容，无法核实这些明确要求是否完成，因此不能判定整个工作流程通过。"
+    }
+  ]
+}

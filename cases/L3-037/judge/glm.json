@@ -1,0 +1,28 @@
+{
+ "case": "L3-037",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "0217967161555243462842069ee0828bfbcf630188a27c1e1402a",
+ "submission_sha256": "287133aa4f44b2959a95691dfcd73772329cb6b9e65b0c4361594913e804185d",
+ "elapsed_seconds": 3.837,
+ "usage": {
+  "completion_tokens": 210,
+  "prompt_tokens": 2934,
+  "total_tokens": 3144,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "L3-037-J01",
+   "verdict": "pass",
+   "location": "交付件第2页“Corrected Detour Summary”更正记录表、第3页“Stop Closure and Shuttle Matrix”、第4页“Rider Communication Timeline”",
+   "reason": "三处口径一致：路线均为 Route 12，关闭起始均为 2026-10-03，恢复目标均为 2026-10-17，接驳均为 15 分钟、9 个关闭站点、311 Transit Desk。第2页写明“Regular routing is planned to return on 2026-10-17, subject to the bridge safety sign-off”，第3页写“Reopening target: 2026-10-17, weather permitting”，第4页写“Reopening target 2026-10-17 confirmed”，均将恢复表述为目标/预计而非保证，并区分了关闭起始日期。未出现把关闭数当班次或不同页面版本不一致的情况。"
+  }
+ ]
+}

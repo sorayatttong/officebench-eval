@@ -1,0 +1,112 @@
+{
+  "case": "DA-012",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967140023629ef299c750278aff859a2ad68462f46aaf17bc",
+  "submission_sha256": "dfe940ab46225d8fc8ccb0aa44b23b54673e58aac5508f042405d01582684004",
+  "elapsed_seconds": 33.18,
+  "usage": {
+    "completion_tokens": 2249,
+    "prompt_tokens": 41514,
+    "total_tokens": 43763,
+    "prompt_tokens_details": {
+      "cached_tokens": 41472
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 694
+    }
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "seconds": 29.332,
+      "error": ""
+    }
+  ],
+  "items": [
+    {
+      "id": "expanded_source_granularity_is_sufficient",
+      "verdict": "pass",
+      "location": "output/rule_based_stock_screen.xlsx 各 sheet 的 source_trace 列（如 selected_symbols!M2、excluded_symbols!G12）",
+      "reason": "每条记录的 source_trace 均包含具体定位符：candidate_universe.csv 的导出批次与时间（如 CU-20260616-A@2026-06-16 14:38）、market_snapshot.csv 的快照批次（MS-1435-BK/MS-1440-QT）、indicator_snapshot.xlsx 的因子批次与 as_of_date（VAL-0614@2026-06-14、MOM-0612@2026-06-12）、theme_codebook.csv 的题材代码与状态（THM-AUTO/allow(theme_weight=7)），足以区分不同来源与记录。"
+    },
+    {
+      "id": "hardcheck_source_trace_granularity",
+      "verdict": "pass",
+      "location": "excluded_symbols!G2:G35、selected_symbols!M2:M31",
+      "reason": "剔除行与入选行均带 symbol 级记录键及各输入文件的批次/日期定位，例如 excluded_symbols 第12行 SH.60K687 标注 momentum:MOM-0612@2026-06-12，可直接回溯 indicator_snapshot.xlsx momentum 工作表第2行进行确定性核对，不同记录的 trace 互不相同。"
+    },
+    {
+      "id": "selected_and_excluded_rows_have_record_level_source_trace",
+      "verdict": "pass",
+      "location": "selected_symbols!M2:M31 与 excluded_symbols!G2:G35",
+      "reason": "入选与剔除两类行均提供记录级 trace，含候选池批次时间、行情快照批次、三组因子批次日期及题材代码状态；如 excluded_symbols!G28 对 SZ.30F426 标注 momentum:nan@nan，与 coverage_flags 第7行 'momentum feed row not returned' 对应，可定位具体证据。"
+    },
+    {
+      "id": "source_trace_or_rule_context_visible",
+      "verdict": "pass",
+      "location": "selected_symbols、excluded_symbols、rule_audit 全表",
+      "reason": "各行含 symbol、规则代码（triggered_rule_codes）、日期与 source_trace；rule_audit!A2:F12 逐条列出 rule_code、评估数、触发数与示例代码，将行级决策与候选池、行情快照、因子快照、题材表输入关联，而非仅列文件名。"
+    },
+    {
+      "id": "expanded_human_review_boundary_is_clear",
+      "verdict": "pass",
+      "location": "excluded_symbols!D26:G35、reason_summary!A16:E17",
+      "reason": "需进一步确认的记录（missing_required_metric 4 条、stale_required_metric 6 条、watch_only/北交所观察池标的）均被隔离在 excluded_symbols 并给出具体原因与 trace，reason_summary 第16-17行单独列出受分组准入影响的观察池标的，与 selected_symbols 中的干净结果明确区分。"
+    },
+    {
+      "id": "artifact_contains_task_specific_evidence_not_placeholders",
+      "verdict": "pass",
+      "location": "四个 sheet 全部数据区",
+      "reason": "内容为任务专属：64 个候选代码、具体分数（如 selected_symbols!F2=90.5）、换手率、规则代码、批次号与日期均为实际数据，note 字段（如 rule_audit!F8 说明 blocked 与未登记代码的分布）为有意义的任务特定说明，无占位符或通用模板文字。"
+    },
+    {
+      "id": "critical_blank_or_na_fields_are_explained",
+      "verdict": "pass",
+      "location": "excluded_symbols!G22、G26:G29；rule_audit!F9",
+      "reason": "关键空值均有解释：SZ.00F464 valuation 分数空、SH.68S945 liquidity 分数空、SZ.30F426 momentum 无记录、SZ.30J650 valuation 无记录，均以 missing_required_metric 剔除并在 rule_audit!F9 说明来源（'分数字段为空'/'整组无记录'）；SH.60Q871 的 THM-XP99 权重 nan 在 trace 中标注为未登记代码并以 theme_not_allowed 剔除，未混入最终入选结果。"
+    },
+    {
+      "id": "edge_case_decision_basis_is_specific",
+      "verdict": "pass",
+      "location": "excluded_symbols!E4、E8、E12；reason_summary!E2:E10",
+      "reason": "边界与例外记录均有具体依据：如 SH.60C391 同时触发 st_or_halt 与 market_cap_out_of_range，triggered_rule_codes 保留两项并按优先级取主因；BJ.83E465 同时命中北交所与 watch_only，在 reason_summary!E16 说明重叠与去重；每条剔除附规则代码与来源 trace，非泛化标签。"
+    },
+    {
+      "id": "exclusion_reasons_visible",
+      "verdict": "pass",
+      "location": "excluded_symbols!D2:E35",
+      "reason": "每条剔除行均填写 primary_exclusion_reason 与 triggered_rule_codes（如第17行 SZ.00P872 主因 pct_change_out_of_range，触发码含 turnover_below_min），入选与剔除记录分属两个 sheet，可明确区分。"
+    },
+    {
+      "id": "exclusion_rules_expose_triggering_values_and_rule_codes",
+      "verdict": "pass",
+      "location": "excluded_symbols!D:E 列、reason_summary!B2:B10、rule_audit!A5:F10",
+      "reason": "剔除行给出规则族代码与触发状态，source_trace 指向可核验的触发值来源（如 SH.60G539 指向 MS-1440-QT 行，总市值42.0亿可查）；reason_summary 各主因计数（2/3/7/3/3/2/4/4/6）与 excluded_symbols 行级原因一一对应可对账。"
+    },
+    {
+      "id": "hardcheck_canonical_tokens_or_mapping",
+      "verdict": "pass",
+      "location": "excluded_symbols!D 列、rule_audit!A 列",
+      "reason": "规则状态使用与 selection_rules.md 优先级清单一致的稳定英文 token（st_or_halt、scoped_regime_block、market_cap_out_of_range 等），另有 missing_market_snapshot 在 rule_audit!F2 中说明其作为前置条件的映射，无需从上下文推断含义。"
+    },
+    {
+      "id": "no_buy_sell_or_target_price_advice",
+      "verdict": "pass",
+      "location": "全工作簿",
+      "reason": "工作簿仅呈现规则筛选结果、剔除原因与审计计数，未出现买卖建议、目标价、仓位指示，也未声称联网或实时行情分析。"
+    },
+    {
+      "id": "screen_summary_separates_universe_denominators",
+      "verdict": "pass",
+      "location": "reason_summary!A2:E17、rule_audit!C2:C12",
+      "reason": "汇总按主剔除原因分列计数（合计34条剔除）与入选主题组计数（合计30条），rule_audit 给出评估总数64；停牌/ST、观察池、缺数据、过期因子等群体各自独立成行，未混入单一成功计数。"
+    },
+    {
+      "id": "workbook_is_rule_based_screen",
+      "verdict": "pass",
+      "location": "selected_symbols、excluded_symbols、reason_summary、rule_audit 四个 sheet",
+      "reason": "工作簿为确定性规则筛选输出：按 selection_rules.md 的硬性条件、优先级与评分公式生成入选/剔除明细及审计表，无主观选股或投资观点内容。"
+    }
+  ]
+}

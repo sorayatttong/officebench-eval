@@ -1,0 +1,18 @@
+{
+  "id": "pptxr_005",
+  "group": "docops",
+  "scene": "智能写作",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/pptxr_005_public_health_briefing_template_fill_from_message_map_seed.pptx": "f2b39e5d263887e62317a3f3a7f0c323700b22d62bdc1b4e1e03b0e6e4e2236b"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 1,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 3.412
+}

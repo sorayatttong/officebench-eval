@@ -1,0 +1,265 @@
+{
+  "runs": {
+    "original": {
+      "applied": {
+        "status": "pass",
+        "checks": [
+          {
+            "rule": "S01",
+            "source": "2-招聘工作总结 PPT 第6页图表缓存",
+            "evidence": "行政部年度招聘情况专属简报.csv 行政部 入职人数；表块/行 [(1, 2)]",
+            "expected": 12,
+            "actual": [
+              "12"
+            ],
+            "verdict": "pass"
+          },
+          {
+            "rule": "S01",
+            "source": "2-招聘工作总结 PPT 第6页图表缓存",
+            "evidence": "行政部年度招聘情况专属简报.csv 行政部 离职人数；表块/行 [(2, 2)]",
+            "expected": 6,
+            "actual": [
+              "6"
+            ],
+            "verdict": "pass"
+          },
+          {
+            "rule": "S01",
+            "source": "2-招聘工作总结 PPT 第6页图表缓存",
+            "evidence": "行政部年度招聘情况专属简报.csv 原件键覆盖",
+            "expected": 1,
+            "actual": 1,
+            "verdict": "pass"
+          },
+          {
+            "rule": "S02",
+            "source": "5-招聘工作年度分析报告 DOCX 招聘流程表，行政部前台文员行",
+            "evidence": "行政部年度招聘情况专属简报.csv 前台文员 需求人数；表块/行 [(3, 2)]",
+            "expected": 1,
+            "actual": [
+              "1"
+            ],
+            "verdict": "pass"
+          },
+          {
+            "rule": "S02",
+            "source": "5-招聘工作年度分析报告 DOCX 招聘流程表，行政部前台文员行",
+            "evidence": "行政部年度招聘情况专属简报.csv 前台文员 应聘人数；表块/行 [(4, 2)]",
+            "expected": 172,
+            "actual": [
+              "172"
+            ],
+            "verdict": "pass"
+          },
+          {
+            "rule": "S02",
+            "source": "5-招聘工作年度分析报告 DOCX 招聘流程表，行政部前台文员行",
+            "evidence": "行政部年度招聘情况专属简报.csv 前台文员 初试人数；表块/行 [(5, 2)]",
+            "expected": 18,
+            "actual": [
+              "18"
+            ],
+            "verdict": "pass"
+          },
+          {
+            "rule": "S02",
+            "source": "5-招聘工作年度分析报告 DOCX 招聘流程表，行政部前台文员行",
+            "evidence": "行政部年度招聘情况专属简报.csv 前台文员 初试占比；表块/行 [(6, 2)]",
+            "expected": "0.1",
+            "actual": [
+              "10%"
+            ],
+            "verdict": "pass"
+          },
+          {
+            "rule": "S02",
+            "source": "5-招聘工作年度分析报告 DOCX 招聘流程表，行政部前台文员行",
+            "evidence": "行政部年度招聘情况专属简报.csv 原件键覆盖",
+            "expected": 1,
+            "actual": 1,
+            "verdict": "pass"
+          }
+        ],
+        "unevaluated": [],
+        "detail": ""
+      },
+      "artifact": "workbuddy_ark_runs/remaining376-dec06/WS-328/delta/行政部年度招聘情况专属简报.csv",
+      "artifact_sha256": "00ee9be3865fd859fe31b53314c936136a31413ea9317d4a4492b59839d42659"
+    },
+    "correct": {
+      "applied": {
+        "status": "pass",
+        "checks": [
+          {
+            "rule": "S01",
+            "source": "2-招聘工作总结 PPT 第6页图表缓存",
+            "evidence": "行政部年度招聘情况专属简报.csv 行政部 入职人数；表块/行 [(1, 2)]",
+            "expected": 12,
+            "actual": [
+              "12"
+            ],
+            "verdict": "pass"
+          },
+          {
+            "rule": "S01",
+            "source": "2-招聘工作总结 PPT 第6页图表缓存",
+            "evidence": "行政部年度招聘情况专属简报.csv 行政部 离职人数；表块/行 [(2, 2)]",
+            "expected": 6,
+            "actual": [
+              "6"
+            ],
+            "verdict": "pass"
+          },
+          {
+            "rule": "S01",
+            "source": "2-招聘工作总结 PPT 第6页图表缓存",
+            "evidence": "行政部年度招聘情况专属简报.csv 原件键覆盖",
+            "expected": 1,
+            "actual": 1,
+            "verdict": "pass"
+          },
+          {
+            "rule": "S02",
+            "source": "5-招聘工作年度分析报告 DOCX 招聘流程表，行政部前台文员行",
+            "evidence": "行政部年度招聘情况专属简报.csv 前台文员 需求人数；表块/行 [(3, 2)]",
+            "expected": 1,
+            "actual": [
+              "1"
+            ],
+            "verdict": "pass"
+          },
+          {
+            "rule": "S02",
+            "source": "5-招聘工作年度分析报告 DOCX 招聘流程表，行政部前台文员行",
+            "evidence": "行政部年度招聘情况专属简报.csv 前台文员 应聘人数；表块/行 [(4, 2)]",
+            "expected": 172,
+            "actual": [
+              "172"
+            ],
+            "verdict": "pass"
+          },
+          {
+            "rule": "S02",
+            "source": "5-招聘工作年度分析报告 DOCX 招聘流程表，行政部前台文员行",
+            "evidence": "行政部年度招聘情况专属简报.csv 前台文员 初试人数；表块/行 [(5, 2)]",
+            "expected": 18,
+            "actual": [
+              "18"
+            ],
+            "verdict": "pass"
+          },
+          {
+            "rule": "S02",
+            "source": "5-招聘工作年度分析报告 DOCX 招聘流程表，行政部前台文员行",
+            "evidence": "行政部年度招聘情况专属简报.csv 前台文员 初试占比；表块/行 [(6, 2)]",
+            "expected": "0.1",
+            "actual": [
+              "10%"
+            ],
+            "verdict": "pass"
+          },
+          {
+            "rule": "S02",
+            "source": "5-招聘工作年度分析报告 DOCX 招聘流程表，行政部前台文员行",
+            "evidence": "行政部年度招聘情况专属简报.csv 原件键覆盖",
+            "expected": 1,
+            "actual": 1,
+            "verdict": "pass"
+          }
+        ],
+        "unevaluated": [],
+        "detail": ""
+      },
+      "artifact": "workbuddy_ark_runs/scoring-adjudication-v2/formal-v3-replay/WS-328/fixtures/correct/行政部年度招聘情况专属简报.csv",
+      "artifact_sha256": "c684ecdea19b43141be0561d04172a11d75b701e21b01355ccca6339c98e95ff"
+    },
+    "semantic_mutant": {
+      "applied": {
+        "status": "pass",
+        "checks": [
+          {
+            "rule": "S01",
+            "source": "2-招聘工作总结 PPT 第6页图表缓存",
+            "evidence": "行政部年度招聘情况专属简报.csv 行政部 入职人数；表块/行 [(1, 2)]",
+            "expected": 12,
+            "actual": [
+              "12"
+            ],
+            "verdict": "pass"
+          },
+          {
+            "rule": "S01",
+            "source": "2-招聘工作总结 PPT 第6页图表缓存",
+            "evidence": "行政部年度招聘情况专属简报.csv 行政部 离职人数；表块/行 [(2, 2)]",
+            "expected": 6,
+            "actual": [
+              "6"
+            ],
+            "verdict": "pass"
+          },
+          {
+            "rule": "S01",
+            "source": "2-招聘工作总结 PPT 第6页图表缓存",
+            "evidence": "行政部年度招聘情况专属简报.csv 原件键覆盖",
+            "expected": 1,
+            "actual": 1,
+            "verdict": "pass"
+          },
+          {
+            "rule": "S02",
+            "source": "5-招聘工作年度分析报告 DOCX 招聘流程表，行政部前台文员行",
+            "evidence": "行政部年度招聘情况专属简报.csv 前台文员 需求人数；表块/行 [(3, 2)]",
+            "expected": 1,
+            "actual": [
+              "1"
+            ],
+            "verdict": "pass"
+          },
+          {
+            "rule": "S02",
+            "source": "5-招聘工作年度分析报告 DOCX 招聘流程表，行政部前台文员行",
+            "evidence": "行政部年度招聘情况专属简报.csv 前台文员 应聘人数；表块/行 [(4, 2)]",
+            "expected": 172,
+            "actual": [
+              "172"
+            ],
+            "verdict": "pass"
+          },
+          {
+            "rule": "S02",
+            "source": "5-招聘工作年度分析报告 DOCX 招聘流程表，行政部前台文员行",
+            "evidence": "行政部年度招聘情况专属简报.csv 前台文员 初试人数；表块/行 [(5, 2)]",
+            "expected": 18,
+            "actual": [
+              "18"
+            ],
+            "verdict": "pass"
+          },
+          {
+            "rule": "S02",
+            "source": "5-招聘工作年度分析报告 DOCX 招聘流程表，行政部前台文员行",
+            "evidence": "行政部年度招聘情况专属简报.csv 前台文员 初试占比；表块/行 [(6, 2)]",
+            "expected": "0.1",
+            "actual": [
+              "10%"
+            ],
+            "verdict": "pass"
+          },
+          {
+            "rule": "S02",
+            "source": "5-招聘工作年度分析报告 DOCX 招聘流程表，行政部前台文员行",
+            "evidence": "行政部年度招聘情况专属简报.csv 原件键覆盖",
+            "expected": 1,
+            "actual": 1,
+            "verdict": "pass"
+          }
+        ],
+        "unevaluated": [],
+        "detail": ""
+      },
+      "artifact": "workbuddy_ark_runs/scoring-adjudication-v2/formal-v3-replay/WS-328/fixtures/semantic_mutant/行政部年度招聘情况专属简报.csv",
+      "artifact_sha256": "d75636076837e5d42830ed9be12675b0cd27bb3b2814bd0935cd5435fd9c8957"
+    }
+  }
+}

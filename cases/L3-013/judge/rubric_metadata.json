@@ -1,0 +1,22 @@
+{
+ "role": "candidate_overlap",
+ "rubrics": [
+  {
+   "id": "L3-013-R01",
+   "dimension": "准确性",
+   "use": "原要求复核｜与脚本重合诊断",
+   "question": "交付物是否落实原题明确要求：Complete the ordered workflow: clean confidential material, apply corrections, rebuild vendor register, create VendorIDs named range, rebuild scoring and price formulas, add data validation and debrief hyperlinks, then apply public workbook style.；Only the requested strict-order workbook workflow edits are in scope; corrected public procurement facts, tables, formulas, named range, data validation, hyperlinks, sheet order, and styles must be preserved.；A revised .xlsx artifact that completes the requested strict-order single-workbook workflow.",
+   "pass_criteria": [
+    "在原题指定的对象和范围内完成明确要求的操作，结果与题面、原始材料一致。"
+   ],
+   "fail_criteria": [
+    "遗漏明确要求、改错对象或范围，或交付内容与原始材料冲突。"
+   ],
+   "basis": [
+    "Complete the ordered workflow: clean confidential material, apply corrections, rebuild vendor register, create VendorIDs named range, rebuild scoring and price formulas, add data validation and debrief hyperlinks, then apply public workbook style.；Only the requested strict-order workbook workflow edits are in scope; corrected public procurement facts, tables, formulas, named range, data validation, hyperlinks, sheet order, and styles must be preserved.；A revised .xlsx artifact that completes the requested strict-order single-workbook workflow."
+   ]
+  }
+ ],
+ "clipped": [],
+ "missing": []
+}

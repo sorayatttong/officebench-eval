@@ -1,0 +1,34 @@
+{
+  "id": "DP-004",
+  "scene": "文档处理",
+  "input_hashes": {
+    "input/appendix/appendix_A_role_matrix.csv": "e4cecef9c3859649df632875df3d09ff4ad11a835dc671c5368ccb049ed1683f",
+    "input/appendix/appendix_B_hold_codes.csv": "9ec59559c6aad4095a09dfbb36ace5de9a75e884649d16ecc8b881580617747b",
+    "input/appendix/appendix_C_record_retention.csv": "919af33eba159e3be5b416cce22d57025505bfca78edb8fe9302325eb2dd733b",
+    "input/archive/base_PROC-CC-036_rev1_archived.md": "030bed86f985a45bce768394b653df261a3d06ed167aea74f657c25adbc30d17",
+    "input/archive/base_PROC-CC-036_rev2_archived.md": "a1c235dea4b85edd132f6df0c9d6cb378030332147778afba65e56f9d89bb6cc",
+    "input/controlled/base_PROC-CC-036_rev3.md": "2529ce37bed08bc573368aceac413d822a62f8c447327c221e6482a72982513c",
+    "input/draft/unsigned_site_appendix_SC-2026-08.md": "0419c4c8a034eef92e6bafbd601bce91ecb6b0e8c95c16d8dd437dcb41d0b466",
+    "input/faq/FAQ_PROC-CC-036.md": "0f9df3a2d0740c8d4a357842d72a38e0ffc236137f79878ffaca9898cc6cb567",
+    "input/incidents/incident_digest_august.csv": "b31a6b15f1a4153a27bb7db44777e4b4af34dc1815ad20baccf52ba2864cadb5",
+    "input/misc/README_package_note.txt": "6310285cb1d0609d8a46b812b2212579a52db42df5990c2e3aec8b9760e7d8ff",
+    "input/notices/regulatory_notice_RC-2026-17.md": "f6aaadda4322d42b67d2b204630c0cab39b6991c789ec50e790453ec7142a5d4",
+    "input/notices/regulatory_notice_RC-2026-22.md": "eea14c3d2449757e6ba6efe915f3ecdffe92b3b38a6e227abdf9596b7d6604fe",
+    "input/notices/regulatory_notice_RC-2026-22A.md": "f67fa52ac150cb9be7fe3062012fcfbc89b3f636a494d90e80b4ad646f92cf17",
+    "input/notices/regulatory_notice_RC-2026-23.md": "fd291e220a4a16cffe6bd89b7016280f2bd622d485c8d77fd7affcff0bb47634",
+    "input/register/document_register.csv": "fbdbed96f8e5586746112689f51d95048af8d62c8a1667fabb95f19ab329911f",
+    "input/site/signed_site_appendix_SC-2026-07.md": "734f0677e2e65a94646c8087610a98b2c4e721c46cbc2bf04c1fe7e03ccfcd80",
+    "input/training/training_release_matrix.csv": "18644d8df7aa01d8ed214eae4f17f7d51703a59330acb132278cca2d14a3c93f"
+  },
+  "answer_hashes": {
+    "output/effective_control_state.json": "b2aaa65777a029fd7ba0d081de78c4a8c5d3d43e3ed38cdb0a8d9af296773961"
+  },
+  "rubric_count": 18,
+  "rubric_sha256": "bbe5d62cb759f81d2bb9c7e376badb05452ae85ad96202fc4026e53e82cc7e45",
+  "payload_chars": 101196,
+  "clipped_inputs": [],
+  "clipped_outputs": [],
+  "unreadable_inputs": [],
+  "unreadable_outputs": [],
+  "missing_outputs": []
+}

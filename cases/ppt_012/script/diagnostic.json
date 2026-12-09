@@ -1,0 +1,18 @@
+{
+  "id": "ppt_012",
+  "group": "docops",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/ppt_012_outline_hierarchy_seed.pptx": "7686760df9a6f6308ccec785c8e675bbea9a0715a6c21f937dcab9e6a23d8a81"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 0,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 3.5
+}

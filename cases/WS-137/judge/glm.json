@@ -1,0 +1,166 @@
+{
+ "case": "WS-137",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "021796715617805383bb4c6a1b19ad3ebc8164afdd107cd2c5988",
+ "submission_sha256": "717be0dd696b1736470b17f0e09c54fac38f7f9912660a324ce3829f51cffe53",
+ "elapsed_seconds": 25.208,
+ "usage": {
+  "completion_tokens": 2186,
+  "prompt_tokens": 38929,
+  "total_tokens": 41115,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 648
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-137-J01",
+   "verdict": "pass",
+   "location": "partner_agreement_summary.xlsx 工作表'合作伙伴汇总' A2:A41",
+   "reason": "序号1至40共40行数据记录，与40份源协议一一对应（Q列源文件可查）。"
+  },
+  {
+   "id": "WS-137-J02",
+   "verdict": "pass",
+   "location": "工作表'合作伙伴汇总' A2:A41",
+   "reason": "序号列从1到40连续递增，无缺漏。"
+  },
+  {
+   "id": "WS-137-J03",
+   "verdict": "pass",
+   "location": "工作表'合作伙伴汇总' 第1行表头 A1:Q1",
+   "reason": "包含序号、合作伙伴公司、协议日期、合作期限、佣金比例(%)、最低订单金额、年度承诺额、目标新客户数、收入目标、联合活动参与人数、内容产出数、签署状态等全部12项对应列（另有附加列）。"
+  },
+  {
+   "id": "WS-137-J04",
+   "verdict": "pass",
+   "location": "工作表'合作伙伴汇总' F2、G2",
+   "reason": "Partner 1 佣金比例F2=24，最低订单金额G2=2526000，与源文件一致。"
+  },
+  {
+   "id": "WS-137-J05",
+   "verdict": "pass",
+   "location": "工作表'合作伙伴汇总' F3、H3",
+   "reason": "Partner 2 佣金比例F3=38，年度承诺额H3=177030000，与源文件一致。"
+  },
+  {
+   "id": "WS-137-J06",
+   "verdict": "pass",
+   "location": "工作表'合作伙伴汇总' K4、J4",
+   "reason": "Partner 3 收入目标K4=2595000000，目标新客户J4=119300，与源文件一致。"
+  },
+  {
+   "id": "WS-137-J07",
+   "verdict": "pass",
+   "location": "工作表'合作伙伴汇总' H6、F6",
+   "reason": "Partner 5 年度承诺额H6=290200000，佣金比例F6=21，与源文件一致。"
+  },
+  {
+   "id": "WS-137-J08",
+   "verdict": "pass",
+   "location": "工作表'合作伙伴汇总' L11、M11、F11",
+   "reason": "Partner 10 联合活动参与人数L11=2327300，内容数M11=140930，佣金比例F11=25，与源文件一致。"
+  },
+  {
+   "id": "WS-137-J09",
+   "verdict": "pass",
+   "location": "工作表'合作伙伴汇总' J16、K16",
+   "reason": "Partner 15 目标新客户J16=450700，收入目标K16=1098600000，与源文件一致。"
+  },
+  {
+   "id": "WS-137-J10",
+   "verdict": "pass",
+   "location": "工作表'合作伙伴汇总' H21、K21、L21",
+   "reason": "Partner 20 年度承诺额H21=121120000，收入目标K21=462200000，联合活动人数L21=421300，与源文件一致。"
+  },
+  {
+   "id": "WS-137-J11",
+   "verdict": "pass",
+   "location": "工作表'合作伙伴汇总' G26、F26",
+   "reason": "Partner 25 最低订单金额G26=1950300，佣金比例F26=12，与源文件一致。"
+  },
+  {
+   "id": "WS-137-J12",
+   "verdict": "pass",
+   "location": "工作表'合作伙伴汇总' F31、J31",
+   "reason": "Partner 30 佣金比例F31=27，目标新客户J31=1234000，与源文件一致。"
+  },
+  {
+   "id": "WS-137-J13",
+   "verdict": "pass",
+   "location": "工作表'合作伙伴汇总' H36、M36",
+   "reason": "Partner 35 年度承诺额H36=189030000，内容数M36=70935，与源文件一致。"
+  },
+  {
+   "id": "WS-137-J14",
+   "verdict": "pass",
+   "location": "工作表'合作伙伴汇总' F41、G41",
+   "reason": "Partner 40 佣金比例F41=37，最低订单金额G41=42900，与源文件一致。"
+  },
+  {
+   "id": "WS-137-J15",
+   "verdict": "pass",
+   "location": "工作表'合作伙伴汇总' C2:C41、E2:E41",
+   "reason": "40行协议日期均为2024-02-10，合作期限均为12 months，与源文件一致。"
+  },
+  {
+   "id": "WS-137-J16",
+   "verdict": "pass",
+   "location": "工作表'合作伙伴汇总' O2:O41",
+   "reason": "40行签署状态均为Pending Signature。"
+  },
+  {
+   "id": "WS-137-J17",
+   "verdict": "pass",
+   "location": "工作表'合作伙伴汇总' B2:B41",
+   "reason": "公司名称均为Partner_X_Company格式，X与序号一致（B2=Partner_1_Company至B41=Partner_40_Company）。"
+  },
+  {
+   "id": "WS-137-J18",
+   "verdict": "fail",
+   "location": "工作表'合作伙伴汇总' F2:F41",
+   "reason": "佣金比例实际取值为11%–39%，存在11、12、13等多个低于20%的值（如F8=11、F26=12），且并非每家不同（如F2与F16均为24，F7/F10/F18/F40均为26），不满足'20%到40%之间且各不相同'的判定条件。"
+  },
+  {
+   "id": "WS-137-J19",
+   "verdict": "fail",
+   "location": "工作表'合作伙伴汇总' G2:G41",
+   "reason": "最低订单金额虽均为整数，但取值范围30100（G22）至3272200（G38），超出$40,000到$3,200,000的判定区间。"
+  },
+  {
+   "id": "WS-137-J20",
+   "verdict": "pass",
+   "location": "工作表'合作伙伴汇总' H11",
+   "reason": "Partner 10 年度承诺额H11=62490000，低于一亿美元，与源文件一致。"
+  },
+  {
+   "id": "WS-137-J21",
+   "verdict": "fail",
+   "location": "工作表'合作伙伴汇总' J2:J41",
+   "reason": "目标新客户数均为整数，但取值范围48500（J5）至3171700（J24），存在低于10万和高于300万的值，不满足'10万到300万之间'的判定条件。"
+  },
+  {
+   "id": "WS-137-J22",
+   "verdict": "pass",
+   "location": "工作表'合作伙伴汇总' F2:N41",
+   "reason": "佣金比例、订单值、承诺额、客户目标、收入目标等数值列均为数字（含数字格式#,##0/0.0），40行无空缺。"
+  },
+  {
+   "id": "WS-137-J23",
+   "verdict": "pass",
+   "location": "工作表'合作伙伴汇总' B、C、D、I、O、Q列",
+   "reason": "公司名称、协议日期、签署状态等文本列40行均有值，无缺失。"
+  },
+  {
+   "id": "WS-137-J24",
+   "verdict": "pass",
+   "location": "工作表'合作伙伴汇总' P列及工作表'关键差异分析'",
+   "reason": "P列逐行标注关键差异（如P3佣金最高档、P30承诺额最低、P40收入目标最低），并另设'关键差异分析'表从极值分布、结构性差异、风险事项多维度体现协议间数值差异。"
+  }
+ ]
+}

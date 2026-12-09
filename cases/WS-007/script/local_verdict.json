@@ -1,0 +1,35 @@
+{
+  "status": "fail",
+  "checks": [
+    {
+      "rule": "S01",
+      "source": "2024-12-项目启动会议纪要.md",
+      "evidence": "project_kickoff_archive/2024-12-项目启动会议纪要.md",
+      "expected": [
+        "a92adcda251a2a4f5444b18a79a27eb8b7ea63dd1217a3eef96177549cc67b2d"
+      ],
+      "actual": [],
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "2025-01-技术评审会议纪要.md",
+      "evidence": "project_kickoff_archive/2025-01-技术评审会议纪要.md",
+      "expected": [
+        "7fe2871a571721945a8e68d7d950dfb3817e6aa7e0594295206834b0365b8ac6"
+      ],
+      "actual": [],
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "项目需求文档.md",
+      "evidence": "project_kickoff_archive/项目需求文档.md",
+      "expected": [
+        "62cad48b93630f531757402fc061afb0da293e8fe46d4618b34d32f4432d195b"
+      ],
+      "actual": [],
+      "verdict": "fail"
+    }
+  ]
+}

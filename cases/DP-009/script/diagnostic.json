@@ -1,0 +1,18 @@
+{
+  "id": "DP-009",
+  "group": "workbuddy",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "output/报价表.xlsx": "3718e210f3425ed7b4935678540cf506929e8d1cce7c1c15a1b19c0b1627d6a5"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked",
+  "passed": 18,
+  "checks": 21,
+  "detail": "",
+  "elapsed_seconds": 2.45
+}

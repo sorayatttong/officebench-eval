@@ -1,0 +1,28 @@
+{
+ "case": "L4-075",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "02179671625047046c14d470d092c1c2bed457a462426b2bf200b",
+ "submission_sha256": "8db3fb97e563dd88b015f3e51960fde943eb3e43d8dbd46ad7332c7f3d9015c7",
+ "elapsed_seconds": 11.971,
+ "usage": {
+  "completion_tokens": 299,
+  "prompt_tokens": 11382,
+  "total_tokens": 11681,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 90
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "L4-075-J01",
+   "verdict": "pass",
+   "location": "决定备忘录第3、4、9节及表格行58-79；tracker 的 Case Summary B15-B21、Leave Plan、Accommodations、Notice Controls、Medical Detail E8",
+   "reason": "两份交付决定一致：均批准间歇性受保护休假每周8小时、共8周、64小时上限，期间2026-07-22至2026-09-15，首次互动复核2026-07-22；远程周二/周四均为Trial（备忘录行70、Accommodations C6=Trial），未将备选方案写成最终决定。未确认信息（认证收到日期2026-06-24、无节假日日历、1304小时未复核）在备忘录第9节明确标注为假设/证据缺口，Medical Detail E8亦标注'Assumed first logged receipt date'，未将未确认信息写成认定事实。"
+  }
+ ]
+}

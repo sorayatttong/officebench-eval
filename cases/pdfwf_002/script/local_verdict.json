@@ -1,0 +1,5 @@
+{
+  "status": "fail",
+  "log": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/var/folders/3y/8chyvg8x3jb80qq5nmc2tgwh0000gn/T/officebench-docops-x_biynrm/test_outputs.py\", line 491, in test_semantic_verifier\n    verify_pdf()\n  File \"/var/folders/3y/8chyvg8x3jb80qq5nmc2tgwh0000gn/T/officebench-docops-x_biynrm/test_outputs.py\", line 329, in verify_pdf\n    assert normalize_text(exp) in actual, f'Expected page title containing {exp!r}, found {titles!r}'\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Expected page title containing 'Cover', found ['Reference', 'Cover', 'Audit Brief', 'Callouts', 'Appendix']\n",
+  "native_assertion_bundle": true
+}

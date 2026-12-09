@@ -1,0 +1,22 @@
+{
+ "role": "candidate_overlap",
+ "rubrics": [
+  {
+   "id": "L3-010-R01",
+   "dimension": "准确性",
+   "use": "原要求复核｜与脚本重合诊断",
+   "question": "交付物是否落实原题明确要求：Remove the manual TOC placeholder; add a real TOC field; reorder sections to Scope, Controls, Exceptions, Appendix A - Definitions, Appendix B - Evidence; remove Draft wording; generate the specified native Release Matrix and Exception Register tables without making them heading sections; highlight the specified MFA exception paragraph; start both appendices on new pages; set the header to Policy Manual | Exceptions Open: 2 | 2026-06-05; normalize footer with Page and no confidential/draft wording.；Single-document workflow with coupled edits; preserve unrelated document-native structure.；A revised .docx artifact saved to the required output path.",
+   "pass_criteria": [
+    "在原题指定的对象和范围内完成明确要求的操作，结果与题面、原始材料一致。"
+   ],
+   "fail_criteria": [
+    "遗漏明确要求、改错对象或范围，或交付内容与原始材料冲突。"
+   ],
+   "basis": [
+    "Remove the manual TOC placeholder; add a real TOC field; reorder sections to Scope, Controls, Exceptions, Appendix A - Definitions, Appendix B - Evidence; remove Draft wording; generate the specified native Release Matrix and Exception Register tables without making them heading sections; highlight the specified MFA exception paragraph; start both appendices on new pages; set the header to Policy Manual | Exceptions Open: 2 | 2026-06-05; normalize footer with Page and no confidential/draft wording.；Single-document workflow with coupled edits; preserve unrelated document-native structure.；A revised .docx artifact saved to the required output path."
+   ]
+  }
+ ],
+ "clipped": [],
+ "missing": []
+}

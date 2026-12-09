@@ -1,0 +1,118 @@
+{
+ "case": "WS-128",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "02179671601705931ea6dc6600cd988fffc8a80c475ae42c01fd1",
+ "submission_sha256": "cbd5d51b16004d9c5798edf70535d8d131e01a92fd2dbafa3874cbe42d24fba2",
+ "elapsed_seconds": 20.852,
+ "usage": {
+  "completion_tokens": 1706,
+  "prompt_tokens": 27893,
+  "total_tokens": 29599,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 549
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-128-J01",
+   "verdict": "pass",
+   "location": "ST-Raptor运行指令与参数说明.md 第1节表格（第11-17行）及第4-8节",
+   "reason": "文档明确覆盖 table_preprocess.py、clean_cache.py、embedding.py、gradio_app.py、ai_evaluate.py 共5个文件，各有独立章节。"
+  },
+  {
+   "id": "WS-128-J02",
+   "verdict": "pass",
+   "location": "第4.2节（第176-189行）、第5.2节（第337-347行）、第6.2节（第372-385行）、第7.2节（第472-485行）、第8.2节（第576-600行）",
+   "reason": "每个脚本均给出 bash 代码块形式的终端指令模版。"
+  },
+  {
+   "id": "WS-128-J03",
+   "verdict": "pass",
+   "location": "第7.2节（第487-491行）",
+   "reason": "明确写出 demo.launch(server_name=\"0.0.0.0\", server_port=7860, share=False, debug=True, show_error=True)。"
+  },
+  {
+   "id": "WS-128-J04",
+   "verdict": "pass",
+   "location": "第7.2节第477行、第493行",
+   "reason": "指出浏览器访问 http://localhost:7860，并说明注册了 SIGINT/SIGTERM 和 atexit 钩子，退出时调用 clear_all() 清理缓存。"
+  },
+  {
+   "id": "WS-128-J05",
+   "verdict": "pass",
+   "location": "第4.3.1节参数表（第215-229行）",
+   "reason": "excel2tree 的 file、pkl_dir、convert_pkl、json_dir、convert_json、str_dir、convert_str、embedding_dir、convert_embedding 及 structured/log/vlm_cache 全部列出并附类型、默认值和说明。"
+  },
+  {
+   "id": "WS-128-J06",
+   "verdict": "pass",
+   "location": "第4.2节（第191-203行）",
+   "reason": "明确指出 main() 里写死 dataset_dir = '/home/zirui/SemiTableQA/data/wikitq-st-demo/'，要用需改这里或用其他写法。"
+  },
+  {
+   "id": "WS-128-J07",
+   "verdict": "pass",
+   "location": "第1节表格第13行、第4.1节第174行",
+   "reason": "说明每个 xlsx 产出 <名>.pkl、<名>.json、<名>.txt、<名>.embedding.json 四类中间文件。"
+  },
+  {
+   "id": "WS-128-J08",
+   "verdict": "pass",
+   "location": "第6.3.1节（第409-418行）",
+   "reason": "one_to_many_semilarity、topk_match、top1_match 的参数、类型、默认值与返回值均有说明。"
+  },
+  {
+   "id": "WS-128-J09",
+   "verdict": "pass",
+   "location": "第6.3.1节第410-411行、第6.5节第459行",
+   "reason": "明确写明 value_list 与 embedding_cache_file 二选一，同时给时以缓存文件为准。"
+  },
+  {
+   "id": "WS-128-J10",
+   "verdict": "pass",
+   "location": "第5.3节第354行、第5.4节第360-361行",
+   "reason": "说明 main() 固定清空 CACHE_DIR，HTML/IMAGE/EXCEL_CACHE_DIR 三行被注释，需要时取消注释。"
+  },
+  {
+   "id": "WS-128-J11",
+   "verdict": "pass",
+   "location": "第8.3节（第606-607行）",
+   "reason": "说明 input_file 为输入 jsonl（一行一个 JSON 对象），output_dir 为输出目录。"
+  },
+  {
+   "id": "WS-128-J12",
+   "verdict": "pass",
+   "location": "第8.1节第574行、第8.5节（第647-656行）",
+   "reason": "列出并示例打印 Accuracy、METEOR、ROUGE-1、ROUGE-2、ROUGE-L、BLEU 指标。"
+  },
+  {
+   "id": "WS-128-J14",
+   "verdict": "evidence_error",
+   "location": "查找范围：交付件第664行之后（原文共837行，仅提供前664行）",
+   "reason": "前664行未见'清理缓存→预处理表格→启动交互式问答'的通用运行流程章节，剩余约173行内容未提供，无法判定是否存在该流程建议。"
+  },
+  {
+   "id": "WS-128-J15",
+   "verdict": "fail",
+   "location": "文档开头第1-9行",
+   "reason": "文档有一级标题和大量代码块，但开头标题后直接进入正文，未见目录（TOC）部分，不满足'包含标题、目录和代码块'的完整要求。"
+  },
+  {
+   "id": "WS-128-J16",
+   "verdict": "pass",
+   "location": "第4、5、6、7、8各节",
+   "reason": "各文件章节均含功能描述（作用）、指令模版、参数列表，并配有使用示例（如4.5参数组合表、5.2命令示例、6.4示例脚本、7.4批量问答示例、8.4换参数示例）。"
+  },
+  {
+   "id": "WS-128-J17",
+   "verdict": "pass",
+   "location": "第2.3节（第48-58行）",
+   "reason": "明确指出脚本大量使用相对当前工作目录的路径，必须在项目根目录执行，并统一用 cd <项目根目录> 方式运行。"
+  }
+ ]
+}

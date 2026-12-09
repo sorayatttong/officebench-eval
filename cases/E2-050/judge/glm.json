@@ -1,0 +1,28 @@
+{
+  "case": "E2-050",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718330145fa0eb8de5025091839561e6fd538adcbd8d2bc",
+  "submission_sha256": "b91bdf4994b4cbc13e37a06eac4003704469496f8d750ed6f436fb42a0300815",
+  "elapsed_seconds": 3.771,
+  "usage": {
+    "completion_tokens": 102,
+    "prompt_tokens": 755,
+    "total_tokens": 857,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-050-R01",
+      "verdict": "pass",
+      "location": "edited.docx 第 8 段（Action 段）",
+      "reason": "第 8 段已将“circulate the draft”替换为“circulate the revised definitions”，其余文字（Owner: Policy editor. ... to service leads for comments.）及第 9-12 行定义表、其他段落均与原件一致，符合题面要求。"
+    }
+  ]
+}

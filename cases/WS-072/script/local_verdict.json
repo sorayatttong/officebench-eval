@@ -1,0 +1,16 @@
+{
+  "status": "pass",
+  "checks": [
+    {
+      "rule": "S01",
+      "source": "应急响应3 第14行：轻伤事故处理完毕后的书面材料报送",
+      "evidence": "应急全流程操作手册.doc：轻伤事故书面材料时限",
+      "expected": "<= 120分钟",
+      "actual": [
+        "<= 120分钟"
+      ],
+      "verdict": "pass"
+    }
+  ],
+  "detail": null
+}

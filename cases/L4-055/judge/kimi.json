@@ -1,0 +1,28 @@
+{
+  "case": "L4-055",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718416727b3954f28f435bddee30da27ebc9f6d6eaad7fa",
+  "submission_sha256": "618f58189b5c64d60670391b1f8b7c215807847ecf2d273e52d77d499bbfe46d",
+  "elapsed_seconds": 10.929,
+  "usage": {
+    "completion_tokens": 355,
+    "prompt_tokens": 1826,
+    "total_tokens": 2181,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L4-055-R01",
+      "verdict": "pass",
+      "location": "交付文件 /root/submission/docops_v2_l4_055_pdf_invoice_packet_redaction_from_vendor_register_output.pdf 第1—4页；对照 vendor_release_register.xlsx 工作表 Release Register 第2—6行、client_redaction_policy.docx 第2—5段、approved_remittance_appendix.pdf 第1页及输入PDF第1—5页",
+      "reason": "交付PDF已保存至题面指定路径，最终页序为封面、Alpine Labs INV-1001、Birch Clinic INV-1002、Approved Remittance Appendix，共4页。输入PDF第3页重复Alpine发票和第5页Internal Payment Routing均已删除，符合登记表第3、5行的Remove决定；保留的两张批准发票分别与登记表第2、4行一致。交付第2、3页均含[REDACTED TAX ID]和[REDACTED BANK ROUTING]，未出现原始税号12-3456789、98-7654321或银行路由号021000021、011000015，且Vendor、Invoice ID、Amount、Payment Status等非目标文本得到保留。第4页完整包含批准附录的REM-2026-07、ACH指示、Treasury Operations及withheld from client packet等内容，位置符合政策第5段。封面第1页状态为Final Client Release、页数为4，与最终页数及政策第4段一致。书签重建在所给文本提取中无法直接核验，但现有证据未显示遗漏或冲突，其余明确要求均已落实。"
+    }
+  ]
+}

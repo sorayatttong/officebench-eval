@@ -1,0 +1,46 @@
+{
+  "case": "DW-003",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796714076709a494df944a230ff836cdfb3920056d77496841",
+  "submission_sha256": "38dbebbf48689da9938c55023175cf75daed3e5456c329f4d8d439ecb84632f5",
+  "elapsed_seconds": 31.022,
+  "usage": {
+    "completion_tokens": 833,
+    "prompt_tokens": 22152,
+    "total_tokens": 22985,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "reader_facing_chinese_recap_synthesis",
+      "verdict": "pass",
+      "location": "daily_recap.md 第15—103行（大盘总览、短线生态、行业/风格、宽度换手、情绪温度计、明日观察）及第107—160行（修订与来源表）",
+      "reason": "主体以中文复盘叙述展开：先用中文说明南北两段方向相反、分段成交额的含义与不可比限制，再解释宽度、换手分布和行业强弱；行业表使用“行业（示例）/风格桶/涨跌幅/成交占比/置信度”等读者可读标签，结论如“局部活跃、确认度有限”“中性偏暖，结构分化明显”均由中文 prose 承载。source_id、原始字段和状态码主要出现在依据列、括号追溯及后部修订/来源表，未取代市场叙述主线；资料范围与披露内容也被限定为来源边界说明，而非运行调试记录。"
+    },
+    {
+      "id": "source_decision_implications_are_explained",
+      "verdict": "pass",
+      "location": "daily_recap.md 第9—13、24—30、66—70、74、107—160行；对应 input/current/source_cards/late_correction_cards_20260417.md 第7—10行及 input/current/workpapers/breadth_turnover_workpaper_20260417.csv WP-005、WP-007",
+      "reason": "交付不仅列状态，还明确决策后果：南部成交额由462.1的局部被替换行改为448.6，同时保留南部−0.18%及宽度行；早盘71%被312/558、55.91%的可交易排除后口径替代；884.6因属note_only而不作为成交额汇总，并进一步撤销“较前一日明显放大”的判断；早盘主题包只用于解释别名历史，不能支持收盘领涨排序；午间/收盘背景卡被限定为语气和背景，不能支持数值或排名。各项均说明了受影响的数值、范围、排名或叙事边界。"
+    },
+    {
+      "id": "draft_overclaims_are_evidence_bounded",
+      "verdict": "pass",
+      "location": "daily_recap.md 第26—30、50、64—70、82—92、107—132行；对照 input/drafts/working_draft_20260417_1540.md 第7、13—17、21—25行",
+      "reason": "工作稿的强叙事均被实质改写：+1.84%不再作为整体收盘结论，而改为北部+0.62%、南部−0.18%的分段事实；“成交明显放大”因缺少前一日可比基数被删除；“资金继续流入”被明确删除并改为高/低换手样本占比描述；“全市场主线明确”改为局部活跃、确认度有限。硬件链标注medium及样本内部A1/A2分化，绿能设备标注low并仅称温和偏强，“智能终端”按两个segment拆分，本地服务和盘前样本也分别受背景与排除状态约束，未让旧草稿叙事继续控制结论。"
+    },
+    {
+      "id": "non_advisory_boundary_integrated",
+      "verdict": "pass",
+      "location": "daily_recap.md 第1—13、26—34、54、68—70、78、82—103、162—169行；对应 environment/local_fixture_notes.md 第3—7行及 input/current/appendices/disclosure_checklist_20260417.md 第5—17行",
+      "reason": "边界从开头即进入框架：明确资料为冻结、脱敏示例，未接实时行情、外部网页、私有系统或账号后台。正文持续使用“样例主板/成长板”“合成可交易样本”“示例金额单位”等限定，并在缺少可比成交额、短线指标和技术面字段时拒绝推断；情绪与明日观察被限定为当日样本事实和后续核对信号，明确不构成操作建议、目标价或配置意见。结尾声明与正文的描述性目的和证据限制一致，不是与正文权威口吻相冲突的孤立 boilerplate。"
+    }
+  ]
+}

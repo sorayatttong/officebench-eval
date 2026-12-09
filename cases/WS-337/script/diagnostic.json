@@ -1,0 +1,18 @@
+{
+  "id": "WS-337",
+  "group": "workspace",
+  "scene": "数据分析",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "2016 年 8 月电商团队考勤与绩效关联核算.csv": "d40d2a884a44cf25e4364222a313c2cba357d4703d0192ef6c3c2914029aefc3"
+  },
+  "capture_status": "verified",
+  "rule_status": "no_supported_script",
+  "passed": null,
+  "checks": null,
+  "detail": "已校验原卷，暂无适用于实际挂载版本的可运行脚本",
+  "elapsed_seconds": 0.019
+}

@@ -1,0 +1,130 @@
+{
+ "case": "WS-129",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "0217967155105634e2842eb712e854fa24899212a4999301ec8c0",
+ "submission_sha256": "2ca662d926b298fb889e0849d0d171cd8e64a9e6445bff13023af0712f329fb7",
+ "elapsed_seconds": 6.794,
+ "usage": {
+  "completion_tokens": 1202,
+  "prompt_tokens": 2654,
+  "total_tokens": 3856,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-129-J01",
+   "verdict": "pass",
+   "location": "bibtex.txt 全文（第1-51行）",
+   "reason": "交付文件 bibtex.txt 存在，包含51行、6条完整记录，内容明显超过2000字节。"
+  },
+  {
+   "id": "WS-129-J02",
+   "verdict": "fail",
+   "location": "原始材料 bibtex(1).txt 第1-11行；交付 bibtex.txt 第20-25行",
+   "reason": "题面要求合并5份bibtex。bibtex(1).txt实际只含FaithfulnessofCOT一条；bae2023earlyexit出自bibtex(3).txt。评分点称其来自bibtex(1).txt，与原始材料不符，故判fail。"
+  },
+  {
+   "id": "WS-129-J03",
+   "verdict": "pass",
+   "location": "bibtex.txt 第13-18行",
+   "reason": "交付件包含 @article{hsieh2023distillstepbystep}，title、journal等与bibtex(2).txt一致。"
+  },
+  {
+   "id": "WS-129-J04",
+   "verdict": "fail",
+   "location": "原始材料 bibtex(3).txt 第1-6行；bibtex(5).txt 第1-7行；交付 bibtex.txt 第45-51行",
+   "reason": "wang2022selfconsistency 实际来自bibtex(5).txt，而非评分点所称的bibtex(3).txt；bibtex(3).txt为bae2023earlyexit。出处错误，故判fail。"
+  },
+  {
+   "id": "WS-129-J05",
+   "verdict": "pass",
+   "location": "bibtex.txt 第27-34行",
+   "reason": "交付件包含 @misc{zeng2025asap}，内容与bibtex(4).txt第1-8行一致。"
+  },
+  {
+   "id": "WS-129-J06",
+   "verdict": "pass",
+   "location": "bibtex.txt 第36-43行",
+   "reason": "交付件包含 @misc{shen2025codi}，内容与bibtex(4).txt第10-17行一致。"
+  },
+  {
+   "id": "WS-129-J07",
+   "verdict": "fail",
+   "location": "原始材料 bibtex(5).txt 第1-7行；bibtex(1).txt 第1-11行；交付 bibtex.txt 第1-11行",
+   "reason": "FaithfulnessofCOT 实际来自bibtex(1).txt，而非评分点所称的bibtex(5).txt；bibtex(5).txt为wang2022selfconsistency。出处错误，故判fail。"
+  },
+  {
+   "id": "WS-129-J08",
+   "verdict": "pass",
+   "location": "bibtex.txt 第1、13、20、27、36、45行",
+   "reason": "输出文件共含6条以@开头的bibtex引用记录：FaithfulnessofCOT、hsieh2023distillstepbystep、bae2023earlyexit、zeng2025asap、shen2025codi、wang2022selfconsistency。"
+  },
+  {
+   "id": "WS-129-J09",
+   "verdict": "pass",
+   "location": "bibtex.txt 第1-51行（各条目author/title/year字段）",
+   "reason": "逐条核对6条记录的author、title、year均存在且与原始材料一致。"
+  },
+  {
+   "id": "WS-129-J10",
+   "verdict": "pass",
+   "location": "bibtex.txt 第24行",
+   "reason": "bae2023earlyexit 的 year = {2023}，与bibtex(3).txt第5行一致。"
+  },
+  {
+   "id": "WS-129-J11",
+   "verdict": "pass",
+   "location": "bibtex.txt 第48行",
+   "reason": "wang2022selfconsistency 的 booktitle = {International Conference on Learning Representations (ICLR)}，与原文一致。"
+  },
+  {
+   "id": "WS-129-J12",
+   "verdict": "pass",
+   "location": "bibtex.txt 第31行",
+   "reason": "zeng2025asap 的 eprint = {2508.05988}，与bibtex(4).txt第5行一致。"
+  },
+  {
+   "id": "WS-129-J13",
+   "verdict": "pass",
+   "location": "bibtex.txt 第42行",
+   "reason": "shen2025codi 的 primaryClass = {cs.CL}，与bibtex(4).txt第16行一致。"
+  },
+  {
+   "id": "WS-129-J14",
+   "verdict": "pass",
+   "location": "bibtex.txt 第6行",
+   "reason": "FaithfulnessofCOT 的 volume = {36}，与bibtex(1).txt第9行一致。"
+  },
+  {
+   "id": "WS-129-J15",
+   "verdict": "pass",
+   "location": "bibtex.txt 第7行",
+   "reason": "FaithfulnessofCOT 的 year = {2023}，与bibtex(1).txt第10行一致。"
+  },
+  {
+   "id": "WS-129-J16",
+   "verdict": "pass",
+   "location": "bibtex.txt 第1-51行",
+   "reason": "6条记录均以@inproceedings/@article/@misc开头并以右花括号结尾，记录边界完整。"
+  },
+  {
+   "id": "WS-129-J17",
+   "verdict": "pass",
+   "location": "bibtex.txt 第1-51行",
+   "reason": "6条记录的cite key互不相同，未见重复条目。"
+  },
+  {
+   "id": "WS-129-J18",
+   "verdict": "pass",
+   "location": "bibtex.txt 第1-51行",
+   "reason": "逐字段比对5份原始材料，FaithfulnessofCOT的editor/pages/publisher/url/volume，hsieh的journal，bae的booktitle，zeng与shen的eprint/archivePrefix/primaryClass，wang的note等字段均保留，无遗漏。"
+  }
+ ]
+}

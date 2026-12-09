@@ -1,0 +1,34 @@
+{
+  "case": "pdf_005",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796553643536fbcc013cde10a689f8f390ac862f8b04532cf5",
+  "submission_sha256": "9a9280821e80e4c09b4de58bd4fc57475049d1ea1a26e68290c856dff0eb9045",
+  "elapsed_seconds": 3.609,
+  "usage": {
+    "completion_tokens": 152,
+    "prompt_tokens": 1750,
+    "total_tokens": 1902,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pdf_005-J01",
+      "verdict": "pass",
+      "location": "/root/submission/pdf_005_paragraph_editing_seed.pdf 第1页替换段",
+      "reason": "交付段写明“missed two promised delivery dates”“the most recent package was incomplete”“timeline therefore remains uncertain until the revised materials are confirmed”，三层事实齐全且次数正确。"
+    },
+    {
+      "id": "pdf_005-J02",
+      "verdict": "pass",
+      "location": "/root/submission/pdf_005_paragraph_editing_seed.pdf 第1页替换段",
+      "reason": "替换段语气中性正式，去掉了“again”和“cannot rely on the timeline they gave us”等情绪化措辞，同时保留时间表不确定的风险信号。"
+    }
+  ]
+}

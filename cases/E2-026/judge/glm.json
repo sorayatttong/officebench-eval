@@ -1,0 +1,28 @@
+{
+  "case": "E2-026",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718281890af90e435925abe7654511814c3e70abef8002f",
+  "submission_sha256": "b99febc308cdca337378dfbf1a7177c47e9d270bb00e2b68026da65e0bb34b21",
+  "elapsed_seconds": 3.953,
+  "usage": {
+    "completion_tokens": 106,
+    "prompt_tokens": 7117,
+    "total_tokens": 7223,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-026-R01",
+      "verdict": "pass",
+      "location": "edited.pptx 第1页 对象4",
+      "reason": "题面要求将封面标题“季度服务简报”改为“第三季度服务简报”，其他内容不动。交付件第1页对象4已改为“第三季度服务简报”，第1页其余对象（对象5-10）及第2-12页全部文本、图表数据与原件一致，无其他改动。"
+    }
+  ]
+}

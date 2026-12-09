@@ -1,0 +1,26 @@
+{
+  "case": "pptc_006",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "pptc_006-J01",
+      "verdict": "fail",
+      "location": "交付件 /root/submission/pptc_006_rewrite_bullets_and_standardize_text_style_seed.pptx 第1页对象2三条要点",
+      "reason": "第三条原文为“Client update can probably wait”，是试探性表述（可能可以等）；交付改为“Client communication is deferred until the install date is confirmed”，将不确定的判断改为确定的推迟决定，并新增了原文不存在的条件“直到安装日期确认”，属于增加条件/承诺。第二条也新增了原文没有的行动要求“a firm vendor commitment is required”。虽然第一条事实（供应商再次延迟）保留，但整体已超出润色范围，改变了原文的条件与确定性，符合 fail 标准。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 349,
+    "prompt_tokens": 1160,
+    "total_tokens": 1509,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 187
+    }
+  },
+  "elapsed_seconds": 8.718,
+  "attempts": []
+}

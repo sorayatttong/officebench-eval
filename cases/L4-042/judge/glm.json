@@ -1,0 +1,28 @@
+{
+  "case": "L4-042",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718479250330e69f79c3f693c98a950fc0e8e0f23fc9bd8",
+  "submission_sha256": "dc99c6aa1acfcefbb292a4650a8bd6d19f3fb08847e191489aa987e099a092fe",
+  "elapsed_seconds": 8.944,
+  "usage": {
+    "completion_tokens": 394,
+    "prompt_tokens": 5623,
+    "total_tokens": 6017,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 122
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L4-042-R01",
+      "verdict": "fail",
+      "location": "/root/submission/docops_v2_l4_042_excel_pdf_month_close_exception_pack_workbook.xlsx；/root/submission/docops_v2_l4_042_excel_pdf_month_close_exception_pack_packet.pdf",
+      "reason": "题面明确要求输出文件名为 docops_v2_l4_042_excel_pdf_month_close_exception_pack_input.xlsx 与 month_close_exception_packet.pdf，但交付文件名分别为 ..._workbook.xlsx 和 ..._packet.pdf，未按指定文件名输出，属于改错交付对象。内容层面：Clean Transactions 与 Exceptions 表内容正确（EXC-001 $1,180、EXC-002 $875、EXC-003 $1,975，合计 $4,030，共3条），TRX-107 已改为 Consulting，Close Summary B7/B8 为引用 CloseExceptions 的公式，PDF 三页异常与工作簿一致且显示 3 条/$4,030.00；但隐藏 Raw Transactions/Archive/Rules、原生表名 CleanTransactions/CloseExceptions、H2:H8 数据验证、receipt_status_choices 定义名及 PDF 书签在提取证据中无法确认，且文件名不符已构成明确要求未落实。"
+    }
+  ]
+}

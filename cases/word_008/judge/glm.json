@@ -1,0 +1,28 @@
+{
+  "case": "word_008",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718304763c2531bd3ff98f8d456851518a83e672938c3eb",
+  "submission_sha256": "20c41de0ce529a60754b776a9a7410838d910e2fb6728fecfb53e7265484dce2",
+  "elapsed_seconds": 4.435,
+  "usage": {
+    "completion_tokens": 104,
+    "prompt_tokens": 1413,
+    "total_tokens": 1517,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "word_008-R01",
+      "verdict": "pass",
+      "location": "/root/submission/final_answer.txt 第1-4行",
+      "reason": "交付严格采用4行模板（Statement A/B、Final rule、Why），第1行引用Version B临时豁免条款，第2行引用Version A财务审批规则，第4行引用Footer correction最终更正，全部与原文一致，且推理仅基于文档内部一致性，符合题面全部明确要求。"
+    }
+  ]
+}

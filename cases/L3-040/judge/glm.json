@@ -1,0 +1,28 @@
+{
+  "case": "L3-040",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718404529e03bf1c12cf4dc17045e694cc9a76bef6bc68b",
+  "submission_sha256": "1a68368c819f5d714fd7eba726a4c1193fde60c077a5460c61481d63b3d257bb",
+  "elapsed_seconds": 7.647,
+  "usage": {
+    "completion_tokens": 349,
+    "prompt_tokens": 4724,
+    "total_tokens": 5073,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 21
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L3-040-R01",
+      "verdict": "pass",
+      "location": "交付PDF第1-6页全文",
+      "reason": "交付件为6页，页序与题面一致（第1页封面、第2页Corrected Award and Claim Summary、第3页Eligible Cost Reconciliation、第4页Evidence Crosswalk、第5页Payment Hold Resolution Workflow、第6页Final Certification Checklist）；修正事实全部落实：GRC-2026-118、North Valley Food Bank、2026-04-01 to 2026-06-30、$184,620、$179,420、$5,200、grants-closeout@state.example（见第2页TABLE 1）；五类表格齐备（第2页TABLE 1/2、第3页TABLE 1/2、第4页TABLE 1/2、第5页TABLE 1、第6页TABLE 1）；每页含页脚'Grant Reimbursement Closeout Packet | GRC-2026-118'；全文未出现DRAFT、INTERNAL ONLY、PRIVATE bank、GRC-2025-044、Lakeside Shelter、$192,800、routing number、021000021、wire instructions、SSN、account ending、grants-old@state.example等受限残留；第1页'RELEASE CONTROLS APPLIED'段落声明了#14532D页眉、#F59E0B强调色、书签与元数据设置，与题面一致。"
+    }
+  ]
+}

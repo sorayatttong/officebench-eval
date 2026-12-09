@@ -1,0 +1,28 @@
+{
+  "case": "L3-026",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217967184747587b272f05fec63a1b998c28a708c987f28813f7",
+  "submission_sha256": "071d34167a7cfc9fb0c49a34bc3637e37e816134fd3688121bc8843d80df5f24",
+  "elapsed_seconds": 10.71,
+  "usage": {
+    "completion_tokens": 463,
+    "prompt_tokens": 4647,
+    "total_tokens": 5110,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L3-026-R01",
+      "verdict": "pass",
+      "location": "/root/submission/docops_v2_l3_026_pptx_climate_disclosure_chart_rebuild_output.pptx，第1—9页；重点为第2页对象3、第3页表4、第4页对象3图1、第5页对象3、第8页对象3及各页页脚",
+      "reason": "交付件按原题重建为九页且标题、顺序完全一致，未保留原输入第2、11、12页等内部材料；更正事实均已落实：第2页对象3采用基准年2024、Scope 2为13,480 tCO2e、可再生电力48%，第3页表4同样列示这些更正值且状态均为Submitted，第5页对象3负责人为Kara Saito、状态为Submitted，第8页对象3的董事会行动与更正事实一致。第4页对象3图1的分类为2024、2025、2026，唯一序列为Total emissions tCO2e，数值为42800、39750、36220，符合指定趋势图数据；第3页和第7页重建了公开表格，第5—9页分别提供鉴证状态、转型行动、供应商登记、董事会行动和发布样式指南。可见文本中未出现原输入的DRAFT、PRIVATE、INTERNAL、scratch、未发布预测、设施关闭传闻、供应商争议、个人电话、法律保全、禁止发布或私人鉴证发现等内容。提取的显式RGB显示第1页含0F172A、FFFFFF、22C55E，第2—9页均含F8FAFC、0F172A、22C55E，第3页表4和第7页表4含166534及FFFFFF；九页均有指定页脚Northline Public Climate Disclosure | FY2026。输出路径和.pptx格式也符合题面，且未改动原输入文件。提取材料未提供逐页字体名称、加粗属性、形状类型及演讲者备注文本，但现有内容、图表、表格和颜色证据未发现与明确要求冲突之处。"
+    }
+  ]
+}

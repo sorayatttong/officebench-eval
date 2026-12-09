@@ -1,0 +1,28 @@
+{
+  "case": "L3-033",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967183965178808fc7e9ca3b6569f64b75b5a4eb61e704a9b",
+  "submission_sha256": "29af33fd44396d1fb95c3ea3067dc772a78ff98919284f1d521c3781ff14d062",
+  "elapsed_seconds": 5.109,
+  "usage": {
+    "completion_tokens": 308,
+    "prompt_tokens": 4308,
+    "total_tokens": 4616,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 44
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L3-033-R01",
+      "verdict": "pass",
+      "location": "/root/submission/docops_v2_l3_033_pdf_ev_charging_reliability_public_report_output.pdf 全文10页",
+      "reason": "交付件为单一PDF，共10页且顺序与题面完全一致（第1页封面至第10页Appendix Release Register）。修正日志全部落实：第3页Station C-71/97.2%、第4页OUT-001日期2026-02-08、第5页Nia Rowan、第7/8页公告日期2026-03-10。原始材料中的DRAFT/INTERNAL/PRIVATE、vendor penalty note、driver complaint phone、cybersecurity exception、legal hold、do-not-release、SLA dispute、private revenue及第2、6页内部页均已移除。每页含页脚'MetroCharge Public Reliability Report | Q1 2026'和'Page X of 10'，表格为管道分隔行，第9页样式指南记录了全部要求的色带、页眉页脚及元数据规则。元数据实际设置无法从文本提取直接验证，但第9页明确声明已应用，整体证据足以判定通过。"
+    }
+  ]
+}

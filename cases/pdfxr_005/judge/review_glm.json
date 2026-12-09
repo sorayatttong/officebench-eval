@@ -1,0 +1,26 @@
+{
+  "case": "pdfxr_005",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "pdfxr_005-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/pdfxr_005_closeout_binder_reorder_status_summary_and_tabs_seed.pdf 第1-4页",
+      "reason": "文本层面可核验部分均符合：页序为 Cover、Certificates、Warranty Notes、O&M（第1-4页），Superseded Divider 已删除；第1页 Cover 状态摘要填入 Certificates: 1、Warranties: 2、O&M Pages: 1，与 closeout_index.xlsx PacketValues!B2-B4 一致；第3页 Warranty Notes 三条备注与 warranty_note.docx 第1-3行一致；Certificates 与 O&M 页文字保持原样。但题面明确要求重建导航（父书签 Binder 及四个按最终页序指向对应页的子书签，替代 bookmark_plan.docx 草案），交付提取内容中不含任何书签/大纲信息，无法判定该要求是否落实；同样无法核验保留页的视觉与图像是否保留。缺少交付 PDF 的书签树（outlines）及页面图像/版式信息，故证据不足。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 381,
+    "prompt_tokens": 1184,
+    "total_tokens": 1565,
+    "prompt_tokens_details": {
+      "cached_tokens": 1088
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 128
+    }
+  },
+  "elapsed_seconds": 9.481,
+  "attempts": []
+}

@@ -1,0 +1,26 @@
+{
+  "case": "pptc_008",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "pptc_008-R01",
+      "verdict": "fail",
+      "location": "交付件 /root/submission/pptc_008_fix_outline_and_align_cards_seed.pptx 第1页 对象2（Permits）",
+      "reason": "题面要求修复项目符号层级，使任务行嵌套在正确的workstream下。但交付件第1页对象2（Permits）文本仍为\"Permits / Reviewer queue still slow. / Materials / Vendor lead time remains elevated.\"，即Materials的任务行仍错误地留在Permits对象内，与原始材料逐字相同，层级未作任何修复；卡片对齐亦无任何可见改动证据（对象结构与原文完全一致）。交付内容与题面明确要求不符。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 200,
+    "prompt_tokens": 1291,
+    "total_tokens": 1491,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 39
+    }
+  },
+  "elapsed_seconds": 6.82,
+  "attempts": []
+}

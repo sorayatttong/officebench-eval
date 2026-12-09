@@ -1,0 +1,28 @@
+{
+  "case": "E2-006",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718233244aad108ac0e3cfe9dca6aef37a454448dcc28f4",
+  "submission_sha256": "92300278c4dd898aaa9a6afb92eda2af26be1c2cf3fc5fe5ee892eeea50402fe",
+  "elapsed_seconds": 7.412,
+  "usage": {
+    "completion_tokens": 292,
+    "prompt_tokens": 2701,
+    "total_tokens": 2993,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-006-R01",
+      "verdict": "pass",
+      "location": "edited.xlsx 工作表 Summary!A1（值）；并对照 input.xlsx 与 edited.xlsx 的 Summary!B2、B3、B4、A5，以及 Data、Assumptions、Lists 工作表",
+      "reason": "题面要求将顶部标题更正为“FY2025 Sales Dashboard”，并保留其合并单元格和格式；本评分点要求只更新目标格且保留既有公式、引用与非目标记录。交付件 edited.xlsx 的 Summary!A1 已由原件的“FY2025 Sales Overview”准确改为“FY2025 Sales Dashboard”，无多余空格或单位偏差。Summary!B2 仍为 =SUM(Data!G2:G11)，B4 仍为 =Data!G2/Assumptions!B3，B3 仍为 12.4，A5 仍为 Current Revenue (M)；Data 各订单及 G 列公式、Assumptions 参数和 Lists 状态记录均与原件一致。交付件中 Summary!A1 的直接实色填充也仍为 rgb:FF17365D，未发现改错记录、遗漏或破坏原有关联的情况。"
+    }
+  ]
+}

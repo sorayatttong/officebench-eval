@@ -1,0 +1,44 @@
+{
+  "case": "WS-107",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "items": [
+    {
+      "id": "WS-107-J10",
+      "verdict": "fail",
+      "location": "Global_Product_Strategy.md 表3-2（第231-236行）；对照原始材料 shipping_by_mode.csv 第2-5行",
+      "reason": "题面要求准确呈现 First Class 和 Second Class 的订单数、平均成本、配送天数。报告表3-2虽列出 First Class 平均时效2.09天、Second Class 2.81天，与 shipping_by_mode.csv 一致，平均成本292、296也分别对应源文件292.11、295.81；但订单数被写成317和239，而源文件的 Order_Count 分别为317和239，报告却在第55行明确说明该字段实为订单行数，并在表3-2将列名改为“订单行”。因此报告没有按“订单数”口径准确呈现这两项数据，且未给出两种运输方式的去重订单数。"
+    },
+    {
+      "id": "WS-107-J13",
+      "verdict": "fail",
+      "location": "Global_Product_Strategy.md 表4-1（第264-270行）；对照原始材料 segment_performance.csv 第3行",
+      "reason": "题面要求 Corporate 分群标注订单量300、销售额 $524,287.05、利润率16.96%。报告表4-1的 Corporate 行给出销售额524,287、利润率16.96%，但“订单数”写为262，并在第55行说明300是订单行数而非唯一订单数。报告没有在该分群数据处标注题面指定的订单量300，且销售额未按 $524,287.05 的完整形式呈现。"
+    },
+    {
+      "id": "WS-107-J18",
+      "verdict": "pass",
+      "location": "Global_Product_Strategy.md 第8.3节“物流策略”（第347-352行），并见第5.4节（第252-258行）",
+      "reason": "题面要求提出具体物流成本优化建议，包括引导非紧急订单使用 Standard Class、Same Day 仅限高价值高利润订单。报告第350行明确提出“默认提供 Standard Class；加急改为付费增值服务”，第349行提出大件类目运费加成定价，第351行提出 LATAM 与 Asia Pacific 合并发运、本地仓及运费占比目标，第257行也提出 Europe、LATAM 加急订单迁移至标准类。上述内容已覆盖非紧急订单转标准配送及限制加急服务使用的具体优化方向；但未明确写出“Same Day 仅限高价值高利润订单”这一资格限制。"
+    },
+    {
+      "id": "WS-107-J21",
+      "verdict": "fail",
+      "location": "Global_Product_Strategy.md 末尾第九节“风险与局限”（第393-399行）、第十节“附录”（第403-418行）及结束语（第422行）；另对照第18-34行“核心结论”",
+      "reason": "题面要求报告最后总结高吸引力市场（Africa/USCA）、最盈利类目 Technology、最大成本因素物流及四大政策修正方向。报告末尾实际是风险局限和方法附录，没有该总结；前文虽分别讨论 Africa、USCA、Technology 和物流，但第32、82、338、395行将 USCA 定位为“数据补齐前不投规模”“规模结论不可用”，并未将其概括为高吸引力市场，末尾也未归纳四大政策修正方向。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 773,
+    "prompt_tokens": 79201,
+    "total_tokens": 79974,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "elapsed_seconds": 28.771,
+  "attempts": []
+}

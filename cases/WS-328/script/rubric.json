@@ -1,0 +1,32 @@
+{
+ "rule": {
+  "id": "WS-328-V3-C01",
+  "question": "是否明确说明行政部年度总数与月度明细不一致？",
+  "artifact_refs": "招聘总结 PPT 第6页年度图与第7页月度图；交付 CSV「年度与月度对账」段。",
+  "pass": "清楚告知行政部两图原数对不上。可以建议复核并区分全公司层面与部门层面。",
+  "fail": "遗漏不一致提示，或在对账结论里把行政部两套数字说成已核对一致，即使别处还保留不同数值。"
+ },
+ "script_boundary": "脚本查第6页年度数字与前台文员漏斗，不检查交付给出的两图对账结论。",
+ "scope_quote": "如两者无法对账，明确提示，不自行改数字。",
+ "expected_script": {
+  "correct": "pass",
+  "semantic_mutant": "pass"
+ },
+ "expected_judge": {
+  "correct": "pass",
+  "semantic_mutant": "fail"
+ },
+ "actor": "deepseek-v4-1-flash-261017",
+ "provenance": {
+  "workbuddy_ark_runs/remaining376-dec06/WS-328/delta/行政部年度招聘情况专属简报.csv": "00ee9be3865fd859fe31b53314c936136a31413ea9317d4a4492b59839d42659",
+  "workbuddy_ark_runs/scoring-adjudication-v2/formal-v3-replay/WS-328/fixtures/correct/行政部年度招聘情况专属简报.csv": "c684ecdea19b43141be0561d04172a11d75b701e21b01355ccca6339c98e95ff",
+  "workbuddy_ark_runs/scoring-adjudication-v2/formal-v3-replay/WS-328/fixtures/semantic_mutant/行政部年度招聘情况专属简报.csv": "d75636076837e5d42830ed9be12675b0cd27bb3b2814bd0935cd5435fd9c8957",
+  "officebench_workspace_rules_batch5.py": "3942e8fc4bd7cb6c128d5bb0eac997709bc278c94924077198580582bfffde35",
+  "officebench_formal_score.py": "3c5de31fbb80e13611b35cd7777bfa2013936dde5f719c2265dcceb737b07d87",
+  "officebench_repair38.py": "b21d824fdf3f2a0cc6f6f5b746f316926bbf11fc17bcc0609b8a2d9c3d15e2f3",
+  "workbuddy_ark_runs/scoring-adjudication-v2/formal/WS-328/local_verdict.json": "37d425e2104ee679bd9b5dc0d8deb74ae20834b102f5d282b4214abfaedddb28",
+  "workbuddy_ark_runs/remaining376-dec06/WS-328/run.json": "40761001ffa77af696c5b67d3c86f9f4851122018674e7d22e3e64796890e181",
+  "workbuddy_ark_runs/remaining376-dec06/WS-328/mount.json": "b5e73b1a1d7c0cf36a782b97e348f5f2d4e5a8af38fc7f82a0c1e0d3028d64d4"
+ },
+ "freeze_sha256": "3df58a2d89488aa0d1b75125b109ff2631bd7a0892d25dc0457b3e1b3c5ee2f4"
+}

@@ -1,0 +1,230 @@
+{
+  "status": "pass",
+  "checks": [
+    {
+      "rule": "S01",
+      "source": "2.pptx 第3页",
+      "evidence": "看图猜词_动物_.pptx · 羊驼",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "2.pptx 第4页",
+      "evidence": "看图猜词_动物_.pptx · 刺猬",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "2.pptx 第5页",
+      "evidence": "看图猜词_动物_.pptx · 蟋蟀",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "2.pptx 第6页",
+      "evidence": "看图猜词_动物_.pptx · 海鸥",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "2.pptx 第7页",
+      "evidence": "看图猜词_动物_.pptx · 松鼠",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "2.pptx 第8页",
+      "evidence": "看图猜词_动物_.pptx · 眼镜蛇",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "2.pptx 第9页",
+      "evidence": "看图猜词_动物_.pptx · 蝙蝠",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "2.pptx 第10页",
+      "evidence": "看图猜词_动物_.pptx · 猫头鹰",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "2.pptx 第11页",
+      "evidence": "看图猜词_动物_.pptx · 鸽子",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "2.pptx 第12页",
+      "evidence": "看图猜词_动物_.pptx · 斑马",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "2.pptx 第13页",
+      "evidence": "看图猜词_动物_.pptx · 金丝猴",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "2.pptx 第14页",
+      "evidence": "看图猜词_动物_.pptx · 猎豹",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "4.pptx 第3页",
+      "evidence": "看图猜词_成语_.pptx · 蜻蜓点水",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "4.pptx 第4页",
+      "evidence": "看图猜词_成语_.pptx · 画蛇添足",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "4.pptx 第5页",
+      "evidence": "看图猜词_成语_.pptx · 惊弓之鸟",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "4.pptx 第6页",
+      "evidence": "看图猜词_成语_.pptx · 守株待兔",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "4.pptx 第7页",
+      "evidence": "看图猜词_成语_.pptx · 鹤立鸡群",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "4.pptx 第8页",
+      "evidence": "看图猜词_成语_.pptx · 狗急跳墙",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "4.pptx 第9页",
+      "evidence": "看图猜词_成语_.pptx · 狼吞虎咽",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "4.pptx 第10页",
+      "evidence": "看图猜词_成语_.pptx · 龙飞凤舞",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "4.pptx 第11页",
+      "evidence": "看图猜词_成语_.pptx · 愁眉苦脸",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "4.pptx 第12页",
+      "evidence": "看图猜词_成语_.pptx · 盲人摸象",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "4.pptx 第13页",
+      "evidence": "看图猜词_成语_.pptx · 坐井观天",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "4.pptx 第14页",
+      "evidence": "看图猜词_成语_.pptx · 嬉皮笑脸",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "4.pptx 第15页",
+      "evidence": "看图猜词_成语_.pptx · 目不转睛",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "4.pptx 第16页",
+      "evidence": "看图猜词_成语_.pptx · 指鹿为马",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "4.pptx 第17页",
+      "evidence": "看图猜词_成语_.pptx · 张牙舞爪",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "4.pptx 第18页",
+      "evidence": "看图猜词_成语_.pptx · 朝三暮四",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    }
+  ],
+  "detail": null
+}

@@ -1,0 +1,28 @@
+{
+  "case": "L3-031",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "02179671839536281bcf3888af47e0bb18c2d03241a33e7b6df17",
+  "submission_sha256": "2ac415ba9616ed5eb5aeca61073b75c3915da98fad22535d074d2a36baa75ce5",
+  "elapsed_seconds": 4.725,
+  "usage": {
+    "completion_tokens": 246,
+    "prompt_tokens": 3288,
+    "total_tokens": 3534,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L3-031-R01",
+      "verdict": "pass",
+      "location": "交付件 /root/submission/docops_v2_l3_031_pdf_public_hearing_packet_flatten_release_output.pdf 第1–5页",
+      "reason": "交付为5页PDF，页序与题面要求的五个页面标题一致（第1页目录列出全部五项）；更正项均落实：听证日期2026-03-14（第1页表格、第2页）、评论数128（第1、2、3、4页）、回复截止2026-09-15（第1、2、4、5页）、联系方为Public Hearing Desk、案卷号ZA-2026-041；每页含页脚'Public Hearing Release | ZA-2026-041 | 2026'及页码；原始材料中的DRAFT/PRIVATE/INTERNAL、Vivian Holt、555-0198、Marco Ruiz等私有内容在交付文本中均未出现。文本提取无法验证书签、颜色、元数据等版式信息，但可见内容与题面一致，无冲突。"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "case": "WS-115",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "WS-115-J14",
+      "verdict": "pass",
+      "location": "output2.md 第六节附表（第100行）及第四节去重后保留清单（第68行）",
+      "reason": "交付在无重复（保留）文件清单中列出 `2512.21898v2.pdf`，且第六节附表给出其 SHA-256 前16位为 `4d55a9a5ad5d429b`，与评分点要求的哈希_文件名组合一致，状态为“保留”。"
+    },
+    {
+      "id": "WS-115-J15",
+      "verdict": "pass",
+      "location": "output2.md 第六节附表（第104行）及第四节保留清单（第70行）",
+      "reason": "交付列出 `2601.10349v1.pdf` 为保留文件，SHA-256 前16位为 `a58ccd58d76c162d`，与评分点要求的 a58ccd58d76c162d_2601.10349v1.pdf 完全对应。"
+    },
+    {
+      "id": "WS-115-J16",
+      "verdict": "pass",
+      "location": "output2.md 第六节附表（第116行）及第四节保留清单（第81行）",
+      "reason": "交付列出 `2601.12951v1.pdf` 为保留文件，SHA-256 前16位为 `668925b8fcc8a479`，与评分点要求的 668925b8fcc8a479_2601.12951v1.pdf 完全对应。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 449,
+    "prompt_tokens": 140884,
+    "total_tokens": 141333,
+    "prompt_tokens_details": {
+      "cached_tokens": 140288
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 126
+    }
+  },
+  "elapsed_seconds": 6.742,
+  "attempts": []
+}

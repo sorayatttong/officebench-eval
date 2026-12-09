@@ -1,0 +1,28 @@
+{
+  "case": "L3-002",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718363837953f584df703753d1068e2d4c6b117bcbb78b4",
+  "submission_sha256": "5cd3761adec28280c5b3b6723c580280e548ccf11de0709d0dbcd11819f4269f",
+  "elapsed_seconds": 12.188,
+  "usage": {
+    "completion_tokens": 385,
+    "prompt_tokens": 2436,
+    "total_tokens": 2821,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L3-002-R01",
+      "verdict": "fail",
+      "location": "/root/submission/docops_v2_l3_002_docx_meeting_minutes_public_repair_output.docx 第1-93行；重点核对第6、9、12、16、20、23、27行标题，第13-15行出席与法定人数，第46行休会时间，第90行休会检查项，以及第2-4行封面和文档属性、字体、表格、页脚、样式要求",
+      "reason": "交付件已包含题面指定的七个标题，并将董事会名称、会议日期、出席人数、表决结果、预算金额、政策编号和下一行动日期分别写为 Lakeside School Board、2026-04-21、5 members present、4-1、$1,275,000、Policy 6145 和 2026-05-06；更正登记表也列出了 approval、attendance、minutes、resolution、budget、calendar。但题面明确要求休会时间为 8:42 PM，该值只出现在第46行登记表和第90行自检声明中，正文“Attendance and Quorum”至“Budget Resolution”等会议记录段落及表格（第12-25、57-81行）没有实际记载休会时间，第90行却声称其已在 meeting record 中确认，属于明确事实未完整落实。另题面要求“Apply title/font/table/footer/style requirements from metadata”，现有材料未提供这些 metadata 的具体要求，无法核验相应设置是否合规；同时第1行与第6行重复出现“Public Meeting Minutes Repair Packet”，与“exactly these headings”的要求存在冲突。"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "status": "fail",
+  "log": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/var/folders/3y/8chyvg8x3jb80qq5nmc2tgwh0000gn/T/officebench-docops-icsgf53p/test_outputs.py\", line 471, in test_semantic_verifier\n    verify_ppt()\n  File \"/var/folders/3y/8chyvg8x3jb80qq5nmc2tgwh0000gn/T/officebench-docops-icsgf53p/test_outputs.py\", line 392, in verify_ppt\n    assert_contains_all(actual_text, spec.get('required_all', []), f\"slide {spec['slide_title']}\")\n  File \"/var/folders/3y/8chyvg8x3jb80qq5nmc2tgwh0000gn/T/officebench-docops-icsgf53p/test_outputs.py\", line 69, in assert_contains_all\n    assert not missing, f'{label}: missing required anchors: {missing}'\nAssertionError: slide Evidence Highlights: missing required anchors: ['Posting window closes Friday', 'Reserve monitoring remains stable']\n",
+  "native_assertion_bundle": true
+}

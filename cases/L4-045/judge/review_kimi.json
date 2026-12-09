@@ -1,0 +1,26 @@
+{
+  "case": "L4-045",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "items": [
+    {
+      "id": "L4-045-R01",
+      "verdict": "pass",
+      "location": "PDF 交付文件 /root/submission/docops_v2_l4_045_pdf_word_cafe_allergen_menu_board_style_packet.pdf 第1–2页；DOCX 交付文件 /root/submission/docops_v2_l4_045_pdf_word_cafe_allergen_menu_board_style_document.docx 第1–44段（对照菜单原表 menu_source.xlsx 中 Menu Source 表 A1:E5 区域）",
+      "reason": "题目要求：公开 PDF 只能包含 M-101、M-118、M-126 三个顾客可见菜品，不得暴露后厨专用控制和 M-140；DOCX 必须为横向版式，含可更新的目录，保留全部后厨控制项，包括 M-140，并高亮高风险控制项。公开 PDF 第1页只列出这三个菜品，并给出简洁的过敏原说明；第2页是过敏原对照参考，只用到这三项；整份 PDF 没有出现 M-140，也没有出现内部交叉接触说明。DOCX 第2段写明自己是“Internal kitchen copy … all kitchen controls retained … public board companion for items M-101, M-118 and M-126”，说明公开与内部的边界；第11段、第22–24段及第26–30段表格保留了 M-140 及其香 peanut 过敏原说明，并明确“never publish”；第31–34段列出了高风险控制项；第15段说明高风险项以黄色高亮；第3段标题为“Contents”，第4–9段为带页码的目录条目，第25段写明“live contents field”；第25段还写明“Landscape, letter”。所以 PDF 与 DOCX 的公开菜品编号一致，即 M-101、M-118、M-126，且 DOCX 保留了仅供内部使用的 M-140，满足该评分点要求。目录是否为真正的可更新域、高亮是否为真实底纹，目前的文本提取还无法直接确认，但从交付内容看已经写了这些字段和说明，没有与材料冲突的证据。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 461,
+    "prompt_tokens": 3011,
+    "total_tokens": 3472,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "elapsed_seconds": 4.076,
+  "attempts": []
+}

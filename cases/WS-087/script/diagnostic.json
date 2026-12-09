@@ -1,0 +1,18 @@
+{
+  "id": "WS-087",
+  "group": "workspace",
+  "scene": "智能写作",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "供应商全流程管理操作手册.doc": "b220163756b039503265ff879143507dd10ce019b5a785c726dcb9bb4a000f6d"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked",
+  "passed": 10,
+  "checks": 10,
+  "detail": "",
+  "elapsed_seconds": 0.41
+}

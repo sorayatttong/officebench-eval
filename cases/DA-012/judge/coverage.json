@@ -1,0 +1,23 @@
+{
+  "id": "DA-012",
+  "scene": "数据分析",
+  "input_hashes": {
+    "input/candidate_universe.csv": "b6ab82fec9dd17f91e5db87c8501a6cf214ef677182b0c96dbabc1325c3ab2be",
+    "input/indicator_snapshot.xlsx": "eecfc79b0e751e3a59d3e40f4a8ea4d99ade656ca9d189552efbe70173467eaf",
+    "input/market_regime.md": "86630bc91c061f52b5d7015062bc9982b33c3c17c2568b44acfabce109e83d5e",
+    "input/market_snapshot.csv": "08ca882d0e4d96b94d9b67142ffe72d2f86bd37730beb1c369c8146d4440f5d5",
+    "input/selection_rules.md": "82cc0b78e85c03f22eba8294cc4feb7806472f9a3932a1a8cade8bd745066db5",
+    "input/theme_codebook.csv": "6c1d3b4923df2fec4b1e9e83ac8323db4cbe5f641c0b293d760b177af1a4b68e"
+  },
+  "answer_hashes": {
+    "output/rule_based_stock_screen.xlsx": "856242a04f028ce052f6746c7fc01aeb799414c5cbeb78bf0edd3b1d0094953c"
+  },
+  "rubric_count": 14,
+  "rubric_sha256": "79df0e6b4b5acde443f7eb1989e951c3eaac7b8d61e52144df9a3516eb5c8287",
+  "payload_chars": 81177,
+  "clipped_inputs": [],
+  "clipped_outputs": [],
+  "unreadable_inputs": [],
+  "unreadable_outputs": [],
+  "missing_outputs": []
+}

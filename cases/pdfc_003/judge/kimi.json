@@ -1,0 +1,28 @@
+{
+ "case": "pdfc_003",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "021796716197017a494df944a230ff836cdfb3920056d7776a0ed",
+ "submission_sha256": "1d1203a90da4e6348fb70af28e8ced7170cddf0447d840480849461a40fc9ac8",
+ "elapsed_seconds": 8.299,
+ "usage": {
+  "completion_tokens": 282,
+  "prompt_tokens": 1153,
+  "total_tokens": 1435,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "pdfc_003-J01",
+   "verdict": "pass",
+   "location": "交付件 /root/submission/pdfc_003_fill_summary_box_and_apply_theme_seed.pdf 第1页 Management Summary 摘要框三行（Supplier:/Inspection:/Staffing:），对照第2页 Supporting Notes 正文三句发现",
+   "reason": "题面评分点要求摘要清楚概括正文主要发现，且不把正文未确认的原因、范围或影响写成既定事实。交付摘要三行分别对应正文三项发现：Supplier 行『Valve-kit and cable-tray releases still lag on backlog』对应正文『Supplier backlog still affects valve-kit and cable-tray release timing』，正确把 backlog 与 valve-kit/cable-tray 配对；Inspection 行『Repeated check failures keep driving rework and delay』对应正文『Repeated re-inspection failures continue to create rework and turnover delay』，原因（重复检验失败）与影响（rework、delay）未与其他发现错配；Staffing 行『Weekend coverage stays the tightest recovery constraint』对应正文『Weekend staffing pressure remains the biggest recovery constraint』，范围限定在 weekend，未夸大。三行均为对正文已确认发现的概括，未新增正文未确认的原因、范围或影响，也非关键词串联，满足通过标准。"
+  }
+ ]
+}

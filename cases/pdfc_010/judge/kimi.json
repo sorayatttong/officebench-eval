@@ -1,0 +1,28 @@
+{
+  "case": "pdfc_010",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718333528359db854caeb7990039c08834b9363f3608280",
+  "submission_sha256": "03608bf136124b637fd52219e8a0a9d606df3f269ad99f2fd393b56fbcbec2c0",
+  "elapsed_seconds": 6.837,
+  "usage": {
+    "completion_tokens": 167,
+    "prompt_tokens": 961,
+    "total_tokens": 1128,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pdfc_010-R01",
+      "verdict": "evidence_error",
+      "location": "交付件 /root/submission/pdfc_010_theme_and_align_callout_boxes_seed.pdf 第1页；现有提取仅含“Callout Layout”“Page 1”“Permits”“Materials”“Startup”",
+      "reason": "题面明确要求对三个标注框应用统一的蓝灰色主题，并将其在标题下方对齐为等间距水平一行。但交付件的文字提取与原始材料相同，未提供标注框的填充色、边框色、位置坐标或页面渲染信息，无法判断是否完成换色和重新对齐，也无法确认是否仅改动指定范围。需要交付PDF第1页的页面渲染图，或三个标注框的颜色及边界坐标等版式证据。"
+    }
+  ]
+}

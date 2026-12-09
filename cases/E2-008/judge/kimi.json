@@ -1,0 +1,28 @@
+{
+  "case": "E2-008",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217967182389941bf4585e48db892caa0c2994c319937484b7af",
+  "submission_sha256": "1e6d7b8b437fb67a7c0b3bbcdf64923d8f824edf9f958c944e8f0f4f0e2c5f1b",
+  "elapsed_seconds": 6.145,
+  "usage": {
+    "completion_tokens": 210,
+    "prompt_tokens": 2706,
+    "total_tokens": 2916,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-008-R01",
+      "verdict": "pass",
+      "location": "edited.xlsx：Summary!B2；Data!A1:H11；对照 input.xlsx 相同位置",
+      "reason": "题面要求 Summary 的销售总额公式汇总 Data 的 Revenue 列，且不得更改订单明细。交付件 Summary!B2 已由原件的 =SUM(Data!E2:E11) 修正为 =SUM(Data!G2:G11)，引用 Data!G1 所示 Revenue 列的第 2 至 11 行，公式范围及求和口径正确，未用硬编码替代。Data!A2:H11 的订单编号、日期、地区、产品、数量、价格、Revenue 公式及状态均与 input.xlsx 一致，未发现非目标订单明细被改动。"
+    }
+  ]
+}

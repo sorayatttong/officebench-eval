@@ -1,0 +1,106 @@
+{
+  "case": "DP-007",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967137918651b81258b1b281b13270be5f965ba9eb0a7f8ae",
+  "submission_sha256": "e4f6ca9b167a983536141c1e4fe48f59af78da7caaf6b9a2597f497b7d41acde",
+  "elapsed_seconds": 25.758,
+  "usage": {
+    "completion_tokens": 1699,
+    "prompt_tokens": 10156,
+    "total_tokens": 11855,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 380
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "expanded_source_population_is_named",
+      "verdict": "pass",
+      "location": "output/result.md 第1-5行",
+      "reason": "报告标题与引言明确命名来源为《家具翻新手册》的「上漆翻新」部分（第三部分），并声明只整理该部分内容，第一、二部分（拆解评估、修复加固）的具体内容未被混入，来源范围清晰且有边界。"
+    },
+    {
+      "id": "expanded_duplicate_handling_is_visible",
+      "verdict": "pass",
+      "location": "output/result.md 第71行、第120行、第156-157行",
+      "reason": "手册中重复出现的「薄涂多遍胜过厚涂一遍」「湿度高于70%停工」等师傅经验在报告中各只保留一处并归入对应建议小节；品牌价格信息（如嘉宝莉100-200元/L）在常见问题表与补充说明中重复出现时用途不同（对策参考 vs 采购参考），可辨识其保留理由，未见无解释的重复事实。"
+    },
+    {
+      "id": "expanded_exception_summary_has_category_breakdown",
+      "verdict": "pass",
+      "location": "output/result.md 第122-133行「常见问题与对策」表",
+      "reason": "异常/问题记录以表格形式给出，每行含问题类型（流挂、橘皮、发白、附着力差、针孔、漆膜起皮）、原因、对策、备注等分类字段，评审者可直接按失败模式分组理解。"
+    },
+    {
+      "id": "expanded_final_outputs_have_audit_trail",
+      "verdict": "pass",
+      "location": "output/result.md 全文对照手册第6-8页第三部分",
+      "reason": "报告各步骤内容（如180/240/400目砂纸、TSP 1:30、底漆干燥2-4小时等）与手册3.1-3.4节逐条对应，材料表12项与手册表A/表B/表C的12种材料一一对应，可从手册原文追溯至报告最终内容。"
+    },
+    {
+      "id": "expanded_source_trace_uses_realistic_identifiers",
+      "verdict": "pass",
+      "location": "output/result.md 第3行、第139-152行",
+      "reason": "来源标识为具体文件名《家具翻新手册》及具体材料名称、品牌（立邦、嘉宝莉、PPG大师）、价格区间等真实标识，未出现 source/file/TODO/unknown 等占位符。"
+    },
+    {
+      "id": "artifact_contains_task_specific_evidence_not_placeholders",
+      "verdict": "pass",
+      "location": "output/result.md 第11-61行、第139-152行",
+      "reason": "报告充满任务专属内容：具体砂纸目数、干燥时间（夏季2-4小时/冬季6-8小时）、漆膜厚度0.05-0.10mm、12行材料表等，无空表、占位符或通用模板文字。"
+    },
+    {
+      "id": "detail_summary_semantic_consistency",
+      "verdict": "pass",
+      "location": "output/result.md 第137行与第141-152行",
+      "reason": "引言称「以下 12 种材料」，材料表实际为序号1-12共12行，数量一致；各材料类别（打磨耗材、漆料、涂装工具、辅助材料、修补材料）与用途描述和正文步骤内容语义一致，未见矛盾。"
+    },
+    {
+      "id": "edge_case_decision_basis_is_specific",
+      "verdict": "pass",
+      "location": "output/result.md 第122-133行、第117-120行",
+      "reason": "可见的边界情形均有具体依据：如「温度低于10度延长至72小时」「湿度高于70%停工/除湿」附原因（漆膜内层仍在交联、环境湿度过高导致发白），无仅标注「待检查」而无依据的记录。"
+    },
+    {
+      "id": "expanded_material_sections_have_nonempty_content",
+      "verdict": "pass",
+      "location": "output/result.md 三个二级章节（第7、63、135行）",
+      "reason": "「上漆流程」含6个步骤详解、「上漆建议」含分阶段建议与常见问题表、「材料购买清单」含12行表格及补充说明，所有实质章节均有具体内容，无空章节。"
+    },
+    {
+      "id": "expanded_reviewer_can_audit_without_recomputing_everything",
+      "verdict": "pass",
+      "location": "output/result.md 第9行、第18/26/35/44/53行「完成标志」、第126-133行",
+      "reason": "报告给出每步的完成标志、时间参数、常见问题的原因与对策，评审者无需重算即可理解各项建议的依据与最终结论。"
+    },
+    {
+      "id": "expanded_summary_uses_same_scope_as_details",
+      "verdict": "pass",
+      "location": "output/result.md 第5行、第67-68行、第137行",
+      "reason": "总体时间预估（打磨2-3小时至完全固化7天）与各步骤详解中的时间参数一致；材料清单声明覆盖「打磨→清洁→底漆→面漆→清漆」与表格12项范围一致，未出现汇总与明细范围不符。"
+    },
+    {
+      "id": "recommendations_are_specific_and_supported",
+      "verdict": "pass",
+      "location": "output/result.md 第52行、第111行、第157行",
+      "reason": "建议具体且有依据：如「常用桌面建议清漆3道，柜门和书架2道」「选用同品牌套系保证层间相容性」，均对应手册中的具体参数与原因说明。"
+    },
+    {
+      "id": "report_matches_refinish_task",
+      "verdict": "pass",
+      "location": "output/result.md 全文",
+      "reason": "报告为完整的家具上漆翻新交付件，包含要求的三个章节（## 上漆流程、## 上漆建议、## 材料购买清单），流程按打磨→清洁→底漆→面漆→清漆→干燥六步排列，材料表为「序号|材料名称|类别|用途」四列且覆盖12种材料，符合题面要求。"
+    },
+    {
+      "id": "uncertainties_and_constraints_are_not_hidden",
+      "verdict": "pass",
+      "location": "output/result.md 第58行、第84行、第96行、第117-120行",
+      "reason": "报告明确标注施工约束与风险：湿度高于70%停工、温度低于10度延长时间、缝隙残水易发白起泡、底漆未干透会导致附着力差等，未将估计值表述为绝对确定结论。"
+    }
+  ]
+}

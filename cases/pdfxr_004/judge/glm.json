@@ -1,0 +1,28 @@
+{
+  "case": "pdfxr_004",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967183594962fd371616c426ef2ef1e8283345b07aba9ac52",
+  "submission_sha256": "7f0d86d8323771941b0533423c91e81c6942770ce91e7a98b7ba2e34985324a3",
+  "elapsed_seconds": 2.606,
+  "usage": {
+    "completion_tokens": 149,
+    "prompt_tokens": 1146,
+    "total_tokens": 1295,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pdfxr_004-R01",
+      "verdict": "pass",
+      "location": "/root/submission/pdfxr_004_security_response_packet_fill_cover_and_insert_evidence_seed.pdf 第1-5页",
+      "reason": "封面占位符已按 cover_values.xlsx 填写（Customer: Northline Health、Inserted Pages: 1、Removed Pages: 1，第1页）；规则页三条规则与 response_rules.docx 一致（第2页）；客户摘要按 bookmark_plan 顺序插入在规则页之后（第3页）；内部附录页已删除；问卷响应页与证据图页保留（第4、5页），最终页序与书签计划一致。"
+    }
+  ]
+}

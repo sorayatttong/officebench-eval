@@ -1,0 +1,28 @@
+{
+ "case": "L3-005",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "021796716223630b76ca2849f4285d135ef968890a9bdebf4e102",
+ "submission_sha256": "12a5d38b45f588b663e3e2ad6831015e081e2294e5013335b8b21b9fb72ce5d1",
+ "elapsed_seconds": 5.319,
+ "usage": {
+  "completion_tokens": 327,
+  "prompt_tokens": 3359,
+  "total_tokens": 3686,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 73
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "L3-005-J01",
+   "verdict": "pass",
+   "location": "交付件 /root/submission/docops_v2_l3_005_docx_resilience_playbook_release_output.docx：Activation Criteria 表（行37-41）、Role Matrix 表（行42-48）、Communications Tree 表（行55-60）、Appendix A（行61-65）",
+   "reason": "行动、职责与场景一致：激活触发条件（热指数103F→Operations Lead开降温室、低温<28F→Site Coordinator开取暖角、停电>4小时→Communications Lead开充电桌、AQI≥151→Health Liaison发口罩）与源稿行27-30一致；角色表六个角色的呼号、电话与通讯树（Ops-1、Supply-4、555-0106）及附录公开电话（555-0101/0103/0104/0106）相互吻合；源稿中的PRIVATE/INTERNAL/scratch/parking lot内容（门禁码4419、纪律、捐赠、供应商等）均未出现在交付中，公开指引与内部信息区分清楚，未见矛盾指示或新增未经确认的承诺。"
+  }
+ ]
+}

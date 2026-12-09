@@ -1,0 +1,28 @@
+{
+  "case": "pdf_010",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718265113c929fb24726b230d1858d8337483a3c01b838e",
+  "submission_sha256": "38b75d53eb026f8bbd239ce2a8bb7d1a0afb3d1683cc5a9ca9dea1cd06e21845",
+  "elapsed_seconds": 3.433,
+  "usage": {
+    "completion_tokens": 134,
+    "prompt_tokens": 1279,
+    "total_tokens": 1413,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pdf_010-R01",
+      "verdict": "pass",
+      "location": "交付文件 /root/submission/pdf_010_appendix_delete_seed.pdf 第1—2页；对照原始文件 pdf_010_appendix_delete_seed.pdf 第1—3页",
+      "reason": "题面要求删除标题为“Superseded Rate Card”的页面，其余页面保持不变。原始第3页为该标题页，交付中已不存在；交付第1页“Audit Packet”和第2页“Findings”的文字分别与原始第1、2页一致，符合仅删除该过时附录页的要求。"
+    }
+  ]
+}

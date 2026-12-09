@@ -1,0 +1,82 @@
+{
+  "case": "DP-003",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796553467607bb2261858b80157748884c1e1786c924ba215a",
+  "submission_sha256": "cc3aeabf00d0371d8cbb4aa9912bf945be27eda821e7c34f99c9831ec2636871",
+  "elapsed_seconds": 13.666,
+  "usage": {
+    "completion_tokens": 844,
+    "prompt_tokens": 11643,
+    "total_tokens": 12487,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 68
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "contract_rows_preserve_file_identity_and_status",
+      "verdict": "pass",
+      "location": "output/result.xlsx 工作表「合同汇总」H列（来源文件）、I列（备注）；「异常文件」sheet",
+      "reason": "每行含来源文件名（如H2=contract_005.txt），重复合同在I列标注（如I2、I11），异常文件单独在「异常文件」sheet列出文件名与原因，状态可区分。"
+    },
+    {
+      "id": "expanded_row_level_evidence_keys_present",
+      "verdict": "pass",
+      "location": "「合同汇总」H列 A2:A38 对应行",
+      "reason": "每条合同行均附具体来源文件名（如H33=contract_009.txt、H38=contract_008.txt），证据键附着在行级而非仅全局说明。"
+    },
+    {
+      "id": "expanded_final_outputs_have_audit_trail",
+      "verdict": "pass",
+      "location": "「合同汇总」H/I列与「异常文件」sheet",
+      "reason": "可从来源文件→备注中的处理说明（如I3按下限计入、I22万元折算）→最终数值追溯完整决策路径，审计链在交付件内可见。"
+    },
+    {
+      "id": "expanded_source_granularity_is_sufficient",
+      "verdict": "pass",
+      "location": "「合同汇总」H列",
+      "reason": "来源定位到具体文件名（含 contract_011.xlsx、contract_037.xlsx 等多记录文件），足以区分各记录的支撑输入。"
+    },
+    {
+      "id": "artifact_contains_task_specific_evidence_not_placeholders",
+      "verdict": "pass",
+      "location": "「合同汇总」A2:I38、「异常文件」A2:B4",
+      "reason": "内容为具体合同编号、公司名、日期、金额、付款方式及任务特定备注，无占位符或通用样板。"
+    },
+    {
+      "id": "contract_amounts_preserve_currency_and_clause_context",
+      "verdict": "pass",
+      "location": "「合同汇总」E列（表头「金额（元）」）及I3、I5、I19、I27备注",
+      "reason": "表头标明单位为元，区间金额在备注中说明按下限计入（如I3），万元约数注明已折算（I22、I30），金额类型与上下文保留。"
+    },
+    {
+      "id": "contract_terms_keep_amount_date_and_party_context",
+      "verdict": "pass",
+      "location": "「合同汇总」各行B–F列",
+      "reason": "甲乙方、签约日期、金额、付款方式均保留在同一合同行；模糊金额以备注限定而非无依据猜测。"
+    },
+    {
+      "id": "corrupt_or_duplicate_contracts_do_not_leak_into_clean_rows",
+      "verdict": "pass",
+      "location": "「异常文件」sheet A2:B4；「合同汇总」I列重复标注",
+      "reason": "draft_contract.json、scan_contract_broken.txt、合同_补充件_0315.txt 均列入异常区并附原因；重复合同（如CG-2026-1061、HT-2026-9350）仅保留一份并注明另见文件。"
+    },
+    {
+      "id": "detail_summary_semantic_consistency",
+      "verdict": "pass",
+      "location": "「合同汇总」与「异常文件」两表",
+      "reason": "无汇总性叙述与明细冲突；重复/异常分类在两表间一致（异常文件未混入主表，主表重复均有备注）。"
+    },
+    {
+      "id": "duplicate_and_exception_handling_visible",
+      "verdict": "pass",
+      "location": "「合同汇总」I列；「异常文件」sheet",
+      "reason": "重复合同去重并标注上下文（如I13、I16），解析失败/字段缺失文件在「异常文件」sheet列出文件名与具体原因。"
+    }
+  ]
+}

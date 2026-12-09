@@ -1,0 +1,26 @@
+{
+  "case": "WS-175",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "WS-175-J02",
+      "verdict": "pass",
+      "location": "固定资产折旧台账.xlsx 工作表「固定资产折旧台账」A5:N9；「编制说明」B4",
+      "reason": "台账明细区第5-9行列出5条资产记录（FA-2023-001至FA-2023-005），与原始材料折旧明细_2024_1.csv至_2024_5.csv五个分月文件一一对应；编制说明B4明确记载数据来源为5个分片明细文件（折旧明细_2024_1至_5），合计5条记录，满足包含5条数据记录、对应1-5月共5个月份的要求。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 252,
+    "prompt_tokens": 5495,
+    "total_tokens": 5747,
+    "prompt_tokens_details": {
+      "cached_tokens": 5120
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 97
+    }
+  },
+  "elapsed_seconds": 4.238,
+  "attempts": []
+}

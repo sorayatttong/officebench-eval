@@ -1,0 +1,100 @@
+{
+  "case": "WS-171",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796553553362427deff93a3e6360e32202b6d931cb307582ce",
+  "submission_sha256": "f901ab34b49f803e65ff79dea4d99f11884798e577c54cfb2c59f291ac9bdec1",
+  "elapsed_seconds": 7.737,
+  "usage": {
+    "completion_tokens": 618,
+    "prompt_tokens": 1916,
+    "total_tokens": 2534,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 57
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "WS-171-J01",
+      "verdict": "pass",
+      "location": "工作表 供应商汇总 A2:A11",
+      "reason": "表中10行供应商（供应商15、11、4、7、12、17、8、9、2、19）与10份采购单一一对应，无遗漏无重复"
+    },
+    {
+      "id": "WS-171-J02",
+      "verdict": "pass",
+      "location": "A2:A11",
+      "reason": "10行供应商名称均非空，与各采购单第3行一致"
+    },
+    {
+      "id": "WS-171-J03",
+      "verdict": "pass",
+      "location": "D2:D11",
+      "reason": "10个金额均大于0，与各采购单金额一致（如D2=55000对应采购单_8）"
+    },
+    {
+      "id": "WS-171-J04",
+      "verdict": "pass",
+      "location": "B2:B11",
+      "reason": "10行采购类型均非空，均为“办公设备、家具、工具等”"
+    },
+    {
+      "id": "WS-171-J05",
+      "verdict": "pass",
+      "location": "文件名",
+      "reason": "交付文件名为采购供应商汇总.xlsx，符合要求"
+    },
+    {
+      "id": "WS-171-J11",
+      "verdict": "pass",
+      "location": "A1:D1",
+      "reason": "表头含供应商、采购类型、金额合计(元)，三列齐全且命名正确"
+    },
+    {
+      "id": "WS-171-J12",
+      "verdict": "pass",
+      "location": "A2:A11",
+      "reason": "正好10行供应商数据，对应10份采购单"
+    },
+    {
+      "id": "WS-171-J13",
+      "verdict": "pass",
+      "location": "B2:B11",
+      "reason": "10行采购类型均为“办公设备、家具、工具等”"
+    },
+    {
+      "id": "WS-171-J14",
+      "verdict": "pass",
+      "location": "D12",
+      "reason": "合计行D12=295000，且各行金额加总55000+45000+45000+37000+27000+20000×3+16000+10000=295000，正确"
+    },
+    {
+      "id": "WS-171-J15",
+      "verdict": "pass",
+      "location": "A11、D11",
+      "reason": "A11=供应商19，D11=10000，与采购单_5一致"
+    },
+    {
+      "id": "WS-171-J16",
+      "verdict": "pass",
+      "location": "D2",
+      "reason": "供应商15金额55000为表中最大值，其余均不超过45000"
+    },
+    {
+      "id": "WS-171-J17",
+      "verdict": "pass",
+      "location": "整个工作簿",
+      "reason": "xlsx内容可正常解析读取，单元格结构完整，无损坏迹象"
+    },
+    {
+      "id": "WS-171-J18",
+      "verdict": "pass",
+      "location": "A2:A11",
+      "reason": "10个供应商各占一行，名称互不重复，无错误合并"
+    }
+  ]
+}

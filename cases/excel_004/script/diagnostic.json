@@ -1,0 +1,18 @@
+{
+  "id": "excel_004",
+  "group": "docops",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/excel_004_project_sheet_structure_seed.xlsx": "c2b162e4a2c534ccbf22a2a3d4969aa4bcda1fed56caf7aeb5631ce84a7c07e1"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 1,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 4.011
+}

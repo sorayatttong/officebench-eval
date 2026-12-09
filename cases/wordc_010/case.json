@@ -1,0 +1,50 @@
+{
+ "id": "wordc_010",
+ "scene": "文档处理",
+ "status": "scored",
+ "rule_score": {
+  "passed": 1,
+  "total": 1,
+  "unit": "原脚本完整测试包",
+  "invalid_checks": []
+ },
+ "judge_score": {
+  "passed": 1,
+  "points": 1,
+  "unresolved": 0,
+  "ids": [
+   "wordc_010-V3-C01"
+  ],
+  "rules": [
+   {
+    "id": "wordc_010-V3-C01",
+    "question": "普通与紧急采购的审批人是否对应正确",
+    "artifact_refs": "源 DOCX Policy statements 两条；交付 Summary note 下的目标段",
+    "pass": "超过同一金额阈值时，普通采购经 CFO，紧急采购可例外只经 COO，不自行定优先级。",
+    "fail": "互换审批人，或把紧急采购例外说成仍要两人审批。"
+   }
+  ]
+ },
+ "final_score": {
+  "score": 100.0,
+  "low": null,
+  "high": null
+ },
+ "formal_combined": null,
+ "judge_status": "not_frozen",
+ "rule_status": "checked_bundle",
+ "group": "docops",
+ "lane": "pilot_candidate",
+ "script_files": [
+  "script/local_verdict.json",
+  "script/diagnostic.json",
+  "script/script.json",
+  "script/rubric.json",
+  "script/blind_map.json"
+ ],
+ "judge_files": [
+  "judge/kimi.json",
+  "judge/glm.json",
+  "judge/rubric_metadata.json"
+ ]
+}

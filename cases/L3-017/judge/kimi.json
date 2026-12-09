@@ -1,0 +1,28 @@
+{
+  "case": "L3-017",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718377363f2aa58d54c9d99740e93421e20223e30a701e3",
+  "submission_sha256": "4f9a8a88feeb71866d03aa1537d220585d52fc9c1ba3ace4a06bba7fcbbd40eb",
+  "elapsed_seconds": 11.58,
+  "usage": {
+    "completion_tokens": 476,
+    "prompt_tokens": 8570,
+    "total_tokens": 9046,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L3-017-R01",
+      "verdict": "pass",
+      "location": "/root/submission/docops_v2_l3_017_xlsx_accreditation_evidence_pack_rebuild_output.xlsx：Executive Summary、Evidence Register、Standards Matrix、Finding Tracker、Owner Workplan、Risk Heatmap、Citation Cleanup Log、Publication Style Guide、Appendix Index；重点见 Evidence Register!A2:H6、Standards Matrix!A2:G7、Owner Workplan!A2:H6、Risk Heatmap!A1:F8、Publication Style Guide!A2:D13",
+      "reason": "交付件按题面顺序重建九个公开工作表，未保留输入中的 Evidence_DRAFT_PRIVATE、Standards scratch、Finding_DRAFT、Risk_WORKING、Correction_Log_INTERNAL、Style_Reference_PRIVATE、legal hold 等内部表。五项修正均有落实：Evidence Register!B4 与 Finding Tracker!C2 为 Standard 2.B.1，Evidence Register!C6 为 Accreditation response calendar，Evidence Register!D2/D6、Owner Workplan!A2 和 Executive Summary!B6 为 Dr. Mina Zhou，Risk Heatmap!C2 为 4，Evidence Register!F2:F6 与 Executive Summary!B4 为 2026-08-15。Executive Summary!B9:B18/B21、Standards Matrix!C2:G7、Owner Workplan!C2:H6 使用跨表统计、汇总和判断公式，而非硬编码总计。各公开表首行均呈 1B4D3E 填充，日期和百分比列具有 yyyy-mm-dd、0% 数字格式；Risk Heatmap!D2/F2 为 C00000、D3/F3 为 F4B183，图例 A6:A8 保留高、中、低三色，符合风险热图要求。Publication Style Guide!A2:D13 记录页眉、冻结、筛选、公开标签色、TableStyleMedium4 等迁移要求，Citation Cleanup Log!A2:H6 将五项修正列为 Applied。交付内容未见题面要求排除的私人备注和内部争议文本，公开证据事实与输入一致。"
+    }
+  ]
+}

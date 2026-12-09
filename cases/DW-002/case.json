@@ -1,0 +1,45 @@
+{
+ "id": "DW-002",
+ "scene": "智能写作",
+ "status": "scored",
+ "rule_score": {
+  "passed": 98,
+  "total": 105,
+  "pct": 93.3,
+  "invalid_checks": []
+ },
+ "judge_score": {
+  "points": 5,
+  "passed": 5,
+  "unresolved": 0,
+  "score": 20.0,
+  "low": 20.0,
+  "high": 20.0,
+  "ids": [
+   "semantic_source_fidelity_from_visible_anchors",
+   "source_vs_doc_conflict_reasoning_and_priority",
+   "candidate_exclusion_and_downgrade_quality",
+   "caveat_discipline_for_partial_confirmation",
+   "explanation_coherence_role_boundaries"
+  ]
+ },
+ "final_score": {
+  "score": 94.7,
+  "low": null,
+  "high": null
+ },
+ "formal_combined": null,
+ "judge_status": "not_frozen",
+ "rule_status": "checked",
+ "group": "workbuddy",
+ "lane": "pilot_candidate",
+ "script_files": [
+  "script/local_verdict.json",
+  "script/diagnostic.json"
+ ],
+ "judge_files": [
+  "judge/kimi.json",
+  "judge/glm.json",
+  "judge/coverage.json"
+ ]
+}

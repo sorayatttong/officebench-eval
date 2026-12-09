@@ -1,0 +1,148 @@
+{
+ "case": "WS-251",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "021796715677620b0569a3163ef1c14e46181870ffec9976b1422",
+ "submission_sha256": "41d5a36c43316306d9d96b8f9c4e81c339309e85cea71d8ab02cfde41696fd91",
+ "elapsed_seconds": 46.162,
+ "usage": {
+  "completion_tokens": 1814,
+  "prompt_tokens": 34245,
+  "total_tokens": 36059,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-251-J01",
+   "verdict": "pass",
+   "location": "2019_Annual_Salary_Analysis_Report.docx，第1—196行",
+   "reason": "题面要求生成 2019_Annual_Salary_Analysis_Report.docx；交付中存在该文件，且正文、表格及附录内容可完整读取，具备可正常打开的文本证据。"
+  },
+  {
+   "id": "WS-251-J02",
+   "verdict": "pass",
+   "location": "完整年度工资管理系统_2019.xlsx；2019_Annual_Salary_Analysis_Report.docx 第27行及第115—121行表2",
+   "reason": "题面要求数据源含16个工作表。原始材料列出封面、基础信息表、一月至十二月、年度应发工资汇总、查询；报告表2也列明1+1+12+1+1=16，与原始结构相符。"
+  },
+  {
+   "id": "WS-251-J03",
+   "verdict": "pass",
+   "location": "2019_Annual_Salary_Analysis_Report.docx 第39—40行表4说明，第129—138行表4",
+   "reason": "题面要求校验各员工年度合计与月度税后实发总和；报告表4逐人列出王五、张三、郑十、周八、李四、赵六、吴九、孙七共8人的汇总表年度合计、月度表12个月合计、差异额、差异率和结论。"
+  },
+  {
+   "id": "WS-251-J04",
+   "verdict": "pass",
+   "location": "2019_Annual_Salary_Analysis_Report.docx 第130—138行表4",
+   "reason": "8名员工的差异额均为0、差异率均为0.00%，结论均标注为“一致”；合计行也为差异额0、差异率0.00%、一致，符合该项要求。"
+  },
+  {
+   "id": "WS-251-J05",
+   "verdict": "pass",
+   "location": "2019_Annual_Salary_Analysis_Report.docx 第54行表6标题，第153—159行表6",
+   "reason": "题面指定技术部、财务部、销售部、人事部、行政部5个部门；报告表6包含这5个部门，并列有人数、年度薪酬总额、占比、人均年度薪酬、月均薪酬、薪酬中位数及排名。"
+  },
+  {
+   "id": "WS-251-J06",
+   "verdict": "pass",
+   "location": "2019_Annual_Salary_Analysis_Report.docx 第155行表6",
+   "reason": "技术部行载明年度薪酬总额332,734元、人均年度薪酬166,367.00元，与评分点要求的332734.00元和166367.00元一致。"
+  },
+  {
+   "id": "WS-251-J07",
+   "verdict": "pass",
+   "location": "2019_Annual_Salary_Analysis_Report.docx 第156行表6",
+   "reason": "财务部行载明年度薪酬总额282,452元、人均年度薪酬141,226.00元，与评分点要求的282452.00元和141226.00元一致。"
+  },
+  {
+   "id": "WS-251-J08",
+   "verdict": "pass",
+   "location": "2019_Annual_Salary_Analysis_Report.docx 第154行表6",
+   "reason": "销售部行载明年度薪酬总额357,647元、人均年度薪酬178,823.50元，与评分点要求的357647.00元和178823.50元一致。"
+  },
+  {
+   "id": "WS-251-J09",
+   "verdict": "pass",
+   "location": "2019_Annual_Salary_Analysis_Report.docx 第157行表6",
+   "reason": "人事部行载明年度薪酬总额140,519元、人均年度薪酬140,519.00元，与评分点要求的140519.00元和140519.00元一致。"
+  },
+  {
+   "id": "WS-251-J10",
+   "verdict": "pass",
+   "location": "2019_Annual_Salary_Analysis_Report.docx 第158行表6",
+   "reason": "行政部行载明年度薪酬总额117,875元、人均年度薪酬117,875.00元，与评分点要求的117875.00元和117875.00元一致。"
+  },
+  {
+   "id": "WS-251-J11",
+   "verdict": "pass",
+   "location": "2019_Annual_Salary_Analysis_Report.docx 第155行表6",
+   "reason": "技术部行载明月均薪酬13,863.92元、薪酬中位数166,367.00元，与评分点要求的13863.92元和166367.00元一致。"
+  },
+  {
+   "id": "WS-251-J12",
+   "verdict": "pass",
+   "location": "2019_Annual_Salary_Analysis_Report.docx 第154行表6",
+   "reason": "销售部行载明月均薪酬14,901.96元、薪酬中位数178,823.50元，与评分点要求的14901.96元和178823.50元一致。"
+  },
+  {
+   "id": "WS-251-J13",
+   "verdict": "pass",
+   "location": "2019_Annual_Salary_Analysis_Report.docx 第158行表6",
+   "reason": "行政部行载明月均薪酬9,822.92元、薪酬中位数117,875.00元，与评分点要求的9822.92元和117875.00元一致。"
+  },
+  {
+   "id": "WS-251-J14",
+   "verdict": "pass",
+   "location": "2019_Annual_Salary_Analysis_Report.docx 第16、60、65、89行",
+   "reason": "报告多处明确指出人均年度薪酬最高为销售部178,823.50元、最低为行政部117,875.00元，符合部门高低差异结论要求。"
+  },
+  {
+   "id": "WS-251-J15",
+   "verdict": "pass",
+   "location": "2019_Annual_Salary_Analysis_Report.docx 第65、69行及第161、165行表7",
+   "reason": "第65行给出销售部与行政部人均年度薪酬绝对差距60,948.50元；第69行明确销售部较行政部高51.71%，与评分点要求的最大差值60948.50元和差异比例51.71%一致。"
+  },
+  {
+   "id": "WS-251-J16",
+   "verdict": "pass",
+   "location": "2019_Annual_Salary_Analysis_Report.docx 第71行及第162行表7",
+   "reason": "报告载明技术部张三179,078元、周八153,656元，相差25,422元；表7内部极差也为25,422元，符合25422.00元要求。"
+  },
+  {
+   "id": "WS-251-J17",
+   "verdict": "pass",
+   "location": "2019_Annual_Salary_Analysis_Report.docx 第71行及第163行表7",
+   "reason": "报告载明财务部李四151,205元、吴九131,247元，相差19,958元；表7内部极差也为19,958元，符合19958.00元要求。"
+  },
+  {
+   "id": "WS-251-J18",
+   "verdict": "pass",
+   "location": "2019_Annual_Salary_Analysis_Report.docx 第71行及第161行表7",
+   "reason": "报告载明销售部王五190,792元、郑十166,855元，相差23,937元；表7内部极差也为23,937元，符合23937.00元要求。"
+  },
+  {
+   "id": "WS-251-J19",
+   "verdict": "pass",
+   "location": "2019_Annual_Salary_Analysis_Report.docx 第62、71行及第164—165行表7",
+   "reason": "报告说明人事部、行政部各1人；表7两部门的部门内最高与最低分别相同，内部极差均为0，符合仅一名员工时波动幅度为0的要求。"
+  },
+  {
+   "id": "WS-251-J20",
+   "verdict": "pass",
+   "location": "2019_Annual_Salary_Analysis_Report.docx 第15、37、87行及第122—128行表3",
+   "reason": "报告载明8名员工、96个月度金额、8个年度合计等全部一致，异常0项、差异额0元、全部通过；由8名员工全部一致可直接得出员工数据一致性比例为100%，满足该项统计结论。"
+  },
+  {
+   "id": "WS-251-J21",
+   "verdict": "pass",
+   "location": "2019_Annual_Salary_Analysis_Report.docx 第110—114行表1、第129—159行表4至表6、第160—174行表7至表8",
+   "reason": "表格以明确的竖线字段分隔，包含员工人数、年度薪酬总额、人均年度薪酬、月均薪酬、薪酬中位数，以及部门内最高、最低、内部极差和员工月最低、月最高等最值字段，覆盖要求的统计内容。"
+  }
+ ]
+}

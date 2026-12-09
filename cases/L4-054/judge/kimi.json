@@ -1,0 +1,28 @@
+{
+  "case": "L4-054",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718415990cf13cfa26980257c706923843bb2281e59331a",
+  "submission_sha256": "d7849499744e8d0280b37cb9bec9bfb663cb21df59f99de137e0160a68bd5d7f",
+  "elapsed_seconds": 7.604,
+  "usage": {
+    "completion_tokens": 205,
+    "prompt_tokens": 9153,
+    "total_tokens": 9358,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L4-054-R01",
+      "verdict": "fail",
+      "location": "交付目录/root/submission；实际文件docops_v2_l4_054_pdf_xlsx_workshop_certificate_badge_merge_merged_packet.pdf与docops_v2_l4_054_pdf_xlsx_workshop_certificate_badge_merge_manifest.xlsx；PDF第1—10页；工作簿Merge_Control、Page_QA、Style_QA、Private_Exceptions",
+      "reason": "题面明确要求将workshop_certificate_badge_packet.pdf和workshop_fulfillment_manifest.xlsx写入/root/submission，但交付证据中的两个文件均使用其他文件名，未证明指定文件已交付。PDF内容虽按名单顺序提供五人的证书和徽章共10页，并应用公开更正，工作簿也含合并控制、QA及私密例外表，PDF公开页未见私密例外内容；但指定输出文件名这一明确要求未落实，故整体不能判为通过。"
+    }
+  ]
+}

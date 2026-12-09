@@ -1,0 +1,26 @@
+{
+  "case": "L3-014",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "items": [
+    {
+      "id": "L3-014-R01",
+      "verdict": "evidence_error",
+      "location": "交付文件 /root/submission/docops_v2_l3_014_xlsx_disaster_housing_grant_public_release_output.xlsx；已提供五个工作表的单元格内容、部分填充色、数字格式及条件格式范围，但未提供图表对象、字体、冻结窗格、保护状态和实际选项卡颜色。",
+      "reason": "题面要求完成完整公开版工作簿，包括五张指定工作表、去重与更正、公式、县级汇总、申诉队列、指定 County Rollup!A2:A5 和 C2:C5 的条形图、Aptos 11 号正文字体、白色粗体表头、指定冻结窗格、工作表及工作簿结构保护，以及元数据规定的选项卡颜色。现有内容可核对 H-107 保留 2026-05-21 行、H-104/H-109/H-112 更正、12 条登记记录及主要公式，Publication Controls!A21:D26 也仅是对相关设置的文字声明；但提取结果没有实际图表及其数据引用、正文字体与表头字体属性、各表 freezePane、sheetProtection、workbookProtection 和 sheet tabColor 信息，无法确认这些明确要求是否真正落实。因此不能仅凭控制表声明判为通过，需要补充上述工作簿对象和格式属性的提取证据。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 329,
+    "prompt_tokens": 10201,
+    "total_tokens": 10530,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "elapsed_seconds": 10.336,
+  "attempts": []
+}

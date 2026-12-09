@@ -1,0 +1,26 @@
+{
+  "case": "pdfwf_002",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "items": [
+    {
+      "id": "pdfwf_002-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/pdfwf_002_audit_brief_theme_and_summary_seed.pdf 第1—5页；原始材料同名PDF第1—6页；交付书签/大纲信息未提供",
+      "reason": "交付已删除原第6页“TBD Summary”，并移除第1—5页可见的“Draft:”前缀，但页序仍为 Reference、Cover、Audit Brief、Callouts、Appendix，未恢复为题面要求的 Cover、Audit Brief、Callouts、Appendix、Reference，已构成明确遗漏。不过该评分点还要求“add bookmarks for each live page”，现有文本提取未覆盖PDF书签/大纲，无法核验五个现存页面是否均已添加书签；需补充交付PDF的书签/大纲结构（标题、目标页及页码）后才能对该综合评分点作完整判定。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 198,
+    "prompt_tokens": 1058,
+    "total_tokens": 1256,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "elapsed_seconds": 5.435,
+  "attempts": []
+}

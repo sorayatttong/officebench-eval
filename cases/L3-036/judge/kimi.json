@@ -1,0 +1,28 @@
+{
+  "case": "L3-036",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718399024040314dafb3c19c3ba1b13acdc0343104da25d",
+  "submission_sha256": "65873d585b595891c806341c51333ba1400d7c584c2def98e91a4e31e42fb1ac",
+  "elapsed_seconds": 8.869,
+  "usage": {
+    "completion_tokens": 284,
+    "prompt_tokens": 5053,
+    "total_tokens": 5337,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L3-036-R01",
+      "verdict": "evidence_error",
+      "location": "交付件 /root/submission/docops_v2_l3_036_pdf_school_meal_public_audit_report_output.pdf 第1—11页；原始材料 docops_v2_l3_036_pdf_school_meal_public_audit_report_input.pdf 第1—13页；题面 Required Style Migration 与 Set public PDF metadata title, subject, author, and keywords",
+      "reason": "文本证据可确认交付件为11页且顺序符合题面，内部专页已移除；第3页总餐数改为18,240，第4页及第7页改为Site B-21，第5页改为$980，第6页改为2026-05-13，第7页改为2026-06-15，各页均有规定页脚和“Page X of 11”，公开表格也以管道符分行，未见所列保密内容。但题面还明确要求每页40点全宽色带及逐页指定颜色、标题置于色带内，并设置PDF标题、主题、作者和关键词元数据；现有提取内容只有第10页对这些要求的文字自述，没有各页实际色带尺寸、颜色、标题位置或元数据字段的证据，无法判定整个明确要求是否完成。"
+    }
+  ]
+}

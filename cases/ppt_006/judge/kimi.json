@@ -1,0 +1,28 @@
+{
+  "case": "ppt_006",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217967182820764ebcb86fd234a9cf7780741b795c6db0b290c5",
+  "submission_sha256": "4fe3250d6f1f027761efb075ab32126c1c1a5b669f5925c015d82cddd5e68b02",
+  "elapsed_seconds": 5.752,
+  "usage": {
+    "completion_tokens": 155,
+    "prompt_tokens": 1345,
+    "total_tokens": 1500,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "ppt_006-R01",
+      "verdict": "pass",
+      "location": "交付文件 /root/submission/ppt_006_delete_outdated_slide_seed.pptx 第1-2页；对照原始材料 ppt_006_delete_outdated_slide_seed.pptx 第1-3页",
+      "reason": "原题要求删除标题为“Old Appendix (DELETE ME)”的幻灯片，且仅执行删除操作。交付件共2页：第1页保留“Program Update”及原说明，第2页保留原第3页“Current Risks”及原说明；原第2页目标幻灯片已删除，其余页面顺序连贯，未发现额外内容改动。"
+    }
+  ]
+}

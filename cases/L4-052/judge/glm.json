@@ -1,0 +1,28 @@
+{
+  "case": "L4-052",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718413765fd280565c323e19e5728dcbc5219bc742e7b74",
+  "submission_sha256": "13bd01cd84da9fbcfc52b4b2dfed66e0f2b1fd9fe3b52120e3c299d8483f7019",
+  "elapsed_seconds": 7.584,
+  "usage": {
+    "completion_tokens": 362,
+    "prompt_tokens": 3240,
+    "total_tokens": 3602,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 92
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L4-052-R01",
+      "verdict": "fail",
+      "location": "/root/submission/docops_v2_l4_052_pdf_xlsx_closeout_binder_and_warranty_tracker_binder.pdf；/root/submission/docops_v2_l4_052_pdf_xlsx_closeout_binder_and_warranty_tracker_tracker.xlsx",
+      "reason": "内容层面基本落实：PDF封面显示 Open Punchlist Items=2、Open Warranty Items=2、Critical Follow-up=PL-04 and W-18，第2/3页仅含 PL-04、PL-07 与 W-18、W-29，排除 PL-11 与 W-22，内部 QA 页已移除；XLSX Follow-up Tracker A2:A5 与 PDF 行一致，I2:I5 与 Release Summary B3:B5 公式保留，Rules 表存在。但题面明确要求输出文件名为 docops_v2_l4_052_pdf_xlsx_closeout_binder_and_warranty_tracker_input.pdf 和 warranty_followup_tracker.xlsx，交付文件名（_binder.pdf、_tracker.xlsx）与指定名称不符，属未按题面指定对象交付；此外提取内容中未见名为 closeout_followup_tracker 的原生 Excel 表及 status_choices 定义名的证据。"
+    }
+  ]
+}

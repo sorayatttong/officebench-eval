@@ -1,0 +1,28 @@
+{
+ "case": "L3-009",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "021796716225594cbe31712b8a2594f4e458beea699b0fa4305d2",
+ "submission_sha256": "d9af7f698aa143cfa3ba010e0db1b8c49aa9c0c8b98886b3a3831a4855251bb4",
+ "elapsed_seconds": 4.814,
+ "usage": {
+  "completion_tokens": 295,
+  "prompt_tokens": 2620,
+  "total_tokens": 2915,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 51
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "L3-009-J01",
+   "verdict": "pass",
+   "location": "交付件 /root/submission/docops_v2_l3_009_docx_incident_manual_publication_output.docx：Control Exceptions 段落（第17-18行）与 Control Exceptions 表（第32-34行）、Action Register 表（第35-37行）",
+   "reason": "题面要求同一情形在流程、责任和配套表格中描述一致。交付中段落“Exception: MFA evidence owner remains unassigned.”与表格行“EX-01 | MFA evidence | Unassigned | Open - owner required”及行动“ACT-01 | Unassigned | 2026-06-07 | Blocked until owner assigned”在责任（Unassigned）与状态（Open/Blocked）上完全一致；“Resolved exception: log retention evidence was exported and approved.”与“EX-02 | Log retention | Rina Patel | Closed - evidence exported”一致；响应时间线三行（第26-28行）与客户沟通表（第29-31行）亦无冲突，未发现不相容的行动、责任或适用条件。"
+  }
+ ]
+}

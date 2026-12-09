@@ -1,0 +1,28 @@
+{
+  "case": "E2-033",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967182964411bf7e6c6c13a047df19a5322aa31ba204d9408",
+  "submission_sha256": "03c5fcb559024f60b4d4651d15adc36f1caede1b1b5d20445d02ee343ca5257d",
+  "elapsed_seconds": 5.175,
+  "usage": {
+    "completion_tokens": 83,
+    "prompt_tokens": 8291,
+    "total_tokens": 8374,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-033-R01",
+      "verdict": "pass",
+      "location": "edited.pptx 第1页 对象4",
+      "reason": "第1页对象4已由「退款复盘」改为「零售退款复盘」，其余对象（如对象6「零售退款后的净销售复盘」等）及第2-15页内容与原件一致，未见改动。"
+    }
+  ]
+}

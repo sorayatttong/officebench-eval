@@ -1,0 +1,28 @@
+{
+  "case": "E2-048",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718523413d0772768801c6f53364f86e86ee82bc441b2d3",
+  "submission_sha256": "b408786ad9ad876c032b4db58bf5df819a6082a60cf2519b1ed99907dc34877c",
+  "elapsed_seconds": 2.214,
+  "usage": {
+    "completion_tokens": 104,
+    "prompt_tokens": 782,
+    "total_tokens": 886,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-048-R01",
+      "verdict": "pass",
+      "location": "edited.docx 第 8 行（Action 段落）",
+      "reason": "第 8 段已将 'verify publication dates' 替换为 'verify source coverage'，其余文字（Owner: Data editor. Next step: ... before the appendix is finalized.）及第 1-7、9-12 行内容与原件完全一致，数据表未改动。"
+    }
+  ]
+}

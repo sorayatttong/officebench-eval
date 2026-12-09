@@ -1,0 +1,28 @@
+{
+  "case": "wordxr_003",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967183630430ae72b855aef2dbc0c2680f9ad70d710b4500d",
+  "submission_sha256": "5228ec4df7bcb444f9817c5aa0c572bc21c4f1d03dd54cc428afef6ae0ded70d",
+  "elapsed_seconds": 10.045,
+  "usage": {
+    "completion_tokens": 403,
+    "prompt_tokens": 1426,
+    "total_tokens": 1829,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 134
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "wordxr_003-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/wordxr_003_due_diligence_exhibit_index_sectioned_appendix_seed.docx 第8/10/12行、第15-16行、第18-24行",
+      "reason": "文本证据显示：正文三处[Fill]已按release_extract.pdf填充（第8、10、12行）；元数据表已按response_fields.xlsx填充Customer=Northline Health、Due Date=2025-04-18、Response Version=Response Rev C（第18-20行）；附录表已按exhibit_rows.docx填充A/B/C三行（第22-24行）；例外说明已插入（第15-16行，说明Exhibit C为Hold不发布）。但题面还要求：例外说明为Heading 2样式、附录保持独立分节且页眉页脚与正文不同（Appendix Header='Appendix B | Exhibit Index'、Appendix Footer='Customer exhibit appendix only'）、保留TOC域。现有文本提取无法证明这些版式/域/分节信息，缺少对样式、节、页眉页脚和TOC域的检查证据，故无法判定pass或fail。"
+    }
+  ]
+}

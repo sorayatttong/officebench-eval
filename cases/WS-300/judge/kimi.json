@@ -1,0 +1,106 @@
+{
+ "case": "WS-300",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "02179671574181235601e830e2877ffdad8fbf42874aa528ed0ad",
+ "submission_sha256": "84ce78690e5541db0cfe6c3a3c28034de1cd30bab5f07ef54f7f28df7d17e49d",
+ "elapsed_seconds": 38.164,
+ "usage": {
+  "completion_tokens": 1854,
+  "prompt_tokens": 55050,
+  "total_tokens": 56904,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-300-J01",
+   "verdict": "pass",
+   "location": "权限配置表.csv 第2-256行（P001-P255）",
+   "reason": "题面要求权限配置表覆盖管理员、运营、美工、客服、仓储五种角色。CSV中admin对应P001-P027及P136-P159，operation对应P028-P054及P160-P183，designer对应P055-P081及P184-P207，service对应P082-P108及P208-P231，stock对应P109-P135及P232-P255；五种角色均覆盖活动配置、商品上下架、价格修改、素材编辑、数据查看及文件权限，配置完整。"
+  },
+  {
+   "id": "WS-300-J02",
+   "verdict": "fail",
+   "location": "权限配置表.csv 第1行表头及第4、31、58、85、112行（P003、P030、P057、P084、P111）",
+   "reason": "评分点要求活动报名功能以write=true/false表达，且仅管理员和运营可写。实际表头没有write字段，活动报名使用ACTIVITY_APPLY和permission=allow/deny表达；虽然P003、P030仅对admin、operation为allow，其余角色为deny，但未按指定的write布尔权限结构配置，不能判定为满足该检查的字面要求。"
+  },
+  {
+   "id": "WS-300-J03",
+   "verdict": "fail",
+   "location": "权限配置表.csv 第1行表头及第17、44、71、98、125行（P016、P043、P070、P097、P124）",
+   "reason": "评分点要求素材编辑功能按write=true/false配置，并仅管理员和美工可写。实际没有write字段，而是用MATERIAL_EDIT及allow/deny表示；P016和P070分别为admin、designer的allow，P043、P097、P124分别为operation、service、stock的deny。权限结果方向基本对应，但不符合检查指定的write布尔配置形式，且“运营、客服、仓储中仅美工可写”的角色表述本身混乱。"
+  },
+  {
+   "id": "WS-300-J04",
+   "verdict": "fail",
+   "location": "权限配置表.csv 第1行表头及第21、48、75、102、129行（P020、P047、P074、P101、P128）",
+   "reason": "评分点要求库存数据查看以read=true/false配置，且仅管理员、运营、仓储可读。实际没有read字段；P020、P047、P128分别给admin、operation、stock配置allow，但P101给service配置conditional，范围为“仅可售库存数量”，并非客服严格false；P074为designer的deny。因此既缺少指定字段，也存在客服并非完全禁止的实质差异。"
+  },
+  {
+   "id": "WS-300-J05",
+   "verdict": "pass",
+   "location": "权限配置说明书.md 第52-63行“二、角色定义”",
+   "reason": "题面要求生成五种角色的权限说明书。该节表格逐一列出admin/管理员、operation/运营、designer/美工、service/客服、stock/仓储的角色ID、部门和职责定位，并在第62-63行说明完整活动执行链及权限边界，角色定义和职责范围完整。"
+  },
+  {
+   "id": "WS-300-J06",
+   "verdict": "pass",
+   "location": "权限配置说明书.md 第109-217行“第四章 五大域权限矩阵”",
+   "reason": "题面要求覆盖活动配置、商品上下架、价格修改、素材编辑、数据查看。说明书第113-134行给出活动配置矩阵，第158-177行给出价格修改矩阵，第179-193行给出素材编辑矩阵，第195-217行给出数据查看矩阵；各矩阵均列出五种角色及允许、禁止、条件允许状态，并附条件和控制要点，四个指定模块完整。"
+  },
+  {
+   "id": "WS-300-J07",
+   "verdict": "pass",
+   "location": "权限配置说明书.md 第129-134行及第117-121行",
+   "reason": "评分点要求敏感操作说明明确活动报名仅管理员和运营可操作。第131行明确“运营可报名……审核权仅归管理员”，第133行明确仓储报名等写动作全部禁止，第134行明确美工不能报名；结合矩阵中仅管理员、运营的活动报名为允许，客服、美工、仓储均为禁止，结论明确。"
+  },
+  {
+   "id": "WS-300-J08",
+   "verdict": "pass",
+   "location": "权限配置说明书.md 第160-176行、第207-216行、第256-261行",
+   "reason": "价格矩阵中客服和仓储的售价查看、价格修改、成本价查看均为禁止。第174行明确“仓储禁止价格查看甚至不能读取售价”，第215行明确客服“全程屏蔽价格字段”，第258-261行又限定客服、仓储对成本价与价格台账等机密目录不可见，能够明确支持价格数据对客服和仓储完全不可见。"
+  },
+  {
+   "id": "WS-300-J09",
+   "verdict": "fail",
+   "location": "权限配置说明书.md 第181-193行“4.4 素材编辑”",
+   "reason": "评分点要求明确“素材编辑仅美工可写，其他角色只能查看”。实际矩阵中管理员的素材上传、素材编辑、页面装修全部为允许，第183行与第191行并未将写权限限定为仅美工；说明书只称素材域“独占于美工”，与管理员可写的矩阵自相矛盾，因此不满足该限定。"
+  },
+  {
+   "id": "WS-300-J10",
+   "verdict": "pass",
+   "location": "权限配置说明书.md 第231-261行“五、文件权限范围”",
+   "reason": "该章包含五角色对F1-F8文件目录的读、写、下载分级授权矩阵，并在第245-254行以表格列出public/internal/confidential级别、目录路径和用途，第256-261行补充边界规则，属于完整的文件分级授权规则表。"
+  },
+  {
+   "id": "WS-300-J11",
+   "verdict": "fail",
+   "location": "权限校验规则.json 的roles对象及permissions数组（已展示至P041，后续内容被截断）",
+   "reason": "JSON确实定义了admin、operation、designer、service、stock五种角色，并在permissions中开始按角色配置权限；但评分点要求五种角色各自具有正确的permissions结构，实际roles对象只有name、department、description，permissions是独立的全局数组，并非五种角色各自的permissions结构。因此不符合指定结构。"
+  },
+  {
+   "id": "WS-300-J12",
+   "verdict": "fail",
+   "location": "权限校验规则.json 顶层结构、rules中R004/R009及permissions中P003、P030等条目",
+   "reason": "评分点明确检查sensitive_operations.activity_apply数组。已展示的JSON顶层包含document、system、evaluation、roles、modules、conditions、rules、permissions等，但没有sensitive_operations对象，也没有activity_apply角色数组；现有ACTIVITY_APPLY权限条目不能替代该指定字段。"
+  },
+  {
+   "id": "WS-300-J13",
+   "verdict": "fail",
+   "location": "权限校验规则.json 顶层结构、modules.data_view.actions及rules中R005、R014",
+   "reason": "评分点明确检查sensitive_operations.data_export数组且仅含admin。JSON未定义sensitive_operations对象或data_export数组；虽然DATA_EXPORT被标为敏感且R005限制非管理员，但这不能替代指定数组字段，故不满足检查。"
+  },
+  {
+   "id": "WS-300-J14",
+   "verdict": "fail",
+   "location": "权限校验规则.json 的system.default_policy、evaluation及rules中R001",
+   "reason": "评分点要求default_deny=true。实际配置为system.default_policy下read、write、download、delete均为false，并通过evaluation和R001表达默认拒绝，但没有名为default_deny且值为true的配置项，不能按指定字段判定为通过。"
+  }
+ ]
+}

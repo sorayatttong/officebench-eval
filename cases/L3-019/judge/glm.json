@@ -1,0 +1,28 @@
+{
+  "case": "L3-019",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967183861327164478304be6f526c07985a2f4e4a97189837",
+  "submission_sha256": "1440092f50702555480fef3842380030b9374a6839817d33d56e49f32421e1b1",
+  "elapsed_seconds": 10.832,
+  "usage": {
+    "completion_tokens": 445,
+    "prompt_tokens": 6220,
+    "total_tokens": 6665,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 126
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L3-019-R01",
+      "verdict": "evidence_error",
+      "location": "交付件全部5个工作表（Dashboard、Clean Intake、Exception Register、Renewal Calendar、Audit Log）",
+      "reason": "可验证部分均符合：工作表顺序与题面一致；Clean Intake D2:D7 均为公共邮箱 compliance-review@city.example；Exception Register G 列全部为职能组（无个人姓名）；Renewal Calendar E2:E7 为 =D-TODAY() 公式、F 列为分桶公式；Dashboard B6:B14 为公式驱动 KPI；各表头填充 1F2937；全文未出现 DRAFT、PRIVATE contact、Ava Stone、555-0142、do not share、personal email、staff-only、unreviewed vendor、compliance-old@city.example、Named individual owner、TBD 等受限残留。但题面第7步明确要求的以下内容在提取证据中完全缺失，无法判定：①Dashboard 的 open exceptions by risk 柱状图是否存在；②各数据表是否为 Excel 表格对象（table objects）；③风险与状态字段的数据验证；④解释公式/控制假设的批注（comments）；⑤工作表保护与工作簿结构锁定；⑥表头字体 FFFFFF 与正文字体 Arial 10。需补充图表清单、表格对象定义、数据验证、批注、保护状态及字体信息方可给出 pass/fail。"
+    }
+  ]
+}

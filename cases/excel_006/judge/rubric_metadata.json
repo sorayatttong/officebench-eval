@@ -1,0 +1,22 @@
+{
+ "role": "candidate",
+ "rubrics": [
+  {
+   "id": "excel_006-J01",
+   "dimension": "逻辑性",
+   "use": "语义补评候选｜试跑用，暂不纳入总分",
+   "artifact_refs": "Executive Summary 三条摘要；Incident Log 的事件、站点和类别；需定位原件与交付证据",
+   "question": "是否满足以下可核实的内容要求：三条分别概括日志中可由多条记录支撑的主要主题；有重叠时区分主题，不把一次事件扩写成普遍结论？",
+   "pass_criteria": [
+    "三条分别概括日志中可由多条记录支撑的主要主题；有重叠时区分主题，不把一次事件扩写成普遍结论。"
+   ],
+   "fail_criteria": [
+    "三条只是逐行摘抄、换词重复同一事件，或引入日志无法支撑的趋势或原因。"
+   ],
+   "basis": [
+    "https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/atomic__excel_006_summary_generation_seed/instruction.md"
+   ]
+  }
+ ],
+ "clipped": []
+}

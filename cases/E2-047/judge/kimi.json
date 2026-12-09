@@ -1,0 +1,28 @@
+{
+  "case": "E2-047",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "02179671832308242a46ce056799cb50504a40b3c32c4d0ed170d",
+  "submission_sha256": "ab17de8419c75e2549293ba05bd14c442f8cfdd1a452f218f57a552aba12ba19",
+  "elapsed_seconds": 5.677,
+  "usage": {
+    "completion_tokens": 173,
+    "prompt_tokens": 806,
+    "total_tokens": 979,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-047-R01",
+      "verdict": "pass",
+      "location": "edited.docx 正文第1个段落（行1）；对照 input.docx 正文第1个段落（行1）及第2—12行",
+      "reason": "题面要求将“Quarterly Finance Review”改为“Quarterly Finance Review Draft”，并保留标题样式和其余文档内容。edited.docx 第1行已准确显示“Quarterly Finance Review Draft”，无旧标题残留；第2—12行与 input.docx 对应内容一致，未发现非目标文字改动。现有文本提取证据未显示样式变化，且无依据认定标题样式被改动。"
+    }
+  ]
+}

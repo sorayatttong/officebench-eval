@@ -1,0 +1,28 @@
+{
+ "case": "L4-079",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "02179671625120968af59fd912c097e2e0554de8f6538dd342046",
+ "submission_sha256": "56e5c41dfa9b6ce48d227ac8762a7a71c22e44705833537330ac12d7241b063e",
+ "elapsed_seconds": 7.143,
+ "usage": {
+  "completion_tokens": 287,
+  "prompt_tokens": 3204,
+  "total_tokens": 3491,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "L4-079-J01",
+   "verdict": "pass",
+   "location": "交付纪要 /root/submission/docops_v2_l4_079_word_xlsx_board_minutes_and_action_register_minutes.docx 第13、15-18、27、32、35-40行；交付工作簿 /root/submission/docops_v2_l4_079_word_xlsx_board_minutes_and_action_register_register.xlsx 的 Action Register 表 A2:F4；对照 chair_reconciliation_notes.docx 第2-4行及 attendance_vote_action_log.xlsx 的 Attendance、Vote Log、Action Seeds 表",
+   "reason": "两份交付均采用主席核对后的最终状态：M-17 为 Approved as amended、表决4-0-1，M-18 为 Deferred、表决3-1-1，且未将延期误述为通过。纪要第13、32行将 Priya Shah 记为 Remote，并与 Samir Patel 的 Absent 明确区分。A-18 在纪要第18、39行及 Excel 第3行均为 Watch，未错误推断为其他状态。Excel 的三条行动记录与纪要第38-40行在行动编号、内容、负责人、日期、状态和来源动议上逐项一致，A-17 也保留了修订语言。"
+  }
+ ]
+}

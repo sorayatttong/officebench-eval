@@ -1,0 +1,28 @@
+{
+  "case": "pptxr_005",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718504659254d3aee75005f59d10ec764c8e3451b9c8c02",
+  "submission_sha256": "3df379214ebc928ab31013fe4ee68b6fddf006dbdaca306364fb0ce7fe1e2e51",
+  "elapsed_seconds": 13.325,
+  "usage": {
+    "completion_tokens": 445,
+    "prompt_tokens": 1526,
+    "total_tokens": 1971,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pptxr_005-R01",
+      "verdict": "pass",
+      "location": "交付文件 /root/submission/pptxr_005_public_health_briefing_template_fill_from_message_map_seed.pptx：第1页对象1、对象2；第2页对象1至对象7；第3页对象1、对象2；第4页对象1、对象2；第5页对象1、对象2。对照原始材料 metrics.xlsx 的 Metrics!A2:B4、minutes.pdf 第1页及 decision_log.docx 第1至3行。",
+      "reason": "题面明确要求填写标题和副标题、替换三消息页、更新联系/资源页，并插入一张简短FAQ页，同时保留标题页和附录页且仅新增一张幻灯片。交付第1页已将标题和副标题分别填为“Public Health Briefing”和“Status brief — metrics, minutes, and the decision log”；第2页保留Metrics标题，并将Open Actions、Late Items、Completed分别更新为4、1、7，与metrics.xlsx的Metrics!B2、B3、B4一致，同时加入Key messages及三条消息，分别对应minutes.pdf第1页的Decision A、B、C和decision_log.docx第1至3行。原第3页Reference Style已更新为Resources and Contacts，列出minutes.pdf、decision_log.docx、metrics.xlsx及联系人说明，符合更新联系/资源页的要求。交付第4页为唯一新增的FAQ页，包含三组简短问答，内容涵盖三项决定、4个开放事项、1个逾期事项和7个完成事项，并指明三份来源，与原始材料一致。第5页仍保留Appendix及Appendix placeholder，原有标题页和附录页均未删除，总页数由4页变为5页，恰好新增一页。现有文本及显式RGB提取信息未显示母版主题被更改，也未发现与原始材料冲突的内容。"
+    }
+  ]
+}

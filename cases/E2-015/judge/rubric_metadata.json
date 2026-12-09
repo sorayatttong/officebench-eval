@@ -1,0 +1,23 @@
+{
+ "role": "duplicate_rule_diagnostic_only",
+ "rubrics": [
+  {
+   "id": "E2-015-R01",
+   "dimension": "准确性",
+   "use": "原要求复核｜不重复计分",
+   "artifact_refs": "input.xlsx（原件）↔ edited.xlsx（交付件）：Price_Approval!B5（值）",
+   "question": "Price_Approval!B5（值）的值是否按原指令更正且保留原有关联？",
+   "pass_criteria": [
+    "只更新列出的目标格，单位和值与题面一致；题面点名的既有公式、引用与非目标记录保持。"
+   ],
+   "fail_criteria": [
+    "改错记录、目标格有遗漏、值或单位不符，或改变题面要求保留的公式、引用或原数据。"
+   ],
+   "basis": [
+    "Approval_Record 确认商品 85123A 的批准价为 £3.35。请更新 Price_Approval 中该商品的批准价，历史交易价格不动。"
+   ]
+  }
+ ],
+ "clipped": [],
+ "missing": []
+}

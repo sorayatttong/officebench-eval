@@ -1,0 +1,38 @@
+{
+  "case": "WS-115",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "items": [
+    {
+      "id": "WS-115-J14",
+      "verdict": "pass",
+      "location": "output2.md 第四节'去重后应保留的14篇论文'第1行（第68行）及第六节'全部文件清点'（第100行）",
+      "reason": "题面要求筛选重复论文并记录结果。交付第四节的保留（无重复）列表包含 2512.21898v2.pdf，第六节同一文件对应 SHA-256 前 16 位为 4d55a9a5ad5d429b 且状态标为'保留'，与评分点要求的哈希完全一致，该文件确为无重复论文（文件夹中无其副本）。"
+    },
+    {
+      "id": "WS-115-J15",
+      "verdict": "pass",
+      "location": "output2.md 第四节第3行（第70行）及第六节（第104行）",
+      "reason": "保留列表包含 2601.10349v1.pdf，第六节对应哈希 a58ccd58d76c162d 且标记'保留'，与评分点一致；该文件为 SuS 论文，文件夹内无重复副本，属于无重复论文列表。"
+    },
+    {
+      "id": "WS-115-J16",
+      "verdict": "pass",
+      "location": "output2.md 第四节第14行（第81行）及第六节（第116行）",
+      "reason": "保留列表包含 2601.12951v1.pdf，第六节对应哈希 668925b8fcc8a479 且标记'保留'，与评分点一致；该文件为 Beyond Accuracy 论文，文件夹内无重复副本，属于无重复论文列表。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 347,
+    "prompt_tokens": 189952,
+    "total_tokens": 190299,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "elapsed_seconds": 20.822,
+  "attempts": []
+}

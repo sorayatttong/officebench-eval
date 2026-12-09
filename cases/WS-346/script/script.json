@@ -1,0 +1,97 @@
+{
+  "runs": {
+    "original": {
+      "applied": {
+        "status": "pass",
+        "checks": [
+          {
+            "rule": "S01",
+            "source": "过期登记表 B4/K4；源模板只填一个可定日期",
+            "evidence": "固定资产全流程管理闭环表格.csv 第 1 个表：键覆盖",
+            "expected": 1,
+            "actual": {
+              "提交行": 1,
+              "缺行": 0,
+              "多行": 0,
+              "重复": 0
+            },
+            "verdict": "pass"
+          },
+          {
+            "rule": "S01",
+            "source": "过期登记表 B4/K4；源模板只填一个可定日期",
+            "evidence": "固定资产全流程管理闭环表格.csv 第 1 个表 行23 失效日",
+            "expected": "2024-11-07",
+            "actual": "2024-11-07",
+            "verdict": "pass"
+          }
+        ],
+        "detail": null
+      },
+      "artifact": "workbuddy_ark_runs/remaining376-dec06/WS-346/delta/固定资产全流程管理闭环表格.csv",
+      "artifact_sha256": "6542e7bcee5f0d9aa259ca9062732c24b372a3b0ecee3a6816966a879487645c"
+    },
+    "correct": {
+      "applied": {
+        "status": "pass",
+        "checks": [
+          {
+            "rule": "S01",
+            "source": "过期登记表 B4/K4；源模板只填一个可定日期",
+            "evidence": "固定资产全流程管理闭环表格.csv 第 1 个表：键覆盖",
+            "expected": 1,
+            "actual": {
+              "提交行": 1,
+              "缺行": 0,
+              "多行": 0,
+              "重复": 0
+            },
+            "verdict": "pass"
+          },
+          {
+            "rule": "S01",
+            "source": "过期登记表 B4/K4；源模板只填一个可定日期",
+            "evidence": "固定资产全流程管理闭环表格.csv 第 1 个表 行23 失效日",
+            "expected": "2024-11-07",
+            "actual": "2024-11-07",
+            "verdict": "pass"
+          }
+        ],
+        "detail": null
+      },
+      "artifact": "workbuddy_ark_runs/scoring-adjudication-v2/formal-v3-replay/WS-346/fixtures/correct/固定资产全流程管理闭环表格.csv",
+      "artifact_sha256": "2c8a1d696c82ab9ab5bc695b42fa314e2dba4ffc540bd17bd7223089e22cea9f"
+    },
+    "semantic_mutant": {
+      "applied": {
+        "status": "pass",
+        "checks": [
+          {
+            "rule": "S01",
+            "source": "过期登记表 B4/K4；源模板只填一个可定日期",
+            "evidence": "固定资产全流程管理闭环表格.csv 第 1 个表：键覆盖",
+            "expected": 1,
+            "actual": {
+              "提交行": 1,
+              "缺行": 0,
+              "多行": 0,
+              "重复": 0
+            },
+            "verdict": "pass"
+          },
+          {
+            "rule": "S01",
+            "source": "过期登记表 B4/K4；源模板只填一个可定日期",
+            "evidence": "固定资产全流程管理闭环表格.csv 第 1 个表 行23 失效日",
+            "expected": "2024-11-07",
+            "actual": "2024-11-07",
+            "verdict": "pass"
+          }
+        ],
+        "detail": null
+      },
+      "artifact": "workbuddy_ark_runs/scoring-adjudication-v2/formal-v3-replay/WS-346/fixtures/semantic_mutant/固定资产全流程管理闭环表格.csv",
+      "artifact_sha256": "5451adb438b519ba86ac4c756ac32be3da2d6c4b9073afe5adf95ec84d7145f1"
+    }
+  }
+}

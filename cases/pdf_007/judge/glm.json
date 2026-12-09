@@ -1,0 +1,28 @@
+{
+  "case": "pdf_007",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967182554560f9bb35e69347bdf2811883e879e3d496aff73",
+  "submission_sha256": "7008c3700607ebedf369bb168167ae8aa3b792990d9ff846eaef3ece575a5666",
+  "elapsed_seconds": 6.923,
+  "usage": {
+    "completion_tokens": 169,
+    "prompt_tokens": 1356,
+    "total_tokens": 1525,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 16
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pdf_007-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/pdf_007_body_style_consistency_seed.pdf 第1页全文",
+      "reason": "题面要求第1页正文段落使用统一正文样式且标题与节标签不变。交付件文本内容与原文一致（标题 Operations Brief、Update A–D 标签及各段落文字均保留，仅换行位置略有差异），但提供的提取内容仅含纯文本，不含字体、字号、字重等样式信息，无法判定正文段落样式是否已统一、标题与节标签样式是否保持不变。需要字体/样式层面的提取证据（如各文本段的字体名、字号、颜色）才能判定。"
+    }
+  ]
+}

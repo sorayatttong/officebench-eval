@@ -1,0 +1,28 @@
+{
+  "case": "excelwf_001",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718492090cc1d59cd5718fe25cf128fb6944b703ba5eb1b",
+  "submission_sha256": "9db4e38d24ee27a14bebfc6bd360b2b655f903e7fe37396ef8628b0ba355d90f",
+  "elapsed_seconds": 7.09,
+  "usage": {
+    "completion_tokens": 234,
+    "prompt_tokens": 1580,
+    "total_tokens": 1814,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "excelwf_001-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/excelwf_001_monthly_close_workbook_finalize_seed.xlsx；已提取范围为 Summary!A1:B3、Issue Log!A1:D3、Monthly Close!A1:C3、Archive!A1:B2，以及各表实色填充和条件格式范围",
+      "reason": "交付件已显示辅助公式（Issue Log!D2:D3）、页签顺序 Summary→Issue Log→Monthly Close→Archive，并清除了 Draft: 前缀；但题面明确要求将问题日志规范为名为 CloseIssues 的正式表、仅在实时状态单元格添加状态下拉框、在 Summary 留下 release-review 批注，同时要求隐藏 Archive、冻结活动复核表表头并清理废弃草稿材料。现有提取内容未提供表对象及名称、数据验证范围、单元格批注、页签隐藏状态、冻结窗格或废弃材料清理情况，无法判定这些明确要求是否全部落实，因而不能对整体复核点作通过或不通过判断。"
+    }
+  ]
+}

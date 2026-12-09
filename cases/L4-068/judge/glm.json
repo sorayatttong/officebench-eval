@@ -1,0 +1,28 @@
+{
+ "case": "L4-068",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "0217967161825731a8dd591c9e3190a609d5cb270370aee20eed3",
+ "submission_sha256": "98961a5c5e27cae32aaa040205ea5d3b0ac6d85ba4c964c8ef418ab31a2c4366",
+ "elapsed_seconds": 7.767,
+ "usage": {
+  "completion_tokens": 364,
+  "prompt_tokens": 11192,
+  "total_tokens": 11556,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 151
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "L4-068-J01",
+   "verdict": "pass",
+   "location": "备忘录第27、66-71段与表3（第108-112行）；工作簿 Score Matrix!K4:K7、M4:M7，Price Analysis!E4:E7",
+   "reason": "备忘录推荐 CivicStack（VND-B），与其在 Score Matrix 中的资格（Gate=Pass）、加权总分 89.54（K5 公式=71.95+17.59）及排名 1 一致；Apex 87.90、BrightLedger 85.88 与备忘录表3完全吻合；Northstar Data 因 Gate=Fail 被标记 Ineligible，备忘录第27、40段同样以数据驻留门槛不合格为由排除，未按最低价推荐。备忘录第66-71段将签约、责任认定、公开发布等列为尚需执行的后续步骤，与评审结论区分清楚，备忘录与得分表结论无冲突。"
+  }
+ ]
+}

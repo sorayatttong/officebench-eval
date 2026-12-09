@@ -1,0 +1,28 @@
+{
+  "case": "ppt_003",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "02179671827645915b00b15f7b15a122bee0bef9a71075869f0a1",
+  "submission_sha256": "53d434145d653ecb0e03239f8fe28b7cd8088f2e9b337540d237e43cd3e41f93",
+  "elapsed_seconds": 8.608,
+  "usage": {
+    "completion_tokens": 182,
+    "prompt_tokens": 1520,
+    "total_tokens": 1702,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "ppt_003-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/ppt_003_theme_transfer_seed.pptx，第1—3页及三页显式RGB统计；对照原题“Apply a unified blue professional theme across the whole presentation”与“A revised .pptx deck with a coherent blue theme”",
+      "reason": "交付件保留了原三页文字，但第1、2、3页显式RGB统计均为空字典，无法据此确认是否通过主题、母版或其他未被提取的颜色设置形成统一的蓝色专业主题；现有证据也不足以直接判定未应用蓝色主题。缺少交付件的主题/母版配色定义、各页背景及主要文字和形状的实际填充与字体颜色（含主题色解析结果），以及可据此核对全稿一致性的颜色信息。"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "case": "E2-044",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967183184714e2842eb712e854fa24899212a49993050374d",
+  "submission_sha256": "f9e954d7916951924a71e312f4076ad28fa6e09dd8269d26fe2a69472e904164",
+  "elapsed_seconds": 4.607,
+  "usage": {
+    "completion_tokens": 83,
+    "prompt_tokens": 779,
+    "total_tokens": 862,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-044-R01",
+      "verdict": "pass",
+      "location": "edited.docx 第9行（表头行）第3列",
+      "reason": "表头第3列已由'First step'改为'Initial response'，第10-12行数据行及第1-8行正文与原件完全一致，仅目标表头被修改。"
+    }
+  ]
+}

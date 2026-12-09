@@ -1,0 +1,82 @@
+{
+  "case": "DA-010",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796553508027e2072246f9b346463aacd40678783357282ab7",
+  "submission_sha256": "4368717791737f77020578b97000ff55dd7a72385baafbe47326aaa757521106",
+  "elapsed_seconds": 20.776,
+  "usage": {
+    "completion_tokens": 1134,
+    "prompt_tokens": 28228,
+    "total_tokens": 29362,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 483
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "detail_summary_semantic_consistency",
+      "verdict": "pass",
+      "location": "汇总!A2:C9 与各明细表",
+      "reason": "汇总表数值（数量差异15、金额差异25、未入库20、无对应入库5）与各明细表行数完全一致，类别标签与明细表名一致。"
+    },
+    {
+      "id": "expanded_major_sections_are_not_contradictory",
+      "verdict": "pass",
+      "location": "数量差异/金额差异/未入库订单/无对应订单入库/汇总",
+      "reason": "各表对同一订单的判定一致：15条数量差异订单同时出现在金额差异表属合理重叠，汇总C9注明'去重合计'，无矛盾。"
+    },
+    {
+      "id": "expanded_summary_uses_same_scope_as_details",
+      "verdict": "pass",
+      "location": "汇总!B2:B9",
+      "reason": "总订单300=已匹配280+未入库20，总入库285=已匹配280+无对应5，与明细表范围一致。"
+    },
+    {
+      "id": "summary_counts_reconcile_to_exception_sheets",
+      "verdict": "pass",
+      "location": "汇总!A5:C9",
+      "reason": "各计数均标明对应类别（数量差异/金额差异/未入库/无对应入库），C9明确'去重合计'，说明类别可重叠（15+25-15重叠+20=45）。"
+    },
+    {
+      "id": "amount_and_quantity_variances_keep_separate_evidence",
+      "verdict": "pass",
+      "location": "数量差异!A1:D16；金额差异!A1:D26",
+      "reason": "数量差异表列订单数量/入库数量/差异数量，金额差异表列订单金额/入库金额/差异金额，证据分离清晰。"
+    },
+    {
+      "id": "differences_and_review_items_visible",
+      "verdict": "pass",
+      "location": "数量差异!D列；金额差异!D列；未入库订单；无对应订单入库",
+      "reason": "差异行均含订单号及具体差异数值，未入库与无对应入库分别单列，可区分。"
+    },
+    {
+      "id": "required_issue_categories_are_present_and_distinct",
+      "verdict": "pass",
+      "location": "工作表：数量差异、金额差异、未入库订单、无对应订单入库、汇总",
+      "reason": "五个必需sheet均存在且各自独立，类别完整。"
+    },
+    {
+      "id": "source_identifiers_support_audit",
+      "verdict": "pass",
+      "location": "各表A列",
+      "reason": "所有行均含具体订单号（如PO-2026-10607）或入库单号（如PO-2026-26800-01），可追溯。"
+    },
+    {
+      "id": "unmatched_side_is_not_ambiguous",
+      "verdict": "pass",
+      "location": "未入库订单!A1；无对应订单入库!A1",
+      "reason": "未入库表表头为'订单号'、无对应表表头为'入库单号'，缺失侧通过sheet名和表头明确区分。"
+    },
+    {
+      "id": "workbook_is_procurement_reconciliation",
+      "verdict": "pass",
+      "location": "output/对账报告.xlsx 全部5个sheet",
+      "reason": "工作簿为结构化采购对账报告，含差异明细、未匹配记录与汇总。"
+    }
+  ]
+}

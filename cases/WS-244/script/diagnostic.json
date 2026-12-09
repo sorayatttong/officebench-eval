@@ -1,0 +1,18 @@
+{
+  "id": "WS-244",
+  "group": "workspace",
+  "scene": "数据分析",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "2024 年产品端 OKR 评审数据整合与推进优化建议报告.pdf": "662ed6405aeef67670ab850d1334da08715b1b3dfd29a86ba9886c82850359b0"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked",
+  "passed": 20,
+  "checks": 20,
+  "detail": "",
+  "elapsed_seconds": 0.602
+}

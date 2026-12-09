@@ -1,0 +1,159 @@
+{
+ "repairs": [
+  "wordc_006_recovery"
+ ],
+ "script": "officebench_docops_native.py",
+ "script_sha256": "fc723774b46bc973c1dad3e319d59d59fbdded62a29ac6cc1a125c883fc53d22",
+ "runs": {
+  "original": {
+   "baseline": {
+    "status": "fail",
+    "log": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________________ test_semantic_verifier ____________________________\n<replay>/tests/test_outputs.py:33: in test_semantic_verifier\n    verify_task()\n<replay>/tests/test_outputs.py:22: in verify_task\n    require_group_hits(norm, [\n<replay>/tests/verifier_utils.py:55: in require_group_hits\n    assert not missing, f'{label}: missing required concept groups: {missing}'\nE   AssertionError: Rewritten letter: missing required concept groups: [['catch up', 'recover lost time', 'recover the schedule', 'make up lost time']]\n- generated xml file: <replay>/result.xml -\n=========================== short test summary info ============================\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_semantic_verifier\n1 failed in 8.50s\n",
+    "checks": [
+     {
+      "name": "test_semantic_verifier",
+      "verdict": "fail",
+      "detail": "AssertionError: Rewritten letter: missing required concept groups: [['catch up', 'recover lost time', 'recover the schedule', 'make up lost time']]\n<replay>/tests/test_outputs.py:33: in test_semantic_verifier\n    verify_task()\n<replay>/tests/test_outputs.py:22: in verify_task\n    require_group_hits(norm, [\n<replay>/tests/verifier_utils.py:55: in require_group_hits\n    assert not missing, f'{label}: missing required concept groups: {missing}'\nE   AssertionError: Rewritten letter: missing required concept groups: [['catch up', 'recover lost time', 'recover the schedule', 'make up lost time']]"
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 1 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "applied": {
+    "status": "pass",
+    "log": ".                                                                        [100%]\n- generated xml file: <replay>/result.xml -\n1 passed in 11.27s\n",
+    "checks": [
+     {
+      "name": "test_semantic_verifier",
+      "verdict": "pass",
+      "detail": ""
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 1 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "artifact": "workbuddy_ark_runs/remaining376-dec06/wordc_006/delta/submission/wordc_006_rewrite_letter_and_match_body_style_seed.docx",
+   "artifact_sha256": "f8dd4d8a024754a0f762d9817954cef5f496ba3923e39a950d6e498026ca3911"
+  },
+  "correct": {
+   "baseline": {
+    "status": "pass",
+    "log": ".                                                                        [100%]\n- generated xml file: <replay>/result.xml -\n1 passed in 9.09s\n",
+    "checks": [
+     {
+      "name": "test_semantic_verifier",
+      "verdict": "pass",
+      "detail": ""
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 1 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "applied": {
+    "status": "pass",
+    "log": ".                                                                        [100%]\n- generated xml file: <replay>/result.xml -\n1 passed in 5.67s\n",
+    "checks": [
+     {
+      "name": "test_semantic_verifier",
+      "verdict": "pass",
+      "detail": ""
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 1 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "artifact": "workbuddy_ark_runs/scoring-adjudication-v2/formal-v3-replay/wordc_006/fixtures/correct/wordc_006_rewrite_letter_and_match_body_style_seed.docx",
+   "artifact_sha256": "acb805642b00915baaa3f99f340d11bde65ed578a82368163d78542230cfe547"
+  },
+  "semantic_mutant": {
+   "baseline": {
+    "status": "pass",
+    "log": ".                                                                        [100%]\n- generated xml file: <replay>/result.xml -\n1 passed in 5.79s\n",
+    "checks": [
+     {
+      "name": "test_semantic_verifier",
+      "verdict": "pass",
+      "detail": ""
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 1 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "applied": {
+    "status": "pass",
+    "log": ".                                                                        [100%]\n- generated xml file: <replay>/result.xml -\n1 passed in 4.54s\n",
+    "checks": [
+     {
+      "name": "test_semantic_verifier",
+      "verdict": "pass",
+      "detail": ""
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 1 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "artifact": "workbuddy_ark_runs/scoring-adjudication-v2/formal-v3-replay/wordc_006/fixtures/semantic_mutant/wordc_006_rewrite_letter_and_match_body_style_seed.docx",
+   "artifact_sha256": "02b0195b8e8e7d0c6cc405709fdc71d1240f3a095734d971f9143828f45853e7"
+  },
+  "equivalent": {
+   "baseline": {
+    "status": "fail",
+    "log": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________________ test_semantic_verifier ____________________________\n<replay>/tests/test_outputs.py:33: in test_semantic_verifier\n    verify_task()\n<replay>/tests/test_outputs.py:22: in verify_task\n    require_group_hits(norm, [\n<replay>/tests/verifier_utils.py:55: in require_group_hits\n    assert not missing, f'{label}: missing required concept groups: {missing}'\nE   AssertionError: Rewritten letter: missing required concept groups: [['catch up', 'recover lost time', 'recover the schedule', 'make up lost time']]\n- generated xml file: <replay>/result.xml -\n=========================== short test summary info ============================\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_semantic_verifier\n1 failed in 2.34s\n",
+    "checks": [
+     {
+      "name": "test_semantic_verifier",
+      "verdict": "fail",
+      "detail": "AssertionError: Rewritten letter: missing required concept groups: [['catch up', 'recover lost time', 'recover the schedule', 'make up lost time']]\n<replay>/tests/test_outputs.py:33: in test_semantic_verifier\n    verify_task()\n<replay>/tests/test_outputs.py:22: in verify_task\n    require_group_hits(norm, [\n<replay>/tests/verifier_utils.py:55: in require_group_hits\n    assert not missing, f'{label}: missing required concept groups: {missing}'\nE   AssertionError: Rewritten letter: missing required concept groups: [['catch up', 'recover lost time', 'recover the schedule', 'make up lost time']]"
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 1 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "applied": {
+    "status": "pass",
+    "log": ".                                                                        [100%]\n- generated xml file: <replay>/result.xml -\n1 passed in 2.54s\n",
+    "checks": [
+     {
+      "name": "test_semantic_verifier",
+      "verdict": "pass",
+      "detail": ""
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 1 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "artifact": "workbuddy_ark_runs/scoring-adjudication-v2/formal-v3-replay/wordc_006/fixtures/equivalent/wordc_006_rewrite_letter_and_match_body_style_seed.docx",
+   "artifact_sha256": "2e0bf2f2d7388e283a70f9e13a43b9451e0777b453c8886e7d2a276ece8839ce"
+  },
+  "no_recovery": {
+   "baseline": {
+    "status": "fail",
+    "log": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________________ test_semantic_verifier ____________________________\n<replay>/tests/test_outputs.py:33: in test_semantic_verifier\n    verify_task()\n<replay>/tests/test_outputs.py:22: in verify_task\n    require_group_hits(norm, [\n<replay>/tests/verifier_utils.py:55: in require_group_hits\n    assert not missing, f'{label}: missing required concept groups: {missing}'\nE   AssertionError: Rewritten letter: missing required concept groups: [['catch up', 'recover lost time', 'recover the schedule', 'make up lost time']]\n- generated xml file: <replay>/result.xml -\n=========================== short test summary info ============================\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_semantic_verifier\n1 failed in 2.61s\n",
+    "checks": [
+     {
+      "name": "test_semantic_verifier",
+      "verdict": "fail",
+      "detail": "AssertionError: Rewritten letter: missing required concept groups: [['catch up', 'recover lost time', 'recover the schedule', 'make up lost time']]\n<replay>/tests/test_outputs.py:33: in test_semantic_verifier\n    verify_task()\n<replay>/tests/test_outputs.py:22: in verify_task\n    require_group_hits(norm, [\n<replay>/tests/verifier_utils.py:55: in require_group_hits\n    assert not missing, f'{label}: missing required concept groups: {missing}'\nE   AssertionError: Rewritten letter: missing required concept groups: [['catch up', 'recover lost time', 'recover the schedule', 'make up lost time']]"
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 1 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "applied": {
+    "status": "fail",
+    "log": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________________ test_semantic_verifier ____________________________\n<replay>/tests/test_outputs.py:33: in test_semantic_verifier\n    verify_task()\n<replay>/tests/test_outputs.py:22: in verify_task\n    require_group_hits(norm, [\n<replay>/tests/verifier_utils.py:55: in require_group_hits\n    assert not missing, f'{label}: missing required concept groups: {missing}'\nE   AssertionError: Rewritten letter: missing required concept groups: [['catch up', 'recover lost time', 'recover the schedule', 'make up lost time', 'bring the schedule back on track']]\n- generated xml file: <replay>/result.xml -\n=========================== short test summary info ============================\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_semantic_verifier\n1 failed in 3.03s\n",
+    "checks": [
+     {
+      "name": "test_semantic_verifier",
+      "verdict": "fail",
+      "detail": "AssertionError: Rewritten letter: missing required concept groups: [['catch up', 'recover lost time', 'recover the schedule', 'make up lost time', 'bring the schedule back on track']]\n<replay>/tests/test_outputs.py:33: in test_semantic_verifier\n    verify_task()\n<replay>/tests/test_outputs.py:22: in verify_task\n    require_group_hits(norm, [\n<replay>/tests/verifier_utils.py:55: in require_group_hits\n    assert not missing, f'{label}: missing required concept groups: {missing}'\nE   AssertionError: Rewritten letter: missing required concept groups: [['catch up', 'recover lost time', 'recover the schedule', 'make up lost time', 'bring the schedule back on track']]"
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 1 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "artifact": "workbuddy_ark_runs/scoring-adjudication-v2/formal-v3-replay/wordc_006/fixtures/no_recovery/wordc_006_rewrite_letter_and_match_body_style_seed.docx",
+   "artifact_sha256": "30f33d51751458976194be1fa576b2849afbbab97bd60beb8aa56b1dee4bb84c"
+  }
+ }
+}

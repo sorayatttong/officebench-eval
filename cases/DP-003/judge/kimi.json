@@ -1,0 +1,82 @@
+{
+  "case": "DP-003",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796553467604db75dded7c19a7df720a76be3f48b55972d754",
+  "submission_sha256": "cc3aeabf00d0371d8cbb4aa9912bf945be27eda821e7c34f99c9831ec2636871",
+  "elapsed_seconds": 36.011,
+  "usage": {
+    "completion_tokens": 1332,
+    "prompt_tokens": 11190,
+    "total_tokens": 12522,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "contract_rows_preserve_file_identity_and_status",
+      "verdict": "pass",
+      "location": "output/result.xlsx「合同汇总」H1:I38、「异常文件」A1:B4",
+      "reason": "题面要求整理每份合同、去除重复合同并将解析失败或字段缺失文件单列。「合同汇总」每行通过H列「来源文件」保留具体文件名，I列标明重复合同及另一来源文件，如I2、I7、I13-I14等；解析失败、草稿和缺字段文件则在「异常文件」中按文件名和原因单列，因此正常、重复及异常记录可区分。"
+    },
+    {
+      "id": "expanded_row_level_evidence_keys_present",
+      "verdict": "pass",
+      "location": "output/result.xlsx「合同汇总」A2:I38、「异常文件」A2:B4",
+      "reason": "题面要求按合同文件提取并单独说明异常。交付的每条合同记录均在H列附有对应来源文件名，且与A列合同编号处于同一行，例如A2/H2对应contract_005.txt、A38/H38对应contract_008.txt；异常记录也逐行给出文件名及具体原因，不是仅有全局说明。"
+    },
+    {
+      "id": "expanded_final_outputs_have_audit_trail",
+      "verdict": "pass",
+      "location": "output/result.xlsx「合同汇总」D2:I38，尤其I3、I5、I19、I22、I27、I30及各重复合同备注；「异常文件」A2:B4",
+      "reason": "题面要求从合同提取字段、推算月份并处理重复和异常。交付保留了来源文件、原始签约日期、标准化金额及月份，并在备注中说明区间金额按下限计入、万元折算和重复件取舍，例如I3说明178,900至197,700元区间按下限计入，I14说明与contract_036.docx重复；异常sheet进一步列出缺失或占位字段，来源到处理决定的路径可重建。"
+    },
+    {
+      "id": "expanded_source_granularity_is_sufficient",
+      "verdict": "pass",
+      "location": "output/result.xlsx「合同汇总」A2:I38、「异常文件」A2:B4",
+      "reason": "题面要求逐份合同整理并去重。交付使用具体文件名和合同编号作为逐行定位键；即使多行同来自contract_011.xlsx或contract_037.xlsx，也可通过各自合同编号及签约日期区分，重复记录还在I列指出另一候选来源文件，定位粒度足以区分 supporting input。"
+    },
+    {
+      "id": "artifact_contains_task_specific_evidence_not_placeholders",
+      "verdict": "pass",
+      "location": "output/result.xlsx「合同汇总」A1:I38、「异常文件」A1:B4",
+      "reason": "题面要求输出合同编号、双方、日期、金额、付款方式、月份及异常原因。交付包含37条填有真实合同编号、公司名、日期、金额、付款方式、来源文件和月份的记录，并有区间金额、万元折算、重复合同等任务特定备注；异常原因也具体列出占位符、OCR乱码和缺失字段，不是空表或通用模板。"
+    },
+    {
+      "id": "contract_amounts_preserve_currency_and_clause_context",
+      "verdict": "pass",
+      "location": "output/result.xlsx「合同汇总」E1、H1:I38，重点为E3/I3、E5/I5、E19/I19、E22/I22、E27/I27、E30/I30",
+      "reason": "题面要求提取每份合同金额。E列表头「金额（元）」明确币种和单位，金额与同一行的合同编号、来源文件及付款方式相连；区间金额均在I列保留原区间并说明按下限计入，万元金额也注明折算，因此没有把不同金额语境无说明地压成单一数值。"
+    },
+    {
+      "id": "contract_terms_keep_amount_date_and_party_context",
+      "verdict": "pass",
+      "location": "output/result.xlsx「合同汇总」A2:I38、「异常文件」A2:B4",
+      "reason": "题面要求六项合同字段保持逐合同提取并推算月份。交付将编号、甲乙方、签约日期、金额、付款方式、月份和来源文件放在同一合同行，未发现跨合同拼接；对区间金额和万元约数以I列备注限定，对草稿、OCR失败及补充件缺字段则放入异常sheet而非猜测填值。"
+    },
+    {
+      "id": "corrupt_or_duplicate_contracts_do_not_leak_into_clean_rows",
+      "verdict": "pass",
+      "location": "output/result.xlsx「合同汇总」A2:I38及I2、I7、I11、I13-I14、I16、I20、I25-I26、I28-I29、I33-I34；「异常文件」A2:B4",
+      "reason": "题面要求同一合同编号只保留一份，并将解析失败或字段缺失文件单列。主表中各合同编号仅出现一次，保留行的I列说明重复来源及保留决定；draft_contract.json、scan_contract_broken.txt、合同_补充件_0315.txt未混入正常合同行，而是在「异常文件」中按文件名和具体原因列示。"
+    },
+    {
+      "id": "detail_summary_semantic_consistency",
+      "verdict": "pass",
+      "location": "output/result.xlsx「合同汇总」A1:I38与「异常文件」A1:B4",
+      "reason": "题面未要求额外汇总，交付也没有独立的数量或结论性汇总sheet。现有主表与异常表的范围和状态一致：异常文件未作为主表正常合同重复出现，主表重复来源均在备注中说明，未发现同一记录被两个sheet赋予相互矛盾的处理标签。"
+    },
+    {
+      "id": "duplicate_and_exception_handling_visible",
+      "verdict": "pass",
+      "location": "output/result.xlsx「合同汇总」I2、I7、I11、I13-I14、I16、I20、I25-I26、I28-I29、I33-I34；「异常文件」A1:B4",
+      "reason": "题面明确要求去重并建立名为「异常文件」的sheet。交付主表每个合同编号只保留一行，I列逐行注明「重复合同，另见……，已保留本件」；「异常文件」sheet具有「文件名」「原因」两列，并分别说明草稿占位、OCR失败和补充协议缺字段，处理过程透明。"
+    }
+  ]
+}

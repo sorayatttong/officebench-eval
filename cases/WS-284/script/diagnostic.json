@@ -1,0 +1,18 @@
+{
+  "id": "WS-284",
+  "group": "workspace",
+  "scene": "文档处理",
+  "lane": "diagnostic",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "本周工作进度清单.txt": "79d0370405f9709417318f6da24388a88222aa46e2278e09433e62dd2db1d0de"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked",
+  "passed": 9,
+  "checks": 9,
+  "detail": "修订后题面：8 项进度和 100% 完成标准，仅脚本专项。",
+  "elapsed_seconds": 0.07
+}

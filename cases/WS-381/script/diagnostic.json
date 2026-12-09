@@ -1,0 +1,18 @@
+{
+  "id": "WS-381",
+  "group": "workspace",
+  "scene": "数据分析",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "Hospital_Finance_Disease_Report.pptx": "4a455f14e61901dfa760a6ecb2f18fa56e1aaec84c3cc9b5f7c57617e74d66c0"
+  },
+  "capture_status": "verified",
+  "rule_status": "no_supported_script",
+  "passed": null,
+  "checks": null,
+  "detail": "已校验原卷，暂无适用于实际挂载版本的可运行脚本",
+  "elapsed_seconds": 0.017
+}

@@ -1,0 +1,26 @@
+{
+  "case": "L3-008",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "L3-008-R01",
+      "verdict": "fail",
+      "location": "交付件第2行（文档头部区域）及全文",
+      "reason": "题面要求将发布页眉规范化为 'Northbank Mobility Pilot | Public Board Packet 2026-11-04'，但交付件第2行显示为 'City Mobility Office | Public release for board review | Packet date 2026-11-04'，与要求文本不符；且全文未见页码页脚的任何证据。其余内容（章节顺序、表格重建、方差计算如 -$920/-$525/$2,660 总计、内部材料清除、附录置于新页的声明）基本符合，但页眉规范化这一明确要求未落实，构成遗漏明确要求。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 286,
+    "prompt_tokens": 4911,
+    "total_tokens": 5197,
+    "prompt_tokens_details": {
+      "cached_tokens": 4800
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 120
+    }
+  },
+  "elapsed_seconds": 6.994,
+  "attempts": []
+}

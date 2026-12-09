@@ -1,0 +1,19 @@
+{
+  "id": "DA-013",
+  "group": "workbuddy",
+  "scene": "数据分析",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "output/static_strategy_signal_report.xlsx": "666cba04de45523147bb6ada9a6aa0d001fc72fb7d3ce026de84cb599a83d47a",
+    "output/static_strategy_summary.md": "d3398c29ebf6941be95c939279b9c9a9b6db278b1fb882c0a8cb31537b7c78ff"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked",
+  "passed": 246,
+  "checks": 268,
+  "detail": "",
+  "elapsed_seconds": 2.636
+}

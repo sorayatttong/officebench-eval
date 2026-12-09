@@ -1,0 +1,28 @@
+{
+  "case": "L4-070",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718428646d33fc9bc995d0b9a1d1a745c6d095063980589",
+  "submission_sha256": "8aff87073784f9aaed6628f0130de23181154ea3f0f48ba4b9788f2cd2df26c6",
+  "elapsed_seconds": 10.138,
+  "usage": {
+    "completion_tokens": 593,
+    "prompt_tokens": 8044,
+    "total_tokens": 8637,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 216
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L4-070-R01",
+      "verdict": "pass",
+      "location": "/root/submission 下两个交付件：..._lease_abstract_memo.docx（第3、21、26-28、34-41、57-86段）与 ..._obligation_calendar.xlsx（Obligation Calendar!A4:J8、CAM Cap Review!B11:B19、Rules、Internal Strategy 工作表）",
+      "reason": "题面要求均已落实：续约通知窗口更正为2028-07-01至2028-09-30（备忘录第21段、日历D4/D5、Reconciliation!E4）；日历恰好五项公共义务（OB-01至OB-05，两个续约日期、CAM异议截止2026-08-15、保险证明2027-01-15、销售报告2026-07-10）；CAM上限复核正确（上限$44,100，超限$2,800，含管理费共$2,968，CAM Cap Review!B11:B19使用公式和定义名称如CAM_Base_2024、CAM_Cap_Rate）；保留公式（I4=D4-Report_Date等）、条件格式（I4:I8、H4:H8、B13）、隐藏Rules与Internal Strategy表；INT-900、续约底价、离场策略等仅出现在隐藏Internal Strategy表，未进入公共表或备忘录；备忘录含目录（第3-13段带页码）、关键日期表、CAM异议段落、证据边界（第8节）和跨文件核对（第7节）。交付文件名带前缀但备忘录第48段明确指向配套文件lease_obligation_calendar.xlsx，内容与题面一致。"
+    }
+  ]
+}

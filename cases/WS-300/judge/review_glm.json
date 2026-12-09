@@ -1,0 +1,62 @@
+{
+  "case": "WS-300",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "WS-300-J02",
+      "verdict": "pass",
+      "location": "权限配置表.csv 行4(P003)、行31(P030)、行58(P057)、行85(P084)、行112(P111)",
+      "reason": "活动报名(ACTIVITY_APPLY)仅 admin P003 与 operation P030 为 allow，designer/service/stock 均为 deny，符合仅管理员和运营可报名的要求，且与历史记录 OP20260401001(成功)/OP20260401007(拒绝)一致。"
+    },
+    {
+      "id": "WS-300-J03",
+      "verdict": "pass",
+      "location": "权限配置表.csv 行17(P016)、行44(P043)、行71(P070)、行98(P097)、行125(P124)",
+      "reason": "素材编辑(MATERIAL_EDIT)仅 admin P016 与 designer P070 为 allow，operation P043、service P097、stock P124 均为 deny；素材上传/页面装修同样仅管理员与美工可写，符合要求。"
+    },
+    {
+      "id": "WS-300-J09",
+      "verdict": "pass",
+      "location": "权限配置说明书.md 第189-193行（4.4 素材编辑要点）及第181-187行矩阵表",
+      "reason": "说明书明确写有“素材域独占于美工：上传、编辑、页面装修均为设计部敏感权限，运营只读以跟踪交付进度，不代做素材”，矩阵中美工四项全✅、运营/客服仅查看✅、仓储全❌，已明确说明素材编辑仅美工可写、其他角色只能查看（管理员为全量超级角色除外）。"
+    },
+    {
+      "id": "WS-300-J11",
+      "verdict": "pass",
+      "location": "权限校验规则.json 的 roles 节与 permissions 数组（P001 起，与 CSV 逐条对应）",
+      "reason": "JSON 的 roles 节完整定义 admin/operation/designer/service/stock 五角色（含名称、部门、职责描述），permissions 数组按 rule_id 逐条覆盖五角色的全部功能与文件权限，结构完整可用。"
+    },
+    {
+      "id": "WS-300-J12",
+      "verdict": "fail",
+      "location": "权限校验规则.json 全文结构（说明书 10.2 节列出的键：document/system/evaluation/roles/modules/conditions/rules/permissions/file_levels/audit/verification_cases/evidence_sources）",
+      "reason": "评分点要求存在 sensitive_operations.activity_apply 数组且仅含 admin 和 operation，但 JSON 中不存在 sensitive_operations 这一结构，敏感模块仅以 modules 内 sensitive 标记和 rules(R009 等)表达，未按要求的结构定义。"
+    },
+    {
+      "id": "WS-300-J13",
+      "verdict": "fail",
+      "location": "权限校验规则.json 全文结构（同上，说明书 10.2 节键清单）",
+      "reason": "JSON 中不存在 sensitive_operations.data_export 数组，无法满足“仅包含 admin”的结构性要求；数据导出限制仅散见于 permissions P021/P048/P102/P129 和规则 R005，未按评分点要求的形式定义。"
+    },
+    {
+      "id": "WS-300-J14",
+      "verdict": "pass",
+      "location": "权限校验规则.json 的 system.default_policy、evaluation(unknown_role/unknown_action=deny, fail_closed=true) 及 rules R001(默认拒绝, priority 100)",
+      "reason": "虽无字面量为 default_deny 的键，但默认禁止原则已被完整配置：default_permission 四项全 false、R001 默认拒绝规则、未知角色/动作一律 deny、fail_closed=true，语义上等同 default_deny=true。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 1552,
+    "prompt_tokens": 56887,
+    "total_tokens": 58439,
+    "prompt_tokens_details": {
+      "cached_tokens": 56320
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 777
+    }
+  },
+  "elapsed_seconds": 23.075,
+  "attempts": []
+}

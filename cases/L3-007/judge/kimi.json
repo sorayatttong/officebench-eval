@@ -1,0 +1,28 @@
+{
+  "case": "L3-007",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718371691f2aa58d54c9d99740e93421e20223e30a2edfa",
+  "submission_sha256": "6057a9e24db9f146469c5cb6669a387e6ed00034cc5556ef64fa37ab60645a5b",
+  "elapsed_seconds": 9.693,
+  "usage": {
+    "completion_tokens": 388,
+    "prompt_tokens": 4610,
+    "total_tokens": 4998,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L3-007-R01",
+      "verdict": "evidence_error",
+      "location": "交付件 /root/submission/docops_v2_l3_007_docx_museum_installation_binder_release_output.docx 的提取文本第1-79行；源文件 docops_v2_l3_007_docx_museum_installation_binder_release_input.docx 第1-88行",
+      "reason": "提取文本可核实标题已改为 East Wing Textile Exhibition Installation Binder（交付第1行），八个章节按 Curatorial Brief、Object Loan Register、Gallery Installation Schedule、Environmental Monitoring Plan、Public Label Copy Set、Condition Report Exception Log、Accessibility Production Checklist、Appendix A - Vendor and Courier Contacts 排列（第7、12、15、18、20、22、24、27行），七类数据内容齐全且已剔除内部备注列（第29-79行），展期 Duration Days 均符合首尾日期均计入的规则（第42-49行），11件借展品、三个展厅、6个装裱、4次展柜轮换、2次押运监督安装及环境目标等公开事实得到保留（第9-10、13-14、19行）。但评分点还要求保留真实 Word TOC 域、将七个数据集重建为原生 Word 表格、将 Appendix A 移至新页，以及规范页眉为 East Wing Textile Exhibition | Installation Binder 2026-09-23 并加入页码页脚；当前内容提取未覆盖 DOCX 域代码、表格对象、分页符/分节符及页眉页脚，无法确认这些结构要求。需补充 document.xml 中的 TOC 域与 w:tbl 结构、Appendix A 前的分页设置，以及 header/footer XML 和页码域证据后才能判定。"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+ "role": "candidate_overlap",
+ "rubrics": [
+  {
+   "id": "pptxr_004-R01",
+   "dimension": "准确性",
+   "use": "原要求复核｜与脚本重合诊断",
+   "question": "交付物是否落实原题明确要求：Refresh the handover metrics, replace the outstanding-items table, insert `Owner Escalations` by duplicating the locked reference matrix slide, and preserve the closing and reference slide order.；Only the refreshed metrics, replaced blocker table, inserted owner-escalation slide, and preserved reference slide are required.；A revised .pptx artifact that completes the requested cross-document document operation.",
+   "pass_criteria": [
+    "在原题指定的对象和范围内完成明确要求的操作，结果与题面、原始材料一致。"
+   ],
+   "fail_criteria": [
+    "遗漏明确要求、改错对象或范围，或交付内容与原始材料冲突。"
+   ],
+   "basis": [
+    "Refresh the handover metrics, replace the outstanding-items table, insert `Owner Escalations` by duplicating the locked reference matrix slide, and preserve the closing and reference slide order.；Only the refreshed metrics, replaced blocker table, inserted owner-escalation slide, and preserved reference slide are required.；A revised .pptx artifact that completes the requested cross-document document operation."
+   ]
+  }
+ ],
+ "clipped": [],
+ "missing": []
+}

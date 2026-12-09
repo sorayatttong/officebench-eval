@@ -1,0 +1,28 @@
+{
+  "case": "L3-038",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718400707f5a6be93c8798a26ceedbf38a44bb89cb108bf",
+  "submission_sha256": "3f1f85177aae9f8086ba440152ddfc5f601eb34e897761c17f28c29aabe3dedc",
+  "elapsed_seconds": 6.599,
+  "usage": {
+    "completion_tokens": 209,
+    "prompt_tokens": 2521,
+    "total_tokens": 2730,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L3-038-R01",
+      "verdict": "pass",
+      "location": "交付件第1-5页全文",
+      "reason": "题面要求移除草稿页、应用勘误并重建五页公共包。交付件共5页，页序与题面一致（Public Benefits Notice Repair Packet、Corrected Notice Summary、Eligibility and Payment Table、Appeal Rights Workflow、Release Checklist）；第1页及第2页表格载明更正后的案号BN-2026-8842、通知日期2026-06-18、月福利$842、申诉截止2026-07-18、办公室Benefits Service Center、电话1-800-555-0188；全文未见DRAFT、PRIVATE、BN-2026-8428、$824、2026-06-08、2026-07-08、caseworker direct line、do not mail等应删除内容，与题面一致。"
+    }
+  ]
+}

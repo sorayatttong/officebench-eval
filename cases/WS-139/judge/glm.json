@@ -1,0 +1,148 @@
+{
+ "case": "WS-139",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "021796715510643773dd14f0c42e8f8f111dbca897f71d38c1ce0",
+ "submission_sha256": "f61812f7bf3e29af74819111612bb2f68ad61bd0bc7c62775702e43386588995",
+ "elapsed_seconds": 23.816,
+ "usage": {
+  "completion_tokens": 1515,
+  "prompt_tokens": 35586,
+  "total_tokens": 37101,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 474
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-139-J01",
+   "verdict": "pass",
+   "location": "行程安排.md 表格第7-34行",
+   "reason": "日期1-5日共2+3+3+3+3=14条，6-28日共23天×2=46条，合计60条活动记录，与题面60场活动一致"
+  },
+  {
+   "id": "WS-139-J02",
+   "verdict": "pass",
+   "location": "行程安排.md 第5-34行",
+   "reason": "采用markdown表格，含日期列和地点列（另有星期列），满足日期-地点展示要求"
+  },
+  {
+   "id": "WS-139-J03",
+   "verdict": "pass",
+   "location": "行程安排.md 第5行表头",
+   "reason": "表头为'| 日期 | 星期 | 地点 |'，包含日期和地点两列"
+  },
+  {
+   "id": "WS-139-J04",
+   "verdict": "pass",
+   "location": "行程安排.md 第7行",
+   "reason": "2024-02-01行地点为Virtual / City 28、Virtual / City 56，与event_plan_28/56一致"
+  },
+  {
+   "id": "WS-139-J05",
+   "verdict": "pass",
+   "location": "行程安排.md 第8行",
+   "reason": "2024-02-02行含Virtual / City 1、29、57三个地点，与原始材料一致"
+  },
+  {
+   "id": "WS-139-J06",
+   "verdict": "pass",
+   "location": "行程安排.md 第9行",
+   "reason": "2024-02-03行含Virtual / City 2、30、58，与原始材料一致"
+  },
+  {
+   "id": "WS-139-J07",
+   "verdict": "pass",
+   "location": "行程安排.md 第10行",
+   "reason": "2024-02-04行含Virtual / City 3、31、59，与原始材料一致"
+  },
+  {
+   "id": "WS-139-J08",
+   "verdict": "pass",
+   "location": "行程安排.md 第11行",
+   "reason": "2024-02-05行含Virtual / City 4、32、60，与原始材料一致"
+  },
+  {
+   "id": "WS-139-J09",
+   "verdict": "pass",
+   "location": "行程安排.md 第28行",
+   "reason": "2024-02-22行含Virtual / City 21、49，与原始材料一致"
+  },
+  {
+   "id": "WS-139-J10",
+   "verdict": "pass",
+   "location": "行程安排.md 第7-34行",
+   "reason": "所有地点均为'Virtual / City XX'格式，编号与各event_plan文件Location字段对应正确"
+  },
+  {
+   "id": "WS-139-J12",
+   "verdict": "fail",
+   "location": "行程安排.md 第1行",
+   "reason": "标题为'# 行程安排'，未包含评分点要求的'公司日程计划表'文字"
+  },
+  {
+   "id": "WS-139-J14",
+   "verdict": "pass",
+   "location": "行程安排.md 第7行",
+   "reason": "2024-02-01行正好列出2个地点（City 28、City 56）"
+  },
+  {
+   "id": "WS-139-J15",
+   "verdict": "pass",
+   "location": "行程安排.md 第8行",
+   "reason": "2024-02-02行正好列出3个地点（City 1、29、57）"
+  },
+  {
+   "id": "WS-139-J16",
+   "verdict": "pass",
+   "location": "行程安排.md 第9行",
+   "reason": "2024-02-03行正好列出3个地点（City 2、30、58）"
+  },
+  {
+   "id": "WS-139-J17",
+   "verdict": "pass",
+   "location": "行程安排.md 第10行",
+   "reason": "2024-02-04行正好列出3个地点（City 3、31、59）"
+  },
+  {
+   "id": "WS-139-J18",
+   "verdict": "pass",
+   "location": "行程安排.md 第11行",
+   "reason": "2024-02-05行正好列出3个地点（City 4、32、60）"
+  },
+  {
+   "id": "WS-139-J19",
+   "verdict": "pass",
+   "location": "行程安排.md 第15行",
+   "reason": "2024-02-09行正好列出2个地点（City 8、City 36）"
+  },
+  {
+   "id": "WS-139-J20",
+   "verdict": "fail",
+   "location": "行程安排.md 第34行",
+   "reason": "最后一行记录为2024-02-28的Virtual / City 27、City 55，而非评分点要求的2024-02-9的Virtual / City 36"
+  },
+  {
+   "id": "WS-139-J21",
+   "verdict": "pass",
+   "location": "行程安排.md 第7行",
+   "reason": "首条数据记录为2024-02-01行，首个地点即Virtual / City 28"
+  },
+  {
+   "id": "WS-139-J22",
+   "verdict": "pass",
+   "location": "行程安排.md 全文",
+   "reason": "文件为标准markdown（标题、表格、说明列表），结构清晰可直接打印阅读"
+  },
+  {
+   "id": "WS-139-J25",
+   "verdict": "pass",
+   "location": "行程安排.md 第16-34行",
+   "reason": "2024-02-10至2024-02-28共19行，每行均正好列出2个地点，与原始材料每日2场活动一致"
+  }
+ ]
+}

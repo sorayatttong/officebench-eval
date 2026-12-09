@@ -1,0 +1,28 @@
+{
+ "case": "L4-066",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "0217967162424320451d664a5d5fd238884dd8fb7ca7e60a1ccdc",
+ "submission_sha256": "e469fece11df77469f7f1d916e7b36d2438b05bef89a9e0fc415424091220d47",
+ "elapsed_seconds": 7.572,
+ "usage": {
+  "completion_tokens": 324,
+  "prompt_tokens": 2784,
+  "total_tokens": 3108,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "L4-066-J01",
+   "verdict": "pass",
+   "location": "交付叙述 /root/submission/docops_v2_l4_066_word_xlsx_grant_narrative_budget_format_document.docx 第2、11—17、21—25段；交付工作簿 /root/submission/docops_v2_l4_066_word_xlsx_grant_narrative_budget_format_workbook.xlsx 的 Budget!A2、A4:H8；对照 raw_budget_export.xlsx 的 Raw Budget Export!A2:F5",
+   "reason": "题面要求公开叙述仅发布P-01、P-02、P-03，并将P-04保留在工作簿作为内部项目。叙述第11段明确称其为“public budget request”，三项金额合计$323,000；第13、15、17段分别说明人员经费$185,000、移动医疗车$96,000和评估合作方$42,000，与工作簿Budget!A4:C6的类别和金额一致。叙述第22—24段及总计第25段也与之一致。P-04仅在Budget!A7:H7保留为Gala catering、$18,000、Unallowable、Internal Only、Publish=No，并由G7公式排除出公开金额；Budget!A2和C8、G8进一步明确公开申请总额。交付内容使用“request”“supports/provides/allocates”等申请和预算表述，没有将这些金额表述为已获批或已落实资金。"
+  }
+ ]
+}

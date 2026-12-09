@@ -1,0 +1,50 @@
+{
+ "id": "pdfc_009",
+ "scene": "文档处理",
+ "status": "scored",
+ "rule_score": {
+  "passed": 1,
+  "total": 1,
+  "unit": "原脚本完整测试包（1 个测试入口）",
+  "invalid_checks": []
+ },
+ "judge_score": {
+  "passed": 1,
+  "points": 1,
+  "unresolved": 0,
+  "ids": [
+   "pdfc_009-V3-C01"
+  ],
+  "rules": [
+   {
+    "id": "pdfc_009-V3-C01",
+    "question": "封面句是否把 30 天归条款、45 天归进度表，并说明第46天起计滞纳金？",
+    "artifact_refs": "源 PDF 封面句及其下方 Clause 4.1、Schedule B、late fee；答卷第1页。",
+    "pass": "封面句明确 30 日历日属付款条款、45 日历日属 Schedule B，第46天起计滞纳金，并把两者表述为矛盾。",
+    "fail": "期限归属颠倒、滞纳金触发日写错，或只罗列数字而没有矛盾表述。"
+   }
+  ]
+ },
+ "final_score": {
+  "score": 100.0,
+  "low": null,
+  "high": null
+ },
+ "formal_combined": null,
+ "judge_status": "not_frozen",
+ "rule_status": "checked_bundle",
+ "group": "docops",
+ "lane": "pilot_candidate",
+ "script_files": [
+  "script/local_verdict.json",
+  "script/diagnostic.json",
+  "script/script.json",
+  "script/rubric.json",
+  "script/blind_map.json"
+ ],
+ "judge_files": [
+  "judge/kimi.json",
+  "judge/glm.json",
+  "judge/rubric_metadata.json"
+ ]
+}

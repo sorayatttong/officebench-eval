@@ -1,0 +1,28 @@
+{
+  "case": "E2-009",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967182429278f5df55c078e9f0cf923961e89d651d11a1ea1",
+  "submission_sha256": "8e3f9b0bbe9a4f680f22bd20aaaebaddc228d42089228dbb867ee2836aa17a22",
+  "elapsed_seconds": 3.176,
+  "usage": {
+    "completion_tokens": 109,
+    "prompt_tokens": 2691,
+    "total_tokens": 2800,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 12
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-009-R01",
+      "verdict": "pass",
+      "location": "edited.xlsx Data!E4",
+      "reason": "题面要求将SO-103的Units改为44且仅改该数量。交付件Data!E4=44（原70），G4公式=E4*F4保留，其余单元格、公式（如Summary!B2、B4）与各表数据均与原件一致，无其他改动。"
+    }
+  ]
+}

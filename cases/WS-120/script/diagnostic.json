@@ -1,0 +1,18 @@
+{
+  "id": "WS-120",
+  "group": "workspace",
+  "scene": "智能写作",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "ScreenShot_summary.md": "f1f40e456d15d31a7481c77203b37ab4ae525c235477f74d58f96325d4854f64"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked",
+  "passed": 1,
+  "checks": 1,
+  "detail": null,
+  "elapsed_seconds": 0.063
+}

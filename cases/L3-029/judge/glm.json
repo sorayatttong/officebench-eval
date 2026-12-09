@@ -1,0 +1,28 @@
+{
+  "case": "L3-029",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718392511b538a17431386f9d946dfdd644798a02d4ed7c",
+  "submission_sha256": "b67ce4df6493ab6af732e141666e28871ba4a3a5df9ef824690ef84e7c1fb279",
+  "elapsed_seconds": 8.246,
+  "usage": {
+    "completion_tokens": 496,
+    "prompt_tokens": 4081,
+    "total_tokens": 4577,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 146
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L3-029-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/docops_v2_l3_029_pptx_qbr_release_deck_output.pptx 全文及第7页 Decision Request",
+      "reason": "可见文本证据显示大部分要求已满足：Scratch Backup 与 Deprecated Roadmap 已删除（交付仅9页，无第2/11页内容）；Draft 前缀已移除；顺序为 Title、Agenda、Market Context、KPI Snapshot、Customer Risks、Mitigation Plan、Decision Request、Appendix - Data Notes、Reference - Locked Legal；第2页表2为 Section|Slide|Owner 三列且页码 3-8 同步；第3-8页均有 'QBR Release | 2026-06-05' 与 'Slide X of 9'，第1、2、9页无；第4页 KPI 表含 QBR Readout 列且数值为 3.2M/4 accounts/94%/1.1M；第5页风险表、第6页缓解表与题面规格一致；第7页含三条决策语句；第8页含 'Public source: QBR metrics workbook, 2026-06-05.'；第9页保留 'Confidentiality language approved by Legal. Do not alter this slide.'。但提取内容未包含演讲者备注，无法验证第7页 Decision Request 备注是否恰为 'Speaker note: ask for decision on renewal-risk outreach before reviewing appendix.'，也无法验证锁定页备注与形状数量是否与输入完全一致，故证据不足。"
+    }
+  ]
+}

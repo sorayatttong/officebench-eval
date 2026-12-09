@@ -1,0 +1,18 @@
+{
+  "id": "WS-357",
+  "group": "workspace",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "管理系统优化项目进度汇总表.csv": "097fdad40dc7d45d8f2d0b4ce3f5ccf865e3295dd3070508bc6d79873b881126"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked",
+  "passed": 21,
+  "checks": 36,
+  "detail": "",
+  "elapsed_seconds": 0.048
+}

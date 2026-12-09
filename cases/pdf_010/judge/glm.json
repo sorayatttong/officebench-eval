@@ -1,0 +1,28 @@
+{
+  "case": "pdf_010",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967182652176a482d06fd8d14906e8833452a0dfd15def9cc",
+  "submission_sha256": "38b75d53eb026f8bbd239ce2a8bb7d1a0afb3d1683cc5a9ca9dea1cd06e21845",
+  "elapsed_seconds": 2.941,
+  "usage": {
+    "completion_tokens": 93,
+    "prompt_tokens": 1254,
+    "total_tokens": 1347,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pdf_010-R01",
+      "verdict": "pass",
+      "location": "/root/submission/pdf_010_appendix_delete_seed.pdf 第1-2页",
+      "reason": "交付件仅含第1页 Audit Packet 与第2页 Findings，内容与原件逐字一致；标题为 Superseded Rate Card 的第3页已删除，其余页面未改动，符合删除指定页并保持其余页不变的要求。"
+    }
+  ]
+}

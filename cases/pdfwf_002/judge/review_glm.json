@@ -1,0 +1,26 @@
+{
+  "case": "pdfwf_002",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "pdfwf_002-R01",
+      "verdict": "fail",
+      "location": "/root/submission/pdfwf_002_audit_brief_theme_and_summary_seed.pdf 第1页（Reference）",
+      "reason": "题面要求恢复活页顺序为 Cover、Audit Brief、Callouts、Appendix、Reference，但交付第1页仍为 Reference，第2页才是 Cover，页面顺序未按要求修复；此外提取内容无法证明已为每个活页添加书签。Draft: 前缀删除与废弃 TBD Summary 页删除已达成，但结构修复未完成。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 163,
+    "prompt_tokens": 1048,
+    "total_tokens": 1211,
+    "prompt_tokens_details": {
+      "cached_tokens": 960
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 40
+    }
+  },
+  "elapsed_seconds": 5.103,
+  "attempts": []
+}

@@ -1,0 +1,28 @@
+{
+  "case": "wordc_003",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718345563bb2261858b80157748884c1e1786c924bba6a2",
+  "submission_sha256": "94fa116bff7bb354ef4bb48066c2dbe6e31233f3914934e8a7f33707fa4d8d8a",
+  "elapsed_seconds": 3.212,
+  "usage": {
+    "completion_tokens": 163,
+    "prompt_tokens": 1071,
+    "total_tokens": 1234,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 26
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "wordc_003-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/wordc_003_find_conflict_and_highlight_evidence_seed.docx 第2、3段",
+      "reason": "题面要求仅高亮关于紧急采购超5万美元是否需CFO批准的两条冲突语句（第2、3段），其余文字不变。交付文本与原文逐行一致，措辞未改动；但内容提取不包含高亮（highlight）格式信息，无法确认第2、3段是否被高亮、以及其他段落是否未被高亮，缺少格式/样式证据，无法判定。"
+    }
+  ]
+}

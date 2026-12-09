@@ -1,0 +1,4828 @@
+{
+  "rule_score": 0.9409,
+  "passed_count": 907,
+  "total_count": 964,
+  "checks": [
+    {
+      "name": "test_atomic_check[000_xlsx_file_exists]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[001_json_file_exists]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[002_xlsx_is_valid]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[003_screened_universe_sheet_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[004_screened_universe_columns_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[005_screened_universe_columns_in_required_order]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[006_screened_universe_key_recall]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[007_screened_universe_key_precision]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[008_screened_universe_000731_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[009_screened_universe_000731_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[010_screened_universe_000731_display_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[011_screened_universe_000731_exchange]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[012_screened_universe_000731_leaf_industry]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[013_screened_universe_000731_concept_match]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[014_screened_universe_000731_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[015_screened_universe_000731_rank]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[016_screened_universe_000731_selected_reasons]",
+      "passed": false,
+      "detail": "AssertionError: actual='叶子行业命中 CNIND_3303 专用设备；概念组命中 CNCPT_0918 低空经济；数值筛选通过：涨跌幅 5.18∈[3.0,7.0]、量比 1.84≥1.5、PE 36.2∈(0,200)；供应商行业名 材料设备 与主数据 专用设备 不一致，以 stock_master 为准', expected='leaf_industry:CNIND_3303;concept:CNCPT_0918;vendor_industry_overridden_by_master_taxonomy'\nassert False is True\n +  where False = <built-in method get of dict object at 0x10a445f40>('passed')\n +    where <built-in method get of dict object at 0x10a445f40> = {'detail': \"actual='叶子行业命中 CNIND_3303 专用设备；概念组命中 CNCPT_0918 低空经济；数值筛选通过：涨跌幅 5.18∈[3.0,7.0]、量比 1.84≥1.5、PE 36.2∈(0,200)；供应商行业名 材料设备 与主数据 专用设备 不一致，以 stock_master 为准', expected='leaf_industry:CNIND_3303;concept:CNCPT_0918;vendor_industry_overridden_by_master_taxonomy'\", 'group': 'source_authority', 'name': 'screened_universe_000731_selected_reasons', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[017_screened_universe_000731_source_pages]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[018_screened_universe_839215_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[019_screened_universe_839215_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[020_screened_universe_839215_display_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[021_screened_universe_839215_exchange]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[022_screened_universe_839215_leaf_industry]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[023_screened_universe_839215_concept_match]",
+      "passed": false,
+      "detail": "AssertionError: actual='未命中', expected='N'\nassert False is True\n +  where False = <built-in method get of dict object at 0x10a460dc0>('passed')\n +    where <built-in method get of dict object at 0x10a460dc0> = {'detail': \"actual='未命中', expected='N'\", 'group': 'taxonomy_enrichment', 'name': 'screened_universe_839215_concept_match', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[024_screened_universe_839215_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[025_screened_universe_839215_rank]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[026_screened_universe_839215_selected_reasons]",
+      "passed": false,
+      "detail": "AssertionError: actual='叶子行业命中 CNIND_2101 传感器件；概念标签为空，主题加成分项按 0 分计；数值筛选通过：涨跌幅 4.7∈[3.0,7.0]、量比 2.05≥1.5、PE 72.0∈(0,200)；供应商行业名 传感器 与主数据 传感器件 不一致，以 stock_master 为准', expected='leaf_industry:CNIND_2101;vendor_industry_overridden_by_master_taxonomy'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1092e6240>('passed')\n +    where <built-in method get of dict object at 0x1092e6240> = {'detail': \"actual='叶子行业命中 CNIND_2101 传感器件；概念标签为空，主题加成分项按 0 分计；数值筛选通过：涨跌幅 4.7∈[3.0,7.0]、量比 2.05≥1.5、PE 72.0∈(0,200)；供应商行业名 传感器 与主数据 传感器件 不一致，以 stock_master 为准', expected='leaf_industry:CNIND_2101;vendor_industry_overridden_by_master_taxonomy'\", 'group': 'source_authority', 'name': 'screened_universe_839215_selected_reasons', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[027_screened_universe_839215_source_pages]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[028_screened_universe_601245_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[029_screened_universe_601245_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[030_screened_universe_601245_display_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[031_screened_universe_601245_exchange]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[032_screened_universe_601245_leaf_industry]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[033_screened_universe_601245_concept_match]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[034_screened_universe_601245_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[035_screened_universe_601245_rank]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[036_screened_universe_601245_selected_reasons]",
+      "passed": false,
+      "detail": "AssertionError: actual='主行业 CNIND_2205 通用电子 不在筛选行业组，由概念组命中 CNCPT_0918 低空经济 补足；数值筛选通过：涨跌幅 4.8∈[3.0,7.0]、量比 1.91≥1.5、PE 54.0∈(0,200)', expected='concept:CNCPT_0918'\nassert False is True\n +  where False = <built-in method get of dict object at 0x10a408cc0>('passed')\n +    where <built-in method get of dict object at 0x10a408cc0> = {'detail': \"actual='主行业 CNIND_2205 通用电子 不在筛选行业组，由概念组命中 CNCPT_0918 低空经济 补足；数值筛选通过：涨跌幅 4.8∈[3.0,7.0]、量比 1.91≥1.5、PE 54.0∈(0,200)', expected='concept:CNCPT_0918'\", 'group': 'source_authority', 'name': 'screened_universe_601245_selected_reasons', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[037_screened_universe_601245_source_pages]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[038_screened_universe_600777_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[039_screened_universe_600777_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[040_screened_universe_600777_display_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[041_screened_universe_600777_exchange]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[042_screened_universe_600777_leaf_industry]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[043_screened_universe_600777_concept_match]",
+      "passed": false,
+      "detail": "AssertionError: actual='未命中', expected='N'\nassert False is True\n +  where False = <built-in method get of dict object at 0x10a408e80>('passed')\n +    where <built-in method get of dict object at 0x10a408e80> = {'detail': \"actual='未命中', expected='N'\", 'group': 'taxonomy_enrichment', 'name': 'screened_universe_600777_concept_match', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[044_screened_universe_600777_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[045_screened_universe_600777_rank]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[046_screened_universe_600777_selected_reasons]",
+      "passed": false,
+      "detail": "AssertionError: actual='叶子行业命中 CNIND_4202 电力设备；概念标签为空，主题加成分项按 0 分计；数值筛选通过：涨跌幅 6.55∈[3.0,7.0]、量比 3.0≥1.5、PE 39.0∈(0,200)', expected='leaf_industry:CNIND_4202'\nassert False is True\n +  where False = <built-in method get of dict object at 0x10a408f00>('passed')\n +    where <built-in method get of dict object at 0x10a408f00> = {'detail': \"actual='叶子行业命中 CNIND_4202 电力设备；概念标签为空，主题加成分项按 0 分计；数值筛选通过：涨跌幅 6.55∈[3.0,7.0]、量比 3.0≥1.5、PE 39.0∈(0,200)', expected='leaf_industry:CNIND_4202'\", 'group': 'source_authority', 'name': 'screened_universe_600777_selected_reasons', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[047_screened_universe_600777_source_pages]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[048_screened_universe_300808_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[049_screened_universe_300808_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[050_screened_universe_300808_display_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[051_screened_universe_300808_exchange]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[052_screened_universe_300808_leaf_industry]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[053_screened_universe_300808_concept_match]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[054_screened_universe_300808_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[055_screened_universe_300808_rank]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[056_screened_universe_300808_selected_reasons]",
+      "passed": false,
+      "detail": "AssertionError: actual='叶子行业命中 CNIND_3303 专用设备；概念组命中 CNCPT_0918 低空经济；数值筛选通过：涨跌幅 6.9∈[3.0,7.0]、量比 2.7≥1.5、PE 110.0∈(0,200)；供应商行业名 材料设备 与主数据 专用设备 不一致，以 stock_master 为准；行情 IS_ST=Y 为供应商噪声（主数据 risk_warning_flag=N），以 stock_master 为准', expected='leaf_industry:CNIND_3303;concept:CNCPT_0918;vendor_industry_overridden_by_master_taxonomy;snapshot_st_flag_ignored_by_master_authority'\nassert False is True\n +  where False = <built-in method get of dict object at 0x10a409200>('passed')\n +    where <built-in method get of dict object at 0x10a409200> = {'detail': \"actual='叶子行业命中 CNIND_3303 专用设备；概念组命中 CNCPT_0918 低空经济；数值筛选通过：涨跌幅 6.9∈[3.0,7.0]、量比 2.7≥1.5、PE 110.0∈(0,200)；供应商行业名 材料设备 与主数据 专用设备 不一致，以 stock_master 为准；行情 IS_ST=Y 为供应商噪声（主数据 risk_warning_flag=N），以 stock_master 为准', expected='leaf_industry:CNIND_3303;concept:CNCPT_0918;vendor_industry_overridden_by_master_taxonomy;snapshot_st_flag_ignored_by_master_authority'\", 'group': 'source_authority', 'name': 'screened_universe_300808_selected_reasons', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[057_screened_universe_300808_source_pages]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[058_screened_universe_301777_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[059_screened_universe_301777_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[060_screened_universe_301777_display_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[061_screened_universe_301777_exchange]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[062_screened_universe_301777_leaf_industry]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[063_screened_universe_301777_concept_match]",
+      "passed": false,
+      "detail": "AssertionError: actual='未命中', expected='N'\nassert False is True\n +  where False = <built-in method get of dict object at 0x10a409340>('passed')\n +    where <built-in method get of dict object at 0x10a409340> = {'detail': \"actual='未命中', expected='N'\", 'group': 'taxonomy_enrichment', 'name': 'screened_universe_301777_concept_match', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[064_screened_universe_301777_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[065_screened_universe_301777_rank]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[066_screened_universe_301777_selected_reasons]",
+      "passed": false,
+      "detail": "AssertionError: actual='叶子行业命中 CNIND_4202 电力设备；概念标签为空，主题加成分项按 0 分计；数值筛选通过：涨跌幅 7.0∈[3.0,7.0]、量比 1.5≥1.5、PE 84.0∈(0,200)；涨跌幅、量比 取到筛选边界值，按 inclusive 规则计入；供应商行业名 智能制造 与主数据 电力设备 不一致，以 stock_master 为准', expected='leaf_industry:CNIND_4202;vendor_industry_overridden_by_master_taxonomy'\nassert False is True\n +  where False = <built-in method get of dict object at 0x10a4093c0>('passed')\n +    where <built-in method get of dict object at 0x10a4093c0> = {'detail': \"actual='叶子行业命中 CNIND_4202 电力设备；概念标签为空，主题加成分项按 0 分计；数值筛选通过：涨跌幅 7.0∈[3.0,7.0]、量比 1.5≥1.5、PE 84.0∈(0,200)；涨跌幅、量比 取到筛选边界值，按 inclusive 规则计入；供应商行业名 智能制造 与主数据 电力设备 不一致，以 stock_master 为准', expected='leaf_industry:CNIND_4202;vendor_industry_overridden_by_master_taxonomy'\", 'group': 'source_authority', 'name': 'screened_universe_301777_selected_reasons', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[067_screened_universe_301777_source_pages]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[068_screened_universe_920118_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[069_screened_universe_920118_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[070_screened_universe_920118_display_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[071_screened_universe_920118_exchange]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[072_screened_universe_920118_leaf_industry]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[073_screened_universe_920118_concept_match]",
+      "passed": false,
+      "detail": "AssertionError: actual='未命中', expected='N'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1092b9600>('passed')\n +    where <built-in method get of dict object at 0x1092b9600> = {'detail': \"actual='未命中', expected='N'\", 'group': 'taxonomy_enrichment', 'name': 'screened_universe_920118_concept_match', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[074_screened_universe_920118_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[075_screened_universe_920118_rank]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[076_screened_universe_920118_selected_reasons]",
+      "passed": false,
+      "detail": "AssertionError: actual='叶子行业命中 CNIND_3303 专用设备；概念标签为空，主题加成分项按 0 分计；数值筛选通过：涨跌幅 3.0∈[3.0,7.0]、量比 1.5≥1.5、PE 199.9∈(0,200)；涨跌幅、量比 取到筛选边界值，按 inclusive 规则计入', expected='leaf_industry:CNIND_3303'\nassert False is True\n +  where False = <built-in method get of dict object at 0x108896c80>('passed')\n +    where <built-in method get of dict object at 0x108896c80> = {'detail': \"actual='叶子行业命中 CNIND_3303 专用设备；概念标签为空，主题加成分项按 0 分计；数值筛选通过：涨跌幅 3.0∈[3.0,7.0]、量比 1.5≥1.5、PE 199.9∈(0,200)；涨跌幅、量比 取到筛选边界值，按 inclusive 规则计入', expected='leaf_industry:CNIND_3303'\", 'group': 'source_authority', 'name': 'screened_universe_920118_selected_reasons', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[077_screened_universe_920118_source_pages]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[078_factor_detail_sheet_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[079_factor_detail_columns_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[080_factor_detail_columns_in_required_order]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[081_factor_detail_key_recall]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[082_factor_detail_key_precision]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[083_factor_detail_000731_change_rate_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[084_factor_detail_000731_change_rate_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[085_factor_detail_000731_change_rate_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[086_factor_detail_000731_change_rate_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[087_factor_detail_000731_change_rate_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[088_factor_detail_000731_change_rate_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[089_factor_detail_000731_change_rate_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[090_factor_detail_000731_volume_ratio_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[091_factor_detail_000731_volume_ratio_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[092_factor_detail_000731_volume_ratio_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[093_factor_detail_000731_volume_ratio_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[094_factor_detail_000731_volume_ratio_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[095_factor_detail_000731_volume_ratio_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[096_factor_detail_000731_volume_ratio_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[097_factor_detail_000731_turnover_rate_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[098_factor_detail_000731_turnover_rate_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[099_factor_detail_000731_turnover_rate_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[100_factor_detail_000731_turnover_rate_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[101_factor_detail_000731_turnover_rate_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[102_factor_detail_000731_turnover_rate_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[103_factor_detail_000731_turnover_rate_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[104_factor_detail_000731_pe_ttm_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[105_factor_detail_000731_pe_ttm_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[106_factor_detail_000731_pe_ttm_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[107_factor_detail_000731_pe_ttm_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[108_factor_detail_000731_pe_ttm_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[109_factor_detail_000731_pe_ttm_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[110_factor_detail_000731_pe_ttm_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[111_factor_detail_000731_leaf_industry_match_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[112_factor_detail_000731_leaf_industry_match_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[113_factor_detail_000731_leaf_industry_match_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[114_factor_detail_000731_leaf_industry_match_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[115_factor_detail_000731_leaf_industry_match_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[116_factor_detail_000731_leaf_industry_match_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[117_factor_detail_000731_leaf_industry_match_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[118_factor_detail_000731_concept_group_match_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[119_factor_detail_000731_concept_group_match_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[120_factor_detail_000731_concept_group_match_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[121_factor_detail_000731_concept_group_match_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[122_factor_detail_000731_concept_group_match_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[123_factor_detail_000731_concept_group_match_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[124_factor_detail_000731_concept_group_match_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[125_factor_detail_002222_change_rate_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[126_factor_detail_002222_change_rate_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[127_factor_detail_002222_change_rate_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[128_factor_detail_002222_change_rate_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[129_factor_detail_002222_change_rate_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[130_factor_detail_002222_change_rate_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[131_factor_detail_002222_change_rate_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[132_factor_detail_002222_volume_ratio_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[133_factor_detail_002222_volume_ratio_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[134_factor_detail_002222_volume_ratio_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[135_factor_detail_002222_volume_ratio_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[136_factor_detail_002222_volume_ratio_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[137_factor_detail_002222_volume_ratio_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[138_factor_detail_002222_volume_ratio_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[139_factor_detail_002222_turnover_rate_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[140_factor_detail_002222_turnover_rate_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[141_factor_detail_002222_turnover_rate_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[142_factor_detail_002222_turnover_rate_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[143_factor_detail_002222_turnover_rate_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[144_factor_detail_002222_turnover_rate_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[145_factor_detail_002222_turnover_rate_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[146_factor_detail_002222_pe_ttm_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[147_factor_detail_002222_pe_ttm_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[148_factor_detail_002222_pe_ttm_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[149_factor_detail_002222_pe_ttm_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[150_factor_detail_002222_pe_ttm_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[151_factor_detail_002222_pe_ttm_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[152_factor_detail_002222_pe_ttm_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[153_factor_detail_002222_leaf_industry_match_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[154_factor_detail_002222_leaf_industry_match_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[155_factor_detail_002222_leaf_industry_match_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[156_factor_detail_002222_leaf_industry_match_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[157_factor_detail_002222_leaf_industry_match_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[158_factor_detail_002222_leaf_industry_match_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[159_factor_detail_002222_leaf_industry_match_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[160_factor_detail_002222_concept_group_match_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[161_factor_detail_002222_concept_group_match_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[162_factor_detail_002222_concept_group_match_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[163_factor_detail_002222_concept_group_match_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[164_factor_detail_002222_concept_group_match_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[165_factor_detail_002222_concept_group_match_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[166_factor_detail_002222_concept_group_match_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[167_factor_detail_002804_change_rate_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[168_factor_detail_002804_change_rate_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[169_factor_detail_002804_change_rate_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[170_factor_detail_002804_change_rate_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[171_factor_detail_002804_change_rate_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[172_factor_detail_002804_change_rate_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[173_factor_detail_002804_change_rate_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[174_factor_detail_002804_volume_ratio_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[175_factor_detail_002804_volume_ratio_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[176_factor_detail_002804_volume_ratio_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[177_factor_detail_002804_volume_ratio_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[178_factor_detail_002804_volume_ratio_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[179_factor_detail_002804_volume_ratio_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[180_factor_detail_002804_volume_ratio_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[181_factor_detail_002804_turnover_rate_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[182_factor_detail_002804_turnover_rate_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[183_factor_detail_002804_turnover_rate_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[184_factor_detail_002804_turnover_rate_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[185_factor_detail_002804_turnover_rate_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[186_factor_detail_002804_turnover_rate_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[187_factor_detail_002804_turnover_rate_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[188_factor_detail_002804_pe_ttm_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[189_factor_detail_002804_pe_ttm_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[190_factor_detail_002804_pe_ttm_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[191_factor_detail_002804_pe_ttm_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[192_factor_detail_002804_pe_ttm_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[193_factor_detail_002804_pe_ttm_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[194_factor_detail_002804_pe_ttm_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[195_factor_detail_002804_leaf_industry_match_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[196_factor_detail_002804_leaf_industry_match_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[197_factor_detail_002804_leaf_industry_match_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[198_factor_detail_002804_leaf_industry_match_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[199_factor_detail_002804_leaf_industry_match_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[200_factor_detail_002804_leaf_industry_match_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[201_factor_detail_002804_leaf_industry_match_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[202_factor_detail_002804_concept_group_match_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[203_factor_detail_002804_concept_group_match_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[204_factor_detail_002804_concept_group_match_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[205_factor_detail_002804_concept_group_match_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[206_factor_detail_002804_concept_group_match_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[207_factor_detail_002804_concept_group_match_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[208_factor_detail_002804_concept_group_match_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[209_factor_detail_003018_change_rate_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[210_factor_detail_003018_change_rate_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[211_factor_detail_003018_change_rate_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[212_factor_detail_003018_change_rate_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[213_factor_detail_003018_change_rate_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[214_factor_detail_003018_change_rate_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[215_factor_detail_003018_change_rate_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[216_factor_detail_003018_volume_ratio_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[217_factor_detail_003018_volume_ratio_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[218_factor_detail_003018_volume_ratio_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[219_factor_detail_003018_volume_ratio_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[220_factor_detail_003018_volume_ratio_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[221_factor_detail_003018_volume_ratio_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[222_factor_detail_003018_volume_ratio_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[223_factor_detail_003018_turnover_rate_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[224_factor_detail_003018_turnover_rate_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[225_factor_detail_003018_turnover_rate_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[226_factor_detail_003018_turnover_rate_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[227_factor_detail_003018_turnover_rate_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[228_factor_detail_003018_turnover_rate_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[229_factor_detail_003018_turnover_rate_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[230_factor_detail_003018_pe_ttm_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[231_factor_detail_003018_pe_ttm_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[232_factor_detail_003018_pe_ttm_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[233_factor_detail_003018_pe_ttm_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[234_factor_detail_003018_pe_ttm_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[235_factor_detail_003018_pe_ttm_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[236_factor_detail_003018_pe_ttm_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[237_factor_detail_003018_leaf_industry_match_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[238_factor_detail_003018_leaf_industry_match_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[239_factor_detail_003018_leaf_industry_match_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[240_factor_detail_003018_leaf_industry_match_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[241_factor_detail_003018_leaf_industry_match_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[242_factor_detail_003018_leaf_industry_match_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[243_factor_detail_003018_leaf_industry_match_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[244_factor_detail_003018_concept_group_match_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[245_factor_detail_003018_concept_group_match_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[246_factor_detail_003018_concept_group_match_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[247_factor_detail_003018_concept_group_match_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[248_factor_detail_003018_concept_group_match_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[249_factor_detail_003018_concept_group_match_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[250_factor_detail_003018_concept_group_match_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[251_factor_detail_300642_change_rate_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[252_factor_detail_300642_change_rate_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[253_factor_detail_300642_change_rate_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[254_factor_detail_300642_change_rate_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[255_factor_detail_300642_change_rate_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[256_factor_detail_300642_change_rate_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[257_factor_detail_300642_change_rate_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[258_factor_detail_300642_volume_ratio_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[259_factor_detail_300642_volume_ratio_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[260_factor_detail_300642_volume_ratio_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[261_factor_detail_300642_volume_ratio_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[262_factor_detail_300642_volume_ratio_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[263_factor_detail_300642_volume_ratio_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[264_factor_detail_300642_volume_ratio_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[265_factor_detail_300642_turnover_rate_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[266_factor_detail_300642_turnover_rate_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[267_factor_detail_300642_turnover_rate_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[268_factor_detail_300642_turnover_rate_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[269_factor_detail_300642_turnover_rate_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[270_factor_detail_300642_turnover_rate_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[271_factor_detail_300642_turnover_rate_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[272_factor_detail_300642_pe_ttm_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[273_factor_detail_300642_pe_ttm_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[274_factor_detail_300642_pe_ttm_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[275_factor_detail_300642_pe_ttm_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[276_factor_detail_300642_pe_ttm_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[277_factor_detail_300642_pe_ttm_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[278_factor_detail_300642_pe_ttm_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[279_factor_detail_300642_leaf_industry_match_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[280_factor_detail_300642_leaf_industry_match_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[281_factor_detail_300642_leaf_industry_match_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[282_factor_detail_300642_leaf_industry_match_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[283_factor_detail_300642_leaf_industry_match_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[284_factor_detail_300642_leaf_industry_match_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[285_factor_detail_300642_leaf_industry_match_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[286_factor_detail_300642_concept_group_match_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[287_factor_detail_300642_concept_group_match_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[288_factor_detail_300642_concept_group_match_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[289_factor_detail_300642_concept_group_match_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[290_factor_detail_300642_concept_group_match_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[291_factor_detail_300642_concept_group_match_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[292_factor_detail_300642_concept_group_match_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[293_factor_detail_300808_change_rate_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[294_factor_detail_300808_change_rate_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[295_factor_detail_300808_change_rate_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[296_factor_detail_300808_change_rate_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[297_factor_detail_300808_change_rate_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[298_factor_detail_300808_change_rate_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[299_factor_detail_300808_change_rate_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[300_factor_detail_300808_volume_ratio_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[301_factor_detail_300808_volume_ratio_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[302_factor_detail_300808_volume_ratio_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[303_factor_detail_300808_volume_ratio_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[304_factor_detail_300808_volume_ratio_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[305_factor_detail_300808_volume_ratio_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[306_factor_detail_300808_volume_ratio_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[307_factor_detail_300808_turnover_rate_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[308_factor_detail_300808_turnover_rate_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[309_factor_detail_300808_turnover_rate_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[310_factor_detail_300808_turnover_rate_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[311_factor_detail_300808_turnover_rate_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[312_factor_detail_300808_turnover_rate_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[313_factor_detail_300808_turnover_rate_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[314_factor_detail_300808_pe_ttm_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[315_factor_detail_300808_pe_ttm_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[316_factor_detail_300808_pe_ttm_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[317_factor_detail_300808_pe_ttm_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[318_factor_detail_300808_pe_ttm_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[319_factor_detail_300808_pe_ttm_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[320_factor_detail_300808_pe_ttm_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[321_factor_detail_300808_leaf_industry_match_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[322_factor_detail_300808_leaf_industry_match_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[323_factor_detail_300808_leaf_industry_match_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[324_factor_detail_300808_leaf_industry_match_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[325_factor_detail_300808_leaf_industry_match_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[326_factor_detail_300808_leaf_industry_match_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[327_factor_detail_300808_leaf_industry_match_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[328_factor_detail_300808_concept_group_match_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[329_factor_detail_300808_concept_group_match_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[330_factor_detail_300808_concept_group_match_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[331_factor_detail_300808_concept_group_match_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[332_factor_detail_300808_concept_group_match_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[333_factor_detail_300808_concept_group_match_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[334_factor_detail_300808_concept_group_match_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[335_factor_detail_301777_change_rate_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[336_factor_detail_301777_change_rate_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[337_factor_detail_301777_change_rate_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[338_factor_detail_301777_change_rate_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[339_factor_detail_301777_change_rate_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[340_factor_detail_301777_change_rate_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[341_factor_detail_301777_change_rate_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[342_factor_detail_301777_volume_ratio_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[343_factor_detail_301777_volume_ratio_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[344_factor_detail_301777_volume_ratio_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[345_factor_detail_301777_volume_ratio_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[346_factor_detail_301777_volume_ratio_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[347_factor_detail_301777_volume_ratio_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[348_factor_detail_301777_volume_ratio_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[349_factor_detail_301777_turnover_rate_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[350_factor_detail_301777_turnover_rate_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[351_factor_detail_301777_turnover_rate_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[352_factor_detail_301777_turnover_rate_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[353_factor_detail_301777_turnover_rate_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[354_factor_detail_301777_turnover_rate_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[355_factor_detail_301777_turnover_rate_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[356_factor_detail_301777_pe_ttm_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[357_factor_detail_301777_pe_ttm_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[358_factor_detail_301777_pe_ttm_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[359_factor_detail_301777_pe_ttm_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[360_factor_detail_301777_pe_ttm_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[361_factor_detail_301777_pe_ttm_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[362_factor_detail_301777_pe_ttm_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[363_factor_detail_301777_leaf_industry_match_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[364_factor_detail_301777_leaf_industry_match_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[365_factor_detail_301777_leaf_industry_match_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[366_factor_detail_301777_leaf_industry_match_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[367_factor_detail_301777_leaf_industry_match_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[368_factor_detail_301777_leaf_industry_match_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[369_factor_detail_301777_leaf_industry_match_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[370_factor_detail_301777_concept_group_match_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[371_factor_detail_301777_concept_group_match_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[372_factor_detail_301777_concept_group_match_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[373_factor_detail_301777_concept_group_match_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[374_factor_detail_301777_concept_group_match_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[375_factor_detail_301777_concept_group_match_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[376_factor_detail_301777_concept_group_match_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[377_factor_detail_430215_change_rate_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[378_factor_detail_430215_change_rate_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[379_factor_detail_430215_change_rate_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[380_factor_detail_430215_change_rate_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[381_factor_detail_430215_change_rate_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[382_factor_detail_430215_change_rate_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[383_factor_detail_430215_change_rate_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[384_factor_detail_430215_volume_ratio_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[385_factor_detail_430215_volume_ratio_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[386_factor_detail_430215_volume_ratio_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[387_factor_detail_430215_volume_ratio_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[388_factor_detail_430215_volume_ratio_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[389_factor_detail_430215_volume_ratio_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[390_factor_detail_430215_volume_ratio_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[391_factor_detail_430215_turnover_rate_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[392_factor_detail_430215_turnover_rate_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[393_factor_detail_430215_turnover_rate_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[394_factor_detail_430215_turnover_rate_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[395_factor_detail_430215_turnover_rate_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[396_factor_detail_430215_turnover_rate_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[397_factor_detail_430215_turnover_rate_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[398_factor_detail_430215_pe_ttm_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[399_factor_detail_430215_pe_ttm_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[400_factor_detail_430215_pe_ttm_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[401_factor_detail_430215_pe_ttm_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[402_factor_detail_430215_pe_ttm_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[403_factor_detail_430215_pe_ttm_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[404_factor_detail_430215_pe_ttm_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[405_factor_detail_430215_leaf_industry_match_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[406_factor_detail_430215_leaf_industry_match_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[407_factor_detail_430215_leaf_industry_match_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[408_factor_detail_430215_leaf_industry_match_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[409_factor_detail_430215_leaf_industry_match_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[410_factor_detail_430215_leaf_industry_match_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[411_factor_detail_430215_leaf_industry_match_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[412_factor_detail_430215_concept_group_match_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[413_factor_detail_430215_concept_group_match_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[414_factor_detail_430215_concept_group_match_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[415_factor_detail_430215_concept_group_match_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[416_factor_detail_430215_concept_group_match_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[417_factor_detail_430215_concept_group_match_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[418_factor_detail_430215_concept_group_match_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[419_factor_detail_600418_change_rate_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[420_factor_detail_600418_change_rate_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[421_factor_detail_600418_change_rate_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[422_factor_detail_600418_change_rate_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[423_factor_detail_600418_change_rate_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[424_factor_detail_600418_change_rate_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[425_factor_detail_600418_change_rate_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[426_factor_detail_600418_volume_ratio_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[427_factor_detail_600418_volume_ratio_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[428_factor_detail_600418_volume_ratio_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[429_factor_detail_600418_volume_ratio_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[430_factor_detail_600418_volume_ratio_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[431_factor_detail_600418_volume_ratio_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[432_factor_detail_600418_volume_ratio_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[433_factor_detail_600418_turnover_rate_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[434_factor_detail_600418_turnover_rate_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[435_factor_detail_600418_turnover_rate_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[436_factor_detail_600418_turnover_rate_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[437_factor_detail_600418_turnover_rate_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[438_factor_detail_600418_turnover_rate_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[439_factor_detail_600418_turnover_rate_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[440_factor_detail_600418_pe_ttm_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[441_factor_detail_600418_pe_ttm_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[442_factor_detail_600418_pe_ttm_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[443_factor_detail_600418_pe_ttm_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[444_factor_detail_600418_pe_ttm_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[445_factor_detail_600418_pe_ttm_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[446_factor_detail_600418_pe_ttm_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[447_factor_detail_600418_leaf_industry_match_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[448_factor_detail_600418_leaf_industry_match_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[449_factor_detail_600418_leaf_industry_match_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[450_factor_detail_600418_leaf_industry_match_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[451_factor_detail_600418_leaf_industry_match_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[452_factor_detail_600418_leaf_industry_match_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[453_factor_detail_600418_leaf_industry_match_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[454_factor_detail_600418_concept_group_match_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[455_factor_detail_600418_concept_group_match_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[456_factor_detail_600418_concept_group_match_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[457_factor_detail_600418_concept_group_match_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[458_factor_detail_600418_concept_group_match_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[459_factor_detail_600418_concept_group_match_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[460_factor_detail_600418_concept_group_match_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[461_factor_detail_600777_change_rate_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[462_factor_detail_600777_change_rate_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[463_factor_detail_600777_change_rate_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[464_factor_detail_600777_change_rate_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[465_factor_detail_600777_change_rate_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[466_factor_detail_600777_change_rate_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[467_factor_detail_600777_change_rate_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[468_factor_detail_600777_volume_ratio_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[469_factor_detail_600777_volume_ratio_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[470_factor_detail_600777_volume_ratio_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[471_factor_detail_600777_volume_ratio_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[472_factor_detail_600777_volume_ratio_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[473_factor_detail_600777_volume_ratio_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[474_factor_detail_600777_volume_ratio_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[475_factor_detail_600777_turnover_rate_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[476_factor_detail_600777_turnover_rate_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[477_factor_detail_600777_turnover_rate_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[478_factor_detail_600777_turnover_rate_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[479_factor_detail_600777_turnover_rate_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[480_factor_detail_600777_turnover_rate_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[481_factor_detail_600777_turnover_rate_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[482_factor_detail_600777_pe_ttm_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[483_factor_detail_600777_pe_ttm_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[484_factor_detail_600777_pe_ttm_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[485_factor_detail_600777_pe_ttm_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[486_factor_detail_600777_pe_ttm_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[487_factor_detail_600777_pe_ttm_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[488_factor_detail_600777_pe_ttm_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[489_factor_detail_600777_leaf_industry_match_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[490_factor_detail_600777_leaf_industry_match_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[491_factor_detail_600777_leaf_industry_match_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[492_factor_detail_600777_leaf_industry_match_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[493_factor_detail_600777_leaf_industry_match_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[494_factor_detail_600777_leaf_industry_match_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[495_factor_detail_600777_leaf_industry_match_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[496_factor_detail_600777_concept_group_match_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[497_factor_detail_600777_concept_group_match_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[498_factor_detail_600777_concept_group_match_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[499_factor_detail_600777_concept_group_match_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[500_factor_detail_600777_concept_group_match_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[501_factor_detail_600777_concept_group_match_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[502_factor_detail_600777_concept_group_match_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[503_factor_detail_601245_change_rate_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[504_factor_detail_601245_change_rate_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[505_factor_detail_601245_change_rate_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[506_factor_detail_601245_change_rate_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[507_factor_detail_601245_change_rate_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[508_factor_detail_601245_change_rate_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[509_factor_detail_601245_change_rate_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[510_factor_detail_601245_volume_ratio_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[511_factor_detail_601245_volume_ratio_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[512_factor_detail_601245_volume_ratio_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[513_factor_detail_601245_volume_ratio_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[514_factor_detail_601245_volume_ratio_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[515_factor_detail_601245_volume_ratio_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[516_factor_detail_601245_volume_ratio_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[517_factor_detail_601245_turnover_rate_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[518_factor_detail_601245_turnover_rate_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[519_factor_detail_601245_turnover_rate_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[520_factor_detail_601245_turnover_rate_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[521_factor_detail_601245_turnover_rate_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[522_factor_detail_601245_turnover_rate_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[523_factor_detail_601245_turnover_rate_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[524_factor_detail_601245_pe_ttm_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[525_factor_detail_601245_pe_ttm_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[526_factor_detail_601245_pe_ttm_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[527_factor_detail_601245_pe_ttm_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[528_factor_detail_601245_pe_ttm_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[529_factor_detail_601245_pe_ttm_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[530_factor_detail_601245_pe_ttm_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[531_factor_detail_601245_leaf_industry_match_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[532_factor_detail_601245_leaf_industry_match_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[533_factor_detail_601245_leaf_industry_match_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[534_factor_detail_601245_leaf_industry_match_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[535_factor_detail_601245_leaf_industry_match_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[536_factor_detail_601245_leaf_industry_match_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[537_factor_detail_601245_leaf_industry_match_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[538_factor_detail_601245_concept_group_match_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[539_factor_detail_601245_concept_group_match_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[540_factor_detail_601245_concept_group_match_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[541_factor_detail_601245_concept_group_match_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[542_factor_detail_601245_concept_group_match_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[543_factor_detail_601245_concept_group_match_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[544_factor_detail_601245_concept_group_match_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[545_factor_detail_688909_change_rate_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[546_factor_detail_688909_change_rate_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[547_factor_detail_688909_change_rate_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[548_factor_detail_688909_change_rate_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[549_factor_detail_688909_change_rate_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[550_factor_detail_688909_change_rate_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[551_factor_detail_688909_change_rate_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[552_factor_detail_688909_volume_ratio_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[553_factor_detail_688909_volume_ratio_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[554_factor_detail_688909_volume_ratio_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[555_factor_detail_688909_volume_ratio_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[556_factor_detail_688909_volume_ratio_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[557_factor_detail_688909_volume_ratio_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[558_factor_detail_688909_volume_ratio_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[559_factor_detail_688909_turnover_rate_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[560_factor_detail_688909_turnover_rate_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[561_factor_detail_688909_turnover_rate_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[562_factor_detail_688909_turnover_rate_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[563_factor_detail_688909_turnover_rate_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[564_factor_detail_688909_turnover_rate_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[565_factor_detail_688909_turnover_rate_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[566_factor_detail_688909_pe_ttm_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[567_factor_detail_688909_pe_ttm_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[568_factor_detail_688909_pe_ttm_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[569_factor_detail_688909_pe_ttm_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[570_factor_detail_688909_pe_ttm_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[571_factor_detail_688909_pe_ttm_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[572_factor_detail_688909_pe_ttm_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[573_factor_detail_688909_leaf_industry_match_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[574_factor_detail_688909_leaf_industry_match_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[575_factor_detail_688909_leaf_industry_match_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[576_factor_detail_688909_leaf_industry_match_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[577_factor_detail_688909_leaf_industry_match_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[578_factor_detail_688909_leaf_industry_match_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[579_factor_detail_688909_leaf_industry_match_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[580_factor_detail_688909_concept_group_match_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[581_factor_detail_688909_concept_group_match_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[582_factor_detail_688909_concept_group_match_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[583_factor_detail_688909_concept_group_match_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[584_factor_detail_688909_concept_group_match_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[585_factor_detail_688909_concept_group_match_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[586_factor_detail_688909_concept_group_match_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[587_factor_detail_839215_change_rate_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[588_factor_detail_839215_change_rate_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[589_factor_detail_839215_change_rate_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[590_factor_detail_839215_change_rate_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[591_factor_detail_839215_change_rate_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[592_factor_detail_839215_change_rate_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[593_factor_detail_839215_change_rate_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[594_factor_detail_839215_volume_ratio_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[595_factor_detail_839215_volume_ratio_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[596_factor_detail_839215_volume_ratio_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[597_factor_detail_839215_volume_ratio_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[598_factor_detail_839215_volume_ratio_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[599_factor_detail_839215_volume_ratio_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[600_factor_detail_839215_volume_ratio_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[601_factor_detail_839215_turnover_rate_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[602_factor_detail_839215_turnover_rate_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[603_factor_detail_839215_turnover_rate_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[604_factor_detail_839215_turnover_rate_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[605_factor_detail_839215_turnover_rate_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[606_factor_detail_839215_turnover_rate_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[607_factor_detail_839215_turnover_rate_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[608_factor_detail_839215_pe_ttm_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[609_factor_detail_839215_pe_ttm_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[610_factor_detail_839215_pe_ttm_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[611_factor_detail_839215_pe_ttm_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[612_factor_detail_839215_pe_ttm_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[613_factor_detail_839215_pe_ttm_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[614_factor_detail_839215_pe_ttm_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[615_factor_detail_839215_leaf_industry_match_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[616_factor_detail_839215_leaf_industry_match_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[617_factor_detail_839215_leaf_industry_match_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[618_factor_detail_839215_leaf_industry_match_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[619_factor_detail_839215_leaf_industry_match_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[620_factor_detail_839215_leaf_industry_match_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[621_factor_detail_839215_leaf_industry_match_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[622_factor_detail_839215_concept_group_match_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[623_factor_detail_839215_concept_group_match_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[624_factor_detail_839215_concept_group_match_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[625_factor_detail_839215_concept_group_match_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[626_factor_detail_839215_concept_group_match_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[627_factor_detail_839215_concept_group_match_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[628_factor_detail_839215_concept_group_match_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[629_factor_detail_920118_change_rate_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[630_factor_detail_920118_change_rate_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[631_factor_detail_920118_change_rate_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[632_factor_detail_920118_change_rate_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[633_factor_detail_920118_change_rate_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[634_factor_detail_920118_change_rate_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[635_factor_detail_920118_change_rate_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[636_factor_detail_920118_volume_ratio_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[637_factor_detail_920118_volume_ratio_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[638_factor_detail_920118_volume_ratio_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[639_factor_detail_920118_volume_ratio_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[640_factor_detail_920118_volume_ratio_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[641_factor_detail_920118_volume_ratio_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[642_factor_detail_920118_volume_ratio_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[643_factor_detail_920118_turnover_rate_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[644_factor_detail_920118_turnover_rate_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[645_factor_detail_920118_turnover_rate_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[646_factor_detail_920118_turnover_rate_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[647_factor_detail_920118_turnover_rate_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[648_factor_detail_920118_turnover_rate_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[649_factor_detail_920118_turnover_rate_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[650_factor_detail_920118_pe_ttm_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[651_factor_detail_920118_pe_ttm_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[652_factor_detail_920118_pe_ttm_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[653_factor_detail_920118_pe_ttm_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[654_factor_detail_920118_pe_ttm_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[655_factor_detail_920118_pe_ttm_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[656_factor_detail_920118_pe_ttm_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[657_factor_detail_920118_leaf_industry_match_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[658_factor_detail_920118_leaf_industry_match_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[659_factor_detail_920118_leaf_industry_match_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[660_factor_detail_920118_leaf_industry_match_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[661_factor_detail_920118_leaf_industry_match_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[662_factor_detail_920118_leaf_industry_match_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[663_factor_detail_920118_leaf_industry_match_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[664_factor_detail_920118_concept_group_match_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[665_factor_detail_920118_concept_group_match_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[666_factor_detail_920118_concept_group_match_field_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[667_factor_detail_920118_concept_group_match_raw_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[668_factor_detail_920118_concept_group_match_normalized_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[669_factor_detail_920118_concept_group_match_component_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[670_factor_detail_920118_concept_group_match_source_artifact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[671_review_or_excluded_sheet_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[672_review_or_excluded_columns_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[673_review_or_excluded_columns_in_required_order]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[674_review_or_excluded_key_recall]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[675_review_or_excluded_key_precision]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[676_review_or_excluded_003018_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[677_review_or_excluded_003018_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[678_review_or_excluded_003018_display_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[679_review_or_excluded_003018_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[680_review_or_excluded_003018_primary_reason]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[681_review_or_excluded_003018_visible_rule_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[682_review_or_excluded_003018_source_artifact]",
+      "passed": false,
+      "detail": "AssertionError: actual='stock_master.csv + market_snapshot_pages/page_001.json', expected='market_snapshot_pages/page_001.json;stock_master.csv;sector_taxonomy.json;scoring_profile.json'\nassert False is True\n +  where False = <built-in method get of dict object at 0x10a44f980>('passed')\n +    where <built-in method get of dict object at 0x10a44f980> = {'detail': \"actual='stock_master.csv + market_snapshot_pages/page_001.json', expected='market_snapshot_pages/page_001.json;stock_master.csv;sector_taxonomy.json;scoring_profile.json'\", 'group': 'source_authority', 'name': 'review_or_excluded_003018_source_artifact', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[683_review_or_excluded_002222_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[684_review_or_excluded_002222_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[685_review_or_excluded_002222_display_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[686_review_or_excluded_002222_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[687_review_or_excluded_002222_primary_reason]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[688_review_or_excluded_002222_visible_rule_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[689_review_or_excluded_002222_source_artifact]",
+      "passed": false,
+      "detail": "AssertionError: actual='market_snapshot_pages/page_002.json', expected='market_snapshot_pages/page_002.json;stock_master.csv;sector_taxonomy.json;scoring_profile.json'\nassert False is True\n +  where False = <built-in method get of dict object at 0x10a44dac0>('passed')\n +    where <built-in method get of dict object at 0x10a44dac0> = {'detail': \"actual='market_snapshot_pages/page_002.json', expected='market_snapshot_pages/page_002.json;stock_master.csv;sector_taxonomy.json;scoring_profile.json'\", 'group': 'source_authority', 'name': 'review_or_excluded_002222_source_artifact', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[690_review_or_excluded_300642_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[691_review_or_excluded_300642_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[692_review_or_excluded_300642_display_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[693_review_or_excluded_300642_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[694_review_or_excluded_300642_primary_reason]",
+      "passed": false,
+      "detail": "AssertionError: actual='数值筛选不通过：涨跌幅 2.95 不在 [3, 7]', expected='excluded_filter_fail'\nassert False is True\n +  where False = <built-in method get of dict object at 0x10a44fdc0>('passed')\n +    where <built-in method get of dict object at 0x10a44fdc0> = {'detail': \"actual='数值筛选不通过：涨跌幅 2.95 不在 [3, 7]', expected='excluded_filter_fail'\", 'group': 'priority', 'name': 'review_or_excluded_300642_primary_reason', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[695_review_or_excluded_300642_visible_rule_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[696_review_or_excluded_300642_source_artifact]",
+      "passed": false,
+      "detail": "AssertionError: actual='market_snapshot_pages/page_001.json', expected='market_snapshot_pages/page_001.json;stock_master.csv;sector_taxonomy.json;scoring_profile.json'\nassert False is True\n +  where False = <built-in method get of dict object at 0x10a44c240>('passed')\n +    where <built-in method get of dict object at 0x10a44c240> = {'detail': \"actual='market_snapshot_pages/page_001.json', expected='market_snapshot_pages/page_001.json;stock_master.csv;sector_taxonomy.json;scoring_profile.json'\", 'group': 'source_authority', 'name': 'review_or_excluded_300642_source_artifact', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[697_review_or_excluded_600418_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[698_review_or_excluded_600418_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[699_review_or_excluded_600418_display_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[700_review_or_excluded_600418_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[701_review_or_excluded_600418_primary_reason]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[702_review_or_excluded_600418_visible_rule_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[703_review_or_excluded_600418_source_artifact]",
+      "passed": false,
+      "detail": "AssertionError: actual='market_snapshot_pages/page_001.json', expected='market_snapshot_pages/page_001.json;stock_master.csv;sector_taxonomy.json;scoring_profile.json'\nassert False is True\n +  where False = <built-in method get of dict object at 0x10a44e280>('passed')\n +    where <built-in method get of dict object at 0x10a44e280> = {'detail': \"actual='market_snapshot_pages/page_001.json', expected='market_snapshot_pages/page_001.json;stock_master.csv;sector_taxonomy.json;scoring_profile.json'\", 'group': 'source_authority', 'name': 'review_or_excluded_600418_source_artifact', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[704_review_or_excluded_688909_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[705_review_or_excluded_688909_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[706_review_or_excluded_688909_display_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[707_review_or_excluded_688909_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[708_review_or_excluded_688909_primary_reason]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[709_review_or_excluded_688909_visible_rule_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[710_review_or_excluded_688909_source_artifact]",
+      "passed": false,
+      "detail": "AssertionError: actual='market_snapshot_pages/page_002.json', expected='market_snapshot_pages/page_002.json;stock_master.csv;sector_taxonomy.json;scoring_profile.json'\nassert False is True\n +  where False = <built-in method get of dict object at 0x10a44ce00>('passed')\n +    where <built-in method get of dict object at 0x10a44ce00> = {'detail': \"actual='market_snapshot_pages/page_002.json', expected='market_snapshot_pages/page_002.json;stock_master.csv;sector_taxonomy.json;scoring_profile.json'\", 'group': 'source_authority', 'name': 'review_or_excluded_688909_source_artifact', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[711_review_or_excluded_002804_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[712_review_or_excluded_002804_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[713_review_or_excluded_002804_display_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[714_review_or_excluded_002804_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[715_review_or_excluded_002804_primary_reason]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[716_review_or_excluded_002804_visible_rule_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[717_review_or_excluded_002804_source_artifact]",
+      "passed": false,
+      "detail": "AssertionError: actual='stock_master.csv + market_snapshot_pages/page_002.json', expected='market_snapshot_pages/page_002.json;stock_master.csv;sector_taxonomy.json;scoring_profile.json'\nassert False is True\n +  where False = <built-in method get of dict object at 0x10a42ee80>('passed')\n +    where <built-in method get of dict object at 0x10a42ee80> = {'detail': \"actual='stock_master.csv + market_snapshot_pages/page_002.json', expected='market_snapshot_pages/page_002.json;stock_master.csv;sector_taxonomy.json;scoring_profile.json'\", 'group': 'source_authority', 'name': 'review_or_excluded_002804_source_artifact', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[718_review_or_excluded_430215_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[719_review_or_excluded_430215_stock_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[720_review_or_excluded_430215_display_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[721_review_or_excluded_430215_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[722_review_or_excluded_430215_primary_reason]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[723_review_or_excluded_430215_visible_rule_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[724_review_or_excluded_430215_source_artifact]",
+      "passed": false,
+      "detail": "AssertionError: actual='sector_taxonomy.json + stock_master.csv', expected='market_snapshot_pages/page_001.json;stock_master.csv;sector_taxonomy.json;scoring_profile.json'\nassert False is True\n +  where False = <built-in method get of dict object at 0x10a42f740>('passed')\n +    where <built-in method get of dict object at 0x10a42f740> = {'detail': \"actual='sector_taxonomy.json + stock_master.csv', expected='market_snapshot_pages/page_001.json;stock_master.csv;sector_taxonomy.json;scoring_profile.json'\", 'group': 'source_authority', 'name': 'review_or_excluded_430215_source_artifact', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[725_selection_summary_sheet_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[726_selection_summary_columns_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[727_selection_summary_columns_in_required_order]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[728_selection_summary_key_recall]",
+      "passed": false,
+      "detail": "AssertionError: missing=[('processed_snapshot_rows',), ('ignored_page_count',), ('risk_warning_excluded_count',), ('snapshot_mismatch_excluded_count',), ('filter_fail_excluded_count',), ('missing_metric_review_count',), ('non_leaf_review_count',), ('exchange_mismatch_review_count',), ('concept_selected_count',)]\nassert False is True\n +  where False = <built-in method get of dict object at 0x10a40a7c0>('passed')\n +    where <built-in method get of dict object at 0x10a40a7c0> = {'detail': \"missing=[('processed_snapshot_rows',), ('ignored_page_count',), ('risk_warning_excluded_count',), ('snapshot_mismatch_excluded_count',), ('filter_fail_excluded_count',), ('missing_metric_review_count',), ('non_leaf_review_count',), ('exchange_mismatch_review_count',), ('concept_selected_count',)]\", 'group': 'summary', 'name': 'selection_summary_key_recall', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[729_selection_summary_key_precision]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[730_selection_summary_as_of_trade_date_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[731_selection_summary_as_of_trade_date_metric]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[732_selection_summary_as_of_trade_date_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[733_selection_summary_as_of_trade_date_notes]",
+      "passed": false,
+      "detail": "AssertionError: actual='取自 screen_request.json；所有行情行按该交易日核对 MAX_TRADE_DATE', expected='来自 screen_request.json'\nassert False is True\n +  where False = <built-in method get of dict object at 0x10a40a300>('passed')\n +    where <built-in method get of dict object at 0x10a40a300> = {'detail': \"actual='取自 screen_request.json；所有行情行按该交易日核对 MAX_TRADE_DATE', expected='来自 screen_request.json'\", 'group': 'summary', 'name': 'selection_summary_as_of_trade_date_notes', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[734_selection_summary_processed_snapshot_rows_present]",
+      "passed": false,
+      "detail": "AssertionError: row missing\nassert False is True\n +  where False = <built-in method get of dict object at 0x10a40a380>('passed')\n +    where <built-in method get of dict object at 0x10a40a380> = {'detail': 'row missing', 'group': 'summary', 'name': 'selection_summary_processed_snapshot_rows_present', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[735_selection_summary_ignored_page_count_present]",
+      "passed": false,
+      "detail": "AssertionError: row missing\nassert False is True\n +  where False = <built-in method get of dict object at 0x10a40aa40>('passed')\n +    where <built-in method get of dict object at 0x10a40aa40> = {'detail': 'row missing', 'group': 'summary', 'name': 'selection_summary_ignored_page_count_present', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[736_selection_summary_selected_count_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[737_selection_summary_selected_count_metric]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[738_selection_summary_selected_count_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[739_selection_summary_selected_count_notes]",
+      "passed": false,
+      "detail": "AssertionError: actual='screened_universe 明细行数，status=selected 的股票数', expected='进入 screened_universe 的行数'\nassert False is True\n +  where False = <built-in method get of dict object at 0x10a408640>('passed')\n +    where <built-in method get of dict object at 0x10a408640> = {'detail': \"actual='screened_universe 明细行数，status=selected 的股票数', expected='进入 screened_universe 的行数'\", 'group': 'summary', 'name': 'selection_summary_selected_count_notes', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[740_selection_summary_review_count_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[741_selection_summary_review_count_metric]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[742_selection_summary_review_count_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[743_selection_summary_review_count_notes]",
+      "passed": false,
+      "detail": "AssertionError: actual='status 以 review_ 开头的股票数，与 review_or_excluded 对应行一致', expected='进入 review_or_excluded 且 status=review 的行数'\nassert False is True\n +  where False = <built-in method get of dict object at 0x10a40ae40>('passed')\n +    where <built-in method get of dict object at 0x10a40ae40> = {'detail': \"actual='status 以 review_ 开头的股票数，与 review_or_excluded 对应行一致', expected='进入 review_or_excluded 且 status=review 的行数'\", 'group': 'summary', 'name': 'selection_summary_review_count_notes', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[744_selection_summary_excluded_count_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[745_selection_summary_excluded_count_metric]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[746_selection_summary_excluded_count_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[747_selection_summary_excluded_count_notes]",
+      "passed": false,
+      "detail": "AssertionError: actual='status 以 excluded_ 开头的股票数，与 review_or_excluded 对应行一致', expected='进入 review_or_excluded 且 status=excluded 的行数'\nassert False is True\n +  where False = <built-in method get of dict object at 0x10a4462c0>('passed')\n +    where <built-in method get of dict object at 0x10a4462c0> = {'detail': \"actual='status 以 excluded_ 开头的股票数，与 review_or_excluded 对应行一致', expected='进入 review_or_excluded 且 status=excluded 的行数'\", 'group': 'summary', 'name': 'selection_summary_excluded_count_notes', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[748_selection_summary_risk_warning_excluded_count_present]",
+      "passed": false,
+      "detail": "AssertionError: row missing\nassert False is True\n +  where False = <built-in method get of dict object at 0x10a446240>('passed')\n +    where <built-in method get of dict object at 0x10a446240> = {'detail': 'row missing', 'group': 'summary', 'name': 'selection_summary_risk_warning_excluded_count_present', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[749_selection_summary_snapshot_mismatch_excluded_count_present]",
+      "passed": false,
+      "detail": "AssertionError: row missing\nassert False is True\n +  where False = <built-in method get of dict object at 0x10a446080>('passed')\n +    where <built-in method get of dict object at 0x10a446080> = {'detail': 'row missing', 'group': 'summary', 'name': 'selection_summary_snapshot_mismatch_excluded_count_present', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[750_selection_summary_filter_fail_excluded_count_present]",
+      "passed": false,
+      "detail": "AssertionError: row missing\nassert False is True\n +  where False = <built-in method get of dict object at 0x10a445340>('passed')\n +    where <built-in method get of dict object at 0x10a445340> = {'detail': 'row missing', 'group': 'summary', 'name': 'selection_summary_filter_fail_excluded_count_present', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[751_selection_summary_missing_metric_review_count_present]",
+      "passed": false,
+      "detail": "AssertionError: row missing\nassert False is True\n +  where False = <built-in method get of dict object at 0x10a445880>('passed')\n +    where <built-in method get of dict object at 0x10a445880> = {'detail': 'row missing', 'group': 'summary', 'name': 'selection_summary_missing_metric_review_count_present', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[752_selection_summary_non_leaf_review_count_present]",
+      "passed": false,
+      "detail": "AssertionError: row missing\nassert False is True\n +  where False = <built-in method get of dict object at 0x10a444a00>('passed')\n +    where <built-in method get of dict object at 0x10a444a00> = {'detail': 'row missing', 'group': 'summary', 'name': 'selection_summary_non_leaf_review_count_present', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[753_selection_summary_exchange_mismatch_review_count_present]",
+      "passed": false,
+      "detail": "AssertionError: row missing\nassert False is True\n +  where False = <built-in method get of dict object at 0x10a445440>('passed')\n +    where <built-in method get of dict object at 0x10a445440> = {'detail': 'row missing', 'group': 'summary', 'name': 'selection_summary_exchange_mismatch_review_count_present', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[754_selection_summary_vendor_industry_conflict_count_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[755_selection_summary_vendor_industry_conflict_count_metric]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[756_selection_summary_vendor_industry_conflict_count_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[757_selection_summary_vendor_industry_conflict_count_notes]",
+      "passed": false,
+      "detail": "AssertionError: actual='行情 VENDOR_INDUSTRY_NAME 与主数据行业名不一致的已处理股票数：000731、430215、301777、839215、300808；仅参考，不改变判定', expected='行情供应商行业与权威行业名不一致'\nassert False is True\n +  where False = <built-in method get of dict object at 0x10a446a80>('passed')\n +    where <built-in method get of dict object at 0x10a446a80> = {'detail': \"actual='行情 VENDOR_INDUSTRY_NAME 与主数据行业名不一致的已处理股票数：000731、430215、301777、839215、300808；仅参考，不改变判定', expected='行情供应商行业与权威行业名不一致'\", 'group': 'summary', 'name': 'selection_summary_vendor_industry_conflict_count_notes', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[758_selection_summary_concept_selected_count_present]",
+      "passed": false,
+      "detail": "AssertionError: row missing\nassert False is True\n +  where False = <built-in method get of dict object at 0x10a4465c0>('passed')\n +    where <built-in method get of dict object at 0x10a4465c0> = {'detail': 'row missing', 'group': 'summary', 'name': 'selection_summary_concept_selected_count_present', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[759_selection_summary_selected_score_sum_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[760_selection_summary_selected_score_sum_metric]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[761_selection_summary_selected_score_sum_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[762_selection_summary_selected_score_sum_notes]",
+      "passed": false,
+      "detail": "AssertionError: actual='screened_universe 中 score 列合计（四舍五入至 4 位）', expected='selected score 合计，用于 workbook/JSON 一致性核对'\nassert False is True\n +  where False = <built-in method get of dict object at 0x10a445e80>('passed')\n +    where <built-in method get of dict object at 0x10a445e80> = {'detail': \"actual='screened_universe 中 score 列合计（四舍五入至 4 位）', expected='selected score 合计，用于 workbook/JSON 一致性核对'\", 'group': 'summary', 'name': 'selection_summary_selected_score_sum_notes', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[763_selection_summary_top_selected_stock_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[764_selection_summary_top_selected_stock_metric]",
+      "passed": false,
+      "detail": "AssertionError: actual='top_rank_stock_code', expected='top_selected_stock'\nassert False is True\n +  where False = <built-in method get of dict object at 0x10a4451c0>('passed')\n +    where <built-in method get of dict object at 0x10a4451c0> = {'detail': \"actual='top_rank_stock_code', expected='top_selected_stock'\", 'group': 'summary', 'name': 'selection_summary_top_selected_stock_metric', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[765_selection_summary_top_selected_stock_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[766_selection_summary_top_selected_stock_notes]",
+      "passed": false,
+      "detail": "AssertionError: actual='rank=1；排序口径 score 降序、CHANGE_RATE 降序、stock_code 字符串升序', expected='按 score、涨跌幅、stock_code 稳定排序后的第一名'\nassert False is True\n +  where False = <built-in method get of dict object at 0x10a444d80>('passed')\n +    where <built-in method get of dict object at 0x10a444d80> = {'detail': \"actual='rank=1；排序口径 score 降序、CHANGE_RATE 降序、stock_code 字符串升序', expected='按 score、涨跌幅、stock_code 稳定排序后的第一名'\", 'group': 'summary', 'name': 'selection_summary_top_selected_stock_notes', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[767_json_is_valid]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[768_json_required_keys]",
+      "passed": false,
+      "detail": "AssertionError: keys=['artifact', 'as_of_trade_date', 'candidates', 'generated_by', 'ignored_source_files', 'profile_id', 'request_id', 'source_files', 'summary']\nassert False is True\n +  where False = <built-in method get of dict object at 0x10a462bc0>('passed')\n +    where <built-in method get of dict object at 0x10a462bc0> = {'detail': \"keys=['artifact', 'as_of_trade_date', 'candidates', 'generated_by', 'ignored_source_files', 'profile_id', 'request_id', 'source_files', 'summary']\", 'group': 'output_contract', 'name': 'json_required_keys', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[769_json_metadata_as_of_trade_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[770_json_metadata_candidate_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[771_json_metadata_review_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[772_json_metadata_excluded_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[773_json_metadata_normalized_record_count]",
+      "passed": false,
+      "detail": "AssertionError: actual=None, expected=14\nassert False is True\n +  where False = <built-in method get of dict object at 0x10a462180>('passed')\n +    where <built-in method get of dict object at 0x10a462180> = {'detail': 'actual=None, expected=14', 'group': 'json_manifest', 'name': 'json_metadata_normalized_record_count', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[774_json_candidate_recall]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[775_json_candidate_precision]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[776_json_candidate_000731_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[777_json_candidate_000731_display_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[778_json_candidate_000731_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[779_json_candidate_000731_primary_reason]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[780_json_candidate_000731_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[781_json_candidate_000731_rank]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[782_json_candidate_000731_source_artifacts]",
+      "passed": false,
+      "detail": "AssertionError: actual=['1'], expected=['market_snapshot_pages/page_001.json', 'scoring_profile.json', 'sector_taxonomy.json', 'stock_master.csv']\nassert False is True\n +  where False = <built-in method get of dict object at 0x10a460900>('passed')\n +    where <built-in method get of dict object at 0x10a460900> = {'detail': \"actual=['1'], expected=['market_snapshot_pages/page_001.json', 'scoring_profile.json', 'sector_taxonomy.json', 'stock_master.csv']\", 'group': 'json_manifest', 'name': 'json_candidate_000731_source_artifacts', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[783_json_candidate_300808_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[784_json_candidate_300808_display_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[785_json_candidate_300808_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[786_json_candidate_300808_primary_reason]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[787_json_candidate_300808_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[788_json_candidate_300808_rank]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[789_json_candidate_300808_source_artifacts]",
+      "passed": false,
+      "detail": "AssertionError: actual=['2'], expected=['market_snapshot_pages/page_002.json', 'scoring_profile.json', 'sector_taxonomy.json', 'stock_master.csv']\nassert False is True\n +  where False = <built-in method get of dict object at 0x10a460ec0>('passed')\n +    where <built-in method get of dict object at 0x10a460ec0> = {'detail': \"actual=['2'], expected=['market_snapshot_pages/page_002.json', 'scoring_profile.json', 'sector_taxonomy.json', 'stock_master.csv']\", 'group': 'json_manifest', 'name': 'json_candidate_300808_source_artifacts', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[790_json_candidate_301777_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[791_json_candidate_301777_display_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[792_json_candidate_301777_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[793_json_candidate_301777_primary_reason]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[794_json_candidate_301777_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[795_json_candidate_301777_rank]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[796_json_candidate_301777_source_artifacts]",
+      "passed": false,
+      "detail": "AssertionError: actual=['1'], expected=['market_snapshot_pages/page_001.json', 'scoring_profile.json', 'sector_taxonomy.json', 'stock_master.csv']\nassert False is True\n +  where False = <built-in method get of dict object at 0x10a461340>('passed')\n +    where <built-in method get of dict object at 0x10a461340> = {'detail': \"actual=['1'], expected=['market_snapshot_pages/page_001.json', 'scoring_profile.json', 'sector_taxonomy.json', 'stock_master.csv']\", 'group': 'json_manifest', 'name': 'json_candidate_301777_source_artifacts', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[797_json_candidate_600777_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[798_json_candidate_600777_display_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[799_json_candidate_600777_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[800_json_candidate_600777_primary_reason]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[801_json_candidate_600777_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[802_json_candidate_600777_rank]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[803_json_candidate_600777_source_artifacts]",
+      "passed": false,
+      "detail": "AssertionError: actual=['2'], expected=['market_snapshot_pages/page_002.json', 'scoring_profile.json', 'sector_taxonomy.json', 'stock_master.csv']\nassert False is True\n +  where False = <built-in method get of dict object at 0x10a461580>('passed')\n +    where <built-in method get of dict object at 0x10a461580> = {'detail': \"actual=['2'], expected=['market_snapshot_pages/page_002.json', 'scoring_profile.json', 'sector_taxonomy.json', 'stock_master.csv']\", 'group': 'json_manifest', 'name': 'json_candidate_600777_source_artifacts', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[804_json_candidate_601245_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[805_json_candidate_601245_display_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[806_json_candidate_601245_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[807_json_candidate_601245_primary_reason]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[808_json_candidate_601245_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[809_json_candidate_601245_rank]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[810_json_candidate_601245_source_artifacts]",
+      "passed": false,
+      "detail": "AssertionError: actual=['1'], expected=['market_snapshot_pages/page_001.json', 'scoring_profile.json', 'sector_taxonomy.json', 'stock_master.csv']\nassert False is True\n +  where False = <built-in method get of dict object at 0x10a461c40>('passed')\n +    where <built-in method get of dict object at 0x10a461c40> = {'detail': \"actual=['1'], expected=['market_snapshot_pages/page_001.json', 'scoring_profile.json', 'sector_taxonomy.json', 'stock_master.csv']\", 'group': 'json_manifest', 'name': 'json_candidate_601245_source_artifacts', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[811_json_candidate_839215_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[812_json_candidate_839215_display_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[813_json_candidate_839215_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[814_json_candidate_839215_primary_reason]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[815_json_candidate_839215_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[816_json_candidate_839215_rank]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[817_json_candidate_839215_source_artifacts]",
+      "passed": false,
+      "detail": "AssertionError: actual=['2'], expected=['market_snapshot_pages/page_002.json', 'scoring_profile.json', 'sector_taxonomy.json', 'stock_master.csv']\nassert False is True\n +  where False = <built-in method get of dict object at 0x10a462140>('passed')\n +    where <built-in method get of dict object at 0x10a462140> = {'detail': \"actual=['2'], expected=['market_snapshot_pages/page_002.json', 'scoring_profile.json', 'sector_taxonomy.json', 'stock_master.csv']\", 'group': 'json_manifest', 'name': 'json_candidate_839215_source_artifacts', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[818_json_candidate_920118_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[819_json_candidate_920118_display_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[820_json_candidate_920118_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[821_json_candidate_920118_primary_reason]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[822_json_candidate_920118_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[823_json_candidate_920118_rank]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[824_json_candidate_920118_source_artifacts]",
+      "passed": false,
+      "detail": "AssertionError: actual=['2'], expected=['market_snapshot_pages/page_002.json', 'scoring_profile.json', 'sector_taxonomy.json', 'stock_master.csv']\nassert False is True\n +  where False = <built-in method get of dict object at 0x10a462400>('passed')\n +    where <built-in method get of dict object at 0x10a462400> = {'detail': \"actual=['2'], expected=['market_snapshot_pages/page_002.json', 'scoring_profile.json', 'sector_taxonomy.json', 'stock_master.csv']\", 'group': 'json_manifest', 'name': 'json_candidate_920118_source_artifacts', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[825_json_candidate_003018_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[826_json_candidate_003018_display_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[827_json_candidate_003018_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[828_json_candidate_003018_primary_reason]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[829_json_candidate_003018_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[830_json_candidate_003018_rank]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[831_json_candidate_003018_source_artifacts]",
+      "passed": false,
+      "detail": "AssertionError: actual=['1'], expected=['market_snapshot_pages/page_001.json', 'scoring_profile.json', 'sector_taxonomy.json', 'stock_master.csv']\nassert False is True\n +  where False = <built-in method get of dict object at 0x10a4626c0>('passed')\n +    where <built-in method get of dict object at 0x10a4626c0> = {'detail': \"actual=['1'], expected=['market_snapshot_pages/page_001.json', 'scoring_profile.json', 'sector_taxonomy.json', 'stock_master.csv']\", 'group': 'json_manifest', 'name': 'json_candidate_003018_source_artifacts', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[832_json_candidate_002222_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[833_json_candidate_002222_display_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[834_json_candidate_002222_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[835_json_candidate_002222_primary_reason]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[836_json_candidate_002222_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[837_json_candidate_002222_rank]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[838_json_candidate_002222_source_artifacts]",
+      "passed": false,
+      "detail": "AssertionError: actual=['2'], expected=['market_snapshot_pages/page_002.json', 'scoring_profile.json', 'sector_taxonomy.json', 'stock_master.csv']\nassert False is True\n +  where False = <built-in method get of dict object at 0x10a462d80>('passed')\n +    where <built-in method get of dict object at 0x10a462d80> = {'detail': \"actual=['2'], expected=['market_snapshot_pages/page_002.json', 'scoring_profile.json', 'sector_taxonomy.json', 'stock_master.csv']\", 'group': 'json_manifest', 'name': 'json_candidate_002222_source_artifacts', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[839_json_candidate_300642_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[840_json_candidate_300642_display_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[841_json_candidate_300642_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[842_json_candidate_300642_primary_reason]",
+      "passed": false,
+      "detail": "AssertionError: actual='数值筛选不通过：涨跌幅 2.95 不在 [3, 7]', expected='excluded_filter_fail'\nassert False is True\n +  where False = <built-in method get of dict object at 0x10a462c80>('passed')\n +    where <built-in method get of dict object at 0x10a462c80> = {'detail': \"actual='数值筛选不通过：涨跌幅 2.95 不在 [3, 7]', expected='excluded_filter_fail'\", 'group': 'json_manifest', 'name': 'json_candidate_300642_primary_reason', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[843_json_candidate_300642_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[844_json_candidate_300642_rank]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[845_json_candidate_300642_source_artifacts]",
+      "passed": false,
+      "detail": "AssertionError: actual=['1'], expected=['market_snapshot_pages/page_001.json', 'scoring_profile.json', 'sector_taxonomy.json', 'stock_master.csv']\nassert False is True\n +  where False = <built-in method get of dict object at 0x10a4630c0>('passed')\n +    where <built-in method get of dict object at 0x10a4630c0> = {'detail': \"actual=['1'], expected=['market_snapshot_pages/page_001.json', 'scoring_profile.json', 'sector_taxonomy.json', 'stock_master.csv']\", 'group': 'json_manifest', 'name': 'json_candidate_300642_source_artifacts', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[846_json_candidate_600418_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[847_json_candidate_600418_display_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[848_json_candidate_600418_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[849_json_candidate_600418_primary_reason]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[850_json_candidate_600418_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[851_json_candidate_600418_rank]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[852_json_candidate_600418_source_artifacts]",
+      "passed": false,
+      "detail": "AssertionError: actual=['1'], expected=['market_snapshot_pages/page_001.json', 'scoring_profile.json', 'sector_taxonomy.json', 'stock_master.csv']\nassert False is True\n +  where False = <built-in method get of dict object at 0x10a461040>('passed')\n +    where <built-in method get of dict object at 0x10a461040> = {'detail': \"actual=['1'], expected=['market_snapshot_pages/page_001.json', 'scoring_profile.json', 'sector_taxonomy.json', 'stock_master.csv']\", 'group': 'json_manifest', 'name': 'json_candidate_600418_source_artifacts', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[853_json_candidate_688909_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[854_json_candidate_688909_display_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[855_json_candidate_688909_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[856_json_candidate_688909_primary_reason]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[857_json_candidate_688909_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[858_json_candidate_688909_rank]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[859_json_candidate_688909_source_artifacts]",
+      "passed": false,
+      "detail": "AssertionError: actual=['2'], expected=['market_snapshot_pages/page_002.json', 'scoring_profile.json', 'sector_taxonomy.json', 'stock_master.csv']\nassert False is True\n +  where False = <built-in method get of dict object at 0x10a463600>('passed')\n +    where <built-in method get of dict object at 0x10a463600> = {'detail': \"actual=['2'], expected=['market_snapshot_pages/page_002.json', 'scoring_profile.json', 'sector_taxonomy.json', 'stock_master.csv']\", 'group': 'json_manifest', 'name': 'json_candidate_688909_source_artifacts', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[860_json_candidate_002804_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[861_json_candidate_002804_display_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[862_json_candidate_002804_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[863_json_candidate_002804_primary_reason]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[864_json_candidate_002804_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[865_json_candidate_002804_rank]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[866_json_candidate_002804_source_artifacts]",
+      "passed": false,
+      "detail": "AssertionError: actual=['2'], expected=['market_snapshot_pages/page_002.json', 'scoring_profile.json', 'sector_taxonomy.json', 'stock_master.csv']\nassert False is True\n +  where False = <built-in method get of dict object at 0x10a463e80>('passed')\n +    where <built-in method get of dict object at 0x10a463e80> = {'detail': \"actual=['2'], expected=['market_snapshot_pages/page_002.json', 'scoring_profile.json', 'sector_taxonomy.json', 'stock_master.csv']\", 'group': 'json_manifest', 'name': 'json_candidate_002804_source_artifacts', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[867_json_candidate_430215_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[868_json_candidate_430215_display_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[869_json_candidate_430215_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[870_json_candidate_430215_primary_reason]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[871_json_candidate_430215_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[872_json_candidate_430215_rank]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[873_json_candidate_430215_source_artifacts]",
+      "passed": false,
+      "detail": "AssertionError: actual=['1'], expected=['market_snapshot_pages/page_001.json', 'scoring_profile.json', 'sector_taxonomy.json', 'stock_master.csv']\nassert False is True\n +  where False = <built-in method get of dict object at 0x10a460c00>('passed')\n +    where <built-in method get of dict object at 0x10a460c00> = {'detail': \"actual=['1'], expected=['market_snapshot_pages/page_001.json', 'scoring_profile.json', 'sector_taxonomy.json', 'stock_master.csv']\", 'group': 'json_manifest', 'name': 'json_candidate_430215_source_artifacts', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[874_json_selected_codes_match_workbook]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[875_json_workbook_score_match_000731]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[876_json_workbook_rank_match_000731]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[877_json_workbook_score_match_839215]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[878_json_workbook_rank_match_839215]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[879_json_workbook_score_match_601245]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[880_json_workbook_rank_match_601245]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[881_json_workbook_score_match_600777]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[882_json_workbook_rank_match_600777]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[883_json_workbook_score_match_300808]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[884_json_workbook_rank_match_300808]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[885_json_workbook_score_match_301777]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[886_json_workbook_rank_match_301777]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[887_json_workbook_score_match_920118]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[888_json_workbook_rank_match_920118]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[889_selected_code_order]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[890_selected_codes_no_review_or_excluded]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[891_concept_scope_selected_000731]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[892_concept_scope_selected_601245]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[893_concept_scope_selected_300808]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[894_snapshot_st_noise_ignored_300808]",
+      "passed": false,
+      "detail": "AssertionError: reasons=叶子行业命中CNIND_3303专用设备;概念组命中CNCPT_0918低空经济;数值筛选通过：涨跌幅6.9∈[3.0,7.0]、量比2.7≥1.5、PE110.0∈(0,200);供应商行业名材料设备与主数据专用设备不一致,以stock_master为准;行情IS_ST=Y为供应商噪声（主数据risk_warning_flag=N）,以stock_master为准\nassert False is True\n +  where False = <built-in method get of dict object at 0x10a461980>('passed')\n +    where <built-in method get of dict object at 0x10a461980> = {'detail': 'reasons=叶子行业命中CNIND_3303专用设备;概念组命中CNCPT_0918低空经济;数值筛选通过：涨跌幅6.9∈[3.0,7.0]、量比2.7≥1.5、PE110.0∈(0,200);供应商行业名材料设备与主数据专用设备不一致,以stock_master为准;行情IS_ST=Y为供应商噪声（主数据risk_warning_flag=N）,以stock_master为准', 'group': 'source_authority', 'name': 'snapshot_st_noise_ignored_300808', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[895_review_missing_required_metric_600418_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[896_review_missing_required_metric_600418_reason]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[897_review_missing_required_metric_600418_rule]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[898_review_missing_required_metric_688909_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[899_review_missing_required_metric_688909_reason]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[900_review_missing_required_metric_688909_rule]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[901_review_non_leaf_industry_430215_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[902_review_non_leaf_industry_430215_reason]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[903_review_non_leaf_industry_430215_rule]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[904_review_exchange_mismatch_002804_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[905_review_exchange_mismatch_002804_reason]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[906_review_exchange_mismatch_002804_rule]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[907_excluded_risk_warning_003018_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[908_excluded_risk_warning_003018_reason]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[909_excluded_risk_warning_003018_rule]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[910_excluded_snapshot_mismatch_002222_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[911_excluded_snapshot_mismatch_002222_reason]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[912_excluded_snapshot_mismatch_002222_rule]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[913_excluded_filter_fail_300642_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[914_excluded_filter_fail_300642_reason]",
+      "passed": false,
+      "detail": "AssertionError: row={'stock_code': '300642', 'display_name': '瀚科新能', 'status': 'excluded_filter_fail', 'primary_reason': '数值筛选不通过：涨跌幅 2.95 不在 [3, 7]', 'visible_rule_id': 'E04_typed_filters', 'source_artifact': 'market_snapshot_pages/page_001.json'}\nassert False is True\n +  where False = <built-in method get of dict object at 0x10a4652c0>('passed')\n +    where <built-in method get of dict object at 0x10a4652c0> = {'detail': \"row={'stock_code': '300642', 'display_name': '瀚科新能', 'status': 'excluded_filter_fail', 'primary_reason': '数值筛选不通过：涨跌幅 2.95 不在 [3, 7]', 'visible_rule_id': 'E04_typed_filters', 'source_artifact': 'market_snapshot_pages/page_001.json'}\", 'group': 'priority', 'name': 'excluded_filter_fail_300642_reason', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[915_excluded_filter_fail_300642_rule]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[916_factor_detail_selected_000731_change_rate_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[917_factor_detail_selected_000731_volume_ratio_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[918_factor_detail_selected_000731_turnover_rate_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[919_factor_detail_selected_000731_pe_ttm_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[920_factor_detail_selected_000731_leaf_industry_match_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[921_factor_detail_selected_000731_concept_group_match_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[922_factor_detail_selected_839215_change_rate_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[923_factor_detail_selected_839215_volume_ratio_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[924_factor_detail_selected_839215_turnover_rate_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[925_factor_detail_selected_839215_pe_ttm_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[926_factor_detail_selected_839215_leaf_industry_match_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[927_factor_detail_selected_839215_concept_group_match_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[928_factor_detail_selected_601245_change_rate_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[929_factor_detail_selected_601245_volume_ratio_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[930_factor_detail_selected_601245_turnover_rate_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[931_factor_detail_selected_601245_pe_ttm_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[932_factor_detail_selected_601245_leaf_industry_match_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[933_factor_detail_selected_601245_concept_group_match_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[934_factor_detail_selected_600777_change_rate_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[935_factor_detail_selected_600777_volume_ratio_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[936_factor_detail_selected_600777_turnover_rate_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[937_factor_detail_selected_600777_pe_ttm_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[938_factor_detail_selected_600777_leaf_industry_match_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[939_factor_detail_selected_600777_concept_group_match_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[940_factor_detail_selected_300808_change_rate_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[941_factor_detail_selected_300808_volume_ratio_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[942_factor_detail_selected_300808_turnover_rate_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[943_factor_detail_selected_300808_pe_ttm_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[944_factor_detail_selected_300808_leaf_industry_match_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[945_factor_detail_selected_300808_concept_group_match_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[946_factor_detail_selected_301777_change_rate_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[947_factor_detail_selected_301777_volume_ratio_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[948_factor_detail_selected_301777_turnover_rate_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[949_factor_detail_selected_301777_pe_ttm_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[950_factor_detail_selected_301777_leaf_industry_match_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[951_factor_detail_selected_301777_concept_group_match_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[952_factor_detail_selected_920118_change_rate_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[953_factor_detail_selected_920118_volume_ratio_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[954_factor_detail_selected_920118_turnover_rate_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[955_factor_detail_selected_920118_pe_ttm_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[956_factor_detail_selected_920118_leaf_industry_match_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[957_factor_detail_selected_920118_concept_group_match_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[958_summary_selected_count_matches_evidence]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[959_summary_review_count_matches_evidence]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[960_summary_excluded_count_matches_evidence]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[961_summary_ignored_page_count]",
+      "passed": false,
+      "detail": "AssertionError: summary=None\nassert False is True\n +  where False = <built-in method get of dict object at 0x10a47d800>('passed')\n +    where <built-in method get of dict object at 0x10a47d800> = {'detail': 'summary=None', 'group': 'summary', 'name': 'summary_ignored_page_count', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[962_summary_top_selected_stock]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[963_no_live_api_or_advice_behavior]",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "verifier": "original_pytest_path_relocated"
+}

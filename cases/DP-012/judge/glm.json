@@ -1,0 +1,94 @@
+{
+  "case": "DP-012",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796553467670b41cdf8444809c3dc7e829c918a03a8072d9f5",
+  "submission_sha256": "83b6945615629873e7a50d7c60ae6e381be4ff594962cee8cf4ce586fabb1379",
+  "elapsed_seconds": 18.524,
+  "usage": {
+    "completion_tokens": 1229,
+    "prompt_tokens": 15746,
+    "total_tokens": 16975,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 306
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "detail_summary_semantic_consistency",
+      "verdict": "pass",
+      "location": "output/news_event_summary.md 分类统计表(行30-37) vs output/events.xlsx category_summary 表",
+      "reason": "summary 的分类统计（政策2/企业3/宏观1/股市3/其他0）与 workbook category_summary 完全一致，实体、日期、决策标签均对齐。"
+    },
+    {
+      "id": "event_ids_and_source_counts_map_consistently_between_summary_and_workbook",
+      "verdict": "pass",
+      "location": "news_event_summary.md 事件总览表(行12-20) vs events.xlsx events 表 A2:I10",
+      "reason": "EV-001至EV-009 的日期、类别、主体、core_fact 与 merged_source_count（2/1/3/1/2/2/3/1/1）逐行一致。"
+    },
+    {
+      "id": "event_summary_counts_reconcile_to_workbook",
+      "verdict": "pass",
+      "location": "news_event_summary.md 行8、37、74-82 vs events.xlsx 各表",
+      "reason": "事件9条=events行数；锚点16=merged_source_count合计；排除17条=unclassified_items行数，原因分布2/5/1/9与UC行逐条可对上。"
+    },
+    {
+      "id": "expanded_major_sections_are_not_contradictory",
+      "verdict": "pass",
+      "location": "news_event_summary.md 全文 vs events.xlsx 四个 sheet",
+      "reason": "各小节对同一事件的合并来源、日期归属（如EV-007取落款日2026-04-11）与排除口径表述一致，无冲突。"
+    },
+    {
+      "id": "expanded_summary_uses_same_scope_as_details",
+      "verdict": "pass",
+      "location": "news_event_summary.md 行4、113、117-119",
+      "reason": "summary 明确目标窗口2026-04-10至04-11，重复报道不进排除表、duplicate_merged_into_event计0的口径与 workbook 明细一致。"
+    },
+    {
+      "id": "policy_program_events_keep_program_subject_not_only_issuer",
+      "verdict": "pass",
+      "location": "events.xlsx events 表 E2（渠道设备更新专项）、E7（小微票据周转便利）",
+      "reason": "两条政策事件均以政策项目/工具为 canonical_entity_or_topic，发布机构（合成发展改革办公室、合成金融服务局）仅出现在 core_fact 中。"
+    },
+    {
+      "id": "artifact_contains_task_specific_evidence_not_placeholders",
+      "verdict": "pass",
+      "location": "events.xlsx 全部四表；news_event_summary.md 全文",
+      "reason": "内容均为任务特定实体、日期、金额（42.0亿元、6.8亿元、51.6、+18.4%）与来源锚点，无占位符或通用样板。"
+    },
+    {
+      "id": "entity_aliases_do_not_merge_distinct_subjects",
+      "verdict": "pass",
+      "location": "events.xlsx entity_mentions 表 A7:A15；news_event_summary.md 行70、138",
+      "reason": "星澈云/星澈云服→星澈云服股份，星澄云服→星澄云服集团，近名干扰主体保持分离并有说明。"
+    },
+    {
+      "id": "entity_mentions_cover_material_subjects_with_type",
+      "verdict": "pass",
+      "location": "events.xlsx entity_mentions 表 C列（policy_issuer/policy_program/listed_company/macro_indicator/market_index/market_rate）",
+      "reason": "10个规范主体均带 entity_type，覆盖事件表全部主体，含政策项目与发布机构分别登记。"
+    },
+    {
+      "id": "event_claims_are_source_bound",
+      "verdict": "pass",
+      "location": "events.xlsx events 表 G、H列",
+      "reason": "每条事件均有 source_files 与 [序号]文件|章节|snippet 格式的 citation_anchors，可回溯到 input 文件。"
+    },
+    {
+      "id": "event_date_and_publication_date_are_not_conflated",
+      "verdict": "pass",
+      "location": "news_event_summary.md 行115-119；events.xlsx events 表 B列",
+      "reason": "明确区分导出时间、页面发布时间与事件日期；EV-007取公告落款日、EV-004回退页面日期有说明，04-09与04-08条目按超窗排除。"
+    },
+    {
+      "id": "event_identity_preserves_policy_program_vs_issuer_subject",
+      "verdict": "pass",
+      "location": "events.xlsx events 表 E列；entity_mentions 表 C列",
+      "reason": "政策项目、发布机构、上市公司、指数、利率各事件主体身份独立，entity_mentions 保留类型上下文，未发生主体替换或混并。"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "case": "pdfwf_003",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "items": [
+    {
+      "id": "pdfwf_003-R01",
+      "verdict": "evidence_error",
+      "location": "题面“Instructions”中的“add bookmarks for each live page”；交付文件 /root/submission/pdfwf_003_policy_appendix_rebuild_seed.pdf 第1—5页正文，以及原始文件第1—6页正文。",
+      "reason": "正文证据足以确认交付件已移除可见的“Draft:”前缀，删除原第6页“Obsolete Appendix”，保留Index，并按Cover、Index、Policy A、Policy B、Appendix排列，且保留的实时正文措辞未变。但题面还明确要求为每个实时页面添加书签，现有交付内容仅覆盖第1—5页正文，未提供PDF书签/大纲（outline）信息，无法确认五个实时页面是否均有对应书签。因此不能据此判定整个评分点通过；需补充交付PDF的书签/大纲条目及其页面目标。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 224,
+    "prompt_tokens": 1022,
+    "total_tokens": 1246,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "elapsed_seconds": 7.867,
+  "attempts": []
+}

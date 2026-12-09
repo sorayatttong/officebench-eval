@@ -1,0 +1,19 @@
+{
+  "id": "L4-071",
+  "group": "docops",
+  "scene": "数据分析",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/docops_v2_l4_071_word_xlsx_security_incident_notification_clock_incident_memo.docx": "5fd1afbf028474383040d0eb24cb3f397015e4c5b90bbd94b474831c31545448",
+    "submission/docops_v2_l4_071_word_xlsx_security_incident_notification_clock_notification_tracker.xlsx": "54897949752eecf69b29e4702886309955fd95021d7c5eaf2c2c8020c8173485"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 0,
+  "checks": 1,
+  "detail": "原版验证器 5 个测试入口；其中断言可能多条，遇首条失败即停止该入口。",
+  "elapsed_seconds": 3.9
+}

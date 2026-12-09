@@ -1,0 +1,51 @@
+{
+ "id": "DW-005",
+ "scene": "智能写作",
+ "status": "scored",
+ "rule_score": {
+  "passed": 134,
+  "total": 153,
+  "pct": 87.6,
+  "invalid_checks": []
+ },
+ "judge_score": {
+  "points": 11,
+  "passed": 11,
+  "unresolved": 0,
+  "score": 20.0,
+  "low": 20.0,
+  "high": 20.0,
+  "ids": [
+   "engineering_actionability_behavior_changing_rows",
+   "acceptance_tests_bind_behavior_error_policy_constraints",
+   "cross_document_synthesis_changes_tasks_and_ac",
+   "open_question_task_binding_and_provisional_limits",
+   "conflict_ambiguity_classification_and_operational_effect",
+   "execution_safe_sequence_semantics",
+   "non_goal_boundary_preservation_without_positive_tasks",
+   "merge_export_manual_mapping_boundary_preservation",
+   "failure_mode_and_boundary_case_task_binding",
+   "reader_usability_constraints_gates_visible_in_rows",
+   "operational_policy_semantics_privacy_audit_timeout_reopen_archive_export"
+  ]
+ },
+ "final_score": {
+  "score": 90.1,
+  "low": null,
+  "high": null
+ },
+ "formal_combined": null,
+ "judge_status": "not_frozen",
+ "rule_status": "checked",
+ "group": "workbuddy",
+ "lane": "pilot_candidate",
+ "script_files": [
+  "script/local_verdict.json",
+  "script/diagnostic.json"
+ ],
+ "judge_files": [
+  "judge/kimi.json",
+  "judge/glm.json",
+  "judge/coverage.json"
+ ]
+}

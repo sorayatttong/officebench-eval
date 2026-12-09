@@ -1,0 +1,18 @@
+{
+  "id": "DP-007",
+  "scene": "文档处理",
+  "input_hashes": {
+    "input/家具翻新手册.pdf": "5a0085d0abef9d1977748969556409f2605b0b949b4956e93396681c2726977e"
+  },
+  "answer_hashes": {
+    "output/result.md": "393cbcb31ba2a710c0598e77a5df85a976953e19c6a0298b3410a77f1d4d97e5"
+  },
+  "rubric_count": 14,
+  "rubric_sha256": "3d7e7fc48587fd3855caa33cd41b6a993b89c6644aea7e72ebe0c504cde7d197",
+  "payload_chars": 20696,
+  "clipped_inputs": [],
+  "clipped_outputs": [],
+  "unreadable_inputs": [],
+  "unreadable_outputs": [],
+  "missing_outputs": []
+}

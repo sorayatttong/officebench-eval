@@ -1,0 +1,145 @@
+{
+  "status": "pass",
+  "checks": [
+    {
+      "rule": "S01",
+      "source": "bibtex(1).txt",
+      "evidence": "bibtex.txt @FaithfulnessofCOT",
+      "expected": {
+        "year": "2023",
+        "volume": "36",
+        "url": "https://proceedings.neurips.cc/paper_files/paper/2023/file/ed3fea9033a80fea1376299fa7863f4a-Paper-Conference.pdf",
+        "title": "Language Models Don\\textquotesingle t Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting",
+        "publisher": "Curran Associates, Inc.",
+        "pages": "74952--74965",
+        "editor": "A. Oh and T. Naumann and A. Globerson and K. Saenko and M. Hardt and S. Levine",
+        "booktitle": "Advances in Neural Information Processing Systems",
+        "author": "Turpin, Miles and Michael, Julian and Perez, Ethan and Bowman, Samuel",
+        "ENTRYTYPE": "inproceedings"
+      },
+      "actual": {
+        "url": "https://proceedings.neurips.cc/paper_files/paper/2023/file/ed3fea9033a80fea1376299fa7863f4a-Paper-Conference.pdf",
+        "publisher": "Curran Associates, Inc.",
+        "pages": "74952--74965",
+        "year": "2023",
+        "volume": "36",
+        "editor": "A. Oh and T. Naumann and A. Globerson and K. Saenko and M. Hardt and S. Levine",
+        "booktitle": "Advances in Neural Information Processing Systems",
+        "title": "Language Models Don\\textquotesingle t Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting",
+        "author": "Turpin, Miles and Michael, Julian and Perez, Ethan and Bowman, Samuel",
+        "ENTRYTYPE": "inproceedings"
+      },
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "bibtex(3).txt",
+      "evidence": "bibtex.txt @bae2023earlyexit",
+      "expected": {
+        "year": "2023",
+        "booktitle": "EMNLP",
+        "author": "Bae, Seunghoon and others",
+        "title": "Fast and Robust Early-Exiting Framework for Autoregressive Language Models with Randomness",
+        "ENTRYTYPE": "inproceedings"
+      },
+      "actual": {
+        "year": "2023",
+        "booktitle": "EMNLP",
+        "title": "Fast and Robust Early-Exiting Framework for Autoregressive Language Models with Randomness",
+        "author": "Bae, Seunghoon and others",
+        "ENTRYTYPE": "inproceedings"
+      },
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "bibtex(2).txt",
+      "evidence": "bibtex.txt @hsieh2023distillstepbystep",
+      "expected": {
+        "year": "2023",
+        "journal": "arXiv preprint arXiv:2305.02301",
+        "author": "Hsieh, Cheng-Yu and others",
+        "title": "Distilling Step-by-Step! Outperforming Larger Language Models with Less Training Data and Smaller Model Sizes",
+        "ENTRYTYPE": "article"
+      },
+      "actual": {
+        "year": "2023",
+        "journal": "arXiv preprint arXiv:2305.02301",
+        "title": "Distilling Step-by-Step! Outperforming Larger Language Models with Less Training Data and Smaller Model Sizes",
+        "author": "Hsieh, Cheng-Yu and others",
+        "ENTRYTYPE": "article"
+      },
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "bibtex(4).txt",
+      "evidence": "bibtex.txt @shen2025codi",
+      "expected": {
+        "primaryclass": "cs.CL",
+        "archiveprefix": "arXiv",
+        "eprint": "2502.21074",
+        "year": "2025",
+        "author": "Shen, Zhenyi and Yan, Hanqi and Zhang, Linhai and Hu, Zhanghao and Du, Yali and He, Yulan",
+        "title": "CODI: Compressing Chain-of-Thought into Continuous Space via Self-Distillation",
+        "ENTRYTYPE": "misc"
+      },
+      "actual": {
+        "primaryclass": "cs.CL",
+        "archiveprefix": "arXiv",
+        "eprint": "2502.21074",
+        "year": "2025",
+        "title": "CODI: Compressing Chain-of-Thought into Continuous Space via Self-Distillation",
+        "author": "Shen, Zhenyi and Yan, Hanqi and Zhang, Linhai and Hu, Zhanghao and Du, Yali and He, Yulan",
+        "ENTRYTYPE": "misc"
+      },
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "bibtex(5).txt",
+      "evidence": "bibtex.txt @wang2022selfconsistency",
+      "expected": {
+        "note": "arXiv:2203.11171",
+        "year": "2023",
+        "booktitle": "International Conference on Learning Representations (ICLR)",
+        "author": "Wang, Xuezhi and Wei, Jason and Schuurmans, Dale and Le, Quoc and Chi, Ed and Narang, Sharan and Chowdhery, Aakanksha and Zhou, Denny",
+        "title": "Self-Consistency Improves Chain of Thought Reasoning in Language Models",
+        "ENTRYTYPE": "inproceedings"
+      },
+      "actual": {
+        "note": "arXiv:2203.11171",
+        "year": "2023",
+        "booktitle": "International Conference on Learning Representations (ICLR)",
+        "title": "Self-Consistency Improves Chain of Thought Reasoning in Language Models",
+        "author": "Wang, Xuezhi and Wei, Jason and Schuurmans, Dale and Le, Quoc and Chi, Ed and Narang, Sharan and Chowdhery, Aakanksha and Zhou, Denny",
+        "ENTRYTYPE": "inproceedings"
+      },
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "bibtex(4).txt",
+      "evidence": "bibtex.txt @zeng2025asap",
+      "expected": {
+        "primaryclass": "cs.AI",
+        "archiveprefix": "arXiv",
+        "eprint": "2508.05988",
+        "year": "2025",
+        "author": "Zeng, Wenhao and Wang, Yaoning and Hu, Chao and Shi, Yuling and Wan, Chengcheng and Zhang, Hongyu and Gu, Xiaodong",
+        "title": "Efficient Code Reasoning via First-Token Surprisal",
+        "ENTRYTYPE": "misc"
+      },
+      "actual": {
+        "primaryclass": "cs.AI",
+        "archiveprefix": "arXiv",
+        "eprint": "2508.05988",
+        "year": "2025",
+        "title": "Efficient Code Reasoning via First-Token Surprisal",
+        "author": "Zeng, Wenhao and Wang, Yaoning and Hu, Chao and Shi, Yuling and Wan, Chengcheng and Zhang, Hongyu and Gu, Xiaodong",
+        "ENTRYTYPE": "misc"
+      },
+      "verdict": "pass"
+    }
+  ]
+}

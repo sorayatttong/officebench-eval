@@ -1,0 +1,28 @@
+{
+ "case": "wordxr_002",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "021796716217859e9038f11093823e26b5d7613430baa414dd4bb",
+ "submission_sha256": "bd9971ae188c9480af6ddc7fff7a48c28eb58532b0534f575c6c9133d3f5c459",
+ "elapsed_seconds": 4.735,
+ "usage": {
+  "completion_tokens": 108,
+  "prompt_tokens": 1032,
+  "total_tokens": 1140,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "wordxr_002-J01",
+   "verdict": "pass",
+   "location": "交付件第3行 Decision 段；第10-12行元数据表",
+   "reason": "Decision 为“Renew the three pending licenses.”，与 public_minutes.pdf 第1页“Decision: Renew the three pending licenses.”一致，未扩大范围；元数据表 Meeting Date=January 13, 2025、Board Chair=Dr. Karen Holt 与议程和纪要一致，对应同一事项。"
+  }
+ ]
+}

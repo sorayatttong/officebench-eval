@@ -1,0 +1,64 @@
+{
+ "case": "WS-044",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "021796715575296bb3fbf3dabf37e3128b69211206654709a39a3",
+ "submission_sha256": "feab8e057cce2f126d91f68f0a0628a919ab5ce501e70787d3092baba39f5756",
+ "elapsed_seconds": 20.737,
+ "usage": {
+  "completion_tokens": 1020,
+  "prompt_tokens": 42422,
+  "total_tokens": 43442,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 385
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-044-J01",
+   "verdict": "pass",
+   "location": "交付件文件名 DevTask_Dashboard.html",
+   "reason": "题面要求生成 DevTask_Dashboard.html，交付中存在该同名 HTML 文件，<title>为“开发任务可视化看板 · DevTask Dashboard”。"
+  },
+  {
+   "id": "WS-044-J11",
+   "verdict": "fail",
+   "location": "DevTask_Dashboard.html overview 面板“优先级分布”卡片",
+   "reason": "题面评分点要求标题为“📋 任务概览 - 优先级分布”并用环形图展示；交付中该模块标题为“优先级分布”（无 emoji 及“任务概览 -”前缀），且使用 .brow 横向进度条而非环形图（页面中唯一的 donut 结构未用于优先级）。"
+  },
+  {
+   "id": "WS-044-J12",
+   "verdict": "fail",
+   "location": "DevTask_Dashboard.html people 面板“工作量构成”卡片",
+   "reason": "评分点要求标题“👥 人员分配统计”并使用柱状图；交付中人员模块标题为“人员分配”/“工作量构成（按优先级拆分，单位：人天）”，采用 .load-row 堆叠条形而非柱状图，标题也不符。"
+  },
+  {
+   "id": "WS-044-J13",
+   "verdict": "fail",
+   "location": "DevTask_Dashboard.html 侧栏导航及 stack 面板",
+   "reason": "评分点要求标题“💻 技术栈分布”并使用横向柱状图；交付导航与模块标题均为“技术栈分布”（无 💻 emoji），与规定的模块标题不一致。"
+  },
+  {
+   "id": "WS-044-J14",
+   "verdict": "fail",
+   "location": "DevTask_Dashboard.html 全文样式与结构（.brow/.hist/.donut/.gantt 等）",
+   "reason": "评分点要求使用 Chart.js 4.4.0；交付看板的图表全部由自定义 CSS/HTML（.brow-fill、.hbar、.load-track、.g-bar 等）手工绘制，未见任何 Chart.js 引用或 canvas 图表结构。"
+  },
+  {
+   "id": "WS-044-J15",
+   "verdict": "fail",
+   "location": "DevTask_Dashboard.html 导航视图列表（overview/people/stack/risk/timeline/detail）",
+   "reason": "评分点要求同时包含优先级、人员、技术栈、风险、复杂度 5 个图表；交付的六个视图中无“复杂度”图表模块，复杂度仅在“关键发现”文字中被提及（源数据复杂度全为“简单”）。"
+  },
+  {
+   "id": "WS-044-J16",
+   "verdict": "evidence_error",
+   "location": "DevTask_Dashboard.html timeline 面板（甘特图部分）",
+   "reason": "题面要求时间轴任务按开发开始日期升序排列，但交付 HTML 在第 496 行处被截断，时间轴/甘特图的数据行与排序脚本未包含在可见证据中，无法核实排序方式。"
+  }
+ ]
+}

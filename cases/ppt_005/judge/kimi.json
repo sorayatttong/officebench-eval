@@ -1,0 +1,28 @@
+{
+  "case": "ppt_005",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718280023290e8e0cad288a7a807738263b91b61ec7c05a",
+  "submission_sha256": "e35d42f14142824593d12c1e367ef68b12bfaa448f700bc51229d8bd025ee881",
+  "elapsed_seconds": 5.277,
+  "usage": {
+    "completion_tokens": 211,
+    "prompt_tokens": 1350,
+    "total_tokens": 1561,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "ppt_005-R01",
+      "verdict": "pass",
+      "location": "/root/submission/ppt_005_table_structure_seed.pptx，第1页表2第1—4行；对照原始材料同名文件第1页表2第1—4行",
+      "reason": "题面要求在幻灯片表格的“Milestone”和“Due Date”之间新增“Owner”列，且仅进行表格结构修改。交付件第1页表2第1行为“Milestone | Owner | Due Date | Status”，新增列位置及名称正确；第2—4行分别为“Variation order approved |  | 22 Apr | Open”“Shutdown calendar sent |  | 24 Apr | Draft”“Site kickoff call |  | 26 Apr | Planned”，原有行、里程碑内容、日期和状态均与原始材料一致，新增Owner单元格留空不违反题面。交付路径及扩展名也符合修订版.pptx要求。"
+    }
+  ]
+}

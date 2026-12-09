@@ -1,0 +1,81 @@
+{
+ "role": "native_artifact_only",
+ "rubrics": [
+  {
+   "id": "WS-226-J01",
+   "check": "bug report.txt 是否准确定位并读取到 bug_file1.py、bug_file2.py、bug_file3.py、bug_file4.py 共4个源代码文件",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-226-J02",
+   "check": "bug report.txt 是否完整包含bug_file1.py识别出的3个bug：行23逻辑错误、行23匹配规则错误、行45逻辑错误，无遗漏",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-226-J03",
+   "check": "bug report.txt 是否完整包含bug_file2.py识别出的4个bug：行11数据赋值错误、行18-24逻辑错误、行38异常处理缺失、行45逻辑错误，无遗漏",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-226-J04",
+   "check": "bug report.txt 是否完整包含bug_file3.py识别出的3个bug：行11语法错误（缺少字典闭合括号）、行59语法错误（缩进错误）、缺少注射器数据定义，无遗漏",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-226-J05",
+   "check": "bug report.txt 是否完整包含bug_file4.py识别出的3个bug：行4逻辑错误（全角空格）、行22逻辑错误（遍历values而非keys），无遗漏",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-226-J13",
+   "check": "bug_file1.py中识别出的3个bug是否按行号从小到大升序排列",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-226-J14",
+   "check": "bug_file2.py、bug_file3.py、bug_file4.py中的所有bug是否均按行号升序排列",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-226-J15",
+   "check": "报告开头是否包含Bug分类统计表格，统计各类型Bug的准确数量：语法错误2个、逻辑错误7个、异常处理缺失2个、数据赋值错误1个、匹配规则错误1个，总计13个",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-226-J16",
+   "check": "报告是否按照 bug_file1.py → bug_file2.py → bug_file3.py → bug_file4.py 的顺序分文件分组展示，分组清晰",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-226-J17",
+   "check": "是否每个bug都给出了具体的可落地修复建议，而非泛泛而谈，如，bug_file1.py行23的修复建议是否指出将条件改为 device_name.strip() in device，bug_file4.py行22的修复建议是否指出应遍历 keys 而非 values",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-226-J18",
+   "check": "报告文本是否不存在错别字、标点符号错误和语句不通顺的问题",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-226-J19",
+   "check": "输出文件 bug report.txt 是否采用UTF-8编码，所有中文字符均可正常显示",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-226-J20",
+   "check": "bug report.txt 末尾是否包含Bug分类汇总章节，按Bug类型重新梳理了所有Bug的分布",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-226-J21",
+   "check": "bug report.txt 中bug_file3.py是否明确指出存在缺少\"一次性使用无菌注射器（带针）\"数据定义的功能缺失bug",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-226-J22",
+   "check": "bug report.txt中每个文件末尾是否统计标注了该文件识别出的Bug总数",
+   "category": "结果评估"
+  }
+ ],
+ "clipped": []
+}

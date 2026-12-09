@@ -1,0 +1,26 @@
+{
+  "case": "wordwf_001",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "items": [
+    {
+      "id": "wordwf_001-R01",
+      "verdict": "fail",
+      "location": "交付件 /root/submission/wordwf_001_board_memo_publish_pipeline_seed.docx：第1—20行（重点第2—5行、第15—20行）；原始材料同名文件第1—22行",
+      "reason": "交付件已按原题恢复 Executive Summary、Program Snapshot、Board Actions、Appendix A - Metrics 的顺序，删除正文及表格中的可见 Draft: 前缀和 Obsolete Draft Notes 草稿段，并保留表格可见值（第18—20行对应原始第20—22行）。但原题明确要求“Replace the placeholder table of contents with a real Word table-of-contents field”，交付第2—5行仅呈现为静态目录文字及页码，所给材料未显示真实 Word TOC 域；同时原题要求“normalize the header and footer”，交付提取内容没有任何页眉、页脚信息，无法证明已规范化。此外原题要求“Move appendix-style material onto a fresh page or section where appropriate”，交付第15行 Appendix A - Metrics 紧接正文，所给证据未显示新页或新节。因明确要求的真实目录域及页眉页脚规范化未获交付证据支持，且有附录分页要求未见落实，不能判为完整完成。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 289,
+    "prompt_tokens": 1287,
+    "total_tokens": 1576,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "elapsed_seconds": 9.571,
+  "attempts": []
+}

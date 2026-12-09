@@ -1,0 +1,28 @@
+{
+  "case": "pdfc_002",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217967183270769888986ffb34c69cf48a5af66589c30c6e9c3d",
+  "submission_sha256": "93b5041abf03761294c2766f03766f92f7c51adeb8de8730796cb86a37cf803b",
+  "elapsed_seconds": 6.084,
+  "usage": {
+    "completion_tokens": 166,
+    "prompt_tokens": 1267,
+    "total_tokens": 1433,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pdfc_002-R01",
+      "verdict": "evidence_error",
+      "location": "交付文件 /root/submission/pdfc_002_reorder_pages_and_rebuild_bookmarks_seed.pdf 第1—4页；书签树证据未提供",
+      "reason": "交付件第1—4页依次为 Scope、Findings、Recommendations、Appendix，符合题面要求的页面顺序；但题面同时明确要求重建书签层级，使 Site A 和 Site B 嵌套于 Findings 下，现有材料仅提取了页面正文，未包含输出 PDF 的书签/大纲树，无法核实该书签层级是否完成。需补充交付 PDF 的书签树（各书签标题、父子关系及目标页）证据。"
+    }
+  ]
+}

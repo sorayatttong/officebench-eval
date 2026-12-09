@@ -1,0 +1,28 @@
+{
+  "case": "E2-014",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718520981f1037d74890b775cc53d3d2459e14d1925c209",
+  "submission_sha256": "fc437e619bb59fe5b315a7ad951d4cef88fb4d3b6ae59e8d6e697f94a57579b6",
+  "elapsed_seconds": 6.668,
+  "usage": {
+    "completion_tokens": 161,
+    "prompt_tokens": 30387,
+    "total_tokens": 30548,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 30
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-014-R01",
+      "verdict": "evidence_error",
+      "location": "edited.xlsx 的 Monthly_Summary!D5:D8",
+      "reason": "题面要求 Monthly_Summary 四个月净销售格使用“毛销售减取消金额”的逐行公式。但交付件内容提取被截断，仅显示 Overview 与 Transactions 前192行，Monthly_Summary 工作表的单元格内容（尤其 D5:D8 是否为公式及其引用）完全未提供，无法判定公式是否正确关联。需要提供 edited.xlsx 中 Monthly_Summary 全部单元格的公式文本。"
+    }
+  ]
+}

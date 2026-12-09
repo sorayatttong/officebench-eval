@@ -1,0 +1,50 @@
+{
+  "case": "WS-286",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "items": [
+    {
+      "id": "WS-286-J02",
+      "verdict": "evidence_error",
+      "location": "EntityIntegrationTest_Suite.txt 第37-41行、第477-481行、第606-614行及全文查找范围",
+      "reason": "题面要求交付“基类 + 5 个差异化测试类”的完整测试代码包。可见内容完整给出了基类 BaseEntityIntegrationTest 和正向子类 EntityHappyPathIntegrationTest，并出现第三个文件 EntityBoundaryValueIntegrationTest 的文件头；但材料在第614行截断，原文共1321行，后续边界、异常、并发、数据一致性四个子类的实际源码不可见。文件清单和说明文档虽声称共有6个文件，不能替代对缺失源码完整性的核验，因此无法确认是否共含6个完整Java类文件。"
+    },
+    {
+      "id": "WS-286-J07",
+      "verdict": "evidence_error",
+      "location": "EntityIntegrationTest_Suite.txt 第606-614行（FILE 3/6 EntityBoundaryValueIntegrationTest.java，源码在第614行截断）；测试重构说明.txt 第133-148行、第260行",
+      "reason": "题面要求 IntegrationTest_2 对应的边界值测试类继承 BaseEntityIntegrationTest，并覆盖空名称、最大长度名称、超长名称、ID为0、超大ID、特殊字符6类用例。可见交付只显示该文件的路径和 package/import 开头，未显示 extends 声明及测试方法。说明文档虽列出长度1/255、256、空白名称、Long.MAX_VALUE、多字节名称等，但未明确列出ID为0用例，且说明不能代替不可见的实际代码；需补充该子类完整源码才能判定继承关系和6类用例是否全部实现。"
+    },
+    {
+      "id": "WS-286-J08",
+      "verdict": "evidence_error",
+      "location": "EntityIntegrationTest_Suite.txt 第18-25行文件清单及第614行以后未提供的 FILE 4/6 区域；测试重构说明.txt 第150-166行、第261行",
+      "reason": "题面要求 IntegrationTest_3 对应异常场景子类继承基类，并包含不存在ID查询、无效JSON、缺必填字段、非法状态、重复删除、更新不存在、缺Content-Type共7类异常用例。交付可见部分没有 EntityExceptionIntegrationTest 的实际源码；说明文档列出的13个方法中能看到不存在ID、非法JSON、缺字段、更新不存在、错误Content-Type等，但没有明确列出重复删除和非法状态用例，且“text/plain → 415”是有Content-Type但类型不受支持，并不等同于缺Content-Type。由于实际类源码被截断，无法据此作最终通过或不通过判定，需补充该文件完整内容。"
+    },
+    {
+      "id": "WS-286-J14",
+      "verdict": "evidence_error",
+      "location": "EntityIntegrationTest_Suite.txt 第25行及第614行以后未提供的 EntityDataConsistencyIntegrationTest.java 区域；测试重构说明.txt 第180-192行，尤其第190行",
+      "reason": "题面要求 IntegrationTest_5 的数据一致性类验证“创建N个实体后总数增加N，删除后恢复原值”。说明文档第190行仅明确描述 collectionSizeTracksCreatedRows 为“新增3条，集合恰好增加3条”，没有说明删除后总数恢复原值；而包含该方法断言的完整子类源码因第614行后的截断不可见，无法确认是否另有删除及恢复计数断言。需补充该测试方法及其辅助调用的实际代码。"
+    },
+    {
+      "id": "WS-286-J16",
+      "verdict": "fail",
+      "location": "EntityIntegrationTest_Suite.txt 第269-274行 execute(RequestSpec)，第362-421行 createEntity、fetchEntity、两个 fetchAll、updateEntity、deleteEntity",
+      "reason": "题面要求基类封装的通用CRUD方法 createEntity、getEntityById、getAllEntities、updateEntity、deleteEntity 每个都包含响应时间断言。交付中 createEntity（第366-376行）、fetchEntity（第378-386行）、fetchAll（第388-406行）、updateEntity（第409-414行）、deleteEntity（第417-421行）都通过 execute() 发起请求，而 execute() 在第269-274行使用 assertTimeoutPreemptively(REQUEST_TIMEOUT, ...)，因此5秒超时保护确实覆盖这些方法。但代码没有测量或断言实际响应时间（如耗时值、elapsed/duration 与阈值的比较）；assertTimeoutPreemptively 是整体执行超时保护，不能直接等同于每个CRUD方法各自的响应时间断言。此外方法名也与题面列出的 getEntityById、getAllEntities 不同。按该评分点要求，现有实现不满足。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 997,
+    "prompt_tokens": 17801,
+    "total_tokens": 18798,
+    "prompt_tokens_details": {
+      "cached_tokens": 17152
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "elapsed_seconds": 23.471,
+  "attempts": []
+}

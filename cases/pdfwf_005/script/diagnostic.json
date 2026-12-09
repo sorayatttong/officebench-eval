@@ -1,0 +1,18 @@
+{
+  "id": "pdfwf_005",
+  "group": "docops",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/pdfwf_005_closeout_binder_page_labels_and_bookmarks_seed.pdf": "a7ad6ad8f7a1ddc638f724a644f13447321fdc3f678811996c80d94ee4d59b66"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 1,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 3.861
+}

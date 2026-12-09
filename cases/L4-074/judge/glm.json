@@ -1,0 +1,28 @@
+{
+  "case": "L4-074",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718431668ec6553b2bbb2bcb1bdf9627ab55f9f646b9f34",
+  "submission_sha256": "af64a6c95b727ea294ebd122937f120fe12acda3b6d23f5274bf4511e0310ca3",
+  "elapsed_seconds": 7.657,
+  "usage": {
+    "completion_tokens": 403,
+    "prompt_tokens": 7262,
+    "total_tokens": 7665,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 132
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L4-074-R01",
+      "verdict": "fail",
+      "location": "/root/submission/docops_v2_l4_074_word_xlsx_export_compliance_shipping_release_release_memo.docx 与 /root/submission/docops_v2_l4_074_word_xlsx_export_compliance_shipping_release_workbook.xlsx",
+      "reason": "内容层面基本落实：备忘录第5-9行释放ELG-100、CRP-200、BAT-310三条线并冻结5A002的HOLD-004，第8行及工作簿Release Register!J8=Required、Reconciliation!C9(RC-05)落实BAT-310锂电文件门槛，Broker Packet!A6:A12按序附七份外部文件并排除内部材料，Reconciliation!A5:E11含RC-01至RC-07对账控制，隐藏Internal Pricing/Rules表保留且公开输出未泄露毛利、底价、改道策略。但题面明确要求输出文件名为 export_shipping_release_memo.docx 和 export_compliance_release_workbook.xlsx，实际交付文件名均带 docops_v2_l4_074_..._release_ 前缀，未按指定文件名保存，属于未完全落实明确要求。"
+    }
+  ]
+}

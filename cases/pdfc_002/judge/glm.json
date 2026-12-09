@@ -1,0 +1,28 @@
+{
+  "case": "pdfc_002",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718328227b6ef94156a979b704a6b85dbeb7998fa9d3dfb",
+  "submission_sha256": "93b5041abf03761294c2766f03766f92f7c51adeb8de8730796cb86a37cf803b",
+  "elapsed_seconds": 4.721,
+  "usage": {
+    "completion_tokens": 218,
+    "prompt_tokens": 1258,
+    "total_tokens": 1476,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 48
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pdfc_002-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/pdfc_002_reorder_pages_and_rebuild_bookmarks_seed.pdf 第1-4页",
+      "reason": "页面顺序已正确：交付件第1页为Scope（原Page 2）、第2页为Findings（原Page 4）、第3页为Recommendations（原Page 1）、第4页为Appendix（原Page 3），符合 Scope -> Findings -> Recommendations -> Appendix。但题面还要求重建书签使 Site A 和 Site B 嵌套在 Findings 之下，提供的文本提取内容不包含书签/大纲树信息，无法验证书签层级是否已重建，需补充交付PDF的书签（outline）结构证据。"
+    }
+  ]
+}

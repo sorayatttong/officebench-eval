@@ -1,0 +1,28 @@
+{
+  "case": "E2-011",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967182461187e51cc0b12bcea53e8635276e1c9d876ec7b5a",
+  "submission_sha256": "c81bb0ff2574555d9e4b276d3406ccaae772a4564c33392b617eeb548c64afd1",
+  "elapsed_seconds": 5.707,
+  "usage": {
+    "completion_tokens": 98,
+    "prompt_tokens": 2710,
+    "total_tokens": 2808,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-011-R01",
+      "verdict": "pass",
+      "location": "edited.xlsx 汇总!B2",
+      "reason": "题面要求汇总页收入总额求和明细页G2:G11。交付件汇总!B2为=SUM('明细'!G2:G11)，引用范围正确；工作表名称（汇总、明细、Assumptions、Lists）保持不变，其余单元格与原件一致。"
+    }
+  ]
+}

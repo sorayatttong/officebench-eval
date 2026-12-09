@@ -1,0 +1,22 @@
+{
+  "role": "candidate",
+  "rubrics": [
+    {
+      "id": "excelc_001-J01",
+      "dimension": "逻辑性",
+      "use": "语义补评候选｜试跑用，暂不纳入总分",
+      "artifact_refs": "更正后的 Ops Summary 备注；数据页与高亮证据；需定位原件与交付证据",
+      "question": "是否满足以下可核实的内容要求：更正后的备注解除了原来的误导，依据的数据与高亮证据指向同一范围？",
+      "pass_criteria": [
+        "更正后的备注解除了原来的误导，依据的数据与高亮证据指向同一范围。"
+      ],
+      "fail_criteria": [
+        "文字虽改但仍保留冲突结论，或高亮行无法支持更正后的说法。"
+      ],
+      "basis": [
+        "https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/composite_same_type__excelc_001_ops_note_repair_and_evidence_highlight_seed/instruction.md"
+      ]
+    }
+  ],
+  "excluded_workspace_process_points": false
+}

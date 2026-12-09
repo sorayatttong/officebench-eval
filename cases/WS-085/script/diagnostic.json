@@ -1,0 +1,18 @@
+{
+  "id": "WS-085",
+  "group": "workspace",
+  "scene": "智能写作",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "员工出差及报销操作指南.doc": "b19118a952f3fccdffdd3e94376a02221648b4b5e117bbc5abf38e297696e6b6"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked",
+  "passed": 6,
+  "checks": 7,
+  "detail": null,
+  "elapsed_seconds": 0.129
+}

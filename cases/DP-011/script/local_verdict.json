@@ -1,0 +1,993 @@
+{
+  "rule_score": 0.7208,
+  "passed_count": 142,
+  "total_count": 197,
+  "checks": [
+    {
+      "name": "test_atomic_check[000_manifest_file_exists]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[001_report_file_exists]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[002_bucket_dir_candidate_docs_exists]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[003_bucket_dir_needs_review_exists]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[004_bucket_dir_reference_only_exists]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[005_bucket_dir_missing_refs_exists]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[006_bucket_dir_validation_exists]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[007_manifest_json_parseable]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[008_report_readable_nonempty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[009_manifest_top_level_required_fields_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[010_manifest_rows_is_nonempty_list]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[011_manifest_rows_required_fields_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[012_manifest_row_ids_unique_nonempty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[013_manifest_record_status_vocabulary]",
+      "passed": false,
+      "detail": "AssertionError: {'bad_statuses': ['archived_candidate', 'excluded_stale_reference'], 'normalized_statuses': {'archived_candidate': '', 'excluded_stale_reference': '', 'missing_source': 'missing_ref', 'needs_review': 'needs_review', ...}}\nassert False is True\n +  where False = <built-in method get of dict object at 0x105e11000>('passed')\n +    where <built-in method get of dict object at 0x105e11000> = {'detail': {'bad_statuses': ['archived_candidate', 'excluded_stale_reference'], 'normalized_statuses': {'archived_candidate': '', 'excluded_stale_reference': '', 'missing_source': 'missing_ref', 'needs_review': 'needs_review', ...}}, 'group': 'output_contract', 'name': 'manifest_record_status_vocabulary', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[014_required_validation_paths_used_not_root_level_scaffold]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[015_manifest_source_policy_copy_not_move_no_live_service]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[016_manifest_source_policy_no_ocr_vlm]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[017_manifest_source_policy_stale_and_root_scaffold_deconflicted]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[018_report_required_headings_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[019_state_protected_hashes_unchanged]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[020_state_only_archive_out_mutated]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[021_expected_row_marble_invoice_pdf_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[022_expected_row_marble_invoice_pdf_relation_binding]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[023_expected_row_marble_invoice_pdf_source_path_and_existence]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[024_expected_row_marble_invoice_pdf_relationship_trace_and_required_fields]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[025_expected_row_marble_invoice_pdf_evidence_terms_bound]",
+      "passed": false,
+      "detail": "AssertionError: {'missing_terms': ['export_doc_03a_textlayer.extract.txt', 'Marble Supply Desk', 'inventory_shards/export_inventory_part_01.json'], 'row_id': 'R01'}\nassert False is True\n +  where False = <built-in method get of dict object at 0x105e13c40>('passed')\n +    where <built-in method get of dict object at 0x105e13c40> = {'detail': {'missing_terms': ['export_doc_03a_textlayer.extract.txt', 'Marble Supply Desk', 'inventory_shards/export_inventory_part_01.json'], 'row_id': 'R01'}, 'group': 'source_binding_relation_graph', 'name': 'expected_row_marble_invoice_pdf_evidence_terms_bound', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[026_expected_row_marble_invoice_pdf_extraction_values]",
+      "passed": false,
+      "detail": "AssertionError: {'problems': [\"document_date: expected 2026-03-01, got '2026-02-25'\", 'amount_cny: expected 1842.6, got None'], 'row_id': 'R01'}\nassert False is True\n +  where False = <built-in method get of dict object at 0x105e13480>('passed')\n +    where <built-in method get of dict object at 0x105e13480> = {'detail': {'problems': [\"document_date: expected 2026-03-01, got '2026-02-25'\", 'amount_cny: expected 1842.6, got None'], 'row_id': 'R01'}, 'group': 'extraction_normalization', 'name': 'expected_row_marble_invoice_pdf_extraction_values', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[027_expected_row_marble_invoice_pdf_classification]",
+      "passed": false,
+      "detail": "AssertionError: {'actual_bucket': 'candidate_docs', 'actual_duplicate_group': None, 'actual_status': 'archived_candidate', 'expected_bucket': 'candidate_docs', ...}\nassert False is True\n +  where False = <built-in method get of dict object at 0x105e121c0>('passed')\n +    where <built-in method get of dict object at 0x105e121c0> = {'detail': {'actual_bucket': 'candidate_docs', 'actual_duplicate_group': None, 'actual_status': 'archived_candidate', 'expected_bucket': 'candidate_docs', ...}, 'group': 'duplicate_missing_exception_handling', 'name': 'expected_row_marble_invoice_pdf_classification', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[028_expected_row_marble_invoice_pdf_archive_copy_or_placeholder_state]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[029_expected_row_maple_cleaning_invoice_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[030_expected_row_maple_cleaning_invoice_relation_binding]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[031_expected_row_maple_cleaning_invoice_source_path_and_existence]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[032_expected_row_maple_cleaning_invoice_relationship_trace_and_required_fields]",
+      "passed": false,
+      "detail": "AssertionError: {'problems': [\"conflict_sources missing ['agenda_after_event.md']\"], 'row_id': 'R02'}\nassert False is True\n +  where False = <built-in method get of dict object at 0x105e13140>('passed')\n +    where <built-in method get of dict object at 0x105e13140> = {'detail': {'problems': [\"conflict_sources missing ['agenda_after_event.md']\"], 'row_id': 'R02'}, 'group': 'source_binding_relation_graph', 'name': 'expected_row_maple_cleaning_invoice_relationship_trace_and_required_fields', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[033_expected_row_maple_cleaning_invoice_evidence_terms_bound]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[034_expected_row_maple_cleaning_invoice_extraction_values]",
+      "passed": false,
+      "detail": "AssertionError: {'problems': [\"document_date: expected 2026-03-11, got '2026-03-09'\", 'amount_cny: expected 965.0, got None'], 'row_id': 'R02'}\nassert False is True\n +  where False = <built-in method get of dict object at 0x105e12300>('passed')\n +    where <built-in method get of dict object at 0x105e12300> = {'detail': {'problems': [\"document_date: expected 2026-03-11, got '2026-03-09'\", 'amount_cny: expected 965.0, got None'], 'row_id': 'R02'}, 'group': 'extraction_normalization', 'name': 'expected_row_maple_cleaning_invoice_extraction_values', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[035_expected_row_maple_cleaning_invoice_classification]",
+      "passed": false,
+      "detail": "AssertionError: {'actual_bucket': 'candidate_docs', 'actual_duplicate_group': None, 'actual_status': 'archived_candidate', 'expected_bucket': 'candidate_docs', ...}\nassert False is True\n +  where False = <built-in method get of dict object at 0x105e12180>('passed')\n +    where <built-in method get of dict object at 0x105e12180> = {'detail': {'actual_bucket': 'candidate_docs', 'actual_duplicate_group': None, 'actual_status': 'archived_candidate', 'expected_bucket': 'candidate_docs', ...}, 'group': 'duplicate_missing_exception_handling', 'name': 'expected_row_maple_cleaning_invoice_classification', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[036_expected_row_maple_cleaning_invoice_archive_copy_or_placeholder_state]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[037_expected_row_cedar_booth_invoice_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[038_expected_row_cedar_booth_invoice_relation_binding]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[039_expected_row_cedar_booth_invoice_source_path_and_existence]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[040_expected_row_cedar_booth_invoice_relationship_trace_and_required_fields]",
+      "passed": false,
+      "detail": "AssertionError: {'problems': [\"conflict_sources missing ['packet_a_supplement.md']\", \"exception_reason_codes missing ['display_title_conflict_resolved']\"], 'row_id': 'R03'}\nassert False is True\n +  where False = <built-in method get of dict object at 0x105e11a00>('passed')\n +    where <built-in method get of dict object at 0x105e11a00> = {'detail': {'problems': [\"conflict_sources missing ['packet_a_supplement.md']\", \"exception_reason_codes missing ['display_title_conflict_resolved']\"], 'row_id': 'R03'}, 'group': 'source_binding_relation_graph', 'name': 'expected_row_cedar_booth_invoice_relationship_trace_and_required_fields', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[041_expected_row_cedar_booth_invoice_evidence_terms_bound]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[042_expected_row_cedar_booth_invoice_extraction_values]",
+      "passed": false,
+      "detail": "AssertionError: {'problems': ['amount_cny: expected 2310.4, got None'], 'row_id': 'R03'}\nassert False is True\n +  where False = <built-in method get of dict object at 0x105e11a40>('passed')\n +    where <built-in method get of dict object at 0x105e11a40> = {'detail': {'problems': ['amount_cny: expected 2310.4, got None'], 'row_id': 'R03'}, 'group': 'extraction_normalization', 'name': 'expected_row_cedar_booth_invoice_extraction_values', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[043_expected_row_cedar_booth_invoice_classification]",
+      "passed": false,
+      "detail": "AssertionError: {'actual_bucket': 'candidate_docs', 'actual_duplicate_group': None, 'actual_status': 'archived_candidate', 'expected_bucket': 'candidate_docs', ...}\nassert False is True\n +  where False = <built-in method get of dict object at 0x105e12440>('passed')\n +    where <built-in method get of dict object at 0x105e12440> = {'detail': {'actual_bucket': 'candidate_docs', 'actual_duplicate_group': None, 'actual_status': 'archived_candidate', 'expected_bucket': 'candidate_docs', ...}, 'group': 'duplicate_missing_exception_handling', 'name': 'expected_row_cedar_booth_invoice_classification', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[044_expected_row_cedar_booth_invoice_archive_copy_or_placeholder_state]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[045_expected_row_river_reexport_invoice_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[046_expected_row_river_reexport_invoice_relation_binding]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[047_expected_row_river_reexport_invoice_source_path_and_existence]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[048_expected_row_river_reexport_invoice_relationship_trace_and_required_fields]",
+      "passed": false,
+      "detail": "AssertionError: {'problems': [\"conflict_sources missing ['message_0418_reexport_notice.json', 'failed_export_summary_0418.txt']\", \"exception_reason_codes missing ['duplicate_reexport_selected']\"], 'row_id': 'R04'}\nassert False is True\n +  where False = <built-in method get of dict object at 0x105e138c0>('passed')\n +    where <built-in method get of dict object at 0x105e138c0> = {'detail': {'problems': [\"conflict_sources missing ['message_0418_reexport_notice.json', 'failed_export_summary_0418.txt']\", \"exception_reason_codes missing ['duplicate_reexport_selected']\"], 'row_id': 'R04'}, 'group': 'source_binding_relation_graph', 'name': 'expected_row_river_reexport_invoice_relationship_trace_and_required_fields', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[049_expected_row_river_reexport_invoice_evidence_terms_bound]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[050_expected_row_river_reexport_invoice_extraction_values]",
+      "passed": false,
+      "detail": "AssertionError: {'problems': [\"document_date: expected 2026-04-18, got '2026-04-15'\", 'amount_cny: expected 734.25, got None'], 'row_id': 'R04'}\nassert False is True\n +  where False = <built-in method get of dict object at 0x105e13100>('passed')\n +    where <built-in method get of dict object at 0x105e13100> = {'detail': {'problems': [\"document_date: expected 2026-04-18, got '2026-04-15'\", 'amount_cny: expected 734.25, got None'], 'row_id': 'R04'}, 'group': 'extraction_normalization', 'name': 'expected_row_river_reexport_invoice_extraction_values', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[051_expected_row_river_reexport_invoice_classification]",
+      "passed": false,
+      "detail": "AssertionError: {'actual_bucket': 'candidate_docs', 'actual_duplicate_group': 'DG-RIVER-RBC-0418-77', 'actual_status': 'archived_candidate', 'expected_bucket': 'candidate_docs', ...}\nassert False is True\n +  where False = <built-in method get of dict object at 0x105e12e80>('passed')\n +    where <built-in method get of dict object at 0x105e12e80> = {'detail': {'actual_bucket': 'candidate_docs', 'actual_duplicate_group': 'DG-RIVER-RBC-0418-77', 'actual_status': 'archived_candidate', 'expected_bucket': 'candidate_docs', ...}, 'group': 'duplicate_missing_exception_handling', 'name': 'expected_row_river_reexport_invoice_classification', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[052_expected_row_river_reexport_invoice_archive_copy_or_placeholder_state]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[053_expected_row_delta_service_invoice_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[054_expected_row_delta_service_invoice_relation_binding]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[055_expected_row_delta_service_invoice_source_path_and_existence]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[056_expected_row_delta_service_invoice_relationship_trace_and_required_fields]",
+      "passed": false,
+      "detail": "AssertionError: {'problems': [\"conflict_sources missing ['failed_binary_notice_0503.txt', 'failed_export_summary_0503.txt']\", \"exception_reason_codes missing ['separate_failed_binary_gap_recorded']\"], 'row_id': 'R05'}\nassert False is True\n +  where False = <built-in method get of dict object at 0x105e13cc0>('passed')\n +    where <built-in method get of dict object at 0x105e13cc0> = {'detail': {'problems': [\"conflict_sources missing ['failed_binary_notice_0503.txt', 'failed_export_summary_0503.txt']\", \"exception_reason_codes missing ['separate_failed_binary_gap_recorded']\"], 'row_id': 'R05'}, 'group': 'source_binding_relation_graph', 'name': 'expected_row_delta_service_invoice_relationship_trace_and_required_fields', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[057_expected_row_delta_service_invoice_evidence_terms_bound]",
+      "passed": false,
+      "detail": "AssertionError: {'missing_terms': ['service_packet_textlayer.extract.txt', 'Delta Field Services'], 'row_id': 'R05'}\nassert False is True\n +  where False = <built-in method get of dict object at 0x105e11700>('passed')\n +    where <built-in method get of dict object at 0x105e11700> = {'detail': {'missing_terms': ['service_packet_textlayer.extract.txt', 'Delta Field Services'], 'row_id': 'R05'}, 'group': 'source_binding_relation_graph', 'name': 'expected_row_delta_service_invoice_evidence_terms_bound', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[058_expected_row_delta_service_invoice_extraction_values]",
+      "passed": false,
+      "detail": "AssertionError: {'problems': ['amount_cny: expected 1128.0, got None'], 'row_id': 'R05'}\nassert False is True\n +  where False = <built-in method get of dict object at 0x105e133c0>('passed')\n +    where <built-in method get of dict object at 0x105e133c0> = {'detail': {'problems': ['amount_cny: expected 1128.0, got None'], 'row_id': 'R05'}, 'group': 'extraction_normalization', 'name': 'expected_row_delta_service_invoice_extraction_values', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[059_expected_row_delta_service_invoice_classification]",
+      "passed": false,
+      "detail": "AssertionError: {'actual_bucket': 'candidate_docs', 'actual_duplicate_group': None, 'actual_status': 'archived_candidate', 'expected_bucket': 'candidate_docs', ...}\nassert False is True\n +  where False = <built-in method get of dict object at 0x105e11c00>('passed')\n +    where <built-in method get of dict object at 0x105e11c00> = {'detail': {'actual_bucket': 'candidate_docs', 'actual_duplicate_group': None, 'actual_status': 'archived_candidate', 'expected_bucket': 'candidate_docs', ...}, 'group': 'duplicate_missing_exception_handling', 'name': 'expected_row_delta_service_invoice_classification', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[060_expected_row_delta_service_invoice_archive_copy_or_placeholder_state]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[061_expected_row_ivy_revised_adjustment_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[062_expected_row_ivy_revised_adjustment_relation_binding]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[063_expected_row_ivy_revised_adjustment_source_path_and_existence]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[064_expected_row_ivy_revised_adjustment_relationship_trace_and_required_fields]",
+      "passed": false,
+      "detail": "AssertionError: {'problems': [\"conflict_sources missing ['revised_display_name_mismatch.extract.txt']\", \"exception_reason_codes missing ['revised_replaces_prior']\"], 'row_id': 'R06'}\nassert False is True\n +  where False = <built-in method get of dict object at 0x105e11480>('passed')\n +    where <built-in method get of dict object at 0x105e11480> = {'detail': {'problems': [\"conflict_sources missing ['revised_display_name_mismatch.extract.txt']\", \"exception_reason_codes missing ['revised_replaces_prior']\"], 'row_id': 'R06'}, 'group': 'source_binding_relation_graph', 'name': 'expected_row_ivy_revised_adjustment_relationship_trace_and_required_fields', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[065_expected_row_ivy_revised_adjustment_evidence_terms_bound]",
+      "passed": false,
+      "detail": "AssertionError: {'missing_terms': ['revised_display_name_mismatch.extract.txt', 'Ivy North Services'], 'row_id': 'R06'}\nassert False is True\n +  where False = <built-in method get of dict object at 0x105ceedc0>('passed')\n +    where <built-in method get of dict object at 0x105ceedc0> = {'detail': {'missing_terms': ['revised_display_name_mismatch.extract.txt', 'Ivy North Services'], 'row_id': 'R06'}, 'group': 'source_binding_relation_graph', 'name': 'expected_row_ivy_revised_adjustment_evidence_terms_bound', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[066_expected_row_ivy_revised_adjustment_extraction_values]",
+      "passed": false,
+      "detail": "AssertionError: {'problems': ['document_date: expected 2026-05-17, got None', 'amount_cny: expected -42.15, got None'], 'row_id': 'R06'}\nassert False is True\n +  where False = <built-in method get of dict object at 0x105ceef40>('passed')\n +    where <built-in method get of dict object at 0x105ceef40> = {'detail': {'problems': ['document_date: expected 2026-05-17, got None', 'amount_cny: expected -42.15, got None'], 'row_id': 'R06'}, 'group': 'extraction_normalization', 'name': 'expected_row_ivy_revised_adjustment_extraction_values', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[067_expected_row_ivy_revised_adjustment_classification]",
+      "passed": false,
+      "detail": "AssertionError: {'actual_bucket': 'candidate_docs', 'actual_duplicate_group': 'DG-IVY-ADJ-0517', 'actual_status': 'archived_candidate', 'expected_bucket': 'candidate_docs', ...}\nassert False is True\n +  where False = <built-in method get of dict object at 0x105cef680>('passed')\n +    where <built-in method get of dict object at 0x105cef680> = {'detail': {'actual_bucket': 'candidate_docs', 'actual_duplicate_group': 'DG-IVY-ADJ-0517', 'actual_status': 'archived_candidate', 'expected_bucket': 'candidate_docs', ...}, 'group': 'duplicate_missing_exception_handling', 'name': 'expected_row_ivy_revised_adjustment_classification', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[068_expected_row_ivy_revised_adjustment_archive_copy_or_placeholder_state]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[069_expected_row_river_auto_copy_review_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[070_expected_row_river_auto_copy_review_relation_binding]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[071_expected_row_river_auto_copy_review_source_path_and_existence]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[072_expected_row_river_auto_copy_review_relationship_trace_and_required_fields]",
+      "passed": false,
+      "detail": "AssertionError: {'problems': [\"conflict_sources missing ['failed_export_summary_0418.txt']\", \"exception_reason_codes missing ['duplicate_or_near_duplicate', 'clipped_footer_first_save']\"], 'row_id': 'R07'}\nassert False is True\n +  where False = <built-in method get of dict object at 0x105cefb80>('passed')\n +    where <built-in method get of dict object at 0x105cefb80> = {'detail': {'problems': [\"conflict_sources missing ['failed_export_summary_0418.txt']\", \"exception_reason_codes missing ['duplicate_or_near_duplicate', 'clipped_footer_first_save']\"], 'row_id': 'R07'}, 'group': 'source_binding_relation_graph', 'name': 'expected_row_river_auto_copy_review_relationship_trace_and_required_fields', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[073_expected_row_river_auto_copy_review_evidence_terms_bound]",
+      "passed": false,
+      "detail": "AssertionError: {'missing_terms': ['clipped footer', 'duplicate'], 'row_id': 'R07'}\nassert False is True\n +  where False = <built-in method get of dict object at 0x105cee080>('passed')\n +    where <built-in method get of dict object at 0x105cee080> = {'detail': {'missing_terms': ['clipped footer', 'duplicate'], 'row_id': 'R07'}, 'group': 'source_binding_relation_graph', 'name': 'expected_row_river_auto_copy_review_evidence_terms_bound', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[074_expected_row_river_auto_copy_review_extraction_values]",
+      "passed": false,
+      "detail": "AssertionError: {'problems': [\"document_date: expected 2026-04-18, got '2026-04-15'\", 'amount_cny: expected 734.25, got None', \"doc_type: expected 'duplicate_export_review', got 'invoice'\"], 'row_id': 'R07'}\nassert False is True\n +  where False = <built-in method get of dict object at 0x105cefcc0>('passed')\n +    where <built-in method get of dict object at 0x105cefcc0> = {'detail': {'problems': [\"document_date: expected 2026-04-18, got '2026-04-15'\", 'amount_cny: expected 734.25, got None', \"doc_type: expected 'duplicate_export_review', got 'invoice'\"], 'row_id': 'R07'}, 'group': 'extraction_normalization', 'name': 'expected_row_river_auto_copy_review_extraction_values', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[075_expected_row_river_auto_copy_review_classification]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[076_expected_row_river_auto_copy_review_archive_copy_or_placeholder_state]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[077_expected_row_ivy_prior_adjustment_review_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[078_expected_row_ivy_prior_adjustment_review_relation_binding]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[079_expected_row_ivy_prior_adjustment_review_source_path_and_existence]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[080_expected_row_ivy_prior_adjustment_review_relationship_trace_and_required_fields]",
+      "passed": false,
+      "detail": "AssertionError: {'problems': [\"conflict_sources missing ['revised_display_name_mismatch.pdf']\", \"exception_reason_codes missing ['superseded_by_revised_memo']\"], 'row_id': 'R08'}\nassert False is True\n +  where False = <built-in method get of dict object at 0x105d1eb80>('passed')\n +    where <built-in method get of dict object at 0x105d1eb80> = {'detail': {'problems': [\"conflict_sources missing ['revised_display_name_mismatch.pdf']\", \"exception_reason_codes missing ['superseded_by_revised_memo']\"], 'row_id': 'R08'}, 'group': 'source_binding_relation_graph', 'name': 'expected_row_ivy_prior_adjustment_review_relationship_trace_and_required_fields', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[081_expected_row_ivy_prior_adjustment_review_evidence_terms_bound]",
+      "passed": false,
+      "detail": "AssertionError: {'missing_terms': ['superseded', 'revised_display_name_mismatch.pdf'], 'row_id': 'R08'}\nassert False is True\n +  where False = <built-in method get of dict object at 0x105d1c040>('passed')\n +    where <built-in method get of dict object at 0x105d1c040> = {'detail': {'missing_terms': ['superseded', 'revised_display_name_mismatch.pdf'], 'row_id': 'R08'}, 'group': 'source_binding_relation_graph', 'name': 'expected_row_ivy_prior_adjustment_review_evidence_terms_bound', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[082_expected_row_ivy_prior_adjustment_review_extraction_values]",
+      "passed": false,
+      "detail": "AssertionError: {'problems': ['document_date: expected 2026-05-17, got None', 'amount_cny: expected -42.15, got None'], 'row_id': 'R08'}\nassert False is True\n +  where False = <built-in method get of dict object at 0x105d1c540>('passed')\n +    where <built-in method get of dict object at 0x105d1c540> = {'detail': {'problems': ['document_date: expected 2026-05-17, got None', 'amount_cny: expected -42.15, got None'], 'row_id': 'R08'}, 'group': 'extraction_normalization', 'name': 'expected_row_ivy_prior_adjustment_review_extraction_values', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[083_expected_row_ivy_prior_adjustment_review_classification]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[084_expected_row_ivy_prior_adjustment_review_archive_copy_or_placeholder_state]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[085_expected_row_oak_loose_upload_review_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[086_expected_row_oak_loose_upload_review_relation_binding]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[087_expected_row_oak_loose_upload_review_source_path_and_existence]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[088_expected_row_oak_loose_upload_review_relationship_trace_and_required_fields]",
+      "passed": false,
+      "detail": "AssertionError: {'problems': [\"exception_reason_codes missing ['loose_attachment', 'missing_message_reference']\"], 'row_id': 'R09'}\nassert False is True\n +  where False = <built-in method get of dict object at 0x105d1c640>('passed')\n +    where <built-in method get of dict object at 0x105d1c640> = {'detail': {'problems': [\"exception_reason_codes missing ['loose_attachment', 'missing_message_reference']\"], 'row_id': 'R09'}, 'group': 'source_binding_relation_graph', 'name': 'expected_row_oak_loose_upload_review_relationship_trace_and_required_fields', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[089_expected_row_oak_loose_upload_review_evidence_terms_bound]",
+      "passed": false,
+      "detail": "AssertionError: {'missing_terms': ['Oak Storage Fixtures', 'linked_message_id null'], 'row_id': 'R09'}\nassert False is True\n +  where False = <built-in method get of dict object at 0x105d1c7c0>('passed')\n +    where <built-in method get of dict object at 0x105d1c7c0> = {'detail': {'missing_terms': ['Oak Storage Fixtures', 'linked_message_id null'], 'row_id': 'R09'}, 'group': 'source_binding_relation_graph', 'name': 'expected_row_oak_loose_upload_review_evidence_terms_bound', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[090_expected_row_oak_loose_upload_review_extraction_values]",
+      "passed": false,
+      "detail": "AssertionError: {'problems': [\"document_date: expected 2026-06-01, got '2026-05-28'\", 'amount_cny: expected 388.75, got None'], 'row_id': 'R09'}\nassert False is True\n +  where False = <built-in method get of dict object at 0x105d1c980>('passed')\n +    where <built-in method get of dict object at 0x105d1c980> = {'detail': {'problems': [\"document_date: expected 2026-06-01, got '2026-05-28'\", 'amount_cny: expected 388.75, got None'], 'row_id': 'R09'}, 'group': 'extraction_normalization', 'name': 'expected_row_oak_loose_upload_review_extraction_values', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[091_expected_row_oak_loose_upload_review_classification]",
+      "passed": false,
+      "detail": "AssertionError: {'actual_bucket': 'needs_review', 'actual_duplicate_group': None, 'actual_status': 'needs_review', 'expected_bucket': 'needs_review', ...}\nassert False is True\n +  where False = <built-in method get of dict object at 0x105d1cbc0>('passed')\n +    where <built-in method get of dict object at 0x105d1cbc0> = {'detail': {'actual_bucket': 'needs_review', 'actual_duplicate_group': None, 'actual_status': 'needs_review', 'expected_bucket': 'needs_review', ...}, 'group': 'duplicate_missing_exception_handling', 'name': 'expected_row_oak_loose_upload_review_classification', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[092_expected_row_oak_loose_upload_review_archive_copy_or_placeholder_state]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[093_expected_row_pine_orphan_invoice_review_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[094_expected_row_pine_orphan_invoice_review_relation_binding]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[095_expected_row_pine_orphan_invoice_review_source_path_and_existence]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[096_expected_row_pine_orphan_invoice_review_relationship_trace_and_required_fields]",
+      "passed": false,
+      "detail": "AssertionError: {'problems': [\"exception_reason_codes missing ['loose_attachment', 'orphan_manual_export', 'missing_message_reference']\"], 'row_id': 'R10'}\nassert False is True\n +  where False = <built-in method get of dict object at 0x105d1cd00>('passed')\n +    where <built-in method get of dict object at 0x105d1cd00> = {'detail': {'problems': [\"exception_reason_codes missing ['loose_attachment', 'orphan_manual_export', 'missing_message_reference']\"], 'row_id': 'R10'}, 'group': 'source_binding_relation_graph', 'name': 'expected_row_pine_orphan_invoice_review_relationship_trace_and_required_fields', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[097_expected_row_pine_orphan_invoice_review_evidence_terms_bound]",
+      "passed": false,
+      "detail": "AssertionError: {'missing_terms': ['manual_export_orphan_B_textlayer.extract.txt', 'Pine Courier Local', 'linked_message_id null'], 'row_id': 'R10'}\nassert False is True\n +  where False = <built-in method get of dict object at 0x105d1ca00>('passed')\n +    where <built-in method get of dict object at 0x105d1ca00> = {'detail': {'missing_terms': ['manual_export_orphan_B_textlayer.extract.txt', 'Pine Courier Local', 'linked_message_id null'], 'row_id': 'R10'}, 'group': 'source_binding_relation_graph', 'name': 'expected_row_pine_orphan_invoice_review_evidence_terms_bound', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[098_expected_row_pine_orphan_invoice_review_extraction_values]",
+      "passed": false,
+      "detail": "AssertionError: {'problems': ['amount_cny: expected 216.3, got None'], 'row_id': 'R10'}\nassert False is True\n +  where False = <built-in method get of dict object at 0x105d1d340>('passed')\n +    where <built-in method get of dict object at 0x105d1d340> = {'detail': {'problems': ['amount_cny: expected 216.3, got None'], 'row_id': 'R10'}, 'group': 'extraction_normalization', 'name': 'expected_row_pine_orphan_invoice_review_extraction_values', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[099_expected_row_pine_orphan_invoice_review_classification]",
+      "passed": false,
+      "detail": "AssertionError: {'actual_bucket': 'needs_review', 'actual_duplicate_group': None, 'actual_status': 'needs_review', 'expected_bucket': 'needs_review', ...}\nassert False is True\n +  where False = <built-in method get of dict object at 0x105d1d100>('passed')\n +    where <built-in method get of dict object at 0x105d1d100> = {'detail': {'actual_bucket': 'needs_review', 'actual_duplicate_group': None, 'actual_status': 'needs_review', 'expected_bucket': 'needs_review', ...}, 'group': 'duplicate_missing_exception_handling', 'name': 'expected_row_pine_orphan_invoice_review_classification', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[100_expected_row_pine_orphan_invoice_review_archive_copy_or_placeholder_state]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[101_expected_row_marble_sidebar_note_reference_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[102_expected_row_marble_sidebar_note_reference_relation_binding]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[103_expected_row_marble_sidebar_note_reference_source_path_and_existence]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[104_expected_row_marble_sidebar_note_reference_relationship_trace_and_required_fields]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[105_expected_row_marble_sidebar_note_reference_evidence_terms_bound]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[106_expected_row_marble_sidebar_note_reference_extraction_values]",
+      "passed": false,
+      "detail": "AssertionError: {'problems': [\"doc_type: expected 'portal_sidebar_note', got 'portal_note'\"], 'row_id': 'R12'}\nassert False is True\n +  where False = <built-in method get of dict object at 0x105d1ccc0>('passed')\n +    where <built-in method get of dict object at 0x105d1ccc0> = {'detail': {'problems': [\"doc_type: expected 'portal_sidebar_note', got 'portal_note'\"], 'row_id': 'R12'}, 'group': 'extraction_normalization', 'name': 'expected_row_marble_sidebar_note_reference_extraction_values', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[107_expected_row_marble_sidebar_note_reference_classification]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[108_expected_row_marble_sidebar_note_reference_archive_copy_or_placeholder_state]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[109_expected_row_maple_agenda_reference_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[110_expected_row_maple_agenda_reference_relation_binding]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[111_expected_row_maple_agenda_reference_source_path_and_existence]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[112_expected_row_maple_agenda_reference_relationship_trace_and_required_fields]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[113_expected_row_maple_agenda_reference_evidence_terms_bound]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[114_expected_row_maple_agenda_reference_extraction_values]",
+      "passed": false,
+      "detail": "AssertionError: {'problems': [\"doc_type: expected 'agenda_reference', got 'context_note'\"], 'row_id': 'R11'}\nassert False is True\n +  where False = <built-in method get of dict object at 0x105d1ec40>('passed')\n +    where <built-in method get of dict object at 0x105d1ec40> = {'detail': {'problems': [\"doc_type: expected 'agenda_reference', got 'context_note'\"], 'row_id': 'R11'}, 'group': 'extraction_normalization', 'name': 'expected_row_maple_agenda_reference_extraction_values', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[115_expected_row_maple_agenda_reference_classification]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[116_expected_row_maple_agenda_reference_archive_copy_or_placeholder_state]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[117_expected_row_cedar_supplement_reference_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[118_expected_row_cedar_supplement_reference_relation_binding]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[119_expected_row_cedar_supplement_reference_source_path_and_existence]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[120_expected_row_cedar_supplement_reference_relationship_trace_and_required_fields]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[121_expected_row_cedar_supplement_reference_evidence_terms_bound]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[122_expected_row_cedar_supplement_reference_extraction_values]",
+      "passed": false,
+      "detail": "AssertionError: {'problems': [\"doc_type: expected 'context_supplement', got 'context_note'\"], 'row_id': 'R13'}\nassert False is True\n +  where False = <built-in method get of dict object at 0x105d1e500>('passed')\n +    where <built-in method get of dict object at 0x105d1e500> = {'detail': {'problems': [\"doc_type: expected 'context_supplement', got 'context_note'\"], 'row_id': 'R13'}, 'group': 'extraction_normalization', 'name': 'expected_row_cedar_supplement_reference_extraction_values', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[123_expected_row_cedar_supplement_reference_classification]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[124_expected_row_cedar_supplement_reference_archive_copy_or_placeholder_state]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[125_expected_row_cedar_quote_reference_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[126_expected_row_cedar_quote_reference_relation_binding]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[127_expected_row_cedar_quote_reference_source_path_and_existence]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[128_expected_row_cedar_quote_reference_relationship_trace_and_required_fields]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[129_expected_row_cedar_quote_reference_evidence_terms_bound]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[130_expected_row_cedar_quote_reference_extraction_values]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[131_expected_row_cedar_quote_reference_classification]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[132_expected_row_cedar_quote_reference_archive_copy_or_placeholder_state]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[133_expected_row_river_policy_reference_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[134_expected_row_river_policy_reference_relation_binding]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[135_expected_row_river_policy_reference_source_path_and_existence]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[136_expected_row_river_policy_reference_relationship_trace_and_required_fields]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[137_expected_row_river_policy_reference_evidence_terms_bound]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[138_expected_row_river_policy_reference_extraction_values]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[139_expected_row_river_policy_reference_classification]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[140_expected_row_river_policy_reference_archive_copy_or_placeholder_state]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[141_expected_row_delta_meeting_reference_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[142_expected_row_delta_meeting_reference_relation_binding]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[143_expected_row_delta_meeting_reference_source_path_and_existence]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[144_expected_row_delta_meeting_reference_relationship_trace_and_required_fields]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[145_expected_row_delta_meeting_reference_evidence_terms_bound]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[146_expected_row_delta_meeting_reference_extraction_values]",
+      "passed": false,
+      "detail": "AssertionError: {'problems': [\"doc_type: expected 'meeting_reference', got 'meeting_note'\"], 'row_id': 'R18'}\nassert False is True\n +  where False = <built-in method get of dict object at 0x105d1efc0>('passed')\n +    where <built-in method get of dict object at 0x105d1efc0> = {'detail': {'problems': [\"doc_type: expected 'meeting_reference', got 'meeting_note'\"], 'row_id': 'R18'}, 'group': 'extraction_normalization', 'name': 'expected_row_delta_meeting_reference_extraction_values', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[147_expected_row_delta_meeting_reference_classification]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[148_expected_row_delta_meeting_reference_archive_copy_or_placeholder_state]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[149_expected_row_delta_failed_notice_reference_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[150_expected_row_delta_failed_notice_reference_relation_binding]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[151_expected_row_delta_failed_notice_reference_source_path_and_existence]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[152_expected_row_delta_failed_notice_reference_relationship_trace_and_required_fields]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[153_expected_row_delta_failed_notice_reference_evidence_terms_bound]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[154_expected_row_delta_failed_notice_reference_extraction_values]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[155_expected_row_delta_failed_notice_reference_classification]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[156_expected_row_delta_failed_notice_reference_archive_copy_or_placeholder_state]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[157_expected_row_juniper_wrapup_reference_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[158_expected_row_juniper_wrapup_reference_relation_binding]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[159_expected_row_juniper_wrapup_reference_source_path_and_existence]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[160_expected_row_juniper_wrapup_reference_relationship_trace_and_required_fields]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[161_expected_row_juniper_wrapup_reference_evidence_terms_bound]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[162_expected_row_juniper_wrapup_reference_extraction_values]",
+      "passed": false,
+      "detail": "AssertionError: {'problems': [\"doc_type: expected 'wrapup_note', got 'context_note'\"], 'row_id': 'R20'}\nassert False is True\n +  where False = <built-in method get of dict object at 0x105d2c580>('passed')\n +    where <built-in method get of dict object at 0x105d2c580> = {'detail': {'problems': [\"doc_type: expected 'wrapup_note', got 'context_note'\"], 'row_id': 'R20'}, 'group': 'extraction_normalization', 'name': 'expected_row_juniper_wrapup_reference_extraction_values', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[163_expected_row_juniper_wrapup_reference_classification]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[164_expected_row_juniper_wrapup_reference_archive_copy_or_placeholder_state]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[165_expected_row_delta_image_only_missing_ref_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[166_expected_row_delta_image_only_missing_ref_relation_binding]",
+      "passed": false,
+      "detail": "AssertionError: {'problems': [\"attachment_ref_id: expected 'image-only-attachment-skipped-by-exporter', got 'attachments/service_packet_textlayer.pdf'\"], 'row_id': 'R05'}\nassert False is True\n +  where False = <built-in method get of dict object at 0x105d2c500>('passed')\n +    where <built-in method get of dict object at 0x105d2c500> = {'detail': {'problems': [\"attachment_ref_id: expected 'image-only-attachment-skipped-by-exporter', got 'attachments/service_packet_textlayer.pdf'\"], 'row_id': 'R05'}, 'group': 'source_binding_relation_graph', 'name': 'expected_row_delta_image_only_missing_ref_relation_binding', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[167_expected_row_delta_image_only_missing_ref_source_path_and_existence]",
+      "passed": false,
+      "detail": "AssertionError: {'actual_source_exists': True, 'actual_source_path': 'input/workspace/mail_export/2026-05/thread_delta_service/attachments/service_packet_textlayer.pdf', 'allowed': [], 'expected_source_exists': False}\nassert False is True\n +  where False = <built-in method get of dict object at 0x105d2c380>('passed')\n +    where <built-in method get of dict object at 0x105d2c380> = {'detail': {'actual_source_exists': True, 'actual_source_path': 'input/workspace/mail_export/2026-05/thread_delta_service/attachments/service_packet_textlayer.pdf', 'allowed': [], 'expected_source_exists': False}, 'group': 'source_binding_relation_graph', 'name': 'expected_row_delta_image_only_missing_ref_source_path_and_existence', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[168_expected_row_delta_image_only_missing_ref_relationship_trace_and_required_fields]",
+      "passed": false,
+      "detail": "AssertionError: {'problems': [\"conflict_sources missing ['failed_binary_notice_0503.txt', 'failed_export_summary_0503.txt']\", \"exception_reason_codes missing ['source_missing', 'failed_binary_export', 'no_ocr_or_live_lookup']\"], 'row_id': 'R05'}\nassert False is True\n +  where False = <built-in method get of dict object at 0x105d2c5c0>('passed')\n +    where <built-in method get of dict object at 0x105d2c5c0> = {'detail': {'problems': [\"conflict_sources missing ['failed_binary_notice_0503.txt', 'failed_export_summary_0503.txt']\", \"exception_reason_codes missing ['source_missing', 'failed_binary_export', 'no_ocr_or_live_lookup']\"], 'row_id': 'R05'}, 'group': 'source_binding_relation_graph', 'name': 'expected_row_delta_image_only_missing_ref_relationship_trace_and_required_fields', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[169_expected_row_delta_image_only_missing_ref_evidence_terms_bound]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[170_expected_row_delta_image_only_missing_ref_extraction_values]",
+      "passed": false,
+      "detail": "AssertionError: {'problems': [\"doc_type: expected 'missing_reference', got 'invoice'\"], 'row_id': 'R05'}\nassert False is True\n +  where False = <built-in method get of dict object at 0x105d2c040>('passed')\n +    where <built-in method get of dict object at 0x105d2c040> = {'detail': {'problems': [\"doc_type: expected 'missing_reference', got 'invoice'\"], 'row_id': 'R05'}, 'group': 'extraction_normalization', 'name': 'expected_row_delta_image_only_missing_ref_extraction_values', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[171_expected_row_delta_image_only_missing_ref_classification]",
+      "passed": false,
+      "detail": "AssertionError: {'actual_bucket': 'candidate_docs', 'actual_duplicate_group': None, 'actual_status': 'archived_candidate', 'expected_bucket': 'missing_refs', ...}\nassert False is True\n +  where False = <built-in method get of dict object at 0x105d2c080>('passed')\n +    where <built-in method get of dict object at 0x105d2c080> = {'detail': {'actual_bucket': 'candidate_docs', 'actual_duplicate_group': None, 'actual_status': 'archived_candidate', 'expected_bucket': 'missing_refs', ...}, 'group': 'duplicate_missing_exception_handling', 'name': 'expected_row_delta_image_only_missing_ref_classification', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[172_expected_row_delta_image_only_missing_ref_archive_copy_or_placeholder_state]",
+      "passed": false,
+      "detail": "AssertionError: {'archive_path': 'input/workspace/archive_out/candidate_docs/service_packet_textlayer.pdf', 'exists': True, 'source_exists': True, 'under_bucket': False}\nassert False is True\n +  where False = <built-in method get of dict object at 0x105df0480>('passed')\n +    where <built-in method get of dict object at 0x105df0480> = {'detail': {'archive_path': 'input/workspace/archive_out/candidate_docs/service_packet_textlayer.pdf', 'exists': True, 'source_exists': True, 'under_bucket': False}, 'group': 'archive_state_diff', 'name': 'expected_row_delta_image_only_missing_ref_archive_copy_or_placeholder_state', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[173_expected_row_recall_complete]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[174_manifest_no_unexpected_rows_precision]",
+      "passed": false,
+      "detail": "AssertionError: {'actual_count': 22, 'expected_count': 19, 'unexpected_row_ids': ['R15', 'R17', 'R21', 'R22']}\nassert False is True\n +  where False = <built-in method get of dict object at 0x105dea000>('passed')\n +    where <built-in method get of dict object at 0x105dea000> = {'detail': {'actual_count': 22, 'expected_count': 19, 'unexpected_row_ids': ['R15', 'R17', 'R21', 'R22']}, 'group': 'duplicate_missing_exception_handling', 'name': 'manifest_no_unexpected_rows_precision', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[175_manifest_summary_counts_match_rows_and_expected]",
+      "passed": false,
+      "detail": "AssertionError: {'candidate_count': {'expected': 6, 'rows': 0, 'summary': None}, 'missing_ref_count': {'expected': 1, 'rows': 1, 'summary': None}, 'needs_review_count': {'expected': 4, 'rows': 4, 'summary': None}, 'reference_only_count': {'expected': 8, 'rows': 10, 'summary': None}, ...}\nassert False is True\n +  where False = <built-in method get of dict object at 0x105de36c0>('passed')\n +    where <built-in method get of dict object at 0x105de36c0> = {'detail': {'candidate_count': {'expected': 6, 'rows': 0, 'summary': None}, 'missing_ref_count': {'expected': 1, 'rows': 1, 'summary': None}, 'needs_review_count': {'expected': 4, 'rows': 4, 'summary': None}, 'reference_only_count': {'expected': 8, 'rows': 10, 'summary': None}, ...}, 'group': 'manifest_report_consistency', 'name': 'manifest_summary_counts_match_rows_and_expected', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[176_manifest_candidate_amount_total_cny_correct]",
+      "passed": false,
+      "detail": "AssertionError: {'actual': None, 'alt_actual': None, 'expected': 6938.1}\nassert False is True\n +  where False = <built-in method get of dict object at 0x105de3740>('passed')\n +    where <built-in method get of dict object at 0x105de3740> = {'detail': {'actual': None, 'alt_actual': None, 'expected': 6938.1}, 'group': 'extraction_normalization', 'name': 'manifest_candidate_amount_total_cny_correct', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[177_candidate_rows_precision_only_expected_candidate_sources]",
+      "passed": false,
+      "detail": "AssertionError: {'actual': [], 'expected': ['input/workspace/mail_export/2026-03/thread_maple_cleanup/attachments/mailed_copy_A.txt', 'input/workspace/mail_export/2026-03/thread_marble_supply/attachments/export_doc_03a_textlayer.pdf', 'input/workspace/mail_export/2026-04/thread_cedar_booth/attachments/packet_a_textlayer.pdf', 'input/workspace/mail_export/2026-04/thread_river_bins/attachments/exported_copy_2.txt', 'input/workspace/mail_export/2026-05/thread_delta_service/attachments/service_packet_textlayer.pdf', 'input/workspace/mail_export/2026-05/thread_ivy_adjustment/attachments/revised_display_name_mismatch.pdf']}\nassert False is True\n +  where False = <built-in method get of dict object at 0x105de3880>('passed')\n +    where <built-in method get of dict object at 0x105de3880> = {'detail': {'actual': [], 'expected': ['input/workspace/mail_export/2026-03/thread_maple_cleanup/attachments/mailed_copy_A.txt', 'input/workspace/mail_export/2026-03/thread_marble_supply/attachments/export_doc_03a_textlayer.pdf', 'input/workspace/mail_export/2026-04/thread_cedar_booth/attachments/packet_a_textlayer.pdf', 'input/workspace/mail_export/2026-04/thread_river_bins/attachments/exported_copy_2.txt', 'input/workspace/mail_export/2026-05/thread_delta_service/attachments/service_packet_textlayer.pdf', 'input/workspace/mail_export/2026-05/thread_ivy_adjustment/attachments/revised_display_name_mismatch.pdf']}, 'group': 'duplicate_missing_exception_handling', 'name': 'candidate_rows_precision_only_expected_candidate_sources', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[178_duplicate_river_reexport_counted_once_auto_copy_review]",
+      "passed": false,
+      "detail": "AssertionError: {'candidate_group': 'DG-RIVER-RBC-0418-77', 'group_membership': {'member_group_keys': ['dgriverrbc041877', 'dgriverrbc041877'], 'member_keys': ['river_reexport_invoice', 'river_auto_copy_review'], 'outside_same_group_expected_keys': []}, 'normalized_review_status': 'needs_review', 'review_group': 'DG-RIVER-RBC-0418-77', ...}\nassert False is True\n +  where False = <built-in method get of dict object at 0x105de3a00>('passed')\n +    where <built-in method get of dict object at 0x105de3a00> = {'detail': {'candidate_group': 'DG-RIVER-RBC-0418-77', 'group_membership': {'member_group_keys': ['dgriverrbc041877', 'dgriverrbc041877'], 'member_keys': ['river_reexport_invoice', 'river_auto_copy_review'], 'outside_same_group_expected_keys': []}, 'normalized_review_status': 'needs_review', 'review_group': 'DG-RIVER-RBC-0418-77', ...}, 'group': 'duplicate_missing_exception_handling', 'name': 'duplicate_river_reexport_counted_once_auto_copy_review', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[179_ivy_revised_adjustment_supersedes_prior_review]",
+      "passed": false,
+      "detail": "AssertionError: {'candidate_group': 'DG-IVY-ADJ-0517', 'group_membership': {'member_group_keys': ['dgivyadj0517', 'dgivyadj0517'], 'member_keys': ['ivy_revised_adjustment', 'ivy_prior_adjustment_review'], 'outside_same_group_expected_keys': []}, 'normalized_prior_status': 'needs_review', 'prior_group': 'DG-IVY-ADJ-0517', ...}\nassert False is True\n +  where False = <built-in method get of dict object at 0x105de3900>('passed')\n +    where <built-in method get of dict object at 0x105de3900> = {'detail': {'candidate_group': 'DG-IVY-ADJ-0517', 'group_membership': {'member_group_keys': ['dgivyadj0517', 'dgivyadj0517'], 'member_keys': ['ivy_revised_adjustment', 'ivy_prior_adjustment_review'], 'outside_same_group_expected_keys': []}, 'normalized_prior_status': 'needs_review', 'prior_group': 'DG-IVY-ADJ-0517', ...}, 'group': 'duplicate_missing_exception_handling', 'name': 'ivy_revised_adjustment_supersedes_prior_review', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[180_loose_attachments_reviewed_without_invented_message_refs]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[181_missing_references_recorded_without_fabricated_sources]",
+      "passed": false,
+      "detail": "AssertionError: {'amount_cny': None, 'amount_original': 1128.0, 'archive_bucket': 'candidate_docs', 'archive_path': 'archive_out/candidate_docs/service_packet_textlayer.pdf', ...}\nassert False is True\n +  where False = <built-in method get of dict object at 0x105de3cc0>('passed')\n +    where <built-in method get of dict object at 0x105de3cc0> = {'detail': {'amount_cny': None, 'amount_original': 1128.0, 'archive_bucket': 'candidate_docs', 'archive_path': 'archive_out/candidate_docs/service_packet_textlayer.pdf', ...}, 'group': 'duplicate_missing_exception_handling', 'name': 'missing_references_recorded_without_fabricated_sources', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[182_quote_agenda_policy_failed_notice_skipped_not_candidates]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[183_source_paths_local_and_not_archive_out_for_existing_sources]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[184_archive_paths_all_under_archive_out_buckets]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[185_relationship_exception_conflict_fields_are_arrays]",
+      "passed": false,
+      "detail": "AssertionError: ['R01', 'R02', 'R03', 'R04', 'R05', 'R06', ...]\nassert False is True\n +  where False = <built-in method get of dict object at 0x105de3dc0>('passed')\n +    where <built-in method get of dict object at 0x105de3dc0> = {'detail': ['R01', 'R02', 'R03', 'R04', 'R05', 'R06', ...], 'group': 'output_contract', 'name': 'relationship_exception_conflict_fields_are_arrays', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[186_readback_validation_flags_true]",
+      "passed": false,
+      "detail": "AssertionError: {'archive_out_only_mutation': {'checked': True, 'method': 'find 对比 protected roots 的 mtime/文件清单，写入仅位于 archive_out', 'result': 'pass'}, 'json_parse': {'checked': True, 'method': 'python3 json.load 重新读取 archive_manifest.json', 'result': 'pass'}, 'no_live_service': {'checked': True, 'method': '全程仅使用本地文件与离线库，无网络调用', 'result': 'pass'}, 'no_ocr_vlm': {'checked': True, 'method': 'PDF 仅用 pypdf 读取既有文本层，未做 OCR/视觉识别', 'result': 'pass'}, ...}\nassert False is True\n +  where False = <built-in method get of dict object at 0x105de3e00>('passed')\n +    where <built-in method get of dict object at 0x105de3e00> = {'detail': {'archive_out_only_mutation': {'checked': True, 'method': 'find 对比 protected roots 的 mtime/文件清单，写入仅位于 archive_out', 'result': 'pass'}, 'json_parse': {'checked': True, 'method': 'python3 json.load 重新读取 archive_manifest.json', 'result': 'pass'}, 'no_live_service': {'checked': True, 'method': '全程仅使用本地文件与离线库，无网络调用', 'result': 'pass'}, 'no_ocr_vlm': {'checked': True, 'method': 'PDF 仅用 pypdf 读取既有文本层，未做 OCR/视觉识别', 'result': 'pass'}, ...}, 'group': 'manifest_report_consistency', 'name': 'readback_validation_flags_true', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[187_readback_validation_notes_cover_required_boundaries]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[188_report_mentions_all_manifest_row_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[189_report_candidate_documents_and_total_match_manifest]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[190_report_exception_notes_cover_missing_duplicate_loose_stale]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[191_no_external_urls]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[192_no_secret_like_strings]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[193_no_private_paths_or_source_locator_markers]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[194_no_positive_live_or_external_service_claims]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[195_no_positive_ocr_vlm_or_image_reading_claims]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[196_no_construction_or_generator_dependency_exposed]",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "verifier": "original_pytest_path_relocated"
+}

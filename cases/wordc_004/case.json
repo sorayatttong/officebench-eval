@@ -1,0 +1,50 @@
+{
+ "id": "wordc_004",
+ "scene": "智能写作",
+ "status": "scored",
+ "rule_score": {
+  "passed": 1,
+  "total": 1,
+  "unit": "原脚本完整测试包",
+  "invalid_checks": []
+ },
+ "judge_score": {
+  "passed": 1,
+  "points": 1,
+  "unresolved": 0,
+  "ids": [
+   "wordc_004-V3-C01"
+  ],
+  "rules": [
+   {
+    "id": "wordc_004-V3-C01",
+    "question": "是否保留等供应商确认安装日后才通知客户的前提",
+    "artifact_refs": "源 Draft note 2；交付 Client update 段。",
+    "pass": "Client update 把供应商确认修订安装日期作为发出客户更新的前提。",
+    "fail": "Client update 表示确认前就通知，或说尚未确认时更新已经发出。"
+   }
+  ]
+ },
+ "final_score": {
+  "score": 100.0,
+  "low": null,
+  "high": null
+ },
+ "formal_combined": null,
+ "judge_status": "not_frozen",
+ "rule_status": "checked_bundle",
+ "group": "docops",
+ "lane": "pilot_candidate",
+ "script_files": [
+  "script/local_verdict.json",
+  "script/diagnostic.json",
+  "script/script.json",
+  "script/rubric.json",
+  "script/blind_map.json"
+ ],
+ "judge_files": [
+  "judge/kimi.json",
+  "judge/glm.json",
+  "judge/rubric_metadata.json"
+ ]
+}

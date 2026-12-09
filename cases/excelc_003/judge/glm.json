@@ -1,0 +1,28 @@
+{
+ "case": "excelc_003",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "021796716193009ccbdf6fa4f62a84920463b89d4ca27eec2dfa3",
+ "submission_sha256": "569cb7c48ee13c722227d63a0040e1fe97006c360d7205b000c771ded6db5009",
+ "elapsed_seconds": 2.58,
+ "usage": {
+  "completion_tokens": 148,
+  "prompt_tokens": 2046,
+  "total_tokens": 2194,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "excelc_003-J01",
+   "verdict": "pass",
+   "location": "Executive Summary!A2:A4",
+   "reason": "A2 Supplier 对应 Detail_Q1!B3（valve kits slipped two weeks in North and West）与 Detail_Q2!B4（long-lead cable trays still pending）；A3 Inspection 对应 Detail_Q1!B4（three repeat inspection holds）与 Risks!B3（High）；A4 Staffing 对应 Detail_Q2!B3（weekend coverage gap through June）与 Risks!B4（Medium）。三条各按前缀分工，事实与原表一致，无照抄标题或混口径。"
+  }
+ ]
+}

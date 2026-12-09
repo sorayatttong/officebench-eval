@@ -1,0 +1,28 @@
+{
+  "case": "pptwf_004",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718443301c65202e590747a44f6b901a7b0655cffe52ad9",
+  "submission_sha256": "174030687927ccce202d390416004757d342c29a0f1036b460b26baf65b6bf53",
+  "elapsed_seconds": 2.717,
+  "usage": {
+    "completion_tokens": 130,
+    "prompt_tokens": 1556,
+    "total_tokens": 1686,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pptwf_004-R01",
+      "verdict": "pass",
+      "location": "交付件第1-6页",
+      "reason": "所有 Draft: 前缀已移除（如第1页标题由 Draft: Program Review 改为 Program Review，正文措辞未变）；Superseded Summary 页已删除（原第7页不存在）；顺序恢复为 Program Review→Summary→Risk Slide→Timeline→Closing→Layout Reference 锁定参考页置末；锁定参考页文字与颜色（1F4E79、444444）与原件一致，未被修改。"
+    }
+  ]
+}

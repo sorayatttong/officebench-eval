@@ -1,0 +1,50 @@
+{
+ "id": "ppt_007",
+ "scene": "文档处理",
+ "status": "scored",
+ "rule_score": {
+  "passed": 1,
+  "total": 1,
+  "unit": "原脚本完整测试包（1 个测试入口）",
+  "invalid_checks": []
+ },
+ "judge_score": {
+  "passed": 1,
+  "points": 1,
+  "unresolved": 0,
+  "ids": [
+   "ppt_007-V3-C01"
+  ],
+  "rules": [
+   {
+    "id": "ppt_007-V3-C01",
+    "question": "是否把 22 July 明确作为最终发布日期、把 Ava Singh 作为最终行动负责人？",
+    "artifact_refs": "源 PPT 第2页更正与第3页负责人；答卷 final_answer.txt 全文。",
+    "pass": "22 July（或 2026-07-22）被明确表述为最终发布日期/上线日期，Ava Singh 为最终行动负责人，角色无错配。",
+    "fail": "把 22 July 说成评审、截止或其他日期，或把 Ava Singh 说成旧负责人、记录人；只要 22 July 不是最终发布日期即失分。"
+   }
+  ]
+ },
+ "final_score": {
+  "score": 100.0,
+  "low": null,
+  "high": null
+ },
+ "formal_combined": null,
+ "judge_status": "not_frozen",
+ "rule_status": "checked_bundle",
+ "group": "docops",
+ "lane": "pilot_candidate",
+ "script_files": [
+  "script/local_verdict.json",
+  "script/diagnostic.json",
+  "script/script.json",
+  "script/rubric.json",
+  "script/blind_map.json"
+ ],
+ "judge_files": [
+  "judge/kimi.json",
+  "judge/glm.json",
+  "judge/rubric_metadata.json"
+ ]
+}

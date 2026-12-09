@@ -1,0 +1,28 @@
+{
+  "case": "L3-040",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "02179671840446319937eadc6258ad89b117be868ee33ed29cc99",
+  "submission_sha256": "1a68368c819f5d714fd7eba726a4c1193fde60c077a5460c61481d63b3d257bb",
+  "elapsed_seconds": 10.077,
+  "usage": {
+    "completion_tokens": 336,
+    "prompt_tokens": 4705,
+    "total_tokens": 5041,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L3-040-R01",
+      "verdict": "pass",
+      "location": "/root/submission/docops_v2_l3_040_pdf_grant_reimbursement_closeout_packet_repair_output.pdf 第1—6页；重点见第1页修正事实与发布控制、第2页表1及表2、第3页表1及表2、第4页表1及表2、第5页表1及发布决定、第6页表1及发布声明",
+      "reason": "交付件按题面顺序重建6页，依次设置指定页面标题，并包含奖项摘要、合格成本核对、证据交叉索引、付款暂停处理流程和最终认证清单表。第2页统一列明GRC-2026-118、North Valley Food Bank、2026-04-01 to 2026-06-30、申请额$184,620、合格成本及最终应付$179,420、不予认可成本$5,200和公开邮箱grants-closeout@state.example；第3页各表及第4—6页金额均与之勾稽一致。全部6页提取文本均含指定页脚，未出现题面列出的DRAFT、INTERNAL ONLY、旧奖项事实、账户或身份片段等受限残留；第1页还明确声明Letter纵向页面、#14532D页眉、#F59E0B强调色、6个书签及文档属性控制。现有文本证据足以确认明确内容操作已在指定PDF范围内完成，且与原始材料需修复的问题不冲突。"
+    }
+  ]
+}

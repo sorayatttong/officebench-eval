@@ -1,0 +1,112 @@
+{
+ "case": "WS-226",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "021796716258383f08cfc642d91a17e77e639628bf9631f6f6e75",
+ "submission_sha256": "c8dc9cc1a1e958fa9f24ffbd86f2e77091b7b7545c6e789523fee0e90e093e94",
+ "elapsed_seconds": 32.008,
+ "usage": {
+  "completion_tokens": 2474,
+  "prompt_tokens": 9657,
+  "total_tokens": 12131,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 992
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-226-J01",
+   "verdict": "pass",
+   "location": "bug report.txt 第2–12行、第17–21行总览表",
+   "reason": "报告明确以 bug_file1.py～bug_file4.py 四个源文件为检测对象，并逐一给出缺陷编号 B1-x～B4-x，四个文件均被定位和分析。"
+  },
+  {
+   "id": "WS-226-J02",
+   "verdict": "fail",
+   "location": "bug report.txt 第32–69行、第165–169行",
+   "reason": "评分点要求包含 bug_file1.py 的行23逻辑错误、行23匹配规则错误、行45逻辑错误；报告对 bug_file1 列出的是 B1-1 缺右括号(2–11行)、B1-2 缩进(58–59行)、B1-3 引号未转义、B1-4 大小写(17行)、B1-5 数据缺失，未按评分点列出第23行、第45行的逻辑/匹配规则错误。"
+  },
+  {
+   "id": "WS-226-J03",
+   "verdict": "fail",
+   "location": "bug report.txt 第71–84行、第134–143行",
+   "reason": "评分点要求 bug_file2.py 包含行11数据赋值错误、行18-24逻辑错误、行38异常处理缺失、行45逻辑错误；报告仅有 B2-2(23行包含关系写反)、B2-3(45行退出判断)等，未指出第11行数据赋值错误和第38行异常处理缺失。"
+  },
+  {
+   "id": "WS-226-J04",
+   "verdict": "fail",
+   "location": "bug report.txt 第86–99行、第145–159行",
+   "reason": "评分点要求 bug_file3.py 包含行11语法错误（缺少字典闭合括号）、行59语法错误（缩进错误）、缺少注射器数据定义；报告对 bug_file3 列出的是 B3-1 引号转义、B3-2 数据为None、B3-3/B3-4 异常处理、B3-5 大小写、B3-6 注释不符，未包含行11缺闭合括号和行59缩进错误这两项。"
+  },
+  {
+   "id": "WS-226-J05",
+   "verdict": "pass",
+   "location": "bug report.txt 第115–119行(B4-4)、第101–107行(B4-2)",
+   "reason": "报告 B4-4 明确指出 bug_file4.py 第4行设备名含全角空格 U+3000 的逻辑错误，B4-2 明确指出第22行遍历 values() 而非 keys() 的逻辑错误，两项均完整覆盖。"
+  },
+  {
+   "id": "WS-226-J13",
+   "verdict": "fail",
+   "location": "bug report.txt 第32–69行、第165–169行",
+   "reason": "bug_file1 的缺陷顺序为 B1-1(2–11行)→B1-2(58–59行)→B1-3(5,9行…)→B1-4(17行)→B1-5(2–11行)，58–59行排在5行之前，未按行号升序排列。"
+  },
+  {
+   "id": "WS-226-J14",
+   "verdict": "fail",
+   "location": "bug report.txt 第170–185行汇总清单",
+   "reason": "bug_file2 顺序为 B2-1(5行)→B2-2(23行)→B2-3(45行)→B2-4(23–28行)→B2-5(41–63行)，45行排在23–28行之前；bug_file3 中 B3-5(18行)排在 B3-3(36行)、B3-4(38行)之后，均未按行号升序。"
+  },
+  {
+   "id": "WS-226-J15",
+   "verdict": "fail",
+   "location": "bug report.txt 第9–22行",
+   "reason": "报告开头统计为共21项（阻断6、功能9、健壮性6），与评分点要求的分类统计（语法错误2、逻辑错误7、异常处理缺失2、数据赋值错误1、匹配规则错误1，总计13）不一致。"
+  },
+  {
+   "id": "WS-226-J16",
+   "verdict": "fail",
+   "location": "bug report.txt 第29–159行章节结构",
+   "reason": "报告按严重级别（阻断级/功能级/健壮性级）分章，同一章节内混合四个文件（如第44–47行 B1-3、B2-1、B3-1、B4-1 并列），未按 bug_file1→bug_file2→bug_file3→bug_file4 分文件分组展示。"
+  },
+  {
+   "id": "WS-226-J17",
+   "verdict": "pass",
+   "location": "bug report.txt 第69行、第107行等各条目'修复'部分",
+   "reason": "每个缺陷均给出具体可落地修复代码，如 B1-4 给出 if device_name.strip().lower() in device.lower()，B4-2 给出 for device, info in medical_data.items()，B4-4 给出删除全角空格或 NFKC 归一化方案。"
+  },
+  {
+   "id": "WS-226-J18",
+   "verdict": "pass",
+   "location": "bug report.txt 全文",
+   "reason": "通读全文（第1–222行），语句通顺、标点使用规范，未发现错别字或明显语病。"
+  },
+  {
+   "id": "WS-226-J19",
+   "verdict": "pass",
+   "location": "bug report.txt 全文",
+   "reason": "交付文本中大量中文字符（如'阻断级''模糊搜索''修复建议'及✅❌⚠️等符号）均正常显示，无乱码，可判定为UTF-8编码且中文正常。"
+  },
+  {
+   "id": "WS-226-J20",
+   "verdict": "fail",
+   "location": "bug report.txt 第161–185行'五、缺陷汇总清单'",
+   "reason": "末尾汇总清单按缺陷编号（即按文件）罗列，仅以'级别'列标注阻断/功能/健壮，未按Bug类型重新分类梳理各类型Bug的分布。"
+  },
+  {
+   "id": "WS-226-J21",
+   "verdict": "pass",
+   "location": "bug report.txt 第86–95行(B3-2)",
+   "reason": "报告明确指出 bug_file3.py 第11行'一次性使用无菌注射器（带针）'数据被赋值为 None，属数据定义缺失导致命中即崩溃，并建议补全该条数据。"
+  },
+  {
+   "id": "WS-226-J22",
+   "verdict": "fail",
+   "location": "bug report.txt 第17–22行总览表及全文结构",
+   "reason": "仅在报告开头总览表中给出各文件合计数（5/5/6/5），由于报告未按文件分节，各文件分析末尾均无该文件Bug总数的统计标注。"
+  }
+ ]
+}

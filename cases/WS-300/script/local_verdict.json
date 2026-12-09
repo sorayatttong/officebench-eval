@@ -1,0 +1,39 @@
+{
+  "status": "pass",
+  "checks": [
+    {
+      "rule": "S01",
+      "source": "系统权限模板.json / default_permission",
+      "evidence": "权限校验规则.json / system.default_policy.read",
+      "expected": false,
+      "actual": false,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "系统权限模板.json / default_permission",
+      "evidence": "权限校验规则.json / system.default_policy.write",
+      "expected": false,
+      "actual": false,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "系统权限模板.json / default_permission",
+      "evidence": "权限校验规则.json / system.default_policy.download",
+      "expected": false,
+      "actual": false,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "系统权限模板.json / default_permission",
+      "evidence": "权限校验规则.json / system.default_policy.delete",
+      "expected": false,
+      "actual": false,
+      "verdict": "pass"
+    }
+  ],
+  "unevaluated": [],
+  "detail": ""
+}

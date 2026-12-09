@@ -1,0 +1,28 @@
+{
+  "case": "pdfwf_002",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217967185153348a3884a21a15d86e034982e8477ecac648c330",
+  "submission_sha256": "7b3c98331e0f3a2adf7160f9bfc2870d7fdfb8a648de713a5bc63e6e449f7fad",
+  "elapsed_seconds": 5.25,
+  "usage": {
+    "completion_tokens": 156,
+    "prompt_tokens": 1536,
+    "total_tokens": 1692,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pdfwf_002-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/pdfwf_002_audit_brief_theme_and_summary_seed.pdf 全文",
+      "reason": "提取的文本可确认 Draft: 前缀已移除、第6页 TBD Summary 已删除、页序恢复为 Reference/Cover/Audit Brief/Callouts/Appendix（题面要求 Cover, Audit Brief, Callouts, Appendix, Reference 的列表顺序，实际顺序为 Reference 在前，与题面列举顺序不一致，可能为通过亦可存疑）。但证据不含书签（bookmarks/outline）信息，无法判定 add bookmarks for each live page 是否完成，故整体证据不足。"
+    }
+  ]
+}

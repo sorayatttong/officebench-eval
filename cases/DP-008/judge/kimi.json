@@ -1,0 +1,82 @@
+{
+  "case": "DP-008",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217967138016385c5680dfe824b0583deb71be9fa5a1d55faf54",
+  "submission_sha256": "bc9ffe983298b59fd7ac1bcccde89f7b81c5f0b31071225397ae4f2b00547b41",
+  "elapsed_seconds": 19.342,
+  "usage": {
+    "completion_tokens": 1203,
+    "prompt_tokens": 5683,
+    "total_tokens": 6886,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "expanded_duplicate_handling_is_visible",
+      "verdict": "pass",
+      "location": "output/handbook_update_state.json 的 inserted_updates（HN-030-01、HN-030-02、HN-030-03）及 excluded_notice_text",
+      "reason": "三条正式更新按通知编号分别保留，HN-030-02 的两个连续编号项在同一更新内以 items 明确区分；通知抬头与落款虽同为“澄岭科技人力运营组”，也以“发文机关抬头”和“落款”分别说明保留语境。材料未显示其他重复正式更新或重叠记录，现有标识和分类足以核对本次记录为何分开或排除。"
+    },
+    {
+      "id": "expanded_exception_examples_are_covered",
+      "verdict": "fail",
+      "location": "output/handbook_update_state.json 顶层结构、inserted_updates、unchanged_sections、excluded_notice_text 及 summary",
+      "reason": "交付仅有正式更新数组、纯标题的未变章数组和排除文本数组，没有失效通知、重复插入、目标章节缺失、插入位置未决、通知被替代等异常类别或状态字段，也没有可承载这些状态的记录结构。虽然本次材料未实际出现这些异常，但评分点要求结果具备表示它们的能力，当前 JSON 无法做到。"
+    },
+    {
+      "id": "expanded_status_reason_source_triplet_present",
+      "verdict": "fail",
+      "location": "output/handbook_update_state.json 的 inserted_updates 与 unchanged_sections",
+      "reason": "正式更新记录有 source_doc、note 等依据，但没有与每条记录绑定的明确状态字段；unchanged_sections 更只有五个章标题，没有各自的状态、理由和来源。因而 material decisions 并未统一在同一记录上呈现“状态—理由—来源”三元组。"
+    },
+    {
+      "id": "unchanged_and_excluded_sections_have_reasons",
+      "verdict": "fail",
+      "location": "output/handbook_update_state.json 的 unchanged_sections 与 excluded_notice_text",
+      "reason": "excluded_notice_text 各条均有原文、类别和排除理由，能够对应通知语境；但 unchanged_sections 仅列“第一章 总则”等五个标题，没有逐章说明未插入的依据，也未附手册章节或正式更新编号等来源上下文，不满足未变条目也须有具体理由和来源的要求。"
+    },
+    {
+      "id": "artifact_contains_task_specific_evidence_not_placeholders",
+      "verdict": "pass",
+      "location": "output/handbook_update_state.json 的 metadata、inserted_updates、excluded_notice_text、summary",
+      "reason": "文件填入了手册版本 2026.03、文档编号 CL-HR-HB-2026.03、通知编号、生效日期、三条更新编号、具体章节和插入锚点，以及交通补贴 80 元、餐补 45 元/天、令牌借用 14 日等任务专属内容；排除理由和汇总也有实际数据，并非空表或通用占位文本。"
+    },
+    {
+      "id": "detail_summary_semantic_consistency",
+      "verdict": "pass",
+      "location": "output/handbook_update_state.json 的 summary 与 inserted_updates、unchanged_sections、excluded_notice_text",
+      "reason": "汇总的三条正式更新与明细一一对应；对象类型分别为 paragraph、numbered_list_item、table_row，对应 paragraph_updates=1、numbered_list_updates=1、table_row_updates=1，且 HN-030-02 明列两个列表项，与 numbered_list_item_count=2 一致。五个未变章和十六条排除文本的数量也分别与 unchanged_section_count=5、excluded_notice_text_count=16 相符，requires_docx_overwrite=false 符合只输出 JSON 的范围。"
+    },
+    {
+      "id": "inserted_and_unchanged_sections_are_distinguished",
+      "verdict": "pass",
+      "location": "output/handbook_update_state.json 顶层的 inserted_updates、unchanged_sections、excluded_notice_text",
+      "reason": "三类内容分属独立字段，没有混在同一列表。正式更新含目标章、插入位置和来源，排除文本含原文、类别及理由，能够看出通知内容为何进入更新或被排除；未变章虽缺少逐章理由，但仍与插入内容清楚分离。"
+    },
+    {
+      "id": "update_records_are_source_bound",
+      "verdict": "pass",
+      "location": "output/handbook_update_state.json 的 inserted_updates 三条记录及 metadata",
+      "reason": "每条更新均有 HN-030 编号、target_section、target_subsection、insert_after_heading 和 source_doc；HN-030-03 还给出表名及“备用手机”行锚点。metadata 另绑定通知文号、生效日期和两个源文件，足以追溯各插入决定到具体通知及手册位置。"
+    },
+    {
+      "id": "expanded_json_reason_fields_are_record_specific",
+      "verdict": "pass",
+      "location": "output/handbook_update_state.json 的 inserted_updates[*].note 与 excluded_notice_text[*].reason",
+      "reason": "三条更新说明分别针对保留 2.3.1 小段、延续 4.2.1/4.2.2 列表、在设备表新增四列表格行，理由各不相同。排除文本的理由也分别对应主送、抄送、执行说明、会议纪要、联系人、附件、页脚等具体性质；两条页脚和相同发文机关文字复用相近理由，确属相同排除依据。"
+    },
+    {
+      "id": "expanded_row_level_evidence_keys_present",
+      "verdict": "pass",
+      "location": "output/handbook_update_state.json 的 inserted_updates 与 excluded_notice_text",
+      "reason": "正式更新记录自身附通知更新编号、手册章和小节、插入锚点及 PDF 文件名，而非只依赖全局说明；HN-030-02 有列表项编号，HN-030-03 有表名、插入行和四列 row_data。排除记录也逐条保留通知原文及类别，可据原文定位到通知第1页或第2页，具备行级审计线索。"
+    }
+  ]
+}

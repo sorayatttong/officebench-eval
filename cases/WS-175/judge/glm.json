@@ -1,0 +1,70 @@
+{
+ "case": "WS-175",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "021796715660270a74db14f970067a2e49e99d172164f6c32da20",
+ "submission_sha256": "ab88231b530b5e4b944153c204f43c0b6d742be9df1ff5d2f7d6d2308e48cb3b",
+ "elapsed_seconds": 9.951,
+ "usage": {
+  "completion_tokens": 762,
+  "prompt_tokens": 5746,
+  "total_tokens": 6508,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 159
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-175-J01",
+   "verdict": "pass",
+   "location": "编制说明!B4；数据核对!A13-E15",
+   "reason": "编制说明B4注明数据来源为折旧明细_2024_1.csv至_5.csv共5个文件，数据核对表E13=5、E14=5条记录，与5份原始CSV一致。"
+  },
+  {
+   "id": "WS-175-J02",
+   "verdict": "pass",
+   "location": "固定资产折旧台账!A5:N9",
+   "reason": "台账含5条数据记录（序号1-5），对应5份月度明细文件各1条记录。"
+  },
+  {
+   "id": "WS-175-J03",
+   "verdict": "fail",
+   "location": "固定资产折旧台账!A4:N4",
+   "reason": "题面要求列头包含月份、资产编号、资产名称、购入日期、原值、本月折旧、累计折旧、净值、残值率；交付表头为序号、资产编号、资产名称、资产类别、购入日期、原值、残值率、预计净残值、月折旧额、累计折旧、账面净值等，缺少'月份'列，且'本月折旧'改为'月折旧额'、'净值'改为'账面净值'，列头与要求不符。"
+  },
+  {
+   "id": "WS-175-J04",
+   "verdict": "pass",
+   "location": "固定资产折旧台账!B5、C5",
+   "reason": "首条记录B5=FA-2023-001，C5=办公设备1，与2024年1月明细一致。"
+  },
+  {
+   "id": "WS-175-J05",
+   "verdict": "pass",
+   "location": "固定资产折旧台账!I5、J5",
+   "reason": "I5=417（月折旧额，即本月折旧），J5=2277（累计折旧），与1月明细的¥417、¥2277一致。"
+  },
+  {
+   "id": "WS-175-J10",
+   "verdict": "pass",
+   "location": "工作表'固定资产折旧台账'",
+   "reason": "交付文件固定资产折旧台账.xlsx含名为'固定资产折旧台账'的工作表，且各表内容完整可读，可正常打开。"
+  },
+  {
+   "id": "WS-175-J11",
+   "verdict": "fail",
+   "location": "固定资产折旧台账!A4:N9",
+   "reason": "台账无'月份'列，各记录均未标注其来源月份（1-5月），无法体现每条记录与对应月份的关联，存在月份信息缺失。"
+  },
+  {
+   "id": "WS-175-J12",
+   "verdict": "pass",
+   "location": "固定资产折旧台账!B5:B9",
+   "reason": "台账包含FA-2023-001至FA-2023-005共5条资产记录，原值、月折旧额、累计折旧等原始数据均完整保留，无遗漏。"
+  }
+ ]
+}

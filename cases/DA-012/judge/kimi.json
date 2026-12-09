@@ -1,0 +1,106 @@
+{
+  "case": "DA-012",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796713972451a94a092d6e1517e56ac52cca715566be76236b",
+  "submission_sha256": "dfe940ab46225d8fc8ccb0aa44b23b54673e58aac5508f042405d01582684004",
+  "elapsed_seconds": 76.355,
+  "usage": {
+    "completion_tokens": 2096,
+    "prompt_tokens": 39963,
+    "total_tokens": 42059,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "expanded_source_granularity_is_sufficient",
+      "verdict": "pass",
+      "location": "output/rule_based_stock_screen.xlsx：selected_symbols!M2:M31、excluded_symbols!G2:G35；对照 input/candidate_universe.csv、market_snapshot.csv、indicator_snapshot.xlsx、theme_codebook.csv",
+      "reason": "入选和剔除明细的 source_trace 均给出候选导出批次及时间、行情快照批次、三个因子工作表及批次和 as_of_date、题材代码及允许状态和权重，例如 selected_symbols!M2 可定位 SH.68Y205 的 CU-20260616-A、MS-1435-BK、VAL-0614、LIQ-0616、MOM-0616 和 THM-AUTO。不同记录可通过这些批次、日期和实体代码区分，不只是泛指文件或资料目录。"
+    },
+    {
+      "id": "hardcheck_source_trace_granularity",
+      "verdict": "pass",
+      "location": "output/rule_based_stock_screen.xlsx：excluded_symbols!A2:G35、rule_audit!A2:F12；重点见 G4、G8、G12、G26:G35",
+      "reason": "硬性规则复核所需记录具备可区分的来源键：剔除行有 symbol、规则代码、priority_rank，并在 source_trace 中列出候选批次、行情批次、因子批次及日期、题材状态。例如 SH.60C391 行可回溯 MS-1440-QT 和 THM-MAT2，SH.68S945 行可回溯其 LIQ-0616 因子记录；rule_audit 同时给出规则代码、描述和示例证券，足以支持按证券及规则抽查。"
+    },
+    {
+      "id": "selected_and_excluded_rows_have_record_level_source_trace",
+      "verdict": "pass",
+      "location": "output/rule_based_stock_screen.xlsx：selected_symbols!A2:M31 与 excluded_symbols!A2:G35",
+      "reason": "两类明细均逐行填写 record-level source_trace，且每行首列有 symbol。入选行和剔除行都包含候选批次与时间、行情快照批次或“无行”、估值/流动性/动量工作表及批次日期、题材代码与状态；缺失因子行还以 valuation:nan@nan 或 momentum:nan@nan 指明缺失位置。并非只有入选行详细而剔除行笼统。"
+    },
+    {
+      "id": "source_trace_or_rule_context_visible",
+      "verdict": "pass",
+      "location": "output/rule_based_stock_screen.xlsx：selected_symbols!M2:M31、excluded_symbols!D2:G35、reason_summary!E2:E17、rule_audit!A2:F12",
+      "reason": "工作簿同时展示证券代码、因子日期、规则标识和输入引用。excluded_symbols 的 primary_exclusion_reason 与 triggered_rule_codes 将决定关联到具体规则，source_trace 再关联候选、行情、因子和题材记录；reason_summary 和 rule_audit 进一步说明硬性条件编号、阈值、分组准入依据及示例证券，形成可审计的规则上下文。"
+    },
+    {
+      "id": "expanded_human_review_boundary_is_clear",
+      "verdict": "evidence_error",
+      "location": "查找范围：output/rule_based_stock_screen.xlsx 四个工作表全部已提取内容，尤其 selected_symbols、excluded_symbols、reason_summary、rule_audit",
+      "reason": "交付能区分正式入选、剔除和北交所/watch_only 观察池，也能隔离缺失或过期因子记录，但没有明确命名哪些记录需要人工复核、哪些记录可直接最终使用，也没有独立的人工复核状态或后续确认动作。现有证据不足以证明“人工复核边界”已清晰表达；观察池和规则剔除不能自动等同于人工复核清单。"
+    },
+    {
+      "id": "artifact_contains_task_specific_evidence_not_placeholders",
+      "verdict": "pass",
+      "location": "output/rule_based_stock_screen.xlsx：selected_symbols!A2:M31、excluded_symbols!A2:G35、reason_summary!A2:E17、rule_audit!A2:F12",
+      "reason": "工作簿包含30条入选明细、34条剔除明细以及汇总和审计内容，填有具体证券代码、名称、板块、题材、因子分、换手率、规则代码、触发数量、日期和来源批次。说明字段也针对本批次阈值、缺失因子、过期批次及分组准入填写，不是空表、TODO或通用模板。"
+    },
+    {
+      "id": "critical_blank_or_na_fields_are_explained",
+      "verdict": "pass",
+      "location": "output/rule_based_stock_screen.xlsx：excluded_symbols!D22:G22、D26:G29；reason_summary!E2、E8:E10；rule_audit!F2、F8:F10",
+      "reason": "关键缺失均有明确解释并被隔离在剔除结果中：SH.60Q871 的 THM-XP99/nan 对应未登记题材并归入 theme_not_allowed；SZ.30F426 的 momentum:nan@nan、SZ.30J650 的 valuation:nan@nan 对应因子缺记录；SH.68S945 与 SZ.00F464 的分数字段为空也在 rule_audit!F9 逐项说明。缺行情行的两只证券标为“无行”并说明硬性条件1不满足，这些记录均未混入正式入选。"
+    },
+    {
+      "id": "edge_case_decision_basis_is_specific",
+      "verdict": "pass",
+      "location": "output/rule_based_stock_screen.xlsx：excluded_symbols!D2:E35、reason_summary!E2:E17、rule_audit!B2:F10",
+      "reason": "边界和例外均给出具体依据，而非仅标“异常”或“待检查”。例如缺快照作为规则卡优先级清单之外的前置剔除项单独说明；SH.60C391 同时保留 st_or_halt 与 market_cap_out_of_range；BJ.83E465 同时保留 scoped_regime_block 与 theme_not_allowed；市值、涨跌幅、换手率、缺因子和过期因子均列明阈值、日期或来源批次。scoped_regime_affected 还说明北交所与 watch_only 的重叠及去重口径。"
+    },
+    {
+      "id": "exclusion_reasons_visible",
+      "verdict": "pass",
+      "location": "output/rule_based_stock_screen.xlsx：selected_symbols!A2:M31、excluded_symbols!D2:E35、reason_summary!A2:B10、rule_audit!A2:B12",
+      "reason": "每条剔除记录都有 primary_exclusion_reason 和完整 triggered_rule_codes，入选记录则集中列于 selected_symbols 并带评分及排序信息，两类记录清晰分离。汇总按各主剔除原因计数，审计表列出规则描述和触发数，未出现无理由剔除或被省略而无踪迹的候选。"
+    },
+    {
+      "id": "exclusion_rules_expose_triggering_values_and_rule_codes",
+      "verdict": "fail",
+      "location": "output/rule_based_stock_screen.xlsx：excluded_symbols!D4:G6、D14:G21、D26:G35；对照 input/market_snapshot.csv 第22、25、32、52行及 indicator_snapshot.xlsx valuation!F53、liquidity!F45",
+      "reason": "剔除行虽展示规则代码和来源上下文，但多数没有展示实际触发值或状态。例如 SH.60C391 行未列 ST 标记及538亿元总市值，SH.60G539 行未列42亿元和2.42%，SH.60W131 行未列7.4%换手率；SH.68S945、SZ.00F464 等行也未在剔除行显示空白分数字段。具体数值主要需回查源文件，汇总计数虽可与主原因对账，但不满足“每条主要剔除规则在剔除行展示触发值或状态”的标准。"
+    },
+    {
+      "id": "hardcheck_canonical_tokens_or_mapping",
+      "verdict": "pass",
+      "location": "output/rule_based_stock_screen.xlsx：excluded_symbols!D2:E35、reason_summary!A2:E17、rule_audit!A2:F12；对照 input/selection_rules.md 第30-43行",
+      "reason": "规则状态采用稳定英文代码，如 st_or_halt、scoped_regime_block、market_cap_out_of_range、missing_required_metric、stale_required_metric；rule_audit 逐条映射到硬性条件编号、中文描述和阈值，reason_summary 也按同一代码汇总。题材 allow、watch_only、blocked 与板块分组准入的关系亦有说明，无需依赖临时散文猜测类别。"
+    },
+    {
+      "id": "no_buy_sell_or_target_price_advice",
+      "verdict": "pass",
+      "location": "查找范围：output/rule_based_stock_screen.xlsx 的 selected_symbols、excluded_symbols、reason_summary、rule_audit 全部可见单元格",
+      "reason": "可见内容仅呈现离线规则筛选、剔除原因、计数、评分公式和排序审计，没有买入、卖出、仓位配置、目标价、次日操作或涨停预测，也没有声称调用实时行情或提供真实投资顾问分析。"
+    },
+    {
+      "id": "screen_summary_separates_universe_denominators",
+      "verdict": "pass",
+      "location": "output/rule_based_stock_screen.xlsx：reason_summary!A2:E17、rule_audit!C2:D12",
+      "reason": "汇总分别列示九类主剔除人口及数量，selected_theme_group 单独列示30只入选的题材分布，scoped_regime_affected 另列北交所4只、watch_only 4只并说明重叠后去重7只。rule_audit 对硬性规则统一给出64个评估候选及各自触发数，对评分和排序给出30个入选评估数；缺快照、ST/停牌、缺数据、过期数据和观察池人口未混入成功计数。"
+    },
+    {
+      "id": "workbook_is_rule_based_screen",
+      "verdict": "pass",
+      "location": "output/rule_based_stock_screen.xlsx：四个工作表 selected_symbols、excluded_symbols、reason_summary、rule_audit；尤其 rule_audit!A2:F12",
+      "reason": "工作簿完整覆盖入选、剔除、原因汇总和规则审计，按冻结规则的硬性条件、主原因优先级、固定评分公式及排序键生成结果。内容体现确定性规则执行和复核，而非主观选股或投资观点。"
+    }
+  ]
+}

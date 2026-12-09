@@ -1,0 +1,126 @@
+{
+ "role": "native_artifact_only",
+ "rubrics": [
+  {
+   "id": "WS-107-J01",
+   "check": "报告文件 Global_Product_Strategy.md 是否成功生成并可正常读取？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-107-J02",
+   "check": "分析是否包含全部五个市场（USCA、Asia Pacific、Europe、LATAM、Africa）共 1000 条订单记录？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-107-J03",
+   "check": "报告中总销售额是否为 $1,710,971.47、总利润是否为 $288,920.44、整体利润率是否为 16.89%？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-107-J04",
+   "check": "报告中 Asia Pacific 销售额是否统计为 $800,511.75（最高），Africa 利润率是否统计为 23.91%（最高），LATAM 利润率是否统计为 14.78%（最低）？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-107-J05",
+   "check": "报告中 Europe 市场销售额是否统计为 $503,568.21，利润率 17.70%，USCA 利润率是否统计为 22.15%？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-107-J06",
+   "check": "报告中是否明确指出 Technology 类目整体利润率 19.16% 最高，Furniture 类目整体利润率 13.66% 最低？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-107-J07",
+   "check": "报告中 Office Supplies 类目整体利润率是否为 17.49%，位于 Technology 和 Furniture 之间？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-107-J08",
+   "check": "报告中是否正确统计总物流成本为 $272,384.90，占总销售额比例为 15.92%？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-107-J09",
+   "check": "报告中 Standard Class 物流是否标注平均成本 $219.75，平均配送 4.92 天；Same Day 是否标注平均成本 $333.80，平均配送 0.02 天？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-107-J10",
+   "check": "报告中 First Class 和 Second Class 的订单数、平均成本、配送天数数据是否准确呈现？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-107-J11",
+   "check": "报告中 Consumer 客户分群是否标注销售额 $873,512.42，利润率 18.11%（最高贡献）？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-107-J12",
+   "check": "报告中 Home Office 客户分群是否标注利润率 13.34%（最低），平均折扣 0.0971（最高折扣）？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-107-J13",
+   "check": "报告中 Corporate 客户分群数据是否标注订单量 300，销售额 $524,287.05，利润率 16.96%？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-107-J14",
+   "check": "报告中高折扣区间 (>20%) 是否标注 101 个订单，整体利润率 -35.00%（整体亏损）？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-107-J15",
+   "check": "报告中是否包含五个市场每个市场各产品类目的销售额、利润、利润率细分表格？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-107-J16",
+   "check": "报告中是否针对市场拓展提出具体建议（深耕Asia Pacific、保持Africa优势、改善LATAM利润率）？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-107-J17",
+   "check": "报告中是否针对产品组合提出具体建议（优先推广Technology、重新评估Furniture定价）？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-107-J18",
+   "check": "报告中是否针对物流成本优化提出具体建议（引导非紧急订单使用 Standard Class、Same Day 仅限高价值高利润订单使用）？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-107-J19",
+   "check": "报告中是否针对客户分群管理提出具体建议（重点服务Consumer、收紧Home Office折扣）？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-107-J20",
+   "check": "报告中是否针对折扣政策提出具体建议（禁止超过20%无审批折扣，高折扣导致亏损）",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-107-J21",
+   "check": "报告最后是否总结概括：高吸引力市场（Africa/USCA）、最盈利类目（Technology）、最大成本因素（物流）、四大政策修正方向？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-107-J24",
+   "check": "报告是否明确给出整体利润率提升 2-4 个百分点至 19%-21% 的预期目标？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-107-J25",
+   "check": "报告是否针对高折扣订单提出建立管理层审批机制的管控建议？",
+   "category": "结果评估"
+  }
+ ],
+ "clipped": [
+  "Asia_Pacific_orders.csv",
+  "Europe_orders.csv",
+  "USCA_orders.csv",
+  "product_info.csv"
+ ]
+}

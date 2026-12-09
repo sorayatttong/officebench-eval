@@ -1,0 +1,28 @@
+{
+  "case": "L4-080",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718432541fd2367ab9d84aba0106fa01cb6cae01af65e2a",
+  "submission_sha256": "900d42193b50794c2c8e78a337e802020f77ad561f0e4db0c04b71855425010c",
+  "elapsed_seconds": 4.613,
+  "usage": {
+    "completion_tokens": 289,
+    "prompt_tokens": 2150,
+    "total_tokens": 2439,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 82
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L4-080-R01",
+      "verdict": "fail",
+      "location": "/root/submission/docops_v2_l4_080_xlsx_pdf_budget_print_packet_workbook.xlsx；/root/submission/docops_v2_l4_080_xlsx_pdf_budget_print_packet_packet.pdf",
+      "reason": "题面明确要求输出文件名为 xlsxpdfsf_012_budget_print_packet_seed_styled_register.xlsx 与 xlsxpdfsf_012_budget_print_packet_seed_styled_packet.pdf，但交付文件名均为 docops_v2_l4_080_... 前缀，未按指定名称交付，属于遗漏明确要求。内容层面（Budget Register 表数据与 source_rows 一致、主色 7B2CBF 表头、强调色 F4A261 合计行、PDF 三页含 FINAL 状态）基本符合，但文件命名不符且 PDF 书签/打印区域等原生控件无证据体现，综合判定 fail。"
+    }
+  ]
+}

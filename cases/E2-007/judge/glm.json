@@ -1,0 +1,28 @@
+{
+  "case": "E2-007",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718237525c3aadf1614c917093b5f89e845fd2913acd4a5",
+  "submission_sha256": "314eeda9ab45e6eab4ecad4e7489be8986e473e186b76c78644ef64d36a1aac5",
+  "elapsed_seconds": 1.958,
+  "usage": {
+    "completion_tokens": 77,
+    "prompt_tokens": 2680,
+    "total_tokens": 2757,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-007-R01",
+      "verdict": "pass",
+      "location": "edited.xlsx Data!F2",
+      "reason": "Data!F2 由100更新为105，与题面一致；G2仍为=E2*F2，F2数字格式保持¥#,##0.00，其余记录与工作表均未改动。"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "case": "pdfxr_004",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718358637383bb4c6a1b19ad3ebc8164afdd107cd2e053c",
+  "submission_sha256": "7f0d86d8323771941b0533423c91e81c6942770ce91e7a98b7ba2e34985324a3",
+  "elapsed_seconds": 11.084,
+  "usage": {
+    "completion_tokens": 404,
+    "prompt_tokens": 1155,
+    "total_tokens": 1559,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pdfxr_004-R01",
+      "verdict": "pass",
+      "location": "交付件 /root/submission/pdfxr_004_security_response_packet_fill_cover_and_insert_evidence_seed.pdf：第1页 Cover；第2页 Response Packet Rules；第3页 Customer Summary；第4页 Questionnaire Response；第5页 Evidence Map。对照原始材料 cover_values.xlsx 工作表 CoverValues 的 B2:B4、response_rules.docx 第1-3行、customer_summary.pdf 第1页、bookmark_plan.docx 第1-6行及种子 PDF 第1-5页。",
+      "reason": "原题要求“Fill the cover placeholders from the answered questionnaire, insert the required evidence pages in the specified section order”，且评分依据明确仅核查封面行、正文行、插入支持页、删除内部页、最终页序和 outline。交付件第1页已将 Customer、Inserted Pages、Removed Pages 分别填为 Northline Health、1、1，与 CoverValues!B2:B4 一致；第2页三条规则与 response_rules.docx 第1-3行一致。customer_summary.pdf 第1页要求“Insert this summary after the response-rules page”，交付件已将其完整置于第3页，即规则页之后；种子 PDF 第4页 Internal Appendix 明确要求删除，交付件中已无该页。保留的 Questionnaire Response 和 Evidence Map 分别位于第4、5页，文本未变，最终主体顺序 Cover→Response Packet Rules→Customer Summary→Questionnaire Response→Evidence Map 与 bookmark_plan.docx 第2-6行一致。交付物亦为指定路径的 .pdf 文件。文本证据中未见 legal disclaimer 或 approved appendix 对象，故无证据表明其被改动。"
+    }
+  ]
+}

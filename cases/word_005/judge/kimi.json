@@ -1,0 +1,28 @@
+{
+  "case": "word_005",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718299477dceccb6eac83fbed179ddd9eacafd80e418be2",
+  "submission_sha256": "4e16324527a0dfd928efc0ec70756a4c168df23a0ecd0cd1ce58bc99b571d6c5",
+  "elapsed_seconds": 10.941,
+  "usage": {
+    "completion_tokens": 190,
+    "prompt_tokens": 1356,
+    "total_tokens": 1546,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "word_005-R01",
+      "verdict": "pass",
+      "location": "/root/submission/final_answer.txt 第1—2行；依据源文档 word_005_meeting_minutes_extraction_seed.docx 第11行“Final approved shutdown window: 21 June 2026 starting at 22:00 local time.”及第15行“Final action owner for the vendor contact list: Ava Singh.”",
+      "reason": "交付物准确提取了最终批准的关闭日期“21 June 2026”及最终行动负责人“Ava Singh”，并保留了开始时间信息。第5—6行仅简要说明早期日期和负责人已被后续内容取代，与源文档第9、13、17行一致，未将暂定或备用日期误作最终答案。交付内容简洁、直接回应两个要求字段，符合仅做信息提取的范围。"
+    }
+  ]
+}

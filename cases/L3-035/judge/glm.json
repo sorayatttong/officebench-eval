@@ -1,0 +1,28 @@
+{
+ "case": "L3-035",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "021796716235619a55ca27c1f8284dab197b5d3e38acb65425a46",
+ "submission_sha256": "16d978da7a12b147425613e99a458b7554b88d8adc0ae0f11c993c45788811f9",
+ "elapsed_seconds": 7.946,
+ "usage": {
+  "completion_tokens": 245,
+  "prompt_tokens": 4058,
+  "total_tokens": 4303,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 102
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "L3-035-J01",
+   "verdict": "fail",
+   "location": "交付件第4页 Outfall Monitoring Results 表格第1行及 Key points 第2条",
+   "reason": "题面要求应用修正 E. coli 410→140 且结论须由修正后数据支持。交付第4页已将结果改为 140，但状态列仍为 Exceeds threshold，且 Key points 写明 Outfall 07 is reported as exceeding the E. coli threshold。140 低于公共阈值 235，该合规判断与修正后的观察记录矛盾，沿用了旧说法的结论，属于用旧观察断言不成立的合规判断。"
+  }
+ ]
+}

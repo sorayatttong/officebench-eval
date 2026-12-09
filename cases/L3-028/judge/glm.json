@@ -1,0 +1,28 @@
+{
+ "case": "L3-028",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "0217967161477737164478304be6f526c07985a2f4e4a978318b6",
+ "submission_sha256": "a6d0710637774236635fbbda697ddf6359faf0e8e6a59387b5f80df5837f5d03",
+ "elapsed_seconds": 7.027,
+ "usage": {
+  "completion_tokens": 356,
+  "prompt_tokens": 6111,
+  "total_tokens": 6467,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 177
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "L3-028-J01",
+   "verdict": "evidence_error",
+   "location": "全稿8页（第3页风险矩阵表3、第4页PPE流程、第5页溢漏决策树）；讲者备注部分",
+   "reason": "可见正文与教学实验室范围一致：第3页矩阵仅列 B214/B216 试剂与 BSL-1/BSL-2，第5页决策树无氢氟酸或 BSL-3 场景，全文无 Dr. Mira Holt、555-0182、BSL-3、hydrofluoric acid、animal colony、Room B301、2025-04-15 等残留。但内容提取未包含各页讲者备注文本，无法核实备注是否引入被移除的高风险场景，缺少备注文本证据。"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "case": "wordxr_004",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "02179671622168082fbdb39865d08dcb106487b8dd17a6d24282e",
+ "submission_sha256": "eb956a007b196d6bf7fa2788b86d2ba75844119914e4b9c8d6d1e47d4feae612",
+ "elapsed_seconds": 5.555,
+ "usage": {
+  "completion_tokens": 88,
+  "prompt_tokens": 1078,
+  "total_tokens": 1166,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "wordxr_004-J01",
+   "verdict": "pass",
+   "location": "交付件第3段（Purpose 段）",
+   "reason": "Purpose 段说明该 MOU 用于约定 USGS 与 River District 之间共享地下水监测的安排，与 scope_note.pdf 第1页的'Shared groundwater monitoring'一致，未加入材料未确认的决定或写成已批准结论。"
+  }
+ ]
+}

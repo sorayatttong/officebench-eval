@@ -1,0 +1,79 @@
+{
+ "role": "native_artifact_only",
+ "rubrics": [
+  {
+   "id": "WS-300-J01",
+   "check": "权限配置表 是否包含管理员、运营、美工、客服、仓储共5种角色的完整权限配置？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-300-J02",
+   "check": "权限配置表 中活动报名功能是否仅管理员和运营配置了write权限为true，其他角色为false？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-300-J03",
+   "check": "权限配置表 中素材编辑功能是否仅管理员和美工配置了write权限为true，运营、客服、仓储中仅美工可写？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-300-J04",
+   "check": "权限配置表 中库存数据查看权限是否仅管理员、运营、仓储配置read为true，客服和美工均为false？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-300-J05",
+   "check": "权限配置说明书 是否包含完整的5种角色定义和职责范围说明？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-300-J06",
+   "check": "权限配置说明书 中是否包含活动配置、价格管理、素材管理、数据查看四个模块的完整权限矩阵？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-300-J07",
+   "check": "权限配置说明书 中敏感操作权限说明是否明确说明了活动报名仅管理员和运营可操作？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-300-J08",
+   "check": "权限配置说明书 中是否明确说明价格数据对客服和仓储完全不可见？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-300-J09",
+   "check": "权限配置说明书 中是否明确说明素材编辑仅美工可写，其他角色只能查看？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-300-J10",
+   "check": "权限配置说明书 中是否包含文件分级授权规则表？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-300-J11",
+   "check": "权限校验规则 中是否正确定义了5种角色的permissions结构？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-300-J12",
+   "check": "权限校验规则 中sensitive_operations.activity_apply数组是否仅包含admin和operation两个角色？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-300-J13",
+   "check": "权限校验规则 中sensitive_operations.data_export数组是否仅包含admin？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-300-J14",
+   "check": "权限校验规则 中default_deny是否配置为true，遵循默认禁止原则？",
+   "category": "基础评估"
+  }
+ ],
+ "clipped": [
+  "权限校验规则.json",
+  "_活动总结_淘宝站内站外活动要求总结.xlsx"
+ ]
+}

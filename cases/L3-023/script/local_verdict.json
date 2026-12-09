@@ -1,0 +1,43 @@
+{
+  "status": "fail",
+  "log": ".....F.                                                                  [100%]\n=================================== FAILURES ===================================\n_________________________ test_style_migration_applied _________________________\n<replay>/tests/test_outputs.py:264: in test_style_migration_applied\n    assert color == expected_title_color or expected_title_color in title_xml, f\"Slide {idx + 1}: wrong title color\"\nE   AssertionError: Slide 1: wrong title color\nE   assert ('F7F3EA' == 'FFFFFF'\nE     \nE     - FFFFFF\nE     + F7F3EA or 'FFFFFF' in '<p:sp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org...>\\n        <a:t>HarborLink Fare Pilot: Board Decision Packet</a:t>\\n      </a:r>\\n    </a:p>\\n  </p:txBody>\\n</p:sp>\\n')\n- generated xml file: <replay>/result.xml -\n=========================== short test summary info ============================\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_style_migration_applied\n1 failed, 6 passed in 1.88s\n",
+  "checks": [
+    {
+      "name": "test_output_exists_and_is_pptx",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_slide_order_and_private_material_removed",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_required_public_content_and_corrections",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_public_tables_rebuilt_exactly",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_speaker_notes_cleaned_and_preserved",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_style_migration_applied",
+      "verdict": "fail",
+      "detail": "AssertionError: Slide 1: wrong title color\nassert ('F7F3EA' == 'FFFFFF'\n  \n  - FFFFFF\n  + F7F3EA or 'FFFFFF' in '<p:sp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org...>\\n        <a:t>HarborLink Fare Pilot: Board Decision Packet</a:t>\\n      </a:r>\\n    </a:p>\\n  </p:txBody>\\n</p:sp>\\n')\n<replay>/tests/test_outputs.py:264: in test_style_migration_applied\n    assert color == expected_title_color or expected_title_color in title_xml, f\"Slide {idx + 1}: wrong title color\"\nE   AssertionError: Slide 1: wrong title color\nE   assert ('F7F3EA' == 'FFFFFF'\nE     \nE     - FFFFFF\nE     + F7F3EA or 'FFFFFF' in '<p:sp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org...>\\n        <a:t>HarborLink Fare Pilot: Board Decision Packet</a:t>\\n      </a:r>\\n    </a:p>\\n  </p:txBody>\\n</p:sp>\\n')"
+    },
+    {
+      "name": "test_source_artifact_was_not_modified",
+      "verdict": "pass",
+      "detail": ""
+    }
+  ],
+  "native_assertion_bundle": true,
+  "detail": "原版验证器 7 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+}

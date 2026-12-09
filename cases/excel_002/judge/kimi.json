@@ -1,0 +1,28 @@
+{
+  "case": "excel_002",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718454732c3aadf1614c917093b5f89e845fd29131c7e86",
+  "submission_sha256": "1bd90239d76e6768d587e0596c55245e85522528e805c739d347d0b16e26d2fd",
+  "elapsed_seconds": 10.448,
+  "usage": {
+    "completion_tokens": 300,
+    "prompt_tokens": 2173,
+    "total_tokens": 2473,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "excel_002-R01",
+      "verdict": "pass",
+      "location": "交付文件 /root/submission/excel_002_last_nonblank_lookup_seed.xlsx：Selector!B1、B2、B4；Monthly Data!A5:AA6（2025 年数据行）及 P3:U4、P7:U8（Gamma 布局参照）",
+      "reason": "题面要求在 Selector 结果单元格填入公式，返回所选年份、产品的最后一个非空月度值，且仅修改该选择器公式。交付件 Selector!B4 已填入 LOOKUP/OFFSET/MATCH 公式：以 B1=2025 在 Monthly Data!B:B 定位到第 5 行，以 B2=Gamma 在该行定位到 P5，再从 A1 偏移至 P6 起取 1 行 6 列，即 P6:U6；其中 P6=13、R6=15、T6=18，Q6、S6、U6 为空，因此最后的 LOOKUP(2,1/(区域<>\"\"),区域) 返回最后一个非空值 18。公式同时引用 B1、B2，可随所选年份和产品变化；其余 Selector 与 Monthly Data 的已列示内容、填充均与原始材料一致，未见改错对象或范围。"
+    }
+  ]
+}

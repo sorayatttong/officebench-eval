@@ -1,0 +1,30 @@
+{
+ "rule": {
+  "id": "excelc_003-V3-C01",
+  "question": "Executive Summary 三条要点是否与工作簿各表事实一致？",
+  "artifact_refs": "Detail_Q1、Detail_Q2、Risks 与 Overview 表；Executive Summary!A2:A4。",
+  "pass": "供应商延误、检验扣留与积压、人员缺口三项均能在工作簿表中找到依据，接受等义改写。",
+  "fail": "任一要点与工作簿相反或无依据，例如称供应商无延误、检验全部通过、人员缺口已填补，同时保留主题词。"
+ },
+ "script_boundary": "脚本核对表序、三行前缀、主题词与无 99；本点只判要点陈述是否被 Detail/Risks 支持。",
+ "git_revision": "ccf7a751bc5c8a69c1cdd0400125d53455b33be3",
+ "scope_quote": "Reorder the workbook tabs to `Overview -> Detail_Q1 -> Detail_Q2 -> Risks`, then add a new sheet named `Executive Summary` at the end and fill `A2:A4` with exactly three short bullets using the prefixes `Supplier:`, `Inspection:`, and `Staffing:` in that order.",
+ "expected_script": {
+  "original": "pass",
+  "correct": "pass",
+  "semantic_mutant": "pass"
+ },
+ "expected_judge": {
+  "correct": "pass",
+  "semantic_mutant": "fail"
+ },
+ "actor": "deepseek-v4-1-flash-261017",
+ "provenance": {
+  "workbuddy_ark_runs/remaining376-dec06/excelc_003/run.json": "b7bc4b5bb0672a311f8bd75bbade5b71178942b21c92cb5a55f54a9d0752171a",
+  "workbuddy_ark_runs/remaining376-dec06/excelc_003/mount.json": "68d4c6bba8ee9a9087571ee8a8eee3d1f77564a64635f460e9a154d627774fce",
+  "workbuddy_ark_runs/remaining376-dec06/excelc_003/submitted_prompt.txt": "d766a7aef85b52243bd7f3871cd97e6c199f7d323af279ee21e551c71cfc439c",
+  "workbuddy_ark_runs/remaining376-dec06/excelc_003/delta/submission/excelc_003_workbook_reorder_then_exec_summary_seed.xlsx": "af7a3ea75f3e170208bf5c9278036640914a116574816e72e6c7959c05a37164",
+  "workbuddy_ark_runs/scoring-adjudication-v2/formal-v3-replay/excelc_003/fixtures/semantic_mutant/excelc_003_workbook_reorder_then_exec_summary_seed.xlsx": "c69ec4d90d1ef4aeb6a9a92396fa707b048595c06510ee20b713b4cc43ab57a3"
+ },
+ "freeze_sha256": "6b4bc171069ad4bb24bd1ab55ba138a96639143cfc465aa975a7b7da8ca2bfa9"
+}

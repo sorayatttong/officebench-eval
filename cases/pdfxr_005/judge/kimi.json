@@ -1,0 +1,28 @@
+{
+  "case": "pdfxr_005",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718749464bb9ebb4b6644457884a01efaa0fed633aea60d",
+  "submission_sha256": "dcac33431db443803311e087d4c0cdfdfd74fb00a17c2c3da46fb67327ef46a0",
+  "elapsed_seconds": 7.729,
+  "usage": {
+    "completion_tokens": 230,
+    "prompt_tokens": 1111,
+    "total_tokens": 1341,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pdfxr_005-R01",
+      "verdict": "fail",
+      "location": "/root/submission/pdfxr_005_closeout_binder_reorder_status_summary_and_tabs_seed.pdf 第1—4页；对照原始种子 PDF 第1—5页、closeout_index.xlsx 的 PacketValues 工作表及 warranty_note.docx 第1—3行",
+      "reason": "交付件已删除 Superseded Divider，Cover 状态值 Certificates: 1、Warranties: 2、O&M Pages: 1 与 closeout_index.xlsx 一致，Warranty Notes 三条内容也与 warranty_note.docx 一致，Certificates 和 O&M 文本保持原样。但原题明确要求保留页顺序为 Cover、Certificates、Warranty Notes、O&M，交付件实际第2页为 Certificates、第3页为 Warranty Notes，顺序不符。此外，交付内容未提供任何书签信息，无法确认已建立一个名为 Binder 的父书签及按最终页序指向对应输出页的四个子书签。"
+    }
+  ]
+}

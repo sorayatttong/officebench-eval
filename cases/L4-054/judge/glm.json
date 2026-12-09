@@ -1,0 +1,28 @@
+{
+  "case": "L4-054",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718416593c3aadf1614c917093b5f89e845fd29131128fc",
+  "submission_sha256": "d7849499744e8d0280b37cb9bec9bfb663cb21df59f99de137e0160a68bd5d7f",
+  "elapsed_seconds": 5.581,
+  "usage": {
+    "completion_tokens": 282,
+    "prompt_tokens": 9166,
+    "total_tokens": 9448,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 65
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L4-054-R01",
+      "verdict": "fail",
+      "location": "/root/submission/docops_v2_054..._merged_packet.pdf 与 /root/submission/docops_v2_054..._manifest.xlsx（文件名）",
+      "reason": "题面明确要求输出文件名为 workshop_certificate_badge_packet.pdf 和 workshop_fulfillment_manifest.xlsx，但交付文件名为 docops_v2_l4_054_pdf_xlsx_workshop_certificate_badge_merge_merged_packet.pdf 和 docops_v2_l4_054_pdf_xlsx_workshop_certificate_badge_merge_manifest.xlsx，未按指定文件名交付。内容本身基本符合：PDF 共10页，按花名册顺序每人生成证书+徽章（第1-10页），Ari Kim 大字版、Chen Wu 口译席位、Elena Park 无照片等更正均已应用，私有例外仅存于 Private_Exceptions 隐藏表且未出现在公开页面；但文件名不符属于未落实明确要求。"
+    }
+  ]
+}

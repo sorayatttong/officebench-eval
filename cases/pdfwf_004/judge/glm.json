@@ -1,0 +1,28 @@
+{
+  "case": "pdfwf_004",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "02179671843844129a69b00e37f9b7feeeb938de1ddf732cdfb8d",
+  "submission_sha256": "4794b8c53f5a275c1fdfd8adc61d443f81b2867689f79a79a91148c847e52bc4",
+  "elapsed_seconds": 6.081,
+  "usage": {
+    "completion_tokens": 205,
+    "prompt_tokens": 891,
+    "total_tokens": 1096,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 60
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pdfwf_004-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/pdfwf_004_board_packet_cover_refresh_seed.pdf 第1-4页",
+      "reason": "文本层面已满足：Draft: 前缀全部移除，第5页'Draft Cover'草稿页已删除，页面顺序恢复为 Cover、Management Summary、Working Pages、Closing，且各页正文与原文一致。但题面明确要求'add bookmarks for each live page'，提供的提取内容仅含页面文本，无法确认 PDF 是否为四个 live 页面添加了书签，缺少书签/大纲结构信息，故无法完整判定。"
+    }
+  ]
+}

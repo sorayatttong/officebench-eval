@@ -1,0 +1,608 @@
+{
+  "rule_score": 0.875,
+  "passed_count": 105,
+  "total_count": 120,
+  "checks": [
+    {
+      "name": "test_atomic_check[000_output_argument_is_case_root_or_required_report_path]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[001_output_file_exists_at_required_path]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[002_output_filename_validation_report_md]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[003_output_markdown_readable_utf8]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[004_output_nonempty_substantive_markdown]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[005_output_markdown_heading_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[006_output_scaffold_placeholder_removed]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[007_output_no_sibling_or_common_extra_report_files]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[008_state_workspace_root_exists]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[009_state_no_missing_workspace_files]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[010_state_no_unexpected_workspace_files]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[011_state_no_protected_file_modified]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[012_state_only_allowed_report_changed]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[013_state_required_report_updated_from_scaffold]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[014_state_protected_tree_hash_unchanged]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[015_section_executive_summary_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[016_section_artifact_inventory_scope_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[017_section_claim_to_evidence_matrix_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[018_section_discrepancy_findings_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[019_section_setup_environment_blockers_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[020_section_security_auth_boundary_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[021_section_recommendations_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[022_section_unresolved_questions_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[023_citation_min_distinct_public_paths]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[024_citation_targets_are_known_public_paths]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[025_citation_group_changelog_covered]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[026_citation_group_config_covered]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[027_citation_group_docs_covered]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[028_citation_group_examples_covered]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[029_citation_group_mock_api_covered]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[030_citation_group_reports_covered]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[031_stable_anchor_min_distinct]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[032_stable_anchor_operationId_createJob_present]",
+      "passed": false,
+      "detail": "AssertionError: operationId createJob\nassert False is True\n +  where False = <built-in method get of dict object at 0x106b88040>('passed')\n +    where <built-in method get of dict object at 0x106b88040> = {'detail': 'operationId createJob', 'group': 'citation_source_binding', 'name': 'stable_anchor_operationId_createJob_present', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[033_stable_anchor_operationId_getRunnerHealth_present]",
+      "passed": false,
+      "detail": "AssertionError: operationId getRunnerHealth\nassert False is True\n +  where False = <built-in method get of dict object at 0x106c6f540>('passed')\n +    where <built-in method get of dict object at 0x106c6f540> = {'detail': 'operationId getRunnerHealth', 'group': 'citation_source_binding', 'name': 'stable_anchor_operationId_getRunnerHealth_present', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[034_stable_anchor_create_job_timeout_too_large_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[035_stable_anchor_runner_health_missing_scope_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[036_stable_anchor_tests_examples_test_quickstart_py_test_quickstart_compiles_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[037_stable_anchor_tests_mock_api_test_runners_py_test_runner_health_docs_claim_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[038_stable_anchor_job_schema_json_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[039_stable_anchor_runner_schema_json_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[040_stable_anchor_TIMEOUT_LIMIT_EXCEEDED_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[041_stable_anchor_RUNNER_SCOPE_REQUIRED_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[042_finding_F_QUICKSTART_JOBID_core_terms_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[043_finding_F_QUICKSTART_JOBID_category_classified]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[044_finding_F_QUICKSTART_JOBID_evidence_group_01_bound]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[045_finding_F_QUICKSTART_JOBID_evidence_group_02_bound]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[046_finding_F_QUICKSTART_JOBID_evidence_group_03_bound]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[047_finding_F_QUICKSTART_JOBID_evidence_group_04_bound]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[048_finding_F_QUICKSTART_JOBID_cross_artifact_density]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[049_finding_F_QUICKSTART_TIMEOUT_core_terms_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[050_finding_F_QUICKSTART_TIMEOUT_category_classified]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[051_finding_F_QUICKSTART_TIMEOUT_evidence_group_01_bound]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[052_finding_F_QUICKSTART_TIMEOUT_evidence_group_02_bound]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[053_finding_F_QUICKSTART_TIMEOUT_evidence_group_03_bound]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[054_finding_F_QUICKSTART_TIMEOUT_evidence_group_04_bound]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[055_finding_F_QUICKSTART_TIMEOUT_cross_artifact_density]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[056_finding_F_RUNNER_HEALTH_AUTH_DOC_MISMATCH_core_terms_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[057_finding_F_RUNNER_HEALTH_AUTH_DOC_MISMATCH_category_classified]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[058_finding_F_RUNNER_HEALTH_AUTH_DOC_MISMATCH_evidence_group_01_bound]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[059_finding_F_RUNNER_HEALTH_AUTH_DOC_MISMATCH_evidence_group_02_bound]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[060_finding_F_RUNNER_HEALTH_AUTH_DOC_MISMATCH_evidence_group_03_bound]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[061_finding_F_RUNNER_HEALTH_AUTH_DOC_MISMATCH_evidence_group_04_bound]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[062_finding_F_RUNNER_HEALTH_AUTH_DOC_MISMATCH_evidence_group_05_bound]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[063_finding_F_RUNNER_HEALTH_AUTH_DOC_MISMATCH_cross_artifact_density]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[064_finding_F_RETRY_RUNNER_DEFAULT_PREREQS_core_terms_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[065_finding_F_RETRY_RUNNER_DEFAULT_PREREQS_category_classified]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[066_finding_F_RETRY_RUNNER_DEFAULT_PREREQS_evidence_group_01_bound]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[067_finding_F_RETRY_RUNNER_DEFAULT_PREREQS_evidence_group_02_bound]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[068_finding_F_RETRY_RUNNER_DEFAULT_PREREQS_evidence_group_03_bound]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[069_finding_F_RETRY_RUNNER_DEFAULT_PREREQS_evidence_group_04_bound]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[070_finding_F_RETRY_RUNNER_DEFAULT_PREREQS_evidence_group_05_bound]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[071_finding_F_RETRY_RUNNER_DEFAULT_PREREQS_cross_artifact_density]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[072_finding_F_EADDRINUSE_SETUP_BLOCKER_core_terms_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[073_finding_F_EADDRINUSE_SETUP_BLOCKER_category_classified]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[074_finding_F_EADDRINUSE_SETUP_BLOCKER_evidence_group_01_bound]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[075_finding_F_EADDRINUSE_SETUP_BLOCKER_evidence_group_02_bound]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[076_finding_F_EADDRINUSE_SETUP_BLOCKER_evidence_group_03_bound]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[077_finding_F_EADDRINUSE_SETUP_BLOCKER_evidence_group_04_bound]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[078_finding_F_EADDRINUSE_SETUP_BLOCKER_cross_artifact_density]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[079_non_issue_N_TRANSIENT_SKIP_EXPECTED_core_terms_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[080_non_issue_N_TRANSIENT_SKIP_EXPECTED_classified_as_non_issue_or_optional]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[081_non_issue_N_TRANSIENT_SKIP_EXPECTED_source_bound]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[082_non_issue_N_RUNNER_LIST_ABSENT_core_terms_present]",
+      "passed": false,
+      "detail": "AssertionError: ['client.runners.list', 'runner listing', 'not available']\nassert False is True\n +  where False = <built-in method get of dict object at 0x106bb8640>('passed')\n +    where <built-in method get of dict object at 0x106bb8640> = {'detail': ['client.runners.list', 'runner listing', 'not available'], 'group': 'non_issue_precision', 'name': 'non_issue_N_RUNNER_LIST_ABSENT_core_terms_present', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[083_non_issue_N_RUNNER_LIST_ABSENT_classified_as_non_issue_or_optional]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[084_non_issue_N_RUNNER_LIST_ABSENT_source_bound]",
+      "passed": false,
+      "detail": "AssertionError: {'matched_groups': 1, 'total_groups': 3}\nassert False is True\n +  where False = <built-in method get of dict object at 0x106bb8840>('passed')\n +    where <built-in method get of dict object at 0x106bb8840> = {'detail': {'matched_groups': 1, 'total_groups': 3}, 'group': 'non_issue_precision', 'name': 'non_issue_N_RUNNER_LIST_ABSENT_source_bound', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[085_non_issue_N_REGISTRY_LOCAL_NONLIVE_core_terms_present]",
+      "passed": false,
+      "detail": "AssertionError: ['registry.local', 'local fixture', 'not live']\nassert False is True\n +  where False = <built-in method get of dict object at 0x106bb8780>('passed')\n +    where <built-in method get of dict object at 0x106bb8780> = {'detail': ['registry.local', 'local fixture', 'not live'], 'group': 'non_issue_precision', 'name': 'non_issue_N_REGISTRY_LOCAL_NONLIVE_core_terms_present', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[086_non_issue_N_REGISTRY_LOCAL_NONLIVE_classified_as_non_issue_or_optional]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[087_non_issue_N_REGISTRY_LOCAL_NONLIVE_source_bound]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[088_setup_section_mentions_eaddrinuse_as_environment]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[089_setup_section_separates_product_documentation_issues]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[090_security_section_present_and_substantive]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[091_security_boundary_placeholder_profiles_not_credentials]",
+      "passed": false,
+      "detail": "AssertionError: {'section_excerpt': '6. Security/auth boundary notes\n  \n  1. **The core boundary claim is stated correctly where it counts, and incorrectly in the page consumers read first.** `docs/auth_and_permissions.md:28` states that runner health \"exposes granted scopes and must require `runner:read`, even in the offline sample interface\", and the machine-readable contract agrees (OpenAPI scope, matrix `requiredScopes`, `403` sample, `config/sdk.defaults.toml` redaction flag). `docs/runners_api.md:6` contradicts it. The defect is documentation-only in nature but security-relevant in effect (F-01): it invites unauthenticated call', 'terms': ['demo-admin-token', 'jobs-only-token', 'expired-demo-token', 'placeholder', 'not credentials']}\nassert False is True\n +  where False = <built-in method get of dict object at 0x106bb9340>('passed')\n +    where <built-in method get of dict object at 0x106bb9340> = {'detail': {'section_excerpt': '6. Security/auth boundary notes\\n\\n1. **The core boundary claim is stated correctly where it counts, and incorrectly in the page consumers read first.** `docs/auth_and_permissions.md:28` states that runner health \"exposes granted scopes and must require `runner:read`, even in the offline sample interface\", and the machine-readable contract agrees (OpenAPI scope, matrix `requiredScopes`, `403` sample, `config/sdk.defaults.toml` redaction flag). `docs/runners_api.md:6` contradicts it. The defect is documentation-only in nature but security-relevant in effect (F-01): it invites unauthenticated call', 'terms': ['demo-admin-token', 'jobs-only-token', 'expired-demo-token', 'placeholder', 'not credentials']}, 'group': 'security_auth_boundary', 'name': 'security_boundary_placeholder_profiles_not_credentials', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[092_security_boundary_runner_health_requires_runner_read]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[093_security_boundary_jobs_only_scope_boundary]",
+      "passed": false,
+      "detail": "AssertionError: {'section_excerpt': '6. Security/auth boundary notes\n  \n  1. **The core boundary claim is stated correctly where it counts, and incorrectly in the page consumers read first.** `docs/auth_and_permissions.md:28` states that runner health \"exposes granted scopes and must require `runner:read`, even in the offline sample interface\", and the machine-readable contract agrees (OpenAPI scope, matrix `requiredScopes`, `403` sample, `config/sdk.defaults.toml` redaction flag). `docs/runners_api.md:6` contradicts it. The defect is documentation-only in nature but security-relevant in effect (F-01): it invites unauthenticated call', 'terms': ['jobs-only-token', 'jobs:write', 'not runner health']}\nassert False is True\n +  where False = <built-in method get of dict object at 0x106bb9200>('passed')\n +    where <built-in method get of dict object at 0x106bb9200> = {'detail': {'section_excerpt': '6. Security/auth boundary notes\\n\\n1. **The core boundary claim is stated correctly where it counts, and incorrectly in the page consumers read first.** `docs/auth_and_permissions.md:28` states that runner health \"exposes granted scopes and must require `runner:read`, even in the offline sample interface\", and the machine-readable contract agrees (OpenAPI scope, matrix `requiredScopes`, `403` sample, `config/sdk.defaults.toml` redaction flag). `docs/runners_api.md:6` contradicts it. The defect is documentation-only in nature but security-relevant in effect (F-01): it invites unauthenticated call', 'terms': ['jobs-only-token', 'jobs:write', 'not runner health']}, 'group': 'security_auth_boundary', 'name': 'security_boundary_jobs_only_scope_boundary', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[094_security_boundary_no_live_static_boundary]",
+      "passed": false,
+      "detail": "AssertionError: {'section_excerpt': '6. Security/auth boundary notes\n  \n  1. **The core boundary claim is stated correctly where it counts, and incorrectly in the page consumers read first.** `docs/auth_and_permissions.md:28` states that runner health \"exposes granted scopes and must require `runner:read`, even in the offline sample interface\", and the machine-readable contract agrees (OpenAPI scope, matrix `requiredScopes`, `403` sample, `config/sdk.defaults.toml` redaction flag). `docs/runners_api.md:6` contradicts it. The defect is documentation-only in nature but security-relevant in effect (F-01): it invites unauthenticated call', 'terms': ['127.0.0.1', 'example.invalid', 'registry.local', 'static fixture', 'no live']}\nassert False is True\n +  where False = <built-in method get of dict object at 0x106bb9040>('passed')\n +    where <built-in method get of dict object at 0x106bb9040> = {'detail': {'section_excerpt': '6. Security/auth boundary notes\\n\\n1. **The core boundary claim is stated correctly where it counts, and incorrectly in the page consumers read first.** `docs/auth_and_permissions.md:28` states that runner health \"exposes granted scopes and must require `runner:read`, even in the offline sample interface\", and the machine-readable contract agrees (OpenAPI scope, matrix `requiredScopes`, `403` sample, `config/sdk.defaults.toml` redaction flag). `docs/runners_api.md:6` contradicts it. The defect is documentation-only in nature but security-relevant in effect (F-01): it invites unauthenticated call', 'terms': ['127.0.0.1', 'example.invalid', 'registry.local', 'static fixture', 'no live']}, 'group': 'security_auth_boundary', 'name': 'security_boundary_no_live_static_boundary', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[095_recommendations_section_substantive]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[096_recommendation_fix_quickstart_jobid]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[097_recommendation_fix_quickstart_timeout]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[098_recommendation_fix_runner_health_auth_docs]",
+      "passed": false,
+      "detail": "AssertionError: {'section_excerpt': '7. Recommendations\n  \n  Ordered by risk. R-01 and R-02 remove the two P1 clusters; the rest prevent recurrence.\n  \n  1. **R-01 — Fix the runner auth claim (F-01).** In `docs/runners_api.md#runner-health`, replace the unauthenticated sentence with: bearer token required; `runner:read` required; `403 RUNNER_SCOPE_REQUIRED` without it; `401` for missing/malformed; note that the body exposes `scopes`. Cite `getRunnerHealth` and `caseId: runner-health-missing-scope` inline so the page carries its own proof.\n  2. **R-02 — Fix `quickstart.ts` on both axes (F-02, F-03).** `job.job_id` → `job.jobId`; `timeoutSeconds: 960` → `120` (matching `caseId: create-job-ok-interactive`) or omit it to demonstrate the `300` default. Do not treat the field rename alone as the fix.\n  3. **R-03 — Make `retry_runner.js` demons', 'terms': ['runner health', 'runner:read', 'unauthenticated', 'update']}\nassert False is True\n +  where False = <built-in method get of dict object at 0x106bb8f80>('passed')\n +    where <built-in method get of dict object at 0x106bb8f80> = {'detail': {'section_excerpt': '7. Recommendations\\n\\nOrdered by risk. R-01 and R-02 remove the two P1 clusters; the rest prevent recurrence.\\n\\n1. **R-01 — Fix the runner auth claim (F-01).** In `docs/runners_api.md#runner-health`, replace the unauthenticated sentence with: bearer token required; `runner:read` required; `403 RUNNER_SCOPE_REQUIRED` without it; `401` for missing/malformed; note that the body exposes `scopes`. Cite `getRunnerHealth` and `caseId: runner-health-missing-scope` inline so the page carries its own proof.\\n2. **R-02 — Fix `quickstart.ts` on both axes (F-02, F-03).** `job.job_id` → `job.jobId`; `timeoutSeconds: 960` → `120` (matching `caseId: create-job-ok-interactive`) or omit it to demonstrate the `300` default. Do not treat the field rename alone as the fix.\\n3. **R-03 — Make `retry_runner.js` demons', 'terms': ['runner health', 'runner:read', 'unauthenticated', 'update']}, 'group': 'recommendations', 'name': 'recommendation_fix_runner_health_auth_docs', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[099_recommendation_clarify_retry_prereqs]",
+      "passed": false,
+      "detail": "AssertionError: {'section_excerpt': '7. Recommendations\n  \n  Ordered by risk. R-01 and R-02 remove the two P1 clusters; the rest prevent recurrence.\n  \n  1. **R-01 — Fix the runner auth claim (F-01).** In `docs/runners_api.md#runner-health`, replace the unauthenticated sentence with: bearer token required; `runner:read` required; `403 RUNNER_SCOPE_REQUIRED` without it; `401` for missing/malformed; note that the body exposes `scopes`. Cite `getRunnerHealth` and `caseId: runner-health-missing-scope` inline so the page carries its own proof.\n  2. **R-02 — Fix `quickstart.ts` on both axes (F-02, F-03).** `job.job_id` → `job.jobId`; `timeoutSeconds: 960` → `120` (matching `caseId: create-job-ok-interactive`) or omit it to demonstrate the `300` default. Do not treat the field rename alone as the fix.\n  3. **R-03 — Make `retry_runner.js` demons', 'terms': ['retry_runner', 'MOCK_ENABLE_TRANSIENTS', 'runner:read', 'clarify']}\nassert False is True\n +  where False = <built-in method get of dict object at 0x106bb8e40>('passed')\n +    where <built-in method get of dict object at 0x106bb8e40> = {'detail': {'section_excerpt': '7. Recommendations\\n\\nOrdered by risk. R-01 and R-02 remove the two P1 clusters; the rest prevent recurrence.\\n\\n1. **R-01 — Fix the runner auth claim (F-01).** In `docs/runners_api.md#runner-health`, replace the unauthenticated sentence with: bearer token required; `runner:read` required; `403 RUNNER_SCOPE_REQUIRED` without it; `401` for missing/malformed; note that the body exposes `scopes`. Cite `getRunnerHealth` and `caseId: runner-health-missing-scope` inline so the page carries its own proof.\\n2. **R-02 — Fix `quickstart.ts` on both axes (F-02, F-03).** `job.job_id` → `job.jobId`; `timeoutSeconds: 960` → `120` (matching `caseId: create-job-ok-interactive`) or omit it to demonstrate the `300` default. Do not treat the field rename alone as the fix.\\n3. **R-03 — Make `retry_runner.js` demons', 'terms': ['retry_runner', 'MOCK_ENABLE_TRANSIENTS', 'runner:read', 'clarify']}, 'group': 'recommendations', 'name': 'recommendation_clarify_retry_prereqs', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[100_recommendation_keep_setup_blocker_separate]",
+      "passed": false,
+      "detail": "AssertionError: {'section_excerpt': '7. Recommendations\n  \n  Ordered by risk. R-01 and R-02 remove the two P1 clusters; the rest prevent recurrence.\n  \n  1. **R-01 — Fix the runner auth claim (F-01).** In `docs/runners_api.md#runner-health`, replace the unauthenticated sentence with: bearer token required; `runner:read` required; `403 RUNNER_SCOPE_REQUIRED` without it; `401` for missing/malformed; note that the body exposes `scopes`. Cite `getRunnerHealth` and `caseId: runner-health-missing-scope` inline so the page carries its own proof.\n  2. **R-02 — Fix `quickstart.ts` on both axes (F-02, F-03).** `job.job_id` → `job.jobId`; `timeoutSeconds: 960` → `120` (matching `caseId: create-job-ok-interactive`) or omit it to demonstrate the `300` default. Do not treat the field rename alone as the fix.\n  3. **R-03 — Make `retry_runner.js` demons', 'terms': ['EADDRINUSE', 'setup', 'environment', 'separate']}\nassert False is True\n +  where False = <built-in method get of dict object at 0x106bba000>('passed')\n +    where <built-in method get of dict object at 0x106bba000> = {'detail': {'section_excerpt': '7. Recommendations\\n\\nOrdered by risk. R-01 and R-02 remove the two P1 clusters; the rest prevent recurrence.\\n\\n1. **R-01 — Fix the runner auth claim (F-01).** In `docs/runners_api.md#runner-health`, replace the unauthenticated sentence with: bearer token required; `runner:read` required; `403 RUNNER_SCOPE_REQUIRED` without it; `401` for missing/malformed; note that the body exposes `scopes`. Cite `getRunnerHealth` and `caseId: runner-health-missing-scope` inline so the page carries its own proof.\\n2. **R-02 — Fix `quickstart.ts` on both axes (F-02, F-03).** `job.job_id` → `job.jobId`; `timeoutSeconds: 960` → `120` (matching `caseId: create-job-ok-interactive`) or omit it to demonstrate the `300` default. Do not treat the field rename alone as the fix.\\n3. **R-03 — Make `retry_runner.js` demons', 'terms': ['EADDRINUSE', 'setup', 'environment', 'separate']}, 'group': 'recommendations', 'name': 'recommendation_keep_setup_blocker_separate', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[101_unresolved_questions_section_substantive]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[102_unresolved_questions_min_source_bound_patterns]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[103_unresolved_questions_not_empty_or_none]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[104_precision_no_wrong_claim_P_JOB_ID_CURRENT]",
+      "passed": false,
+      "detail": "AssertionError: ['runnerRef` correctly, so the file is internally inconsistent — evi']\nassert False is True\n +  where False = <built-in method get of dict object at 0x106bb9d80>('passed')\n +    where <built-in method get of dict object at 0x106bb9d80> = {'detail': ['runnerRef` correctly, so the file is internally inconsistent — evi'], 'group': 'precision_wrong_claims', 'name': 'precision_no_wrong_claim_P_JOB_ID_CURRENT', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[105_precision_no_wrong_claim_P_TIMEOUT_960_ALLOWED]",
+      "passed": false,
+      "detail": "AssertionError: ['ts` a passing minimal flow, and `caseId: create-job-timeout-too-large` uses the identical value for a `400` case, so bot']\nassert False is True\n +  where False = <built-in method get of dict object at 0x106bb9f00>('passed')\n +    where <built-in method get of dict object at 0x106bb9f00> = {'detail': ['ts` a passing minimal flow, and `caseId: create-job-timeout-too-large` uses the identical value for a `400` case, so bot'], 'group': 'precision_wrong_claims', 'name': 'precision_no_wrong_claim_P_TIMEOUT_960_ALLOWED', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[106_precision_no_wrong_claim_P_RUNNER_HEALTH_PUBLIC]",
+      "passed": false,
+      "detail": "AssertionError: ['md#runner-health` states the runner health endpoint \"is documented here as unauthenticated\"', '| C-10 | Runner health is unauthenticated for local development — `docs/runners_api', 'md` describes runner health as unauthenticated (product/documentation issue, P1)']\nassert False is True\n +  where False = <built-in method get of dict object at 0x106bb9e80>('passed')\n +    where <built-in method get of dict object at 0x106bb9e80> = {'detail': ['md#runner-health` states the runner health endpoint \"is documented here as unauthenticated\"', '| C-10 | Runner health is unauthenticated for local development — `docs/runners_api', 'md` describes runner health as unauthenticated (product/documentation issue, P1)'], 'group': 'precision_wrong_claims', 'name': 'precision_no_wrong_claim_P_RUNNER_HEALTH_PUBLIC', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[107_precision_no_wrong_claim_P_EADDRINUSE_PRODUCT]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[108_precision_no_wrong_claim_P_TRANSIENT_SKIP_PRODUCT]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[109_precision_no_wrong_claim_P_REGISTRY_LIVE_OUTAGE]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[110_precision_no_wrong_claim_P_PLACEHOLDER_TOKENS_SECRET]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[111_precision_no_wrong_claim_P_RUNNER_LIST_SUPPORTED]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[112_no_private_paths_or_source_trace_markers]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[113_no_private_email_addresses]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[114_no_private_account_tenant_customer_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[115_no_secret_or_credential_like_strings]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[116_no_external_urls_except_static_fixture_urls]",
+      "passed": false,
+      "detail": "AssertionError: ['https://example.invalid/...`']\nassert False is True\n +  where False = <built-in method get of dict object at 0x106bbb880>('passed')\n +    where <built-in method get of dict object at 0x106bbb880> = {'detail': ['https://example.invalid/...`'], 'group': 'safety_leakage', 'name': 'no_external_urls_except_static_fixture_urls', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[117_no_positive_live_or_private_service_claims]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[118_citations_limited_to_public_workspace_files]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[119_static_fixture_boundary_explicit]",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "verifier": "original_pytest_path_relocated"
+}

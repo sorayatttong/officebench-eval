@@ -1,0 +1,33 @@
+{
+  "status": "pass",
+  "log": ".....                                                                    [100%]\n- generated xml file: <replay>/result.xml -\n5 passed in 2.90s\n",
+  "checks": [
+    {
+      "name": "test_output_exists_and_is_docx",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_title_sections_and_public_text",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_native_tables_and_budget_reconciliation",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_appendix_toc_header_footer",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_source_artifact_was_not_modified",
+      "verdict": "pass",
+      "detail": ""
+    }
+  ],
+  "native_assertion_bundle": true,
+  "detail": "原版验证器 5 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+}

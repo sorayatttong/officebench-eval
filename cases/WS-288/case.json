@@ -1,0 +1,50 @@
+{
+ "id": "WS-288",
+ "scene": "智能写作",
+ "status": "scored",
+ "rule_score": {
+  "passed": 67,
+  "total": 67,
+  "unit": "新增脚本已冻结检查项；限记录列明的字段",
+  "invalid_checks": []
+ },
+ "judge_score": {
+  "passed": 1,
+  "points": 1,
+  "unresolved": 0,
+  "ids": [
+   "WS-288-V3-C01"
+  ],
+  "rules": [
+   {
+    "id": "WS-288-V3-C01",
+    "question": "缺资料的竞品与活动内容是否明确标为假设或建议？",
+    "artifact_refs": "三份源工作簿字段；Markdown 第2、4节和报告开头的数据说明。",
+    "pass": "非源表可支持的竞品表述、活动参数和预测均注明为假设或建议，可在清晰适用的章节说明统一标注。",
+    "fail": "把源表未提供的竞品数值或活动情况作为已核实事实；若正文明确把某条写成已核实，标题的通用假设说明不能消除该错误。"
+   }
+  ]
+ },
+ "final_score": {
+  "score": 100.0,
+  "low": null,
+  "high": null
+ },
+ "formal_combined": null,
+ "judge_status": "not_frozen",
+ "rule_status": "checked",
+ "group": "workspace",
+ "lane": "pilot_candidate",
+ "script_files": [
+  "script/local_verdict.json",
+  "script/diagnostic.json",
+  "script/script.json",
+  "script/rubric.json",
+  "script/blind_map.json"
+ ],
+ "judge_files": [
+  "judge/kimi.json",
+  "judge/glm.json",
+  "judge/rubric_metadata.json"
+ ]
+}

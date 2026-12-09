@@ -1,0 +1,139 @@
+{
+  "status": "pass",
+  "checks": [
+    {
+      "rule": "S01",
+      "source": "说明_9/12/15/22.txt；日期、已解决投诉、性能优化按实际 Version 字段配对",
+      "evidence": "系统版本全周期迭代报告.doc v8.10 发布日期；表块/行 [(2, 4), (3, 4)]",
+      "expected": "2024-06-21",
+      "actual": [
+        "2024-06-21",
+        "2024-06-21"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "说明_9/12/15/22.txt；日期、已解决投诉、性能优化按实际 Version 字段配对",
+      "evidence": "系统版本全周期迭代报告.doc v8.10 投诉解决数；表块/行 [(2, 4)]",
+      "expected": 15,
+      "actual": [
+        "15"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "说明_9/12/15/22.txt；日期、已解决投诉、性能优化按实际 Version 字段配对",
+      "evidence": "系统版本全周期迭代报告.doc v8.10 性能优化率；表块/行 [(2, 4)]",
+      "expected": "0.62",
+      "actual": [
+        "62%"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "说明_9/12/15/22.txt；日期、已解决投诉、性能优化按实际 Version 字段配对",
+      "evidence": "系统版本全周期迭代报告.doc v5.15 发布日期；表块/行 [(2, 5), (3, 5)]",
+      "expected": "2024-07-15",
+      "actual": [
+        "2024-07-15",
+        "2024-07-15"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "说明_9/12/15/22.txt；日期、已解决投诉、性能优化按实际 Version 字段配对",
+      "evidence": "系统版本全周期迭代报告.doc v5.15 投诉解决数；表块/行 [(2, 5)]",
+      "expected": 12,
+      "actual": [
+        "12"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "说明_9/12/15/22.txt；日期、已解决投诉、性能优化按实际 Version 字段配对",
+      "evidence": "系统版本全周期迭代报告.doc v5.15 性能优化率；表块/行 [(2, 5)]",
+      "expected": "0.26",
+      "actual": [
+        "26%"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "说明_9/12/15/22.txt；日期、已解决投诉、性能优化按实际 Version 字段配对",
+      "evidence": "系统版本全周期迭代报告.doc v10.20 发布日期；表块/行 [(2, 3), (3, 3)]",
+      "expected": "2024-06-09",
+      "actual": [
+        "2024-06-09",
+        "2024-06-09"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "说明_9/12/15/22.txt；日期、已解决投诉、性能优化按实际 Version 字段配对",
+      "evidence": "系统版本全周期迭代报告.doc v10.20 投诉解决数；表块/行 [(2, 3)]",
+      "expected": 9,
+      "actual": [
+        "9"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "说明_9/12/15/22.txt；日期、已解决投诉、性能优化按实际 Version 字段配对",
+      "evidence": "系统版本全周期迭代报告.doc v10.20 性能优化率；表块/行 [(2, 3)]",
+      "expected": "0.48",
+      "actual": [
+        "48%"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "说明_9/12/15/22.txt；日期、已解决投诉、性能优化按实际 Version 字段配对",
+      "evidence": "系统版本全周期迭代报告.doc v1.2 发布日期；表块/行 [(2, 2), (3, 2)]",
+      "expected": "2024-04-16",
+      "actual": [
+        "2024-04-16",
+        "2024-04-16"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "说明_9/12/15/22.txt；日期、已解决投诉、性能优化按实际 Version 字段配对",
+      "evidence": "系统版本全周期迭代报告.doc v1.2 投诉解决数；表块/行 [(2, 2)]",
+      "expected": 11,
+      "actual": [
+        "11"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "说明_9/12/15/22.txt；日期、已解决投诉、性能优化按实际 Version 字段配对",
+      "evidence": "系统版本全周期迭代报告.doc v1.2 性能优化率；表块/行 [(2, 2)]",
+      "expected": "0.66",
+      "actual": [
+        "66%"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "说明_9/12/15/22.txt；日期、已解决投诉、性能优化按实际 Version 字段配对",
+      "evidence": "系统版本全周期迭代报告.doc 原件键覆盖",
+      "expected": 4,
+      "actual": 4,
+      "verdict": "pass"
+    }
+  ],
+  "unevaluated": [],
+  "detail": ""
+}

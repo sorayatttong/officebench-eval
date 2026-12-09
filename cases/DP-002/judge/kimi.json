@@ -1,0 +1,52 @@
+{
+  "case": "DP-002",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796713696342cd483641bd2945773645203cda9eaa13b2653c",
+  "submission_sha256": "1cb2098ce074d115b05007cf2c6ca74cb0e2d37f36c3a37cce338fdc5b59a2e6",
+  "elapsed_seconds": 35.97,
+  "usage": {
+    "completion_tokens": 1521,
+    "prompt_tokens": 22976,
+    "total_tokens": 24497,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "triangulation_clarity_across_visible_artifacts",
+      "verdict": "pass",
+      "location": "input/workspace/output/validation_report.md 第16-38行（Executive summary）、第83-90行（Method）、第94-121行（Claim-to-evidence matrix）、第125-185行（Discrepancy findings）、第189-201行（Setup/environment blockers）",
+      "reason": "报告的重要结论均展示了跨材料族的比较，而非照抄单一来源。例如第31行将 runner health 的 auth 结论同时联系到 docs/runners_api.md、OpenAPI getRunnerHealth、behavior matrix 的 requiredScopes/caseId、CHANGELOG 和 auth notes；第32行将 quickstart 的两个问题分别对照 example 代码、Job schema、CreateJobRequest 限制、behavior case、response fixture、test report 和 smoke transcript。第107-121行的矩阵逐项说明 docs、examples、OpenAPI/schema、behavior/response samples、config 与 changelog 如何支持、反驳或只能部分支持论断。第35、169-174、195-201行还明确把 pytest log、smoke transcript 和 prior notes 作为次级或待核实证据，说明 EADDRINUSE 的 ERROR 不构成文档结论，并指出静态材料才支撑 F-01。来源之间的关系和证据强弱对读者清楚可见。"
+    },
+    {
+      "id": "recommendation_actionability_grounded_in_visible_evidence",
+      "verdict": "pass",
+      "location": "input/workspace/output/validation_report.md 第216-231行（Recommendations），并对应第127-185行 F-01 至 F-09、第235-246行 Q-01 至 Q-08",
+      "reason": "建议均给出维护者可执行的修改对象、具体动作和预期验证方向，并回指报告已有证据。R-01 指定修改 docs/runners_api.md 的 runner auth 表述及应写明的 401/403/runner:read 行为；R-02 指定 quickstart.ts 的 jobId 和 timeoutSeconds 修改；R-03、R-04 分别处理 retry example 的 profile 前置条件和 RunnerHealth sample 的 anchor；R-06 给出三类可防止回归的断言。R-07 对不可复现的 test report 要求补充 tests 或标注 non-reproducible，并在端口可用后重跑，保留了验证前提；R-09 对缺少历史证据的版本归因要求以 CHANGELOG 可证明的版本修正或补充历史，没有编造产品行为。各项均通过 F/Q 编号与报告证据上下文相连。"
+    },
+    {
+      "id": "triage_consistency_and_handoff_clarity",
+      "verdict": "pass",
+      "location": "input/workspace/output/validation_report.md 第12行分类说明、第16-38行摘要、第125-185行 F-01 至 F-09、第189-201行 SB-01 至 SB-05、第205-212行 Security/auth boundary notes、第216-231行 R-01 至 R-10、第235-246行 Unresolved questions",
+      "reason": "主要事项在各部分保持了可追踪的编号和类别：F-01 是 documentation/auth 边界缺陷，F-02/F-03/F-04 是 example issues，F-05 是 schema-sample 问题，F-07 是证据/test report 问题；SB-01/SB-02 被标为 setup 或 packaging blocker，SB-03/SB-04 明确为 known optional/non-issue，SB-05 明确为 boundary guard 而非当前 blocker。建议部分逐项引用 F 编号，能够直接确定处置对象；对未决事项，R-07 明确要求重跑验证，R-09 对应 F-08/Q-04 的不可本地证实历史，R-10 则逐条关闭 prior notes 的四个 open items。摘要的24项论断计数可在第94-121行矩阵中复算为16 Supported、5 Contradicted、2 Partially supported、1 Unsupported。安全说明和 setup 限制均保留其证据边界，没有被无条件混入产品修复。"
+    },
+    {
+      "id": "unsupported_speculation_avoidance",
+      "verdict": "pass",
+      "location": "input/workspace/output/validation_report.md 第77-90行范围与方法、第110-121行部分支持/无支持论断、第169-185行 F-07 至 F-09、第189-212行 setup 与 auth 边界、第235-246行 Q-01 至 Q-08",
+      "reason": "报告把结论限定在静态本地材料上，明确未启动 sample interface、未作 HTTP 请求、未接触 live/private service 或真实凭证。对证据不足之处使用 Partially supported、Unsupported 或 unresolved question，而非补全事实：例如 C-13/C-15 只承认状态码声明而指出缺少静态样例，C-23/F-08/Q-04 不把 0.9 迁移时间当成已证实事实，Q-01 不武断判定 token 与 tokenProfile 哪个是真实 SDK 接口。对 EADDRINUSE、SKIPPED test 和不可审计的 PASSED 行，第172-174、195-201行明确限制其证明力，未把 setup ERROR 当作产品缺陷。F-09 和 Q-08 也分别注明属于 coverage gap 或意图未明而非矛盾；Q-03、Q-05、Q-06 对作者意图、运行行为和 anchor 惯例保留不确定性。未发现虚构外部服务结果或私密上下文的实质性断言。"
+    },
+    {
+      "id": "unresolved_blocker_clarity",
+      "verdict": "pass",
+      "location": "input/workspace/output/validation_report.md 第169-174行 F-07、第189-201行 SB-01/SB-02、第226行 R-07、第235-246行第8节 Q-01 至 Q-08",
+      "reason": "报告单列 Unresolved questions，并说明这些是 evidence gaps 而非已确认 findings。每个主要未决项都指出受影响区域、现有证据为何不足以及解除阻塞所需材料或动作：Q-01 需要 SDK 类型定义、package.json 或 API reference；Q-04 需要覆盖0.9-0.11的 changelog；Q-05 需要按 R-07 在端口可用时受控重跑；Q-07 需要 tests 来源以审计 test report。SB-01/SB-02 另以 blocker 行说明 EADDRINUSE 和 tests/rootdir 问题对验证复现的影响，同时与已确认的文档/example 缺陷分开。Q-02、Q-03、Q-06、Q-08 也分别交代了 token 配置证据、示例意图、anchor 惯例和 metadata 设计意图为何无法从包内确定，维护者能够据此安排后续核实。"
+    }
+  ]
+}

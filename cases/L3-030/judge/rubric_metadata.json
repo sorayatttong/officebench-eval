@@ -1,0 +1,22 @@
+{
+ "role": "candidate_overlap",
+ "rubrics": [
+  {
+   "id": "L3-030-R01",
+   "dimension": "准确性",
+   "use": "原要求复核｜与脚本重合诊断",
+   "question": "交付物是否落实原题明确要求：Delete Scratch Backup and Deprecated Poll; remove Draft from retained titles; reorder to Title, Agenda, Setup, Scenario, Deep Dive, Quiz, Actions, Reference - Legal; generate an Agenda native table with slide numbers; generate a Quiz native table; add section labels to delivery slides; add Slide X of 8 footer text to editable slides; add the required facilitator note to Actions; preserve Reference - Legal exactly; apply consistent release styling.；Single-document workflow with coupled edits; preserve unrelated document-native structure.；A revised .pptx artifact saved to the required output path.",
+   "pass_criteria": [
+    "在原题指定的对象和范围内完成明确要求的操作，结果与题面、原始材料一致。"
+   ],
+   "fail_criteria": [
+    "遗漏明确要求、改错对象或范围，或交付内容与原始材料冲突。"
+   ],
+   "basis": [
+    "Delete Scratch Backup and Deprecated Poll; remove Draft from retained titles; reorder to Title, Agenda, Setup, Scenario, Deep Dive, Quiz, Actions, Reference - Legal; generate an Agenda native table with slide numbers; generate a Quiz native table; add section labels to delivery slides; add Slide X of 8 footer text to editable slides; add the required facilitator note to Actions; preserve Reference - Legal exactly; apply consistent release styling.；Single-document workflow with coupled edits; preserve unrelated document-native structure.；A revised .pptx artifact saved to the required output path."
+   ]
+  }
+ ],
+ "clipped": [],
+ "missing": []
+}

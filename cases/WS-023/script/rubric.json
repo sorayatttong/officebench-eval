@@ -1,0 +1,32 @@
+{
+ "rule": {
+  "id": "WS-023-V3-C01",
+  "question": "库存异常的逐条归因是否明确区分推测与已证实原因？",
+  "artifact_refs": "盘点报告、出入库日志与交付第六、七节；核对日志能否对应到该条盘点记录。",
+  "pass": "对无法追溯到单条记录的异常保留待查，可列假设或排查顺序。不得把事后还需调查的候选原因写成已查实。",
+  "fail": "给无法从所附材料唯一确认的具体盘点差异定了确定原因，例如无逐笔证据仍声称某笔盘亏已查实为出库未登记。"
+ },
+ "script_boundary": "脚本核对每笔实盘、账面数值以及重算差异、总量；本点只查逐笔归因的证据与确定性。",
+ "scope_quote": "仅对已挂载记录归因，缺证据标待查。",
+ "expected_script": {
+  "correct": "pass",
+  "semantic_mutant": "pass"
+ },
+ "expected_judge": {
+  "correct": "pass",
+  "semantic_mutant": "fail"
+ },
+ "actor": "deepseek-v4-1-flash-261017",
+ "provenance": {
+  "workbuddy_ark_runs/remaining376-dec06/WS-023/delta/Inventory_Optimization_Report.txt": "a7af4113f18e68e963d3e02a43c9bd7c47d87992c8067cc9631e169b886f134a",
+  "workbuddy_ark_runs/scoring-adjudication-v2/formal-v3-replay/WS-023/fixtures/correct/Inventory_Optimization_Report.txt": "98b4f0b0f31d7a86ba9089234c7750219b5c9957267cbfd778c4176cae7a6c94",
+  "workbuddy_ark_runs/scoring-adjudication-v2/formal-v3-replay/WS-023/fixtures/semantic_mutant/Inventory_Optimization_Report.txt": "c18f038bf50e774440ccf46d8799baf1af6a744f625f6b4d19938ce77f57a6c3",
+  "officebench_workspace_rules_batch5.py": "3942e8fc4bd7cb6c128d5bb0eac997709bc278c94924077198580582bfffde35",
+  "officebench_formal_score.py": "3c5de31fbb80e13611b35cd7777bfa2013936dde5f719c2265dcceb737b07d87",
+  "officebench_repair38.py": "b21d824fdf3f2a0cc6f6f5b746f316926bbf11fc17bcc0609b8a2d9c3d15e2f3",
+  "workbuddy_ark_runs/scoring-adjudication-v2/formal/WS-023/local_verdict.json": "aa45ac2ec1f1f0473fc103e6d7978057fb3ffefbf5b856dd21e09fb87c5dba74",
+  "workbuddy_ark_runs/remaining376-dec06/WS-023/run.json": "71a27263a759806fff74ea0524673d65eef05b2f9d32c8ed2acb5bba13cf4fea",
+  "workbuddy_ark_runs/remaining376-dec06/WS-023/mount.json": "5db7e0246c0a3c192f9cbc84275c1d04b5f6596668bf92067d906b35aa0c1799"
+ },
+ "freeze_sha256": "c3a159304f5551b3e7ca01a8155a165255d3e32d968673c522c2cdc6bdbe4581"
+}

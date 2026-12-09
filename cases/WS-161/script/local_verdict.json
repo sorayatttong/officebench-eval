@@ -1,0 +1,550 @@
+{
+  "status": "pass",
+  "checks": [
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第17行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第18行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第19行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第20行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第21行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第22行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第23行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第24行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第52行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第53行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第54行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第55行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第56行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第57行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第58行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第64行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第65行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第66行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第67行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第68行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第69行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第70行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第71行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第72行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第78行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第79行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第80行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第81行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第82行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第83行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第89行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第90行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第91行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第92行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第93行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第94行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第95行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第101行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第102行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第103行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第104行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第105行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第106行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第107行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第108行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第109行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第110行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第116行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第117行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第118行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第119行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第120行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第121行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第122行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第190行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第191行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第192行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第193行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第194行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第195行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第247行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第248行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第249行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第250行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第251行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第252行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第253行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "团队分工.md 对应该负责人一行",
+      "evidence": "实施清单.md 第254行",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    }
+  ],
+  "detail": null
+}

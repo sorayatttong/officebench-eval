@@ -1,0 +1,28 @@
+{
+  "case": "pdf_003",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "02179671824962193401d1cd864a49a938337b58c4876d61e6d18",
+  "submission_sha256": "4047ac69c069df04af855c86056f3926a42b29df844fda241d3db5f92aab504a",
+  "elapsed_seconds": 12.123,
+  "usage": {
+    "completion_tokens": 252,
+    "prompt_tokens": 1292,
+    "total_tokens": 1544,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pdf_003-R01",
+      "verdict": "evidence_error",
+      "location": "交付文件 /root/submission/pdf_003_budget_lines_highlighting_seed.pdf 第1页（Line 01–Line 06）；题面要求 Highlight the budget lines whose amounts are strictly greater than $10,000 及 A revised PDF with the correct lines highlighted",
+      "reason": "题面明确要求仅对金额严格大于 $10,000 的预算行进行视觉高亮，即第1页 Line 02（Temporary chiller rental，$10,050）和 Line 04（Weekend crane access，$12,400），且 Line 06（$10,000）不应高亮。现有交付证据仅提取了第1页文字，内容与原始材料一致，但未提供任何高亮注释、标记对象或可视化信息，无法判断这两行是否已高亮、其他行是否被误高亮，因此证据不足以判定通过或失败；需补充该 PDF 第1页的高亮注释/绘图对象信息或页面渲染图。"
+    }
+  ]
+}

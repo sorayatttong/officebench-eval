@@ -1,0 +1,28 @@
+{
+  "case": "E2-038",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217967183053331f68012d5e32197dcd13836e1ef8c154394517",
+  "submission_sha256": "335052d79a0ec7a85f5a2b4ebaafe3140274c5f7eff0f4f857ff60556c4351e7",
+  "elapsed_seconds": 5.086,
+  "usage": {
+    "completion_tokens": 155,
+    "prompt_tokens": 7376,
+    "total_tokens": 7531,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-038-R01",
+      "verdict": "pass",
+      "location": "edited.pptx 第1页对象4（封面标题文本框），并与 input.pptx 第1页对象4及第1—14页其余对象、表格对照",
+      "reason": "题面要求仅将封面标题“实施计划”改为“项目实施计划”，其他内容不动。交付件第1页对象4已准确改为“项目实施计划”，未保留该文本框旧措辞；第1页对象6中的“2027 年度实施计划”等邻近内容保持原样，第2—14页文本、表格及各页显式RGB统计也与原件一致，未见保留内容被改变。"
+    }
+  ]
+}

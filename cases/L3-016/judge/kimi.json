@@ -1,0 +1,28 @@
+{
+  "case": "L3-016",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718471594e5604ce51ad3a2545ae54a532380ddcee0ab11",
+  "submission_sha256": "62c5d2ee39ede95515db9fedaf9cff5b2481a3168a98aa16d7eb8af1d5833c2a",
+  "elapsed_seconds": 7.659,
+  "usage": {
+    "completion_tokens": 274,
+    "prompt_tokens": 4569,
+    "total_tokens": 4843,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L3-016-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/docops_v2_l3_016_xlsx_forecast_driver_cascade_output.xlsx；已提取范围：Dashboard A1:C24、Forecast Model A1:I5、Exception Review A1:G3、Assumptions A1:C5、Demand Raw A1:C5、Archive A1，以及各表填充和条件格式摘要；未覆盖工作表顺序与可见性、Assumptions!B5 数据验证、ForecastModel 原生表对象定义",
+      "reason": "已见内容能证明模型公式、异常行、仪表板公式及容量条件格式等部分要求，但原题还明确要求隐藏 Demand Raw 和 Archive、按 Dashboard→Forecast Model→Exception Review→Assumptions→Demand Raw→Archive 排序、将模型转换为名为 ForecastModel 的原生表，并让 Assumptions!B5 保留可用场景的数据验证。交付提取仅列出工作表及单元格内容，没有工作表状态/顺序、表对象或数据验证信息；其中 ForecastModel 的结构化引用不能单独证明原生表已建立，B5=Stress 也不能证明验证存在。因此无法据此判定整个高耦合流程是否完整落实。"
+    }
+  ]
+}

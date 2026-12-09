@@ -1,0 +1,26 @@
+{
+  "case": "WS-244",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "WS-244-J07",
+      "verdict": "fail",
+      "location": "交付件《2024 年产品端 OKR 评审数据整合与推进优化建议报告.pdf》第8页表5、第10页表7",
+      "reason": "评分点要求按核心目标类型指出用户增长类18.4%、用户留存类46.0%、产品创新类35.8%三个完成度。交付中表7（第10页）按KR指标类型给出：DAU规模18.4%、留存D7 46%、新功能数35.8%，其中18.4%与46.0%与评分点一致；但35.8%被明确归为'功能数量类KR'完成度，而非'产品创新类'目标完成度。表5（第8页）更明确写明O3产品创新'无对应KR''无承接指标，无法评估'，KR完成度标为'—'，即交付明确否认产品创新类完成度为35.8%。因此'产品创新类为35.8%'这一要求的内容在交付中未被指出，判定不通过。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 976,
+    "prompt_tokens": 12694,
+    "total_tokens": 13670,
+    "prompt_tokens_details": {
+      "cached_tokens": 12288
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 736
+    }
+  },
+  "elapsed_seconds": 19.368,
+  "attempts": []
+}

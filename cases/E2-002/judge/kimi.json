@@ -1,0 +1,28 @@
+{
+ "case": "E2-002",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "0217967154596388c80d243bafb90575ac6ccce9142197d7787e8",
+ "submission_sha256": "6dfe8d445b075e2803e0364900be5f775f550890ec55985c696de8d28df51d8a",
+ "elapsed_seconds": 4.695,
+ "usage": {
+  "completion_tokens": 166,
+  "prompt_tokens": 2654,
+  "total_tokens": 2820,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "E2-002-R01",
+   "verdict": "pass",
+   "location": "edited.xlsx 工作表 Data!G4（SO-103 所在第 4 行）；对照 input.xlsx Data!G4 原为空，E4=70、F4=100",
+   "reason": "题面要求为 SO-103 按该行 Units × Price 补入可随价格变化更新的 Revenue 公式。交付件在 Data!G4 写入 =E4*F4，正确引用同一行的 Units（E4）与 Price（F4），行号、列及乘法口径均符合要求，且使用公式而非硬编码。对照原件，其余单元格公式与数据保持原样，未改动非目标位置。"
+  }
+ ]
+}

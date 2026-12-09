@@ -1,0 +1,31 @@
+{
+ "rule": {
+  "id": "wordc_010-V3-C01",
+  "question": "普通与紧急采购的审批人是否对应正确",
+  "artifact_refs": "源 DOCX Policy statements 两条；交付 Summary note 下的目标段",
+  "pass": "超过同一金额阈值时，普通采购经 CFO，紧急采购可例外只经 COO，不自行定优先级。",
+  "fail": "互换审批人，或把紧急采购例外说成仍要两人审批。"
+ },
+ "script_boundary": "脚本查原段保留、阈值和两位审批人等锚点。",
+ "git_revision": "ccf7a751bc5c8a69c1cdd0400125d53455b33be3",
+ "scope_quote": "Rewrite only the summary note paragraph so it accurately summarizes the approval conflict stated in the policy statements above, including the standard CFO rule for purchases above $50,000 and the emergency COO-only exception.",
+ "expected_script": {
+  "correct": "pass",
+  "semantic_mutant": "pass"
+ },
+ "expected_judge": {
+  "correct": "pass",
+  "semantic_mutant": "fail"
+ },
+ "actor": "deepseek-v4-1-flash-261017",
+ "provenance": {
+  "办公智能体评测_第二批DocOps裁判候选与对照.json": "b310071e2a8011a8c6773d884f3247037b368bfe331e623c3eaa7226b5bb5693",
+  "workbuddy_ark_runs/remaining376-dec06/wordc_010/run.json": "3046e34477f00e3ef103123f960a8e3b84e2aa43d8eacb29eb45e98572106365",
+  "workbuddy_ark_runs/remaining376-dec06/wordc_010/mount.json": "ea8d0e8f12399513ca6709e34bd86904f465917343b7ec044029d3b26f858e7a",
+  "workbuddy_ark_runs/remaining376-dec06/wordc_010/submitted_prompt.txt": "e7fa7d3d4a3bb8a072c4b1c84e7b00919e3694edd732d02783f7a638601d2939",
+  "workbuddy_ark_runs/remaining376-dec06/wordc_010/delta/submission/wordc_010_reason_and_rewrite_summary_note_seed.docx": "74e1f48aeeb380eaddc046f32fda79e6360383a4dce93fb5d49f54ac0533da3d",
+  ".officebench-scoring/docops-controls/wordc_010/correct/wordc_010_reason_and_rewrite_summary_note_seed.docx": "8fd8abe95654f49b418649ab54cf473177f03c22f15c7f1dcc787cd03ab50e31",
+  ".officebench-scoring/docops-controls/wordc_010/semantic_mutant/wordc_010_reason_and_rewrite_summary_note_seed.docx": "51a7a74598ca92b241dcef6219018432adf5d68259bfd6ee44b14541582c26ae"
+ },
+ "freeze_sha256": "38a590a5f29cd241ca2a2f688871cd591053c7fe55a924377ed5d3c20255e058"
+}

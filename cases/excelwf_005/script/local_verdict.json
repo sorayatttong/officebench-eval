@@ -1,0 +1,5 @@
+{
+  "status": "fail",
+  "log": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/var/folders/3y/8chyvg8x3jb80qq5nmc2tgwh0000gn/T/officebench-docops-vnbilak0/test_outputs.py\", line 485, in test_semantic_verifier\n    verify_excel()\n  File \"/var/folders/3y/8chyvg8x3jb80qq5nmc2tgwh0000gn/T/officebench-docops-vnbilak0/test_outputs.py\", line 311, in verify_excel\n    assert expected in text, f'{ref}: expected comment containing {expected!r}, found {text!r}'\n           ^^^^^^^^^^^^^^^^\nAssertionError: Dashboard!A1: expected comment containing 'Release comment', found 'Released for governance review. Sheet order restored to Governance, Dashboard, Archive; Archive is kept hidden. Dashboard values are linked to the GovernanceMetrics table.'\n",
+  "native_assertion_bundle": true
+}

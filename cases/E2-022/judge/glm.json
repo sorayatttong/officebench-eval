@@ -1,0 +1,28 @@
+{
+  "case": "E2-022",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718272830a7a0bc1f87b315ef8703bc143baa2e73e5ae89",
+  "submission_sha256": "c41d71861d5d1c886bbfaa09d834ecd94f7d3b6ae2965132dab9260fbcbfac6c",
+  "elapsed_seconds": 7.139,
+  "usage": {
+    "completion_tokens": 85,
+    "prompt_tokens": 2102,
+    "total_tokens": 2187,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-022-R01",
+      "verdict": "pass",
+      "location": "edited.pptx 第2页 对象2",
+      "reason": "第2页对象2已由「Revenue increased across segments...」改为「Revenue grew across segments despite softer enterprise customer demand.」，句子其余部分及第2页其他对象、各页内容与原件一致，仅完成指定替换。"
+    }
+  ]
+}

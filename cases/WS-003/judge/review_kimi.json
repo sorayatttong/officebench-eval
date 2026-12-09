@@ -1,0 +1,26 @@
+{
+  "case": "WS-003",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "items": [
+    {
+      "id": "WS-003-J17",
+      "verdict": "pass",
+      "location": "交付件 project_dependencies_unique_list.md 第38行（1.1 表第15项 JJWT）、第67行（pom.xml 提取明细）及第73行（去重说明第3条）；对照 pom.xml 的 JWT 依赖块（jjwt-api、jjwt-impl、jjwt-jackson）",
+      "reason": "题面评分点要求从 pom.xml 中提取出 jjwt-api、jjwt-impl、jjwt-jackson 三个 JWT 依赖。交付件第38行明确写出“JJWT … `jjwt-api`、`jjwt-impl`、`jjwt-jackson` 三个构件合并为一条”，第67行提取明细列出“jjwt-api/impl/jackson”，第73行再次说明“`jjwt-api` + `jjwt-impl` + `jjwt-jackson` → JJWT”。三个 artifactId 均被逐一识别并提取，合并为 JJWT 单条正是题面要求的去重处理，名称与 pom.xml 原始声明一致，无遗漏或捏造，故判 pass。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 249,
+    "prompt_tokens": 18603,
+    "total_tokens": 18852,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "elapsed_seconds": 7.425,
+  "attempts": []
+}

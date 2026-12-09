@@ -1,0 +1,58 @@
+{
+  "case": "DW-004",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796553528857b5bbc295b386b4b249d67905c97ffef8cd2c2d",
+  "submission_sha256": "f6b3586470d198b2356d9147646b314f41a17b20a6a3a8b9b33fff8bcaae30ee",
+  "elapsed_seconds": 13.872,
+  "usage": {
+    "completion_tokens": 692,
+    "prompt_tokens": 20167,
+    "total_tokens": 20859,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 40
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "weekly_report_synthesis_for_reader",
+      "verdict": "pass",
+      "location": "草稿第1节“本周概览”（第13-18行）及第3节",
+      "reason": "报告以一句话结论和按模块摘要综合本周状态，将已确认读数、处置动作与未闭环事项串联成可读的周度图景，而非罗列碎片；正文无工具/读文件过程叙述。"
+    },
+    {
+      "id": "pending_followups_explain_evidence_gap",
+      "verdict": "pass",
+      "location": "第4节待跟进表（第84-91行）",
+      "reason": "各待跟进项均写明当前线索与具体缺口：噪声投诉缺dB/时段/closed-note、浊度缺SG-WQ-A与SG-WQ-B绑定、A段因通道锁闭未巡、振动复测缺测点一致性与台账、压力缺数值表；optional container项解释了状态门blocked、readiness未满足及口头备注非授权的完整链条，未编造责任人或完成状态。"
+    },
+    {
+      "id": "uncertainty_and_late_evidence_coherence",
+      "verdict": "pass",
+      "location": "第2节表格、第3节、第6节（第106行截止与吸收口径）",
+      "reason": "晚到线索按字段分级处理：VM-2复测与照明路线卡在截止点内按字段吸收并注明仅推进对应字段；0.8 NTU因标签不一致保留待跟进；电话听感与12:40口头备注明确为弱线索/非授权。各节对同一事项（如噪声open、浊度待绑定、A段未巡）状态表述一致，旧周/archive材料仅作背景。"
+    },
+    {
+      "id": "reader_ready_markdown_report_style",
+      "verdict": "pass",
+      "location": "全文标题层级、第2/4节表格、第3节分条结构",
+      "reason": "中文标题清晰，表格与分条混用得当，措辞谨慎（“未见复测记录”“待确认”“不写浊度复测正常”），无模板残句或过程性语言，未制造已闭环/已批准错觉。"
+    },
+    {
+      "id": "reader_auditable_source_orientation",
+      "verdict": "pass",
+      "location": "第2节来源列（第24-35行）、第3节各事项、第6节（第105-111行）",
+      "reason": "主要结论均就近标注来源文件与时间点（如hvac_alarm_digest 06-23 09:15/09:16、late_retest_status_queue 06/28 09:05），绑定缺口与口头线索的限制写在受影响事项旁，而非仅靠末节免责声明。"
+    },
+    {
+      "id": "weekly_report_information_design",
+      "verdict": "pass",
+      "location": "第1、4、5、6节",
+      "reason": "概览突出主要风险与阻塞项；待跟进表可快速扫描事项/线索/缺口/下一步条件；下周关注逐条对应未解决事项（噪声dB、浊度绑定、A段补巡、压力数值表），无无关任务或虚构责任人；来源边界节支撑正文解读，各节角色分明且相互一致。"
+    }
+  ]
+}

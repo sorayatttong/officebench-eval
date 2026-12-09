@@ -1,0 +1,28 @@
+{
+  "case": "L3-036",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718399648023c86cf9fdd5b616907ba6841dcfa8aa029a9",
+  "submission_sha256": "65873d585b595891c806341c51333ba1400d7c584c2def98e91a4e31e42fb1ac",
+  "elapsed_seconds": 7.843,
+  "usage": {
+    "completion_tokens": 447,
+    "prompt_tokens": 5033,
+    "total_tokens": 5480,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 135
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L3-036-R01",
+      "verdict": "pass",
+      "location": "/root/submission/docops_v2_l3_036_pdf_school_meal_public_audit_report_output.pdf 全文11页",
+      "reason": "交付件为单一重排PDF，共11页且顺序与题面完全一致（第1页封面至第11页Appendix Release Register）；内部页（原第2页Correction Log、第8页PRIVATE Staff Notes）已移除，全文无DRAFT/INTERNAL/PRIVATE/do not release/555-0119等内部内容；五项更正均已落实：第2、3页餐数18,240，第4、7页Site B-21，第5页$980，第6页2026-05-13，第7页2026-06-15；各页表格为管道分隔的公共行；每页含页脚'Metro Schools Public Meal Audit | School Year 2026'及'Page X of 11'编号；第10页Publication Style Guide列出40pt页眉带及全部指定分区颜色（1F2937/0F766E/166534/7C2D12/1D4ED8/B91C1C/6B7280），与题面样式迁移要求一致。元数据与页眉带颜色属文本提取不可见项，但可见文本证据已覆盖全部可核验要求且无冲突。"
+    }
+  ]
+}

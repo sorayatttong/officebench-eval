@@ -1,0 +1,28 @@
+{
+  "case": "word_011",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "02179671831044844b253f74506d616fc92fe2071d898a6145a2f",
+  "submission_sha256": "ab90c426d3f22d79ba285c61f03c199e95d5ce57202f2dcece4387bfc27e6dee",
+  "elapsed_seconds": 8.212,
+  "usage": {
+    "completion_tokens": 207,
+    "prompt_tokens": 981,
+    "total_tokens": 1188,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "word_011-R01",
+      "verdict": "evidence_error",
+      "location": "交付件 /root/submission/word_011_theme_transfer_seed.docx 第1—6行（全文文本提取范围）；对照原始材料 word_011_theme_transfer_seed.docx 第1—6行及 original_task_description.txt 第11、14、19、22行",
+      "reason": "题面明确要求“Apply a unified blue professional theme across the document”，且仅进行主题迁移、保持底层内容不变。交付件与原始材料的第1—6行文字完全一致，可支持内容未发生可见改变；但现有提取仅有纯文本，未覆盖标题与正文的字体颜色、主题色、样式定义、页面或段落装饰等版式信息，无法判断是否已在全文统一应用蓝色专业主题，也无法排除仅复制原文而未执行主题迁移。需补充交付件的主题/样式定义及各段文字颜色等格式证据后才能判定。"
+    }
+  ]
+}

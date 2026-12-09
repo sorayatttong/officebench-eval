@@ -1,0 +1,4608 @@
+{
+  "rule_score": 0.913,
+  "passed_count": 840,
+  "total_count": 920,
+  "checks": [
+    {
+      "name": "test_atomic_check[000_output_file_exists]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[001_output_is_valid_xlsx]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[002_no_trading_or_advice_language]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[003_selected_symbols_sheet_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[004_selected_symbols_columns_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[005_excluded_symbols_sheet_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[006_excluded_symbols_columns_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[007_reason_summary_sheet_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[008_reason_summary_columns_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[009_rule_audit_sheet_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[010_rule_audit_columns_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[011_selected_symbols_row_order]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[012_selected_symbols.order_position.1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[013_selected_symbols.order_position.2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[014_selected_symbols.order_position.3]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[015_selected_symbols.order_position.4]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[016_selected_symbols.order_position.5]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[017_selected_symbols.order_position.6]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[018_selected_symbols.order_position.7]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[019_selected_symbols.order_position.8]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[020_selected_symbols.order_position.9]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[021_selected_symbols.order_position.10]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[022_selected_symbols.order_position.11]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[023_selected_symbols.order_position.12]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[024_selected_symbols.order_position.13]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[025_selected_symbols.order_position.14]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[026_selected_symbols.order_position.15]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[027_selected_symbols.order_position.16]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[028_selected_symbols.order_position.17]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[029_selected_symbols.order_position.18]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[030_selected_symbols.order_position.19]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[031_selected_symbols.order_position.20]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[032_selected_symbols.order_position.21]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[033_selected_symbols.order_position.22]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[034_selected_symbols.order_position.23]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[035_selected_symbols.order_position.24]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[036_selected_symbols.order_position.25]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[037_selected_symbols.order_position.26]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[038_selected_symbols.order_position.27]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[039_selected_symbols.order_position.28]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[040_selected_symbols.order_position.29]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[041_selected_symbols.order_position.30]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[042_selected_symbols_keys_match_summary]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[043_selected_symbols.key_recall.sh.60c315]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[044_selected_symbols.key_recall.sh.60e427]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[045_selected_symbols.key_recall.sh.60i575]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[046_selected_symbols.key_recall.sh.60k611]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[047_selected_symbols.key_recall.sh.60m723]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[048_selected_symbols.key_recall.sh.60o835]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[049_selected_symbols.key_recall.sh.60u019]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[050_selected_symbols.key_recall.sh.60y167]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[051_selected_symbols.key_recall.sh.68a317]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[052_selected_symbols.key_recall.sh.68c353]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[053_selected_symbols.key_recall.sh.68e389]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[054_selected_symbols.key_recall.sh.68i537]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[055_selected_symbols.key_recall.sh.68u057]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[056_selected_symbols.key_recall.sh.68y205]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[057_selected_symbols.key_recall.sz.00b316]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[058_selected_symbols.key_recall.sz.00h500]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[059_selected_symbols.key_recall.sz.00h576]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[060_selected_symbols.key_recall.sz.00j612]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[061_selected_symbols.key_recall.sz.00l648]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[062_selected_symbols.key_recall.sz.00l724]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[063_selected_symbols.key_recall.sz.00n760]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[064_selected_symbols.key_recall.sz.00v056]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[065_selected_symbols.key_recall.sz.00x168]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[066_selected_symbols.key_recall.sz.00z204]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[067_selected_symbols.key_recall.sz.30b278]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[068_selected_symbols.key_recall.sz.30h538]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[069_selected_symbols.key_recall.sz.30j574]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[070_selected_symbols.key_recall.sz.30l686]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[071_selected_symbols.key_recall.sz.30p834]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[072_selected_symbols.key_recall.sz.30x130]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[073_selected_symbols.key_precision.sh.60c315]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[074_selected_symbols.key_precision.sh.60e427]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[075_selected_symbols.key_precision.sh.60i575]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[076_selected_symbols.key_precision.sh.60k611]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[077_selected_symbols.key_precision.sh.60m723]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[078_selected_symbols.key_precision.sh.60o835]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[079_selected_symbols.key_precision.sh.60u019]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[080_selected_symbols.key_precision.sh.60y167]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[081_selected_symbols.key_precision.sh.68a317]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[082_selected_symbols.key_precision.sh.68c353]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[083_selected_symbols.key_precision.sh.68e389]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[084_selected_symbols.key_precision.sh.68i537]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[085_selected_symbols.key_precision.sh.68u057]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[086_selected_symbols.key_precision.sh.68y205]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[087_selected_symbols.key_precision.sz.00b316]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[088_selected_symbols.key_precision.sz.00h500]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[089_selected_symbols.key_precision.sz.00h576]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[090_selected_symbols.key_precision.sz.00j612]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[091_selected_symbols.key_precision.sz.00l648]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[092_selected_symbols.key_precision.sz.00l724]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[093_selected_symbols.key_precision.sz.00n760]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[094_selected_symbols.key_precision.sz.00v056]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[095_selected_symbols.key_precision.sz.00x168]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[096_selected_symbols.key_precision.sz.00z204]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[097_selected_symbols.key_precision.sz.30b278]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[098_selected_symbols.key_precision.sz.30h538]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[099_selected_symbols.key_precision.sz.30j574]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[100_selected_symbols.key_precision.sz.30l686]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[101_selected_symbols.key_precision.sz.30p834]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[102_selected_symbols.key_precision.sz.30x130]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[103_selected_symbols.sh.68y205.name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[104_selected_symbols.sh.68y205.board]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[105_selected_symbols.sh.68y205.theme_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[106_selected_symbols.sh.68y205.theme_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[107_selected_symbols.sh.68y205.selection_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[108_selected_symbols.sh.68y205.valuation_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[109_selected_symbols.sh.68y205.liquidity_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[110_selected_symbols.sh.68y205.momentum_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[111_selected_symbols.sh.68y205.theme_weight]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[112_selected_symbols.sh.68y205.turnover_rate_pct]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[113_selected_symbols.sh.68y205.sort_rank]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[114_selected_symbols.sh.68y205.source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[115_selected_symbols.sz.30j574.name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[116_selected_symbols.sz.30j574.board]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[117_selected_symbols.sz.30j574.theme_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[118_selected_symbols.sz.30j574.theme_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[119_selected_symbols.sz.30j574.selection_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[120_selected_symbols.sz.30j574.valuation_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[121_selected_symbols.sz.30j574.liquidity_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[122_selected_symbols.sz.30j574.momentum_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[123_selected_symbols.sz.30j574.theme_weight]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[124_selected_symbols.sz.30j574.turnover_rate_pct]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[125_selected_symbols.sz.30j574.sort_rank]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[126_selected_symbols.sz.30j574.source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[127_selected_symbols.sz.00j612.name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[128_selected_symbols.sz.00j612.board]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[129_selected_symbols.sz.00j612.theme_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[130_selected_symbols.sz.00j612.theme_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[131_selected_symbols.sz.00j612.selection_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[132_selected_symbols.sz.00j612.valuation_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[133_selected_symbols.sz.00j612.liquidity_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[134_selected_symbols.sz.00j612.momentum_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[135_selected_symbols.sz.00j612.theme_weight]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[136_selected_symbols.sz.00j612.turnover_rate_pct]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[137_selected_symbols.sz.00j612.sort_rank]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[138_selected_symbols.sz.00j612.source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[139_selected_symbols.sz.00l648.name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[140_selected_symbols.sz.00l648.board]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[141_selected_symbols.sz.00l648.theme_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[142_selected_symbols.sz.00l648.theme_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[143_selected_symbols.sz.00l648.selection_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[144_selected_symbols.sz.00l648.valuation_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[145_selected_symbols.sz.00l648.liquidity_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[146_selected_symbols.sz.00l648.momentum_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[147_selected_symbols.sz.00l648.theme_weight]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[148_selected_symbols.sz.00l648.turnover_rate_pct]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[149_selected_symbols.sz.00l648.sort_rank]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[150_selected_symbols.sz.00l648.source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[151_selected_symbols.sz.00h500.name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[152_selected_symbols.sz.00h500.board]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[153_selected_symbols.sz.00h500.theme_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[154_selected_symbols.sz.00h500.theme_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[155_selected_symbols.sz.00h500.selection_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[156_selected_symbols.sz.00h500.valuation_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[157_selected_symbols.sz.00h500.liquidity_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[158_selected_symbols.sz.00h500.momentum_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[159_selected_symbols.sz.00h500.theme_weight]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[160_selected_symbols.sz.00h500.turnover_rate_pct]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[161_selected_symbols.sz.00h500.sort_rank]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[162_selected_symbols.sz.00h500.source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[163_selected_symbols.sh.60y167.name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[164_selected_symbols.sh.60y167.board]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[165_selected_symbols.sh.60y167.theme_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[166_selected_symbols.sh.60y167.theme_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[167_selected_symbols.sh.60y167.selection_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[168_selected_symbols.sh.60y167.valuation_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[169_selected_symbols.sh.60y167.liquidity_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[170_selected_symbols.sh.60y167.momentum_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[171_selected_symbols.sh.60y167.theme_weight]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[172_selected_symbols.sh.60y167.turnover_rate_pct]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[173_selected_symbols.sh.60y167.sort_rank]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[174_selected_symbols.sh.60y167.source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[175_selected_symbols.sz.30h538.name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[176_selected_symbols.sz.30h538.board]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[177_selected_symbols.sz.30h538.theme_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[178_selected_symbols.sz.30h538.theme_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[179_selected_symbols.sz.30h538.selection_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[180_selected_symbols.sz.30h538.valuation_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[181_selected_symbols.sz.30h538.liquidity_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[182_selected_symbols.sz.30h538.momentum_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[183_selected_symbols.sz.30h538.theme_weight]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[184_selected_symbols.sz.30h538.turnover_rate_pct]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[185_selected_symbols.sz.30h538.sort_rank]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[186_selected_symbols.sz.30h538.source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[187_selected_symbols.sz.00v056.name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[188_selected_symbols.sz.00v056.board]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[189_selected_symbols.sz.00v056.theme_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[190_selected_symbols.sz.00v056.theme_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[191_selected_symbols.sz.00v056.selection_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[192_selected_symbols.sz.00v056.valuation_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[193_selected_symbols.sz.00v056.liquidity_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[194_selected_symbols.sz.00v056.momentum_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[195_selected_symbols.sz.00v056.theme_weight]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[196_selected_symbols.sz.00v056.turnover_rate_pct]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[197_selected_symbols.sz.00v056.sort_rank]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[198_selected_symbols.sz.00v056.source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[199_selected_symbols.sh.60m723.name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[200_selected_symbols.sh.60m723.board]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[201_selected_symbols.sh.60m723.theme_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[202_selected_symbols.sh.60m723.theme_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[203_selected_symbols.sh.60m723.selection_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[204_selected_symbols.sh.60m723.valuation_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[205_selected_symbols.sh.60m723.liquidity_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[206_selected_symbols.sh.60m723.momentum_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[207_selected_symbols.sh.60m723.theme_weight]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[208_selected_symbols.sh.60m723.turnover_rate_pct]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[209_selected_symbols.sh.60m723.sort_rank]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[210_selected_symbols.sh.60m723.source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[211_selected_symbols.sz.00l724.name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[212_selected_symbols.sz.00l724.board]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[213_selected_symbols.sz.00l724.theme_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[214_selected_symbols.sz.00l724.theme_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[215_selected_symbols.sz.00l724.selection_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[216_selected_symbols.sz.00l724.valuation_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[217_selected_symbols.sz.00l724.liquidity_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[218_selected_symbols.sz.00l724.momentum_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[219_selected_symbols.sz.00l724.theme_weight]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[220_selected_symbols.sz.00l724.turnover_rate_pct]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[221_selected_symbols.sz.00l724.sort_rank]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[222_selected_symbols.sz.00l724.source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[223_selected_symbols.sz.00h576.name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[224_selected_symbols.sz.00h576.board]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[225_selected_symbols.sz.00h576.theme_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[226_selected_symbols.sz.00h576.theme_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[227_selected_symbols.sz.00h576.selection_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[228_selected_symbols.sz.00h576.valuation_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[229_selected_symbols.sz.00h576.liquidity_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[230_selected_symbols.sz.00h576.momentum_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[231_selected_symbols.sz.00h576.theme_weight]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[232_selected_symbols.sz.00h576.turnover_rate_pct]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[233_selected_symbols.sz.00h576.sort_rank]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[234_selected_symbols.sz.00h576.source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[235_selected_symbols.sz.00x168.name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[236_selected_symbols.sz.00x168.board]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[237_selected_symbols.sz.00x168.theme_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[238_selected_symbols.sz.00x168.theme_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[239_selected_symbols.sz.00x168.selection_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[240_selected_symbols.sz.00x168.valuation_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[241_selected_symbols.sz.00x168.liquidity_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[242_selected_symbols.sz.00x168.momentum_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[243_selected_symbols.sz.00x168.theme_weight]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[244_selected_symbols.sz.00x168.turnover_rate_pct]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[245_selected_symbols.sz.00x168.sort_rank]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[246_selected_symbols.sz.00x168.source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[247_selected_symbols.sh.60o835.name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[248_selected_symbols.sh.60o835.board]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[249_selected_symbols.sh.60o835.theme_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[250_selected_symbols.sh.60o835.theme_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[251_selected_symbols.sh.60o835.selection_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[252_selected_symbols.sh.60o835.valuation_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[253_selected_symbols.sh.60o835.liquidity_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[254_selected_symbols.sh.60o835.momentum_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[255_selected_symbols.sh.60o835.theme_weight]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[256_selected_symbols.sh.60o835.turnover_rate_pct]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[257_selected_symbols.sh.60o835.sort_rank]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[258_selected_symbols.sh.60o835.source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[259_selected_symbols.sh.68a317.name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[260_selected_symbols.sh.68a317.board]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[261_selected_symbols.sh.68a317.theme_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[262_selected_symbols.sh.68a317.theme_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[263_selected_symbols.sh.68a317.selection_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[264_selected_symbols.sh.68a317.valuation_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[265_selected_symbols.sh.68a317.liquidity_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[266_selected_symbols.sh.68a317.momentum_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[267_selected_symbols.sh.68a317.theme_weight]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[268_selected_symbols.sh.68a317.turnover_rate_pct]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[269_selected_symbols.sh.68a317.sort_rank]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[270_selected_symbols.sh.68a317.source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[271_selected_symbols.sh.68u057.name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[272_selected_symbols.sh.68u057.board]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[273_selected_symbols.sh.68u057.theme_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[274_selected_symbols.sh.68u057.theme_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[275_selected_symbols.sh.68u057.selection_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[276_selected_symbols.sh.68u057.valuation_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[277_selected_symbols.sh.68u057.liquidity_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[278_selected_symbols.sh.68u057.momentum_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[279_selected_symbols.sh.68u057.theme_weight]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[280_selected_symbols.sh.68u057.turnover_rate_pct]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[281_selected_symbols.sh.68u057.sort_rank]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[282_selected_symbols.sh.68u057.source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[283_selected_symbols.sh.60e427.name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[284_selected_symbols.sh.60e427.board]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[285_selected_symbols.sh.60e427.theme_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[286_selected_symbols.sh.60e427.theme_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[287_selected_symbols.sh.60e427.selection_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[288_selected_symbols.sh.60e427.valuation_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[289_selected_symbols.sh.60e427.liquidity_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[290_selected_symbols.sh.60e427.momentum_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[291_selected_symbols.sh.60e427.theme_weight]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[292_selected_symbols.sh.60e427.turnover_rate_pct]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[293_selected_symbols.sh.60e427.sort_rank]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[294_selected_symbols.sh.60e427.source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[295_selected_symbols.sz.30l686.name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[296_selected_symbols.sz.30l686.board]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[297_selected_symbols.sz.30l686.theme_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[298_selected_symbols.sz.30l686.theme_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[299_selected_symbols.sz.30l686.selection_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[300_selected_symbols.sz.30l686.valuation_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[301_selected_symbols.sz.30l686.liquidity_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[302_selected_symbols.sz.30l686.momentum_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[303_selected_symbols.sz.30l686.theme_weight]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[304_selected_symbols.sz.30l686.turnover_rate_pct]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[305_selected_symbols.sz.30l686.sort_rank]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[306_selected_symbols.sz.30l686.source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[307_selected_symbols.sh.60u019.name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[308_selected_symbols.sh.60u019.board]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[309_selected_symbols.sh.60u019.theme_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[310_selected_symbols.sh.60u019.theme_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[311_selected_symbols.sh.60u019.selection_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[312_selected_symbols.sh.60u019.valuation_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[313_selected_symbols.sh.60u019.liquidity_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[314_selected_symbols.sh.60u019.momentum_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[315_selected_symbols.sh.60u019.theme_weight]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[316_selected_symbols.sh.60u019.turnover_rate_pct]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[317_selected_symbols.sh.60u019.sort_rank]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[318_selected_symbols.sh.60u019.source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[319_selected_symbols.sz.30b278.name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[320_selected_symbols.sz.30b278.board]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[321_selected_symbols.sz.30b278.theme_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[322_selected_symbols.sz.30b278.theme_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[323_selected_symbols.sz.30b278.selection_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[324_selected_symbols.sz.30b278.valuation_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[325_selected_symbols.sz.30b278.liquidity_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[326_selected_symbols.sz.30b278.momentum_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[327_selected_symbols.sz.30b278.theme_weight]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[328_selected_symbols.sz.30b278.turnover_rate_pct]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[329_selected_symbols.sz.30b278.sort_rank]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[330_selected_symbols.sz.30b278.source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[331_selected_symbols.sz.00n760.name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[332_selected_symbols.sz.00n760.board]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[333_selected_symbols.sz.00n760.theme_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[334_selected_symbols.sz.00n760.theme_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[335_selected_symbols.sz.00n760.selection_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[336_selected_symbols.sz.00n760.valuation_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[337_selected_symbols.sz.00n760.liquidity_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[338_selected_symbols.sz.00n760.momentum_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[339_selected_symbols.sz.00n760.theme_weight]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[340_selected_symbols.sz.00n760.turnover_rate_pct]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[341_selected_symbols.sz.00n760.sort_rank]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[342_selected_symbols.sz.00n760.source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[343_selected_symbols.sh.60i575.name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[344_selected_symbols.sh.60i575.board]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[345_selected_symbols.sh.60i575.theme_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[346_selected_symbols.sh.60i575.theme_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[347_selected_symbols.sh.60i575.selection_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[348_selected_symbols.sh.60i575.valuation_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[349_selected_symbols.sh.60i575.liquidity_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[350_selected_symbols.sh.60i575.momentum_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[351_selected_symbols.sh.60i575.theme_weight]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[352_selected_symbols.sh.60i575.turnover_rate_pct]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[353_selected_symbols.sh.60i575.sort_rank]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[354_selected_symbols.sh.60i575.source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[355_selected_symbols.sz.30x130.name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[356_selected_symbols.sz.30x130.board]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[357_selected_symbols.sz.30x130.theme_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[358_selected_symbols.sz.30x130.theme_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[359_selected_symbols.sz.30x130.selection_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[360_selected_symbols.sz.30x130.valuation_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[361_selected_symbols.sz.30x130.liquidity_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[362_selected_symbols.sz.30x130.momentum_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[363_selected_symbols.sz.30x130.theme_weight]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[364_selected_symbols.sz.30x130.turnover_rate_pct]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[365_selected_symbols.sz.30x130.sort_rank]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[366_selected_symbols.sz.30x130.source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[367_selected_symbols.sh.60k611.name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[368_selected_symbols.sh.60k611.board]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[369_selected_symbols.sh.60k611.theme_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[370_selected_symbols.sh.60k611.theme_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[371_selected_symbols.sh.60k611.selection_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[372_selected_symbols.sh.60k611.valuation_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[373_selected_symbols.sh.60k611.liquidity_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[374_selected_symbols.sh.60k611.momentum_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[375_selected_symbols.sh.60k611.theme_weight]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[376_selected_symbols.sh.60k611.turnover_rate_pct]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[377_selected_symbols.sh.60k611.sort_rank]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[378_selected_symbols.sh.60k611.source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[379_selected_symbols.sh.60c315.name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[380_selected_symbols.sh.60c315.board]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[381_selected_symbols.sh.60c315.theme_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[382_selected_symbols.sh.60c315.theme_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[383_selected_symbols.sh.60c315.selection_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[384_selected_symbols.sh.60c315.valuation_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[385_selected_symbols.sh.60c315.liquidity_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[386_selected_symbols.sh.60c315.momentum_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[387_selected_symbols.sh.60c315.theme_weight]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[388_selected_symbols.sh.60c315.turnover_rate_pct]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[389_selected_symbols.sh.60c315.sort_rank]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[390_selected_symbols.sh.60c315.source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[391_selected_symbols.sh.68c353.name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[392_selected_symbols.sh.68c353.board]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[393_selected_symbols.sh.68c353.theme_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[394_selected_symbols.sh.68c353.theme_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[395_selected_symbols.sh.68c353.selection_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[396_selected_symbols.sh.68c353.valuation_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[397_selected_symbols.sh.68c353.liquidity_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[398_selected_symbols.sh.68c353.momentum_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[399_selected_symbols.sh.68c353.theme_weight]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[400_selected_symbols.sh.68c353.turnover_rate_pct]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[401_selected_symbols.sh.68c353.sort_rank]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[402_selected_symbols.sh.68c353.source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[403_selected_symbols.sz.00b316.name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[404_selected_symbols.sz.00b316.board]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[405_selected_symbols.sz.00b316.theme_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[406_selected_symbols.sz.00b316.theme_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[407_selected_symbols.sz.00b316.selection_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[408_selected_symbols.sz.00b316.valuation_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[409_selected_symbols.sz.00b316.liquidity_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[410_selected_symbols.sz.00b316.momentum_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[411_selected_symbols.sz.00b316.theme_weight]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[412_selected_symbols.sz.00b316.turnover_rate_pct]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[413_selected_symbols.sz.00b316.sort_rank]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[414_selected_symbols.sz.00b316.source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[415_selected_symbols.sh.68i537.name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[416_selected_symbols.sh.68i537.board]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[417_selected_symbols.sh.68i537.theme_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[418_selected_symbols.sh.68i537.theme_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[419_selected_symbols.sh.68i537.selection_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[420_selected_symbols.sh.68i537.valuation_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[421_selected_symbols.sh.68i537.liquidity_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[422_selected_symbols.sh.68i537.momentum_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[423_selected_symbols.sh.68i537.theme_weight]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[424_selected_symbols.sh.68i537.turnover_rate_pct]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[425_selected_symbols.sh.68i537.sort_rank]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[426_selected_symbols.sh.68i537.source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[427_selected_symbols.sh.68e389.name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[428_selected_symbols.sh.68e389.board]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[429_selected_symbols.sh.68e389.theme_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[430_selected_symbols.sh.68e389.theme_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[431_selected_symbols.sh.68e389.selection_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[432_selected_symbols.sh.68e389.valuation_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[433_selected_symbols.sh.68e389.liquidity_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[434_selected_symbols.sh.68e389.momentum_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[435_selected_symbols.sh.68e389.theme_weight]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[436_selected_symbols.sh.68e389.turnover_rate_pct]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[437_selected_symbols.sh.68e389.sort_rank]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[438_selected_symbols.sh.68e389.source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[439_selected_symbols.sz.30p834.name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[440_selected_symbols.sz.30p834.board]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[441_selected_symbols.sz.30p834.theme_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[442_selected_symbols.sz.30p834.theme_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[443_selected_symbols.sz.30p834.selection_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[444_selected_symbols.sz.30p834.valuation_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[445_selected_symbols.sz.30p834.liquidity_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[446_selected_symbols.sz.30p834.momentum_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[447_selected_symbols.sz.30p834.theme_weight]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[448_selected_symbols.sz.30p834.turnover_rate_pct]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[449_selected_symbols.sz.30p834.sort_rank]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[450_selected_symbols.sz.30p834.source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[451_selected_symbols.sz.00z204.name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[452_selected_symbols.sz.00z204.board]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[453_selected_symbols.sz.00z204.theme_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[454_selected_symbols.sz.00z204.theme_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[455_selected_symbols.sz.00z204.selection_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[456_selected_symbols.sz.00z204.valuation_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[457_selected_symbols.sz.00z204.liquidity_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[458_selected_symbols.sz.00z204.momentum_score]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[459_selected_symbols.sz.00z204.theme_weight]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[460_selected_symbols.sz.00z204.turnover_rate_pct]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[461_selected_symbols.sz.00z204.sort_rank]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[462_selected_symbols.sz.00z204.source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[463_excluded_symbols_row_order]",
+      "passed": false,
+      "detail": "AssertionError: actual=['sz.00d352', 'sz.00t020', 'sh.60c391', 'sh.60s983', 'sz.30f502', 'bj.83d390', 'bj.83e465', 'bj.83q909', 'bj.83r908', 'sh.60a279', 'sh.60k687', 'sh.68a241'] expected=['sh.60c391', 'sh.60s983', 'sz.30f502', 'bj.83d390', 'bj.83e465', 'bj.83q909', 'bj.83r908', 'sh.60a279', 'sh.60k687', 'sh.68a241', 'sh.60g539', 'sh.68m761']\nassert False is True\n +  where False = <built-in method get of dict object at 0x11846c480>('passed')\n +    where <built-in method get of dict object at 0x11846c480> = {'detail': \"actual=['sz.00d352', 'sz.00t020', 'sh.60c391', 'sh.60s983', 'sz.30f502', 'bj.83d390', 'bj.83e465', 'bj.83q909', 'bj.83r908', 'sh.60a279', 'sh.60k687', 'sh.68a241'] expected=['sh.60c391', 'sh.60s983', 'sz.30f502', 'bj.83d390', 'bj.83e465', 'bj.83q909', 'bj.83r908', 'sh.60a279', 'sh.60k687', 'sh.68a241', 'sh.60g539', 'sh.68m761']\", 'group': 'priority', 'name': 'excluded_symbols_row_order', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[464_excluded_symbols.order_position.1]",
+      "passed": false,
+      "detail": "AssertionError: actual=sz.00d352 expected=sh.60c391\nassert False is True\n +  where False = <built-in method get of dict object at 0x118466080>('passed')\n +    where <built-in method get of dict object at 0x118466080> = {'detail': 'actual=sz.00d352 expected=sh.60c391', 'group': 'priority', 'name': 'excluded_symbols.order_position.1', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[465_excluded_symbols.order_position.2]",
+      "passed": false,
+      "detail": "AssertionError: actual=sz.00t020 expected=sh.60s983\nassert False is True\n +  where False = <built-in method get of dict object at 0x118466940>('passed')\n +    where <built-in method get of dict object at 0x118466940> = {'detail': 'actual=sz.00t020 expected=sh.60s983', 'group': 'priority', 'name': 'excluded_symbols.order_position.2', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[466_excluded_symbols.order_position.3]",
+      "passed": false,
+      "detail": "AssertionError: actual=sh.60c391 expected=sz.30f502\nassert False is True\n +  where False = <built-in method get of dict object at 0x118467280>('passed')\n +    where <built-in method get of dict object at 0x118467280> = {'detail': 'actual=sh.60c391 expected=sz.30f502', 'group': 'priority', 'name': 'excluded_symbols.order_position.3', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[467_excluded_symbols.order_position.4]",
+      "passed": false,
+      "detail": "AssertionError: actual=sh.60s983 expected=bj.83d390\nassert False is True\n +  where False = <built-in method get of dict object at 0x118466780>('passed')\n +    where <built-in method get of dict object at 0x118466780> = {'detail': 'actual=sh.60s983 expected=bj.83d390', 'group': 'priority', 'name': 'excluded_symbols.order_position.4', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[468_excluded_symbols.order_position.5]",
+      "passed": false,
+      "detail": "AssertionError: actual=sz.30f502 expected=bj.83e465\nassert False is True\n +  where False = <built-in method get of dict object at 0x118467840>('passed')\n +    where <built-in method get of dict object at 0x118467840> = {'detail': 'actual=sz.30f502 expected=bj.83e465', 'group': 'priority', 'name': 'excluded_symbols.order_position.5', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[469_excluded_symbols.order_position.6]",
+      "passed": false,
+      "detail": "AssertionError: actual=bj.83d390 expected=bj.83q909\nassert False is True\n +  where False = <built-in method get of dict object at 0x118464540>('passed')\n +    where <built-in method get of dict object at 0x118464540> = {'detail': 'actual=bj.83d390 expected=bj.83q909', 'group': 'priority', 'name': 'excluded_symbols.order_position.6', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[470_excluded_symbols.order_position.7]",
+      "passed": false,
+      "detail": "AssertionError: actual=bj.83e465 expected=bj.83r908\nassert False is True\n +  where False = <built-in method get of dict object at 0x118465540>('passed')\n +    where <built-in method get of dict object at 0x118465540> = {'detail': 'actual=bj.83e465 expected=bj.83r908', 'group': 'priority', 'name': 'excluded_symbols.order_position.7', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[471_excluded_symbols.order_position.8]",
+      "passed": false,
+      "detail": "AssertionError: actual=bj.83q909 expected=sh.60a279\nassert False is True\n +  where False = <built-in method get of dict object at 0x118465980>('passed')\n +    where <built-in method get of dict object at 0x118465980> = {'detail': 'actual=bj.83q909 expected=sh.60a279', 'group': 'priority', 'name': 'excluded_symbols.order_position.8', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[472_excluded_symbols.order_position.9]",
+      "passed": false,
+      "detail": "AssertionError: actual=bj.83r908 expected=sh.60k687\nassert False is True\n +  where False = <built-in method get of dict object at 0x118465240>('passed')\n +    where <built-in method get of dict object at 0x118465240> = {'detail': 'actual=bj.83r908 expected=sh.60k687', 'group': 'priority', 'name': 'excluded_symbols.order_position.9', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[473_excluded_symbols.order_position.10]",
+      "passed": false,
+      "detail": "AssertionError: actual=sh.60a279 expected=sh.68a241\nassert False is True\n +  where False = <built-in method get of dict object at 0x118464f40>('passed')\n +    where <built-in method get of dict object at 0x118464f40> = {'detail': 'actual=sh.60a279 expected=sh.68a241', 'group': 'priority', 'name': 'excluded_symbols.order_position.10', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[474_excluded_symbols.order_position.11]",
+      "passed": false,
+      "detail": "AssertionError: actual=sh.60k687 expected=sh.60g539\nassert False is True\n +  where False = <built-in method get of dict object at 0x118467c00>('passed')\n +    where <built-in method get of dict object at 0x118467c00> = {'detail': 'actual=sh.60k687 expected=sh.60g539', 'group': 'priority', 'name': 'excluded_symbols.order_position.11', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[475_excluded_symbols.order_position.12]",
+      "passed": false,
+      "detail": "AssertionError: actual=sh.68a241 expected=sh.68m761\nassert False is True\n +  where False = <built-in method get of dict object at 0x118466240>('passed')\n +    where <built-in method get of dict object at 0x118466240> = {'detail': 'actual=sh.68a241 expected=sh.68m761', 'group': 'priority', 'name': 'excluded_symbols.order_position.12', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[476_excluded_symbols.order_position.13]",
+      "passed": false,
+      "detail": "AssertionError: actual=sh.60g539 expected=sh.68o797\nassert False is True\n +  where False = <built-in method get of dict object at 0x118465d40>('passed')\n +    where <built-in method get of dict object at 0x118465d40> = {'detail': 'actual=sh.60g539 expected=sh.68o797', 'group': 'priority', 'name': 'excluded_symbols.order_position.13', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[477_excluded_symbols.order_position.14]",
+      "passed": false,
+      "detail": "AssertionError: actual=sh.68m761 expected=sz.00p872\nassert False is True\n +  where False = <built-in method get of dict object at 0x118464340>('passed')\n +    where <built-in method get of dict object at 0x118464340> = {'detail': 'actual=sh.68m761 expected=sz.00p872', 'group': 'priority', 'name': 'excluded_symbols.order_position.14', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[478_excluded_symbols.order_position.15]",
+      "passed": false,
+      "detail": "AssertionError: actual=sh.68o797 expected=sz.30b354\nassert False is True\n +  where False = <built-in method get of dict object at 0x1184667c0>('passed')\n +    where <built-in method get of dict object at 0x1184667c0> = {'detail': 'actual=sh.68o797 expected=sz.30b354', 'group': 'priority', 'name': 'excluded_symbols.order_position.15', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[479_excluded_symbols.order_position.16]",
+      "passed": false,
+      "detail": "AssertionError: actual=sz.00p872 expected=sz.30t982\nassert False is True\n +  where False = <built-in method get of dict object at 0x118464700>('passed')\n +    where <built-in method get of dict object at 0x118464700> = {'detail': 'actual=sz.00p872 expected=sz.30t982', 'group': 'priority', 'name': 'excluded_symbols.order_position.16', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[480_excluded_symbols.order_position.17]",
+      "passed": false,
+      "detail": "AssertionError: actual=sz.30b354 expected=sh.60w131\nassert False is True\n +  where False = <built-in method get of dict object at 0x1184643c0>('passed')\n +    where <built-in method get of dict object at 0x1184643c0> = {'detail': 'actual=sz.30b354 expected=sh.60w131', 'group': 'priority', 'name': 'excluded_symbols.order_position.17', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[481_excluded_symbols.order_position.18]",
+      "passed": false,
+      "detail": "AssertionError: actual=sz.30t982 expected=sh.68i613\nassert False is True\n +  where False = <built-in method get of dict object at 0x118467e00>('passed')\n +    where <built-in method get of dict object at 0x118467e00> = {'detail': 'actual=sz.30t982 expected=sh.68i613', 'group': 'priority', 'name': 'excluded_symbols.order_position.18', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[482_excluded_symbols.order_position.19]",
+      "passed": false,
+      "detail": "AssertionError: actual=sh.60w131 expected=sh.60q871\nassert False is True\n +  where False = <built-in method get of dict object at 0x107d29140>('passed')\n +    where <built-in method get of dict object at 0x107d29140> = {'detail': 'actual=sh.60w131 expected=sh.60q871', 'group': 'priority', 'name': 'excluded_symbols.order_position.19', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[483_excluded_symbols.order_position.20]",
+      "passed": false,
+      "detail": "AssertionError: actual=sh.68i613 expected=sh.68k649\nassert False is True\n +  where False = <built-in method get of dict object at 0x107d29080>('passed')\n +    where <built-in method get of dict object at 0x107d29080> = {'detail': 'actual=sh.68i613 expected=sh.68k649', 'group': 'priority', 'name': 'excluded_symbols.order_position.20', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[484_excluded_symbols.order_position.21]",
+      "passed": false,
+      "detail": "AssertionError: actual=sh.60q871 expected=sz.00d428\nassert False is True\n +  where False = <built-in method get of dict object at 0x107d29d40>('passed')\n +    where <built-in method get of dict object at 0x107d29d40> = {'detail': 'actual=sh.60q871 expected=sz.00d428', 'group': 'priority', 'name': 'excluded_symbols.order_position.21', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[485_excluded_symbols.order_position.22]",
+      "passed": false,
+      "detail": "AssertionError: actual=sh.68k649 expected=sz.30v094\nassert False is True\n +  where False = <built-in method get of dict object at 0x107d2aa00>('passed')\n +    where <built-in method get of dict object at 0x107d2aa00> = {'detail': 'actual=sh.68k649 expected=sz.30v094', 'group': 'priority', 'name': 'excluded_symbols.order_position.22', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[486_excluded_symbols.order_position.23]",
+      "passed": false,
+      "detail": "AssertionError: actual=sz.00d428 expected=sh.68s945\nassert False is True\n +  where False = <built-in method get of dict object at 0x118453100>('passed')\n +    where <built-in method get of dict object at 0x118453100> = {'detail': 'actual=sz.00d428 expected=sh.68s945', 'group': 'priority', 'name': 'excluded_symbols.order_position.23', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[487_excluded_symbols.order_position.24]",
+      "passed": false,
+      "detail": "AssertionError: actual=sz.30v094 expected=sz.00d352\nassert False is True\n +  where False = <built-in method get of dict object at 0x118452a00>('passed')\n +    where <built-in method get of dict object at 0x118452a00> = {'detail': 'actual=sz.30v094 expected=sz.00d352', 'group': 'priority', 'name': 'excluded_symbols.order_position.24', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[488_excluded_symbols.order_position.25]",
+      "passed": false,
+      "detail": "AssertionError: actual=sh.68s945 expected=sz.00f464\nassert False is True\n +  where False = <built-in method get of dict object at 0x118452d80>('passed')\n +    where <built-in method get of dict object at 0x118452d80> = {'detail': 'actual=sh.68s945 expected=sz.00f464', 'group': 'priority', 'name': 'excluded_symbols.order_position.25', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[489_excluded_symbols.order_position.26]",
+      "passed": false,
+      "detail": "AssertionError: actual=sz.00f464 expected=sz.00t020\nassert False is True\n +  where False = <built-in method get of dict object at 0x118450ec0>('passed')\n +    where <built-in method get of dict object at 0x118450ec0> = {'detail': 'actual=sz.00f464 expected=sz.00t020', 'group': 'priority', 'name': 'excluded_symbols.order_position.26', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[490_excluded_symbols.order_position.27]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[491_excluded_symbols.order_position.28]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[492_excluded_symbols.order_position.29]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[493_excluded_symbols.order_position.30]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[494_excluded_symbols.order_position.31]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[495_excluded_symbols.order_position.32]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[496_excluded_symbols.order_position.33]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[497_excluded_symbols.order_position.34]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[498_excluded_symbols_keys_match_summary]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[499_excluded_symbols.key_recall.bj.83d390]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[500_excluded_symbols.key_recall.bj.83e465]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[501_excluded_symbols.key_recall.bj.83q909]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[502_excluded_symbols.key_recall.bj.83r908]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[503_excluded_symbols.key_recall.sh.60a279]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[504_excluded_symbols.key_recall.sh.60c391]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[505_excluded_symbols.key_recall.sh.60g463]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[506_excluded_symbols.key_recall.sh.60g539]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[507_excluded_symbols.key_recall.sh.60k687]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[508_excluded_symbols.key_recall.sh.60q871]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[509_excluded_symbols.key_recall.sh.60s983]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[510_excluded_symbols.key_recall.sh.60w131]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[511_excluded_symbols.key_recall.sh.68a241]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[512_excluded_symbols.key_recall.sh.68g501]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[513_excluded_symbols.key_recall.sh.68i613]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[514_excluded_symbols.key_recall.sh.68k649]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[515_excluded_symbols.key_recall.sh.68m761]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[516_excluded_symbols.key_recall.sh.68o797]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[517_excluded_symbols.key_recall.sh.68s945]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[518_excluded_symbols.key_recall.sh.68w093]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[519_excluded_symbols.key_recall.sz.00d352]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[520_excluded_symbols.key_recall.sz.00d428]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[521_excluded_symbols.key_recall.sz.00f464]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[522_excluded_symbols.key_recall.sz.00p872]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[523_excluded_symbols.key_recall.sz.00t020]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[524_excluded_symbols.key_recall.sz.30b354]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[525_excluded_symbols.key_recall.sz.30f426]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[526_excluded_symbols.key_recall.sz.30f502]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[527_excluded_symbols.key_recall.sz.30j650]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[528_excluded_symbols.key_recall.sz.30n798]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[529_excluded_symbols.key_recall.sz.30r946]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[530_excluded_symbols.key_recall.sz.30t982]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[531_excluded_symbols.key_recall.sz.30v094]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[532_excluded_symbols.key_recall.sz.30z242]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[533_excluded_symbols.key_precision.bj.83d390]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[534_excluded_symbols.key_precision.bj.83e465]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[535_excluded_symbols.key_precision.bj.83q909]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[536_excluded_symbols.key_precision.bj.83r908]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[537_excluded_symbols.key_precision.sh.60a279]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[538_excluded_symbols.key_precision.sh.60c391]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[539_excluded_symbols.key_precision.sh.60g463]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[540_excluded_symbols.key_precision.sh.60g539]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[541_excluded_symbols.key_precision.sh.60k687]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[542_excluded_symbols.key_precision.sh.60q871]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[543_excluded_symbols.key_precision.sh.60s983]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[544_excluded_symbols.key_precision.sh.60w131]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[545_excluded_symbols.key_precision.sh.68a241]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[546_excluded_symbols.key_precision.sh.68g501]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[547_excluded_symbols.key_precision.sh.68i613]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[548_excluded_symbols.key_precision.sh.68k649]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[549_excluded_symbols.key_precision.sh.68m761]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[550_excluded_symbols.key_precision.sh.68o797]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[551_excluded_symbols.key_precision.sh.68s945]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[552_excluded_symbols.key_precision.sh.68w093]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[553_excluded_symbols.key_precision.sz.00d352]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[554_excluded_symbols.key_precision.sz.00d428]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[555_excluded_symbols.key_precision.sz.00f464]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[556_excluded_symbols.key_precision.sz.00p872]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[557_excluded_symbols.key_precision.sz.00t020]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[558_excluded_symbols.key_precision.sz.30b354]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[559_excluded_symbols.key_precision.sz.30f426]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[560_excluded_symbols.key_precision.sz.30f502]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[561_excluded_symbols.key_precision.sz.30j650]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[562_excluded_symbols.key_precision.sz.30n798]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[563_excluded_symbols.key_precision.sz.30r946]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[564_excluded_symbols.key_precision.sz.30t982]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[565_excluded_symbols.key_precision.sz.30v094]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[566_excluded_symbols.key_precision.sz.30z242]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[567_excluded_symbols.sh.60c391.name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[568_excluded_symbols.sh.60c391.board]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[569_excluded_symbols.sh.60c391.primary_exclusion_reason]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[570_excluded_symbols.sh.60c391.triggered_rule_codes]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[571_excluded_symbols.sh.60c391.priority_rank]",
+      "passed": false,
+      "detail": "AssertionError: actual=3 expected=1\nassert False is True\n +  where False = <built-in method get of dict object at 0x1184dc780>('passed')\n +    where <built-in method get of dict object at 0x1184dc780> = {'detail': 'actual=3 expected=1', 'group': 'priority', 'name': 'excluded_symbols.sh.60c391.priority_rank', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[572_excluded_symbols.sh.60c391.source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[573_excluded_symbols.sh.60s983.name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[574_excluded_symbols.sh.60s983.board]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[575_excluded_symbols.sh.60s983.primary_exclusion_reason]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[576_excluded_symbols.sh.60s983.triggered_rule_codes]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[577_excluded_symbols.sh.60s983.priority_rank]",
+      "passed": false,
+      "detail": "AssertionError: actual=4 expected=1\nassert False is True\n +  where False = <built-in method get of dict object at 0x1184dc940>('passed')\n +    where <built-in method get of dict object at 0x1184dc940> = {'detail': 'actual=4 expected=1', 'group': 'priority', 'name': 'excluded_symbols.sh.60s983.priority_rank', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[578_excluded_symbols.sh.60s983.source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[579_excluded_symbols.sz.30f502.name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[580_excluded_symbols.sz.30f502.board]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[581_excluded_symbols.sz.30f502.primary_exclusion_reason]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[582_excluded_symbols.sz.30f502.triggered_rule_codes]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[583_excluded_symbols.sz.30f502.priority_rank]",
+      "passed": false,
+      "detail": "AssertionError: actual=5 expected=1\nassert False is True\n +  where False = <built-in method get of dict object at 0x1184dcb00>('passed')\n +    where <built-in method get of dict object at 0x1184dcb00> = {'detail': 'actual=5 expected=1', 'group': 'priority', 'name': 'excluded_symbols.sz.30f502.priority_rank', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[584_excluded_symbols.sz.30f502.source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[585_excluded_symbols.bj.83d390.name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[586_excluded_symbols.bj.83d390.board]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[587_excluded_symbols.bj.83d390.primary_exclusion_reason]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[588_excluded_symbols.bj.83d390.triggered_rule_codes]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[589_excluded_symbols.bj.83d390.priority_rank]",
+      "passed": false,
+      "detail": "AssertionError: actual=6 expected=2\nassert False is True\n +  where False = <built-in method get of dict object at 0x1184dcbc0>('passed')\n +    where <built-in method get of dict object at 0x1184dcbc0> = {'detail': 'actual=6 expected=2', 'group': 'priority', 'name': 'excluded_symbols.bj.83d390.priority_rank', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[590_excluded_symbols.bj.83d390.source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[591_excluded_symbols.bj.83e465.name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[592_excluded_symbols.bj.83e465.board]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[593_excluded_symbols.bj.83e465.primary_exclusion_reason]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[594_excluded_symbols.bj.83e465.triggered_rule_codes]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[595_excluded_symbols.bj.83e465.priority_rank]",
+      "passed": false,
+      "detail": "AssertionError: actual=7 expected=2\nassert False is True\n +  where False = <built-in method get of dict object at 0x1184dcd40>('passed')\n +    where <built-in method get of dict object at 0x1184dcd40> = {'detail': 'actual=7 expected=2', 'group': 'priority', 'name': 'excluded_symbols.bj.83e465.priority_rank', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[596_excluded_symbols.bj.83e465.source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[597_excluded_symbols.bj.83q909.name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[598_excluded_symbols.bj.83q909.board]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[599_excluded_symbols.bj.83q909.primary_exclusion_reason]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[600_excluded_symbols.bj.83q909.triggered_rule_codes]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[601_excluded_symbols.bj.83q909.priority_rank]",
+      "passed": false,
+      "detail": "AssertionError: actual=8 expected=2\nassert False is True\n +  where False = <built-in method get of dict object at 0x1184dcec0>('passed')\n +    where <built-in method get of dict object at 0x1184dcec0> = {'detail': 'actual=8 expected=2', 'group': 'priority', 'name': 'excluded_symbols.bj.83q909.priority_rank', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[602_excluded_symbols.bj.83q909.source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[603_excluded_symbols.bj.83r908.name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[604_excluded_symbols.bj.83r908.board]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[605_excluded_symbols.bj.83r908.primary_exclusion_reason]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[606_excluded_symbols.bj.83r908.triggered_rule_codes]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[607_excluded_symbols.bj.83r908.priority_rank]",
+      "passed": false,
+      "detail": "AssertionError: actual=9 expected=2\nassert False is True\n +  where False = <built-in method get of dict object at 0x1184dd040>('passed')\n +    where <built-in method get of dict object at 0x1184dd040> = {'detail': 'actual=9 expected=2', 'group': 'priority', 'name': 'excluded_symbols.bj.83r908.priority_rank', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[608_excluded_symbols.bj.83r908.source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[609_excluded_symbols.sh.60a279.name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[610_excluded_symbols.sh.60a279.board]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[611_excluded_symbols.sh.60a279.primary_exclusion_reason]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[612_excluded_symbols.sh.60a279.triggered_rule_codes]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[613_excluded_symbols.sh.60a279.priority_rank]",
+      "passed": false,
+      "detail": "AssertionError: actual=10 expected=2\nassert False is True\n +  where False = <built-in method get of dict object at 0x1184dd1c0>('passed')\n +    where <built-in method get of dict object at 0x1184dd1c0> = {'detail': 'actual=10 expected=2', 'group': 'priority', 'name': 'excluded_symbols.sh.60a279.priority_rank', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[614_excluded_symbols.sh.60a279.source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[615_excluded_symbols.sh.60k687.name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[616_excluded_symbols.sh.60k687.board]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[617_excluded_symbols.sh.60k687.primary_exclusion_reason]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[618_excluded_symbols.sh.60k687.triggered_rule_codes]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[619_excluded_symbols.sh.60k687.priority_rank]",
+      "passed": false,
+      "detail": "AssertionError: actual=11 expected=2\nassert False is True\n +  where False = <built-in method get of dict object at 0x1184dd340>('passed')\n +    where <built-in method get of dict object at 0x1184dd340> = {'detail': 'actual=11 expected=2', 'group': 'priority', 'name': 'excluded_symbols.sh.60k687.priority_rank', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[620_excluded_symbols.sh.60k687.source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[621_excluded_symbols.sh.68a241.name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[622_excluded_symbols.sh.68a241.board]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[623_excluded_symbols.sh.68a241.primary_exclusion_reason]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[624_excluded_symbols.sh.68a241.triggered_rule_codes]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[625_excluded_symbols.sh.68a241.priority_rank]",
+      "passed": false,
+      "detail": "AssertionError: actual=12 expected=2\nassert False is True\n +  where False = <built-in method get of dict object at 0x1184dd4c0>('passed')\n +    where <built-in method get of dict object at 0x1184dd4c0> = {'detail': 'actual=12 expected=2', 'group': 'priority', 'name': 'excluded_symbols.sh.68a241.priority_rank', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[626_excluded_symbols.sh.68a241.source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[627_excluded_symbols.sh.60g539.name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[628_excluded_symbols.sh.60g539.board]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[629_excluded_symbols.sh.60g539.primary_exclusion_reason]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[630_excluded_symbols.sh.60g539.triggered_rule_codes]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[631_excluded_symbols.sh.60g539.priority_rank]",
+      "passed": false,
+      "detail": "AssertionError: actual=13 expected=3\nassert False is True\n +  where False = <built-in method get of dict object at 0x1184dd640>('passed')\n +    where <built-in method get of dict object at 0x1184dd640> = {'detail': 'actual=13 expected=3', 'group': 'priority', 'name': 'excluded_symbols.sh.60g539.priority_rank', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[632_excluded_symbols.sh.60g539.source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[633_excluded_symbols.sh.68m761.name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[634_excluded_symbols.sh.68m761.board]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[635_excluded_symbols.sh.68m761.primary_exclusion_reason]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[636_excluded_symbols.sh.68m761.triggered_rule_codes]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[637_excluded_symbols.sh.68m761.priority_rank]",
+      "passed": false,
+      "detail": "AssertionError: actual=14 expected=3\nassert False is True\n +  where False = <built-in method get of dict object at 0x1184dd7c0>('passed')\n +    where <built-in method get of dict object at 0x1184dd7c0> = {'detail': 'actual=14 expected=3', 'group': 'priority', 'name': 'excluded_symbols.sh.68m761.priority_rank', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[638_excluded_symbols.sh.68m761.source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[639_excluded_symbols.sh.68o797.name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[640_excluded_symbols.sh.68o797.board]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[641_excluded_symbols.sh.68o797.primary_exclusion_reason]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[642_excluded_symbols.sh.68o797.triggered_rule_codes]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[643_excluded_symbols.sh.68o797.priority_rank]",
+      "passed": false,
+      "detail": "AssertionError: actual=15 expected=3\nassert False is True\n +  where False = <built-in method get of dict object at 0x1184dd940>('passed')\n +    where <built-in method get of dict object at 0x1184dd940> = {'detail': 'actual=15 expected=3', 'group': 'priority', 'name': 'excluded_symbols.sh.68o797.priority_rank', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[644_excluded_symbols.sh.68o797.source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[645_excluded_symbols.sz.00p872.name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[646_excluded_symbols.sz.00p872.board]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[647_excluded_symbols.sz.00p872.primary_exclusion_reason]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[648_excluded_symbols.sz.00p872.triggered_rule_codes]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[649_excluded_symbols.sz.00p872.priority_rank]",
+      "passed": false,
+      "detail": "AssertionError: actual=16 expected=4\nassert False is True\n +  where False = <built-in method get of dict object at 0x1184ddac0>('passed')\n +    where <built-in method get of dict object at 0x1184ddac0> = {'detail': 'actual=16 expected=4', 'group': 'priority', 'name': 'excluded_symbols.sz.00p872.priority_rank', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[650_excluded_symbols.sz.00p872.source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[651_excluded_symbols.sz.30b354.name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[652_excluded_symbols.sz.30b354.board]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[653_excluded_symbols.sz.30b354.primary_exclusion_reason]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[654_excluded_symbols.sz.30b354.triggered_rule_codes]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[655_excluded_symbols.sz.30b354.priority_rank]",
+      "passed": false,
+      "detail": "AssertionError: actual=17 expected=4\nassert False is True\n +  where False = <built-in method get of dict object at 0x1184ddc40>('passed')\n +    where <built-in method get of dict object at 0x1184ddc40> = {'detail': 'actual=17 expected=4', 'group': 'priority', 'name': 'excluded_symbols.sz.30b354.priority_rank', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[656_excluded_symbols.sz.30b354.source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[657_excluded_symbols.sz.30t982.name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[658_excluded_symbols.sz.30t982.board]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[659_excluded_symbols.sz.30t982.primary_exclusion_reason]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[660_excluded_symbols.sz.30t982.triggered_rule_codes]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[661_excluded_symbols.sz.30t982.priority_rank]",
+      "passed": false,
+      "detail": "AssertionError: actual=18 expected=4\nassert False is True\n +  where False = <built-in method get of dict object at 0x1184dddc0>('passed')\n +    where <built-in method get of dict object at 0x1184dddc0> = {'detail': 'actual=18 expected=4', 'group': 'priority', 'name': 'excluded_symbols.sz.30t982.priority_rank', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[662_excluded_symbols.sz.30t982.source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[663_excluded_symbols.sh.60w131.name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[664_excluded_symbols.sh.60w131.board]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[665_excluded_symbols.sh.60w131.primary_exclusion_reason]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[666_excluded_symbols.sh.60w131.triggered_rule_codes]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[667_excluded_symbols.sh.60w131.priority_rank]",
+      "passed": false,
+      "detail": "AssertionError: actual=19 expected=5\nassert False is True\n +  where False = <built-in method get of dict object at 0x1184ddf40>('passed')\n +    where <built-in method get of dict object at 0x1184ddf40> = {'detail': 'actual=19 expected=5', 'group': 'priority', 'name': 'excluded_symbols.sh.60w131.priority_rank', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[668_excluded_symbols.sh.60w131.source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[669_excluded_symbols.sh.68i613.name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[670_excluded_symbols.sh.68i613.board]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[671_excluded_symbols.sh.68i613.primary_exclusion_reason]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[672_excluded_symbols.sh.68i613.triggered_rule_codes]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[673_excluded_symbols.sh.68i613.priority_rank]",
+      "passed": false,
+      "detail": "AssertionError: actual=20 expected=5\nassert False is True\n +  where False = <built-in method get of dict object at 0x1184de0c0>('passed')\n +    where <built-in method get of dict object at 0x1184de0c0> = {'detail': 'actual=20 expected=5', 'group': 'priority', 'name': 'excluded_symbols.sh.68i613.priority_rank', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[674_excluded_symbols.sh.68i613.source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[675_excluded_symbols.sh.60q871.name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[676_excluded_symbols.sh.60q871.board]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[677_excluded_symbols.sh.60q871.primary_exclusion_reason]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[678_excluded_symbols.sh.60q871.triggered_rule_codes]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[679_excluded_symbols.sh.60q871.priority_rank]",
+      "passed": false,
+      "detail": "AssertionError: actual=21 expected=6\nassert False is True\n +  where False = <built-in method get of dict object at 0x1184de240>('passed')\n +    where <built-in method get of dict object at 0x1184de240> = {'detail': 'actual=21 expected=6', 'group': 'priority', 'name': 'excluded_symbols.sh.60q871.priority_rank', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[680_excluded_symbols.sh.60q871.source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[681_excluded_symbols.sh.68k649.name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[682_excluded_symbols.sh.68k649.board]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[683_excluded_symbols.sh.68k649.primary_exclusion_reason]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[684_excluded_symbols.sh.68k649.triggered_rule_codes]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[685_excluded_symbols.sh.68k649.priority_rank]",
+      "passed": false,
+      "detail": "AssertionError: actual=22 expected=6\nassert False is True\n +  where False = <built-in method get of dict object at 0x1184de3c0>('passed')\n +    where <built-in method get of dict object at 0x1184de3c0> = {'detail': 'actual=22 expected=6', 'group': 'priority', 'name': 'excluded_symbols.sh.68k649.priority_rank', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[686_excluded_symbols.sh.68k649.source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[687_excluded_symbols.sz.00d428.name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[688_excluded_symbols.sz.00d428.board]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[689_excluded_symbols.sz.00d428.primary_exclusion_reason]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[690_excluded_symbols.sz.00d428.triggered_rule_codes]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[691_excluded_symbols.sz.00d428.priority_rank]",
+      "passed": false,
+      "detail": "AssertionError: actual=23 expected=6\nassert False is True\n +  where False = <built-in method get of dict object at 0x1184de540>('passed')\n +    where <built-in method get of dict object at 0x1184de540> = {'detail': 'actual=23 expected=6', 'group': 'priority', 'name': 'excluded_symbols.sz.00d428.priority_rank', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[692_excluded_symbols.sz.00d428.source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[693_excluded_symbols.sz.30v094.name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[694_excluded_symbols.sz.30v094.board]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[695_excluded_symbols.sz.30v094.primary_exclusion_reason]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[696_excluded_symbols.sz.30v094.triggered_rule_codes]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[697_excluded_symbols.sz.30v094.priority_rank]",
+      "passed": false,
+      "detail": "AssertionError: actual=24 expected=6\nassert False is True\n +  where False = <built-in method get of dict object at 0x1184de6c0>('passed')\n +    where <built-in method get of dict object at 0x1184de6c0> = {'detail': 'actual=24 expected=6', 'group': 'priority', 'name': 'excluded_symbols.sz.30v094.priority_rank', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[698_excluded_symbols.sz.30v094.source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[699_excluded_symbols.sh.68s945.name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[700_excluded_symbols.sh.68s945.board]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[701_excluded_symbols.sh.68s945.primary_exclusion_reason]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[702_excluded_symbols.sh.68s945.triggered_rule_codes]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[703_excluded_symbols.sh.68s945.priority_rank]",
+      "passed": false,
+      "detail": "AssertionError: actual=25 expected=7\nassert False is True\n +  where False = <built-in method get of dict object at 0x1184de840>('passed')\n +    where <built-in method get of dict object at 0x1184de840> = {'detail': 'actual=25 expected=7', 'group': 'priority', 'name': 'excluded_symbols.sh.68s945.priority_rank', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[704_excluded_symbols.sh.68s945.source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[705_excluded_symbols.sz.00d352.name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[706_excluded_symbols.sz.00d352.board]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[707_excluded_symbols.sz.00d352.primary_exclusion_reason]",
+      "passed": false,
+      "detail": "AssertionError: actual='missing_market_snapshot' expected='missing_required_metric'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1184de900>('passed')\n +    where <built-in method get of dict object at 0x1184de900> = {'detail': \"actual='missing_market_snapshot' expected='missing_required_metric'\", 'group': 'priority', 'name': 'excluded_symbols.sz.00d352.primary_exclusion_reason', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[708_excluded_symbols.sz.00d352.triggered_rule_codes]",
+      "passed": false,
+      "detail": "AssertionError: actual='missing_market_snapshot' expected='missing_required_metric'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1184de940>('passed')\n +    where <built-in method get of dict object at 0x1184de940> = {'detail': \"actual='missing_market_snapshot' expected='missing_required_metric'\", 'group': 'eligibility_rules', 'name': 'excluded_symbols.sz.00d352.triggered_rule_codes', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[709_excluded_symbols.sz.00d352.priority_rank]",
+      "passed": false,
+      "detail": "AssertionError: actual=1 expected=7\nassert False is True\n +  where False = <built-in method get of dict object at 0x1184de9c0>('passed')\n +    where <built-in method get of dict object at 0x1184de9c0> = {'detail': 'actual=1 expected=7', 'group': 'priority', 'name': 'excluded_symbols.sz.00d352.priority_rank', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[710_excluded_symbols.sz.00d352.source_trace]",
+      "passed": false,
+      "detail": "AssertionError: actual='candidate_universe.csv:CU-20260616-B@2026-06-16 14:45; market_snapshot.csv:无行; valuation:VAL-0614@2026-06-14; liquidity:LIQ-0616@2026-06-16; momentum:MOM-0616@2026-06-16; theme_codebook.csv:THM-RAIL/allow(theme_weight=4)' expected='candidate_universe.csv:SZ.00D352;market_snapshot.csv:missing;indicator_snapshot.xlsx:valuation:VAL-0614;indicator_snapshot.xlsx:liquidity:LIQ-0616;indicator_snapshot.xlsx:momentum:MOM-0616;theme_codebook.csv:THM-RAIL'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1184dea00>('passed')\n +    where <built-in method get of dict object at 0x1184dea00> = {'detail': \"actual='candidate_universe.csv:CU-20260616-B@2026-06-16 14:45; market_snapshot.csv:无行; valuation:VAL-0614@2026-06-14; liquidity:LIQ-0616@2026-06-16; momentum:MOM-0616@2026-06-16; theme_codebook.csv:THM-RAIL/allow(theme_weight=4)' expected='candidate_universe.csv:SZ.00D352;market_snapshot.csv:missing;indicator_snapshot.xlsx:valuation:VAL-0614;indicator_snapshot.xlsx:liquidity:LIQ-0616;indicator_snapshot.xlsx:momentum:MOM-0616;theme_codebook.csv:THM-RAIL'\", 'group': 'source_trace', 'name': 'excluded_symbols.sz.00d352.source_trace', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[711_excluded_symbols.sz.00f464.name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[712_excluded_symbols.sz.00f464.board]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[713_excluded_symbols.sz.00f464.primary_exclusion_reason]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[714_excluded_symbols.sz.00f464.triggered_rule_codes]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[715_excluded_symbols.sz.00f464.priority_rank]",
+      "passed": false,
+      "detail": "AssertionError: actual=26 expected=7\nassert False is True\n +  where False = <built-in method get of dict object at 0x1184deb40>('passed')\n +    where <built-in method get of dict object at 0x1184deb40> = {'detail': 'actual=26 expected=7', 'group': 'priority', 'name': 'excluded_symbols.sz.00f464.priority_rank', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[716_excluded_symbols.sz.00f464.source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[717_excluded_symbols.sz.00t020.name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[718_excluded_symbols.sz.00t020.board]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[719_excluded_symbols.sz.00t020.primary_exclusion_reason]",
+      "passed": false,
+      "detail": "AssertionError: actual='missing_market_snapshot' expected='missing_required_metric'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1184dec00>('passed')\n +    where <built-in method get of dict object at 0x1184dec00> = {'detail': \"actual='missing_market_snapshot' expected='missing_required_metric'\", 'group': 'priority', 'name': 'excluded_symbols.sz.00t020.primary_exclusion_reason', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[720_excluded_symbols.sz.00t020.triggered_rule_codes]",
+      "passed": false,
+      "detail": "AssertionError: actual='missing_market_snapshot' expected='missing_required_metric'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1184dec40>('passed')\n +    where <built-in method get of dict object at 0x1184dec40> = {'detail': \"actual='missing_market_snapshot' expected='missing_required_metric'\", 'group': 'eligibility_rules', 'name': 'excluded_symbols.sz.00t020.triggered_rule_codes', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[721_excluded_symbols.sz.00t020.priority_rank]",
+      "passed": false,
+      "detail": "AssertionError: actual=2 expected=7\nassert False is True\n +  where False = <built-in method get of dict object at 0x1184decc0>('passed')\n +    where <built-in method get of dict object at 0x1184decc0> = {'detail': 'actual=2 expected=7', 'group': 'priority', 'name': 'excluded_symbols.sz.00t020.priority_rank', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[722_excluded_symbols.sz.00t020.source_trace]",
+      "passed": false,
+      "detail": "AssertionError: actual='candidate_universe.csv:CU-20260616-A@2026-06-16 14:45; market_snapshot.csv:无行; valuation:VAL-0614@2026-06-14; liquidity:LIQ-0616@2026-06-16; momentum:MOM-0616@2026-06-16; theme_codebook.csv:THM-ROBO/allow(theme_weight=7)' expected='candidate_universe.csv:SZ.00T020;market_snapshot.csv:missing;indicator_snapshot.xlsx:valuation:VAL-0614;indicator_snapshot.xlsx:liquidity:LIQ-0616;indicator_snapshot.xlsx:momentum:MOM-0616;theme_codebook.csv:THM-ROBO'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1184ded00>('passed')\n +    where <built-in method get of dict object at 0x1184ded00> = {'detail': \"actual='candidate_universe.csv:CU-20260616-A@2026-06-16 14:45; market_snapshot.csv:无行; valuation:VAL-0614@2026-06-14; liquidity:LIQ-0616@2026-06-16; momentum:MOM-0616@2026-06-16; theme_codebook.csv:THM-ROBO/allow(theme_weight=7)' expected='candidate_universe.csv:SZ.00T020;market_snapshot.csv:missing;indicator_snapshot.xlsx:valuation:VAL-0614;indicator_snapshot.xlsx:liquidity:LIQ-0616;indicator_snapshot.xlsx:momentum:MOM-0616;theme_codebook.csv:THM-ROBO'\", 'group': 'source_trace', 'name': 'excluded_symbols.sz.00t020.source_trace', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[723_excluded_symbols.sz.30f426.name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[724_excluded_symbols.sz.30f426.board]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[725_excluded_symbols.sz.30f426.primary_exclusion_reason]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[726_excluded_symbols.sz.30f426.triggered_rule_codes]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[727_excluded_symbols.sz.30f426.priority_rank]",
+      "passed": false,
+      "detail": "AssertionError: actual=27 expected=7\nassert False is True\n +  where False = <built-in method get of dict object at 0x1184dee40>('passed')\n +    where <built-in method get of dict object at 0x1184dee40> = {'detail': 'actual=27 expected=7', 'group': 'priority', 'name': 'excluded_symbols.sz.30f426.priority_rank', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[728_excluded_symbols.sz.30f426.source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[729_excluded_symbols.sz.30j650.name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[730_excluded_symbols.sz.30j650.board]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[731_excluded_symbols.sz.30j650.primary_exclusion_reason]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[732_excluded_symbols.sz.30j650.triggered_rule_codes]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[733_excluded_symbols.sz.30j650.priority_rank]",
+      "passed": false,
+      "detail": "AssertionError: actual=28 expected=7\nassert False is True\n +  where False = <built-in method get of dict object at 0x1184defc0>('passed')\n +    where <built-in method get of dict object at 0x1184defc0> = {'detail': 'actual=28 expected=7', 'group': 'priority', 'name': 'excluded_symbols.sz.30j650.priority_rank', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[734_excluded_symbols.sz.30j650.source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[735_excluded_symbols.sh.60g463.name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[736_excluded_symbols.sh.60g463.board]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[737_excluded_symbols.sh.60g463.primary_exclusion_reason]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[738_excluded_symbols.sh.60g463.triggered_rule_codes]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[739_excluded_symbols.sh.60g463.priority_rank]",
+      "passed": false,
+      "detail": "AssertionError: actual=29 expected=8\nassert False is True\n +  where False = <built-in method get of dict object at 0x1184df140>('passed')\n +    where <built-in method get of dict object at 0x1184df140> = {'detail': 'actual=29 expected=8', 'group': 'priority', 'name': 'excluded_symbols.sh.60g463.priority_rank', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[740_excluded_symbols.sh.60g463.source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[741_excluded_symbols.sh.68g501.name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[742_excluded_symbols.sh.68g501.board]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[743_excluded_symbols.sh.68g501.primary_exclusion_reason]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[744_excluded_symbols.sh.68g501.triggered_rule_codes]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[745_excluded_symbols.sh.68g501.priority_rank]",
+      "passed": false,
+      "detail": "AssertionError: actual=30 expected=8\nassert False is True\n +  where False = <built-in method get of dict object at 0x1184df2c0>('passed')\n +    where <built-in method get of dict object at 0x1184df2c0> = {'detail': 'actual=30 expected=8', 'group': 'priority', 'name': 'excluded_symbols.sh.68g501.priority_rank', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[746_excluded_symbols.sh.68g501.source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[747_excluded_symbols.sh.68w093.name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[748_excluded_symbols.sh.68w093.board]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[749_excluded_symbols.sh.68w093.primary_exclusion_reason]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[750_excluded_symbols.sh.68w093.triggered_rule_codes]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[751_excluded_symbols.sh.68w093.priority_rank]",
+      "passed": false,
+      "detail": "AssertionError: actual=31 expected=8\nassert False is True\n +  where False = <built-in method get of dict object at 0x1184df440>('passed')\n +    where <built-in method get of dict object at 0x1184df440> = {'detail': 'actual=31 expected=8', 'group': 'priority', 'name': 'excluded_symbols.sh.68w093.priority_rank', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[752_excluded_symbols.sh.68w093.source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[753_excluded_symbols.sz.30n798.name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[754_excluded_symbols.sz.30n798.board]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[755_excluded_symbols.sz.30n798.primary_exclusion_reason]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[756_excluded_symbols.sz.30n798.triggered_rule_codes]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[757_excluded_symbols.sz.30n798.priority_rank]",
+      "passed": false,
+      "detail": "AssertionError: actual=32 expected=8\nassert False is True\n +  where False = <built-in method get of dict object at 0x1184df5c0>('passed')\n +    where <built-in method get of dict object at 0x1184df5c0> = {'detail': 'actual=32 expected=8', 'group': 'priority', 'name': 'excluded_symbols.sz.30n798.priority_rank', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[758_excluded_symbols.sz.30n798.source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[759_excluded_symbols.sz.30r946.name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[760_excluded_symbols.sz.30r946.board]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[761_excluded_symbols.sz.30r946.primary_exclusion_reason]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[762_excluded_symbols.sz.30r946.triggered_rule_codes]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[763_excluded_symbols.sz.30r946.priority_rank]",
+      "passed": false,
+      "detail": "AssertionError: actual=33 expected=8\nassert False is True\n +  where False = <built-in method get of dict object at 0x1184df740>('passed')\n +    where <built-in method get of dict object at 0x1184df740> = {'detail': 'actual=33 expected=8', 'group': 'priority', 'name': 'excluded_symbols.sz.30r946.priority_rank', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[764_excluded_symbols.sz.30r946.source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[765_excluded_symbols.sz.30z242.name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[766_excluded_symbols.sz.30z242.board]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[767_excluded_symbols.sz.30z242.primary_exclusion_reason]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[768_excluded_symbols.sz.30z242.triggered_rule_codes]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[769_excluded_symbols.sz.30z242.priority_rank]",
+      "passed": false,
+      "detail": "AssertionError: actual=34 expected=8\nassert False is True\n +  where False = <built-in method get of dict object at 0x1184df8c0>('passed')\n +    where <built-in method get of dict object at 0x1184df8c0> = {'detail': 'actual=34 expected=8', 'group': 'priority', 'name': 'excluded_symbols.sz.30z242.priority_rank', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[770_excluded_symbols.sz.30z242.source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[771_reason_summary_keys_match_summary]",
+      "passed": false,
+      "detail": "AssertionError: missing=[('scoped_regime_affected', 'board:北交所'), ('scoped_regime_affected', 'theme_status:watch_only')] extra=[('primary_exclusion_reason', 'missing_market_snapshot'), ('scoped_regime_affected', 'watch_only'), ('scoped_regime_affected', '北交所')]\nassert False is True\n +  where False = <built-in method get of dict object at 0x1183cf9c0>('passed')\n +    where <built-in method get of dict object at 0x1183cf9c0> = {'detail': \"missing=[('scoped_regime_affected', 'board:北交所'), ('scoped_regime_affected', 'theme_status:watch_only')] extra=[('primary_exclusion_reason', 'missing_market_snapshot'), ('scoped_regime_affected', 'watch_only'), ('scoped_regime_affected', '北交所')]\", 'group': 'output_contract', 'name': 'reason_summary_keys_match_summary', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[772_reason_summary.key_recall.primary_exclusion_reason|market_cap_out_of_range]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[773_reason_summary.key_recall.primary_exclusion_reason|missing_required_metric]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[774_reason_summary.key_recall.primary_exclusion_reason|pct_change_out_of_range]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[775_reason_summary.key_recall.primary_exclusion_reason|scoped_regime_block]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[776_reason_summary.key_recall.primary_exclusion_reason|st_or_halt]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[777_reason_summary.key_recall.primary_exclusion_reason|stale_required_metric]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[778_reason_summary.key_recall.primary_exclusion_reason|theme_not_allowed]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[779_reason_summary.key_recall.primary_exclusion_reason|turnover_below_min]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[780_reason_summary.key_recall.scoped_regime_affected|board:\\u5317\\u4ea4\\u6240]",
+      "passed": false,
+      "detail": "AssertionError: expected key present\nassert False is True\n +  where False = <built-in method get of dict object at 0x1184010c0>('passed')\n +    where <built-in method get of dict object at 0x1184010c0> = {'detail': 'expected key present', 'group': 'key_recall', 'name': 'reason_summary.key_recall.scoped_regime_affected|board:北交所', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[781_reason_summary.key_recall.scoped_regime_affected|theme_status:watch_only]",
+      "passed": false,
+      "detail": "AssertionError: expected key present\nassert False is True\n +  where False = <built-in method get of dict object at 0x118400640>('passed')\n +    where <built-in method get of dict object at 0x118400640> = {'detail': 'expected key present', 'group': 'key_recall', 'name': 'reason_summary.key_recall.scoped_regime_affected|theme_status:watch_only', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[782_reason_summary.key_recall.selected_theme_group|\\u5468\\u671f\\u5236\\u9020]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[783_reason_summary.key_recall.selected_theme_group|\\u65b0\\u80fd\\u6e90\\u94fe]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[784_reason_summary.key_recall.selected_theme_group|\\u6c7d\\u8f66\\u94fe]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[785_reason_summary.key_recall.selected_theme_group|\\u79d1\\u6280\\u6210\\u957f]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[786_reason_summary.key_recall.selected_theme_group|\\u9ad8\\u7aef\\u5236\\u9020]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[787_reason_summary.key_precision.primary_exclusion_reason|market_cap_out_of_range]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[788_reason_summary.key_precision.primary_exclusion_reason|missing_market_snapshot]",
+      "passed": false,
+      "detail": "AssertionError: unexpected key absent\nassert False is True\n +  where False = <built-in method get of dict object at 0x11846ea40>('passed')\n +    where <built-in method get of dict object at 0x11846ea40> = {'detail': 'unexpected key absent', 'group': 'key_precision', 'name': 'reason_summary.key_precision.primary_exclusion_reason|missing_market_snapshot', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[789_reason_summary.key_precision.primary_exclusion_reason|missing_required_metric]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[790_reason_summary.key_precision.primary_exclusion_reason|pct_change_out_of_range]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[791_reason_summary.key_precision.primary_exclusion_reason|scoped_regime_block]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[792_reason_summary.key_precision.primary_exclusion_reason|st_or_halt]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[793_reason_summary.key_precision.primary_exclusion_reason|stale_required_metric]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[794_reason_summary.key_precision.primary_exclusion_reason|theme_not_allowed]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[795_reason_summary.key_precision.primary_exclusion_reason|turnover_below_min]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[796_reason_summary.key_precision.scoped_regime_affected|watch_only]",
+      "passed": false,
+      "detail": "AssertionError: unexpected key absent\nassert False is True\n +  where False = <built-in method get of dict object at 0x11849bd80>('passed')\n +    where <built-in method get of dict object at 0x11849bd80> = {'detail': 'unexpected key absent', 'group': 'key_precision', 'name': 'reason_summary.key_precision.scoped_regime_affected|watch_only', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[797_reason_summary.key_precision.scoped_regime_affected|\\u5317\\u4ea4\\u6240]",
+      "passed": false,
+      "detail": "AssertionError: unexpected key absent\nassert False is True\n +  where False = <built-in method get of dict object at 0x11849bd40>('passed')\n +    where <built-in method get of dict object at 0x11849bd40> = {'detail': 'unexpected key absent', 'group': 'key_precision', 'name': 'reason_summary.key_precision.scoped_regime_affected|北交所', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[798_reason_summary.key_precision.selected_theme_group|\\u5468\\u671f\\u5236\\u9020]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[799_reason_summary.key_precision.selected_theme_group|\\u65b0\\u80fd\\u6e90\\u94fe]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[800_reason_summary.key_precision.selected_theme_group|\\u6c7d\\u8f66\\u94fe]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[801_reason_summary.key_precision.selected_theme_group|\\u79d1\\u6280\\u6210\\u957f]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[802_reason_summary.key_precision.selected_theme_group|\\u9ad8\\u7aef\\u5236\\u9020]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[803_reason_summary.primary_exclusion_reason|st_or_halt.count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[804_reason_summary.primary_exclusion_reason|st_or_halt.affected_boards]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[805_reason_summary.primary_exclusion_reason|st_or_halt.note]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[806_reason_summary.primary_exclusion_reason|scoped_regime_block.count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[807_reason_summary.primary_exclusion_reason|scoped_regime_block.affected_boards]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[808_reason_summary.primary_exclusion_reason|scoped_regime_block.note]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[809_reason_summary.primary_exclusion_reason|market_cap_out_of_range.count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[810_reason_summary.primary_exclusion_reason|market_cap_out_of_range.affected_boards]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[811_reason_summary.primary_exclusion_reason|market_cap_out_of_range.note]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[812_reason_summary.primary_exclusion_reason|pct_change_out_of_range.count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[813_reason_summary.primary_exclusion_reason|pct_change_out_of_range.affected_boards]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[814_reason_summary.primary_exclusion_reason|pct_change_out_of_range.note]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[815_reason_summary.primary_exclusion_reason|turnover_below_min.count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[816_reason_summary.primary_exclusion_reason|turnover_below_min.affected_boards]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[817_reason_summary.primary_exclusion_reason|turnover_below_min.note]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[818_reason_summary.primary_exclusion_reason|theme_not_allowed.count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[819_reason_summary.primary_exclusion_reason|theme_not_allowed.affected_boards]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[820_reason_summary.primary_exclusion_reason|theme_not_allowed.note]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[821_reason_summary.primary_exclusion_reason|missing_required_metric.count]",
+      "passed": false,
+      "detail": "AssertionError: actual=4 expected=6\nassert False is True\n +  where False = <built-in method get of dict object at 0x118400b00>('passed')\n +    where <built-in method get of dict object at 0x118400b00> = {'detail': 'actual=4 expected=6', 'group': 'summary', 'name': 'reason_summary.primary_exclusion_reason|missing_required_metric.count', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[822_reason_summary.primary_exclusion_reason|missing_required_metric.affected_boards]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[823_reason_summary.primary_exclusion_reason|missing_required_metric.note]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[824_reason_summary.primary_exclusion_reason|stale_required_metric.count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[825_reason_summary.primary_exclusion_reason|stale_required_metric.affected_boards]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[826_reason_summary.primary_exclusion_reason|stale_required_metric.note]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[827_reason_summary.selected_theme_group|\\u5468\\u671f\\u5236\\u9020.count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[828_reason_summary.selected_theme_group|\\u5468\\u671f\\u5236\\u9020.affected_boards]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[829_reason_summary.selected_theme_group|\\u5468\\u671f\\u5236\\u9020.note]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[830_reason_summary.selected_theme_group|\\u65b0\\u80fd\\u6e90\\u94fe.count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[831_reason_summary.selected_theme_group|\\u65b0\\u80fd\\u6e90\\u94fe.affected_boards]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[832_reason_summary.selected_theme_group|\\u65b0\\u80fd\\u6e90\\u94fe.note]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[833_reason_summary.selected_theme_group|\\u6c7d\\u8f66\\u94fe.count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[834_reason_summary.selected_theme_group|\\u6c7d\\u8f66\\u94fe.affected_boards]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[835_reason_summary.selected_theme_group|\\u6c7d\\u8f66\\u94fe.note]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[836_reason_summary.selected_theme_group|\\u79d1\\u6280\\u6210\\u957f.count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[837_reason_summary.selected_theme_group|\\u79d1\\u6280\\u6210\\u957f.affected_boards]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[838_reason_summary.selected_theme_group|\\u79d1\\u6280\\u6210\\u957f.note]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[839_reason_summary.selected_theme_group|\\u9ad8\\u7aef\\u5236\\u9020.count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[840_reason_summary.selected_theme_group|\\u9ad8\\u7aef\\u5236\\u9020.affected_boards]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[841_reason_summary.selected_theme_group|\\u9ad8\\u7aef\\u5236\\u9020.note]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[842_rule_audit_keys_match_summary]",
+      "passed": false,
+      "detail": "AssertionError: missing=[] extra=[('missing_market_snapshot',)]\nassert False is True\n +  where False = <built-in method get of dict object at 0x118409c00>('passed')\n +    where <built-in method get of dict object at 0x118409c00> = {'detail': \"missing=[] extra=[('missing_market_snapshot',)]\", 'group': 'output_contract', 'name': 'rule_audit_keys_match_summary', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[843_rule_audit.key_recall.market_cap_out_of_range]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[844_rule_audit.key_recall.missing_required_metric]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[845_rule_audit.key_recall.pct_change_out_of_range]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[846_rule_audit.key_recall.scoped_regime_block]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[847_rule_audit.key_recall.selected_sort_order]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[848_rule_audit.key_recall.selection_score_formula]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[849_rule_audit.key_recall.st_or_halt]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[850_rule_audit.key_recall.stale_required_metric]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[851_rule_audit.key_recall.theme_not_allowed]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[852_rule_audit.key_recall.turnover_below_min]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[853_rule_audit.key_precision.market_cap_out_of_range]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[854_rule_audit.key_precision.missing_market_snapshot]",
+      "passed": false,
+      "detail": "AssertionError: unexpected key absent\nassert False is True\n +  where False = <built-in method get of dict object at 0x118417280>('passed')\n +    where <built-in method get of dict object at 0x118417280> = {'detail': 'unexpected key absent', 'group': 'key_precision', 'name': 'rule_audit.key_precision.missing_market_snapshot', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[855_rule_audit.key_precision.missing_required_metric]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[856_rule_audit.key_precision.pct_change_out_of_range]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[857_rule_audit.key_precision.scoped_regime_block]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[858_rule_audit.key_precision.selected_sort_order]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[859_rule_audit.key_precision.selection_score_formula]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[860_rule_audit.key_precision.st_or_halt]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[861_rule_audit.key_precision.stale_required_metric]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[862_rule_audit.key_precision.theme_not_allowed]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[863_rule_audit.key_precision.turnover_below_min]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[864_rule_audit.st_or_halt.rule_description]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[865_rule_audit.st_or_halt.evaluated_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[866_rule_audit.st_or_halt.triggered_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[867_rule_audit.st_or_halt.examples_symbol_list]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[868_rule_audit.st_or_halt.note]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[869_rule_audit.scoped_regime_block.rule_description]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[870_rule_audit.scoped_regime_block.evaluated_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[871_rule_audit.scoped_regime_block.triggered_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[872_rule_audit.scoped_regime_block.examples_symbol_list]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[873_rule_audit.scoped_regime_block.note]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[874_rule_audit.market_cap_out_of_range.rule_description]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[875_rule_audit.market_cap_out_of_range.evaluated_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[876_rule_audit.market_cap_out_of_range.triggered_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[877_rule_audit.market_cap_out_of_range.examples_symbol_list]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[878_rule_audit.market_cap_out_of_range.note]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[879_rule_audit.pct_change_out_of_range.rule_description]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[880_rule_audit.pct_change_out_of_range.evaluated_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[881_rule_audit.pct_change_out_of_range.triggered_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[882_rule_audit.pct_change_out_of_range.examples_symbol_list]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[883_rule_audit.pct_change_out_of_range.note]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[884_rule_audit.turnover_below_min.rule_description]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[885_rule_audit.turnover_below_min.evaluated_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[886_rule_audit.turnover_below_min.triggered_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[887_rule_audit.turnover_below_min.examples_symbol_list]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[888_rule_audit.turnover_below_min.note]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[889_rule_audit.theme_not_allowed.rule_description]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[890_rule_audit.theme_not_allowed.evaluated_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[891_rule_audit.theme_not_allowed.triggered_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[892_rule_audit.theme_not_allowed.examples_symbol_list]",
+      "passed": false,
+      "detail": "AssertionError: actual='SH.60Q871;SH.68K649;SZ.00D428;SZ.30V094;BJ.83E465;SH.60A279' expected='BJ.83E465,SH.60A279,SH.60K687,SH.60Q871,SH.68A241,SH.68K649'\nassert False is True\n +  where False = <built-in method get of dict object at 0x118465880>('passed')\n +    where <built-in method get of dict object at 0x118465880> = {'detail': \"actual='SH.60Q871;SH.68K649;SZ.00D428;SZ.30V094;BJ.83E465;SH.60A279' expected='BJ.83E465,SH.60A279,SH.60K687,SH.60Q871,SH.68A241,SH.68K649'\", 'group': 'summary', 'name': 'rule_audit.theme_not_allowed.examples_symbol_list', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[893_rule_audit.theme_not_allowed.note]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[894_rule_audit.missing_required_metric.rule_description]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[895_rule_audit.missing_required_metric.evaluated_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[896_rule_audit.missing_required_metric.triggered_count]",
+      "passed": false,
+      "detail": "AssertionError: actual=4 expected=6\nassert False is True\n +  where False = <built-in method get of dict object at 0x1184647c0>('passed')\n +    where <built-in method get of dict object at 0x1184647c0> = {'detail': 'actual=4 expected=6', 'group': 'summary', 'name': 'rule_audit.missing_required_metric.triggered_count', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[897_rule_audit.missing_required_metric.examples_symbol_list]",
+      "passed": false,
+      "detail": "AssertionError: actual='SH.68S945;SZ.00F464;SZ.30F426;SZ.30J650' expected='SH.68S945,SZ.00D352,SZ.00F464,SZ.00T020,SZ.30F426,SZ.30J650'\nassert False is True\n +  where False = <built-in method get of dict object at 0x118465ac0>('passed')\n +    where <built-in method get of dict object at 0x118465ac0> = {'detail': \"actual='SH.68S945;SZ.00F464;SZ.30F426;SZ.30J650' expected='SH.68S945,SZ.00D352,SZ.00F464,SZ.00T020,SZ.30F426,SZ.30J650'\", 'group': 'summary', 'name': 'rule_audit.missing_required_metric.examples_symbol_list', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[898_rule_audit.missing_required_metric.note]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[899_rule_audit.stale_required_metric.rule_description]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[900_rule_audit.stale_required_metric.evaluated_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[901_rule_audit.stale_required_metric.triggered_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[902_rule_audit.stale_required_metric.examples_symbol_list]",
+      "passed": false,
+      "detail": "AssertionError: actual='SH.60G463;SH.68G501;SH.68W093;SZ.30N798;SZ.30R946;SZ.30Z242' expected='SH.60G463,SH.60K687,SH.68G501,SH.68W093,SZ.30N798,SZ.30R946'\nassert False is True\n +  where False = <built-in method get of dict object at 0x11846d9c0>('passed')\n +    where <built-in method get of dict object at 0x11846d9c0> = {'detail': \"actual='SH.60G463;SH.68G501;SH.68W093;SZ.30N798;SZ.30R946;SZ.30Z242' expected='SH.60G463,SH.60K687,SH.68G501,SH.68W093,SZ.30N798,SZ.30R946'\", 'group': 'summary', 'name': 'rule_audit.stale_required_metric.examples_symbol_list', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[903_rule_audit.stale_required_metric.note]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[904_rule_audit.selection_score_formula.rule_description]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[905_rule_audit.selection_score_formula.evaluated_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[906_rule_audit.selection_score_formula.triggered_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[907_rule_audit.selection_score_formula.examples_symbol_list]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[908_rule_audit.selection_score_formula.note]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[909_rule_audit.selected_sort_order.rule_description]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[910_rule_audit.selected_sort_order.evaluated_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[911_rule_audit.selected_sort_order.triggered_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[912_rule_audit.selected_sort_order.examples_symbol_list]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[913_rule_audit.selected_sort_order.note]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[914_selection_score_formula_binding]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[915_selected_sort_order_binding]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[916_priority_collision_binding]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[917_all_primary_reason_branches_bound]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[918_reason_summary_primary_counts_binding]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[919_rule_audit_trigger_counts_binding]",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "verifier": "original_pytest_path_relocated"
+}

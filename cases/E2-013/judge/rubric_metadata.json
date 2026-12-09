@@ -1,0 +1,23 @@
+{
+ "role": "duplicate_rule_diagnostic_only",
+ "rubrics": [
+  {
+   "id": "E2-013-R01",
+   "dimension": "准确性",
+   "use": "原要求复核｜不重复计分",
+   "artifact_refs": "input.xlsx（原件）↔ edited.xlsx（交付件）：Rates!B2（值）、Summary!B4（值）",
+   "question": "Rates!B2（值）、Summary!B4（值）的值是否按原指令更正且保留原有关联？",
+   "pass_criteria": [
+    "只更新列出的目标格，单位和值与题面一致；题面点名的既有公式、引用与非目标记录保持。"
+   ],
+   "fail_criteria": [
+    "改错记录、目标格有遗漏、值或单位不符，或改变题面要求保留的公式、引用或原数据。"
+   ],
+   "basis": [
+    "Rates 已批准 2026 年 7 月起常规税率为 6%。请把当前税率改为 6%，并将 Summary 的税率说明同步为“常规采购适用税率 6%，例外单据按已批准税率结算。”；例外单据和采购明细不动。"
+   ]
+  }
+ ],
+ "clipped": [],
+ "missing": []
+}

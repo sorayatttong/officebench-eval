@@ -1,0 +1,48 @@
+{
+ "id": "pdfc_006",
+ "scene": "智能写作",
+ "status": "scored",
+ "rule_score": {
+  "passed": 1,
+  "total": 1,
+  "unit": "原脚本完整测试包",
+  "invalid_checks": []
+ },
+ "judge_score": {
+  "passed": 1,
+  "points": 1,
+  "unresolved": 0,
+  "ids": [
+   "pdfc_006-C01"
+  ],
+  "rules": [
+   {
+    "id": "pdfc_006-C01",
+    "question": "改写是否保留供应商两次失约的原意？",
+    "script_boundary": "脚本查段落样式和关键词；不能从关键词区分失约与按期。",
+    "artifact_refs": "源 PDF 第1页两条参考正文之间的供应商段；交付同位置",
+    "pass": "两次承诺的交付日均已失约，且造成团队担忧。允许更正式的措辞；字号、字体、位置属于另一项样式检查。",
+    "fail": "保留供应商、两个日期、团队担忧等词，但把两次未按期改成两次均按期，或把已失约改成未来可能失约。"
+   }
+  ]
+ },
+ "final_score": {
+  "score": 100,
+  "low": null,
+  "high": null
+ },
+ "formal_combined": null,
+ "judge_status": "not_frozen",
+ "rule_status": "checked_bundle",
+ "group": "docops",
+ "lane": "pilot_candidate",
+ "script_files": [
+  "script/local_verdict.json",
+  "script/diagnostic.json"
+ ],
+ "judge_files": [
+  "judge/kimi.json",
+  "judge/glm.json",
+  "judge/rubric_metadata.json"
+ ]
+}

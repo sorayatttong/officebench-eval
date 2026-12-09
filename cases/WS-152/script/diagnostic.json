@@ -1,0 +1,22 @@
+{
+  "id": "WS-152",
+  "group": "workspace",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "问号-气泡.png": "b0a09cfcc47e08d06678f9af0b0f8b12a16e8743275e5655bc0ef5cad6172f6c",
+    "问号-人.png": "8a2411d438af5600d0f31edad0c819104005dc2628331020b4de18c70d2eace7",
+    "表格-绿色.png": "9781064b05d8423327ae8e2f85454e4c51706e54f329c681fbb2e82e6a4eed46",
+    "表格-蓝色.png": "f3749b5a5e627c3156973f205a8292318d8a49a1fd5d0e59358a9b9511c005c2",
+    "问号-灯泡.png": "046bd0964878350cd923a14cd3eb152a277a1bb9f7072655a7545d470a0db8b2"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked",
+  "passed": 5,
+  "checks": 5,
+  "detail": "",
+  "elapsed_seconds": 1.668
+}

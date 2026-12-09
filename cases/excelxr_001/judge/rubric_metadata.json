@@ -1,0 +1,22 @@
+{
+ "role": "candidate_overlap",
+ "rubrics": [
+  {
+   "id": "excelxr_001-R01",
+   "dimension": "准确性",
+   "use": "原要求复核｜与脚本重合诊断",
+   "question": "交付物是否落实原题明确要求：Update the board register workbook using the attached board packet extract, decision note and owner map. Populate the three Primary motions in Current Decisions and the three Secondary exceptions in Current Exceptions, in the order listed in the packet. Complete Item ID, Workstream, Owner, Team, Evidence, Status and Due Date using the matching source records. In each current sheet, populate Escalate using the corresponding template's formula for each of the three rows. Keep the existing worksheet names and order. Preserve the two templates, Cover, Dashboard formulas, Lookup and its hidden state, and formatting outside the updated data rows. Do not edit the source workbook in place.",
+   "pass_criteria": [
+    "在原题指定的对象和范围内完成明确要求的操作，结果与题面、原始材料一致。"
+   ],
+   "fail_criteria": [
+    "遗漏明确要求、改错对象或范围，或交付内容与原始材料冲突。"
+   ],
+   "basis": [
+    "Update the board register workbook using the attached board packet extract, decision note and owner map. Populate the three Primary motions in Current Decisions and the three Secondary exceptions in Current Exceptions, in the order listed in the packet. Complete Item ID, Workstream, Owner, Team, Evidence, Status and Due Date using the matching source records. In each current sheet, populate Escalate using the corresponding template's formula for each of the three rows. Keep the existing worksheet names and order. Preserve the two templates, Cover, Dashboard formulas, Lookup and its hidden state, and formatting outside the updated data rows. Do not edit the source workbook in place."
+   ]
+  }
+ ],
+ "clipped": [],
+ "missing": []
+}

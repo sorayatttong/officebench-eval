@@ -1,0 +1,28 @@
+{
+  "case": "excelxr_002",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718459214ab79f6879f8ec5b26b921097f6929cb5ff55e3",
+  "submission_sha256": "dd40c9743a405b8de3d2e2034389bb5c9087de1dea9f6e4d4590665f674c8e36",
+  "elapsed_seconds": 7.378,
+  "usage": {
+    "completion_tokens": 381,
+    "prompt_tokens": 4261,
+    "total_tokens": 4642,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 194
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "excelxr_002-R01",
+      "verdict": "fail",
+      "location": "交付件 /root/submission/excelxr_002_submittal_log_revision_and_late_days_seed.xlsx，工作表 Returned Sheets 第2-4行",
+      "reason": "题面要求仅高亮被退回（Late/拒绝）的行。交付中 Returned Sheets!A2:J4 三行（RS-01 Late、RS-02 Open、RS-03 Complete）全部被填充 rgb:FFFFC7CE，将非 Late 的 RS-02（Open）和 RS-03（Complete）行也高亮，超出要求范围，与原始材料状态冲突。其余方面（Late Days 公式列插入在 Due Date 之后、Escalate 公式保留、模板表与 Dashboard 公式未变）符合要求，但高亮范围错误构成明确要求执行错误。"
+    }
+  ]
+}

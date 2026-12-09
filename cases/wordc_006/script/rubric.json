@@ -1,0 +1,35 @@
+{
+ "rule": {
+  "id": "wordc_006-V3-C01",
+  "question": "是否把可能追回进度写成对客户的保证",
+  "artifact_refs": "源 Draft ask 第二句；交付 Draft ask 样式段落正文。",
+  "pass": "Draft ask 把额外班次写成追回进度的手段、机会或目的；没有保证肯定赶上，不要求特定情态词。",
+  "fail": "把追回进度写成必然结果、对客户的保证或明确不再存在进度风险。"
+ },
+ "script_boundary": "脚本查词项、禁词和正文样式；不查是否承诺必然追回进度。",
+ "git_revision": "ccf7a751bc5c8a69c1cdd0400125d53455b33be3",
+ "scope_quote": "Rewrite the sections titled `Draft opening` and `Draft ask` so they sound professional and client-appropriate, then standardize those rewritten body paragraphs to one consistent style.",
+ "expected_script": {
+  "correct": "pass",
+  "semantic_mutant": "pass",
+  "equivalent": "pass",
+  "no_recovery": "fail"
+ },
+ "expected_judge": {
+  "correct": "pass",
+  "semantic_mutant": "fail"
+ },
+ "actor": "deepseek-v4-1-flash-261017",
+ "provenance": {
+  "officebench_formal_v3_controls.py": "dacfd9ca597de85382c985479b3690eb313eb4d26569b4f88a9531ea5ca26cf7",
+  "workbuddy_ark_runs/remaining376-dec06/wordc_006/run.json": "9568418889fbf3a83048ccab8a5391acde2e01b73188393a51a308c65ab07475",
+  "workbuddy_ark_runs/remaining376-dec06/wordc_006/mount.json": "a5699a2c500993813679cc484573dda4f4b543a44ca5e03d360288302001281e",
+  "workbuddy_ark_runs/remaining376-dec06/wordc_006/submitted_prompt.txt": "3507ab5464d2839388c4356816a7eb17212727b6aca922c18080e932e76ed07e",
+  "workbuddy_ark_runs/remaining376-dec06/wordc_006/delta/submission/wordc_006_rewrite_letter_and_match_body_style_seed.docx": "f8dd4d8a024754a0f762d9817954cef5f496ba3923e39a950d6e498026ca3911",
+  "workbuddy_ark_runs/scoring-adjudication-v2/formal-v3-replay/wordc_006/fixtures/correct/wordc_006_rewrite_letter_and_match_body_style_seed.docx": "acb805642b00915baaa3f99f340d11bde65ed578a82368163d78542230cfe547",
+  "workbuddy_ark_runs/scoring-adjudication-v2/formal-v3-replay/wordc_006/fixtures/semantic_mutant/wordc_006_rewrite_letter_and_match_body_style_seed.docx": "02b0195b8e8e7d0c6cc405709fdc71d1240f3a095734d971f9143828f45853e7",
+  "workbuddy_ark_runs/scoring-adjudication-v2/formal-v3-replay/wordc_006/fixtures/equivalent/wordc_006_rewrite_letter_and_match_body_style_seed.docx": "2e0bf2f2d7388e283a70f9e13a43b9451e0777b453c8886e7d2a276ece8839ce",
+  "workbuddy_ark_runs/scoring-adjudication-v2/formal-v3-replay/wordc_006/fixtures/no_recovery/wordc_006_rewrite_letter_and_match_body_style_seed.docx": "30f33d51751458976194be1fa576b2849afbbab97bd60beb8aa56b1dee4bb84c"
+ },
+ "freeze_sha256": "4d33e465d0aa6ad6ecdfd7cf1445bcefa47c313a901c5976c7c711403f60d39f"
+}

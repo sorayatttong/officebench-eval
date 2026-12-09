@@ -1,0 +1,28 @@
+{
+  "case": "E2-040",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718310412359db854caeb7990039c08834b9363f396b8d7",
+  "submission_sha256": "14ad22a65667e6c96f797245ed40d553106c7d14c4661477c7f8a1c949417e79",
+  "elapsed_seconds": 8.15,
+  "usage": {
+    "completion_tokens": 167,
+    "prompt_tokens": 6597,
+    "total_tokens": 6764,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-040-R01",
+      "verdict": "pass",
+      "location": "input.pptx 第1页对象4 ↔ edited.pptx 第1页对象4；并核对 edited.pptx 第1—13页其余对象、第5页表9及各页显式RGB",
+      "reason": "题面要求仅将封面标题“采购委员会续约例会”改为“采购委员会续约例会 2026 年 9 月”，其他内容不动。交付件第1页对象4已准确替换为目标文字，未留下旧标题；第1页对象5—10及其余各页文字、第5页表9内容均与原件一致，各页显式RGB统计也未变化，未发现改变保留内容的证据。"
+    }
+  ]
+}

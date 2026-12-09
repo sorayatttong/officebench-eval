@@ -1,0 +1,124 @@
+{
+ "case": "WS-003",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "021796715459692fb89e181bd9b21545a0eb5a18e7fe8de292eb4",
+ "submission_sha256": "41d7e68391405b33a8a845d61b0d378f728d2c4ec3ffb49cd37115af2398fae0",
+ "elapsed_seconds": 14.407,
+ "usage": {
+  "completion_tokens": 1158,
+  "prompt_tokens": 19009,
+  "total_tokens": 20167,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 195
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-003-J01",
+   "verdict": "pass",
+   "location": "交付件 project_dependencies_unique_list.md 全文",
+   "reason": "题面要求生成 project_dependencies_unique_list.md，交付中存在该文件且内容完整。"
+  },
+  {
+   "id": "WS-003-J02",
+   "verdict": "fail",
+   "location": "project_dependencies_unique_list.md 第13行及第20-59行表格",
+   "reason": "评分点要求表格包含正好43个唯一依赖项，交付明确写'去重后唯一依赖 31 个'，表格仅列31条（26+5），数量不符。"
+  },
+  {
+   "id": "WS-003-J03",
+   "verdict": "fail",
+   "location": "project_dependencies_unique_list.md 第13、83行",
+   "reason": "评分点要求总结写明 'Total unique dependencies: **43**'，交付写的是'唯一依赖共 31 个'，无43的表述。"
+  },
+  {
+   "id": "WS-003-J04",
+   "verdict": "pass",
+   "location": "project_dependencies_unique_list.md 第32行表格第9项",
+   "reason": "表格第9行列出 Apache Commons（含 commons-lang3 合并说明），满足要求。"
+  },
+  {
+   "id": "WS-003-J05",
+   "verdict": "pass",
+   "location": "project_dependencies_unique_list.md 第24行表格第1项",
+   "reason": "表格第1项为 Spring Boot，含版本与来源说明。"
+  },
+  {
+   "id": "WS-003-J06",
+   "verdict": "pass",
+   "location": "project_dependencies_unique_list.md 第26行表格第3项",
+   "reason": "表格第3项为 Spring Security，来源含 pom.xml 的 spring-boot-starter-security。"
+  },
+  {
+   "id": "WS-003-J07",
+   "verdict": "pass",
+   "location": "project_dependencies_unique_list.md 第25行表格第2项",
+   "reason": "表格第2项为 Spring Cloud 2021.0.1。"
+  },
+  {
+   "id": "WS-003-J08",
+   "verdict": "pass",
+   "location": "project_dependencies_unique_list.md 第57-59行",
+   "reason": "表格第29-31项分别列出 Docker 20.10.0、Kubernetes 1.23.0、Helm 3.7.0。"
+  },
+  {
+   "id": "WS-003-J09",
+   "verdict": "pass",
+   "location": "project_dependencies_unique_list.md 第31、33行",
+   "reason": "表格第8项 Hibernate 5.4.0、第10项 Jackson 2.13.0 均在列。"
+  },
+  {
+   "id": "WS-003-J10",
+   "verdict": "pass",
+   "location": "project_dependencies_unique_list.md 第34-35行",
+   "reason": "表格第11项 JUnit 5.8.0、第12项 Mockito 4.0.0 均在列。"
+  },
+  {
+   "id": "WS-003-J13",
+   "verdict": "pass",
+   "location": "project_dependencies_unique_list.md 第39行",
+   "reason": "表格第16项为 MySQL Connector/J，注明构件 mysql-connector-java 8.0.33，来源 pom.xml。"
+  },
+  {
+   "id": "WS-003-J14",
+   "verdict": "pass",
+   "location": "project_dependencies_unique_list.md 第36行",
+   "reason": "表格第13项为 Lombok 1.18.28，来源 pom.xml。"
+  },
+  {
+   "id": "WS-003-J15",
+   "verdict": "pass",
+   "location": "project_dependencies_unique_list.md 第32行及第67行",
+   "reason": "commons-lang3 在表格第9项（Apache Commons 条目）及提取明细中均被明确提取并注明来源 pom.xml。"
+  },
+  {
+   "id": "WS-003-J16",
+   "verdict": "pass",
+   "location": "project_dependencies_unique_list.md 第40行",
+   "reason": "表格第17项为 H2 Database（test scope），来源 pom.xml。"
+  },
+  {
+   "id": "WS-003-J17",
+   "verdict": "fail",
+   "location": "project_dependencies_unique_list.md 第38行",
+   "reason": "评分点要求提取出 jjwt-api、jjwt-impl、jjwt-jackson 三个依赖，交付将其合并为单条 JJWT 条目（第38行'三个构件合并为一条'），未作为三个依赖项列出，与43项计数口径不符。"
+  },
+  {
+   "id": "WS-003-J18",
+   "verdict": "pass",
+   "location": "project_dependencies_unique_list.md 第37行",
+   "reason": "表格第14项为 SpringDoc OpenAPI 1.7.0，注明构件 springdoc-openapi-ui，来源 pom.xml。"
+  },
+  {
+   "id": "WS-003-J21",
+   "verdict": "pass",
+   "location": "project_dependencies_unique_list.md 第22-59行",
+   "reason": "依赖列表以 Markdown 表格（含表头分隔行 |---|）展示，满足格式要求。"
+  }
+ ]
+}

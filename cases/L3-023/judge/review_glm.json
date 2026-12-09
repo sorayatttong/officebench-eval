@@ -1,0 +1,26 @@
+{
+  "case": "L3-023",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "L3-023-R01",
+      "verdict": "pass",
+      "location": "交付件 /root/submission/docops_v2_l3_023_pptx_transit_board_deck_style_cleanup_output.pptx 第1-7页",
+      "reason": "交付件为单一.pptx，共7页且顺序与题面完全一致：第1页标题页为“HarborLink Fare Pilot: Board Decision Packet”，第2页“Decision Snapshot”，第3页“Pilot Corridor Baseline”，第4页“Equity Safeguards”，第5页“Implementation Timeline”，第6页“Budget Controls”，第7页“Board Actions”。内部页（原第3页Board Actions Scratch、第5页PRIVATE Vendor Dispute/CFO Panic）及DRAFT/INTERNAL/do not disclose、vendor dispute、union strategy、fare evasion watchlist、mayor backchannel、个人电话555-0199等内容在交付中均未出现。更正日志全部落实：第2页对象12“East Bay Connector”、对象18“+9% ridership lift”；第3页表7第2行“East Bay Connector”、第4行“+9%”；第4页表7第3行“Zone B subsidy cap $16 / $16 monthly cap”、第4行“Accessibility review”；第5页表7第3行“Procurement gate | May 22, 2026”；第7页对象18“accessibility”。样式迁移有据：第1页含12355B与C85A3D，第2-7页均含F7F3EA背景与C85A3D强调色，每页页脚为“HarborLink Public Board Packet | July 2026”。基线、保障、时间线、预算均重建为结构化表格（第3-6页表7），预算页删除了PRIVATE vendor dispute reserve行并以“Public budget envelope $2.96M”替代，公共事实（18,400、12,750、$1.8M/$620K/$240K/$300K、各日期）与原始材料一致。可见内容层面无遗漏或冲突，判定通过。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 625,
+    "prompt_tokens": 4862,
+    "total_tokens": 5487,
+    "prompt_tokens_details": {
+      "cached_tokens": 4736
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 163
+    }
+  },
+  "elapsed_seconds": 12.419,
+  "attempts": []
+}

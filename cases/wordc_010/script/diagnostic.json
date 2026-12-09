@@ -1,0 +1,18 @@
+{
+  "id": "wordc_010",
+  "group": "docops",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/wordc_010_reason_and_rewrite_summary_note_seed.docx": "74e1f48aeeb380eaddc046f32fda79e6360383a4dce93fb5d49f54ac0533da3d"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 1,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 3.411
+}

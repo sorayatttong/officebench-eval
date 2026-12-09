@@ -1,0 +1,113 @@
+{
+  "rule_score": 0.8571,
+  "passed_count": 18,
+  "total_count": 21,
+  "checks": [
+    {
+      "name": "test_atomic_check[000_output_is_valid_xlsx]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[001_has_correct_column_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[002_has_correct_row_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[003_column_names_correct]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[004_module1_items_correct]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[005_module2_items_correct]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[006_module3_items_correct]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[007_module4_items_correct]",
+      "passed": false,
+      "detail": "AssertionError: 模块 \"四、数据平台与报告\": 期望 16 行，实际 0 行\nassert False is True\n +  where False = <built-in method get of dict object at 0x105de8980>('passed')\n +    where <built-in method get of dict object at 0x105de8980> = {'detail': '模块 \"四、数据平台与报告\": 期望 16 行，实际 0 行', 'name': 'module4_items_correct', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[008_module5_items_correct]",
+      "passed": false,
+      "detail": "AssertionError: 模块 \"五、增值运营服务\": 期望 16 行，实际 0 行\nassert False is True\n +  where False = <built-in method get of dict object at 0x1046b6e40>('passed')\n +    where <built-in method get of dict object at 0x1046b6e40> = {'detail': '模块 \"五、增值运营服务\": 期望 16 行，实际 0 行', 'name': 'module5_items_correct', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[009_module1_prices_correct]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[010_module2_prices_correct]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[011_module3_prices_correct]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[012_module4_prices_correct]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[013_module5_prices_correct]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[014_prices_all_correct]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[015_detail_text_complete]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[016_truncated_row_preserved]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[017_summary_sheet_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[018_summary_subtotals_correct]",
+      "passed": false,
+      "detail": "AssertionError: 四、健康数据平台与分析类: 无法匹配; 五、增值服务与运营保障类: 无法匹配\nassert False is True\n +  where False = <built-in method get of dict object at 0x105e27c80>('passed')\n +    where <built-in method get of dict object at 0x105e27c80> = {'detail': '四、健康数据平台与分析类: 无法匹配; 五、增值服务与运营保障类: 无法匹配', 'name': 'summary_subtotals_correct', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[019_number_sequence_correct]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[020_no_extra_markdown_artifacts]",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "verifier": "original_pytest_path_relocated"
+}

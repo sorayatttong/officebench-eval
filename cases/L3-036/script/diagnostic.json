@@ -1,0 +1,18 @@
+{
+  "id": "L3-036",
+  "group": "docops",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/docops_v2_l3_036_pdf_school_meal_public_audit_report_output.pdf": "a74d266bd6d1bea922b7e331e5b5fd9b978fd5d2f9a3679ae2ad80a35ab2af08"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 0,
+  "checks": 1,
+  "detail": "原版验证器 7 个测试入口；其中断言可能多条，遇首条失败即停止该入口。",
+  "elapsed_seconds": 4.728
+}

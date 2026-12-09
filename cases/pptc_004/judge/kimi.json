@@ -1,0 +1,28 @@
+{
+ "case": "pptc_004",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "0217967162053017097180e458ae3c6e16036676cea376ff90a36",
+ "submission_sha256": "eb46a4a62396be5e14b4675295d99d4ce0e13a5e033afa77ecbbf382c0e0cc29",
+ "elapsed_seconds": 5.294,
+ "usage": {
+  "completion_tokens": 264,
+  "prompt_tokens": 1370,
+  "total_tokens": 1634,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "pptc_004-J01",
+   "verdict": "pass",
+   "location": "/root/submission/pptc_004_expand_table_and_polish_draft_slide_seed.pptx，第1页表2第1—4行及对象3；对照原始材料同名源文件第1页表2第2—4行和对象3",
+   "reason": "题面要求在第1页表格的 Milestone 与 Due Date 之间新增 Status，并将三个草稿要点依次改为 Vendor status:、Install date:、Client update:。交付表2第2行将 Vendor recovery plan 标为 At risk，对象3首条说明恢复计划落后且最终确认仍待完成；第3行将 Install date memo 标为 Pending，第二条说明修订日期在供应商签署恢复计划前仍未确认；第4行将 Client update 标为 On hold，第三条说明其暂停至修订安装日期确认。这些要点与各行状态及源材料中的 Pending final status、Tie to vendor confirmation、Wait for revised install date 相符，没有把需关注事项写成已完成，也未错配里程碑。第三条中的 18 Jun 2026 直接来自源表 Client update 行的 Due Date，并非补造交付期限。"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "case": "pptc_006",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "0217967162071863ea4fa82759f0cae4f2ffa723d4f9dd6a48ec0",
+ "submission_sha256": "a5a514d986ec2a9cadcfe5ceef91f590ed4aec54b86d10d05b8bc4def99ca25d",
+ "elapsed_seconds": 8.541,
+ "usage": {
+  "completion_tokens": 365,
+  "prompt_tokens": 1080,
+  "total_tokens": 1445,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 224
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "pptc_006-J01",
+   "verdict": "fail",
+   "location": "交付件 /root/submission/pptc_006_rewrite_bullets_and_standardize_text_style_seed.pptx 第1页对象2第2、3条要点",
+   "reason": "第2条新增原文没有的要求“a firm vendor commitment is required”，属于增加承诺/要求；第3条将原文试探性的“Client update can probably wait”改为确定性表述“Client communication is deferred until the install date is confirmed”，把不确定的倾向改为确定决定并附加了原文不存在的条件，违反“保留各点原本的事实、风险或条件”的通过标准。"
+  }
+ ]
+}

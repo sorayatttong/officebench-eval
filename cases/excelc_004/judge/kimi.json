@@ -1,0 +1,28 @@
+{
+  "case": "excelc_004",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718315123911e8ed2ab1522906e8f4201ada88c1c9ece5c",
+  "submission_sha256": "39d155d40c587d00223594e0af72fea64b6e6885adacfa010e0efc6c9dcb97d5",
+  "elapsed_seconds": 6.836,
+  "usage": {
+    "completion_tokens": 187,
+    "prompt_tokens": 1727,
+    "total_tokens": 1914,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "excelc_004-R01",
+      "verdict": "evidence_error",
+      "location": "交付文件 /root/submission/excelc_004_outline_and_print_ready_program_plan_seed.xlsx 的 Program Plan 工作表；已提供内容仅覆盖单元格值与填充，未覆盖行分级及页面设置",
+      "reason": "题面明确要求将第4、7、10行作为顶层节行，分别对其后明细行进行行分组，并设置单页横向打印及重复第2行。交付摘录中的单元格内容与原始材料一致，但没有行 outlineLevel、分组范围或折叠状态，也没有 orientation、fitToPage/fitToWidth/fitToHeight、printTitlesRows 等页面设置信息，因此无法确认任何一项核心操作已落实；需补充该工作表的行分级属性和打印设置 XML/属性。"
+    }
+  ]
+}

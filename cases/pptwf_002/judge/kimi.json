@@ -1,0 +1,28 @@
+{
+  "case": "pptwf_002",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718440768330e69f79c3f693c98a950fc0e8e0f239829f5",
+  "submission_sha256": "406c4ff05dbc6a9042d4d2e891ab9271971d71c7d1a5f1d26a9d9fab4a468b5d",
+  "elapsed_seconds": 13.066,
+  "usage": {
+    "completion_tokens": 225,
+    "prompt_tokens": 1584,
+    "total_tokens": 1809,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pptwf_002-R01",
+      "verdict": "pass",
+      "location": "/root/submission/pptwf_002_qbr_deck_master_cleanup_seed.pptx：第1页对象2-3至第5页对象2-3；第6页对象2-4；全稿页序",
+      "reason": "题面要求移除可见“Draft:”前缀、删除“Old Risk Appendix”页、恢复从“Quarterly Business Review”到锁定参考页的现场页序，并保持锁定参考页不变。交付第1至5页标题及正文中的“Draft:”均已移除，原有现场措辞保留；原第7页“Old Risk Appendix”已不存在；页序依次为Quarterly Business Review、Agenda、Risk Review、Open Actions、Closing、Layout Reference - Master。原第1页锁定参考页现位于第6页，其对象2-4文字及显式RGB {'1F4E79': 1, '444444': 1}与原稿一致，未见被修改的证据。"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "case": "L3-006",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718369384f4adc67380408827a42ccf664af7aaa2448cff",
+  "submission_sha256": "e124c349d6d26b9236890a88f08090878554131624d4f887727591f48be8b521",
+  "elapsed_seconds": 14.155,
+  "usage": {
+    "completion_tokens": 352,
+    "prompt_tokens": 4109,
+    "total_tokens": 4461,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L3-006-R01",
+      "verdict": "evidence_error",
+      "location": "交付文本 /root/submission/docops_v2_l3_006_docx_grant_closeout_release_output.docx 第1-75行；已核对标题、章节顺序、各表数据、差异计算及敏感内容清理，尚需核验该 DOCX 的 word/document.xml、word/header*.xml、word/footer*.xml 及分页属性",
+      "reason": "文本证据显示标题已改为 Riverbend Food Resilience Grant Closeout Packet（第1行），七个章节按规定顺序出现（第13、19、21、25、28、30、33行），六类表格均已重建且公共事实保留（第35-75行）；预算差异均等于批准预算减最终实际，并含 Total 行 $142,500、$141,350、$1,150（第50-57行），4,860 pantry boxes、312 volunteer shifts、18 neighborhood pop-ups 及多语言访问内容亦保留（第15-16、22-23行），未见原稿中的 PRIVATE、INTERNAL、scratch、parking lot 及受限事项正文。但题面明确要求保留真实 Word TOC 域、将页眉统一为“Riverbend Grant Closeout | Public Release 2026-10-15”、加入页码页脚、使用原生 Word 表格并令 Appendix A 另起一页；当前提取仅显示“Contents”及条目文本（第4-11行）和表格文本，无法确认 TOC 域、页眉页脚、原生表格结构或分页属性，因此不足以判定完整工作流通过。"
+    }
+  ]
+}

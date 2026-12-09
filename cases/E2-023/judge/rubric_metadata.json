@@ -1,0 +1,23 @@
+{
+ "role": "duplicate_rule_diagnostic_only",
+ "rubrics": [
+  {
+   "id": "E2-023-R01",
+   "dimension": "准确性",
+   "use": "原要求复核｜不重复计分",
+   "artifact_refs": "input.pptx（原件）↔ edited.pptx（交付件）：第 2 页的 kpi_margin 卡片",
+   "question": "第 2 页的 kpi_margin 卡片是否仅更改了指定卡片的填充色？",
+   "pass_criteria": [
+    "在交付 PPT 的目标卡片上读到题面指定填充色；卡片原文字和布局保持。"
+   ],
+   "fail_criteria": [
+    "改错卡片、颜色不符、用额外图片模拟填充，或顺带更改文字和布局。"
+   ],
+   "basis": [
+    "The design specification calls for the Margin card on slide 2 to use pale green #DFF3E4. Change only that card's fill color."
+   ]
+  }
+ ],
+ "clipped": [],
+ "missing": []
+}

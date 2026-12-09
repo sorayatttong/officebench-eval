@@ -1,0 +1,22 @@
+{
+ "role": "candidate_overlap",
+ "rubrics": [
+  {
+   "id": "pdfxr_005-R01",
+   "dimension": "准确性",
+   "use": "原要求复核｜与脚本重合诊断",
+   "question": "交付物是否落实原题明确要求：Update the existing PDF closeout binder. Keep the original Cover, Certificates, Warranty Notes, and O&M pages, in that order. Remove the superseded divider. Replace the Cover status summary using closeout_index.xlsx and fill the Warranty Notes page using warranty_note.docx. Rebuild the navigation with one parent bookmark named Binder and four child bookmarks, in the final page order, pointing to the corresponding output pages. This replaces the draft bookmark plan. Preserve the existing page visuals and images on the retained pages; the Certificates and O&M pages should be left intact. Do not edit the source PDF in place.",
+   "pass_criteria": [
+    "在原题指定的对象和范围内完成明确要求的操作，结果与题面、原始材料一致。"
+   ],
+   "fail_criteria": [
+    "遗漏明确要求、改错对象或范围，或交付内容与原始材料冲突。"
+   ],
+   "basis": [
+    "Update the existing PDF closeout binder. Keep the original Cover, Certificates, Warranty Notes, and O&M pages, in that order. Remove the superseded divider. Replace the Cover status summary using closeout_index.xlsx and fill the Warranty Notes page using warranty_note.docx. Rebuild the navigation with one parent bookmark named Binder and four child bookmarks, in the final page order, pointing to the corresponding output pages. This replaces the draft bookmark plan. Preserve the existing page visuals and images on the retained pages; the Certificates and O&M pages should be left intact. Do not edit the source PDF in place."
+   ]
+  }
+ ],
+ "clipped": [],
+ "missing": []
+}

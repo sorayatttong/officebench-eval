@@ -1,0 +1,19 @@
+{
+ "id": "excel_008",
+ "scene": null,
+ "status": "",
+ "rule_score": null,
+ "judge_score": null,
+ "final_score": null,
+ "formal_combined": null,
+ "judge_status": null,
+ "rule_status": null,
+ "group": null,
+ "lane": null,
+ "script_files": [],
+ "judge_files": [
+  "judge/kimi.json",
+  "judge/glm.json",
+  "judge/rubric_metadata.json"
+ ]
+}

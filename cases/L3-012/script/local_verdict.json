@@ -1,0 +1,38 @@
+{
+  "status": "fail",
+  "log": "..F...                                                                   [100%]\n=================================== FAILURES ===================================\n____________________ test_public_iap_tables_and_corrections ____________________\n<replay>/tests/test_outputs.py:140: in test_public_iap_tables_and_corrections\n    assert_table(wb[\"Incident Objectives\"], EXPECT[\"objectives_rows\"])\n<replay>/tests/test_outputs.py:81: in assert_table\n    assert all(matches), (\nE   AssertionError: Incident Objectives row 6: expected ['OBJ-05', '2026-07-15 0600-1800', 'Stage medical support at North Cooling Center by 1900', 'Medical', 'Active'], found ['OBJ-05', '2026-07-15 0600-1800', 'Stage medical support at North Cooling Center by 1800', 'Medical', 'Active']\nE   assert False\nE    +  where False = all([True, True, False, True, True])\n- generated xml file: <replay>/result.xml -\n=========================== short test summary info ============================\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_public_iap_tables_and_corrections\n1 failed, 5 passed in 3.52s\n",
+  "checks": [
+    {
+      "name": "test_output_exists_and_is_xlsx",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_sheets_and_private_material_removed",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_public_iap_tables_and_corrections",
+      "verdict": "fail",
+      "detail": "AssertionError: Incident Objectives row 6: expected ['OBJ-05', '2026-07-15 0600-1800', 'Stage medical support at North Cooling Center by 1900', 'Medical', 'Active'], found ['OBJ-05', '2026-07-15 0600-1800', 'Stage medical support at North Cooling Center by 1800', 'Medical', 'Active']\nassert False\n +  where False = all([True, True, False, True, True])\n<replay>/tests/test_outputs.py:140: in test_public_iap_tables_and_corrections\n    assert_table(wb[\"Incident Objectives\"], EXPECT[\"objectives_rows\"])\n<replay>/tests/test_outputs.py:81: in assert_table\n    assert all(matches), (\nE   AssertionError: Incident Objectives row 6: expected ['OBJ-05', '2026-07-15 0600-1800', 'Stage medical support at North Cooling Center by 1900', 'Medical', 'Active'], found ['OBJ-05', '2026-07-15 0600-1800', 'Stage medical support at North Cooling Center by 1800', 'Medical', 'Active']\nE   assert False\nE    +  where False = all([True, True, False, True, True])"
+    },
+    {
+      "name": "test_summary_formulas_and_structure",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_style_migration_applied",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_source_artifact_was_not_modified",
+      "verdict": "pass",
+      "detail": ""
+    }
+  ],
+  "native_assertion_bundle": true,
+  "detail": "原版验证器 6 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+}

@@ -1,0 +1,112 @@
+{
+ "case": "WS-085",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "0217967159681131a8dd591c9e3190a609d5cb270370aeee8f81b",
+ "submission_sha256": "398a59d97efd6925bf52013ee6c50a0566220642911f07e8dc6855da953f98e3",
+ "elapsed_seconds": 32.878,
+ "usage": {
+  "completion_tokens": 1274,
+  "prompt_tokens": 3239,
+  "total_tokens": 4513,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-085-J01",
+   "verdict": "evidence_error",
+   "location": "匿名交付《员工出差及报销操作指南.doc》：文本提取失败（ValueError）；原始材料《出差管理制度规范1.txt》第5-6行",
+   "reason": "题面要求指南包含出差前审批及适用于全体员工的内容，但交付文件无法提取文本，无法核验是否包含「出差前审批」板块及全体员工适用范围。"
+  },
+  {
+   "id": "WS-085-J02",
+   "verdict": "evidence_error",
+   "location": "匿名交付《员工出差及报销操作指南.doc》：文本提取失败（ValueError）；原始材料《出差管理制度规范1.txt》第7-11行",
+   "reason": "题面要求列明部门主管、总经理、财务部的审批及审核权责，但交付文件无可核验文本，不能确认三级权责是否正确列出。"
+  },
+  {
+   "id": "WS-085-J04",
+   "verdict": "evidence_error",
+   "location": "匿名交付《员工出差及报销操作指南.doc》：文本提取失败（ValueError）；原始材料《出差管理制度规范1.txt》第22-28行",
+   "reason": "题面要求包含出差中费用标准板块及五类差旅费构成；交付文件文本缺失，无法核验板块和五类费用是否齐全。"
+  },
+  {
+   "id": "WS-085-J05",
+   "verdict": "evidence_error",
+   "location": "匿名交付《员工出差及报销操作指南.doc》：文本提取失败（ValueError）；原始材料《出差管理制度规范2.txt》第4-7行",
+   "reason": "原始标准中经理级及以上人员一类城市住宿费为220、餐费为50，但交付文件无法读取，不能确认其数值及单位是否准确。"
+  },
+  {
+   "id": "WS-085-J06",
+   "verdict": "evidence_error",
+   "location": "匿名交付《员工出差及报销操作指南.doc》：文本提取失败（ValueError）；原始材料《出差管理制度规范2.txt》第11-13行",
+   "reason": "题面要求正确列出一类城市北京、上海、杭州、天津、重庆、福州、厦门；交付文件无文本证据，无法核验七个城市及分类。"
+  },
+  {
+   "id": "WS-085-J08",
+   "verdict": "evidence_error",
+   "location": "匿名交付《员工出差及报销操作指南.doc》：文本提取失败（ValueError）；原始材料《出差管理制度规范2.txt》第18-20行",
+   "reason": "原始材料规定接待单位免费安置、综合费用已含住宿费两种不予报销情形；交付文件无法提取，无法确认是否列出。"
+  },
+  {
+   "id": "WS-085-J09",
+   "verdict": "evidence_error",
+   "location": "匿名交付《员工出差及报销操作指南.doc》：文本提取失败（ValueError）；原始材料《出差管理制度规范3.txt》第1-7行",
+   "reason": "题面要求明确餐饮补贴包干制、不满一天按半天及三种不计发情形，但交付文件无可读内容，无法核验。"
+  },
+  {
+   "id": "WS-085-J10",
+   "verdict": "evidence_error",
+   "location": "匿名交付《员工出差及报销操作指南.doc》：文本提取失败（ValueError）；原始材料《出差管理制度规范3.txt》第12行",
+   "reason": "原始材料规定经批准自驾私车凭票报销过路费、燃油费0.9元/公里且随同人员不再报销；交付文件文本缺失，无法确认规则是否完整准确。"
+  },
+  {
+   "id": "WS-085-J11",
+   "verdict": "evidence_error",
+   "location": "匿名交付《员工出差及报销操作指南.doc》：文本提取失败（ValueError）；原始材料《出差管理制度规范3.txt》第18-20行",
+   "reason": "题面要求明确电传费、邮递费、托运费等凭有效票据按实报销；交付文件无法读取，不能核验该规则。"
+  },
+  {
+   "id": "WS-085-J13",
+   "verdict": "evidence_error",
+   "location": "匿名交付《员工出差及报销操作指南.doc》：文本提取失败（ValueError）；原始材料《出差管理制度规范4.txt》第18-19行",
+   "reason": "原始材料规定高低职级同时出差且因工作不能分开或分开不经济时可按高职级标准在限额内报销；交付文件无文本，无法核验条件及限额表述。"
+  },
+  {
+   "id": "WS-085-J14",
+   "verdict": "evidence_error",
+   "location": "匿名交付《员工出差及报销操作指南.doc》：文本提取失败（ValueError）；原始材料《出差管理制度规范4.txt》第1-7行",
+   "reason": "题面要求包含报销流程及时限并明确返回后7个工作日内办理报销；交付文件无法提取，无法确认板块、时限及流程。"
+  },
+  {
+   "id": "WS-085-J17",
+   "verdict": "evidence_error",
+   "location": "匿名交付《员工出差及报销操作指南.doc》：文本提取失败（ValueError）；原始材料《出差管理制度规范4.txt》第8-10行",
+   "reason": "原始材料规定虚增报销者退回虚报金额并处三至五倍罚款；交付文件无可读文本，无法核验是否明确该处理规则。"
+  },
+  {
+   "id": "WS-085-J18",
+   "verdict": "evidence_error",
+   "location": "匿名交付《员工出差及报销操作指南.doc》：文本提取失败（ValueError）；原始材料《出差管理制度规范4.txt》第11行",
+   "reason": "题面要求明确审签人员把关不严造成无法收回损失时承担相应连带责任；交付文件文本缺失，无法核验。"
+  },
+  {
+   "id": "WS-085-J20",
+   "verdict": "evidence_error",
+   "location": "匿名交付《员工出差及报销操作指南.doc》全文：文本提取失败（ValueError）；对照范围为四份《出差管理制度规范》原始文本",
+   "reason": "该评分点要求交付内容与四份原始文件一致且无新增或篡改，需要完整交付文本逐项比对；当前仅有提取失败信息，证据不足。"
+  },
+  {
+   "id": "WS-085-J21",
+   "verdict": "evidence_error",
+   "location": "匿名交付《员工出差及报销操作指南.doc》全文：文本提取失败（ValueError）",
+   "reason": "题面要求最终指南逻辑清晰、层级分明、便于查阅理解；交付文件无可用文本或结构信息，无法核验其内容组织和标题层级。"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+  "case": "L3-014",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "L3-014-R01",
+      "verdict": "evidence_error",
+      "location": "交付件 /root/submission/docops_v2_l3_014_xlsx_disaster_housing_grant_public_release_output.xlsx 全工作簿",
+      "reason": "可验证部分均符合题面：五个工作表顺序正确（Funding Dashboard、Eligibility Register、County Rollup、Appeal Queue、Publication Controls）；H-107 去重保留 2026-05-21 行（Eligibility Register!A8=H-107, I8=2026-05-21）；更正公告已应用（B5=North Fork、C10=Major、F13=Low）；J/K/L 列公式与题面等价；County Rollup 与 Funding Dashboard 均为引用公式；Appeal Queue 含 H-103/H-105/H-109；表头填充 1F4E79、货币格式 $#,##0;($#,##0);-、条件格式范围 K2:K13 与 J2:J13 均有证据。但题面明确要求的 Funding Dashboard 柱状图（引用 County Rollup!A2:A5 与 C2:C5）、A2/A4 冻结窗格、工作表与工作簿结构保护、Aptos 11 正文字体、各表标签颜色，在提供的提取内容中均无任何证据（仅 Publication Controls!B22:D26 的自述文本，不能作为实际格式证据）。缺少图表对象、冻结窗格、保护标志、字体和标签颜色的提取信息，无法判定这些明确要求是否落实。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 507,
+    "prompt_tokens": 10297,
+    "total_tokens": 10804,
+    "prompt_tokens_details": {
+      "cached_tokens": 10176
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 157
+    }
+  },
+  "elapsed_seconds": 8.962,
+  "attempts": []
+}

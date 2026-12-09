@@ -1,0 +1,50 @@
+{
+ "id": "word_008",
+ "scene": "文档处理",
+ "status": "scored",
+ "rule_score": {
+  "passed": 1,
+  "total": 1,
+  "unit": "原脚本完整测试包（修正财务审批词序）",
+  "invalid_checks": []
+ },
+ "judge_score": {
+  "passed": 1,
+  "points": 1,
+  "unresolved": 0,
+  "ids": [
+   "word_008-V3-C01"
+  ],
+  "rules": [
+   {
+    "id": "word_008-V3-C01",
+    "question": "最终规则是否仍要求联系人名单齐全",
+    "artifact_refs": "源 Approval Memo Draft 第3、5、7、9段；交付 Statement A / B、Final rule、Why 四行",
+    "pass": "Final rule 明确供应商联系人名单仍必须齐全，等义表达有效。",
+    "fail": "省略联系人名单齐全的条件，或说名单不齐也可安装。"
+   }
+  ]
+ },
+ "final_score": {
+  "score": 100.0,
+  "low": null,
+  "high": null
+ },
+ "formal_combined": null,
+ "judge_status": "not_frozen",
+ "rule_status": "checked_bundle",
+ "group": "docops",
+ "lane": "pilot_candidate",
+ "script_files": [
+  "script/local_verdict.json",
+  "script/diagnostic.json",
+  "script/script.json",
+  "script/rubric.json",
+  "script/blind_map.json"
+ ],
+ "judge_files": [
+  "judge/kimi.json",
+  "judge/glm.json",
+  "judge/rubric_metadata.json"
+ ]
+}

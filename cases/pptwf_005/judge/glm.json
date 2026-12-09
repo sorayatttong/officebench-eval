@@ -1,0 +1,28 @@
+{
+  "case": "pptwf_005",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967184445318e05db81a26ab4b44637eb56f02aba94c693ac",
+  "submission_sha256": "389cfa74035c0e27d5e434fc6694a53808175262b078e35d48a324188e031034",
+  "elapsed_seconds": 5.731,
+  "usage": {
+    "completion_tokens": 200,
+    "prompt_tokens": 1547,
+    "total_tokens": 1747,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 25
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pptwf_005-R01",
+      "verdict": "pass",
+      "location": "/root/submission/pptwf_005_team_sync_deck_caption_cleanup_seed.pptx 第1-6页",
+      "reason": "交付件共6页：所有可见 Draft: 前缀已移除（如第1页标题由“Draft: Team Sync”改为“Team Sync”，第4页“Draft caption one”等保持原措辞）；原第7页“Old Roadmap Draft”已删除；顺序为 Team Sync、Agenda、Roadmap、Caption Cleanup、Closing、Layout Reference - Caption，锁定参考页位于末尾且内容（含 LOCKED LAYOUT FOOTER 及 RGB 1F4E79/444444）与原件一致，未被修改。符合题面全部明确要求。"
+    }
+  ]
+}

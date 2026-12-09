@@ -1,0 +1,21 @@
+{
+  "id": "WS-038",
+  "group": "workspace",
+  "scene": "数据分析",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "人力资源多维度交叉分析报告-4c77910118.pdf": "935bd1e01231d0728013b36c651bd9e1a689229bbb86bee708ee81bb427cb9c4",
+    "analysis_structure_results.xlsx": "cbd42d642d6fd39cb33a87cbeffd58949a6639c045741c878ca1f809df548b9f",
+    "analysis_resignation_results.xlsx": "9eb71d9463d00b7393b5cd5af1940f752fbe766a2b3816a1c0311ade9a9b1858",
+    "analysis_cost_results.xlsx": "e2f1d737aa81c4e7fa4df3d409768aa78db45738a99fac8fab9fd42c1368a32f"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked",
+  "passed": 30,
+  "checks": 31,
+  "detail": null,
+  "elapsed_seconds": 0.099
+}

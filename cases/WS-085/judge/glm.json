@@ -1,0 +1,112 @@
+{
+ "case": "WS-085",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "0217967159749496a861da7d15ce34477456226ae15cbbaae82f1",
+ "submission_sha256": "398a59d97efd6925bf52013ee6c50a0566220642911f07e8dc6855da953f98e3",
+ "elapsed_seconds": 11.178,
+ "usage": {
+  "completion_tokens": 744,
+  "prompt_tokens": 3415,
+  "total_tokens": 4159,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-085-J01",
+   "verdict": "evidence_error",
+   "location": "员工出差及报销操作指南.doc（全文）",
+   "reason": "交付件文本提取失败（ValueError），无法核实是否包含出差前审批板块及适用范围内容"
+  },
+  {
+   "id": "WS-085-J02",
+   "verdict": "evidence_error",
+   "location": "员工出差及报销操作指南.doc（全文）",
+   "reason": "交付件文本提取失败，无法核实三级审批权责划分内容"
+  },
+  {
+   "id": "WS-085-J04",
+   "verdict": "evidence_error",
+   "location": "员工出差及报销操作指南.doc（全文）",
+   "reason": "交付件文本提取失败，无法核实五类差旅费构成内容"
+  },
+  {
+   "id": "WS-085-J05",
+   "verdict": "evidence_error",
+   "location": "员工出差及报销操作指南.doc（全文）",
+   "reason": "交付件文本提取失败，无法核实经理级一类城市住宿220元、餐费50元限额"
+  },
+  {
+   "id": "WS-085-J06",
+   "verdict": "evidence_error",
+   "location": "员工出差及报销操作指南.doc（全文）",
+   "reason": "交付件文本提取失败，无法核实7个一类城市列表及分类"
+  },
+  {
+   "id": "WS-085-J08",
+   "verdict": "evidence_error",
+   "location": "员工出差及报销操作指南.doc（全文）",
+   "reason": "交付件文本提取失败，无法核实两种不予报销住宿费情形"
+  },
+  {
+   "id": "WS-085-J09",
+   "verdict": "evidence_error",
+   "location": "员工出差及报销操作指南.doc（全文）",
+   "reason": "交付件文本提取失败，无法核实包干制、半天计算及三种不计发餐饮补贴情形"
+  },
+  {
+   "id": "WS-085-J10",
+   "verdict": "evidence_error",
+   "location": "员工出差及报销操作指南.doc（全文）",
+   "reason": "交付件文本提取失败，无法核实自驾私车过路费实报、燃油费0.9元/公里规则"
+  },
+  {
+   "id": "WS-085-J11",
+   "verdict": "evidence_error",
+   "location": "员工出差及报销操作指南.doc（全文）",
+   "reason": "交付件文本提取失败，无法核实杂费凭票实报实销规则"
+  },
+  {
+   "id": "WS-085-J13",
+   "verdict": "evidence_error",
+   "location": "员工出差及报销操作指南.doc（全文）",
+   "reason": "交付件文本提取失败，无法核实高低职级同行的报销规则"
+  },
+  {
+   "id": "WS-085-J14",
+   "verdict": "evidence_error",
+   "location": "员工出差及报销操作指南.doc（全文）",
+   "reason": "交付件文本提取失败，无法核实7个工作日报销时限及流程板块"
+  },
+  {
+   "id": "WS-085-J17",
+   "verdict": "evidence_error",
+   "location": "员工出差及报销操作指南.doc（全文）",
+   "reason": "交付件文本提取失败，无法核实虚报退回及三至五倍罚款内容"
+  },
+  {
+   "id": "WS-085-J18",
+   "verdict": "evidence_error",
+   "location": "员工出差及报销操作指南.doc（全文）",
+   "reason": "交付件文本提取失败，无法核实审签人员连带责任内容"
+  },
+  {
+   "id": "WS-085-J20",
+   "verdict": "evidence_error",
+   "location": "员工出差及报销操作指南.doc（全文）",
+   "reason": "交付件文本提取失败，无法比对交付内容与四份原始文件的一致性"
+  },
+  {
+   "id": "WS-085-J21",
+   "verdict": "evidence_error",
+   "location": "员工出差及报销操作指南.doc（全文）",
+   "reason": "交付件文本提取失败，无法评估文档逻辑结构与可读性"
+  }
+ ]
+}

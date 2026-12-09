@@ -1,0 +1,22 @@
+{
+ "role": "candidate",
+ "rubrics": [
+  {
+   "id": "L4-077-J01",
+   "dimension": "逻辑性",
+   "use": "语义补评候选｜试跑用，暂不纳入总分",
+   "artifact_refs": "清洁稿、带修订稿、义务变化日志；需定位原件与交付证据",
+   "question": "是否满足以下可核实的内容要求：同一项义务在三份交付上可对应；区分真正的义务变更与措辞调整，带修订稿的变更结论与清洁稿一致？",
+   "pass_criteria": [
+    "同一项义务在三份交付上可对应；区分真正的义务变更与措辞调整，带修订稿的变更结论与清洁稿一致。"
+   ],
+   "fail_criteria": [
+    "遗漏实质义务变化、把未变的义务列为删除或新增，或清洁稿与修订版的最终含义冲突。"
+   ],
+   "basis": [
+    "https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/docops_v2_l4_077_word_xlsx_contract_redline_obligation_change/instruction.md"
+   ]
+  }
+ ],
+ "clipped": []
+}

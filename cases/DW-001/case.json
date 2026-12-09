@@ -1,0 +1,45 @@
+{
+ "id": "DW-001",
+ "scene": "智能写作",
+ "status": "scored",
+ "rule_score": {
+  "passed": 55,
+  "total": 61,
+  "pct": 90.2,
+  "invalid_checks": []
+ },
+ "judge_score": {
+  "points": 5,
+  "passed": 5,
+  "unresolved": 0,
+  "score": 20.0,
+  "low": 20.0,
+  "high": 20.0,
+  "ids": [
+   "claim_citation_support_quality",
+   "developer_manual_actionability_and_coherence",
+   "final_answer_framing_and_markdown_integrity",
+   "source_grounded_caveat_actionability",
+   "self_contained_developer_usage_flow"
+  ]
+ },
+ "final_score": {
+  "score": 92.1,
+  "low": null,
+  "high": null
+ },
+ "formal_combined": null,
+ "judge_status": "not_frozen",
+ "rule_status": "checked",
+ "group": "workbuddy",
+ "lane": "pilot_candidate",
+ "script_files": [
+  "script/local_verdict.json",
+  "script/diagnostic.json"
+ ],
+ "judge_files": [
+  "judge/kimi.json",
+  "judge/glm.json",
+  "judge/coverage.json"
+ ]
+}

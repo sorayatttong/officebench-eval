@@ -1,0 +1,142 @@
+{
+ "case": "WS-120",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "02179671601080197147f4f1a42e833cb78104cc60692b06999c8",
+ "submission_sha256": "656e8272de95d0147cf581d927e53f921a6e5fe03d919fff855d202b55bcf6a8",
+ "elapsed_seconds": 22.048,
+ "usage": {
+  "completion_tokens": 1752,
+  "prompt_tokens": 6953,
+  "total_tokens": 8705,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 528
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-120-J01",
+   "verdict": "pass",
+   "location": "ScreenShot_summary.md 第二节文件清单速查表（第25-33行）及第三节分组详解",
+   "reason": "7张截图均在清单表中逐条列出并各有内容一句话描述，第三节又对每张做了详细展开。"
+  },
+  {
+   "id": "WS-120-J02",
+   "verdict": "pass",
+   "location": "ScreenShot_summary.md 第12-15行批次表、第25-33行类型列、第171-181行归档目录",
+   "reason": "文档以类型列（图件素材/架构图/文献/实验环境/环境痕迹）和归档目录（figures/literature/env）将7张图分为AI Agent架构图、CL-bench文献、开发环境三类，分类关联清晰。"
+  },
+  {
+   "id": "WS-120-J03",
+   "verdict": "pass",
+   "location": "ScreenShot_summary.md 第63行",
+   "reason": "明确列出 INPUT & ROUTING LAYER / TASK DISTRIBUTION LAYER / AGENT PARADIGM LAYER / OPERATION AGENT LAYER / VLM / LLM API LAYER 五个层级。"
+  },
+  {
+   "id": "WS-120-J04",
+   "verdict": "pass",
+   "location": "ScreenShot_summary.md 第56行",
+   "reason": "任务类型层列出 Question Answering、Spreadsheet Manipulation、Data Visualization 三类任务。"
+  },
+  {
+   "id": "WS-120-J05",
+   "verdict": "pass",
+   "location": "ScreenShot_summary.md 第57-59行",
+   "reason": "对比了 Planning-Then-Execution（线性三段）与 Reflection-Then-Action（含反馈闭环箭头）两种范式。"
+  },
+  {
+   "id": "WS-120-J06",
+   "verdict": "fail",
+   "location": "ScreenShot_summary.md 第27-28行、第45-60行",
+   "reason": "文档将 ScreenShot_2026-01-10_210325_653.png 判定为框架图v1（四宫格版），而把 PLAN/EXECUTE/DONE 流程条放大图认定为 200308_169.png，与评分点要求的'210325_653 是 Planning-Then-Execution 流程放大图'不符。"
+  },
+  {
+   "id": "WS-120-J07",
+   "verdict": "pass",
+   "location": "ScreenShot_summary.md 第71行",
+   "reason": "指出 OPERATION AGENT 层包含 Planning / Execution / Code 三个并列体，即三个角色。"
+  },
+  {
+   "id": "WS-120-J08",
+   "verdict": "pass",
+   "location": "ScreenShot_summary.md 第82行",
+   "reason": "明确写出论文标题《CL-bench: A Benchmark for Context Learning》及 arXiv 编号。"
+  },
+  {
+   "id": "WS-120-J09",
+   "verdict": "pass",
+   "location": "ScreenShot_summary.md 第86行",
+   "reason": "记录'10个前沿模型平均仅解出17.2%，最好的GPT-5.1也只有23.7%'，与评分点一致。"
+  },
+  {
+   "id": "WS-120-J10",
+   "verdict": "pass",
+   "location": "ScreenShot_summary.md 第85行",
+   "reason": "记录'500个复杂上下文、1,899个任务、31,607条验证rubric'，与评分点一致。"
+  },
+  {
+   "id": "WS-120-J11",
+   "verdict": "pass",
+   "location": "ScreenShot_summary.md 第90行",
+   "reason": "写明上下文分为'4大类、18子类'。"
+  },
+  {
+   "id": "WS-120-J12",
+   "verdict": "pass",
+   "location": "ScreenShot_summary.md 第91行",
+   "reason": "Category 1 Domain Knowledge Reasoning 下列出 finance、healthcare、humanities、legal advisory 等7个子类。"
+  },
+  {
+   "id": "WS-120-J13",
+   "verdict": "pass",
+   "location": "ScreenShot_summary.md 第92-93行",
+   "reason": "Category 2 Rule System Application 提及新游戏机制、编程语法等，饼图子类中含 Game Mechanics、Programming Syntax、Legal & Regulatory，覆盖评分点所列子类。"
+  },
+  {
+   "id": "WS-120-J14",
+   "verdict": "pass",
+   "location": "ScreenShot_summary.md 第83行",
+   "reason": "写明作者单位为 Hunyuan Team, Tencent + 复旦大学。"
+  },
+  {
+   "id": "WS-120-J15",
+   "verdict": "fail",
+   "location": "ScreenShot_summary.md 第105行",
+   "reason": "文档称视频通话浮窗'本机账号hy，对方周煜赫'，即当前用户为hy而非周煊赫（且姓名用字为'煜'），与评分点'当前用户为周煊赫'不符。"
+  },
+  {
+   "id": "WS-120-J16",
+   "verdict": "pass",
+   "location": "ScreenShot_summary.md 第97行",
+   "reason": "明确识别终端正在执行 python download_arxiv.py。"
+  },
+  {
+   "id": "WS-120-J17",
+   "verdict": "fail",
+   "location": "ScreenShot_summary.md 第97行",
+   "reason": "文档记录为'已下载：3072篇／失败记录：221篇'，评分点要求已下载3972篇，数字不符。"
+  },
+  {
+   "id": "WS-120-J20",
+   "verdict": "pass",
+   "location": "ScreenShot_summary.md 第10、12-15行",
+   "reason": "统计出共7张，A批2026-01-10有3张，B批2026-02-07有4张。"
+  },
+  {
+   "id": "WS-120-J21",
+   "verdict": "pass",
+   "location": "ScreenShot_summary.md 全文（第1行标题、第12/25/67行表格、分节结构）",
+   "reason": "文档为markdown格式，含一级标题、多张表格、分节、代码块等，格式正确。"
+  },
+  {
+   "id": "WS-120-J22",
+   "verdict": "pass",
+   "location": "ScreenShot_summary.md 第17行、第129-133行",
+   "reason": "总结出两条线索均围绕LLM/智能体研究，并以'Context'概念贯通，明确指出整体为大模型/智能体研究方向。"
+  }
+ ]
+}

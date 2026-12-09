@@ -1,0 +1,18 @@
+{
+  "id": "WS-045",
+  "group": "workspace",
+  "scene": "智能写作",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "人员岗位职责与权限分配表.docx": "54b2726a5363f260dc22393a8c62c2dc3b5722afd485cd7b6b7d6372a63457db"
+  },
+  "capture_status": "verified",
+  "rule_status": "no_supported_script",
+  "passed": null,
+  "checks": null,
+  "detail": "已校验原卷，暂无适用于实际挂载版本的可运行脚本",
+  "elapsed_seconds": 0.013
+}

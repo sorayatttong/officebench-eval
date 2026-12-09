@@ -1,0 +1,28 @@
+{
+  "case": "word_006",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217967183015758068cba8c70f5aabb039eacbfc6c69b023b1ac",
+  "submission_sha256": "cab39947d20992b0cb8a3e26d7083ab9dbad6b0a7a558046ddbf3c507a46de38",
+  "elapsed_seconds": 6.865,
+  "usage": {
+    "completion_tokens": 233,
+    "prompt_tokens": 1259,
+    "total_tokens": 1492,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "word_006-R01",
+      "verdict": "pass",
+      "location": "交付文件 /root/submission/word_006_section_reorder_seed.docx 第1-11行；对照原始材料 word_006_section_reorder_seed.docx 第1-11行",
+      "reason": "题面明确要求将章节按 Executive Summary -> Findings -> Next Steps -> Appendix Materials 排序，仅进行章节重排，并交付修订后的 .docx。交付件第1-2行依次为“1. Executive Summary”及原摘要内容，第4-5行为“2. Findings”及原发现内容，第7-8行为“4. Next Steps”及原后续步骤内容，第10-11行为“3. Appendix Materials”及原附录内容，物理顺序与指定逻辑顺序一致。四段标题和正文均与原始材料对应内容一致，仅位置发生调整，未发现遗漏、改错对象或内容冲突；交付路径和扩展名也符合 /root/submission/word_006_section_reorder_seed.docx 的要求。"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+ "case": "L4-069",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "0217967162472867164478304be6f526c07985a2f4e4a97c0b004",
+ "submission_sha256": "cea8bef49d0b05a5e84a4c7dc6b338afb8ce696318def2ec9cffe97ee39225ee",
+ "elapsed_seconds": 6.004,
+ "usage": {
+  "completion_tokens": 277,
+  "prompt_tokens": 7408,
+  "total_tokens": 7685,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 32
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "L4-069-J01",
+   "verdict": "pass",
+   "location": "DOCX第2节表1（第59-63行）、第6节表4（第74-79行）；工作簿 Standards Status!C4:C7、PLO Achievement!D4:D8、Evidence Matrix!A4:A9",
+   "reason": "回复中每项主张均可定位到证据矩阵同一指标：STD-1/3/4 标为 Met 并引用 EV-101/102、EV-301、EV-401，与 Evidence Matrix 表 A4:A9 的可发布证据一致；STD-2 因 PLO-2 达 72%（18/25）低于 75% 阈值明确标为 Action Required，与 PLO Achievement!D5 公式计算及 Standards Status!C5 一致，未把待补证事项写成已验证；表4（第74-79行）逐项记录与工作簿 Standards Status、PLO Achievement、Evidence Matrix 的核对结果，区分了已充分证明的标准与仍需行动计划的 STD-2，未出现用不相干证据或扩大结论的情况。"
+  }
+ ]
+}

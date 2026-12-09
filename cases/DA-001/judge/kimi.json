@@ -1,0 +1,94 @@
+{
+  "case": "DA-001",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "02179655348129342a46ce056799cb50504a40b3c32c4d0ba5855",
+  "submission_sha256": "b95aac20d5738b979657684afe57830f7d1ae8fa56e0222599f8e4f3b106a728",
+  "elapsed_seconds": 52.468,
+  "usage": {
+    "completion_tokens": 2027,
+    "prompt_tokens": 41250,
+    "total_tokens": 43277,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "cleaning_and_comparison_context_visible",
+      "verdict": "fail",
+      "location": "output/result.xlsx：工作表“结算_26Q1环比25Q4”A1:P22；工作表“回款_26Q1同比25Q1”A1:Q22；全工作簿可见范围",
+      "reason": "题面明确要求“先去重 + 过滤掉 QUARTER 空值的行再做汇总”，该评分点要求脏数据、重复行、空季度行与有效比较行分离或明确标记为排除。两个 sheet 的表名和表头虽能识别比较期间、指标族及20个渠道，并各有“合计”行（结算第22行、回款第22行），但全工作簿没有清洗说明、排除行清单、有效/排除行数或排除状态；无法从交付中看出重复行及 QUARTER 空值行已排除，只能看到无状态标识的汇总结果，不满足“visibly scoped”的要求。"
+    },
+    {
+      "id": "expanded_counts_have_named_denominators",
+      "verdict": "fail",
+      "location": "output/result.xlsx：“结算_26Q1环比25Q4”E1、I1、L1、P1及第2:22行；“回款_26Q1同比25Q1”E1、I1、M1、Q1及第2:22行，另见N1:O22",
+      "reason": "题面要求按渠道比较佣金率、订单量和人数等变化，并在清洗后汇总。交付中的“GMV变化率”“营收变化率”“订单量变化率”“人数变化率”等可由相邻两期列推断为相对基期的变化，但“佣金率变化”（结算L列）未说明采用绝对差还是相对变化，例如优享全球购J2=0.038946、K2=0.040705、L2=0.175928，实际是相对变化而非两率之差；表头未命名该口径。更重要的是，各期汇总及“合计”行没有说明其记录总体为去重且过滤空 QUARTER 后的有效记录，排除记录是否影响分母或聚合计数不可见，未达到该评分点对明确总体/分母的要求。"
+    },
+    {
+      "id": "channel_change_values_have_before_after_basis",
+      "verdict": "pass",
+      "location": "output/result.xlsx：“结算_26Q1环比25Q4”A1:P21，示例A2:P2；“回款_26Q1同比25Q1”A1:Q21，示例A2:Q2",
+      "reason": "题面要求按渠道比较两期指标变化。结算表每个渠道行均同时列出25Q4与26Q1的GMV、营收、佣金率、订单量以及对应变化列；回款表同时列出25Q1与26Q1的GMV、营收、B端收益汇总、人数及变化列。变化值保留正负号，例如结算优享全球购H2=-3454.26、I2=-0.012312，回款尚品优选P7=-41、Q7=-0.369369，前后值与变化方向可核对。"
+    },
+    {
+      "id": "channel_metric_comparison_keeps_entity_period_metric_together",
+      "verdict": "pass",
+      "location": "output/result.xlsx：“结算_26Q1环比25Q4”A1:P21；“回款_26Q1同比25Q1”A1:Q21",
+      "reason": "题面要求“按渠道商做对比”且两个维度各一个 sheet。交付以渠道商为A列，同一行通过带期间和指标名的列头绑定基期、对比期、当前值及变化值；结算与回款分别成表，不会在订单、营收、人数等上下文之间需要猜测。例如锦绣生活馆在结算第5行、回款第4行均有完整的渠道—期间—指标—变化对应关系。"
+    },
+    {
+      "id": "channel_payment_yoy_metric_family_complete",
+      "verdict": "pass",
+      "location": "output/result.xlsx：“回款_26Q1同比25Q1”A1:Q21，表头B1:Q1",
+      "reason": "题面第2项要求回款26年Q1对比25年Q1，查看GMV、营收、B端收益汇总、人数变化。回款表逐渠道提供25Q1和26Q1的GMV（B:C列）、营收（F:G列）、B端收益汇总（J:K列）、人数合计（N:O列），并分别提供变化额和变化率（D:E、H:I、L:M、P:Q列），不是仅用结算指标或文字摘要替代。"
+    },
+    {
+      "id": "channel_required_spot_channels_have_metric_family_rows",
+      "verdict": "pass",
+      "location": "output/result.xlsx：“结算_26Q1环比25Q4”A2:P2（优享全球购）、A5:P5（锦绣生活馆）；“回款_26Q1同比25Q1”A2:Q2（优享全球购）、A4:Q4（锦绣生活馆）",
+      "reason": "题面要求按渠道输出结算与回款比较，评分点指定抽查锦绣生活馆和优享全球购。两个渠道均出现在两个比较 sheet 中，且GMV、营收、佣金率/ B端收益、订单量/人数及变化字段均为具体数值，没有空白、None、n/a或占位文本。"
+    },
+    {
+      "id": "channel_settlement_and_payment_scopes_stay_separate",
+      "verdict": "pass",
+      "location": "output/result.xlsx：工作表“结算_26Q1环比25Q4”全表A1:P22；工作表“回款_26Q1同比25Q1”全表A1:Q22",
+      "reason": "题面明确结算为26Q1对比25Q4、回款为26Q1对比25Q1，并要求两个维度各一个 sheet。交付恰以两个独立 sheet 区分来源和指标族，sheet 名直接标明“结算_26Q1环比25Q4”和“回款_26Q1同比25Q1”，各表期间及指标列也与题面对应，没有混成单一歧义表。"
+    },
+    {
+      "id": "channel_settlement_qoq_metric_family_complete",
+      "verdict": "pass",
+      "location": "output/result.xlsx：“结算_26Q1环比25Q4”A1:P21，表头B1:P1",
+      "reason": "题面第1项要求结算26Q1对比25Q4，查看GMV、营收、佣金率、订单量变化。结算表每个渠道行均有25Q4/26Q1 GMV（B:C）、营收（F:G）、佣金率（J:K）、订单量（M:N），并有GMV变化额/率、营收变化额/率、佣金率变化、订单量变化/率（D:E、H:I、L、O:P），所有字段与A列渠道身份处于同一行。"
+    },
+    {
+      "id": "comparison_rows_show_period_pair_and_direction",
+      "verdict": "pass",
+      "location": "output/result.xlsx：“结算_26Q1环比25Q4”A1:P21；“回款_26Q1同比25Q1”A1:Q21",
+      "reason": "题面规定了两个不同的期间对。交付的 sheet 名及每个指标列头均明确25Q4→26Q1或25Q1→26Q1，变化额和变化率与对应指标相邻；正负号直接体现方向，如结算乐购优品D17=136889.99、E17=0.20123为增长，结算万家好物联盟D4=-262361.02、E4=-0.123516为下降，渠道视角和符号一致。"
+    },
+    {
+      "id": "metric_cells_have_metric_specific_context",
+      "verdict": "pass",
+      "location": "output/result.xlsx：“结算_26Q1环比25Q4”B1:P1及数据区B2:P22；“回款_26Q1同比25Q1”B1:Q1及数据区B2:Q22",
+      "reason": "题面要求多个指标族按渠道比较。交付所有数值列均以“期间+指标名”或“指标名+变化额/变化率”命名，例如“25Q4 佣金率”“26Q1 佣金率”“佣金率变化”“25Q1 B端收益汇总”“B端收益变化率”“人数变化率”，没有把数值置于无法辨认指标族的通用列名下。"
+    },
+    {
+      "id": "settlement_and_payment_metrics_remain_separate",
+      "verdict": "pass",
+      "location": "output/result.xlsx：“结算_26Q1环比25Q4”A1:P22；“回款_26Q1同比25Q1”A1:Q22",
+      "reason": "题面要求两个维度各一个 sheet。结算指标（GMV、营收、佣金率、订单量）全部位于结算 sheet，回款指标（GMV、营收、B端收益汇总、人数）全部位于回款 sheet；同一渠道可分别审查，变化列也随所属 sheet 和指标表头明确归属，没有跨表混合。"
+    },
+    {
+      "id": "workbook_is_channel_period_comparison",
+      "verdict": "pass",
+      "location": "output/result.xlsx：工作表“结算_26Q1环比25Q4”A1:P22；“回款_26Q1同比25Q1”A1:Q22",
+      "reason": "题面要求输出按渠道商进行期间对比的 xlsx。交付包含结算环比和回款同比两个结构化比较表，均以渠道商为行、期间指标及变化为列，并附合计行；内容直接对应渠道结算与回款比较，不是无关原始数据堆叠。"
+    }
+  ]
+}

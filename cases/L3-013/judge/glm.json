@@ -1,0 +1,28 @@
+{
+  "case": "L3-013",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "02179671846750429a69b00e37f9b7feeeb938de1ddf732182f29",
+  "submission_sha256": "57e3c40fb9a4e6aa5119d3157c82ffb89c440816186822126c8daaccbb3eb25b",
+  "elapsed_seconds": 7.244,
+  "usage": {
+    "completion_tokens": 487,
+    "prompt_tokens": 11767,
+    "total_tokens": 12254,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 153
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L3-013-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/docops_v2_l3_013_xlsx_procurement_bid_evaluation_release_output.xlsx 全工作簿",
+      "reason": "可验证部分均符合：10个工作表顺序与题面完全一致；修正项已落实（Vendor Register!A4=VND-003、B4=Northstar Analytics、Conflict-of-Interest Log!D2=Leah Moore、Price Normalization!C4=1204000、Vendor Register!F4=Responsive）；内部表（Evaluation_DRAFT_PRIVATE、Price_Scratch_INTERNAL、Correction_Log_INTERNAL、legal hold）已移除且无保密文本残留；Requirements Scoring!G2:H16、Price Normalization!D2:G6、Award Recommendation!A2:G6 公式已重建；各表头行填充为 rgb:004F2D7F；Price Normalization!C2:C6 为 $#,##0、E/F 权重列为 0%。但题面明确要求的 VendorIDs 命名范围、Requirements Scoring!B2:B16 与 Conflict-of-Interest Log!B2:B6 的数据验证、Debrief Register!D2:D6 的 mailto 超链接、工作表标签颜色、冻结首行、自动筛选、白色粗体表头字体及 Aptos 正文字体，均未在提供的提取证据中体现（Data Validation Guide 中的文字说明不能证明实际功能存在），无法判定这些必需功能是否落实，故证据不足。"
+    }
+  ]
+}

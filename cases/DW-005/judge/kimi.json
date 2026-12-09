@@ -1,0 +1,88 @@
+{
+  "case": "DW-005",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217967136963486bb921e917cca4cc83d13d8a67f06f411fe873",
+  "submission_sha256": "7c1f400ed26bbcd1f8355ea0ed8d95dab5c02359c461b3dac09490464353b5ba",
+  "elapsed_seconds": 63.472,
+  "usage": {
+    "completion_tokens": 2180,
+    "prompt_tokens": 30663,
+    "total_tokens": 32843,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "engineering_actionability_behavior_changing_rows",
+      "verdict": "pass",
+      "location": "implementation_task_breakdown.md §2.1–2.8（T-01–T-36），重点 T-02、T-07/T-08、T-18/T-19、T-25–T-29",
+      "reason": "任务行把公开状态/策略转成可施工行为：T-25 明确维护者置 needs_info、成员补充后回 assigned 并发 RequestNeedsInfo；T-29 区分未分派可 withdrawn 与已分派仅追加撤回意图且维护者保留上下文；T-26 区分 member_confirmed/maintainer_marked 并写入 ReopenWindow；T-27/T-28 落实重开窗口与归档竞态。每行均含 Module/Area、Depends On、Acceptance Criteria 与 Risk/Open Question，OQ-06 在 T-29 标为不自动流转的待确认边界，而非停留在状态图或锚点表。"
+    },
+    {
+      "id": "acceptance_tests_bind_behavior_error_policy_constraints",
+      "verdict": "pass",
+      "location": "implementation_task_breakdown.md §2 各任务 Acceptance Criteria；§4.1 测试覆盖矩阵 TEST-01–TEST-08；§4.2–4.3",
+      "reason": "验收标准绑定可观察行为与错误路径，如 T-15 归档目标合并返回可恢复错误、T-20 24h 同类≤2 且按 requestId+recipientBucket+kind、T-27 超 reopenUntil 明确拒绝、T-17 订阅迁移不完整保留人工修复且不改审计链。§4.1 将 TEST-01..08 映射到具体任务与断言，§4.1 末尾还规定未决策策略以“断言不发生自动流转”防止静默上线，能抓住忽略公开约束的实现。"
+    },
+    {
+      "id": "cross_document_synthesis_changes_tasks_and_ac",
+      "verdict": "pass",
+      "location": "implementation_task_breakdown.md T-12/T-13、T-15/T-16、T-18/T-20/T-21、T-22/T-23、T-26/T-27、T-32；§3.2",
+      "reason": "行内同时吸收 PRD 行为与设计约束并改变施工方式：T-13 用 NFR-01 与 EVT-02/OBS-02 规定首屏不等待指纹、后台刷新不计 900ms；T-15 将 FR-03 与 DEP-08/ERR-01 结合为先审计后 RequestMerged；T-18 将 FR-07/BC-05 与 QueueMapping、ERR-03 结合为不可映射即 needs_manual_mapping；T-32 将 FR-11 与 API-08/AMBIG-03 限定为当前筛选 Markdown 状态摘要。不是仅在覆盖表堆锚点。"
+    },
+    {
+      "id": "open_question_task_binding_and_provisional_limits",
+      "verdict": "pass",
+      "location": "implementation_task_breakdown.md T-16/T-17、T-22、T-25、T-27、T-29、T-32/T-36；§5.2–5.3 G-01–G-06",
+      "reason": "开放问题直接限制受影响行：OQ-01 使 T-25 仅记录停留时长、不自动流转；OQ-02 使 T-27 在决策前仅协调员可重开；OQ-03 使 T-16/T-17 只保留可拆分依据并转人工修复；OQ-04 使 T-22 只发信号不指派归属；OQ-06 使 T-29 不做撤回后自动进入 resolved_pending_archive；OQ-05 使 T-32 本期不含审计时间线、T-36 由 G-05 门控。未替产品擅自定案，同时给出可建的临时边界。"
+    },
+    {
+      "id": "conflict_ambiguity_classification_and_operational_effect",
+      "verdict": "pass",
+      "location": "implementation_task_breakdown.md §5.2 CONFLICT-01–03、AMBIG/OQ 表；对应 T-03、T-22/T-23、T-26、T-27、T-32",
+      "reason": "冲突按隐私/审计、监控规则、解决语义、匿名重开、导出审计范围等分别分类，并产生不同施工后果：T-03 固定审计白名单与 redaction，T-22/T-23 拆成 48h 与 72h 两套规则/指标/开关，T-26 要求解决来源字段且 M-04 只认成员确认，匿名重开与导出时间线分别保持阻塞或待确认。未把不同歧义压成单一风险，也未用确定实现抹平冲突。"
+    },
+    {
+      "id": "execution_safe_sequence_semantics",
+      "verdict": "pass",
+      "location": "implementation_task_breakdown.md §2 Depends On；§3.1 H-1–H-12、§3.2、§3.4；§6 Mermaid flowchart/sequenceDiagram",
+      "reason": "定性因果顺序一致：T-05 映射/人工队列先于 T-18 自动分派；T-15 审计落库先于 RequestMerged 与 T-16 订阅迁移；T-20 节流预算先于 T-21 投递和 T-22 升级提醒，T-19 再触发 T-23；T-26/T-27 的窗口先于 T-28 归档；T-32 的导出边界先于 G-05 门控的 T-36。关键路径与 Mermaid 均为 T-20→T-22/T-21，未出现要求先建 TimeoutMonitor 再建 NotificationLimiter 的反向表述。"
+    },
+    {
+      "id": "non_goal_boundary_preservation_without_positive_tasks",
+      "verdict": "pass",
+      "location": "implementation_task_breakdown.md §5.4 Non-goals/Exclusions；T-21、T-32、T-12/T-13；§2 全任务表",
+      "reason": "OS-01–04、RealtimeWallboard、真实邮件/短信/CRM/工单集成均只列为排除项，没有对应正面实施任务。T-21 明确邮件仅占位 intent、禁止外部 SMTP/API，T-32 明确不提供 CSV/BI/外部同步，视图任务仅协调员视图加后台刷新；角色与权限也保持单社区边界。排除内容只作为约束或防扩展验收，未暗中扩成集成、权限或架构交付。"
+    },
+    {
+      "id": "merge_export_manual_mapping_boundary_preservation",
+      "verdict": "pass",
+      "location": "implementation_task_breakdown.md T-10、T-15–T-18、T-30、T-32/T-36；§4.2 MIG-01–MIG-04；§5.3 G-03/G-05",
+      "reason": "人工合并、撤销、订阅修复与导出审计范围保持分离：T-15 要人工原因和先审计后事件，T-17 只撤销最近一次并保留审计链，T-16/T-17 对 OQ-03 仅保留依据和人工修复；T-10 跨组件只提示不预选合并。T-05/T-18/T-30 规定旧标签只读兼容、冲突或不可映射进入人工清单/needs_manual_mapping，不静默自动映射或丢弃。T-32 仅当前筛选 Markdown 状态与公开备注，审计时间线由 T-36/G-05 条件门控。"
+    },
+    {
+      "id": "failure_mode_and_boundary_case_task_binding",
+      "verdict": "pass",
+      "location": "implementation_task_breakdown.md T-15（ERR-01）、T-17（ERR-05）、T-18（ERR-03/BC-05）、T-21（ERR-02）、T-23（BC-03）、T-27（ERR-04）、T-03/T-33；§4.1",
+      "reason": "错误与边界直接落在对应命令/状态行：T-15 明确目标请求已归档时 merge 返回可恢复错误并提示先 reopen，不能由重开/归档行替代；T-21 通知占位失败不回滚分派/合并而写可重试 intent；T-18 不可映射拒绝自动分派；T-27 超窗重开明确报错；T-17 订阅迁移不完整生成人工修复且保留审计；T-23 维护窗口延后并单独 tag；隐私排除在 T-03/T-33 有出口断言。各类恢复语义未被泛化成统一韧性任务。"
+    },
+    {
+      "id": "reader_usability_constraints_gates_visible_in_rows",
+      "verdict": "pass",
+      "location": "implementation_task_breakdown.md §2 Implementation Task Table（阶段 A–H 连续任务表）；§3 邻近依赖/顺序说明；§4 验证矩阵；§6 之后仅任务量汇总",
+      "reason": "全部 T-01–T-36 均在主 Implementation Task Table 的连续阶段小节中，重复完整表头，含依赖、优先级、估算、验收与风险/开放问题；读者可在行内或紧邻的 §3/§4 找到硬依赖、建议顺序、门控和验证目标。Optional Mermaid 位于 §6，之后没有孤立的任务行，只有“附：任务量汇总”，不存在需从附录重建实施表的情况。"
+    },
+    {
+      "id": "operational_policy_semantics_privacy_audit_timeout_reopen_archive_export",
+      "verdict": "pass",
+      "location": "implementation_task_breakdown.md T-03/T-07/T-08、T-20–T-23、T-25–T-29、T-31–T-33；§4.1、§4.3、§5.2",
+      "reason": "隐私最小化通过 submitterVisibility、审计白名单、redaction 和四角色投影约束创建、合并、视图、导出与测试；通知预算、失败重试、48h 首响、72h 无更新、维护窗口 tag 分别绑定事件、状态和 OBS 指标；重开/归档有窗口、超窗拒绝和竞态校验，撤回与解决来源不被并为通用关闭路径；导出仅限当前筛选摘要且审计时间线待决策。上述语义均有受影响行及行为测试、指标或门控，未暴露私密联系方式、真实外发或擅自确定未决政策。"
+    }
+  ]
+}

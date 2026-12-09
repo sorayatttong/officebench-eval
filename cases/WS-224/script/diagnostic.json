@@ -1,0 +1,18 @@
+{
+  "id": "WS-224",
+  "group": "workspace",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "保障进展.xlsx": "91efd391ed6741c61cce4ad90f903e9d27091be0519a8381b6c2cdb74f37e2e1"
+  },
+  "capture_status": "verified",
+  "rule_status": "partial",
+  "passed": 1,
+  "checks": 1,
+  "detail": "尚不可判：应用自身工程事故为 0 的口径缺可唯一定位的记录",
+  "elapsed_seconds": 0.084
+}

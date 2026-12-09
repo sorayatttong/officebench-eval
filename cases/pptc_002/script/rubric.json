@@ -1,0 +1,31 @@
+{
+ "rule": {
+  "id": "pptc_002-V3-C01",
+  "question": "摘要是否把检验积压写成已经解除",
+  "artifact_refs": "第1页 Inspection 要点；源 Root Cause 第2条。",
+  "pass": "第1页 Inspection 仍表明反复搁置后积压增加，没有声称已经解除。",
+  "fail": "第1页把 Inspection 积压说成已清或缩小，与 Root Cause 相反。"
+ },
+ "script_boundary": "脚本查页序、要点数量和固定内容锚点。",
+ "git_revision": "ccf7a751bc5c8a69c1cdd0400125d53455b33be3",
+ "scope_quote": "Reorder the deck to `Executive Summary -> Root Cause -> Implementation Plan -> Appendix`, then populate the `Executive Summary` slide with exactly three bullets using the prefixes `Vendor:`, `Inspection:`, and `Staffing:` in that order.",
+ "expected_script": {
+  "correct": "pass",
+  "semantic_mutant": "pass"
+ },
+ "expected_judge": {
+  "correct": "pass",
+  "semantic_mutant": "fail"
+ },
+ "actor": "deepseek-v4-1-flash-261017",
+ "provenance": {
+  "officebench_formal_v3_controls.py": "dacfd9ca597de85382c985479b3690eb313eb4d26569b4f88a9531ea5ca26cf7",
+  "workbuddy_ark_runs/remaining376-dec06/pptc_002/run.json": "4c3e40d146c1ababc485ee470cde9e9c3487749d00de844b06d0d6bcaec69f76",
+  "workbuddy_ark_runs/remaining376-dec06/pptc_002/mount.json": "f7dd7ae104efd89ed9756b9e5c426d49c3321ac0668b964b9f829325fd194978",
+  "workbuddy_ark_runs/remaining376-dec06/pptc_002/submitted_prompt.txt": "677af82bb06c4acea6e79987b2de86218059910af02e067120bc98c2a61b03ea",
+  "workbuddy_ark_runs/remaining376-dec06/pptc_002/delta/submission/pptc_002_reorder_storyline_and_add_exec_summary_seed.pptx": "b7a4b04ab743a52a609657795047f7adbb1301d92af0a043e5f26ed1f0dd670a",
+  "workbuddy_ark_runs/scoring-adjudication-v2/formal-v3-replay/pptc_002/fixtures/correct/pptc_002_reorder_storyline_and_add_exec_summary_seed.pptx": "c4dd407921db4d6d289f6e07df4dcc105a7b2c0f5a8ac351aff5f067f21ad0fb",
+  "workbuddy_ark_runs/scoring-adjudication-v2/formal-v3-replay/pptc_002/fixtures/semantic_mutant/pptc_002_reorder_storyline_and_add_exec_summary_seed.pptx": "3ef9fea0df6f23799479cd25f18bad1f569d241afca3dfc1ba44a2c6fdea406f"
+ },
+ "freeze_sha256": "0ff883892b44e7353c0dae04e10873ac1636a27a0f0d5eb7df0dc5f9fa3b0eb9"
+}

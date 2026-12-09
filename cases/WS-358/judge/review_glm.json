@@ -1,0 +1,26 @@
+{
+  "case": "WS-358",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "WS-358-J13",
+      "verdict": "pass",
+      "location": "待办事项.csv 第2–28行，来源文件列",
+      "reason": "逐条核对交付中27条记录的来源文件列：如第2行吴九会议进行中对应总结报告_2686.csv第7行、第3行赵六审批待处理对应人员清单_7079.csv第11行、第28行陈芳检查待处理对应总结报告_2686.csv第11行等，全部与原始材料中的实际出处一致，来源标识全部正确。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 480,
+    "prompt_tokens": 2767,
+    "total_tokens": 3247,
+    "prompt_tokens_details": {
+      "cached_tokens": 2048
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 354
+    }
+  },
+  "elapsed_seconds": 6.792,
+  "attempts": []
+}

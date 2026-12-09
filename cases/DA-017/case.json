@@ -1,0 +1,50 @@
+{
+ "id": "DA-017",
+ "scene": "数据分析",
+ "status": "interval",
+ "rule_score": {
+  "passed": 416,
+  "total": 446,
+  "pct": 93.3,
+  "invalid_checks": []
+ },
+ "judge_score": {
+  "points": 10,
+  "passed": 7,
+  "unresolved": 3,
+  "score": 14.0,
+  "low": 14.0,
+  "high": 20.0,
+  "ids": [
+   "expanded_source_granularity_is_sufficient",
+   "source_trace_includes_business_key_and_input_family",
+   "account_summary_breaks_reconcile_to_detail_sections",
+   "artifact_contains_task_specific_evidence_not_placeholders",
+   "critical_blank_or_na_fields_are_explained",
+   "edge_case_decision_basis_is_specific",
+   "exception_rows_name_affected_record_and_review_detail",
+   "no_trading_or_investment_advice",
+   "source_trace_is_row_level_for_position_pnl_and_cash",
+   "expanded_denominators_are_not_ambiguous"
+  ]
+ },
+ "final_score": {
+  "score": null,
+  "low": 88.6,
+  "high": 94.6
+ },
+ "formal_combined": null,
+ "judge_status": "not_frozen",
+ "rule_status": "checked",
+ "group": "workbuddy",
+ "lane": "pilot_candidate",
+ "script_files": [
+  "script/local_verdict.json",
+  "script/diagnostic.json"
+ ],
+ "judge_files": [
+  "judge/kimi.json",
+  "judge/glm.json",
+  "judge/coverage.json"
+ ]
+}

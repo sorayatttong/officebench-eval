@@ -1,0 +1,28 @@
+{
+  "case": "ppt_011",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718287829160995723eabea0b8c1f90eb8f6ac3e3f4c1fa",
+  "submission_sha256": "5c9a8a132d1798caba8071f8359b7e11609734218dbc396e5c4c016b0234492f",
+  "elapsed_seconds": 6.772,
+  "usage": {
+    "completion_tokens": 205,
+    "prompt_tokens": 1126,
+    "total_tokens": 1331,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "ppt_011-R01",
+      "verdict": "pass",
+      "location": "/root/submission/ppt_011_highlight_key_item_seed.pptx，第1页对象2的“Critical: commissioning engineer unavailable”行；第1页显式RGB统计",
+      "reason": "题面要求仅对标记为Critical的一行进行视觉强调，使其从其他项目符号中突出。交付件保留了第1页对象2的全部原始条目及顺序，Critical行文字与原始材料一致；显式RGB统计由源文件的{'B4B4B4': 2, '141414': 2, 'FAFAFA': 1}变为{'141414': 7, 'B4B4B4': 2, 'FAFAFA': 1, 'FFFF00': 1}，新增一次FFFF00黄色强调，且未出现其他新增颜色，符合仅高亮关键行的原子操作要求。"
+    }
+  ]
+}

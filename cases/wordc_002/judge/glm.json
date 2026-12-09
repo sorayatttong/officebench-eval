@@ -1,0 +1,28 @@
+{
+  "case": "wordc_002",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217965536478598068cba8c70f5aabb039eacbfc6c69b087d2a0",
+  "submission_sha256": "0463406bea170679b62321f29d492644bc1a8dd4638608eefcdefc58ba3ce23e",
+  "elapsed_seconds": 2.488,
+  "usage": {
+    "completion_tokens": 118,
+    "prompt_tokens": 1228,
+    "total_tokens": 1346,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "wordc_002-J01",
+      "verdict": "pass",
+      "location": "/root/submission/wordc_002_reorder_sections_then_generate_summary_seed.docx 第2-5行（Executive Summary）与第6-9行（Findings）",
+      "reason": "摘要三行分别以 Permit:/Supplier:/Safety: 开头，内容与正文 Findings 第7-9行事实一致（许可延迟一个周期、供应商积压致阀门套件六月下旬到货、临时安全变通方案），无矛盾、无无关复制。"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "case": "L4-053",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "items": [
+    {
+      "id": "L4-053-R01",
+      "verdict": "fail",
+      "location": "交付目录 /root/submission：docops_v2_l4_053_pdf_xlsx_film_festival_screening_schedule_public_program.pdf 与 docops_v2_l4_053_pdf_xlsx_film_festival_screening_schedule_schedule_control.xlsx；工作簿 Program!A5:J11、Control!A4:P10；PDF 第1—2页",
+      "reason": "原题明确要求写入 /root/submission/public_screening_program.pdf 和 /root/submission/festival_schedule_control.xlsx，但交付的两个文件均使用其他文件名，未按指定名称交付。排期、公开无障碍与提示说明、公式及私密信息排除等内容虽有体现，仍不能消除这一明确的文件交付要求遗漏。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 197,
+    "prompt_tokens": 8435,
+    "total_tokens": 8632,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "elapsed_seconds": 15.143,
+  "attempts": []
+}

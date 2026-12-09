@@ -1,0 +1,28 @@
+{
+  "case": "pdf_008",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "02179671826162761cb36e62aadce658f95d5278275176f728363",
+  "submission_sha256": "57d18b0a6cc8523e21b76aa636caf0cc6de8295d4f4759f173e52b443130a63b",
+  "elapsed_seconds": 4.492,
+  "usage": {
+    "completion_tokens": 145,
+    "prompt_tokens": 1174,
+    "total_tokens": 1319,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 21
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pdf_008-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/pdf_008_milestone_layout_control_seed.pdf 第1页",
+      "reason": "文本提取显示三个里程碑框文字与原文完全一致（Milestone 1/2/3 及其内容均未改动），且交付路径与格式符合要求；但本题核心要求是几何对齐（三个框等距水平排列于标题下方），文本提取无法反映各框坐标、间距与对齐情况，缺少版式/坐标证据，无法判定对齐是否完成。"
+    }
+  ]
+}

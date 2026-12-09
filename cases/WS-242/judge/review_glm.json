@@ -1,0 +1,26 @@
+{
+  "case": "WS-242",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "WS-242-J03",
+      "verdict": "pass",
+      "location": "流量指标对比.xlsx：工作表“帖子流量指标”E4=曝光量、F4=触达量、H4=新增粉丝；工作表“帖子互动指标”C4=点赞、D4=评论、E4=分享、F4=收藏",
+      "reason": "题面要求列出各帖子曝光、触达和其他可用流量指标。交付在“帖子流量指标”表列出impressions（E5:E9，如POST_1=97480000）、reach（F5:F9，如POST_1=87170000）、followers_gained（H5:H9，如POST_1=2070100），在“帖子互动指标”表列出likes、comments、shares、saves（C5:F9，数值与post_1~post_5.json的engagement字段逐一吻合）。7个指标列全部存在且数值正确，仅分置于两张数据表，不影响指标完整性。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 289,
+    "prompt_tokens": 5957,
+    "total_tokens": 6246,
+    "prompt_tokens_details": {
+      "cached_tokens": 5120
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 71
+    }
+  },
+  "elapsed_seconds": 5.089,
+  "attempts": []
+}

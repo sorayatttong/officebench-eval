@@ -1,0 +1,18 @@
+{
+  "id": "DA-017",
+  "group": "workbuddy",
+  "scene": "数据分析",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "output/trade_pnl_review.xlsx": "696024bba395bbe9f647ac0bd249cc6d1f6a2b2f8d63cd9fed7dfdc1c5b3f95f"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked",
+  "passed": 416,
+  "checks": 446,
+  "detail": "",
+  "elapsed_seconds": 2.386
+}

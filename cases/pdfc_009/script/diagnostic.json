@@ -1,0 +1,18 @@
+{
+  "id": "pdfc_009",
+  "group": "docops",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/pdfc_009_reason_and_rewrite_conflict_note_seed.pdf": "1dde6680f0a0f96ef0fe3ed76ac17369369e4514a3cb651ecaa1b3a030e474dd"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 1,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 3.737
+}

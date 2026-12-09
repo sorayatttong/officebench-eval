@@ -1,0 +1,100 @@
+{
+ "case": "WS-284",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "0217967162539412bbef52b8030dbcfb1b140243411abf2a610fa",
+ "submission_sha256": "ffbf4beb6371b88d4997b755efd55a137e17ffd497ff3ec24ac189e3dbedc8c8",
+ "elapsed_seconds": 13.692,
+ "usage": {
+  "completion_tokens": 1123,
+  "prompt_tokens": 10891,
+  "total_tokens": 12014,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 361
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-284-J01",
+   "verdict": "pass",
+   "location": "交付文件 本周工作进度清单.txt",
+   "reason": "题面要求输出“本周工作进度清单.txt”，交付中存在该文件（评分点所写文件名与题面不一致，以题面为准）。"
+  },
+  {
+   "id": "WS-284-J02",
+   "verdict": "pass",
+   "location": "本周工作进度清单.txt 第7-14行、第17行",
+   "reason": "清单列出本周全部8项工作及原表进度，并明确写“完成 0 项（共 8 项）”，符合题面“没有100%时明确写0项完成”的要求。"
+  },
+  {
+   "id": "WS-284-J03",
+   "verdict": "pass",
+   "location": "本周工作进度清单.txt 第7行",
+   "reason": "第1条为“网站首页内容更新与维护”，与通用周工作计划_.xlsx Sheet1 D4 一致。"
+  },
+  {
+   "id": "WS-284-J04",
+   "verdict": "pass",
+   "location": "本周工作进度清单.txt 第8行",
+   "reason": "第2条为“完成3篇行业软文撰写与发布”，与原表 D5 一致。"
+  },
+  {
+   "id": "WS-284-J05",
+   "verdict": "pass",
+   "location": "本周工作进度清单.txt 第9行",
+   "reason": "第3条为“论坛推广帖发布与互动维护（5个论坛）”，与原表 D6 一致。"
+  },
+  {
+   "id": "WS-284-J06",
+   "verdict": "pass",
+   "location": "本周工作进度清单.txt 第10行",
+   "reason": "第4条为“QQ群用户运营与需求收集”，与原表 D7 一致。"
+  },
+  {
+   "id": "WS-284-J07",
+   "verdict": "pass",
+   "location": "本周工作进度清单.txt 第11行",
+   "reason": "第5条为“友情链接交换（新增3个）”，与原表 D8 一致。"
+  },
+  {
+   "id": "WS-284-J08",
+   "verdict": "pass",
+   "location": "本周工作进度清单.txt 第12行",
+   "reason": "第6条为“本周网站数据统计与分析”，与原表 D9 一致。"
+  },
+  {
+   "id": "WS-284-J09",
+   "verdict": "pass",
+   "location": "本周工作进度清单.txt 第13行",
+   "reason": "第7条为“下周推广活动策划初稿”，与原表 D10 一致。"
+  },
+  {
+   "id": "WS-284-J10",
+   "verdict": "pass",
+   "location": "本周工作进度清单.txt 第14行",
+   "reason": "第8条为“淘宝U站活动平台免费报名”，与原表 D11 一致。"
+  },
+  {
+   "id": "WS-284-J13",
+   "verdict": "pass",
+   "location": "本周工作进度清单.txt 全文",
+   "reason": "清单仅含本周8项工作，未出现原表第13-20行“下周工作计划”中的任何条目（如“完成月度推广方案制定”等）。"
+  },
+  {
+   "id": "WS-284-J14",
+   "verdict": "pass",
+   "location": "本周工作进度清单.txt 第7-14行 对照 通用周工作计划_.xlsx Sheet1 D4:D11",
+   "reason": "8条工作内容文字与原表“本周工作内容”区域逐条完全一致，进度值83/88/87/83/97/98/81/82亦与 J4:J11 一致。"
+  },
+  {
+   "id": "WS-284-J16",
+   "verdict": "fail",
+   "location": "本周工作进度清单.txt 第2、5、15、18行",
+   "reason": "文件中存在多处空行（第2、5、15、18行），不满足“不存在多余的空行”的要求。"
+  }
+ ]
+}

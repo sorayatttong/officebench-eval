@@ -1,0 +1,26 @@
+{
+  "case": "L3-032",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "L3-032-R01",
+      "verdict": "pass",
+      "location": "/root/submission/docops_v2_l3_032_pdf_hazmat_field_guide_rebuild_output.pdf 第1-8页",
+      "reason": "交付为单一PDF，恰含题面要求的八页且顺序正确（第1页封面至第8页Public Release Log）。修正日志全部落实：第3页Substance Index中'Ammonia, anhydrous'及guide 125；第4页氯小泄漏夜间行动1.1 mi、汽油初始隔离150 ft；第1、8页发布日期2026-07-15。内部页（第3页修正日志、第7页谣言页）已移除，DRAFT/PRIVATE/INTERNAL/scratch/个人电话/勿发布语言均未出现在交付文本中。公共事实（快速行动四条、隔离区四区、PPE矩阵、去污四步）与原始材料一致，页脚含'Capstone Harbor HazMat Field Guide | Public Release 2026-07-15'及'Page X of 8'页码。颜色带与PDF元数据无法从文本提取验证，但可验证内容均符合要求，无遗漏或冲突。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 316,
+    "prompt_tokens": 3623,
+    "total_tokens": 3939,
+    "prompt_tokens_details": {
+      "cached_tokens": 3520
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 50
+    }
+  },
+  "elapsed_seconds": 5.463,
+  "attempts": []
+}

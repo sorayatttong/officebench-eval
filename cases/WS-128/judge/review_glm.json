@@ -1,0 +1,32 @@
+{
+  "case": "WS-128",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "WS-128-J15",
+      "verdict": "fail",
+      "location": "ST-Raptor运行指令与参数说明.md 全文（第1-664行可见部分）",
+      "reason": "文档有标题（第1行'# ST-Raptor 运行指令与参数说明'）和大量代码块（如第79、95、116行等），但全文未见目录（TOC）部分，评分点要求'包含标题、目录和代码块'三项，缺目录，判不通过。"
+    },
+    {
+      "id": "WS-128-J16",
+      "verdict": "pass",
+      "location": "ST-Raptor运行指令与参数说明.md 第4-8节（table_preprocess.py、clean_cache.py、embedding.py、gradio_app.py、ai_evaluate.py）",
+      "reason": "每个文件均含四部分：table_preprocess.py 有4.1作用、4.2入口指令模版、4.3完整参数列表、4.5常见参数组合示例；clean_cache.py 有5.1作用、5.2入口指令模版（含清默认目录与python -c调用示例）、5.3完整参数列表；embedding.py 有6.1作用、6.2入口指令模版、6.3完整参数列表、6.4换参数运行示例；gradio_app.py 有7.1作用、7.2入口指令模版、7.3完整参数列表、7.4命令行批量问答示例；ai_evaluate.py 有8.1作用、8.2入口指令模版、8.3完整参数列表、8.4换参数运行示例。四要素齐备，判通过。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 664,
+    "prompt_tokens": 27312,
+    "total_tokens": 27976,
+    "prompt_tokens_details": {
+      "cached_tokens": 26624
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 317
+    }
+  },
+  "elapsed_seconds": 9.678,
+  "attempts": []
+}

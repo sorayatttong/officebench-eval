@@ -1,0 +1,18 @@
+{
+  "id": "pdfc_004",
+  "group": "docops",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/pdfc_004_split_owner_team_and_flag_critical_rows_seed.pdf": "72b78610b1cce99f5be97397e82210f396f2b761a591135de1b4d995ed214543"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 1,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 4.2
+}

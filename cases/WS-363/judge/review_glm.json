@@ -1,0 +1,26 @@
+{
+  "case": "WS-363",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "WS-363-J05",
+      "verdict": "fail",
+      "location": "交付件《LLM个性化记忆综述.pdf》第6-7页 2.2节 MemRewardBench 述评（研究问题段）及第1页摘要",
+      "reason": "题面要求为每篇论文撰写摘要并准确反映其研究定位。原文（2601.11969v2.pdf 第1页摘要与引言）明确声称 MemRewardBench 是 'the first benchmark to systematically study the ability of RMs to evaluate long-term memory management processes'，'we are the first to shift the focus toward benchmarking the RMs themselves'。交付件 2.2 节仅表述为'已有基准评的是LLM的记忆好不好，而他们评的是RM有没有资格评判记忆——评估对象上移了一层'，全文（含第1页摘要、第6-7页正文）均未出现'首个/第一个基准'的表述，未传达该论文的核心首创性声明，故判 fail。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 406,
+    "prompt_tokens": 49191,
+    "total_tokens": 49597,
+    "prompt_tokens_details": {
+      "cached_tokens": 48128
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 185
+    }
+  },
+  "elapsed_seconds": 9.119,
+  "attempts": []
+}

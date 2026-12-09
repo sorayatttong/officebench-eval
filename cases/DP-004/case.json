@@ -1,0 +1,58 @@
+{
+ "id": "DP-004",
+ "scene": "文档处理",
+ "status": "interval",
+ "rule_score": {
+  "passed": 156,
+  "total": 655,
+  "pct": 23.8,
+  "invalid_checks": []
+ },
+ "judge_score": {
+  "points": 18,
+  "passed": 15,
+  "unresolved": 3,
+  "score": 16.7,
+  "low": 16.7,
+  "high": 20.0,
+  "ids": [
+   "control_control_level_source_doc_names_winning_authority",
+   "current_source_docs_exclude_inactive_material",
+   "metadata_source_docs_have_current_vs_inactive_breakdown",
+   "active_control_population_matches_metadata_counts",
+   "control_appendix_bindings_use_ids_with_role_rows",
+   "control_authority_level_uses_canonical_tokens",
+   "hardcheck_denominator_matches_visible_populations",
+   "detail_summary_semantic_consistency",
+   "expanded_summary_uses_same_scope_as_details",
+   "active_control_steps_have_required_provenance_fields",
+   "active_step_source_names_winning_authority_not_superseded_base",
+   "artifact_contains_task_specific_evidence_not_placeholders",
+   "authority_order_is_applied_consistently_to_conflicts",
+   "conflict_resolution_is_traceable",
+   "control_retroactive_actions_bind_window_and_record_pair",
+   "control_training_gate_and_role_override_dates_visible",
+   "inactive_controls_have_replacement_mapping",
+   "training_pending_controls_are_not_active_for_target_role"
+  ]
+ },
+ "final_score": {
+  "score": null,
+  "low": 35.7,
+  "high": 39.1
+ },
+ "formal_combined": null,
+ "judge_status": "not_frozen",
+ "rule_status": "checked",
+ "group": "workbuddy",
+ "lane": "pilot_candidate",
+ "script_files": [
+  "script/local_verdict.json",
+  "script/diagnostic.json"
+ ],
+ "judge_files": [
+  "judge/kimi.json",
+  "judge/glm.json",
+  "judge/coverage.json"
+ ]
+}

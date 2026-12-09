@@ -1,0 +1,28 @@
+{
+ "case": "pptc_002",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "021796716204639f836aa75e744066f138d0c171bcc7779932649",
+ "submission_sha256": "1b57d56a340c33d470f1a0d5b9676e45fa1b9f35d82af59ea0971f278b178da6",
+ "elapsed_seconds": 2.672,
+ "usage": {
+  "completion_tokens": 173,
+  "prompt_tokens": 1409,
+  "total_tokens": 1582,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "pptc_002-J01",
+   "verdict": "pass",
+   "location": "交付件 /root/submission/pptc_002_reorder_storyline_and_add_exec_summary_seed.pptx 第1页 Executive Summary 对象2 三条要点；对照第2页 Root Cause、第3页 Implementation Plan",
+   "reason": "摘要三条要点分别对应后文：Vendor: Lead time extended by two weeks（第2页 Root Cause 'Vendor lead time extended by two weeks'）、Inspection: Backlog grew after repeat holds（第2页 'Inspection backlog grew after repeat holds'）、Staffing: Recovery shifted to weekend crew（第3页 Implementation Plan 'Shift cable-tray recovery to weekend crew'），均为后文确有重点的概括，口径一致无冲突，且非仅重述标题。"
+  }
+ ]
+}

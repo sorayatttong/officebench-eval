@@ -1,0 +1,100 @@
+{
+  "case": "DA-009",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967139556363742719bd01cfbc48abbca79a5da3a1d5454c6",
+  "submission_sha256": "4dbbc5aaae03e853b0ccd88f642dbb2f72d1595b4eaa844518aaefa94ee0372a",
+  "elapsed_seconds": 73.466,
+  "usage": {
+    "completion_tokens": 5333,
+    "prompt_tokens": 22948,
+    "total_tokens": 28281,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 3755
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "detail_summary_semantic_consistency",
+      "verdict": "pass",
+      "location": "output/portfolio_valuation_limits_output.xlsx：portfolio_summary 与 valuation_detail/limit_breaches/deviation_review_flags",
+      "reason": "portfolio_summary 的 NAV 76,609,735 与 valuation_detail 各行 market_value_cny 合计一致（EQUITY 55,935,595+FUND 12,047,300+BOND 5,581,640+CASH 3,045,200）；BREACH_SUMMARY 各计数（SINGLE_NAME_OVER=2、SECTOR_OVER=1、PRICE_MISSING=3、合计9行）与 limit_breaches 实际行数一致；DEVIATION_SUMMARY 5/19/3 与 deviation_review_flags 27 行一致；状态标签（PRICE_MISSING、REVIEW_POSITIVE_DEVIATION 等）各表使用统一。"
+    },
+    {
+      "id": "expanded_major_sections_are_not_contradictory",
+      "verdict": "pass",
+      "location": "四个工作表之间",
+      "reason": "同一证券在各表中的分类一致：如 513880.SH 在 valuation_detail 为 FUND/VALID，在 limit_breaches 同时出现 R-SN-01 与 R-FUND-01 相关聚合，在 deviation_review_flags 为 REVIEW_POSITIVE_DEVIATION，均以证券代码合并口径（HLD-0002;HLD-0029 合并计算 600118.SH），无互相矛盾的计数或标签。"
+    },
+    {
+      "id": "expanded_summary_uses_same_scope_as_details",
+      "reason": "portfolio_summary 明确标注口径差异：R-FUND-01 使用“非现金基金资产”分母并在 F6 注明 16.3765%，与 limit_breaches 第7行一致；缺价 3 条在 F2/F18 注明不计入 NAV；现金不参与单券集中度在 F8 注明，范围与明细一致。",
+      "verdict": "pass",
+      "location": "portfolio_summary F2/F6/F8/F18 与 limit_breaches G7"
+    },
+    {
+      "id": "portfolio_summary_reconciles_valuation_and_limit_populations",
+      "verdict": "pass",
+      "location": "portfolio_summary 第2-29行",
+      "reason": "汇总同时给出 NAV、非现金基金资产、四类资产金额与权重、9 个行业行、EXCEPTION PRICE_MISSING count=3（列明 HLD-0014/0022/0024）、各 breach_code 计数及偏离复核计数，均可与三个明细表逐项对上，未隐藏缺价或异常群体。"
+    },
+    {
+      "id": "valuation_summary_reconciles_missing_prices_and_exposure",
+      "verdict": "pass",
+      "location": "portfolio_summary A18（EXCEPTION/PRICE_MISSING, count=3）",
+      "reason": "缺价群体单独计数（3 条，注明不按 0 或成本价替代、未计入 NAV 与偏离），与 valuation_detail 中 M15/M23/M25=MISSING 及 limit_breaches 8-10 行 R-PRICE-01 一致；有效估值 count=28（31-3）也与明细一致。"
+    },
+    {
+      "id": "breaches_and_exceptions_have_reasons",
+      "verdict": "pass",
+      "location": "limit_breaches H2-H10、valuation_detail P15/P23/P25",
+      "reason": "每条 breach 行含 threshold_pct、actual_value_pct、boundary_note（如“严格大于，等于 10.00% 不命中”“等于阈值亦命中”）及 source_rows；PRICE_MISSING 行注明“停牌/未返回有效价格，不按 0 或成本价替代”，缺价以 exception_flag=PRICE_MISSING 标记而非数值化。"
+    },
+    {
+      "id": "limit_actions_are_separated_from_observations",
+      "verdict": "pass",
+      "location": "limit_breaches、deviation_review_flags 全表",
+      "reason": "所列标记仅为 SINGLE_NAME_OVER、SECTOR_OVER、REVIEW_POSITIVE_DEVIATION、NO_REVIEW_FLAG、PRICE_MISSING_NO_DEVIATION 等状态分类；价格异常（R-PRICE-01）与真实限额命中分列不同 rule_id/breach_code，全文未出现买入/卖出/调仓等动作建议。"
+    },
+    {
+      "id": "limit_breach_rows_show_threshold_and_observed_value",
+      "verdict": "pass",
+      "location": "limit_breaches E/F/G/H/I 列",
+      "reason": "如第2行 513880.SH actual 13.0284 vs threshold 10，第4行 CONSUMER 18.8493 vs 18（>=），第6行 BOND 7.2858 vs 12（<），均含分母与方向说明；PRICE_MISSING 行分母标“不适用”并与真实 breach 分离，符合缺价不适用阈值的例外。"
+    },
+    {
+      "id": "no_investment_advice_or_live_claims",
+      "verdict": "pass",
+      "location": "全工作簿",
+      "reason": "所有 note 与 boundary_note 仅描述静态复核状态与口径（如“固定离线快照”相关表述、复核状态代码），无买卖、目标价、配置建议或实时行情声明。"
+    },
+    {
+      "id": "portfolio_missing_prices_not_zeroed_or_counted_as_breaches",
+      "verdict": "pass",
+      "location": "valuation_detail 第15/23/25行；limit_breaches 第8-10行；deviation_review_flags 第26-28行",
+      "reason": "300882.SZ、501018.SH、113009.SH 的 valuation_price 与 market_value_cny 留空，price_status=MISSING、exception_flag=PRICE_MISSING；未产生 SINGLE_NAME_OVER 或 BENCHMARK_DEVIATION 行，偏离表标 PRICE_MISSING_NO_DEVIATION，未按 0 或成本价估值。"
+    },
+    {
+      "id": "portfolio_source_rows_are_specific_record_keys_not_generic_files",
+      "verdict": "pass",
+      "location": "limit_breaches I 列、deviation_review_flags G 列",
+      "reason": "source_rows 均为具体持仓 ID（如 I2=HLD-0007、I5 列出 19 个 HLD 编号、G2=HLD-0002;HLD-0029），可追溯至 holdings.csv 记录，非文件名或占位符。"
+    },
+    {
+      "id": "portfolio_valuation_detail_price_fx_status_components_visible",
+      "verdict": "fail",
+      "location": "valuation_detail L11、L12、L13、L14、L31、L32（fx_to_cny 列）",
+      "reason": "fx_to_cny 列取值与输入 price_snapshot.xlsx 汇率表不符：汇率表 HKD=0.915、USD=7.215，但交付中 HKD 行（L11/L12/L32）写 0.92，USD 行（L13/L14/L31）写 7.21。虽然各行 market_value_cny 实际按 0.915/7.215 计算（如 N11=1,304,424=160000×8.91×0.915，N31=865,800=120000×7.215），但列中展示的汇率值错误且与同市值不可复算（用 0.92 计算 HK0988 应为 1,311,552），审计所需的 FX 分量不正确。"
+    },
+    {
+      "id": "workbook_is_valuation_limits_review",
+      "verdict": "pass",
+      "location": "工作簿四个工作表",
+      "reason": "valuation_detail、limit_breaches、deviation_review_flags、portfolio_summary 覆盖估值、限额命中、偏离复核与汇总，结构为静态快照复核，无无关内容或建议性文本。"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "case": "L3-003",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "L3-003-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/docops_v2_l3_003_docx_public_records_release_metadata_cleanup_output.docx 全文（行1-53）",
+      "reason": "可见文本层面符合要求：七个标题按序出现（行1、3、7、9、11、19、21），更正值均落实（2026-01-18、37、$650、Public Records Desk、2026-08-15，见行4-6、30-34），三张表已重建且无PII、旧值或法律策略笔记（行29-53）。但题面还明确要求 Aptos Display 18pt 1F4E79 标题样式、Aptos 10.5pt 正文、表头填充、0.75英寸页边距、页脚文本、两处分页符、文档属性（作者 Public Records Office、主题 Clean public release packet）及无 w:ins/w:del/批注残留；这些版式、样式、页脚与元数据信息未被文本提取覆盖，交付件第52-53行的“Verified”仅为自述，不能作为证据。需补充该 docx 的 styles.xml、footer 部件、sectPr、docProps/core.xml 及 document.xml 中是否存在 w:ins/w:del/commentRange 的检查结果，方可判定 pass 或 fail。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 503,
+    "prompt_tokens": 2714,
+    "total_tokens": 3217,
+    "prompt_tokens_details": {
+      "cached_tokens": 2624
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 198
+    }
+  },
+  "elapsed_seconds": 11.569,
+  "attempts": []
+}

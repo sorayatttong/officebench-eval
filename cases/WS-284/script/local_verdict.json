@@ -1,0 +1,124 @@
+{
+  "status": "pass",
+  "checks": [
+    {
+      "rule": "WS-284-S01",
+      "source": "通用周工作计划_.xlsx!Sheet1 D4,J4",
+      "evidence": "网站首页内容更新与维护",
+      "expected": "83",
+      "actual": [
+        [
+          7,
+          "83"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "WS-284-S01",
+      "source": "通用周工作计划_.xlsx!Sheet1 D5,J5",
+      "evidence": "完成3篇行业软文撰写与发布",
+      "expected": "88",
+      "actual": [
+        [
+          8,
+          "88"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "WS-284-S01",
+      "source": "通用周工作计划_.xlsx!Sheet1 D6,J6",
+      "evidence": "论坛推广帖发布与互动维护(5个论坛)",
+      "expected": "87",
+      "actual": [
+        [
+          9,
+          "87"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "WS-284-S01",
+      "source": "通用周工作计划_.xlsx!Sheet1 D7,J7",
+      "evidence": "QQ群用户运营与需求收集",
+      "expected": "83",
+      "actual": [
+        [
+          10,
+          "83"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "WS-284-S01",
+      "source": "通用周工作计划_.xlsx!Sheet1 D8,J8",
+      "evidence": "友情链接交换(新增3个)",
+      "expected": "97",
+      "actual": [
+        [
+          11,
+          "97"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "WS-284-S01",
+      "source": "通用周工作计划_.xlsx!Sheet1 D9,J9",
+      "evidence": "本周网站数据统计与分析",
+      "expected": "98",
+      "actual": [
+        [
+          12,
+          "98"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "WS-284-S01",
+      "source": "通用周工作计划_.xlsx!Sheet1 D10,J10",
+      "evidence": "下周推广活动策划初稿",
+      "expected": "81",
+      "actual": [
+        [
+          13,
+          "81"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "WS-284-S01",
+      "source": "通用周工作计划_.xlsx!Sheet1 D11,J11",
+      "evidence": "淘宝U站活动平台免费报名",
+      "expected": "82",
+      "actual": [
+        [
+          14,
+          "82"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "WS-284-S02",
+      "source": "题面；Sheet1!J4:J11",
+      "evidence": "报告的完成标准与完成数",
+      "expected": 0,
+      "actual": {
+        "claims": [
+          0,
+          0
+        ],
+        "100_percent_rule": true
+      },
+      "verdict": "pass"
+    }
+  ],
+  "detail": "修订后题面：8 项进度和 100% 完成标准，仅脚本专项。"
+}

@@ -1,0 +1,28 @@
+{
+ "case": "ppt_009",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "0217967161784115fbc2824c96fe07bca989dad8a4db3a03abf9b",
+ "submission_sha256": "f258aa1e37f40d0b6da77b354d9830dde61c324516697e3de47c8c1af13c3d4b",
+ "elapsed_seconds": 6.029,
+ "usage": {
+  "completion_tokens": 207,
+  "prompt_tokens": 1931,
+  "total_tokens": 2138,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "ppt_009-J01",
+   "verdict": "pass",
+   "location": "/root/submission/final_answer.txt 第4-13行、第25-39行及第44-52行；对应源PPT第1页对象2、第2页对象2、第3页对象2",
+   "reason": "交付明确指出第1页“Current delay: 5 days”与第2页“only 2 days”这两处看似冲突的延误陈述，并解释为分别采用原始批准基准和昨日重定基准，3天差异来自已被新计划吸收的滑期。第4-6行及第44-46行进一步说明两者并非事实上的真实矛盾，而是测量基准不同；第25-39行结合第3页关于预算差异和准备状态仍使用原始基准的说明，指出各KPI口径混用造成不一致。其解释有源幻灯片依据，未仅罗列数字或武断否定其中一个数字。"
+  }
+ ]
+}

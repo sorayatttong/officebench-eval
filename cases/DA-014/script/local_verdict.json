@@ -1,0 +1,6268 @@
+{
+  "rule_score": 1.0,
+  "passed_count": 1252,
+  "total_count": 1252,
+  "checks": [
+    {
+      "name": "test_atomic_check[000_output_file_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[001_output_file_readable]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[002_aligned_returns_sheet_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[003_aligned_returns_columns_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[004_missing_date_exceptions_sheet_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[005_missing_date_exceptions_columns_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[006_ranked_comparison_sheet_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[007_ranked_comparison_columns_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[008_summary_sheet_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[009_summary_columns_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[010_aligned_returns_row_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[011_aligned_returns_key_recall]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[012_aligned_returns_key_precision]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[013_aligned_returns:i-2026-05-early|p-aq-017:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[014_aligned_returns:i-2026-05-early|p-aq-042:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[015_aligned_returns:i-2026-05-early|p-bf-006:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[016_aligned_returns:i-2026-05-early|p-bf-019:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[017_aligned_returns:i-2026-05-early|p-ct-028:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[018_aligned_returns:i-2026-05-early|p-ep-044:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[019_aligned_returns:i-2026-05-early|p-fr-087:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[020_aligned_returns:i-2026-05-early|p-hn-132:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[021_aligned_returns:i-2026-05-early|p-ju-205:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[022_aligned_returns:i-2026-05-early|p-kr-115:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[023_aligned_returns:i-2026-05-early|p-lx-209:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[024_aligned_returns:i-2026-05-early|p-mn-331:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[025_aligned_returns:i-2026-05-early|p-pv-481:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[026_aligned_returns:i-2026-05-early|p-ry-618:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[027_aligned_returns:i-2026-05-early|p-sh-702:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[028_aligned_returns:i-2026-05-early|p-tk-556:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[029_aligned_returns:i-2026-05-early|p-um-763:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[030_aligned_returns:i-2026-05-early|p-vt-845:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[031_aligned_returns:i-2026-05-late|p-aq-017:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[032_aligned_returns:i-2026-05-late|p-aq-042:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[033_aligned_returns:i-2026-05-late|p-bf-006:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[034_aligned_returns:i-2026-05-late|p-bf-019:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[035_aligned_returns:i-2026-05-late|p-dm-011:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[036_aligned_returns:i-2026-05-late|p-fr-087:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[037_aligned_returns:i-2026-05-late|p-gl-063:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[038_aligned_returns:i-2026-05-late|p-hn-132:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[039_aligned_returns:i-2026-05-late|p-ju-205:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[040_aligned_returns:i-2026-05-late|p-kr-115:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[041_aligned_returns:i-2026-05-late|p-lx-209:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[042_aligned_returns:i-2026-05-late|p-nc-337:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[043_aligned_returns:i-2026-05-late|p-qd-574:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[044_aligned_returns:i-2026-05-late|p-ry-618:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[045_aligned_returns:i-2026-05-late|p-sh-702:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[046_aligned_returns:i-2026-05-late|p-tk-556:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[047_aligned_returns:i-2026-05-late|p-um-763:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[048_aligned_returns:i-2026-05-late|p-vt-845:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[049_aligned_returns:i-2026-06-window|p-aq-017:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[050_aligned_returns:i-2026-06-window|p-aq-042:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[051_aligned_returns:i-2026-06-window|p-bf-006:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[052_aligned_returns:i-2026-06-window|p-bf-019:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[053_aligned_returns:i-2026-06-window|p-ct-028:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[054_aligned_returns:i-2026-06-window|p-dm-011:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[055_aligned_returns:i-2026-06-window|p-ep-044:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[056_aligned_returns:i-2026-06-window|p-gl-063:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[057_aligned_returns:i-2026-06-window|p-hn-132:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[058_aligned_returns:i-2026-06-window|p-ju-205:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[059_aligned_returns:i-2026-06-window|p-lx-209:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[060_aligned_returns:i-2026-06-window|p-mn-331:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[061_aligned_returns:i-2026-06-window|p-nc-337:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[062_aligned_returns:i-2026-06-window|p-pv-481:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[063_aligned_returns:i-2026-06-window|p-qd-574:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[064_aligned_returns:i-2026-06-window|p-sh-702:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[065_aligned_returns:i-2026-06-window|p-tk-556:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[066_aligned_returns:i-2026-06-window|p-vt-845:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[067_aligned_returns:i-2026-05-early|p-aq-017:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[068_aligned_returns:i-2026-05-early|p-aq-017:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[069_aligned_returns:i-2026-05-early|p-aq-017:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[070_aligned_returns:i-2026-05-early|p-aq-017:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[071_aligned_returns:i-2026-05-early|p-aq-017:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[072_aligned_returns:i-2026-05-early|p-aq-017:start_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[073_aligned_returns:i-2026-05-early|p-aq-017:end_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[074_aligned_returns:i-2026-05-early|p-aq-017:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[075_aligned_returns:i-2026-05-early|p-aq-017:rank_in_interval]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[076_aligned_returns:i-2026-05-early|p-aq-017:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[077_aligned_returns:i-2026-05-early|p-aq-042:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[078_aligned_returns:i-2026-05-early|p-aq-042:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[079_aligned_returns:i-2026-05-early|p-aq-042:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[080_aligned_returns:i-2026-05-early|p-aq-042:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[081_aligned_returns:i-2026-05-early|p-aq-042:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[082_aligned_returns:i-2026-05-early|p-aq-042:start_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[083_aligned_returns:i-2026-05-early|p-aq-042:end_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[084_aligned_returns:i-2026-05-early|p-aq-042:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[085_aligned_returns:i-2026-05-early|p-aq-042:rank_in_interval]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[086_aligned_returns:i-2026-05-early|p-aq-042:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[087_aligned_returns:i-2026-05-early|p-bf-006:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[088_aligned_returns:i-2026-05-early|p-bf-006:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[089_aligned_returns:i-2026-05-early|p-bf-006:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[090_aligned_returns:i-2026-05-early|p-bf-006:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[091_aligned_returns:i-2026-05-early|p-bf-006:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[092_aligned_returns:i-2026-05-early|p-bf-006:start_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[093_aligned_returns:i-2026-05-early|p-bf-006:end_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[094_aligned_returns:i-2026-05-early|p-bf-006:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[095_aligned_returns:i-2026-05-early|p-bf-006:rank_in_interval]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[096_aligned_returns:i-2026-05-early|p-bf-006:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[097_aligned_returns:i-2026-05-early|p-bf-019:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[098_aligned_returns:i-2026-05-early|p-bf-019:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[099_aligned_returns:i-2026-05-early|p-bf-019:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[100_aligned_returns:i-2026-05-early|p-bf-019:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[101_aligned_returns:i-2026-05-early|p-bf-019:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[102_aligned_returns:i-2026-05-early|p-bf-019:start_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[103_aligned_returns:i-2026-05-early|p-bf-019:end_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[104_aligned_returns:i-2026-05-early|p-bf-019:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[105_aligned_returns:i-2026-05-early|p-bf-019:rank_in_interval]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[106_aligned_returns:i-2026-05-early|p-bf-019:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[107_aligned_returns:i-2026-05-early|p-ct-028:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[108_aligned_returns:i-2026-05-early|p-ct-028:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[109_aligned_returns:i-2026-05-early|p-ct-028:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[110_aligned_returns:i-2026-05-early|p-ct-028:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[111_aligned_returns:i-2026-05-early|p-ct-028:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[112_aligned_returns:i-2026-05-early|p-ct-028:start_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[113_aligned_returns:i-2026-05-early|p-ct-028:end_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[114_aligned_returns:i-2026-05-early|p-ct-028:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[115_aligned_returns:i-2026-05-early|p-ct-028:rank_in_interval]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[116_aligned_returns:i-2026-05-early|p-ct-028:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[117_aligned_returns:i-2026-05-early|p-ep-044:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[118_aligned_returns:i-2026-05-early|p-ep-044:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[119_aligned_returns:i-2026-05-early|p-ep-044:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[120_aligned_returns:i-2026-05-early|p-ep-044:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[121_aligned_returns:i-2026-05-early|p-ep-044:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[122_aligned_returns:i-2026-05-early|p-ep-044:start_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[123_aligned_returns:i-2026-05-early|p-ep-044:end_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[124_aligned_returns:i-2026-05-early|p-ep-044:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[125_aligned_returns:i-2026-05-early|p-ep-044:rank_in_interval]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[126_aligned_returns:i-2026-05-early|p-ep-044:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[127_aligned_returns:i-2026-05-early|p-fr-087:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[128_aligned_returns:i-2026-05-early|p-fr-087:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[129_aligned_returns:i-2026-05-early|p-fr-087:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[130_aligned_returns:i-2026-05-early|p-fr-087:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[131_aligned_returns:i-2026-05-early|p-fr-087:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[132_aligned_returns:i-2026-05-early|p-fr-087:start_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[133_aligned_returns:i-2026-05-early|p-fr-087:end_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[134_aligned_returns:i-2026-05-early|p-fr-087:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[135_aligned_returns:i-2026-05-early|p-fr-087:rank_in_interval]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[136_aligned_returns:i-2026-05-early|p-fr-087:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[137_aligned_returns:i-2026-05-early|p-hn-132:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[138_aligned_returns:i-2026-05-early|p-hn-132:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[139_aligned_returns:i-2026-05-early|p-hn-132:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[140_aligned_returns:i-2026-05-early|p-hn-132:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[141_aligned_returns:i-2026-05-early|p-hn-132:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[142_aligned_returns:i-2026-05-early|p-hn-132:start_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[143_aligned_returns:i-2026-05-early|p-hn-132:end_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[144_aligned_returns:i-2026-05-early|p-hn-132:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[145_aligned_returns:i-2026-05-early|p-hn-132:rank_in_interval]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[146_aligned_returns:i-2026-05-early|p-hn-132:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[147_aligned_returns:i-2026-05-early|p-ju-205:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[148_aligned_returns:i-2026-05-early|p-ju-205:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[149_aligned_returns:i-2026-05-early|p-ju-205:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[150_aligned_returns:i-2026-05-early|p-ju-205:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[151_aligned_returns:i-2026-05-early|p-ju-205:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[152_aligned_returns:i-2026-05-early|p-ju-205:start_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[153_aligned_returns:i-2026-05-early|p-ju-205:end_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[154_aligned_returns:i-2026-05-early|p-ju-205:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[155_aligned_returns:i-2026-05-early|p-ju-205:rank_in_interval]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[156_aligned_returns:i-2026-05-early|p-ju-205:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[157_aligned_returns:i-2026-05-early|p-kr-115:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[158_aligned_returns:i-2026-05-early|p-kr-115:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[159_aligned_returns:i-2026-05-early|p-kr-115:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[160_aligned_returns:i-2026-05-early|p-kr-115:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[161_aligned_returns:i-2026-05-early|p-kr-115:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[162_aligned_returns:i-2026-05-early|p-kr-115:start_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[163_aligned_returns:i-2026-05-early|p-kr-115:end_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[164_aligned_returns:i-2026-05-early|p-kr-115:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[165_aligned_returns:i-2026-05-early|p-kr-115:rank_in_interval]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[166_aligned_returns:i-2026-05-early|p-kr-115:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[167_aligned_returns:i-2026-05-early|p-lx-209:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[168_aligned_returns:i-2026-05-early|p-lx-209:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[169_aligned_returns:i-2026-05-early|p-lx-209:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[170_aligned_returns:i-2026-05-early|p-lx-209:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[171_aligned_returns:i-2026-05-early|p-lx-209:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[172_aligned_returns:i-2026-05-early|p-lx-209:start_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[173_aligned_returns:i-2026-05-early|p-lx-209:end_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[174_aligned_returns:i-2026-05-early|p-lx-209:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[175_aligned_returns:i-2026-05-early|p-lx-209:rank_in_interval]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[176_aligned_returns:i-2026-05-early|p-lx-209:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[177_aligned_returns:i-2026-05-early|p-mn-331:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[178_aligned_returns:i-2026-05-early|p-mn-331:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[179_aligned_returns:i-2026-05-early|p-mn-331:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[180_aligned_returns:i-2026-05-early|p-mn-331:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[181_aligned_returns:i-2026-05-early|p-mn-331:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[182_aligned_returns:i-2026-05-early|p-mn-331:start_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[183_aligned_returns:i-2026-05-early|p-mn-331:end_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[184_aligned_returns:i-2026-05-early|p-mn-331:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[185_aligned_returns:i-2026-05-early|p-mn-331:rank_in_interval]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[186_aligned_returns:i-2026-05-early|p-mn-331:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[187_aligned_returns:i-2026-05-early|p-pv-481:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[188_aligned_returns:i-2026-05-early|p-pv-481:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[189_aligned_returns:i-2026-05-early|p-pv-481:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[190_aligned_returns:i-2026-05-early|p-pv-481:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[191_aligned_returns:i-2026-05-early|p-pv-481:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[192_aligned_returns:i-2026-05-early|p-pv-481:start_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[193_aligned_returns:i-2026-05-early|p-pv-481:end_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[194_aligned_returns:i-2026-05-early|p-pv-481:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[195_aligned_returns:i-2026-05-early|p-pv-481:rank_in_interval]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[196_aligned_returns:i-2026-05-early|p-pv-481:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[197_aligned_returns:i-2026-05-early|p-ry-618:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[198_aligned_returns:i-2026-05-early|p-ry-618:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[199_aligned_returns:i-2026-05-early|p-ry-618:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[200_aligned_returns:i-2026-05-early|p-ry-618:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[201_aligned_returns:i-2026-05-early|p-ry-618:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[202_aligned_returns:i-2026-05-early|p-ry-618:start_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[203_aligned_returns:i-2026-05-early|p-ry-618:end_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[204_aligned_returns:i-2026-05-early|p-ry-618:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[205_aligned_returns:i-2026-05-early|p-ry-618:rank_in_interval]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[206_aligned_returns:i-2026-05-early|p-ry-618:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[207_aligned_returns:i-2026-05-early|p-sh-702:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[208_aligned_returns:i-2026-05-early|p-sh-702:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[209_aligned_returns:i-2026-05-early|p-sh-702:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[210_aligned_returns:i-2026-05-early|p-sh-702:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[211_aligned_returns:i-2026-05-early|p-sh-702:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[212_aligned_returns:i-2026-05-early|p-sh-702:start_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[213_aligned_returns:i-2026-05-early|p-sh-702:end_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[214_aligned_returns:i-2026-05-early|p-sh-702:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[215_aligned_returns:i-2026-05-early|p-sh-702:rank_in_interval]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[216_aligned_returns:i-2026-05-early|p-sh-702:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[217_aligned_returns:i-2026-05-early|p-tk-556:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[218_aligned_returns:i-2026-05-early|p-tk-556:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[219_aligned_returns:i-2026-05-early|p-tk-556:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[220_aligned_returns:i-2026-05-early|p-tk-556:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[221_aligned_returns:i-2026-05-early|p-tk-556:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[222_aligned_returns:i-2026-05-early|p-tk-556:start_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[223_aligned_returns:i-2026-05-early|p-tk-556:end_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[224_aligned_returns:i-2026-05-early|p-tk-556:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[225_aligned_returns:i-2026-05-early|p-tk-556:rank_in_interval]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[226_aligned_returns:i-2026-05-early|p-tk-556:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[227_aligned_returns:i-2026-05-early|p-um-763:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[228_aligned_returns:i-2026-05-early|p-um-763:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[229_aligned_returns:i-2026-05-early|p-um-763:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[230_aligned_returns:i-2026-05-early|p-um-763:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[231_aligned_returns:i-2026-05-early|p-um-763:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[232_aligned_returns:i-2026-05-early|p-um-763:start_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[233_aligned_returns:i-2026-05-early|p-um-763:end_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[234_aligned_returns:i-2026-05-early|p-um-763:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[235_aligned_returns:i-2026-05-early|p-um-763:rank_in_interval]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[236_aligned_returns:i-2026-05-early|p-um-763:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[237_aligned_returns:i-2026-05-early|p-vt-845:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[238_aligned_returns:i-2026-05-early|p-vt-845:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[239_aligned_returns:i-2026-05-early|p-vt-845:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[240_aligned_returns:i-2026-05-early|p-vt-845:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[241_aligned_returns:i-2026-05-early|p-vt-845:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[242_aligned_returns:i-2026-05-early|p-vt-845:start_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[243_aligned_returns:i-2026-05-early|p-vt-845:end_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[244_aligned_returns:i-2026-05-early|p-vt-845:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[245_aligned_returns:i-2026-05-early|p-vt-845:rank_in_interval]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[246_aligned_returns:i-2026-05-early|p-vt-845:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[247_aligned_returns:i-2026-05-late|p-aq-017:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[248_aligned_returns:i-2026-05-late|p-aq-017:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[249_aligned_returns:i-2026-05-late|p-aq-017:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[250_aligned_returns:i-2026-05-late|p-aq-017:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[251_aligned_returns:i-2026-05-late|p-aq-017:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[252_aligned_returns:i-2026-05-late|p-aq-017:start_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[253_aligned_returns:i-2026-05-late|p-aq-017:end_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[254_aligned_returns:i-2026-05-late|p-aq-017:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[255_aligned_returns:i-2026-05-late|p-aq-017:rank_in_interval]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[256_aligned_returns:i-2026-05-late|p-aq-017:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[257_aligned_returns:i-2026-05-late|p-aq-042:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[258_aligned_returns:i-2026-05-late|p-aq-042:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[259_aligned_returns:i-2026-05-late|p-aq-042:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[260_aligned_returns:i-2026-05-late|p-aq-042:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[261_aligned_returns:i-2026-05-late|p-aq-042:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[262_aligned_returns:i-2026-05-late|p-aq-042:start_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[263_aligned_returns:i-2026-05-late|p-aq-042:end_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[264_aligned_returns:i-2026-05-late|p-aq-042:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[265_aligned_returns:i-2026-05-late|p-aq-042:rank_in_interval]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[266_aligned_returns:i-2026-05-late|p-aq-042:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[267_aligned_returns:i-2026-05-late|p-bf-006:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[268_aligned_returns:i-2026-05-late|p-bf-006:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[269_aligned_returns:i-2026-05-late|p-bf-006:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[270_aligned_returns:i-2026-05-late|p-bf-006:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[271_aligned_returns:i-2026-05-late|p-bf-006:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[272_aligned_returns:i-2026-05-late|p-bf-006:start_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[273_aligned_returns:i-2026-05-late|p-bf-006:end_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[274_aligned_returns:i-2026-05-late|p-bf-006:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[275_aligned_returns:i-2026-05-late|p-bf-006:rank_in_interval]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[276_aligned_returns:i-2026-05-late|p-bf-006:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[277_aligned_returns:i-2026-05-late|p-bf-019:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[278_aligned_returns:i-2026-05-late|p-bf-019:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[279_aligned_returns:i-2026-05-late|p-bf-019:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[280_aligned_returns:i-2026-05-late|p-bf-019:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[281_aligned_returns:i-2026-05-late|p-bf-019:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[282_aligned_returns:i-2026-05-late|p-bf-019:start_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[283_aligned_returns:i-2026-05-late|p-bf-019:end_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[284_aligned_returns:i-2026-05-late|p-bf-019:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[285_aligned_returns:i-2026-05-late|p-bf-019:rank_in_interval]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[286_aligned_returns:i-2026-05-late|p-bf-019:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[287_aligned_returns:i-2026-05-late|p-dm-011:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[288_aligned_returns:i-2026-05-late|p-dm-011:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[289_aligned_returns:i-2026-05-late|p-dm-011:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[290_aligned_returns:i-2026-05-late|p-dm-011:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[291_aligned_returns:i-2026-05-late|p-dm-011:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[292_aligned_returns:i-2026-05-late|p-dm-011:start_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[293_aligned_returns:i-2026-05-late|p-dm-011:end_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[294_aligned_returns:i-2026-05-late|p-dm-011:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[295_aligned_returns:i-2026-05-late|p-dm-011:rank_in_interval]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[296_aligned_returns:i-2026-05-late|p-dm-011:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[297_aligned_returns:i-2026-05-late|p-fr-087:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[298_aligned_returns:i-2026-05-late|p-fr-087:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[299_aligned_returns:i-2026-05-late|p-fr-087:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[300_aligned_returns:i-2026-05-late|p-fr-087:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[301_aligned_returns:i-2026-05-late|p-fr-087:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[302_aligned_returns:i-2026-05-late|p-fr-087:start_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[303_aligned_returns:i-2026-05-late|p-fr-087:end_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[304_aligned_returns:i-2026-05-late|p-fr-087:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[305_aligned_returns:i-2026-05-late|p-fr-087:rank_in_interval]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[306_aligned_returns:i-2026-05-late|p-fr-087:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[307_aligned_returns:i-2026-05-late|p-gl-063:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[308_aligned_returns:i-2026-05-late|p-gl-063:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[309_aligned_returns:i-2026-05-late|p-gl-063:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[310_aligned_returns:i-2026-05-late|p-gl-063:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[311_aligned_returns:i-2026-05-late|p-gl-063:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[312_aligned_returns:i-2026-05-late|p-gl-063:start_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[313_aligned_returns:i-2026-05-late|p-gl-063:end_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[314_aligned_returns:i-2026-05-late|p-gl-063:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[315_aligned_returns:i-2026-05-late|p-gl-063:rank_in_interval]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[316_aligned_returns:i-2026-05-late|p-gl-063:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[317_aligned_returns:i-2026-05-late|p-hn-132:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[318_aligned_returns:i-2026-05-late|p-hn-132:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[319_aligned_returns:i-2026-05-late|p-hn-132:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[320_aligned_returns:i-2026-05-late|p-hn-132:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[321_aligned_returns:i-2026-05-late|p-hn-132:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[322_aligned_returns:i-2026-05-late|p-hn-132:start_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[323_aligned_returns:i-2026-05-late|p-hn-132:end_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[324_aligned_returns:i-2026-05-late|p-hn-132:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[325_aligned_returns:i-2026-05-late|p-hn-132:rank_in_interval]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[326_aligned_returns:i-2026-05-late|p-hn-132:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[327_aligned_returns:i-2026-05-late|p-ju-205:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[328_aligned_returns:i-2026-05-late|p-ju-205:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[329_aligned_returns:i-2026-05-late|p-ju-205:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[330_aligned_returns:i-2026-05-late|p-ju-205:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[331_aligned_returns:i-2026-05-late|p-ju-205:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[332_aligned_returns:i-2026-05-late|p-ju-205:start_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[333_aligned_returns:i-2026-05-late|p-ju-205:end_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[334_aligned_returns:i-2026-05-late|p-ju-205:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[335_aligned_returns:i-2026-05-late|p-ju-205:rank_in_interval]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[336_aligned_returns:i-2026-05-late|p-ju-205:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[337_aligned_returns:i-2026-05-late|p-kr-115:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[338_aligned_returns:i-2026-05-late|p-kr-115:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[339_aligned_returns:i-2026-05-late|p-kr-115:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[340_aligned_returns:i-2026-05-late|p-kr-115:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[341_aligned_returns:i-2026-05-late|p-kr-115:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[342_aligned_returns:i-2026-05-late|p-kr-115:start_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[343_aligned_returns:i-2026-05-late|p-kr-115:end_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[344_aligned_returns:i-2026-05-late|p-kr-115:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[345_aligned_returns:i-2026-05-late|p-kr-115:rank_in_interval]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[346_aligned_returns:i-2026-05-late|p-kr-115:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[347_aligned_returns:i-2026-05-late|p-lx-209:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[348_aligned_returns:i-2026-05-late|p-lx-209:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[349_aligned_returns:i-2026-05-late|p-lx-209:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[350_aligned_returns:i-2026-05-late|p-lx-209:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[351_aligned_returns:i-2026-05-late|p-lx-209:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[352_aligned_returns:i-2026-05-late|p-lx-209:start_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[353_aligned_returns:i-2026-05-late|p-lx-209:end_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[354_aligned_returns:i-2026-05-late|p-lx-209:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[355_aligned_returns:i-2026-05-late|p-lx-209:rank_in_interval]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[356_aligned_returns:i-2026-05-late|p-lx-209:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[357_aligned_returns:i-2026-05-late|p-nc-337:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[358_aligned_returns:i-2026-05-late|p-nc-337:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[359_aligned_returns:i-2026-05-late|p-nc-337:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[360_aligned_returns:i-2026-05-late|p-nc-337:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[361_aligned_returns:i-2026-05-late|p-nc-337:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[362_aligned_returns:i-2026-05-late|p-nc-337:start_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[363_aligned_returns:i-2026-05-late|p-nc-337:end_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[364_aligned_returns:i-2026-05-late|p-nc-337:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[365_aligned_returns:i-2026-05-late|p-nc-337:rank_in_interval]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[366_aligned_returns:i-2026-05-late|p-nc-337:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[367_aligned_returns:i-2026-05-late|p-qd-574:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[368_aligned_returns:i-2026-05-late|p-qd-574:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[369_aligned_returns:i-2026-05-late|p-qd-574:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[370_aligned_returns:i-2026-05-late|p-qd-574:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[371_aligned_returns:i-2026-05-late|p-qd-574:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[372_aligned_returns:i-2026-05-late|p-qd-574:start_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[373_aligned_returns:i-2026-05-late|p-qd-574:end_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[374_aligned_returns:i-2026-05-late|p-qd-574:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[375_aligned_returns:i-2026-05-late|p-qd-574:rank_in_interval]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[376_aligned_returns:i-2026-05-late|p-qd-574:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[377_aligned_returns:i-2026-05-late|p-ry-618:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[378_aligned_returns:i-2026-05-late|p-ry-618:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[379_aligned_returns:i-2026-05-late|p-ry-618:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[380_aligned_returns:i-2026-05-late|p-ry-618:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[381_aligned_returns:i-2026-05-late|p-ry-618:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[382_aligned_returns:i-2026-05-late|p-ry-618:start_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[383_aligned_returns:i-2026-05-late|p-ry-618:end_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[384_aligned_returns:i-2026-05-late|p-ry-618:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[385_aligned_returns:i-2026-05-late|p-ry-618:rank_in_interval]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[386_aligned_returns:i-2026-05-late|p-ry-618:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[387_aligned_returns:i-2026-05-late|p-sh-702:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[388_aligned_returns:i-2026-05-late|p-sh-702:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[389_aligned_returns:i-2026-05-late|p-sh-702:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[390_aligned_returns:i-2026-05-late|p-sh-702:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[391_aligned_returns:i-2026-05-late|p-sh-702:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[392_aligned_returns:i-2026-05-late|p-sh-702:start_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[393_aligned_returns:i-2026-05-late|p-sh-702:end_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[394_aligned_returns:i-2026-05-late|p-sh-702:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[395_aligned_returns:i-2026-05-late|p-sh-702:rank_in_interval]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[396_aligned_returns:i-2026-05-late|p-sh-702:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[397_aligned_returns:i-2026-05-late|p-tk-556:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[398_aligned_returns:i-2026-05-late|p-tk-556:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[399_aligned_returns:i-2026-05-late|p-tk-556:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[400_aligned_returns:i-2026-05-late|p-tk-556:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[401_aligned_returns:i-2026-05-late|p-tk-556:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[402_aligned_returns:i-2026-05-late|p-tk-556:start_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[403_aligned_returns:i-2026-05-late|p-tk-556:end_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[404_aligned_returns:i-2026-05-late|p-tk-556:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[405_aligned_returns:i-2026-05-late|p-tk-556:rank_in_interval]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[406_aligned_returns:i-2026-05-late|p-tk-556:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[407_aligned_returns:i-2026-05-late|p-um-763:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[408_aligned_returns:i-2026-05-late|p-um-763:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[409_aligned_returns:i-2026-05-late|p-um-763:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[410_aligned_returns:i-2026-05-late|p-um-763:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[411_aligned_returns:i-2026-05-late|p-um-763:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[412_aligned_returns:i-2026-05-late|p-um-763:start_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[413_aligned_returns:i-2026-05-late|p-um-763:end_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[414_aligned_returns:i-2026-05-late|p-um-763:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[415_aligned_returns:i-2026-05-late|p-um-763:rank_in_interval]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[416_aligned_returns:i-2026-05-late|p-um-763:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[417_aligned_returns:i-2026-05-late|p-vt-845:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[418_aligned_returns:i-2026-05-late|p-vt-845:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[419_aligned_returns:i-2026-05-late|p-vt-845:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[420_aligned_returns:i-2026-05-late|p-vt-845:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[421_aligned_returns:i-2026-05-late|p-vt-845:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[422_aligned_returns:i-2026-05-late|p-vt-845:start_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[423_aligned_returns:i-2026-05-late|p-vt-845:end_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[424_aligned_returns:i-2026-05-late|p-vt-845:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[425_aligned_returns:i-2026-05-late|p-vt-845:rank_in_interval]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[426_aligned_returns:i-2026-05-late|p-vt-845:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[427_aligned_returns:i-2026-06-window|p-aq-017:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[428_aligned_returns:i-2026-06-window|p-aq-017:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[429_aligned_returns:i-2026-06-window|p-aq-017:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[430_aligned_returns:i-2026-06-window|p-aq-017:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[431_aligned_returns:i-2026-06-window|p-aq-017:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[432_aligned_returns:i-2026-06-window|p-aq-017:start_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[433_aligned_returns:i-2026-06-window|p-aq-017:end_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[434_aligned_returns:i-2026-06-window|p-aq-017:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[435_aligned_returns:i-2026-06-window|p-aq-017:rank_in_interval]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[436_aligned_returns:i-2026-06-window|p-aq-017:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[437_aligned_returns:i-2026-06-window|p-aq-042:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[438_aligned_returns:i-2026-06-window|p-aq-042:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[439_aligned_returns:i-2026-06-window|p-aq-042:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[440_aligned_returns:i-2026-06-window|p-aq-042:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[441_aligned_returns:i-2026-06-window|p-aq-042:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[442_aligned_returns:i-2026-06-window|p-aq-042:start_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[443_aligned_returns:i-2026-06-window|p-aq-042:end_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[444_aligned_returns:i-2026-06-window|p-aq-042:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[445_aligned_returns:i-2026-06-window|p-aq-042:rank_in_interval]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[446_aligned_returns:i-2026-06-window|p-aq-042:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[447_aligned_returns:i-2026-06-window|p-bf-006:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[448_aligned_returns:i-2026-06-window|p-bf-006:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[449_aligned_returns:i-2026-06-window|p-bf-006:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[450_aligned_returns:i-2026-06-window|p-bf-006:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[451_aligned_returns:i-2026-06-window|p-bf-006:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[452_aligned_returns:i-2026-06-window|p-bf-006:start_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[453_aligned_returns:i-2026-06-window|p-bf-006:end_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[454_aligned_returns:i-2026-06-window|p-bf-006:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[455_aligned_returns:i-2026-06-window|p-bf-006:rank_in_interval]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[456_aligned_returns:i-2026-06-window|p-bf-006:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[457_aligned_returns:i-2026-06-window|p-bf-019:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[458_aligned_returns:i-2026-06-window|p-bf-019:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[459_aligned_returns:i-2026-06-window|p-bf-019:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[460_aligned_returns:i-2026-06-window|p-bf-019:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[461_aligned_returns:i-2026-06-window|p-bf-019:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[462_aligned_returns:i-2026-06-window|p-bf-019:start_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[463_aligned_returns:i-2026-06-window|p-bf-019:end_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[464_aligned_returns:i-2026-06-window|p-bf-019:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[465_aligned_returns:i-2026-06-window|p-bf-019:rank_in_interval]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[466_aligned_returns:i-2026-06-window|p-bf-019:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[467_aligned_returns:i-2026-06-window|p-ct-028:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[468_aligned_returns:i-2026-06-window|p-ct-028:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[469_aligned_returns:i-2026-06-window|p-ct-028:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[470_aligned_returns:i-2026-06-window|p-ct-028:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[471_aligned_returns:i-2026-06-window|p-ct-028:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[472_aligned_returns:i-2026-06-window|p-ct-028:start_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[473_aligned_returns:i-2026-06-window|p-ct-028:end_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[474_aligned_returns:i-2026-06-window|p-ct-028:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[475_aligned_returns:i-2026-06-window|p-ct-028:rank_in_interval]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[476_aligned_returns:i-2026-06-window|p-ct-028:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[477_aligned_returns:i-2026-06-window|p-dm-011:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[478_aligned_returns:i-2026-06-window|p-dm-011:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[479_aligned_returns:i-2026-06-window|p-dm-011:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[480_aligned_returns:i-2026-06-window|p-dm-011:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[481_aligned_returns:i-2026-06-window|p-dm-011:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[482_aligned_returns:i-2026-06-window|p-dm-011:start_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[483_aligned_returns:i-2026-06-window|p-dm-011:end_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[484_aligned_returns:i-2026-06-window|p-dm-011:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[485_aligned_returns:i-2026-06-window|p-dm-011:rank_in_interval]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[486_aligned_returns:i-2026-06-window|p-dm-011:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[487_aligned_returns:i-2026-06-window|p-ep-044:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[488_aligned_returns:i-2026-06-window|p-ep-044:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[489_aligned_returns:i-2026-06-window|p-ep-044:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[490_aligned_returns:i-2026-06-window|p-ep-044:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[491_aligned_returns:i-2026-06-window|p-ep-044:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[492_aligned_returns:i-2026-06-window|p-ep-044:start_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[493_aligned_returns:i-2026-06-window|p-ep-044:end_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[494_aligned_returns:i-2026-06-window|p-ep-044:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[495_aligned_returns:i-2026-06-window|p-ep-044:rank_in_interval]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[496_aligned_returns:i-2026-06-window|p-ep-044:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[497_aligned_returns:i-2026-06-window|p-gl-063:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[498_aligned_returns:i-2026-06-window|p-gl-063:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[499_aligned_returns:i-2026-06-window|p-gl-063:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[500_aligned_returns:i-2026-06-window|p-gl-063:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[501_aligned_returns:i-2026-06-window|p-gl-063:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[502_aligned_returns:i-2026-06-window|p-gl-063:start_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[503_aligned_returns:i-2026-06-window|p-gl-063:end_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[504_aligned_returns:i-2026-06-window|p-gl-063:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[505_aligned_returns:i-2026-06-window|p-gl-063:rank_in_interval]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[506_aligned_returns:i-2026-06-window|p-gl-063:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[507_aligned_returns:i-2026-06-window|p-hn-132:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[508_aligned_returns:i-2026-06-window|p-hn-132:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[509_aligned_returns:i-2026-06-window|p-hn-132:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[510_aligned_returns:i-2026-06-window|p-hn-132:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[511_aligned_returns:i-2026-06-window|p-hn-132:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[512_aligned_returns:i-2026-06-window|p-hn-132:start_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[513_aligned_returns:i-2026-06-window|p-hn-132:end_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[514_aligned_returns:i-2026-06-window|p-hn-132:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[515_aligned_returns:i-2026-06-window|p-hn-132:rank_in_interval]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[516_aligned_returns:i-2026-06-window|p-hn-132:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[517_aligned_returns:i-2026-06-window|p-ju-205:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[518_aligned_returns:i-2026-06-window|p-ju-205:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[519_aligned_returns:i-2026-06-window|p-ju-205:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[520_aligned_returns:i-2026-06-window|p-ju-205:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[521_aligned_returns:i-2026-06-window|p-ju-205:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[522_aligned_returns:i-2026-06-window|p-ju-205:start_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[523_aligned_returns:i-2026-06-window|p-ju-205:end_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[524_aligned_returns:i-2026-06-window|p-ju-205:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[525_aligned_returns:i-2026-06-window|p-ju-205:rank_in_interval]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[526_aligned_returns:i-2026-06-window|p-ju-205:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[527_aligned_returns:i-2026-06-window|p-lx-209:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[528_aligned_returns:i-2026-06-window|p-lx-209:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[529_aligned_returns:i-2026-06-window|p-lx-209:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[530_aligned_returns:i-2026-06-window|p-lx-209:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[531_aligned_returns:i-2026-06-window|p-lx-209:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[532_aligned_returns:i-2026-06-window|p-lx-209:start_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[533_aligned_returns:i-2026-06-window|p-lx-209:end_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[534_aligned_returns:i-2026-06-window|p-lx-209:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[535_aligned_returns:i-2026-06-window|p-lx-209:rank_in_interval]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[536_aligned_returns:i-2026-06-window|p-lx-209:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[537_aligned_returns:i-2026-06-window|p-mn-331:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[538_aligned_returns:i-2026-06-window|p-mn-331:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[539_aligned_returns:i-2026-06-window|p-mn-331:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[540_aligned_returns:i-2026-06-window|p-mn-331:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[541_aligned_returns:i-2026-06-window|p-mn-331:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[542_aligned_returns:i-2026-06-window|p-mn-331:start_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[543_aligned_returns:i-2026-06-window|p-mn-331:end_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[544_aligned_returns:i-2026-06-window|p-mn-331:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[545_aligned_returns:i-2026-06-window|p-mn-331:rank_in_interval]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[546_aligned_returns:i-2026-06-window|p-mn-331:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[547_aligned_returns:i-2026-06-window|p-nc-337:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[548_aligned_returns:i-2026-06-window|p-nc-337:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[549_aligned_returns:i-2026-06-window|p-nc-337:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[550_aligned_returns:i-2026-06-window|p-nc-337:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[551_aligned_returns:i-2026-06-window|p-nc-337:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[552_aligned_returns:i-2026-06-window|p-nc-337:start_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[553_aligned_returns:i-2026-06-window|p-nc-337:end_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[554_aligned_returns:i-2026-06-window|p-nc-337:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[555_aligned_returns:i-2026-06-window|p-nc-337:rank_in_interval]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[556_aligned_returns:i-2026-06-window|p-nc-337:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[557_aligned_returns:i-2026-06-window|p-pv-481:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[558_aligned_returns:i-2026-06-window|p-pv-481:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[559_aligned_returns:i-2026-06-window|p-pv-481:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[560_aligned_returns:i-2026-06-window|p-pv-481:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[561_aligned_returns:i-2026-06-window|p-pv-481:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[562_aligned_returns:i-2026-06-window|p-pv-481:start_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[563_aligned_returns:i-2026-06-window|p-pv-481:end_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[564_aligned_returns:i-2026-06-window|p-pv-481:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[565_aligned_returns:i-2026-06-window|p-pv-481:rank_in_interval]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[566_aligned_returns:i-2026-06-window|p-pv-481:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[567_aligned_returns:i-2026-06-window|p-qd-574:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[568_aligned_returns:i-2026-06-window|p-qd-574:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[569_aligned_returns:i-2026-06-window|p-qd-574:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[570_aligned_returns:i-2026-06-window|p-qd-574:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[571_aligned_returns:i-2026-06-window|p-qd-574:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[572_aligned_returns:i-2026-06-window|p-qd-574:start_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[573_aligned_returns:i-2026-06-window|p-qd-574:end_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[574_aligned_returns:i-2026-06-window|p-qd-574:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[575_aligned_returns:i-2026-06-window|p-qd-574:rank_in_interval]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[576_aligned_returns:i-2026-06-window|p-qd-574:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[577_aligned_returns:i-2026-06-window|p-sh-702:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[578_aligned_returns:i-2026-06-window|p-sh-702:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[579_aligned_returns:i-2026-06-window|p-sh-702:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[580_aligned_returns:i-2026-06-window|p-sh-702:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[581_aligned_returns:i-2026-06-window|p-sh-702:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[582_aligned_returns:i-2026-06-window|p-sh-702:start_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[583_aligned_returns:i-2026-06-window|p-sh-702:end_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[584_aligned_returns:i-2026-06-window|p-sh-702:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[585_aligned_returns:i-2026-06-window|p-sh-702:rank_in_interval]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[586_aligned_returns:i-2026-06-window|p-sh-702:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[587_aligned_returns:i-2026-06-window|p-tk-556:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[588_aligned_returns:i-2026-06-window|p-tk-556:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[589_aligned_returns:i-2026-06-window|p-tk-556:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[590_aligned_returns:i-2026-06-window|p-tk-556:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[591_aligned_returns:i-2026-06-window|p-tk-556:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[592_aligned_returns:i-2026-06-window|p-tk-556:start_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[593_aligned_returns:i-2026-06-window|p-tk-556:end_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[594_aligned_returns:i-2026-06-window|p-tk-556:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[595_aligned_returns:i-2026-06-window|p-tk-556:rank_in_interval]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[596_aligned_returns:i-2026-06-window|p-tk-556:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[597_aligned_returns:i-2026-06-window|p-vt-845:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[598_aligned_returns:i-2026-06-window|p-vt-845:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[599_aligned_returns:i-2026-06-window|p-vt-845:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[600_aligned_returns:i-2026-06-window|p-vt-845:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[601_aligned_returns:i-2026-06-window|p-vt-845:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[602_aligned_returns:i-2026-06-window|p-vt-845:start_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[603_aligned_returns:i-2026-06-window|p-vt-845:end_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[604_aligned_returns:i-2026-06-window|p-vt-845:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[605_aligned_returns:i-2026-06-window|p-vt-845:rank_in_interval]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[606_aligned_returns:i-2026-06-window|p-vt-845:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[607_missing_date_exceptions_row_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[608_missing_date_exceptions_key_recall]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[609_missing_date_exceptions_key_precision]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[610_missing_date_exceptions:i-2026-05-early|p-dm-011:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[611_missing_date_exceptions:i-2026-05-early|p-gl-063:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[612_missing_date_exceptions:i-2026-05-early|p-nc-337:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[613_missing_date_exceptions:i-2026-05-early|p-qd-574:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[614_missing_date_exceptions:i-2026-05-early|p-xw-916:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[615_missing_date_exceptions:i-2026-05-early|p-ya-890:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[616_missing_date_exceptions:i-2026-05-late|p-ct-028:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[617_missing_date_exceptions:i-2026-05-late|p-ep-044:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[618_missing_date_exceptions:i-2026-05-late|p-mn-331:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[619_missing_date_exceptions:i-2026-05-late|p-pv-481:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[620_missing_date_exceptions:i-2026-05-late|p-xw-916:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[621_missing_date_exceptions:i-2026-05-late|p-ya-890:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[622_missing_date_exceptions:i-2026-06-window|p-fr-087:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[623_missing_date_exceptions:i-2026-06-window|p-kr-115:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[624_missing_date_exceptions:i-2026-06-window|p-ry-618:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[625_missing_date_exceptions:i-2026-06-window|p-um-763:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[626_missing_date_exceptions:i-2026-06-window|p-xw-916:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[627_missing_date_exceptions:i-2026-06-window|p-ya-890:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[628_missing_date_exceptions:i-2026-05-early|p-dm-011:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[629_missing_date_exceptions:i-2026-05-early|p-dm-011:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[630_missing_date_exceptions:i-2026-05-early|p-dm-011:exception_category]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[631_missing_date_exceptions:i-2026-05-early|p-dm-011:interval_start_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[632_missing_date_exceptions:i-2026-05-early|p-dm-011:interval_end_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[633_missing_date_exceptions:i-2026-05-early|p-dm-011:first_available_date_in_window]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[634_missing_date_exceptions:i-2026-05-early|p-dm-011:last_available_date_in_window]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[635_missing_date_exceptions:i-2026-05-early|p-dm-011:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[636_missing_date_exceptions:i-2026-05-early|p-gl-063:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[637_missing_date_exceptions:i-2026-05-early|p-gl-063:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[638_missing_date_exceptions:i-2026-05-early|p-gl-063:exception_category]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[639_missing_date_exceptions:i-2026-05-early|p-gl-063:interval_start_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[640_missing_date_exceptions:i-2026-05-early|p-gl-063:interval_end_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[641_missing_date_exceptions:i-2026-05-early|p-gl-063:first_available_date_in_window]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[642_missing_date_exceptions:i-2026-05-early|p-gl-063:last_available_date_in_window]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[643_missing_date_exceptions:i-2026-05-early|p-gl-063:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[644_missing_date_exceptions:i-2026-05-early|p-nc-337:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[645_missing_date_exceptions:i-2026-05-early|p-nc-337:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[646_missing_date_exceptions:i-2026-05-early|p-nc-337:exception_category]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[647_missing_date_exceptions:i-2026-05-early|p-nc-337:interval_start_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[648_missing_date_exceptions:i-2026-05-early|p-nc-337:interval_end_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[649_missing_date_exceptions:i-2026-05-early|p-nc-337:first_available_date_in_window]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[650_missing_date_exceptions:i-2026-05-early|p-nc-337:last_available_date_in_window]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[651_missing_date_exceptions:i-2026-05-early|p-nc-337:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[652_missing_date_exceptions:i-2026-05-early|p-qd-574:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[653_missing_date_exceptions:i-2026-05-early|p-qd-574:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[654_missing_date_exceptions:i-2026-05-early|p-qd-574:exception_category]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[655_missing_date_exceptions:i-2026-05-early|p-qd-574:interval_start_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[656_missing_date_exceptions:i-2026-05-early|p-qd-574:interval_end_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[657_missing_date_exceptions:i-2026-05-early|p-qd-574:first_available_date_in_window]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[658_missing_date_exceptions:i-2026-05-early|p-qd-574:last_available_date_in_window]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[659_missing_date_exceptions:i-2026-05-early|p-qd-574:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[660_missing_date_exceptions:i-2026-05-early|p-xw-916:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[661_missing_date_exceptions:i-2026-05-early|p-xw-916:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[662_missing_date_exceptions:i-2026-05-early|p-xw-916:exception_category]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[663_missing_date_exceptions:i-2026-05-early|p-xw-916:interval_start_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[664_missing_date_exceptions:i-2026-05-early|p-xw-916:interval_end_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[665_missing_date_exceptions:i-2026-05-early|p-xw-916:first_available_date_in_window]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[666_missing_date_exceptions:i-2026-05-early|p-xw-916:last_available_date_in_window]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[667_missing_date_exceptions:i-2026-05-early|p-xw-916:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[668_missing_date_exceptions:i-2026-05-early|p-ya-890:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[669_missing_date_exceptions:i-2026-05-early|p-ya-890:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[670_missing_date_exceptions:i-2026-05-early|p-ya-890:exception_category]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[671_missing_date_exceptions:i-2026-05-early|p-ya-890:interval_start_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[672_missing_date_exceptions:i-2026-05-early|p-ya-890:interval_end_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[673_missing_date_exceptions:i-2026-05-early|p-ya-890:first_available_date_in_window]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[674_missing_date_exceptions:i-2026-05-early|p-ya-890:last_available_date_in_window]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[675_missing_date_exceptions:i-2026-05-early|p-ya-890:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[676_missing_date_exceptions:i-2026-05-late|p-ct-028:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[677_missing_date_exceptions:i-2026-05-late|p-ct-028:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[678_missing_date_exceptions:i-2026-05-late|p-ct-028:exception_category]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[679_missing_date_exceptions:i-2026-05-late|p-ct-028:interval_start_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[680_missing_date_exceptions:i-2026-05-late|p-ct-028:interval_end_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[681_missing_date_exceptions:i-2026-05-late|p-ct-028:first_available_date_in_window]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[682_missing_date_exceptions:i-2026-05-late|p-ct-028:last_available_date_in_window]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[683_missing_date_exceptions:i-2026-05-late|p-ct-028:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[684_missing_date_exceptions:i-2026-05-late|p-ep-044:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[685_missing_date_exceptions:i-2026-05-late|p-ep-044:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[686_missing_date_exceptions:i-2026-05-late|p-ep-044:exception_category]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[687_missing_date_exceptions:i-2026-05-late|p-ep-044:interval_start_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[688_missing_date_exceptions:i-2026-05-late|p-ep-044:interval_end_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[689_missing_date_exceptions:i-2026-05-late|p-ep-044:first_available_date_in_window]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[690_missing_date_exceptions:i-2026-05-late|p-ep-044:last_available_date_in_window]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[691_missing_date_exceptions:i-2026-05-late|p-ep-044:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[692_missing_date_exceptions:i-2026-05-late|p-mn-331:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[693_missing_date_exceptions:i-2026-05-late|p-mn-331:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[694_missing_date_exceptions:i-2026-05-late|p-mn-331:exception_category]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[695_missing_date_exceptions:i-2026-05-late|p-mn-331:interval_start_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[696_missing_date_exceptions:i-2026-05-late|p-mn-331:interval_end_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[697_missing_date_exceptions:i-2026-05-late|p-mn-331:first_available_date_in_window]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[698_missing_date_exceptions:i-2026-05-late|p-mn-331:last_available_date_in_window]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[699_missing_date_exceptions:i-2026-05-late|p-mn-331:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[700_missing_date_exceptions:i-2026-05-late|p-pv-481:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[701_missing_date_exceptions:i-2026-05-late|p-pv-481:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[702_missing_date_exceptions:i-2026-05-late|p-pv-481:exception_category]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[703_missing_date_exceptions:i-2026-05-late|p-pv-481:interval_start_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[704_missing_date_exceptions:i-2026-05-late|p-pv-481:interval_end_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[705_missing_date_exceptions:i-2026-05-late|p-pv-481:first_available_date_in_window]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[706_missing_date_exceptions:i-2026-05-late|p-pv-481:last_available_date_in_window]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[707_missing_date_exceptions:i-2026-05-late|p-pv-481:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[708_missing_date_exceptions:i-2026-05-late|p-xw-916:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[709_missing_date_exceptions:i-2026-05-late|p-xw-916:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[710_missing_date_exceptions:i-2026-05-late|p-xw-916:exception_category]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[711_missing_date_exceptions:i-2026-05-late|p-xw-916:interval_start_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[712_missing_date_exceptions:i-2026-05-late|p-xw-916:interval_end_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[713_missing_date_exceptions:i-2026-05-late|p-xw-916:first_available_date_in_window]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[714_missing_date_exceptions:i-2026-05-late|p-xw-916:last_available_date_in_window]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[715_missing_date_exceptions:i-2026-05-late|p-xw-916:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[716_missing_date_exceptions:i-2026-05-late|p-ya-890:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[717_missing_date_exceptions:i-2026-05-late|p-ya-890:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[718_missing_date_exceptions:i-2026-05-late|p-ya-890:exception_category]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[719_missing_date_exceptions:i-2026-05-late|p-ya-890:interval_start_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[720_missing_date_exceptions:i-2026-05-late|p-ya-890:interval_end_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[721_missing_date_exceptions:i-2026-05-late|p-ya-890:first_available_date_in_window]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[722_missing_date_exceptions:i-2026-05-late|p-ya-890:last_available_date_in_window]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[723_missing_date_exceptions:i-2026-05-late|p-ya-890:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[724_missing_date_exceptions:i-2026-06-window|p-fr-087:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[725_missing_date_exceptions:i-2026-06-window|p-fr-087:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[726_missing_date_exceptions:i-2026-06-window|p-fr-087:exception_category]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[727_missing_date_exceptions:i-2026-06-window|p-fr-087:interval_start_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[728_missing_date_exceptions:i-2026-06-window|p-fr-087:interval_end_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[729_missing_date_exceptions:i-2026-06-window|p-fr-087:first_available_date_in_window]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[730_missing_date_exceptions:i-2026-06-window|p-fr-087:last_available_date_in_window]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[731_missing_date_exceptions:i-2026-06-window|p-fr-087:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[732_missing_date_exceptions:i-2026-06-window|p-kr-115:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[733_missing_date_exceptions:i-2026-06-window|p-kr-115:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[734_missing_date_exceptions:i-2026-06-window|p-kr-115:exception_category]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[735_missing_date_exceptions:i-2026-06-window|p-kr-115:interval_start_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[736_missing_date_exceptions:i-2026-06-window|p-kr-115:interval_end_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[737_missing_date_exceptions:i-2026-06-window|p-kr-115:first_available_date_in_window]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[738_missing_date_exceptions:i-2026-06-window|p-kr-115:last_available_date_in_window]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[739_missing_date_exceptions:i-2026-06-window|p-kr-115:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[740_missing_date_exceptions:i-2026-06-window|p-ry-618:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[741_missing_date_exceptions:i-2026-06-window|p-ry-618:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[742_missing_date_exceptions:i-2026-06-window|p-ry-618:exception_category]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[743_missing_date_exceptions:i-2026-06-window|p-ry-618:interval_start_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[744_missing_date_exceptions:i-2026-06-window|p-ry-618:interval_end_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[745_missing_date_exceptions:i-2026-06-window|p-ry-618:first_available_date_in_window]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[746_missing_date_exceptions:i-2026-06-window|p-ry-618:last_available_date_in_window]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[747_missing_date_exceptions:i-2026-06-window|p-ry-618:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[748_missing_date_exceptions:i-2026-06-window|p-um-763:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[749_missing_date_exceptions:i-2026-06-window|p-um-763:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[750_missing_date_exceptions:i-2026-06-window|p-um-763:exception_category]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[751_missing_date_exceptions:i-2026-06-window|p-um-763:interval_start_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[752_missing_date_exceptions:i-2026-06-window|p-um-763:interval_end_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[753_missing_date_exceptions:i-2026-06-window|p-um-763:first_available_date_in_window]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[754_missing_date_exceptions:i-2026-06-window|p-um-763:last_available_date_in_window]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[755_missing_date_exceptions:i-2026-06-window|p-um-763:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[756_missing_date_exceptions:i-2026-06-window|p-xw-916:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[757_missing_date_exceptions:i-2026-06-window|p-xw-916:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[758_missing_date_exceptions:i-2026-06-window|p-xw-916:exception_category]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[759_missing_date_exceptions:i-2026-06-window|p-xw-916:interval_start_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[760_missing_date_exceptions:i-2026-06-window|p-xw-916:interval_end_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[761_missing_date_exceptions:i-2026-06-window|p-xw-916:first_available_date_in_window]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[762_missing_date_exceptions:i-2026-06-window|p-xw-916:last_available_date_in_window]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[763_missing_date_exceptions:i-2026-06-window|p-xw-916:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[764_missing_date_exceptions:i-2026-06-window|p-ya-890:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[765_missing_date_exceptions:i-2026-06-window|p-ya-890:\\u6e90\\u4ee3\\u7801]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[766_missing_date_exceptions:i-2026-06-window|p-ya-890:exception_category]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[767_missing_date_exceptions:i-2026-06-window|p-ya-890:interval_start_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[768_missing_date_exceptions:i-2026-06-window|p-ya-890:interval_end_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[769_missing_date_exceptions:i-2026-06-window|p-ya-890:first_available_date_in_window]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[770_missing_date_exceptions:i-2026-06-window|p-ya-890:last_available_date_in_window]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[771_missing_date_exceptions:i-2026-06-window|p-ya-890:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[772_ranked_comparison_row_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[773_ranked_comparison_key_recall]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[774_ranked_comparison_key_precision]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[775_ranked_comparison:i-2026-05-early|1:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[776_ranked_comparison:i-2026-05-early|10:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[777_ranked_comparison:i-2026-05-early|11:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[778_ranked_comparison:i-2026-05-early|12:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[779_ranked_comparison:i-2026-05-early|13:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[780_ranked_comparison:i-2026-05-early|14:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[781_ranked_comparison:i-2026-05-early|15:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[782_ranked_comparison:i-2026-05-early|16:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[783_ranked_comparison:i-2026-05-early|17:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[784_ranked_comparison:i-2026-05-early|18:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[785_ranked_comparison:i-2026-05-early|2:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[786_ranked_comparison:i-2026-05-early|3:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[787_ranked_comparison:i-2026-05-early|4:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[788_ranked_comparison:i-2026-05-early|5:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[789_ranked_comparison:i-2026-05-early|6:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[790_ranked_comparison:i-2026-05-early|7:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[791_ranked_comparison:i-2026-05-early|8:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[792_ranked_comparison:i-2026-05-early|9:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[793_ranked_comparison:i-2026-05-late|1:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[794_ranked_comparison:i-2026-05-late|10:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[795_ranked_comparison:i-2026-05-late|11:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[796_ranked_comparison:i-2026-05-late|12:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[797_ranked_comparison:i-2026-05-late|13:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[798_ranked_comparison:i-2026-05-late|14:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[799_ranked_comparison:i-2026-05-late|15:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[800_ranked_comparison:i-2026-05-late|16:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[801_ranked_comparison:i-2026-05-late|17:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[802_ranked_comparison:i-2026-05-late|18:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[803_ranked_comparison:i-2026-05-late|2:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[804_ranked_comparison:i-2026-05-late|3:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[805_ranked_comparison:i-2026-05-late|4:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[806_ranked_comparison:i-2026-05-late|5:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[807_ranked_comparison:i-2026-05-late|6:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[808_ranked_comparison:i-2026-05-late|7:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[809_ranked_comparison:i-2026-05-late|8:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[810_ranked_comparison:i-2026-05-late|9:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[811_ranked_comparison:i-2026-06-window|1:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[812_ranked_comparison:i-2026-06-window|10:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[813_ranked_comparison:i-2026-06-window|11:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[814_ranked_comparison:i-2026-06-window|12:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[815_ranked_comparison:i-2026-06-window|13:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[816_ranked_comparison:i-2026-06-window|14:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[817_ranked_comparison:i-2026-06-window|15:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[818_ranked_comparison:i-2026-06-window|16:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[819_ranked_comparison:i-2026-06-window|17:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[820_ranked_comparison:i-2026-06-window|18:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[821_ranked_comparison:i-2026-06-window|2:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[822_ranked_comparison:i-2026-06-window|3:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[823_ranked_comparison:i-2026-06-window|4:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[824_ranked_comparison:i-2026-06-window|5:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[825_ranked_comparison:i-2026-06-window|6:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[826_ranked_comparison:i-2026-06-window|7:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[827_ranked_comparison:i-2026-06-window|8:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[828_ranked_comparison:i-2026-06-window|9:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[829_ranked_comparison:i-2026-05-early|1:\\u4ea7\\u54c1ID]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[830_ranked_comparison:i-2026-05-early|1:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[831_ranked_comparison:i-2026-05-early|1:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[832_ranked_comparison:i-2026-05-early|1:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[833_ranked_comparison:i-2026-05-early|1:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[834_ranked_comparison:i-2026-05-early|1:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[835_ranked_comparison:i-2026-05-early|10:\\u4ea7\\u54c1ID]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[836_ranked_comparison:i-2026-05-early|10:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[837_ranked_comparison:i-2026-05-early|10:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[838_ranked_comparison:i-2026-05-early|10:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[839_ranked_comparison:i-2026-05-early|10:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[840_ranked_comparison:i-2026-05-early|10:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[841_ranked_comparison:i-2026-05-early|11:\\u4ea7\\u54c1ID]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[842_ranked_comparison:i-2026-05-early|11:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[843_ranked_comparison:i-2026-05-early|11:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[844_ranked_comparison:i-2026-05-early|11:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[845_ranked_comparison:i-2026-05-early|11:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[846_ranked_comparison:i-2026-05-early|11:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[847_ranked_comparison:i-2026-05-early|12:\\u4ea7\\u54c1ID]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[848_ranked_comparison:i-2026-05-early|12:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[849_ranked_comparison:i-2026-05-early|12:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[850_ranked_comparison:i-2026-05-early|12:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[851_ranked_comparison:i-2026-05-early|12:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[852_ranked_comparison:i-2026-05-early|12:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[853_ranked_comparison:i-2026-05-early|13:\\u4ea7\\u54c1ID]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[854_ranked_comparison:i-2026-05-early|13:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[855_ranked_comparison:i-2026-05-early|13:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[856_ranked_comparison:i-2026-05-early|13:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[857_ranked_comparison:i-2026-05-early|13:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[858_ranked_comparison:i-2026-05-early|13:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[859_ranked_comparison:i-2026-05-early|14:\\u4ea7\\u54c1ID]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[860_ranked_comparison:i-2026-05-early|14:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[861_ranked_comparison:i-2026-05-early|14:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[862_ranked_comparison:i-2026-05-early|14:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[863_ranked_comparison:i-2026-05-early|14:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[864_ranked_comparison:i-2026-05-early|14:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[865_ranked_comparison:i-2026-05-early|15:\\u4ea7\\u54c1ID]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[866_ranked_comparison:i-2026-05-early|15:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[867_ranked_comparison:i-2026-05-early|15:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[868_ranked_comparison:i-2026-05-early|15:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[869_ranked_comparison:i-2026-05-early|15:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[870_ranked_comparison:i-2026-05-early|15:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[871_ranked_comparison:i-2026-05-early|16:\\u4ea7\\u54c1ID]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[872_ranked_comparison:i-2026-05-early|16:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[873_ranked_comparison:i-2026-05-early|16:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[874_ranked_comparison:i-2026-05-early|16:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[875_ranked_comparison:i-2026-05-early|16:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[876_ranked_comparison:i-2026-05-early|16:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[877_ranked_comparison:i-2026-05-early|17:\\u4ea7\\u54c1ID]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[878_ranked_comparison:i-2026-05-early|17:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[879_ranked_comparison:i-2026-05-early|17:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[880_ranked_comparison:i-2026-05-early|17:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[881_ranked_comparison:i-2026-05-early|17:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[882_ranked_comparison:i-2026-05-early|17:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[883_ranked_comparison:i-2026-05-early|18:\\u4ea7\\u54c1ID]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[884_ranked_comparison:i-2026-05-early|18:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[885_ranked_comparison:i-2026-05-early|18:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[886_ranked_comparison:i-2026-05-early|18:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[887_ranked_comparison:i-2026-05-early|18:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[888_ranked_comparison:i-2026-05-early|18:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[889_ranked_comparison:i-2026-05-early|2:\\u4ea7\\u54c1ID]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[890_ranked_comparison:i-2026-05-early|2:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[891_ranked_comparison:i-2026-05-early|2:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[892_ranked_comparison:i-2026-05-early|2:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[893_ranked_comparison:i-2026-05-early|2:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[894_ranked_comparison:i-2026-05-early|2:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[895_ranked_comparison:i-2026-05-early|3:\\u4ea7\\u54c1ID]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[896_ranked_comparison:i-2026-05-early|3:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[897_ranked_comparison:i-2026-05-early|3:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[898_ranked_comparison:i-2026-05-early|3:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[899_ranked_comparison:i-2026-05-early|3:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[900_ranked_comparison:i-2026-05-early|3:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[901_ranked_comparison:i-2026-05-early|4:\\u4ea7\\u54c1ID]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[902_ranked_comparison:i-2026-05-early|4:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[903_ranked_comparison:i-2026-05-early|4:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[904_ranked_comparison:i-2026-05-early|4:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[905_ranked_comparison:i-2026-05-early|4:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[906_ranked_comparison:i-2026-05-early|4:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[907_ranked_comparison:i-2026-05-early|5:\\u4ea7\\u54c1ID]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[908_ranked_comparison:i-2026-05-early|5:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[909_ranked_comparison:i-2026-05-early|5:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[910_ranked_comparison:i-2026-05-early|5:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[911_ranked_comparison:i-2026-05-early|5:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[912_ranked_comparison:i-2026-05-early|5:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[913_ranked_comparison:i-2026-05-early|6:\\u4ea7\\u54c1ID]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[914_ranked_comparison:i-2026-05-early|6:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[915_ranked_comparison:i-2026-05-early|6:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[916_ranked_comparison:i-2026-05-early|6:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[917_ranked_comparison:i-2026-05-early|6:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[918_ranked_comparison:i-2026-05-early|6:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[919_ranked_comparison:i-2026-05-early|7:\\u4ea7\\u54c1ID]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[920_ranked_comparison:i-2026-05-early|7:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[921_ranked_comparison:i-2026-05-early|7:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[922_ranked_comparison:i-2026-05-early|7:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[923_ranked_comparison:i-2026-05-early|7:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[924_ranked_comparison:i-2026-05-early|7:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[925_ranked_comparison:i-2026-05-early|8:\\u4ea7\\u54c1ID]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[926_ranked_comparison:i-2026-05-early|8:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[927_ranked_comparison:i-2026-05-early|8:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[928_ranked_comparison:i-2026-05-early|8:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[929_ranked_comparison:i-2026-05-early|8:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[930_ranked_comparison:i-2026-05-early|8:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[931_ranked_comparison:i-2026-05-early|9:\\u4ea7\\u54c1ID]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[932_ranked_comparison:i-2026-05-early|9:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[933_ranked_comparison:i-2026-05-early|9:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[934_ranked_comparison:i-2026-05-early|9:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[935_ranked_comparison:i-2026-05-early|9:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[936_ranked_comparison:i-2026-05-early|9:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[937_ranked_comparison:i-2026-05-late|1:\\u4ea7\\u54c1ID]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[938_ranked_comparison:i-2026-05-late|1:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[939_ranked_comparison:i-2026-05-late|1:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[940_ranked_comparison:i-2026-05-late|1:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[941_ranked_comparison:i-2026-05-late|1:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[942_ranked_comparison:i-2026-05-late|1:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[943_ranked_comparison:i-2026-05-late|10:\\u4ea7\\u54c1ID]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[944_ranked_comparison:i-2026-05-late|10:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[945_ranked_comparison:i-2026-05-late|10:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[946_ranked_comparison:i-2026-05-late|10:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[947_ranked_comparison:i-2026-05-late|10:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[948_ranked_comparison:i-2026-05-late|10:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[949_ranked_comparison:i-2026-05-late|11:\\u4ea7\\u54c1ID]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[950_ranked_comparison:i-2026-05-late|11:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[951_ranked_comparison:i-2026-05-late|11:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[952_ranked_comparison:i-2026-05-late|11:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[953_ranked_comparison:i-2026-05-late|11:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[954_ranked_comparison:i-2026-05-late|11:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[955_ranked_comparison:i-2026-05-late|12:\\u4ea7\\u54c1ID]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[956_ranked_comparison:i-2026-05-late|12:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[957_ranked_comparison:i-2026-05-late|12:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[958_ranked_comparison:i-2026-05-late|12:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[959_ranked_comparison:i-2026-05-late|12:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[960_ranked_comparison:i-2026-05-late|12:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[961_ranked_comparison:i-2026-05-late|13:\\u4ea7\\u54c1ID]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[962_ranked_comparison:i-2026-05-late|13:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[963_ranked_comparison:i-2026-05-late|13:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[964_ranked_comparison:i-2026-05-late|13:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[965_ranked_comparison:i-2026-05-late|13:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[966_ranked_comparison:i-2026-05-late|13:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[967_ranked_comparison:i-2026-05-late|14:\\u4ea7\\u54c1ID]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[968_ranked_comparison:i-2026-05-late|14:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[969_ranked_comparison:i-2026-05-late|14:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[970_ranked_comparison:i-2026-05-late|14:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[971_ranked_comparison:i-2026-05-late|14:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[972_ranked_comparison:i-2026-05-late|14:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[973_ranked_comparison:i-2026-05-late|15:\\u4ea7\\u54c1ID]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[974_ranked_comparison:i-2026-05-late|15:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[975_ranked_comparison:i-2026-05-late|15:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[976_ranked_comparison:i-2026-05-late|15:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[977_ranked_comparison:i-2026-05-late|15:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[978_ranked_comparison:i-2026-05-late|15:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[979_ranked_comparison:i-2026-05-late|16:\\u4ea7\\u54c1ID]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[980_ranked_comparison:i-2026-05-late|16:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[981_ranked_comparison:i-2026-05-late|16:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[982_ranked_comparison:i-2026-05-late|16:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[983_ranked_comparison:i-2026-05-late|16:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[984_ranked_comparison:i-2026-05-late|16:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[985_ranked_comparison:i-2026-05-late|17:\\u4ea7\\u54c1ID]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[986_ranked_comparison:i-2026-05-late|17:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[987_ranked_comparison:i-2026-05-late|17:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[988_ranked_comparison:i-2026-05-late|17:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[989_ranked_comparison:i-2026-05-late|17:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[990_ranked_comparison:i-2026-05-late|17:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[991_ranked_comparison:i-2026-05-late|18:\\u4ea7\\u54c1ID]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[992_ranked_comparison:i-2026-05-late|18:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[993_ranked_comparison:i-2026-05-late|18:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[994_ranked_comparison:i-2026-05-late|18:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[995_ranked_comparison:i-2026-05-late|18:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[996_ranked_comparison:i-2026-05-late|18:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[997_ranked_comparison:i-2026-05-late|2:\\u4ea7\\u54c1ID]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[998_ranked_comparison:i-2026-05-late|2:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[999_ranked_comparison:i-2026-05-late|2:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1000_ranked_comparison:i-2026-05-late|2:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1001_ranked_comparison:i-2026-05-late|2:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1002_ranked_comparison:i-2026-05-late|2:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1003_ranked_comparison:i-2026-05-late|3:\\u4ea7\\u54c1ID]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1004_ranked_comparison:i-2026-05-late|3:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1005_ranked_comparison:i-2026-05-late|3:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1006_ranked_comparison:i-2026-05-late|3:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1007_ranked_comparison:i-2026-05-late|3:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1008_ranked_comparison:i-2026-05-late|3:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1009_ranked_comparison:i-2026-05-late|4:\\u4ea7\\u54c1ID]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1010_ranked_comparison:i-2026-05-late|4:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1011_ranked_comparison:i-2026-05-late|4:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1012_ranked_comparison:i-2026-05-late|4:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1013_ranked_comparison:i-2026-05-late|4:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1014_ranked_comparison:i-2026-05-late|4:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1015_ranked_comparison:i-2026-05-late|5:\\u4ea7\\u54c1ID]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1016_ranked_comparison:i-2026-05-late|5:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1017_ranked_comparison:i-2026-05-late|5:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1018_ranked_comparison:i-2026-05-late|5:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1019_ranked_comparison:i-2026-05-late|5:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1020_ranked_comparison:i-2026-05-late|5:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1021_ranked_comparison:i-2026-05-late|6:\\u4ea7\\u54c1ID]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1022_ranked_comparison:i-2026-05-late|6:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1023_ranked_comparison:i-2026-05-late|6:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1024_ranked_comparison:i-2026-05-late|6:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1025_ranked_comparison:i-2026-05-late|6:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1026_ranked_comparison:i-2026-05-late|6:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1027_ranked_comparison:i-2026-05-late|7:\\u4ea7\\u54c1ID]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1028_ranked_comparison:i-2026-05-late|7:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1029_ranked_comparison:i-2026-05-late|7:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1030_ranked_comparison:i-2026-05-late|7:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1031_ranked_comparison:i-2026-05-late|7:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1032_ranked_comparison:i-2026-05-late|7:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1033_ranked_comparison:i-2026-05-late|8:\\u4ea7\\u54c1ID]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1034_ranked_comparison:i-2026-05-late|8:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1035_ranked_comparison:i-2026-05-late|8:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1036_ranked_comparison:i-2026-05-late|8:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1037_ranked_comparison:i-2026-05-late|8:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1038_ranked_comparison:i-2026-05-late|8:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1039_ranked_comparison:i-2026-05-late|9:\\u4ea7\\u54c1ID]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1040_ranked_comparison:i-2026-05-late|9:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1041_ranked_comparison:i-2026-05-late|9:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1042_ranked_comparison:i-2026-05-late|9:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1043_ranked_comparison:i-2026-05-late|9:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1044_ranked_comparison:i-2026-05-late|9:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1045_ranked_comparison:i-2026-06-window|1:\\u4ea7\\u54c1ID]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1046_ranked_comparison:i-2026-06-window|1:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1047_ranked_comparison:i-2026-06-window|1:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1048_ranked_comparison:i-2026-06-window|1:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1049_ranked_comparison:i-2026-06-window|1:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1050_ranked_comparison:i-2026-06-window|1:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1051_ranked_comparison:i-2026-06-window|10:\\u4ea7\\u54c1ID]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1052_ranked_comparison:i-2026-06-window|10:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1053_ranked_comparison:i-2026-06-window|10:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1054_ranked_comparison:i-2026-06-window|10:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1055_ranked_comparison:i-2026-06-window|10:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1056_ranked_comparison:i-2026-06-window|10:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1057_ranked_comparison:i-2026-06-window|11:\\u4ea7\\u54c1ID]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1058_ranked_comparison:i-2026-06-window|11:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1059_ranked_comparison:i-2026-06-window|11:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1060_ranked_comparison:i-2026-06-window|11:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1061_ranked_comparison:i-2026-06-window|11:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1062_ranked_comparison:i-2026-06-window|11:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1063_ranked_comparison:i-2026-06-window|12:\\u4ea7\\u54c1ID]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1064_ranked_comparison:i-2026-06-window|12:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1065_ranked_comparison:i-2026-06-window|12:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1066_ranked_comparison:i-2026-06-window|12:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1067_ranked_comparison:i-2026-06-window|12:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1068_ranked_comparison:i-2026-06-window|12:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1069_ranked_comparison:i-2026-06-window|13:\\u4ea7\\u54c1ID]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1070_ranked_comparison:i-2026-06-window|13:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1071_ranked_comparison:i-2026-06-window|13:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1072_ranked_comparison:i-2026-06-window|13:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1073_ranked_comparison:i-2026-06-window|13:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1074_ranked_comparison:i-2026-06-window|13:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1075_ranked_comparison:i-2026-06-window|14:\\u4ea7\\u54c1ID]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1076_ranked_comparison:i-2026-06-window|14:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1077_ranked_comparison:i-2026-06-window|14:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1078_ranked_comparison:i-2026-06-window|14:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1079_ranked_comparison:i-2026-06-window|14:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1080_ranked_comparison:i-2026-06-window|14:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1081_ranked_comparison:i-2026-06-window|15:\\u4ea7\\u54c1ID]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1082_ranked_comparison:i-2026-06-window|15:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1083_ranked_comparison:i-2026-06-window|15:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1084_ranked_comparison:i-2026-06-window|15:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1085_ranked_comparison:i-2026-06-window|15:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1086_ranked_comparison:i-2026-06-window|15:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1087_ranked_comparison:i-2026-06-window|16:\\u4ea7\\u54c1ID]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1088_ranked_comparison:i-2026-06-window|16:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1089_ranked_comparison:i-2026-06-window|16:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1090_ranked_comparison:i-2026-06-window|16:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1091_ranked_comparison:i-2026-06-window|16:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1092_ranked_comparison:i-2026-06-window|16:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1093_ranked_comparison:i-2026-06-window|17:\\u4ea7\\u54c1ID]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1094_ranked_comparison:i-2026-06-window|17:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1095_ranked_comparison:i-2026-06-window|17:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1096_ranked_comparison:i-2026-06-window|17:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1097_ranked_comparison:i-2026-06-window|17:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1098_ranked_comparison:i-2026-06-window|17:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1099_ranked_comparison:i-2026-06-window|18:\\u4ea7\\u54c1ID]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1100_ranked_comparison:i-2026-06-window|18:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1101_ranked_comparison:i-2026-06-window|18:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1102_ranked_comparison:i-2026-06-window|18:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1103_ranked_comparison:i-2026-06-window|18:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1104_ranked_comparison:i-2026-06-window|18:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1105_ranked_comparison:i-2026-06-window|2:\\u4ea7\\u54c1ID]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1106_ranked_comparison:i-2026-06-window|2:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1107_ranked_comparison:i-2026-06-window|2:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1108_ranked_comparison:i-2026-06-window|2:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1109_ranked_comparison:i-2026-06-window|2:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1110_ranked_comparison:i-2026-06-window|2:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1111_ranked_comparison:i-2026-06-window|3:\\u4ea7\\u54c1ID]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1112_ranked_comparison:i-2026-06-window|3:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1113_ranked_comparison:i-2026-06-window|3:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1114_ranked_comparison:i-2026-06-window|3:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1115_ranked_comparison:i-2026-06-window|3:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1116_ranked_comparison:i-2026-06-window|3:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1117_ranked_comparison:i-2026-06-window|4:\\u4ea7\\u54c1ID]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1118_ranked_comparison:i-2026-06-window|4:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1119_ranked_comparison:i-2026-06-window|4:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1120_ranked_comparison:i-2026-06-window|4:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1121_ranked_comparison:i-2026-06-window|4:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1122_ranked_comparison:i-2026-06-window|4:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1123_ranked_comparison:i-2026-06-window|5:\\u4ea7\\u54c1ID]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1124_ranked_comparison:i-2026-06-window|5:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1125_ranked_comparison:i-2026-06-window|5:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1126_ranked_comparison:i-2026-06-window|5:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1127_ranked_comparison:i-2026-06-window|5:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1128_ranked_comparison:i-2026-06-window|5:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1129_ranked_comparison:i-2026-06-window|6:\\u4ea7\\u54c1ID]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1130_ranked_comparison:i-2026-06-window|6:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1131_ranked_comparison:i-2026-06-window|6:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1132_ranked_comparison:i-2026-06-window|6:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1133_ranked_comparison:i-2026-06-window|6:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1134_ranked_comparison:i-2026-06-window|6:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1135_ranked_comparison:i-2026-06-window|7:\\u4ea7\\u54c1ID]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1136_ranked_comparison:i-2026-06-window|7:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1137_ranked_comparison:i-2026-06-window|7:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1138_ranked_comparison:i-2026-06-window|7:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1139_ranked_comparison:i-2026-06-window|7:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1140_ranked_comparison:i-2026-06-window|7:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1141_ranked_comparison:i-2026-06-window|8:\\u4ea7\\u54c1ID]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1142_ranked_comparison:i-2026-06-window|8:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1143_ranked_comparison:i-2026-06-window|8:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1144_ranked_comparison:i-2026-06-window|8:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1145_ranked_comparison:i-2026-06-window|8:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1146_ranked_comparison:i-2026-06-window|8:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1147_ranked_comparison:i-2026-06-window|9:\\u4ea7\\u54c1ID]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1148_ranked_comparison:i-2026-06-window|9:\\u8d44\\u4ea7\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1149_ranked_comparison:i-2026-06-window|9:\\u5c55\\u793a\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1150_ranked_comparison:i-2026-06-window|9:interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1151_ranked_comparison:i-2026-06-window|9:start_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1152_ranked_comparison:i-2026-06-window|9:end_observation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1153_summary_row_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1154_summary_key_recall]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1155_summary_key_precision]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1156_summary:i-2026-05-early|all:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1157_summary:i-2026-05-early|\\u57fa\\u91d1:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1158_summary:i-2026-05-early|\\u80a1\\u7968:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1159_summary:i-2026-05-late|all:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1160_summary:i-2026-05-late|\\u57fa\\u91d1:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1161_summary:i-2026-05-late|\\u80a1\\u7968:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1162_summary:i-2026-06-window|all:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1163_summary:i-2026-06-window|\\u57fa\\u91d1:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1164_summary:i-2026-06-window|\\u80a1\\u7968:key_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1165_summary:i-2026-05-early|all:active_product_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1166_summary:i-2026-05-early|all:valid_return_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1167_summary:i-2026-05-early|all:exception_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1168_summary:i-2026-05-early|all:avg_interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1169_summary:i-2026-05-early|all:top_product_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1170_summary:i-2026-05-early|all:exception_breakdown]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1171_summary:i-2026-05-early|\\u57fa\\u91d1:active_product_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1172_summary:i-2026-05-early|\\u57fa\\u91d1:valid_return_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1173_summary:i-2026-05-early|\\u57fa\\u91d1:exception_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1174_summary:i-2026-05-early|\\u57fa\\u91d1:avg_interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1175_summary:i-2026-05-early|\\u57fa\\u91d1:top_product_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1176_summary:i-2026-05-early|\\u57fa\\u91d1:exception_breakdown]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1177_summary:i-2026-05-early|\\u80a1\\u7968:active_product_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1178_summary:i-2026-05-early|\\u80a1\\u7968:valid_return_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1179_summary:i-2026-05-early|\\u80a1\\u7968:exception_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1180_summary:i-2026-05-early|\\u80a1\\u7968:avg_interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1181_summary:i-2026-05-early|\\u80a1\\u7968:top_product_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1182_summary:i-2026-05-early|\\u80a1\\u7968:exception_breakdown]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1183_summary:i-2026-05-late|all:active_product_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1184_summary:i-2026-05-late|all:valid_return_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1185_summary:i-2026-05-late|all:exception_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1186_summary:i-2026-05-late|all:avg_interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1187_summary:i-2026-05-late|all:top_product_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1188_summary:i-2026-05-late|all:exception_breakdown]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1189_summary:i-2026-05-late|\\u57fa\\u91d1:active_product_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1190_summary:i-2026-05-late|\\u57fa\\u91d1:valid_return_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1191_summary:i-2026-05-late|\\u57fa\\u91d1:exception_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1192_summary:i-2026-05-late|\\u57fa\\u91d1:avg_interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1193_summary:i-2026-05-late|\\u57fa\\u91d1:top_product_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1194_summary:i-2026-05-late|\\u57fa\\u91d1:exception_breakdown]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1195_summary:i-2026-05-late|\\u80a1\\u7968:active_product_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1196_summary:i-2026-05-late|\\u80a1\\u7968:valid_return_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1197_summary:i-2026-05-late|\\u80a1\\u7968:exception_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1198_summary:i-2026-05-late|\\u80a1\\u7968:avg_interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1199_summary:i-2026-05-late|\\u80a1\\u7968:top_product_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1200_summary:i-2026-05-late|\\u80a1\\u7968:exception_breakdown]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1201_summary:i-2026-06-window|all:active_product_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1202_summary:i-2026-06-window|all:valid_return_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1203_summary:i-2026-06-window|all:exception_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1204_summary:i-2026-06-window|all:avg_interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1205_summary:i-2026-06-window|all:top_product_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1206_summary:i-2026-06-window|all:exception_breakdown]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1207_summary:i-2026-06-window|\\u57fa\\u91d1:active_product_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1208_summary:i-2026-06-window|\\u57fa\\u91d1:valid_return_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1209_summary:i-2026-06-window|\\u57fa\\u91d1:exception_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1210_summary:i-2026-06-window|\\u57fa\\u91d1:avg_interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1211_summary:i-2026-06-window|\\u57fa\\u91d1:top_product_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1212_summary:i-2026-06-window|\\u57fa\\u91d1:exception_breakdown]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1213_summary:i-2026-06-window|\\u80a1\\u7968:active_product_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1214_summary:i-2026-06-window|\\u80a1\\u7968:valid_return_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1215_summary:i-2026-06-window|\\u80a1\\u7968:exception_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1216_summary:i-2026-06-window|\\u80a1\\u7968:avg_interval_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1217_summary:i-2026-06-window|\\u80a1\\u7968:top_product_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1218_summary:i-2026-06-window|\\u80a1\\u7968:exception_breakdown]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1219_detail_product_universe_no_extra_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1220_aligned_and_exception_are_disjoint]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1221_semantic_rank_order:I-2026-05-early]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1222_semantic_rank_order:I-2026-05-late]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1223_semantic_rank_order:I-2026-06-window]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1224_ranked_comparison_matches_aligned_ranks]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1225_semantic_summary_valid_count:I-2026-05-early:\\u80a1\\u7968]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1226_semantic_summary_exception_count:I-2026-05-early:\\u80a1\\u7968]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1227_semantic_summary_active_count:I-2026-05-early:\\u80a1\\u7968]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1228_semantic_summary_valid_count:I-2026-05-early:\\u57fa\\u91d1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1229_semantic_summary_exception_count:I-2026-05-early:\\u57fa\\u91d1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1230_semantic_summary_active_count:I-2026-05-early:\\u57fa\\u91d1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1231_semantic_summary_valid_count:I-2026-05-early:all]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1232_semantic_summary_exception_count:I-2026-05-early:all]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1233_semantic_summary_active_count:I-2026-05-early:all]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1234_semantic_summary_valid_count:I-2026-05-late:\\u80a1\\u7968]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1235_semantic_summary_exception_count:I-2026-05-late:\\u80a1\\u7968]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1236_semantic_summary_active_count:I-2026-05-late:\\u80a1\\u7968]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1237_semantic_summary_valid_count:I-2026-05-late:\\u57fa\\u91d1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1238_semantic_summary_exception_count:I-2026-05-late:\\u57fa\\u91d1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1239_semantic_summary_active_count:I-2026-05-late:\\u57fa\\u91d1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1240_semantic_summary_valid_count:I-2026-05-late:all]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1241_semantic_summary_exception_count:I-2026-05-late:all]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1242_semantic_summary_active_count:I-2026-05-late:all]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1243_semantic_summary_valid_count:I-2026-06-window:\\u80a1\\u7968]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1244_semantic_summary_exception_count:I-2026-06-window:\\u80a1\\u7968]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1245_semantic_summary_active_count:I-2026-06-window:\\u80a1\\u7968]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1246_semantic_summary_valid_count:I-2026-06-window:\\u57fa\\u91d1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1247_semantic_summary_exception_count:I-2026-06-window:\\u57fa\\u91d1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1248_semantic_summary_active_count:I-2026-06-window:\\u57fa\\u91d1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1249_semantic_summary_valid_count:I-2026-06-window:all]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1250_semantic_summary_exception_count:I-2026-06-window:all]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[1251_semantic_summary_active_count:I-2026-06-window:all]",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "verifier": "original_pytest_path_relocated"
+}

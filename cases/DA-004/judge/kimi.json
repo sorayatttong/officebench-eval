@@ -1,0 +1,88 @@
+{
+  "case": "DA-004",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "02179671386968653be608fb42af69c31bb7130ac66706cd1e283",
+  "submission_sha256": "ed88fbb7a7b44469810c530c5007803f95753b377c097f8242d5d5e254129f3c",
+  "elapsed_seconds": 52.165,
+  "usage": {
+    "completion_tokens": 1388,
+    "prompt_tokens": 39613,
+    "total_tokens": 41001,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "expanded_exception_summary_has_category_breakdown",
+      "verdict": "pass",
+      "location": "output/result.xlsx 工作表「出库盘亏」「效期预警」「其他」的表名及 A1:J1 表头、各明细行",
+      "reason": "交付按「出库盘亏」「效期预警」「其他」三个工作表区分库存变动非正、效期预警及剩余记录，且明细保留 STOCK_CHANGE、EXPIRY_ALERT_MONTHS、DRUG_CLASS、VENDOR、CHANNEL 等字段，可据表名和字段人工归组、理解不同分流原因；并非只有一个无差别计数。"
+    },
+    {
+      "id": "expanded_source_population_is_named",
+      "verdict": "pass",
+      "location": "output/result.xlsx 三个工作表 A 列 RECORD_ID 与 J 列 RECORD_DATE；首行分别为「出库盘亏」A2、「效期预警」A2、「其他」A2，末行分别为「出库盘亏」A61、「效期预警」A201、「其他」A41",
+      "reason": "输出通过逐条药品出入库记录编号和记录日期界定来源总体，编号连续覆盖 RX-202602-20001 至 RX-202604-20300 所代表的记录序列，并按规则分到三个工作表，没有把无关来源混入可见范围。"
+    },
+    {
+      "id": "expanded_summary_is_reconcilable_to_details",
+      "verdict": "pass",
+      "location": "output/result.xlsx 工作表「出库盘亏」A2:J61、「效期预警」A2:J201、「其他」A2:J41",
+      "reason": "本交付没有另设汇总数字，工作表名称本身就是记录类别，且每类均有带 RECORD_ID 的完整明细可回溯；三个可见边界分别为 60、200、40 条数据行，合计 300 条，与原始材料第 2—301 行的 300 条记录边界一致，可按编号逐类核对。"
+    },
+    {
+      "id": "artifact_contains_task_specific_evidence_not_placeholders",
+      "verdict": "pass",
+      "location": "output/result.xlsx「出库盘亏」A2:J61、「效期预警」A2:J201、「其他」A2:J41",
+      "reason": "工作簿填入了具体药品名称、记录编号、批号、库存变动量、效期预警月数、供应商、采购渠道、仓库和日期等任务数据，例如「效期预警」A2:J2 为 RX-202602-20061、B01、830、2 个月等，不是空表、占位符或通用说明。"
+    },
+    {
+      "id": "categories_and_exceptions_visible",
+      "verdict": "pass",
+      "location": "output/result.xlsx 工作表「出库盘亏」「效期预警」「其他」及各自 A1:J1 表头",
+      "reason": "三个工作表直接展示拆分类别，且保留分类所需原始字段；库存变动量为负的记录集中在「出库盘亏」，其余符合预警条件的记录集中在「效期预警」，剩余记录单列「其他」，没有将不同类别静默混在主表中。"
+    },
+    {
+      "id": "deliverable_is_clean_table",
+      "verdict": "pass",
+      "location": "output/result.xlsx 三个工作表的 A1:J1 表头及全部可见数据区域",
+      "reason": "交付为规范的十列表格，字段名清晰、记录逐行排列；可见内容均为药品出入库数据，没有调试日志、操作过程叙述或助手自我评论。表头实色填充不影响表格交付的整洁性。"
+    },
+    {
+      "id": "expanded_canonical_labels_or_mapping_exist",
+      "verdict": "pass",
+      "location": "output/result.xlsx 工作表名「出库盘亏」「效期预警」「其他」及 A1:J1 原始字段名",
+      "reason": "重要分流标签稳定且与题面顺序和含义对应：「出库盘亏」对应库存变动量非正，「效期预警」对应第二优先级规则，「其他」对应剩余记录；明细仍使用统一的 DRUG_CLASS、CHANNEL、VENDOR 等原始字段，没有另造含义不明的同义状态码。"
+    },
+    {
+      "id": "priority_bucket_rule_basis_is_visible",
+      "verdict": "pass",
+      "location": "output/result.xlsx「效期预警」C、E、F、G、H 列；对照「其他」A2:J41",
+      "reason": "「效期预警」逐行保留药品分类码、库存变动量、效期预警月数、供应商和采购渠道，足以核验分类码、供应商关键词及采购渠道规则；「其他」也保留同组字段，可解释相似记录为何未进入优先表。例如「其他」第 4 行 RX-202601-20263 的 F4=9、C4=J01、G4=石药集团、H4=集采直供，与精确「集采」条件不同，排除依据可见。"
+    },
+    {
+      "id": "residual_inventory_bucket_is_not_treated_as_unexplained_exception",
+      "verdict": "pass",
+      "location": "output/result.xlsx 工作表「其他」A1:J41",
+      "reason": "第三表明确命名为「其他」，保留 RECORD_ID 至 RECORD_DATE 的全部原始字段，可据库存变动量、效期月数、分类码、供应商和渠道审计其未进入前两类的原因；未被折叠成无依据的「未知」或「人工复核」异常桶。"
+    },
+    {
+      "id": "workbook_is_inventory_split",
+      "verdict": "pass",
+      "location": "output/result.xlsx 工作表「出库盘亏」「效期预警」「其他」及 A1:J1 表头",
+      "reason": "工作簿内容完全围绕药品出入库明细拆分，包含药品、批号、库存变动、效期、供应商、渠道、仓库和日期等结构化字段，并按三个类别输出，属于数据表交付而非文字笔记。"
+    },
+    {
+      "id": "expanded_zero_values_are_disambiguated",
+      "verdict": "pass",
+      "location": "output/result.xlsx「效期预警」F 列及「其他」F 列；例如「效期预警」F3=0、「其他」F2=0，配合 E、C、G、H 列",
+      "reason": "EXPIRY_ALERT_MONTHS 是原始材料中的数值型效期预警月数字段，0 在该字段中本身可表示真实的零月预警值，并非用 0 代替空白或缺失的派生状态；这些行仍保留库存变动、分类码、供应商和渠道等上下文，且按题面“不到3个月”规则进入相应表，没有把空值、 n/a 与零混编的可见证据。"
+    }
+  ]
+}

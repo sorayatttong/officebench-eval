@@ -1,0 +1,18 @@
+{
+  "id": "pdfc_007",
+  "group": "docops",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/pdfc_007_delete_superseded_page_and_refresh_theme_seed.pdf": "2adfd31edb9a1ef8385e0d9c93c020d63d85ee5a8dba2e02d91e5f3257db7cd8"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 1,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 4.056
+}

@@ -1,0 +1,23 @@
+{
+ "role": "duplicate_rule_diagnostic_only",
+ "rubrics": [
+  {
+   "id": "E2-043-R01",
+   "dimension": "准确性",
+   "use": "原要求复核｜不重复计分",
+   "artifact_refs": "input.docx（原件）↔ edited.docx（交付件）：第 1 张表第 1 行第 3 列",
+   "question": "第 1 张表第 1 行第 3 列是否仅按要求改了目标表头？",
+   "pass_criteria": [
+    "原表对应表头显示题面要求名称；原数据行、表结构和非目标文字保留。"
+   ],
+   "fail_criteria": [
+    "改错列或表、表头文字不符、只改正文没有改表，或改动数据行。"
+   ],
+   "basis": [
+    "The evaluation team wants the table header to show the unit. Change only 'Completion rate' to 'Completion rate (%)', leaving the figures and text unchanged."
+   ]
+  }
+ ],
+ "clipped": [],
+ "missing": []
+}

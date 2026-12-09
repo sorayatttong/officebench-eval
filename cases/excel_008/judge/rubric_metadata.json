@@ -1,0 +1,38 @@
+{
+  "role": "candidate",
+  "rubrics": [
+    {
+      "id": "excel_008-J01",
+      "dimension": "准确性",
+      "use": "语义补评候选｜试跑用，暂不纳入总分",
+      "artifact_refs": "Status Draft!B8；源单元格；需定位原件与交付证据",
+      "question": "是否满足以下可核实的内容要求：B8 的替换保留对进度仍不确定的含义，不新增确认日期、承诺或确定性表述？",
+      "pass_criteria": [
+        "B8 的替换保留对进度仍不确定的含义，不新增确认日期、承诺或确定性表述。"
+      ],
+      "fail_criteria": [
+        "把不确定状态写成已确认或兑现承诺、删掉风险信号，或引入原文不支持的进度结论。"
+      ],
+      "basis": [
+        "https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/atomic__excel_008_client_update_editing_seed/instruction.md"
+      ]
+    },
+    {
+      "id": "excel_008-J02",
+      "dimension": "专业性",
+      "use": "语义补评候选｜试跑用，暂不纳入总分",
+      "artifact_refs": "Status Draft!B8；源单元格；需定位原件与交付证据",
+      "question": "是否满足以下可核实的内容要求：语言适合对外沟通，以中性事实表述进度风险？",
+      "pass_criteria": [
+        "语言适合对外沟通，以中性事实表述进度风险。"
+      ],
+      "fail_criteria": [
+        "仍以指责或情绪化语言归咎，或用回避性措辞让客户无法判断进度风险。"
+      ],
+      "basis": [
+        "https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/atomic__excel_008_client_update_editing_seed/instruction.md"
+      ]
+    }
+  ],
+  "excluded_workspace_process_points": false
+}

@@ -1,0 +1,5 @@
+{
+  "status": "fail",
+  "log": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/var/folders/3y/8chyvg8x3jb80qq5nmc2tgwh0000gn/T/officebench-docops-vnbyy0lt/test_outputs.py\", line 33, in test_semantic_verifier\n    verify_task()\n  File \"/var/folders/3y/8chyvg8x3jb80qq5nmc2tgwh0000gn/T/officebench-docops-vnbyy0lt/test_outputs.py\", line 22, in verify_task\n    require_regex(text, r'^final rule\\s*:\\s*.*finance approval.*(required|recorded|must still be recorded).*$', TASK_ID)\n  File \"/var/folders/3y/8chyvg8x3jb80qq5nmc2tgwh0000gn/T/officebench-docops-vnbyy0lt/verifier_utils.py\", line 59, in require_regex\n    assert re.search(pattern, text, re.IGNORECASE | re.DOTALL | re.MULTILINE), (\nAssertionError: word_008: expected pattern not found: ^final rule\\s*:\\s*.*finance approval.*(required|recorded|must still be recorded).*$\n",
+  "native_assertion_bundle": true
+}

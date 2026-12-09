@@ -1,0 +1,28 @@
+{
+ "case": "L4-078",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "02179671617184998fa0f11e06a674c516453f451069c5f837bfc",
+ "submission_sha256": "e4ad91760c1f55eba36f988404aa3327103f82105130b74299c0bfd007a83d8a",
+ "elapsed_seconds": 17.952,
+ "usage": {
+  "completion_tokens": 404,
+  "prompt_tokens": 10372,
+  "total_tokens": 10776,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "L4-078-J01",
+   "verdict": "pass",
+   "location": "修订稿 /root/submission/docops_v2_l4_078_word_xlsx_manuscript_citation_crossref_cleanup_revised_manuscript.docx 第5、7、9、11、13-17行；核对表 /root/submission/docops_v2_l4_078_word_xlsx_manuscript_citation_crossref_cleanup_audit_workbook.xlsx 的 Citation_Map!A2:K6、InText_Citations!A2:H6、Reference_List!A2:F6、Crossref_Map!A2:K7、Checks!A2:F11",
+   "reason": "题面要求将作者—年份引文按首次出现顺序改为数字 Vancouver 引文、按新顺序重建参考文献、修正图表交叉引用并删除 Supplementary Figure S1 正文调用，同时要求核对表能区分已修复与待核对事项。修订稿第5、7、9、11行的 [1]—[5] 分别对应 Citation_Map 的 NGUYEN2022、ROMERO2021、TURNER2020、LI2023、OSEI2022，且 Reference_List 通过公式回查同一 Reference_Library 来源，顺序与修订稿第13-17条参考文献一致；InText_Citations 逐条记录原调用、修订调用及稿件核验状态。修订稿第9行已改为 Figure 1 和 Table 1，第11行已删除 Supplementary Figure S1 调用，与 Crossref_Map 第4、6、7行的重编号或删除记录一致。Checks 以 Expected、Actual、Status 及 Pass/Review 公式区分通过与待复核，Crossref_Map 和 Citation_Map 也设有 Status/Reviewer Decision；未发现标为已修复而稿件仍指向错误目标或来源错配的情况。"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+  "case": "WS-358",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "items": [
+    {
+      "id": "WS-358-J13",
+      "verdict": "pass",
+      "location": "待办事项.csv 第2-27行来源文件列，对照 总结报告_2686.csv 第2-20行与 人员清单_7079.csv 第2-20行",
+      "reason": "逐条核对来源文件列标识均正确：如第2行吴九会议备注363确出自总结报告_2686.csv第7行；第3行赵六审批备注624出自人员清单_7079.csv第12行；第4行黄欢备注263出自总结报告第4行；第5行李四备注504出自人员清单第5行；第8行郑十备注493出自人员清单第16行；第13行孙七备注467出自人员清单第10行；第26行张三备注501出自人员清单第20行；第27行陈芳备注300出自总结报告第11行。抽查各条部门、日期、人员、事项、备注与所标来源文件中的原始记录一致，未发现来源标识错误。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 235,
+    "prompt_tokens": 2624,
+    "total_tokens": 2859,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "elapsed_seconds": 10.017,
+  "attempts": []
+}

@@ -1,0 +1,26 @@
+{
+  "case": "WS-363",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "items": [
+    {
+      "id": "WS-363-J05",
+      "verdict": "pass",
+      "location": "交付《LLM个性化记忆综述.pdf》第6页第2.2节“MemRewardBench：把记忆过程变成可判别的对象”的研究问题段；对应原始材料《2601.11969v2.pdf》第1页摘要及第1—2页引言。",
+      "reason": "题面要求为每篇论文撰写包括研究问题、方法、主要发现的摘要，本评分点进一步要求说明该基准的首创性。交付在第6页明确写道：“已有基准评的是‘LLM 的记忆好不好’，而他们评的是‘RM 有没有资格评判记忆’——评估对象上移了一层。”这准确转述了原文摘要“the first benchmark to systematically study the ability of RMs to evaluate long-term memory management processes”，以及引言“we are the first to shift the focus toward benchmarking the RMs themselves”。虽未逐字写出“第一个”，但已通过已有基准与本文评估对象的对照清楚表达了这一首创定位，故判为通过。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 228,
+    "prompt_tokens": 48520,
+    "total_tokens": 48748,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "elapsed_seconds": 10.487,
+  "attempts": []
+}

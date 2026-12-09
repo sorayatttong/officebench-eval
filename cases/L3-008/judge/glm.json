@@ -1,0 +1,28 @@
+{
+  "case": "L3-008",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718374255359db854caeb7990039c08834b9363f38f8b53",
+  "submission_sha256": "56779e5c3b88a2d008ff5db20302ffdc176aab995ddd6265f81f8276ae79c21f",
+  "elapsed_seconds": 6.818,
+  "usage": {
+    "completion_tokens": 263,
+    "prompt_tokens": 4829,
+    "total_tokens": 5092,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 90
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L3-008-R01",
+      "verdict": "fail",
+      "location": "交付件第1-4行（标题与目录区）及全文",
+      "reason": "题面要求将发布页眉规范化为“Northbank Mobility Pilot | Public Board Packet 2026-11-04”并包含页码页脚，但交付件第2行仅为“City Mobility Office | Public release for board review | Packet date 2026-11-04”，全文未见规范页眉文本，也无页码页脚证据；此外无法从提取内容确认存在真实Word TOC域（仅有静态目录文本）。其余项（章节顺序、内部材料清除、表格重建、差异计算含总计行、附录分页说明）基本符合，但页眉/页脚规范化这一明确要求未落实。"
+    }
+  ]
+}

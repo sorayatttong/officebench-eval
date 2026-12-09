@@ -1,0 +1,18 @@
+{
+  "id": "pdf_006",
+  "group": "docops",
+  "scene": "智能写作",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/pdf_006_management_summary_generation_seed.pdf": "c2a44ade6183cd8b2249fe8f3c30c42f08a0f7d61c72f7613644e002b219b8b3"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 0,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 4.298
+}

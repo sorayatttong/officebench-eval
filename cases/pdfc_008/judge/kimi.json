@@ -1,0 +1,28 @@
+{
+ "case": "pdfc_008",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "0217967162017732d028257773b48b117f8c4bedc94f46bb3a6c1",
+ "submission_sha256": "d998fc4f19e5bcee2f5cafbc5d73e18b8cb385c3f42b802f678ed70a6b78cf2f",
+ "elapsed_seconds": 5.172,
+ "usage": {
+  "completion_tokens": 198,
+  "prompt_tokens": 1105,
+  "total_tokens": 1303,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "pdfc_008-J01",
+   "verdict": "pass",
+   "location": "交付件 /root/submission/pdfc_008_reorder_pages_and_add_cover_summary_seed.pdf 第1页 Management Summary（Permit: delayed；Supplier: backlog；Staffing: constrained），并对照第2页 Findings、第3页 Recommendations、第4页 Appendix；原件同名 PDF 第2页 Scope 与第4页 Findings",
+   "reason": "题面要求重排为 Scope -> Findings -> Recommendations -> Appendix，并在封面摘要框按序填写 Permit、Supplier、Staffing 三行。交付件第1页为 Scope，其摘要的许可延误、供应商积压、人员受限均与第2页 Findings 正文一致，且后续 Recommendations、Appendix 保留各自内容；未把后移的局部内容冒充全报告结论，也未出现摘要与正文冲突。"
+  }
+ ]
+}

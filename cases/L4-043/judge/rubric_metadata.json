@@ -1,0 +1,22 @@
+{
+ "role": "candidate",
+ "rubrics": [
+  {
+   "id": "L4-043-J01",
+   "dimension": "逻辑性",
+   "use": "语义补评候选｜试跑用，暂不纳入总分",
+   "artifact_refs": "公开审计 deck、CAPA Tracker、Evidence Readiness 与公开范围说明；需定位原件与交付证据",
+   "question": "是否满足以下可核实的内容要求：公开条目在 deck 和 tracker 的状态、责任归属一致；内部条目保留在内部证据链，未纳入公开叙述？",
+   "pass_criteria": [
+    "公开条目在 deck 和 tracker 的状态、责任归属一致；内部条目保留在内部证据链，未纳入公开叙述。"
+   ],
+   "fail_criteria": [
+    "公共状态错配、同 ID 两处不同状态，或通过公开页注释、矩阵或说明带出内部条目。"
+   ],
+   "basis": [
+    "https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/docops_v2_l4_043_xlsx_ppt_capa_audit_response_pack/instruction.md"
+   ]
+  }
+ ],
+ "clipped": []
+}

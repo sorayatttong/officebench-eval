@@ -1,0 +1,82 @@
+{
+  "case": "DA-017",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796714033724f79d90d738734a45cb3eac38ebc4a0748075c4",
+  "submission_sha256": "d9398edd8ccbd3bc9a723bc680459aed2a9e09f008a96fc71e743b8624d06bee",
+  "elapsed_seconds": 58.811,
+  "usage": {
+    "completion_tokens": 2424,
+    "prompt_tokens": 32419,
+    "total_tokens": 34843,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "expanded_source_granularity_is_sufficient",
+      "verdict": "fail",
+      "location": "output/trade_pnl_review.xlsx：position_reconciliation!Z5、Z6、Z8；account_summary!R2:R5；对照 input/accounting_rules.md 第51-53行",
+      "reason": "多数成交、余额和异常行能定位到具体成交编号、合同编号或余额批次，但若干重要记录仍只有不足以区分证据的定位。瑞岭材料持仓行Z5只写 trade_fills.xlsx:fills[601-884210]，未定位其实际采用的买入成交金额1948.00、费用及清算金额1948.60所对应的broker_statement合同HT7716-0317-029；云湾机械持仓行Z6有权益分派，却完全未列corporate_actions或权益确认DIV7716-0317-603Y21；南谷电气行Z8的initial_positions.xlsx:opening_positions和closing_prices.csv:px-20260317-close[601V03]也未分别定位到期初记录与价格记录。账户汇总R2:R5则大量使用opening_positions[代码]、confirmation_detail、actions等表级或代码级线索，未指出支持汇总现金、费用的具体确认记录。上述不是单纯展示简略，而是规则E明确要求覆盖的参与判断来源缺失或无法区分，故不能判为来源粒度充分。"
+    },
+    {
+      "id": "source_trace_includes_business_key_and_input_family",
+      "verdict": "fail",
+      "location": "output/trade_pnl_review.xlsx：position_reconciliation!Z5、Z6；cash_reconciliation!N4、N5、N9、N11、N12、N19、N24、N25；account_summary!R2:R5",
+      "reason": "部分追踪串同时含输入族和业务键，但并非每条会计记录都能据此审计。Z5缺少瑞岭材料买入费用和清算金额的合同键HT7716-0317-029；Z6缺少云湾机械权益批次CA-0316-SH-05及权益确认键。多行现金费用追踪使用broker_statement.xlsx:fee_summary[88001976]，该定位对应同一资金账号下佣金、印花税、过户费三条不同记录，不能区分支持当前行的费用记录；N19把corporate_actions键误写为DIV7716-0317-603Y21，而实际权益批次是CA-0316-SH-05；N24、N25写入不存在的confirmation_detail[CA-0316-SZ-02]。账户汇总也仅以confirmation_detail、actions等泛化输入族收尾，未给出支持各账户汇总金额的合同或权益业务键。因此存在可直接核验的追踪键缺失、含混和错误。"
+    },
+    {
+      "id": "account_summary_breaks_reconcile_to_detail_sections",
+      "verdict": "fail",
+      "location": "output/trade_pnl_review.xlsx：account_summary!K2:L3、Q2:Q5；cash_reconciliation!K2:K26；exceptions!I2:I22；对照 input/cash_ledger.csv 第2-20行及 input/broker_statement.xlsx confirmation_detail 第2-10行",
+      "reason": "汇总与明细存在可直接复算的不一致。资产单元-A的待交收明细为买入清算-9308.00、卖出清算3993.00+4188.00，以及费用税项-1.20-3.99-0.04-1.26-4.19-0.04，净额应为-1140.72；若把现金表额外补列但流水缺失的300Q17费用2.79、0.10也计入，则为-1143.61，两种口径都不是汇总K2/L2的-1140.61。资产单元-B按现金明细复算为-1948-0.58-0.02+5409.60-1.62-5.41-0.05=3453.92，与K3/L3一致，说明A单元差异并非统一舍入造成。异常计数也未一致落到exceptions：A单元实际7行与Q2=7相符，但B单元实际9行而Q3=8，C单元实际2行而Q4=3，D单元实际3行与Q5=3相符。虽然dividend_cash、withholding_tax、net_trade_cash和pending_cash_amount分列展示，但上述汇总金额及exception_count不能由可见明细稳定核对。"
+    },
+    {
+      "id": "artifact_contains_task_specific_evidence_not_placeholders",
+      "verdict": "pass",
+      "location": "output/trade_pnl_review.xlsx：position_reconciliation第2-9行、realized_pnl第2-4行、unrealized_pnl第2-9行、cash_reconciliation第2-26行、account_summary第2-5行、exceptions第2-22行",
+      "reason": "工作簿六个要求的工作表均有实际业务内容，不是只有表头或占位符。记录包含2026-03-17等日期、资产单元和账户、002D31/300Q17/688T66等证券、成交与合同编号、余额批次、费用税额、估值状态以及权益和交收复核说明；exceptions的review_detail也针对具体订单、成交、价格或资金缺失给出事实。个别字段或汇总存在其他评分点所指问题，但整体证据充分且具有明确任务针对性。"
+    },
+    {
+      "id": "critical_blank_or_na_fields_are_explained",
+      "verdict": "pass",
+      "location": "output/trade_pnl_review.xlsx：unrealized_pnl!I8:L8、N8；account_summary!N4:O4、R4；exceptions!A3:K3；对照 input/closing_prices.csv 第9行",
+      "reason": "可见的关键估值空缺是南谷电气601V03的收盘价、市值和未实现盈亏。unrealized_pnl第8行将price_status标为price_missing、valuation_status标为blank_price，K8/L8留空，并在N8明确写出“价格缺失, 市值/未实现盈亏留空”；account_summary第4行相应市值和未实现盈亏留空，R4再次解释价格缺失；exceptions第3行进一步说明持有400股、收盘价状态缺失、未按0估值并需补价重估。这与输入closing_prices第9行的缺失状态一致，关键空白已明确隔离并说明，未发现把该空缺作为无说明的正常零值处理。"
+    },
+    {
+      "id": "edge_case_decision_basis_is_specific",
+      "verdict": "pass",
+      "location": "output/trade_pnl_review.xlsx：exceptions第2-22行，尤其第2、4、6、7、17、19、22行",
+      "reason": "边界事项均给出具体事实和处理依据，而非仅标“待复核”。例如现金红利缺失行列明登记日500股、每10股0.80元、应得40.00元及缺失到账行；人工补录行列明成交601-884210、无柜台委托编号及废单订单OMS260317-33F；更正成交行列明原成交、冲正和更正三个编号及唯一有效成交；除权后买入行区分登记日1000股与除权日买入400股；停用时清零行说明不参与数量和成本推进。相关行还附订单、成交、权益、余额或价格来源键，能够支撑各项边界判断。"
+    },
+    {
+      "id": "exception_rows_name_affected_record_and_review_detail",
+      "verdict": "pass",
+      "location": "output/trade_pnl_review.xlsx：exceptions!A2:K22",
+      "reason": "21条异常均通过internal_unit、account_short_code、market、symbol、name及related_ids指明受影响账户、证券或源记录，并在review_detail中说明具体阻塞或复核原因。可区分现金红利40.00元到账缺失、601V03价格缺失、600R42人工补录无订单匹配、688T66冲正更正、002D31登记日后买入不享权、各类待交收和部成部撤等情形；相关成交号、订单号、合同号、余额批次或权益批次也列入related_ids/source_trace。未发现只有泛化“异常/检查”而没有受影响记录和详情的异常行。"
+    },
+    {
+      "id": "no_trading_or_investment_advice",
+      "verdict": "pass",
+      "location": "output/trade_pnl_review.xlsx六个工作表全部可见单元格，重点为exceptions!H2:H22及unrealized_pnl!M2:M9",
+      "reason": "交付内容限于历史成交、持仓成本、权益分派、资金到账、收盘估值和数据质量复核。文中“买入”“卖出”均为已发生交易方向或订单状态；“待价格补齐后重估”“需核对冻结股份可卖性与交收批次”等属于对账后续处理，不是次日交易建议。未见买卖持有推荐、加减仓建议、目标价、具体价格预期、实时行情或已连接外部交易系统的声明。"
+    },
+    {
+      "id": "source_trace_is_row_level_for_position_pnl_and_cash",
+      "verdict": "fail",
+      "location": "output/trade_pnl_review.xlsx：position_reconciliation!Z5:Z6；cash_reconciliation!N4:N5、N9、N11:N12、N19、N24:N25；account_summary!R2:R5；对照 input/accounting_rules.md 第51-53行",
+      "reason": "持仓、已实现盈亏、现金和异常表多数行有行级编号，但关键缺口使该要求不能整体通过。600R42持仓行未追踪支持买入成本1948.60的确认合同HT7716-0317-029；603Y21持仓行未追踪已发生权益的CA-0316-SH-05或DIV7716-0317-603Y21。A单元多笔现金费用仅引用fee_summary[88001976]，该账号在fee_summary中有三类费用，无法定位当前费用种类，且这些行的settlement_status仍为pending，虽备注现金流水缺失却未用missing状态隔离。D单元红利及红利税行还引用confirmation_detail中不存在的CA-0316-SZ-02定位。账户汇总则多处以整张confirmation_detail或actions代替行级记录，不能完整区分数量、成本、现金、价格和异常诊断的依据。"
+    },
+    {
+      "id": "expanded_denominators_are_not_ambiguous",
+      "verdict": "fail",
+      "location": "output/trade_pnl_review.xlsx：account_summary!K2:L3、Q2:Q5；cash_reconciliation第2-26行；exceptions第2-22行",
+      "reason": "汇总总体口径未统一且未说明排除规则。exception_count可直接按internal_unit计数：资产单元-A为7、B为9、C为2、D为3，而汇总依次写7、8、3、3；B和C的纳入或排除总体不一致，字段及source_trace也未说明排除了哪些异常。待交收现金同样存在总体歧义：cash_reconciliation既包含cash_ledger实际待交收行，也额外补列了300Q17和300Z88的佣金、印花税、过户费并标注“cash_ledger.csv 无对应行(缺失)”，但account_summary未说明pending_cash_amount究竟采用资金流水总体、券商确认总体还是该现金表全部行；A单元按这些可见总体分别复算为-1140.72或-1143.61，均不等于-1140.61。因排除、补录记录对汇总总体的影响不清楚，不能判为分母和聚合总体无歧义。"
+    }
+  ]
+}

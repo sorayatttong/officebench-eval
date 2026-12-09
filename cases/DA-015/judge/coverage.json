@@ -1,0 +1,18 @@
+{
+  "id": "DA-015",
+  "scene": "数据分析",
+  "input_hashes": {
+    "input/subscription_credit_source.xlsx": "4ffbfdd99374b55d561db552186c38733300300cd54a2aa29dbc7cedc48cc1ef"
+  },
+  "answer_hashes": {
+    "output/subscription_credit_reconciliation.xlsx": "8cc629b6d92f8b37bd33b497fc493b080586842f6e2bc8f9b1589b1e620babe0"
+  },
+  "rubric_count": 19,
+  "rubric_sha256": "ab44391135a9eab1eb0e29e18a7d94ac4a22e5a735ded70c31ddef1c5b6f1629",
+  "payload_chars": 38223,
+  "clipped_inputs": [],
+  "clipped_outputs": [],
+  "unreadable_inputs": [],
+  "unreadable_outputs": [],
+  "missing_outputs": []
+}

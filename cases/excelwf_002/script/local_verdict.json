@@ -1,0 +1,13 @@
+{
+  "status": "fail",
+  "log": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________________ test_semantic_verifier ____________________________\n<replay>/tests/test_outputs.py:485: in test_semantic_verifier\n    verify_excel()\n<replay>/tests/test_outputs.py:311: in verify_excel\n    assert expected in text, f'{ref}: expected comment containing {expected!r}, found {text!r}'\nE   AssertionError: Audit Tracker!A1: expected comment containing 'Published tracker', found ''\nE   assert 'Published tracker' in ''\n- generated xml file: <replay>/result.xml -\n=========================== short test summary info ============================\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_semantic_verifier\n1 failed in 1.54s\n",
+  "checks": [
+    {
+      "name": "test_semantic_verifier",
+      "verdict": "fail",
+      "detail": "AssertionError: Audit Tracker!A1: expected comment containing 'Published tracker', found ''\nassert 'Published tracker' in ''\n<replay>/tests/test_outputs.py:485: in test_semantic_verifier\n    verify_excel()\n<replay>/tests/test_outputs.py:311: in verify_excel\n    assert expected in text, f'{ref}: expected comment containing {expected!r}, found {text!r}'\nE   AssertionError: Audit Tracker!A1: expected comment containing 'Published tracker', found ''\nE   assert 'Published tracker' in ''"
+    }
+  ],
+  "native_assertion_bundle": true,
+  "detail": "原版验证器 1 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+}

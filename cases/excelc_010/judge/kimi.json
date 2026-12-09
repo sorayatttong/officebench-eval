@@ -1,0 +1,28 @@
+{
+  "case": "excelc_010",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217967184567304d75fdb53d3f925b15dbd3d601375baaeb96f2",
+  "submission_sha256": "eab268e2b0a416eec521856a0049f3dd054c4545a56faac7e9b7efd44c99890a",
+  "elapsed_seconds": 10.73,
+  "usage": {
+    "completion_tokens": 243,
+    "prompt_tokens": 1359,
+    "total_tokens": 1602,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "excelc_010-R01",
+      "verdict": "pass",
+      "location": "/root/submission/excelc_010_compute_risk_flag_and_highlight_rows_seed.xlsx，工作表 Tracker：D1:D4、A2:D2、A4:D4",
+      "reason": "题面要求在 Tracker 中建立公式型 Risk Flag 列，将分数至少为 85 的行标记为 Critical，并高亮完整标记行。交付中 D1 为“Risk Flag”，D2、D3、D4 分别使用 =IF(B2>=85,\"Critical\",\"\")、=IF(B3>=85,\"Critical\",\"\")、=IF(B4>=85,\"Critical\",\"\")，公式阈值及引用与原始材料 Tracker 的 B2=92、B3=81、B4=87 一致。达到阈值的第 2、4 行均在 A:D 全行设置 FFC7CE 实色填充，未达阈值的第 3 行未被列为高亮行；原有表头填充也保留，未见改错对象、遗漏明确要求或与原始材料冲突。"
+    }
+  ]
+}

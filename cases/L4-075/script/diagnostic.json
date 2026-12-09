@@ -1,0 +1,19 @@
+{
+  "id": "L4-075",
+  "group": "docops",
+  "scene": "智能写作",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/docops_v2_l4_075_word_xlsx_leave_accommodation_case_file_determination_memo.docx": "1fa74df775406ac8b38c393f74488f580a2b235b5a0a3cb2e31b27865fe89797",
+    "submission/docops_v2_l4_075_word_xlsx_leave_accommodation_case_file_case_tracker.xlsx": "ab138323adbffd914139a5b5fe4e1c4706d203cf7b54d0ffb7598f6f75603c09"
+  },
+  "capture_status": "verified",
+  "rule_status": "partial",
+  "passed": 1,
+  "checks": 4,
+  "detail": "部分原测试未完成；详见逐项日志。",
+  "elapsed_seconds": 5.023
+}

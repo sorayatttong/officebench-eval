@@ -1,0 +1,26 @@
+{
+  "case": "WS-276",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "WS-276-J13",
+      "verdict": "fail",
+      "location": "出差总结汇总报告.txt 第九节「结论与建议」第195-196行",
+      "reason": "题面要求按维度汇总成果信息；该评分点要求总体结论中明确说明15个销售机会、18个合作意向、50份信息收集。交付第九节结论第1条仅写'取得83项成果，次均16.6项'，未在总体结论中列出15/18/50的分项数字（分项数字仅出现在第二节第26行、第七节表7-1及结论第4条的占比表述中），总体结论未明确说明三项具体数量，判fail。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 209,
+    "prompt_tokens": 6380,
+    "total_tokens": 6589,
+    "prompt_tokens_details": {
+      "cached_tokens": 6144
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 60
+    }
+  },
+  "elapsed_seconds": 4.467,
+  "attempts": []
+}

@@ -1,0 +1,23 @@
+{
+ "role": "duplicate_rule_diagnostic_only",
+ "rubrics": [
+  {
+   "id": "E2-012-R01",
+   "dimension": "准确性",
+   "use": "原要求复核｜不重复计分",
+   "artifact_refs": "input.xlsx（原件）↔ edited.xlsx（交付件）：Requests!B2（日期）",
+   "question": "Requests!B2（日期）是否已转换为题面要求的真实 Excel 日期？",
+   "pass_criteria": [
+    "该格实际为可运算的日期值，日期和显示格式均与题面一致；其他记录未变。"
+   ],
+   "fail_criteria": [
+    "保留为文本、日期或显示格式错误，或连带改动其他记录。"
+   ],
+   "basis": [
+    "工单 SR-00001 的 Opened 是文本日期。请转成真正的 Excel 日期 2026-01-01，显示为 yyyy-mm-dd；其他工单不要改。"
+   ]
+  }
+ ],
+ "clipped": [],
+ "missing": []
+}

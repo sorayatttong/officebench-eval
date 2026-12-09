@@ -1,0 +1,28 @@
+{
+  "case": "E2-010",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217967182436636f6053399c9cd9a88fffa867c820883398c10f",
+  "submission_sha256": "5a51bf77da15c2bf73e047b33a2f36f50bbaebd42215ca59bf614f7193e64dcc",
+  "elapsed_seconds": 5.47,
+  "usage": {
+    "completion_tokens": 218,
+    "prompt_tokens": 2707,
+    "total_tokens": 2925,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-010-R01",
+      "verdict": "pass",
+      "location": "edited.xlsx 工作表 Data!H5；对照 Data!H2:H11、Summary!B2/B4、Assumptions!B3",
+      "reason": "题面要求仅将订单 SO-104 的状态更新为 At Risk，其他状态出现位置保持不变。交付件中 SO-104 所在第 5 行的 Data!H5 已由 On Track 改为 At Risk；原有 At Risk 的 Data!H6（SO-105）和 Data!H9（SO-108）仍为 At Risk，其余非目标订单状态未变。Data 其他字段及公式（如 G5==E5*F5）保持，Summary!B2 仍引用 Data!G2:G11，Summary!B4 仍引用 Data!G2/Assumptions!B3，Assumptions 数据未变，符合只更新目标格并保留原有关联的要求。"
+    }
+  ]
+}

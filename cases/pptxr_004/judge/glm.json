@@ -1,0 +1,28 @@
+{
+  "case": "pptxr_004",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967184636397b272f05fec63a1b998c28a708c987f2dba208",
+  "submission_sha256": "1121b18d5b607f27389fa5e5dd45def6ad4158d74c5087914d9586c2e1cdff98",
+  "elapsed_seconds": 3.034,
+  "usage": {
+    "completion_tokens": 150,
+    "prompt_tokens": 2019,
+    "total_tokens": 2169,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pptxr_004-R01",
+      "verdict": "pass",
+      "location": "交付件第2页对象2-4、第3页表2、第4页、第5页、第6页",
+      "reason": "第2页指标已刷新为6/2/14，与handover_metrics.xlsx一致；第3页表2已替换为blocker_log.xlsx的三条记录（Startup Letter/Mia Torres/Late等）；第4页插入Owner Escalations，表格布局与参考页相同（Item|Owner|Status，A/B/C行）；Closing位于第5页在插入页之后，参考页保持第6页且内容未变，顺序符合要求。"
+    }
+  ]
+}

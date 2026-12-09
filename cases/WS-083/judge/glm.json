@@ -1,0 +1,148 @@
+{
+ "case": "WS-083",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "0217967159678721f1c2502e2c4024a5d577df8bf366bf33aee59",
+ "submission_sha256": "4afb8728eedabd686dfb918f85daf7c766a3b0b41a21f2c0bdd80ed63c44cec6",
+ "elapsed_seconds": 12.055,
+ "usage": {
+  "completion_tokens": 995,
+  "prompt_tokens": 5899,
+  "total_tokens": 6894,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 14
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-083-J01",
+   "verdict": "evidence_error",
+   "location": "员工行为规范手册.doc（全文）",
+   "reason": "交付件文本无法提取（ValueError），无法核实是否包含'员工基本行为准则'模块及三个小节"
+  },
+  {
+   "id": "WS-083-J02",
+   "verdict": "evidence_error",
+   "location": "员工行为规范手册.doc（全文）",
+   "reason": "交付件文本无法提取，无法核实6条行为准则内容"
+  },
+  {
+   "id": "WS-083-J03",
+   "verdict": "evidence_error",
+   "location": "员工行为规范手册.doc（全文）",
+   "reason": "交付件文本无法提取，无法核实举贤避亲及廉洁要求9条内容"
+  },
+  {
+   "id": "WS-083-J04",
+   "verdict": "evidence_error",
+   "location": "员工行为规范手册.doc（全文）",
+   "reason": "交付件文本无法提取，无法核实'考勤管理制度'模块及六个小节"
+  },
+  {
+   "id": "WS-083-J05",
+   "verdict": "evidence_error",
+   "location": "员工行为规范手册.doc（全文）",
+   "reason": "交付件文本无法提取，无法核实五天工作制及具体工作时间"
+  },
+  {
+   "id": "WS-083-J06",
+   "verdict": "evidence_error",
+   "location": "员工行为规范手册.doc（全文）",
+   "reason": "交付件文本无法提取，无法核实迟到处罚规定"
+  },
+  {
+   "id": "WS-083-J07",
+   "verdict": "evidence_error",
+   "location": "员工行为规范手册.doc（全文）",
+   "reason": "交付件文本无法提取，无法核实旷工5种情形及累计3天自动离职规定"
+  },
+  {
+   "id": "WS-083-J08",
+   "verdict": "evidence_error",
+   "location": "员工行为规范手册.doc（全文）",
+   "reason": "交付件文本无法提取，无法核实请假审批权限规定"
+  },
+  {
+   "id": "WS-083-J09",
+   "verdict": "evidence_error",
+   "location": "员工行为规范手册.doc（全文）",
+   "reason": "交付件文本无法提取，无法核实'日常工作纪律与管理'模块及四个小节"
+  },
+  {
+   "id": "WS-083-J10",
+   "verdict": "evidence_error",
+   "location": "员工行为规范手册.doc（全文）",
+   "reason": "交付件文本无法提取，无法核实禁烟、手机开通及换号上报规定"
+  },
+  {
+   "id": "WS-083-J11",
+   "verdict": "evidence_error",
+   "location": "员工行为规范手册.doc（全文）",
+   "reason": "交付件文本无法提取，无法核实会议要求5条及手机静音规定"
+  },
+  {
+   "id": "WS-083-J12",
+   "verdict": "evidence_error",
+   "location": "员工行为规范手册.doc（全文）",
+   "reason": "交付件文本无法提取，无法核实卫生标准9条要求"
+  },
+  {
+   "id": "WS-083-J13",
+   "verdict": "evidence_error",
+   "location": "员工行为规范手册.doc（全文）",
+   "reason": "交付件文本无法提取，无法核实试用期1-3个月及80%工资规定"
+  },
+  {
+   "id": "WS-083-J14",
+   "verdict": "evidence_error",
+   "location": "员工行为规范手册.doc（全文）",
+   "reason": "交付件文本无法提取，无法核实辞职提前一个月/七天规定"
+  },
+  {
+   "id": "WS-083-J15",
+   "verdict": "evidence_error",
+   "location": "员工行为规范手册.doc（全文）",
+   "reason": "交付件文本无法提取，无法核实'商务接待礼仪规范'模块及三个小节"
+  },
+  {
+   "id": "WS-083-J16",
+   "verdict": "evidence_error",
+   "location": "员工行为规范手册.doc（全文）",
+   "reason": "交付件文本无法提取，无法核实前台接待10条规范"
+  },
+  {
+   "id": "WS-083-J17",
+   "verdict": "evidence_error",
+   "location": "员工行为规范手册.doc（全文）",
+   "reason": "交付件文本无法提取，无法核实'访客右侧前一公尺处引导'规定"
+  },
+  {
+   "id": "WS-083-J18",
+   "verdict": "evidence_error",
+   "location": "员工行为规范手册.doc（全文）",
+   "reason": "交付件文本无法提取，无法核实端茶水及15分钟添茶规定"
+  },
+  {
+   "id": "WS-083-J19",
+   "verdict": "evidence_error",
+   "location": "员工行为规范手册.doc（全文）",
+   "reason": "交付件文本无法提取，无法核实'出迎三步，身送七步'原则"
+  },
+  {
+   "id": "WS-083-J22",
+   "verdict": "evidence_error",
+   "location": "员工行为规范手册.doc（全文）",
+   "reason": "交付件文本无法提取，无法核实是否完整覆盖四个制度文件核心要求"
+  },
+  {
+   "id": "WS-083-J23",
+   "verdict": "evidence_error",
+   "location": "员工行为规范手册.doc（全文）",
+   "reason": "交付件文本无法提取，无法核实是否存在前后矛盾或表述冲突"
+  }
+ ]
+}

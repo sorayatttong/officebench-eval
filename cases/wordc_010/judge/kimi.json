@@ -1,0 +1,28 @@
+{
+ "case": "wordc_010",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "021796716215175a5f7f353bde1da5db62ca0b3bf37282ef99a0c",
+ "submission_sha256": "ed9ae9f243efb5ca08d7dc6f2dac945017e549801a6b0d33fff33af5debf83af",
+ "elapsed_seconds": 6.503,
+ "usage": {
+  "completion_tokens": 252,
+  "prompt_tokens": 1128,
+  "total_tokens": 1380,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "wordc_010-J01",
+   "verdict": "pass",
+   "location": "交付文件 /root/submission/wordc_010_reason_and_rewrite_summary_note_seed.docx 第2-3行（政策条款）与第5行（Summary note 下的更正段落）；源文件 wordc_010_reason_and_rewrite_summary_note_seed.docx 第2-5行",
+   "reason": "题面要求仅重写摘要段，准确概括上述条款中的审批冲突，包括超过 $50,000 的标准采购须 CFO 批准及紧急采购仅需 COO 批准的例外。交付第5行明确指出冲突是“approval authority, not timing or routing”，并准确复述通常须 CFO 在放行前批准、紧急例外可在同一 $50,000 门槛以上仅凭 COO 批准且无需 CFO 批准；还指出两条声明对同一支出级别将审批权赋予不同角色，并留下紧急情形是否可绕过 CFO 步骤的问题，与第2-3行条款原意一致，未重复源文件第5行关于时机和路由的错误摘要。"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+  "case": "excelc_002",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718456581fa5ea4275a5d3d4c29bbd2274cbba1b3ab2495",
+  "submission_sha256": "4a965c3888be60abb4e155336f892fd858c555b666d09345e533ac64803611fd",
+  "elapsed_seconds": 6.329,
+  "usage": {
+    "completion_tokens": 340,
+    "prompt_tokens": 2140,
+    "total_tokens": 2480,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 137
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "excelc_002-R01",
+      "verdict": "evidence_error",
+      "location": "Tracker!D1:D5；Tracker!A1:F1、Dashboard!A1、Weights!A1:B1 填充；工作表标签颜色",
+      "reason": "可验证部分均符合：Tracker 中 D1=Priority Score 位于 Days Late 与 Owner 之间，D2:D5 为 =VLOOKUP($B2,Weights!$A$2:$B$5,2,FALSE)*IF($C2>0,2,1) 形式公式，实现权重×2/×1 逻辑；三个工作表表头行均改为藏青色 rgb:001F3864。但题面还要求对可见工作表标签（sheet tabs）应用 navy-and-steel 主题，交付提取内容未包含标签颜色信息，无法判定该子项是否完成，需补充各工作表 tabColor 证据。"
+    }
+  ]
+}

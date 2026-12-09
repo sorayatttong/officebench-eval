@@ -1,0 +1,18 @@
+{
+  "id": "excelxr_004",
+  "group": "docops",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/excelxr_004_security_questionnaire_evidence_fill_from_policy_pack_seed.xlsx": "7324922f128dfc86ce3db6f0e5e12c5fe592a1c6ebaacca828984004035ef4c5"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 1,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 2.821
+}

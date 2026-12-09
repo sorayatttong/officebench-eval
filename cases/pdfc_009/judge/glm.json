@@ -1,0 +1,28 @@
+{
+ "case": "pdfc_009",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "021796716202713474cb012b3b24af2f1528e3bfa9e6caad99310",
+ "submission_sha256": "3d656bcde091a6344feb22fb812f6788ad6b32df484d3de0f68132edb0d6cbe0",
+ "elapsed_seconds": 2.976,
+ "usage": {
+  "completion_tokens": 124,
+  "prompt_tokens": 1096,
+  "total_tokens": 1220,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "pdfc_009-J01",
+   "verdict": "pass",
+   "location": "/root/submission/pdfc_009_reason_and_rewrite_conflict_note_seed.pdf 第1页 Cover note 句",
+   "reason": "交付句一句话准确指出冲突双方：Clause 4.1 的30天付款期限与 Schedule B 的45天目标（及第46天才起算滞纳金）在同一付款时点适用范围内矛盾，并明确'contradictory, not merely a wording difference'，15天差距为基于已写明天数的直接推断，符合评分点要求。"
+  }
+ ]
+}

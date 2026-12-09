@@ -1,0 +1,28 @@
+{
+ "case": "wordxr_001",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "021796716216198f79d90d738734a45cb3eac38ebc4a07424231c",
+ "submission_sha256": "3c9bc10e73111c0016ac70dd3b9150d13feb32d36526f84f22019937de77de76",
+ "elapsed_seconds": 5.944,
+ "usage": {
+  "completion_tokens": 239,
+  "prompt_tokens": 1273,
+  "total_tokens": 1512,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "wordxr_001-J01",
+   "verdict": "pass",
+   "location": "交付件 /root/submission/wordxr_001_publish_minutes_from_agenda_attendance_and_motion_log_seed.docx 第5—21行；对照 published_agenda_notes.pdf 第1页、attendance_rows.docx 第1—3行及 posting_fields.xlsx 的 Fields 工作表 A2:B4",
+   "reason": "题面要求在既有标题下替换占位符、填写参会表并确保信息归属正确。交付件第5—10行将 Call to Order、Licensure Renewals、Action Log 分别填入对应议程原文，第19—21行按 attendance_rows.docx 正确填写 Chair/Dr. Karen Holt、Member A/Eli Monroe、Member B/Priya Singh，未混淆人员身份或出席信息；第15—17行状态、主席和发布日期也与 Fields 表一致。第11—12行 Exception Watch 下写“No exceptions reported.”，未把议程项目表述为已通过动议，也未新增具体无来源的动议或处理结果。"
+  }
+ ]
+}

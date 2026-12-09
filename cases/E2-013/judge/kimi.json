@@ -1,0 +1,28 @@
+{
+  "case": "E2-013",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "02179671825072384888bb83e57e5fbf0ee20dce84dcf97fe09dc",
+  "submission_sha256": "45803c540e1e35d7c80fda1dd6fa9376f9e93ed9f6b886c072a26b031c77719d",
+  "elapsed_seconds": 13.385,
+  "usage": {
+    "completion_tokens": 233,
+    "prompt_tokens": 32746,
+    "total_tokens": 32979,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-013-R01",
+      "verdict": "evidence_error",
+      "location": "edited.xlsx 的 Rates!B2、Summary!B4 及 Purchases!F2:F155；可见提取仅覆盖 Purchases 前 155 行和各表格式摘要，未展示 Rates、Exceptions、Summary 的单元格值",
+      "reason": "题面要求将 Rates!B2 当前税率改为 6%、Summary!B4 同步为“常规采购适用税率 6%，例外单据按已批准税率结算。”，并保持既有公式、引用及非目标记录不变。交付件可见的 Purchases!F2:F155 等公式仍引用 Rates!$B$2，但提取内容没有 Rates!B2 和 Summary!B4 的实际值，也没有完整对照 Exceptions 与全部采购明细，因此无法确认两个目标格是否更正及其他内容是否保持。需补充 edited.xlsx 与 input.xlsx 的 Rates、Summary、Exceptions 全表值及 Purchases 全表内容或差异清单。"
+    }
+  ]
+}

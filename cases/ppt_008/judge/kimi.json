@@ -1,0 +1,28 @@
+{
+  "case": "ppt_008",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796553656201223e95793e6cdc610dbdf3940c514602288abb",
+  "submission_sha256": "7cb36b071ac6578f772d517fdda8dd3881d724a8b90af685862b39a31a88f625",
+  "elapsed_seconds": 5.49,
+  "usage": {
+    "completion_tokens": 178,
+    "prompt_tokens": 1082,
+    "total_tokens": 1260,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "ppt_008-J01",
+      "verdict": "pass",
+      "location": "/root/submission/ppt_008_bullet_editing_seed.pptx，第1页对象2“Draft bullets:”下的三条项目符号",
+      "reason": "题面要求将三条草稿改写为专业、适合高管沟通，同时保留“文件仍需纠正”“修正件今天或尽快提供”“再次延误才升级至指导组或管理层”三个原意。交付分别写明“Several items in the submitted paperwork still require correction.”、“Corrected files are needed today to keep the review on schedule.”及“Any further delay would require escalation to the steering team.”，完整保留三个信息点；第三条以“Any further delay would require”明确表达条件性升级，未写成已发生或无需升级，整体语气专业且无敌意。"
+    }
+  ]
+}

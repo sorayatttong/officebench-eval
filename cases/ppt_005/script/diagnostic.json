@@ -1,0 +1,18 @@
+{
+  "id": "ppt_005",
+  "group": "docops",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/ppt_005_table_structure_seed.pptx": "8710f4c35b7ccea1502eb81d183937ef144043d06154705d484e56d99b568616"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 1,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 4.024
+}

@@ -1,0 +1,26 @@
+{
+  "case": "L3-031",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "items": [
+    {
+      "id": "L3-031-R01",
+      "verdict": "evidence_error",
+      "location": "题面 Required Sequential Workflow、Single-PDF Workflow Instruction、Required Corrections、Required PDF Features 与 Output Requirements；原始材料 docops_v2_l3_031_pdf_public_hearing_packet_flatten_release_input.pdf 第1—2页；交付 /root/submission/docops_v2_l3_031_pdf_public_hearing_packet_flatten_release_output.pdf 第1—5页",
+      "reason": "交付文本已覆盖五页规定顺序、四项事实更正、ZA-2026-041、Public Hearing Desk、每页规定页脚及页码，第5页也声明表单已扁平化且注释、附件、JavaScript 已移除；但现有证据只有页面文本，无法核验源文件是否未改动，以及输出 PDF 的真实页数和 Letter 页面尺寸、0B3D91 页眉色、F59E0B 状态强调色、五个实际书签、Title/Author/Subject 元数据，也无法确认 AcroForm、注释、嵌入文件、JavaScript 和私有元数据确已清除及无隐藏禁用内容。需补充源文件与输出文件的结构检查、页面尺寸与颜色、书签及元数据检查结果，以及源文件未被修改的验证证据。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 282,
+    "prompt_tokens": 3359,
+    "total_tokens": 3641,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "elapsed_seconds": 12.848,
+  "attempts": []
+}

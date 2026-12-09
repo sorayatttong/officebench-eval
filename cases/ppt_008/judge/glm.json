@@ -1,0 +1,28 @@
+{
+  "case": "ppt_008",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796553656342fc70b79e699e1a6fcafbbefdc4fb0412fc17dd",
+  "submission_sha256": "7cb36b071ac6578f772d517fdda8dd3881d724a8b90af685862b39a31a88f625",
+  "elapsed_seconds": 2.316,
+  "usage": {
+    "completion_tokens": 111,
+    "prompt_tokens": 1073,
+    "total_tokens": 1184,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "ppt_008-J01",
+      "verdict": "pass",
+      "location": "/root/submission/ppt_008_bullet_editing_seed.pptx 第1页 对象2 Draft bullets 三条",
+      "reason": "三条改写分别保留：文件仍需纠正（Several items... still require correction）、今天需要修正件（Corrected files are needed today）、再延误将升级给指导组（Any further delay would require escalation to the steering team），语气专业，升级保持条件性未写成已发生。"
+    }
+  ]
+}

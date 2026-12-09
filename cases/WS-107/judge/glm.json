@@ -1,0 +1,165 @@
+{
+ "case": "WS-107",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "02179671564999916daf9d61fcfa3cb5e99a3c6f3936179425f28",
+ "submission_sha256": "4650f4bdc3060bf2deda03e541eddc54976b6ee0fced7b1197d03b48192d70ad",
+ "elapsed_seconds": 30.497,
+ "usage": {
+  "completion_tokens": 2423,
+  "prompt_tokens": 85746,
+  "total_tokens": 88169,
+  "prompt_tokens_details": {
+   "cached_tokens": 85696
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 758
+  }
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "error": "JSONDecodeError: Expecting value: line 1 column 2101 (char 2100)"
+  }
+ ],
+ "items": [
+  {
+   "id": "WS-107-J01",
+   "verdict": "pass",
+   "location": "交付件 Global_Product_Strategy.md 全文",
+   "reason": "报告文件存在且内容完整可读，共十章，符合题面第(5)项生成 Global_Product_Strategy.md 的要求。"
+  },
+  {
+   "id": "WS-107-J02",
+   "verdict": "pass",
+   "location": "报告第10行、第44行、第414行",
+   "reason": "报告明确覆盖五个市场（USCA/Asia Pacific/Europe/LATAM/Africa），并注明订单行 200/365/248/133/54 合计 1,000 行，与 segment_performance.csv 的 505+300+195=1000 一致。"
+  },
+  {
+   "id": "WS-107-J03",
+   "verdict": "pass",
+   "location": "报告第11行、第102行、第415行",
+   "reason": "报告标注销售额 1,710,971.47、利润 288,920.44、整体利润率 16.89%，与评分点一致。"
+  },
+  {
+   "id": "WS-107-J04",
+   "verdict": "pass",
+   "location": "报告表1-1（第96-100行）",
+   "reason": "Asia Pacific 销售额 800,511.75 为最高，Africa 利润率 23.91% 最高，LATAM 14.78% 最低，均正确标注。"
+  },
+  {
+   "id": "WS-107-J05",
+   "verdict": "pass",
+   "location": "报告表1-1（第97、100行）",
+   "reason": "Europe 销售额 503,568.21、利润率 17.70%，USCA 利润率 22.15%，均与评分点一致。"
+  },
+  {
+   "id": "WS-107-J06",
+   "verdict": "pass",
+   "location": "报告表2-1（第132-134行）及第22行",
+   "reason": "明确指出 Technology 利润率 19.16% 为三类目最高，Furniture 13.66% 最低。"
+  },
+  {
+   "id": "WS-107-J07",
+   "verdict": "pass",
+   "location": "报告表2-1（第134行）",
+   "reason": "Office Supplies 利润率标注为 17.49%，介于 Technology 19.16% 与 Furniture 13.66% 之间。"
+  },
+  {
+   "id": "WS-107-J08",
+   "verdict": "pass",
+   "location": "报告第203-204行、第413行",
+   "reason": "总物流成本标注 272,384.90，占销售额 15.92%，与评分点一致。"
+  },
+  {
+   "id": "WS-107-J09",
+   "verdict": "pass",
+   "location": "报告表3-2（第233、236行）",
+   "reason": "Standard Class 平均运费 220（即 219.75 取整）、平均时效 4.92 天；Same Day 平均运费 334（即 333.80 取整）、平均时效 0.02 天，数据与 shipping_by_mode.csv 一致（仅做了取整展示）。"
+  },
+  {
+   "id": "WS-107-J10",
+   "verdict": "pass",
+   "location": "报告表3-2（第234-235行）",
+   "reason": "First Class 317 行、单行运费 292（源 292.11）、2.09 天；Second Class 239 行、296（源 295.81）、2.81 天，与 shipping_by_mode.csv 一致。"
+  },
+  {
+   "id": "WS-107-J11",
+   "verdict": "pass",
+   "location": "报告表4-1（第268行）",
+   "reason": "Consumer 销售额 873,512、利润率 18.11%，并注明其为利润占比 54.8% 的最大贡献分群。"
+  },
+  {
+   "id": "WS-107-J12",
+   "verdict": "pass",
+   "location": "报告表4-1（第270行）及第296行",
+   "reason": "Home Office 利润率 13.34% 为最低，平均折扣 9.7%（即 0.0971）为最高，均有标注。"
+  },
+  {
+   "id": "WS-107-J13",
+   "verdict": "pass",
+   "location": "报告表4-1（第269行）、第55行、第414行",
+   "reason": "Corporate 销售额 524,287、利润率 16.96% 正确标注；订单量方面报告注明汇总文件的 300 实为订单行数（唯一订单 262），并在第414行引用 Corporate 300 行，数据呈现准确且口径透明。"
+  },
+  {
+   "id": "WS-107-J14",
+   "verdict": "pass",
+   "location": "报告第28行、第316行",
+   "reason": "明确标注折扣>20% 的 101 个订单行，销售额 144,163、利润 -50,455（即利润率约 -35.0%），整体亏损。"
+  },
+  {
+   "id": "WS-107-J15",
+   "verdict": "pass",
+   "location": "报告表2-2、2-3、2-4（第141-169行）",
+   "reason": "提供了五市场 × 三类目的销售额、利润、利润率三张矩阵表，满足细分要求。"
+  },
+  {
+   "id": "WS-107-J16",
+   "verdict": "pass",
+   "location": "报告8.1 分市场行动方案（第332-338行）",
+   "reason": "针对 Asia Pacific 定位规模引擎并修复利润、Africa 作为高利润率样板谨慎扩量、LATAM 作为物流改造试验田提升利润率，建议具体。"
+  },
+  {
+   "id": "WS-107-J17",
+   "verdict": "pass",
+   "location": "报告8.2 品类组合策略（第342-345行）",
+   "reason": "明确提出 Technology 全类目加码、Furniture 的 Tables/Chairs 重新定价与运费加成定价。"
+  },
+  {
+   "id": "WS-107-J18",
+   "verdict": "pass",
+   "location": "报告8.3 物流策略（第349-352行）及第336行",
+   "reason": "建议默认 Standard Class、加急改为付费增值服务、LATAM 取消 Same Day，符合引导非紧急订单用标准配送、限制 Same Day 的方向。"
+  },
+  {
+   "id": "WS-107-J19",
+   "verdict": "pass",
+   "location": "报告8.4 客户分群策略（第356-358行）",
+   "reason": "提出保持 Consumer 基本盘、Home Office 从折扣驱动转为产品组合驱动（收紧折扣），建议具体。"
+  },
+  {
+   "id": "WS-107-J20",
+   "verdict": "pass",
+   "location": "报告8.5 折扣治理（第362-368行）",
+   "reason": "明确单行折扣≤20% 硬上限、>20% 需双签审批，并指出高折扣导致亏损（>20% 行净亏 50,455）。"
+  },
+  {
+   "id": "WS-107-J21",
+   "verdict": "pass",
+   "location": "报告第一节核心结论（第18-34行）",
+   "reason": "总结涵盖高利润率市场 Africa/USCA、最盈利类目 Technology、最大成本因素物流，以及折扣/运费/品类/分群四条政策修正方向。"
+  },
+  {
+   "id": "WS-107-J24",
+   "verdict": "pass",
+   "location": "报告8.6 目标与情景测算（第380行）",
+   "reason": "给出 2016 年利润率 20% 承诺目标、21.43% 挑战目标，相对基线 16.89% 提升约 3.1-4.5 个百分点，落在 19%-21% 预期区间附近，目标明确。"
+  },
+  {
+   "id": "WS-107-J25",
+   "verdict": "pass",
+   "location": "报告8.5 折扣治理表（第364-365行）",
+   "reason": "提出 >20% 折扣需区域总经理+财务双签、15%-20% 需区域负责人审批登记的管理层审批机制。"
+  }
+ ]
+}

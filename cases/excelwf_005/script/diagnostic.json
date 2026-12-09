@@ -1,0 +1,18 @@
+{
+  "id": "excelwf_005",
+  "group": "docops",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/excelwf_005_governance_workbook_release_seed.xlsx": "2c79e4713164732c76adbbd589bf18abaabac164beb7d719b403fd776ae1b9d1"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 0,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 4.682
+}

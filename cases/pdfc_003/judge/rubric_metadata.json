@@ -1,0 +1,22 @@
+{
+ "role": "candidate",
+ "rubrics": [
+  {
+   "id": "pdfc_003-J01",
+   "dimension": "逻辑性",
+   "use": "语义补评候选｜试跑用，暂不纳入总分",
+   "artifact_refs": "新增摘要框；报告正文；需定位原件与交付证据",
+   "question": "是否满足以下可核实的内容要求：摘要清楚概括正文的主要发现，且不把正文未确认的原因、范围或影响写成既定事实？",
+   "pass_criteria": [
+    "摘要清楚概括正文的主要发现，且不把正文未确认的原因、范围或影响写成既定事实。"
+   ],
+   "fail_criteria": [
+    "仅串联几个关键词，或把一个发现的原因和另一个发现错配。"
+   ],
+   "basis": [
+    "https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/composite_same_type__pdfc_003_fill_summary_box_and_apply_theme_seed/instruction.md"
+   ]
+  }
+ ],
+ "clipped": []
+}

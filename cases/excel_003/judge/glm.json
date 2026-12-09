@@ -1,0 +1,28 @@
+{
+  "case": "excel_003",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718227438a7468c13ae862cf181a1dbcac0db1f827bfd9c",
+  "submission_sha256": "13db71196dd9f7658c2285ab116b7e5bfca6048e70cf5f31f12c550f3cf33e39",
+  "elapsed_seconds": 6.012,
+  "usage": {
+    "completion_tokens": 202,
+    "prompt_tokens": 1996,
+    "total_tokens": 2198,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 30
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "excel_003-R01",
+      "verdict": "pass",
+      "location": "交付件 /root/submission/excel_003_risk_highlighting_seed.xlsx，工作表 Tracker，行5与行8（A5:F5、A8:F8）",
+      "reason": "题面要求高亮 Risk Score ≥85 的所有行。原始数据中仅 E5=91 与 E8=96 满足条件；交付件中这两行 A:F 单元格均添加了实色填充 rgb:FFFFC7CE，其余行（E3=82、E4=35、E6=67、E7=74）未被高亮，且另设有条件格式范围 A3:F8。数据内容与原表一致，仅做高亮，符合原子范围要求。"
+    }
+  ]
+}

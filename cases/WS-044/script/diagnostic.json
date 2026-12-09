@@ -1,0 +1,18 @@
+{
+  "id": "WS-044",
+  "group": "workspace",
+  "scene": "数据分析",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "DevTask_Dashboard.html": "94a5e7436cb22eba48e55f33c6188f5472f294124e08a92ad2d49301a05f867c"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked",
+  "passed": 639,
+  "checks": 721,
+  "detail": null,
+  "elapsed_seconds": 0.139
+}

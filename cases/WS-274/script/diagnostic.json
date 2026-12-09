@@ -1,0 +1,18 @@
+{
+  "id": "WS-274",
+  "group": "workspace",
+  "scene": "数据分析",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "月度员工薪资核算与生产质量分析报告.docx": "f643adf0bd2a939c0bc75bdfad566ad56d83614816d1f40450007a174727cfe8"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked",
+  "passed": 33,
+  "checks": 33,
+  "detail": "",
+  "elapsed_seconds": 0.367
+}

@@ -1,0 +1,19 @@
+{
+  "id": "DW-008",
+  "group": "workbuddy",
+  "scene": "智能写作",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "xiaohongshu_note_pack.md": "5f41bdd1b5f6598566df39618e72f579646a28ff1ba6347ad84dd42396c4d3ce",
+    "content_plan.csv": "3c1c3dd62c4c27f474c950d3c6f68b34fbaa7ff0b07cfa02c534220fabaf9d50"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked",
+  "passed": 56,
+  "checks": 63,
+  "detail": "",
+  "elapsed_seconds": 1.751
+}

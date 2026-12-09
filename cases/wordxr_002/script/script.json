@@ -1,0 +1,127 @@
+{
+ "repairs": [],
+ "script": "officebench_docops_native.py",
+ "script_sha256": "fc723774b46bc973c1dad3e319d59d59fbdded62a29ac6cc1a125c883fc53d22",
+ "runs": {
+  "original": {
+   "baseline": {
+    "status": "fail",
+    "log": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________________ test_semantic_verifier ____________________________\n<replay>/tests/test_outputs.py:382: in test_semantic_verifier\n    verify_word()\n<replay>/tests/test_outputs.py:245: in verify_word\n    assert_contains_all(actual, spec.get('required_all', []), f\"heading {spec['heading']}\")\n<replay>/tests/test_outputs.py:65: in assert_contains_all\n    assert not missing, f'{label}: missing required anchors: {missing}'\nE   AssertionError: heading Votes: missing required anchors: ['Telehealth FAQ', 'Accepted', 'March agenda']\nE   assert not ['Telehealth FAQ', 'Accepted', 'March agenda']\n- generated xml file: <replay>/result.xml -\n=========================== short test summary info ============================\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_semantic_verifier\n1 failed in 6.75s\n",
+    "checks": [
+     {
+      "name": "test_semantic_verifier",
+      "verdict": "fail",
+      "detail": "AssertionError: heading Votes: missing required anchors: ['Telehealth FAQ', 'Accepted', 'March agenda']\nassert not ['Telehealth FAQ', 'Accepted', 'March agenda']\n<replay>/tests/test_outputs.py:382: in test_semantic_verifier\n    verify_word()\n<replay>/tests/test_outputs.py:245: in verify_word\n    assert_contains_all(actual, spec.get('required_all', []), f\"heading {spec['heading']}\")\n<replay>/tests/test_outputs.py:65: in assert_contains_all\n    assert not missing, f'{label}: missing required anchors: {missing}'\nE   AssertionError: heading Votes: missing required anchors: ['Telehealth FAQ', 'Accepted', 'March agenda']\nE   assert not ['Telehealth FAQ', 'Accepted', 'March agenda']"
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 1 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "applied": {
+    "status": "fail",
+    "log": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________________ test_semantic_verifier ____________________________\n<replay>/tests/test_outputs.py:382: in test_semantic_verifier\n    verify_word()\n<replay>/tests/test_outputs.py:245: in verify_word\n    assert_contains_all(actual, spec.get('required_all', []), f\"heading {spec['heading']}\")\n<replay>/tests/test_outputs.py:65: in assert_contains_all\n    assert not missing, f'{label}: missing required anchors: {missing}'\nE   AssertionError: heading Votes: missing required anchors: ['Telehealth FAQ', 'Accepted', 'March agenda']\nE   assert not ['Telehealth FAQ', 'Accepted', 'March agenda']\n- generated xml file: <replay>/result.xml -\n=========================== short test summary info ============================\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_semantic_verifier\n1 failed in 6.75s\n",
+    "checks": [
+     {
+      "name": "test_semantic_verifier",
+      "verdict": "fail",
+      "detail": "AssertionError: heading Votes: missing required anchors: ['Telehealth FAQ', 'Accepted', 'March agenda']\nassert not ['Telehealth FAQ', 'Accepted', 'March agenda']\n<replay>/tests/test_outputs.py:382: in test_semantic_verifier\n    verify_word()\n<replay>/tests/test_outputs.py:245: in verify_word\n    assert_contains_all(actual, spec.get('required_all', []), f\"heading {spec['heading']}\")\n<replay>/tests/test_outputs.py:65: in assert_contains_all\n    assert not missing, f'{label}: missing required anchors: {missing}'\nE   AssertionError: heading Votes: missing required anchors: ['Telehealth FAQ', 'Accepted', 'March agenda']\nE   assert not ['Telehealth FAQ', 'Accepted', 'March agenda']"
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 1 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "artifact": "workbuddy_ark_runs/remaining376-dec06/wordxr_002/delta/submission/wordxr_002_decision_memorandum_from_minutes_packet_and_vote_log_seed.docx",
+   "artifact_sha256": "f1e2a7ee783391a0529aed3e5ad78494799dd44987ee6e69147103b6a3c1f062"
+  },
+  "correct": {
+   "baseline": {
+    "status": "pass",
+    "log": ".                                                                        [100%]\n- generated xml file: <replay>/result.xml -\n1 passed in 5.34s\n",
+    "checks": [
+     {
+      "name": "test_semantic_verifier",
+      "verdict": "pass",
+      "detail": ""
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 1 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "applied": {
+    "status": "pass",
+    "log": ".                                                                        [100%]\n- generated xml file: <replay>/result.xml -\n1 passed in 5.34s\n",
+    "checks": [
+     {
+      "name": "test_semantic_verifier",
+      "verdict": "pass",
+      "detail": ""
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 1 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "artifact": ".officebench-scoring/docops-controls-batch3/wordxr_002/correct/wordxr_002_decision_memorandum_from_minutes_packet_and_vote_log_seed.docx",
+   "artifact_sha256": "984a08d6c6d3a887b9fa1e3047db4c74a121f4ff6c087a8ffe95457769216ef0"
+  },
+  "semantic_mutant": {
+   "baseline": {
+    "status": "pass",
+    "log": ".                                                                        [100%]\n- generated xml file: <replay>/result.xml -\n1 passed in 5.07s\n",
+    "checks": [
+     {
+      "name": "test_semantic_verifier",
+      "verdict": "pass",
+      "detail": ""
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 1 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "applied": {
+    "status": "pass",
+    "log": ".                                                                        [100%]\n- generated xml file: <replay>/result.xml -\n1 passed in 5.07s\n",
+    "checks": [
+     {
+      "name": "test_semantic_verifier",
+      "verdict": "pass",
+      "detail": ""
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 1 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "artifact": ".officebench-scoring/docops-controls-batch3/wordxr_002/semantic_mutant/wordxr_002_decision_memorandum_from_minutes_packet_and_vote_log_seed.docx",
+   "artifact_sha256": "9d6dcd896de97cb8b1d09d8df1e76191e22d2163be4bef8c32d9e446141ffc50"
+  },
+  "script_mutant": {
+   "baseline": {
+    "status": "fail",
+    "log": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________________ test_semantic_verifier ____________________________\n<replay>/tests/test_outputs.py:382: in test_semantic_verifier\n    verify_word()\n<replay>/tests/test_outputs.py:245: in verify_word\n    assert_contains_all(actual, spec.get('required_all', []), f\"heading {spec['heading']}\")\n<replay>/tests/test_outputs.py:65: in assert_contains_all\n    assert not missing, f'{label}: missing required anchors: {missing}'\nE   AssertionError: heading Votes: missing required anchors: ['Telehealth FAQ', 'Accepted', 'March agenda']\nE   assert not ['Telehealth FAQ', 'Accepted', 'March agenda']\n- generated xml file: <replay>/result.xml -\n=========================== short test summary info ============================\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_semantic_verifier\n1 failed in 2.64s\n",
+    "checks": [
+     {
+      "name": "test_semantic_verifier",
+      "verdict": "fail",
+      "detail": "AssertionError: heading Votes: missing required anchors: ['Telehealth FAQ', 'Accepted', 'March agenda']\nassert not ['Telehealth FAQ', 'Accepted', 'March agenda']\n<replay>/tests/test_outputs.py:382: in test_semantic_verifier\n    verify_word()\n<replay>/tests/test_outputs.py:245: in verify_word\n    assert_contains_all(actual, spec.get('required_all', []), f\"heading {spec['heading']}\")\n<replay>/tests/test_outputs.py:65: in assert_contains_all\n    assert not missing, f'{label}: missing required anchors: {missing}'\nE   AssertionError: heading Votes: missing required anchors: ['Telehealth FAQ', 'Accepted', 'March agenda']\nE   assert not ['Telehealth FAQ', 'Accepted', 'March agenda']"
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 1 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "applied": {
+    "status": "fail",
+    "log": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________________ test_semantic_verifier ____________________________\n<replay>/tests/test_outputs.py:382: in test_semantic_verifier\n    verify_word()\n<replay>/tests/test_outputs.py:245: in verify_word\n    assert_contains_all(actual, spec.get('required_all', []), f\"heading {spec['heading']}\")\n<replay>/tests/test_outputs.py:65: in assert_contains_all\n    assert not missing, f'{label}: missing required anchors: {missing}'\nE   AssertionError: heading Votes: missing required anchors: ['Telehealth FAQ', 'Accepted', 'March agenda']\nE   assert not ['Telehealth FAQ', 'Accepted', 'March agenda']\n- generated xml file: <replay>/result.xml -\n=========================== short test summary info ============================\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_semantic_verifier\n1 failed in 2.64s\n",
+    "checks": [
+     {
+      "name": "test_semantic_verifier",
+      "verdict": "fail",
+      "detail": "AssertionError: heading Votes: missing required anchors: ['Telehealth FAQ', 'Accepted', 'March agenda']\nassert not ['Telehealth FAQ', 'Accepted', 'March agenda']\n<replay>/tests/test_outputs.py:382: in test_semantic_verifier\n    verify_word()\n<replay>/tests/test_outputs.py:245: in verify_word\n    assert_contains_all(actual, spec.get('required_all', []), f\"heading {spec['heading']}\")\n<replay>/tests/test_outputs.py:65: in assert_contains_all\n    assert not missing, f'{label}: missing required anchors: {missing}'\nE   AssertionError: heading Votes: missing required anchors: ['Telehealth FAQ', 'Accepted', 'March agenda']\nE   assert not ['Telehealth FAQ', 'Accepted', 'March agenda']"
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 1 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "artifact": "workbuddy_ark_runs/scoring-adjudication-v2/formal-v3-replay/wordxr_002/fixtures/wordxr_002_decision_memorandum_from_minutes_packet_and_vote_log_seed.docx",
+   "artifact_sha256": "a8f6f26bd32dd45857e477a69ac1b67f653fffcf523c867273c53f3f0897efa4"
+  }
+ }
+}

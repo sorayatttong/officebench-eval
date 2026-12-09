@@ -1,0 +1,82 @@
+{
+  "case": "DA-010",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217965535037551b663178cfd0a7f7d426544ba1e44de38cd9d2",
+  "submission_sha256": "4368717791737f77020578b97000ff55dd7a72385baafbe47326aaa757521106",
+  "elapsed_seconds": 38.131,
+  "usage": {
+    "completion_tokens": 1444,
+    "prompt_tokens": 26772,
+    "total_tokens": 28216,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "detail_summary_semantic_consistency",
+      "verdict": "pass",
+      "location": "output/对账报告.xlsx：数量差异!A2:D16、金额差异!A2:D26、未入库订单!A2:A21、无对应订单入库!A2:A6、汇总!A2:C9",
+      "reason": "题面要求汇总包含总订单数、总入库数及各类异常计数。汇总中总采购订单数300、总入库数285与两份CSV的300条订单、285条入库记录一致；数量差异15、金额差异25、未入库20、无对应订单入库5分别与四个明细sheet的数据行数一致，已匹配订单数280也与300减20一致。异常订单合计45等于15个数量差异订单与25个金额差异订单的并集25，再加20个未入库订单，且与无对应订单入库分开，未发现与明细相矛盾的实质性结论。"
+    },
+    {
+      "id": "expanded_major_sections_are_not_contradictory",
+      "verdict": "pass",
+      "location": "output/对账报告.xlsx：数量差异、金额差异、未入库订单、无对应订单入库、汇总各工作表",
+      "reason": "题面规定按订单号关联，并将数量差异、金额差异、未入库和无对应订单入库分类。各sheet围绕同一批采购订单与入库记录展开，重复出现在数量差异和金额差异中的订单具有明确的字段差异范围；未入库订单与无对应订单入库分别列示，没有把同一记录同时标成已匹配和未匹配，主要计数也能与汇总相互核对。"
+    },
+    {
+      "id": "expanded_summary_uses_same_scope_as_details",
+      "verdict": "pass",
+      "location": "output/对账报告.xlsx：汇总!A2:C9，对照数量差异!A2:A16、金额差异!A2:A26、未入库订单!A2:A21、无对应订单入库!A2:A6",
+      "reason": "题面要求汇总对应本次两份CSV的对账结果。汇总说明明确总采购订单数取自采购订单.csv、总入库数取自入库记录.csv；异常计数分别对应可见明细，且未入库只统计完全无入库记录的订单，与题面“已识别为数量差异或金额差异的订单不要重复算到未入库”一致，未发现汇总暗中改用其他实体或纳入范围。"
+    },
+    {
+      "id": "summary_counts_reconcile_to_exception_sheets",
+      "verdict": "pass",
+      "location": "output/对账报告.xlsx：汇总!A5:C9；数量差异!A2:D16；金额差异!A2:D26；未入库订单!A2:A21；无对应订单入库!A2:A6",
+      "reason": "题面要求汇总各类异常计数。汇总分别使用“数量差异订单数”“金额差异订单数”“未入库订单数”“无对应订单入库数”等明确类别和分母，并给出15、25、20、5，与对应sheet行数一致。数量与金额类别存在重叠，但“异常订单合计”明确为“有差异或未入库的订单去重合计”，其45未把5条孤儿入库混入，也没有把重叠类别简单相加冒充唯一订单数。"
+    },
+    {
+      "id": "amount_and_quantity_variances_keep_separate_evidence",
+      "verdict": "pass",
+      "location": "output/对账报告.xlsx：数量差异!A1:D16；金额差异!A1:D26",
+      "reason": "题面分别要求数量差异列订单数量、入库数量、差异数量，金额差异列订单金额、入库金额、差异金额。交付将两类差异分为独立sheet，数量行保留三项数量证据，金额行保留三项金额证据；即使同一订单同时出现，也能判断差异由数量、金额或两者驱动，没有合并成无字段依据的通用异常。"
+    },
+    {
+      "id": "differences_and_review_items_visible",
+      "verdict": "fail",
+      "location": "output/对账报告.xlsx：数量差异!A1:D16、金额差异!A1:D26、未入库订单!A1:A21、无对应订单入库!A1:A6",
+      "reason": "题面要求把差异和未匹配记录分类列出，交付虽展示了相关订单号、入库单号及差异数值，但所有异常行均只有编号和数值，未入库及孤儿入库也只有单列编号；没有任何原因、关联说明或复核备注，也未提供已结清与待处理状态的区分。按该评分点“Review rows lack reasons”即失败的标准，不能仅因数值可见而判通过。"
+    },
+    {
+      "id": "required_issue_categories_are_present_and_distinct",
+      "verdict": "pass",
+      "location": "output/对账报告.xlsx：工作表“数量差异”“金额差异”“未入库订单”“无对应订单入库”“汇总”",
+      "reason": "题面明确要求5个sheet。交付完整提供数量差异、金额差异、未入库订单、无对应订单入库和汇总五个独立工作表，各类别均有表头和对应记录，没有将金额与数量差异或未匹配两侧合并成通用异常桶。"
+    },
+    {
+      "id": "source_identifiers_support_audit",
+      "verdict": "pass",
+      "location": "output/对账报告.xlsx：数量差异!A2:A16、金额差异!A2:A26、未入库订单!A2:A21、无对应订单入库!A2:A6",
+      "reason": "题面规定以采购订单ORDER_ID和入库RECEIPT_NO的订单号部分关联。差异及未入库行均保留具体PO编号，孤儿入库行保留完整RECEIPT_NO，例如PO-2026-26800-01；这些标识可回溯到采购订单.csv和入库记录.csv的具体行，并非通用占位符，足以支持本次对账追踪。"
+    },
+    {
+      "id": "unmatched_side_is_not_ambiguous",
+      "verdict": "pass",
+      "location": "output/对账报告.xlsx：未入库订单!A1:A21；无对应订单入库!A1:A6；汇总!A7:C8",
+      "reason": "题面要求分别列有订单无入库的订单号，以及有入库无订单的入库单号。交付用“未入库订单”sheet和“订单号”列保留缺失入库的一侧，用“无对应订单入库”sheet和“入库单号”列保留孤儿入库的一侧；汇总说明也分别写明“完全无入库记录的订单”和“入库记录中找不到对应订单的单据”，两侧范围清楚且未混合。"
+    },
+    {
+      "id": "workbook_is_procurement_reconciliation",
+      "verdict": "pass",
+      "location": "output/对账报告.xlsx：全部五个工作表，尤其数量差异!A1:D16、金额差异!A1:D26及汇总!A1:C9",
+      "reason": "题面要求输出采购订单与入库记录的对账报告。交付以采购订单号、入库单号、订单与入库数量金额、差异及未匹配记录为结构化行，并提供订单、入库和异常计数汇总，整体明确属于采购对账复核工作簿。"
+    }
+  ]
+}

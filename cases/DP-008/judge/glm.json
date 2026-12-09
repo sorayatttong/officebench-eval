@@ -1,0 +1,82 @@
+{
+  "case": "DP-008",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796713802122a94a092d6e1517e56ac52cca715566be6e10a0",
+  "submission_sha256": "bc9ffe983298b59fd7ac1bcccde89f7b81c5f0b31071225397ae4f2b00547b41",
+  "elapsed_seconds": 20.742,
+  "usage": {
+    "completion_tokens": 1377,
+    "prompt_tokens": 5852,
+    "total_tokens": 7229,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 451
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "expanded_duplicate_handling_is_visible",
+      "verdict": "pass",
+      "location": "output/handbook_update_state.json 全文",
+      "reason": "通知中不存在重复或重叠的更新记录（HN-030-01/02/03 各自独立），交付中无重复条目，无需合并说明；未发现将潜在重复作为独立事实呈现的反例。"
+    },
+    {
+      "id": "expanded_exception_examples_are_covered",
+      "verdict": "evidence_error",
+      "location": "output/handbook_update_state.json",
+      "reason": "该评分点要求交付具备表示失效通知、重复插入、缺失章节、未决位置、被取代通知等异常类别的机制，但题面仅要求整理通知中的正式更新、未触及章节和排除文本，未要求异常状态表示能力；且本通知中不存在此类异常记录，无实际证据可判 pass 或 fail，属细则附加题面未要求的硬限制。"
+    },
+    {
+      "id": "expanded_status_reason_source_triplet_present",
+      "verdict": "pass",
+      "location": "inserted_updates 各条目的 update_id、note、source_doc 字段",
+      "reason": "每条更新均附 update_id（如 HN-030-01）、source_doc=handbook_change_notice_030.pdf 及记录级 note 说明判断依据（如“通知明确要求补入一个段落并保留编号 2.3.1”），状态-理由-来源三要素附着于同一记录。"
+    },
+    {
+      "id": "unchanged_and_excluded_sections_have_reasons",
+      "verdict": "fail",
+      "location": "unchanged_sections 数组",
+      "reason": "unchanged_sections 仅为五个章标题字符串（如“第一章 总则”），未附任何说明为何该章未被触及的来源或规则依据；而 excluded_notice_text 每条均有 reason，形成对比，unchanged 部分不满足“每条未变条目说明不插入的来源/规则依据”的要求。"
+    },
+    {
+      "id": "artifact_contains_task_specific_evidence_not_placeholders",
+      "verdict": "pass",
+      "location": "inserted_updates、metadata、excluded_notice_text",
+      "reason": "内容高度任务特定：含具体编号 2.3.1/4.2.1/4.2.2、金额 80 元/45 元、日期 2026-06-01、文档号 CL-HR-HB-2026.03、表名“设备借用期限表”及四列结构等，无占位符或通用样板。"
+    },
+    {
+      "id": "detail_summary_semantic_consistency",
+      "verdict": "pass",
+      "location": "summary 与各数组",
+      "reason": "summary 中 total_formal_updates=3、paragraph_updates=1、numbered_list_updates=1、table_row_updates=1、unchanged_section_count=5、excluded_notice_text_count=16，与 inserted_updates（3条，类型分别为 paragraph/numbered_list_item/table_row）、unchanged_sections（5项）、excluded_notice_text（16项）逐项核对一致。"
+    },
+    {
+      "id": "inserted_and_unchanged_sections_are_distinguished",
+      "verdict": "pass",
+      "location": "顶层 inserted_updates / unchanged_sections / excluded_notice_text 三字段",
+      "reason": "三类内容分属独立顶层字段，插入更新带 object_type 与 note，排除文本逐条带 category 与 reason，区分清晰且有上下文。"
+    },
+    {
+      "id": "update_records_are_source_bound",
+      "verdict": "pass",
+      "location": "inserted_updates 各条目",
+      "reason": "每条含 update_id（通知更新编号）、target_section/target_subsection（手册章节定位）、insert_after_heading（插入锚点）、source_doc（PDF 文件名），metadata 另含 notice_effective_date，可审计到具体通知文本。"
+    },
+    {
+      "id": "expanded_json_reason_fields_are_record_specific",
+      "verdict": "pass",
+      "location": "各条目 note 与 excluded_notice_text 的 reason",
+      "reason": "note 均针对具体记录（如 HN-030-03 的“对象为表格行，沿用该表四列结构；表格行无编号”），排除理由也逐条对应具体文本（如“通知自带执行提示，且明示不作为手册正文”），无通用套话。"
+    },
+    {
+      "id": "expanded_row_level_evidence_keys_present",
+      "verdict": "pass",
+      "location": "inserted_updates 各条目及 excluded_notice_text 各条",
+      "reason": "行级证据键齐备：update_id、target_section、insert_after_heading、source_doc、table_anchor（HN-030-03）等均附着于对应记录，而非仅全局说明。"
+    }
+  ]
+}

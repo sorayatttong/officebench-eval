@@ -1,0 +1,55 @@
+{
+  "case": "WS-023",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "WS-023-J02",
+      "verdict": "pass",
+      "location": "Inventory_Optimization_Report.txt 第三节表格（行44-59）及第四节统计（行82）",
+      "reason": "题面本版补充要求明确「统一以实盘−账面重算；原记录差异另列」。按该口径，负差异物品为物品1、2、5、9、11、12共6个（报告行82「盘亏条数6条」），报告正确执行了重算口径并将原记录差异另列对照（行44-59「原记录差异」列）。评分点所列8个物品系原记录差异口径，与题面补充要求相悖，报告以题面要求为准处理正确。"
+    },
+    {
+      "id": "WS-023-J03",
+      "verdict": "pass",
+      "location": "Inventory_Optimization_Report.txt 第三节表格（行44-59）及第四节统计（行82）",
+      "reason": "按题面补充要求的「实盘−账面」重算口径，正差异物品为物品3、4、7、8、10、13、14、15共8个（报告行82「盘盈条数8条」），报告计算正确且原记录差异已另列。评分点所列6个物品为原记录口径，报告遵循题面统一口径无误。"
+    },
+    {
+      "id": "WS-023-J08",
+      "verdict": "pass",
+      "location": "Inventory_Optimization_Report.txt 附录B状态分布表（行371-376）",
+      "reason": "报告明确统计「已入库 3 张 ¥98,000」，与采购单.txt中#1004（¥45000）、#1001（¥37000）、#1002（¥16000）三张已入库一致，金额合计98000核对无误；数量统计明确为3张。"
+    },
+    {
+      "id": "WS-023-J18",
+      "verdict": "pass",
+      "location": "Inventory_Optimization_Report.txt 9.2节P1-11、P1-13（行292、294）及附录B（行386-389）",
+      "reason": "报告包含供应商管理优化建议：P1-11建立「供应商N↔SUP-00N」映射表并补齐12个无档案编号主体资料，P1-13核实供应商清单中赵敏（SUP-004代表人）身份；附录B明确分析现有5家供应商（SUP-001~005，A级3家、B级2家）与采购单编号无法匹配的问题，构成针对现有5家供应商的管理措施。"
+    },
+    {
+      "id": "WS-023-J20",
+      "verdict": "pass",
+      "location": "Inventory_Optimization_Report.txt 第九节9.1/9.2/9.3（行273、284、296）及第十节落实节奏（行310-313）",
+      "reason": "报告划分三个实施阶段：P0级「立即执行」对应第一阶段紧急整改（30天内，行310），P1级「一个月内完成（主数据与流程治理）」对应第二阶段系统建设（60天内，行312），P2级「一个季度内建立长效机制」对应第三阶段持续优化（90天内，行313），三阶段划分明确且与紧急整改/系统建设/持续优化的语义一一对应。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 1221,
+    "prompt_tokens": 21362,
+    "total_tokens": 22583,
+    "prompt_tokens_details": {
+      "cached_tokens": 21312
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 521
+    }
+  },
+  "elapsed_seconds": 17.733,
+  "attempts": [
+    {
+      "attempt": 1,
+      "error": "JSONDecodeError: Expecting ',' delimiter: line 1 column 1457 (char 1456)"
+    }
+  ]
+}

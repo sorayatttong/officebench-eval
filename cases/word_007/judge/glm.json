@@ -1,0 +1,28 @@
+{
+  "case": "word_007",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217965536536425f505d6745d4b07a5efbd0dd2f16cfcb53a6d0",
+  "submission_sha256": "4d16333dc1171d1c63b635558527afafa83c1f48a5f888230124315255b431b4",
+  "elapsed_seconds": 2.563,
+  "usage": {
+    "completion_tokens": 113,
+    "prompt_tokens": 1130,
+    "total_tokens": 1243,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "word_007-J01",
+      "verdict": "pass",
+      "location": "/root/submission/word_007_summary_generation_seed.docx 第8–9行 Executive Summary 段",
+      "reason": "交付段落概括了Store 2排期两次变动、供应商文件未齐、运营要求明日确定每站点负责人、加班仅在记录排期风险后获批；使用'wants'、'will release overtime only against'等表述，未将加班写成已批准或将负责人写成已就位，符合评分点。"
+    }
+  ]
+}

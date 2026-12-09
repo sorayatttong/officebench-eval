@@ -1,0 +1,28 @@
+{
+ "case": "L3-009",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "021796716223633a55ca27c1f8284dab197b5d3e38acb6531bfcc",
+ "submission_sha256": "d9af7f698aa143cfa3ba010e0db1b8c49aa9c0c8b98886b3a3831a4855251bb4",
+ "elapsed_seconds": 13.804,
+ "usage": {
+  "completion_tokens": 356,
+  "prompt_tokens": 2607,
+  "total_tokens": 2963,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "L3-009-J01",
+   "verdict": "pass",
+   "location": "交付文件 /root/submission/docops_v2_l3_009_docx_incident_manual_publication_output.docx：第10-18行（Publication Summary、Response Timeline、Customer Communication、Control Exceptions），第20-24行（Action Register、附录），第25-44行（响应时间线、客户沟通、控制例外、行动登记、证据索引及审批表）；对照源文件 docops_v2_l3_009_docx_incident_manual_publication_input.docx 第17-30行",
+   "reason": "题面要求公开版手册的响应流程、责任人与配套表格保持一致，并区分响应步骤及适用条件。交付件第25-28行按时间依次区分 Alert opened、Containment applied、Service restored 三个响应步骤，并分别说明启动响应、实施遏制和恢复服务；第29-31行将客户与支持桌面的责任分别明确为 Maya Chen 和 Jon Bell，状态均为 Ready。第17、32-37行对同一未决 MFA 证据例外保持一致：例外段落说明负责人仍未分配，EX-01 的 Owner 为 Unassigned、Release Status 为 Open - owner required，ACT-01 相应为 Unassigned，并明确 Blocked until owner assigned；ACT-02 则由 Maya Chen 负责且为 Ready。第18、34行对另一情形一致区分已解决的日志留存例外，EX-02 由 Rina Patel 负责且已关闭。第38-41行还区分证据的 Publish 与 Exclude 处置。未发现正文与表格给出不相容的行动、责任或适用条件。"
+  }
+ ]
+}

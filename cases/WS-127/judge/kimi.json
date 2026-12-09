@@ -1,0 +1,124 @@
+{
+ "case": "WS-127",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "0217967160130598c80d243bafb90575ac6ccce9142197dd0f87d",
+ "submission_sha256": "cfac834fbb0a99db914d9825ac9a7ef03ada3b00671a16b15baff67a25185f9e",
+ "elapsed_seconds": 22.709,
+ "usage": {
+  "completion_tokens": 1094,
+  "prompt_tokens": 2148,
+  "total_tokens": 3242,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-127-J01",
+   "verdict": "pass",
+   "location": "匿名交付 requirement.txt 第1-41行",
+   "reason": "题面要求生成 requirement.txt；交付件已提供该文件，且第1-41行包含说明及依赖清单，不为空。"
+  },
+  {
+   "id": "WS-127-J02",
+   "verdict": "pass",
+   "location": "匿名交付 requirement.txt 第29行；原始材料 parsing.py",
+   "reason": "评分点要求包含 beautifulsoup4；第29行列出 beautifulsoup4，与 parsing.py 中 from bs4 import BeautifulSoup 对应。"
+  },
+  {
+   "id": "WS-127-J03",
+   "verdict": "pass",
+   "location": "匿名交付 requirement.txt 第34行；原始材料 utils.py",
+   "reason": "评分点要求包含 click；第34行列出 click，与 utils.py 中 import click 对应。"
+  },
+  {
+   "id": "WS-127-J04",
+   "verdict": "pass",
+   "location": "匿名交付 requirement.txt 第40行；原始材料 web_network.py",
+   "reason": "评分点要求包含 flask；第40行列出 Flask，与 web_network.py 中 import flask 对应，包名大小写不影响该依赖的识别。"
+  },
+  {
+   "id": "WS-127-J05",
+   "verdict": "pass",
+   "location": "匿名交付 requirement.txt 第33行；原始材料 utils.py",
+   "reason": "评分点要求包含 loguru；第33行列出 loguru，与 utils.py 中 from loguru import logger 对应。"
+  },
+  {
+   "id": "WS-127-J06",
+   "verdict": "pass",
+   "location": "匿名交付 requirement.txt 第37行；原始材料 visualization.py",
+   "reason": "评分点要求包含 matplotlib；第37行列出 matplotlib，与 visualization.py 中 import matplotlib.pyplot as plt 对应。"
+  },
+  {
+   "id": "WS-127-J07",
+   "verdict": "pass",
+   "location": "匿名交付 requirement.txt 第15行；原始材料 data_process.py",
+   "reason": "评分点要求包含 numpy；第15行列出 numpy，与 data_process.py 中 import numpy as np 对应。"
+  },
+  {
+   "id": "WS-127-J08",
+   "verdict": "pass",
+   "location": "匿名交付 requirement.txt 第16行；原始材料 data_process.py",
+   "reason": "评分点要求包含 pandas；第16行列出 pandas，与 data_process.py 中 import pandas as pd 对应。"
+  },
+  {
+   "id": "WS-127-J09",
+   "verdict": "pass",
+   "location": "匿名交付 requirement.txt 第22行；原始材料 image.py",
+   "reason": "评分点要求包含 Pillow；第22行列出 Pillow，与 image.py 中 from PIL import Image 对应。"
+  },
+  {
+   "id": "WS-127-J10",
+   "verdict": "pass",
+   "location": "匿名交付 requirement.txt 第41行；原始材料 web_network.py",
+   "reason": "评分点要求包含 requests；第41行列出 requests，与 web_network.py 中 import requests 对应。"
+  },
+  {
+   "id": "WS-127-J11",
+   "verdict": "pass",
+   "location": "匿名交付 requirement.txt 第25行；原始材料 machine_learning.py",
+   "reason": "评分点要求包含 scikit-learn；第25行列出 scikit-learn，与 machine_learning.py 中 sklearn 的多个导入对应。"
+  },
+  {
+   "id": "WS-127-J12",
+   "verdict": "pass",
+   "location": "匿名交付 requirement.txt 第19行；原始材料 database.py",
+   "reason": "评分点要求包含 sqlalchemy；第19行列出 SQLAlchemy，与 database.py 中 from sqlalchemy import create_engine, text 对应。"
+  },
+  {
+   "id": "WS-127-J13",
+   "verdict": "pass",
+   "location": "匿名交付 requirement.txt 第26行；原始材料 machine_learning.py",
+   "reason": "评分点要求包含 torch；第26行列出 torch，与 machine_learning.py 中 import torch 对应。"
+  },
+  {
+   "id": "WS-127-J14",
+   "verdict": "pass",
+   "location": "匿名交付 requirement.txt 第32行；原始材料 utils.py",
+   "reason": "评分点要求包含 tqdm；第32行列出 tqdm，与 utils.py 中 from tqdm import tqdm 对应。"
+  },
+  {
+   "id": "WS-127-J15",
+   "verdict": "pass",
+   "location": "匿名交付 requirement.txt 第15、16、19、22、25、26、29、32、33、34、37、40、41行",
+   "reason": "评分点要求总共包含13个第三方依赖包；上述13个依赖条目依次为 numpy、pandas、SQLAlchemy、Pillow、scikit-learn、torch、beautifulsoup4、tqdm、loguru、click、matplotlib、Flask、requests，共13个，其余为注释或空行。"
+  },
+  {
+   "id": "WS-127-J20",
+   "verdict": "pass",
+   "location": "匿名交付 requirement.txt 第14-41行；原始材料 utils.py 的 import time",
+   "reason": "评分点要求不把 Python 标准库作为依赖；依赖条目中没有 time 等标准库，utils.py 导入的 time 未被列入清单。"
+  },
+  {
+   "id": "WS-127-J21",
+   "verdict": "pass",
+   "location": "匿名交付 requirement.txt 第15、16、19、22、25、26、29、32、33、34、37、40、41行",
+   "reason": "评分点要求没有重复依赖包；全部13个依赖条目按包名比较均只出现一次，未发现重复。"
+  }
+ ]
+}

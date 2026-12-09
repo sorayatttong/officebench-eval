@@ -1,0 +1,28 @@
+{
+  "case": "pdfc_004",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718331008872a090d369d59333a0d070d6ba9f377eec97b",
+  "submission_sha256": "897a26edaaa6046ce5b0b7c569e45e77d5040100a4fcc7f111cbd944e8502d5b",
+  "elapsed_seconds": 6.488,
+  "usage": {
+    "completion_tokens": 187,
+    "prompt_tokens": 1123,
+    "total_tokens": 1310,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pdfc_004-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/pdfc_004_split_owner_team_and_flag_critical_rows_seed.pdf 第1页，Critical Action Table 表头及 Valve kit release、QA retest package、Client update memo 三行",
+      "reason": "文本提取显示表头已由原“Owner / Team”拆为“Owner”和“Team”，且三行任务、负责人、团队、日期及 Flag 措辞与原 PDF 第1页一致；但原题还要求“visually emphasize only the two rows marked Critical”，当前证据仅为文本内容，未覆盖高亮、底色、加粗等视觉强调信息，无法确认是否仅强调了 Valve kit release 和 QA retest package 两行。缺少该 PDF 的页面渲染或样式/绘图对象证据。"
+    }
+  ]
+}

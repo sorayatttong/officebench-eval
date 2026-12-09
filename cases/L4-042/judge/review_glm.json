@@ -1,0 +1,26 @@
+{
+  "case": "L4-042",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "L4-042-R01",
+      "verdict": "fail",
+      "location": "/root/submission/docops_v2_l4_042_excel_pdf_month_close_exception_pack_workbook.xlsx（文件名）",
+      "reason": "题面 Required Outputs 明确要求工作簿文件名为 docops_v2_l4_042_excel_pdf_month_close_exception_pack_input.xlsx，但交付件命名为 docops_v2_l4_042_excel_pdf_month_close_exception_pack_workbook.xlsx，未按指定文件名输出。内容层面基本符合：Clean Transactions 与 Exceptions 表存在，三条异常（EXC-001 $1,180 重复、EXC-002 $875 缺失、EXC-003 $1,975 政策异常，TRX-107 已改为 Consulting）与 PDF 封面页的 3 笔/$4,030.00 一致，Close Summary!B7:B8 保留公式；但文件名不符属于未落实明确要求，故判 fail。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 294,
+    "prompt_tokens": 5705,
+    "total_tokens": 5999,
+    "prompt_tokens_details": {
+      "cached_tokens": 5568
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 79
+    }
+  },
+  "elapsed_seconds": 6.203,
+  "attempts": []
+}

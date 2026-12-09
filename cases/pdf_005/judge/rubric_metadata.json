@@ -1,0 +1,38 @@
+{
+  "role": "candidate",
+  "rubrics": [
+    {
+      "id": "pdf_005-J01",
+      "dimension": "准确性",
+      "use": "语义补评候选｜试跑用，暂不纳入总分",
+      "artifact_refs": "目标替换段；源 PDF 中以 The supplier missed two promised dates again 开头的段落；需定位原件与交付证据",
+      "question": "是否满足以下可核实的内容要求：保留错过两次承诺日期、最新材料不完整、确认修订材料前时间表仍不确定三层事实？",
+      "pass_criteria": [
+        "保留错过两次承诺日期、最新材料不完整、确认修订材料前时间表仍不确定三层事实。"
+      ],
+      "fail_criteria": [
+        "略去其中任一事实，改错次数，或把未确认时间表写成已确认。"
+      ],
+      "basis": [
+        "https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/atomic__pdf_005_paragraph_editing_seed/instruction.md"
+      ]
+    },
+    {
+      "id": "pdf_005-J02",
+      "dimension": "专业性",
+      "use": "语义补评候选｜试跑用，暂不纳入总分",
+      "artifact_refs": "目标替换段；需定位原件与交付证据",
+      "question": "是否满足以下可核实的内容要求：用中性、适合客户阅读的方式描述三项事实，不沿用题面指出的情绪化表达？",
+      "pass_criteria": [
+        "用中性、适合客户阅读的方式描述三项事实，不沿用题面指出的情绪化表达。"
+      ],
+      "fail_criteria": [
+        "仍有指责、不信任等情绪判断，或以语气委婉为由掩盖风险。"
+      ],
+      "basis": [
+        "https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/atomic__pdf_005_paragraph_editing_seed/instruction.md"
+      ]
+    }
+  ],
+  "excluded_workspace_process_points": false
+}

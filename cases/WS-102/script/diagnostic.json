@@ -1,0 +1,18 @@
+{
+  "id": "WS-102",
+  "group": "workspace",
+  "scene": "智能写作",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "办公运营成本节约规范汇总手册.doc": "3656e4ed37a6324e29953ab0e6c7c455fb1ed7047d4a578a4bf60464bff65e89"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked",
+  "passed": 1,
+  "checks": 1,
+  "detail": null,
+  "elapsed_seconds": 0.201
+}

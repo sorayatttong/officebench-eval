@@ -1,0 +1,28 @@
+{
+  "case": "E2-045",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967183195739a5685e33c81ebc7a325510351e9b158bfc52c",
+  "submission_sha256": "980165b5f6fb8cfce18c8134ca709d7394be1265c2e6e63911ce81a9c83d05b6",
+  "elapsed_seconds": 1.965,
+  "usage": {
+    "completion_tokens": 79,
+    "prompt_tokens": 790,
+    "total_tokens": 869,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-045-R01",
+      "verdict": "pass",
+      "location": "edited.docx 第9行（表头行第3列）",
+      "reason": "表头'Review status'已改为'Incident review status'，其余行（1-8、10-12）与原件完全一致，数据行和表结构未改动。"
+    }
+  ]
+}

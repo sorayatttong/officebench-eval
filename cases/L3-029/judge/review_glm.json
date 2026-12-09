@@ -1,0 +1,26 @@
+{
+  "case": "L3-029",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "L3-029-R01",
+      "verdict": "evidence_error",
+      "location": "交付件第7页 Decision Request 及全稿备注区",
+      "reason": "可见文本证据均符合题面：第1页已改名 Title，Scratch Backup 与 Deprecated Roadmap 已删除（交付仅9页），Draft 前缀全部移除，第2页 Agenda 表为 Section|Slide|Owner 且页码 3-8 与最终顺序一致，第3-8页均有 'QBR Release | 2026-06-05' 与 'Slide X of 9'，第4页 KPI 表含 QBR Readout 列且数值为 3.2M/4 accounts/94%/1.1M，第5页风险表、第6页缓解表、第7页三条决策语句、第8页 'Public source: QBR metrics workbook, 2026-06-05.' 均与题面一致，第9页 Reference - Locked Legal 文本保留且无页脚。但提取内容未包含演讲者备注，无法核验第7页是否含要求的备注 'Speaker note: ask for decision on renewal-risk outreach before reviewing appendix.'，也无法核验锁定页的备注与形状数量是否与输入完全一致；需补充备注与形状计数的提取证据方可判定。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 348,
+    "prompt_tokens": 4163,
+    "total_tokens": 4511,
+    "prompt_tokens_details": {
+      "cached_tokens": 4032
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 62
+    }
+  },
+  "elapsed_seconds": 6.914,
+  "attempts": []
+}

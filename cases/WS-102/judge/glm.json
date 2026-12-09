@@ -1,0 +1,46 @@
+{
+ "case": "WS-102",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "0217967160049027e47c7855acee132b02b74812875712fa1a625",
+ "submission_sha256": "d46231c6f223799e14c61171e3b15288f4755cebb6d3938d77d811b14a10498b",
+ "elapsed_seconds": 5.84,
+ "usage": {
+  "completion_tokens": 259,
+  "prompt_tokens": 1409,
+  "total_tokens": 1668,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-102-J01",
+   "verdict": "evidence_error",
+   "location": "办公运营成本节约规范汇总手册.doc（全文）",
+   "reason": "交付件文本提取失败（ValueError），无法核查是否覆盖会议、差旅、接待、车辆、水电五大场景及举措具体性，需提供可提取的文本内容。"
+  },
+  {
+   "id": "WS-102-J05",
+   "verdict": "evidence_error",
+   "location": "办公运营成本节约规范汇总手册.doc（全文）",
+   "reason": "交付件文本无法提取，无法核查是否配套管理制度、监督检查机制及奖惩规则，需提供文件正文内容。"
+  },
+  {
+   "id": "WS-102-J06",
+   "verdict": "evidence_error",
+   "location": "办公运营成本节约规范汇总手册.doc（全文）",
+   "reason": "交付件文本无法提取，无法核查是否明确通用奖惩问责规则及对违规支出、公车私用等行为的处罚措施，需提供文件正文内容。"
+  },
+  {
+   "id": "WS-102-J08",
+   "verdict": "evidence_error",
+   "location": "办公运营成本节约规范汇总手册.doc（全文）",
+   "reason": "交付件文本无法提取，无法将管控规则与4份原始方案正文比对一致性，需提供可提取的交付件文本。"
+  }
+ ]
+}

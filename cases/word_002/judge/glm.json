@@ -1,0 +1,28 @@
+{
+  "case": "word_002",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967182952948068cba8c70f5aabb039eacbfc6c69b0a1e097",
+  "submission_sha256": "81ae27c53927e49dbfcdd526c63bb09fe583ec82ccaa013381caf7eb2f8c04a2",
+  "elapsed_seconds": 2.336,
+  "usage": {
+    "completion_tokens": 114,
+    "prompt_tokens": 1542,
+    "total_tokens": 1656,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "word_002-R01",
+      "verdict": "pass",
+      "location": "/root/submission/word_002_resume_blank_first_page_seed.docx 全文（第1-16行）",
+      "reason": "交付件以“Candidate Profile”开头，原文件开头的4个空行（第1-4行）已删除，空白首页消除；其余简历内容（PROFILE、EXPERIENCE、EDUCATION及末行说明）与原文逐行一致，未改动其他内容，符合仅删除空白首页的要求。"
+    }
+  ]
+}

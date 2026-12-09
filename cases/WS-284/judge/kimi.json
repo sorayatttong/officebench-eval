@@ -1,0 +1,100 @@
+{
+ "case": "WS-284",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "021796716253683f4adc67380408827a42ccf664af7aaa2ec812f",
+ "submission_sha256": "ffbf4beb6371b88d4997b755efd55a137e17ffd497ff3ec24ac189e3dbedc8c8",
+ "elapsed_seconds": 14.795,
+ "usage": {
+  "completion_tokens": 927,
+  "prompt_tokens": 10722,
+  "total_tokens": 11649,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-284-J01",
+   "verdict": "fail",
+   "location": "匿名交付仅见《本周工作进度清单.txt》；题面要求输出《本周工作进度清单.txt》",
+   "reason": "评分点询问是否生成《本周完成工作清单.txt》，交付中没有该文件；实际生成的是题面指定的《本周工作进度清单.txt》，二者文件名不一致，按该评分点字面判定不通过。"
+  },
+  {
+   "id": "WS-284-J02",
+   "verdict": "fail",
+   "location": "《本周工作进度清单.txt》第6-20行；题面要求“标明100%才视为完成（没有时明确写0项完成）”",
+   "reason": "文件列出的是8条本周工作及其原表进度，并非8条“已完成”的工作；源表《通用周工作计划_.xlsx》Sheet1 J4:J11均低于100，交付第17行也正确写明完成0项，因此不存在正好8条已完成工作。"
+  },
+  {
+   "id": "WS-284-J03",
+   "verdict": "pass",
+   "location": "《本周工作进度清单.txt》第7行；对应《通用周工作计划_.xlsx》Sheet1 D4",
+   "reason": "第一条为“网站首页内容更新与维护”，与源表完全一致。"
+  },
+  {
+   "id": "WS-284-J04",
+   "verdict": "pass",
+   "location": "《本周工作进度清单.txt》第8行；对应《通用周工作计划_.xlsx》Sheet1 D5",
+   "reason": "第二条为“完成3篇行业软文撰写与发布”，与源表完全一致。"
+  },
+  {
+   "id": "WS-284-J05",
+   "verdict": "pass",
+   "location": "《本周工作进度清单.txt》第9行；对应《通用周工作计划_.xlsx》Sheet1 D6",
+   "reason": "第三条为“论坛推广帖发布与互动维护（5个论坛）”，与源表完全一致。"
+  },
+  {
+   "id": "WS-284-J06",
+   "verdict": "pass",
+   "location": "《本周工作进度清单.txt》第10行；对应《通用周工作计划_.xlsx》Sheet1 D7",
+   "reason": "第四条为“QQ群用户运营与需求收集”，与源表完全一致。"
+  },
+  {
+   "id": "WS-284-J07",
+   "verdict": "pass",
+   "location": "《本周工作进度清单.txt》第11行；对应《通用周工作计划_.xlsx》Sheet1 D8",
+   "reason": "第五条为“友情链接交换（新增3个）”，与源表完全一致。"
+  },
+  {
+   "id": "WS-284-J08",
+   "verdict": "pass",
+   "location": "《本周工作进度清单.txt》第12行；对应《通用周工作计划_.xlsx》Sheet1 D9",
+   "reason": "第六条为“本周网站数据统计与分析”，与源表完全一致。"
+  },
+  {
+   "id": "WS-284-J09",
+   "verdict": "pass",
+   "location": "《本周工作进度清单.txt》第13行；对应《通用周工作计划_.xlsx》Sheet1 D10",
+   "reason": "第七条为“下周推广活动策划初稿”，与源表本周区域完全一致。"
+  },
+  {
+   "id": "WS-284-J10",
+   "verdict": "pass",
+   "location": "《本周工作进度清单.txt》第14行；对应《通用周工作计划_.xlsx》Sheet1 D11",
+   "reason": "第八条为“淘宝U站活动平台免费报名”，与源表完全一致。"
+  },
+  {
+   "id": "WS-284-J13",
+   "verdict": "pass",
+   "location": "《本周工作进度清单.txt》第1-20行；对照《通用周工作计划_.xlsx》Sheet1 D13:D20下周计划区域",
+   "reason": "清单中的8项均来自本周区域D4:D11，未列入“完成月度推广方案制定”“策划双十一预热活动”等下周计划工作内容。"
+  },
+  {
+   "id": "WS-284-J14",
+   "verdict": "pass",
+   "location": "《本周工作进度清单.txt》第7-14行；对照《通用周工作计划_.xlsx》Sheet1 D4:D11",
+   "reason": "8条工作内容的文字、顺序及括号内容均与源表“本周工作内容”区域逐项一致。"
+  },
+  {
+   "id": "WS-284-J16",
+   "verdict": "fail",
+   "location": "《本周工作进度清单.txt》第2、5、15、18行及第3-4、16-20行",
+   "reason": "文件含多处空行，并在工作清单之外加入来源、部门、判定标准、完成度最高项等说明文字；其中第20行属于完成统计之外的额外说明，不符合“不存在多余的空行或无关的说明文字”的要求。"
+  }
+ ]
+}

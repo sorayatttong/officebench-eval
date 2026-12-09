@@ -1,0 +1,38 @@
+{
+  "status": "pass",
+  "log": "......                                                                   [100%]\n- generated xml file: <replay>/result.xml -\n6 passed in 1.51s\n",
+  "checks": [
+    {
+      "name": "test_output_exists_and_is_xlsx",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_public_sheet_order_and_privacy_cleanup",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_data_sheets_tables_styles_and_protection",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_risk_status_validation_comments_and_conditional_formatting",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_dashboard_formulas_chart_and_workflow_semantics",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_source_artifact_was_not_modified",
+      "verdict": "pass",
+      "detail": ""
+    }
+  ],
+  "native_assertion_bundle": true,
+  "detail": "原版验证器 6 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+}

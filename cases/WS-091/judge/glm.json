@@ -1,0 +1,52 @@
+{
+ "case": "WS-091",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "021796715979921cd226039e9cdd284b6568180b30f64bf4f1b75",
+ "submission_sha256": "cb20ebb8ddb793720f4210efe41239b5465e07be1381f3c3e5c37b79ee63d9aa",
+ "elapsed_seconds": 5.086,
+ "usage": {
+  "completion_tokens": 275,
+  "prompt_tokens": 4152,
+  "total_tokens": 4427,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-091-J01",
+   "verdict": "evidence_error",
+   "location": "工厂员工手册.doc（全文）",
+   "reason": "交付件文本提取失败（ValueError），无法核对章节顺序与编号连贯性，需提供可提取的文档文本"
+  },
+  {
+   "id": "WS-091-J02",
+   "verdict": "evidence_error",
+   "location": "工厂员工手册.doc（全文）",
+   "reason": "交付件无法提取文本，无法比对内容是否完整准确按原文输出，需提供文档正文内容"
+  },
+  {
+   "id": "WS-091-J03",
+   "verdict": "evidence_error",
+   "location": "工厂员工手册.doc 第一章总则部分",
+   "reason": "交付件无法提取文本，无法核对总则章节格式与内容完整性，需提供第一章文本"
+  },
+  {
+   "id": "WS-091-J06",
+   "verdict": "evidence_error",
+   "location": "工厂员工手册.doc（全文）",
+   "reason": "交付件无法提取文本，无法核对是否完整收录四份原始材料全部条款及有无冲突，需提供文档正文"
+  },
+  {
+   "id": "WS-091-J07",
+   "verdict": "evidence_error",
+   "location": "工厂员工手册.doc（全文及目录、奖惩章节）",
+   "reason": "交付件无法提取文本，无法判断逻辑连贯性、正式规范性、目录及奖惩制度是否明确，需提供文档正文"
+  }
+ ]
+}

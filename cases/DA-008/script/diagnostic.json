@@ -1,0 +1,18 @@
+{
+  "id": "DA-008",
+  "group": "workbuddy",
+  "scene": "数据分析",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "output/kline_signal_segments.xlsx": "bb35956e75366fc3046a97d628feeb6c608716709497305ab243c2cc233b6326"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked",
+  "passed": 2534,
+  "checks": 2814,
+  "detail": "",
+  "elapsed_seconds": 4.999
+}

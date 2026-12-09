@@ -1,0 +1,26 @@
+{
+  "case": "pdfxr_005",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "items": [
+    {
+      "id": "pdfxr_005-R01",
+      "verdict": "fail",
+      "location": "交付文件 /root/submission/pdfxr_005_closeout_binder_reorder_status_summary_and_tabs_seed.pdf 第1—4页；原始材料 pdfxr_005_closeout_binder_reorder_status_summary_and_tabs_seed.pdf 第1—5页、closeout_index.xlsx 的 PacketValues!A2:B4、warranty_note.docx 第1—3行",
+      "reason": "交付件已删除原第5页 Superseded Divider，并按 closeout_index.xlsx 将第1页填写为 Certificates: 1、Warranties: 2、O&M Pages: 1，也按 warranty_note.docx 填写了第3页 Warranty Notes。但题面明确要求保留页顺序为 Cover、Certificates、Warranty Notes、O&M，交付件实际顺序却是 Cover（第1页）、Certificates（第2页）、Warranty Notes（第3页）、O&M（第4页）中文本所示虽看似符合，但原始页序为 Cover、Warranty Notes、Certificates、O&M，交付文本本身可确认最终顺序确为 Cover、Certificates、Warranty Notes、O&M，故页序无误。真正无法确认的是题面明确要求的导航重建：交付提取内容没有任何一个名为 Binder 的父书签及四个按最终页序指向对应输出页的子书签证据；同时也没有保留页视觉和图像、Certificates 与 O&M 页面完全 intact、以及未原地编辑源 PDF 的证据。由于该评分点覆盖全部明确要求，现有证据不足以证明这些要求已落实，且交付文本未提供书签结构，不能判定完整通过；但仅凭文本提取缺失也不能断言书签实际不存在，因此更严谨应为证据不足。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 404,
+    "prompt_tokens": 1188,
+    "total_tokens": 1592,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "elapsed_seconds": 15.215,
+  "attempts": []
+}

@@ -1,0 +1,28 @@
+{
+  "case": "L3-023",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718390870f4adc67380408827a42ccf664af7aaa213d23c",
+  "submission_sha256": "a0f44f97815a235bfce03706c558eba5cafa42f1edac359cce10768b32688b98",
+  "elapsed_seconds": 8.094,
+  "usage": {
+    "completion_tokens": 539,
+    "prompt_tokens": 4780,
+    "total_tokens": 5319,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 115
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L3-023-R01",
+      "verdict": "pass",
+      "location": "交付件 /root/submission/docops_v2_l3_023_pptx_transit_board_deck_style_cleanup_output.pptx 第1-7页",
+      "reason": "交付件恰为7页且顺序与题面一致：第1页标题'HarborLink Fare Pilot: Board Decision Packet'，第2页'Decision Snapshot'，第3页'Pilot Corridor Baseline'，第4页'Equity Safeguards'，第5页'Implementation Timeline'，第6页'Budget Controls'，第7页'Board Actions'。内部页（原第3页Board Actions Scratch、第5页PRIVATE Vendor Dispute等）已删除，全文无DRAFT/INTERNAL/PRIVATE/do not disclose/555-0199等敏感内容。更正项全部落实：第2页对象12'East Bay Connector'、对象18'+9%'；第3页表7第2行'East Bay Connector'、第4行'+9%'；第4页表7第3行'Zone B subsidy cap $16'、第4行'Accessibility review'；第5页表7第3行'Procurement gate May 22, 2026'；第7页对象18'accessibility'。样式迁移：第1页含12355B背景与C85A3D强调色，第2-7页均含F7F3EA内容背景与C85A3D，且每页有公共页脚'HarborLink Public Board Packet | July 2026'。基线、保障、时间线、预算均重建为表7结构化表格并保留公共事实（18,400、12,750、$1.8M/$620K/$240K/$300K、$2.96M等）。提取内容未包含演讲者备注，但可见证据已足以判定主要工作流要求全部完成。"
+    }
+  ]
+}

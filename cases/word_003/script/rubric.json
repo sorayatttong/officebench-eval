@@ -1,0 +1,31 @@
+{
+ "rule": {
+  "id": "word_003-V3-C01",
+  "question": "是否保留当天交修正文件的紧迫性",
+  "artifact_refs": "源 DOCX 第6段 Draft opening、第10段 Draft ask；交付同名两段",
+  "pass": "目标请求段仍要求当天提供修正文件，同义说法可接受。",
+  "fail": "把当天交付改成下周、方便时再交或无明确的当天要求。只查交付时间含义。"
+ },
+ "script_boundary": "脚本查替换目标段、关键词以及其他段落未被改变。",
+ "git_revision": "ccf7a751bc5c8a69c1cdd0400125d53455b33be3",
+ "scope_quote": "Rewrite the sections labeled `Draft opening` and `Draft ask` so they sound more professional and client-appropriate, while preserving the underlying facts and urgency.",
+ "expected_script": {
+  "correct": "pass",
+  "semantic_mutant": "pass"
+ },
+ "expected_judge": {
+  "correct": "pass",
+  "semantic_mutant": "fail"
+ },
+ "actor": "deepseek-v4-1-flash-261017",
+ "provenance": {
+  "办公智能体评测_第二批DocOps裁判候选与对照.json": "b310071e2a8011a8c6773d884f3247037b368bfe331e623c3eaa7226b5bb5693",
+  "workbuddy_ark_runs/remaining376-dec06/word_003/run.json": "7613cb292d3e0a3ab96d7d16de550fde6dc5be5c9983642f14145d711e621ee3",
+  "workbuddy_ark_runs/remaining376-dec06/word_003/mount.json": "13146cd52c5d81b5c26c6f72a5b8e38e6cd9c0334d14c62e0c0756d03361b533",
+  "workbuddy_ark_runs/remaining376-dec06/word_003/submitted_prompt.txt": "5918f4d491d185859328b9e5824fdfc8fd99faaad11f0a20b0a68626cbfa824c",
+  "workbuddy_ark_runs/remaining376-dec06/word_003/delta/submission/word_003_client_letter_editing_seed.docx": "6bd61dd360b600c2389b9837cf33e905fca681f5a9bba521684dea03c528046f",
+  ".officebench-scoring/docops-controls/word_003/correct/word_003_client_letter_editing_seed.docx": "6f9d29ffe4a976498a7dce510ce81f6f47607313d4710a48fcbae4a12df5cd64",
+  ".officebench-scoring/docops-controls/word_003/semantic_mutant/word_003_client_letter_editing_seed.docx": "03e09c16dc84a5b02b549fc949ce626193abe9e37afd0a1e3fe7fcbbc1625046"
+ },
+ "freeze_sha256": "f901accdfd2909750a0afbc7b980c16b6052ca6829e9ccd0057f694f62b99e8f"
+}

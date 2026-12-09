@@ -1,0 +1,28 @@
+{
+  "case": "L3-003",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "02179671836482435601e830e2877ffdad8fbf42874aa52860940",
+  "submission_sha256": "0caa3f1499a5b7b33ca6473b2b6db6cc57d19c7cad8cd40df71a860cc0d480ad",
+  "elapsed_seconds": 6.815,
+  "usage": {
+    "completion_tokens": 376,
+    "prompt_tokens": 2632,
+    "total_tokens": 3008,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 113
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L3-003-R01",
+      "verdict": "pass",
+      "location": "/root/submission/docops_v2_l3_003_docx_public_records_release_metadata_cleanup_output.docx 全文（第1-53行）",
+      "reason": "交付件按题面要求重建了七个公开标题且顺序正确（第1、3、7、9、11、19、21行）；五项更正全部落实：事故日期2026-01-18（第4、30行）、索赔数37（第5、31行）、报销上限$650（第5、32行）、公开联系为Public Records Desk（第6、33行）、答复截止2026-08-15（第2、6、34行）；三张必需表格均已重建且使用更正后的公开值（第29-36、37-43、44-53行）；原始材料中的PII（Avery Stone、Mira Cole、Jon Bell、地址、电话555-0174/555-2201）、员工姓名Nora Chen/Marcus Vale/Eliza Park、法律策略笔记及DRAFT/INTERNAL/PRIVATE字样在交付文本中均未出现，与题面及原始材料一致。"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+ "role": "candidate",
+ "rubrics": [
+  {
+   "id": "L4-061-J01",
+   "dimension": "逻辑性",
+   "use": "语义补评候选｜试跑用，暂不纳入总分",
+   "artifact_refs": "业主/公用方摘要 deck、measure tracker 与 rebate guide；需定位原件与交付证据",
+   "question": "是否满足以下可核实的内容要求：同一措施在两份交付中的资格与金额含义一致，区别毛补贴、封顶后批准额和净成本；不把排除措施写成可申报？",
+   "pass_criteria": [
+    "同一措施在两份交付中的资格与金额含义一致，区别毛补贴、封顶后批准额和净成本；不把排除措施写成可申报。"
+   ],
+   "fail_criteria": [
+    "把封顶前激励当成批准款、把不合格措施纳入公开收益，或摘要与表格使用不同口径。"
+   ],
+   "basis": [
+    "https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/docops_v2_l4_061_pptx_xlsx_utility_rebate_mv_packet/instruction.md"
+   ]
+  }
+ ],
+ "clipped": []
+}

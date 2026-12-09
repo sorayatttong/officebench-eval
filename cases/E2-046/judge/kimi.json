@@ -1,0 +1,28 @@
+{
+  "case": "E2-046",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718321601f209293b0689fc4da4ccbf3e82cce55da257d8",
+  "submission_sha256": "981750925ecbe9b05222c0dabd25c627de470478e10904168eada25736cd6aac",
+  "elapsed_seconds": 5.226,
+  "usage": {
+    "completion_tokens": 141,
+    "prompt_tokens": 798,
+    "total_tokens": 939,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-046-R01",
+      "verdict": "pass",
+      "location": "edited.docx 正文第1段（内容提取第1行），并与 input.docx 第1—11行逐段核对",
+      "reason": "题面要求将“Energy Use Planning Note”替换为“Annual Energy Use Planning Note”，并保留标题样式和正文。交付件第1段已完整改为“Annual Energy Use Planning Note”，未残留旧标题；第2—11行的正文、数据及表格文字均与原件一致。现有提取证据未显示非目标内容被改动，也无证据表明标题样式发生变化。"
+    }
+  ]
+}

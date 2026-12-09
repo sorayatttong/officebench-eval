@@ -1,0 +1,19 @@
+{
+  "id": "L4-042",
+  "group": "docops",
+  "scene": "数据分析",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/docops_v2_l4_042_excel_pdf_month_close_exception_pack_workbook.xlsx": "1b020bd5ada97cbb078e655dbfa57e99abef69926ba316041aea7680fa69389e",
+    "submission/docops_v2_l4_042_excel_pdf_month_close_exception_pack_packet.pdf": "3b640d928fc9f89c4979a9a874759e1688b6e1e61716aa40e701ef9dcdca648e"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 0,
+  "checks": 1,
+  "detail": "原版验证器 4 个测试入口；其中断言可能多条，遇首条失败即停止该入口。",
+  "elapsed_seconds": 4.034
+}

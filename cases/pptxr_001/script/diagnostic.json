@@ -1,0 +1,18 @@
+{
+  "id": "pptxr_001",
+  "group": "docops",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/pptxr_001_monthly_board_pack_refresh_locked_layout_seed.pptx": "1585d126780a4c7a6cff088526940583694acebd09fa3184f467da53afbb4a9a"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 0,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 3.8
+}

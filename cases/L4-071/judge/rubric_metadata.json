@@ -1,0 +1,22 @@
+{
+ "role": "candidate_overlap",
+ "rubrics": [
+  {
+   "id": "L4-071-R01",
+   "dimension": "准确性",
+   "use": "原要求复核｜与脚本重合诊断",
+   "question": "交付物是否落实原题明确要求：Create incident_notification_memo.docx and breach_notification_tracker.xlsx. Use discovery timestamp 2026-06-12 09:15, track the five notification work items, expose only confirmed portal profile data in public language, preserve workbook formulas/tables/validations/hidden sheets, and keep exploit payload and legal strategy details internal.；A .docx incident memo and .xlsx notification tracker saved to /root/submission.",
+   "pass_criteria": [
+    "在原题指定的对象和范围内完成明确要求的操作，结果与题面、原始材料一致。"
+   ],
+   "fail_criteria": [
+    "遗漏明确要求、改错对象或范围，或交付内容与原始材料冲突。"
+   ],
+   "basis": [
+    "Create incident_notification_memo.docx and breach_notification_tracker.xlsx. Use discovery timestamp 2026-06-12 09:15, track the five notification work items, expose only confirmed portal profile data in public language, preserve workbook formulas/tables/validations/hidden sheets, and keep exploit payload and legal strategy details internal.；A .docx incident memo and .xlsx notification tracker saved to /root/submission."
+   ]
+  }
+ ],
+ "clipped": [],
+ "missing": []
+}

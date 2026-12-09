@@ -1,0 +1,28 @@
+{
+  "case": "E2-024",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967182782481a8dd591c9e3190a609d5cb270370aee8bb7aa",
+  "submission_sha256": "2b120f50fca27ddb83d206d6cb29c41e1c67cc0c0cbdf7ab813daabe0935b795",
+  "elapsed_seconds": 5.555,
+  "usage": {
+    "completion_tokens": 105,
+    "prompt_tokens": 2116,
+    "total_tokens": 2221,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-024-R01",
+      "verdict": "pass",
+      "location": "edited.pptx 第4页 表2 第4行",
+      "reason": "交付件第4页表2第4行为 APAC | 110 | 128 | 125，Q2单元格已由118改为128，其余单元格（North、EMEA行及APAC的Q1、Q3）与原件一致，且仍以表格形式存在（表2），保持可编辑。"
+    }
+  ]
+}

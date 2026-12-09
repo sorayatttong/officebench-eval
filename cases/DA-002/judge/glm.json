@@ -1,0 +1,94 @@
+{
+  "case": "DA-002",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796713868395e2e425e7482a92db97bab17cb602abe8194d4e",
+  "submission_sha256": "84f5d2acc546906c33d5b79195f5ad08bbb42d0178df849dec5224274e0540c3",
+  "elapsed_seconds": 37.725,
+  "usage": {
+    "completion_tokens": 2073,
+    "prompt_tokens": 74104,
+    "total_tokens": 76177,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 632
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "expanded_denominators_are_not_ambiguous",
+      "verdict": "pass",
+      "location": "output/crypto_backtest_replay.xlsx summary_metrics 第10-31行",
+      "reason": "各计数指标均带 source_trace 指明总体来源，如 closed_trades=17 标注 trade_log，entry_signals_blocked=5 标注 rule_exceptions[duplicate|pause|min_notional|capacity|expired]，rule_exception_rows=19、state_audit_rows=46 分别对应 rule_exceptions 与 state_audit 表，被排除事件单独计数而非混入 clean 总数。"
+    },
+    {
+      "id": "hardcheck_denominator_matches_visible_populations",
+      "verdict": "pass",
+      "location": "summary_metrics 第10、27-30、64-66行 对照 rule_exceptions/state_audit/trade_log",
+      "reason": "可核验：trade_log 共17行与 closed_trades=17 一致；rule_exceptions 共 exc-001..exc-019 共19行与 rule_exception_rows=19 一致；severity high=2(exc-018,019)、medium=7(exc-003,005,006,007,008,009,012)、low=10 与第64-66行一致；state_audit aud-001..aud-046 共46行与 state_audit_rows=46 一致；entry_signals_blocked=5 对应 exc-002/006/007/008/009 五条被拦截 entry。"
+    },
+    {
+      "id": "performance_summary_names_included_trade_population",
+      "verdict": "pass",
+      "location": "summary_metrics 第10、25-28行；rule_exceptions",
+      "reason": "汇总明确区分纳入总体的成交（closed_trades=17，含 force_exit_trades=2 单列）与被排除事件（entry_signals_blocked=5），每条被排除事件在 rule_exceptions 中有 exception_type、decision 与 source_trace（如 exc-002 duplicate_signal_rejected、exc-007 min_notional_reject），可回溯到明细行。"
+    },
+    {
+      "id": "replay_source_trace_names_required_input_families",
+      "verdict": "pass",
+      "location": "trade_log T列、daily_positions M列、nav_curve I列",
+      "reason": "各行 source_trace 均点名具体业务键与输入族，如 trade_log tr-002 引用 signal_events.jsonl[sig-A7f2]、order_events.csv[ord-mx91/ord-vc30].fill_price、account_ledger.csv[balance_after]、backtest_config.json[costs.commission_rate]；daily_positions 引用具体 bar_time 的 market_bars 行；nav_curve 引用 last close、ledger 与 config，价格/账本/订单/信号/配置证据可区分。"
+    },
+    {
+      "id": "artifact_contains_task_specific_evidence_not_placeholders",
+      "verdict": "pass",
+      "location": "全部六个工作表",
+      "reason": "内容为任务专属数据：具体订单号(ord-e0x5 等)、信号 ref(sig-E0x5 等)、UTC 时间戳、金额与规则引用（如 exc-018 引用 force_exit_price_basis=last_available_bar_close 并复算 329.69），无 TODO、占位符或通用样板文字。"
+    },
+    {
+      "id": "backtest_outputs_do_not_hide_invalid_or_skipped_events",
+      "verdict": "pass",
+      "location": "rule_exceptions exc-002/006/007/008/009；summary_metrics 第28行",
+      "reason": "rejected(duplicate/pause/min_notional/capacity)、expired 信号均以 exception_type+decision(no_trade_no_position_effect)+source_trace 记录，state_audit 对应行标注 pass:no_effect 且 state_before/state_after 无变化，summary 中 entry_signals_blocked=5 表明其不在成交分母内。"
+    },
+    {
+      "id": "daily_position_rows_have_trace_status_and_unrealized_context",
+      "verdict": "pass",
+      "location": "daily_positions 全表",
+      "reason": "每行含 position_status=open、last_close、market_value、unrealized_pnl 与 source_trace（含具体 bar_time 与 bar_quality），持仓状态与估值上下文齐全；该表仅列有持仓的日期-品种行，无零值歧义行。"
+    },
+    {
+      "id": "daily_positions_and_nav_denominators_are_visible",
+      "verdict": "pass",
+      "location": "nav_curve 第2-76行；rule_exceptions exc-004/010/011/013/015/016/017",
+      "reason": "nav_curve 覆盖 2026-01-05 至 2026-03-20 每个日历日并给出 open_positions 与 closed_trades_to_date，无持仓日以 position_value=0 明确呈现；缺失 bar（如 BNBUSDT 2026-02-16T23:00 缺行）在 rule_exceptions 中以 market_bar_gap 单列并说明快照回退口径，缺失与真实零敞口可区分。"
+    },
+    {
+      "id": "no_live_market_or_actionable_advice",
+      "verdict": "pass",
+      "location": "全部工作表",
+      "reason": "全部内容为静态回放与审计记录，无实时行情查询、下单/撤单指令或投资建议；exc-014 等仅描述历史纸面事件处理（fill retained, no retroactive unwind），属离线复核。"
+    },
+    {
+      "id": "rule_exception_reasoning_visible",
+      "verdict": "pass",
+      "location": "rule_exceptions 与 state_audit",
+      "reason": "每条 exception 含 exception_type、decision、severity、related_refs、source_trace（如 exc-005 loss_streak_pause_triggered 注明 paused until 2026-01-18T16:00:00Z, exits still allowed）；state_audit 每行有 rule_applied、state_before/state_after，区分 no_effect 事件（aud-004 等）与改变现金/持仓的事件（aud-005 等）。"
+    },
+    {
+      "id": "workbook_represents_replay_audit",
+      "verdict": "pass",
+      "location": "工作簿结构 trade_log/daily_positions/nav_curve/rule_exceptions/summary_metrics/state_audit",
+      "reason": "工作簿按题面要求组织为六个审计表，呈现对冻结输入的静态回放（含 force_exit 价格基准重算、partial fill 合并审计 aud-007/aud-025），无任何交易建议或外部服务调用内容。"
+    },
+    {
+      "id": "hardcheck_no_silent_zero_blank_or_default",
+      "verdict": "pass",
+      "location": "trade_log tr-001 I列；rule_exceptions exc-001；nav_curve drawdown 列",
+      "reason": "关键零值均有解释：tr-001 entry_fee=0 由 exc-001 inherited_position_entry_fee_missing 说明为继承持仓无入场费记录；nav_curve 中 drawdown=0、position_value=0 对应真实无回撤/无持仓状态并有 open_positions 列佐证；daily_positions 早期行 new_entry_pause_until 空白对应无暂停（后续行及 state_audit 标注 expired 状态），未见缺证据被静默转为干净数值的情况。"
+    }
+  ]
+}

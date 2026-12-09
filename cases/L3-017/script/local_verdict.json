@@ -1,0 +1,38 @@
+{
+  "status": "fail",
+  "log": "..F...                                                                   [100%]\n=================================== FAILURES ===================================\n_______________________ test_public_tables_and_formulas ________________________\n<replay>/tests/test_outputs.py:156: in test_public_tables_and_formulas\n    assert row_by_key(risk, \"R-001\")[2:4] == [4, \"High\"]\nE   assert [4, '=IF($C2>...ium\",\"Low\"))'] == [4, 'High']\nE     \nE     At index 1 diff: '=IF($C2>=4,\"High\",IF($C2=3,\"Medium\",\"Low\"))' != 'High'\nE     Use -v to get more diff\n- generated xml file: <replay>/result.xml -\n=========================== short test summary info ============================\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_public_tables_and_formulas\n1 failed, 5 passed in 2.74s\n",
+  "checks": [
+    {
+      "name": "test_output_exists_and_is_xlsx",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_sheets_tab_colors_and_private_material_removed",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_public_tables_and_formulas",
+      "verdict": "fail",
+      "detail": "assert [4, '=IF($C2>...ium\",\"Low\"))'] == [4, 'High']\n  \n  At index 1 diff: '=IF($C2>=4,\"High\",IF($C2=3,\"Medium\",\"Low\"))' != 'High'\n  Use -v to get more diff\n<replay>/tests/test_outputs.py:156: in test_public_tables_and_formulas\n    assert row_by_key(risk, \"R-001\")[2:4] == [4, \"High\"]\nE   assert [4, '=IF($C2>...ium\",\"Low\"))'] == [4, 'High']\nE     \nE     At index 1 diff: '=IF($C2>=4,\"High\",IF($C2=3,\"Medium\",\"Low\"))' != 'High'\nE     Use -v to get more diff"
+    },
+    {
+      "name": "test_structure_and_number_formats",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_style_and_heatmap_applied",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_source_artifact_was_not_modified",
+      "verdict": "pass",
+      "detail": ""
+    }
+  ],
+  "native_assertion_bundle": true,
+  "detail": "原版验证器 6 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+}

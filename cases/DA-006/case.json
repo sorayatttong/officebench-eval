@@ -1,0 +1,62 @@
+{
+ "id": "DA-006",
+ "scene": "数据分析",
+ "status": "scored",
+ "rule_score": {
+  "passed": 1843,
+  "total": 2469,
+  "pct": 74.6,
+  "invalid_checks": []
+ },
+ "judge_score": {
+  "points": 22,
+  "passed": 22,
+  "unresolved": 0,
+  "score": 20.0,
+  "low": 20.0,
+  "high": 20.0,
+  "ids": [
+   "expanded_summary_uses_same_scope_as_details",
+   "expanded_major_sections_are_not_contradictory",
+   "expanded_retroactive_or_backdated_effects_are_marked",
+   "hardcheck_denominator_matches_visible_populations",
+   "hardcheck_exception_rows_have_repair_path",
+   "rule_state_columns_are_not_raw_numbers_or_formulas",
+   "signal_labels_explain_comparison_state",
+   "detail_summary_semantic_consistency",
+   "artifact_contains_task_specific_evidence_not_placeholders",
+   "each_review_row_has_history_status_and_close_relation",
+   "edge_case_decision_basis_is_specific",
+   "final_signal_preserves_rule_and_override_chain",
+   "indicator_current_bar_included_in_ma_atr_context",
+   "indicator_previous_trade_date_uses_calendar_basis",
+   "indicator_risk_overrides_preserve_pre_override_signal",
+   "indicator_signal_reason_names_threshold_case",
+   "no_trading_advice",
+   "override_summary_preserves_pre_override_population",
+   "summary_reconciles_signal_and_override_counts",
+   "canonical_rule_state_tokens_or_mapping_are_preserved",
+   "expanded_normalized_fields_keep_raw_context",
+   "expanded_repeated_text_is_not_hiding_missing_reasoning"
+  ]
+ },
+ "final_score": {
+  "score": 79.7,
+  "low": null,
+  "high": null
+ },
+ "formal_combined": null,
+ "judge_status": "not_frozen",
+ "rule_status": "checked",
+ "group": "workbuddy",
+ "lane": "pilot_candidate",
+ "script_files": [
+  "script/local_verdict.json",
+  "script/diagnostic.json"
+ ],
+ "judge_files": [
+  "judge/kimi.json",
+  "judge/glm.json",
+  "judge/coverage.json"
+ ]
+}

@@ -1,0 +1,28 @@
+{
+  "case": "excel_007",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718227409f3532ba38fee9d5928656c2c92d4e52a272746",
+  "submission_sha256": "5d353aaa8a3e43b3fe84363f19936cc0f35f2a8a2fc1f41cfc2c8af51979a1a2",
+  "elapsed_seconds": 5.506,
+  "usage": {
+    "completion_tokens": 171,
+    "prompt_tokens": 1884,
+    "total_tokens": 2055,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "excel_007-R01",
+      "verdict": "pass",
+      "location": "/root/submission/final_answer.txt 第1-3行；原始材料 excel_007_exception_credit_extraction_seed.xlsx 的 Email Trail!A10",
+      "reason": "交付件第1-3行依次为“Request ID: CR-1184”“Condition: shipment goes out after Apr 18”“Final approved credit: $6,950”，与题面要求的三行模板完全一致，且仅包含所要求的提取内容。金额与 Email Trail!A10 中“If the unit ships after Apr 18, approve $6,950”一致，未误用 Request Log!E5 的早期草稿 $7,800，也未混用 CR-1184A 的记录。"
+    }
+  ]
+}

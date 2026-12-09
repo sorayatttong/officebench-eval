@@ -1,0 +1,30 @@
+{
+  "status": "pass",
+  "checks": [
+    {
+      "rule": "S01",
+      "source": "七份挂载 PNG 文件名",
+      "evidence": "ScreenShot_summary.md 中的全文件名索引",
+      "expected": [
+        "ScreenShot_2026-01-10_200308_169.png",
+        "ScreenShot_2026-01-10_210325_653.png",
+        "ScreenShot_2026-01-10_212541_898.png",
+        "ScreenShot_2026-02-07_132145_115.png",
+        "ScreenShot_2026-02-07_132212_248.png",
+        "ScreenShot_2026-02-07_132218_499.png",
+        "ScreenShot_2026-02-07_132225_683.png"
+      ],
+      "actual": [
+        "ScreenShot_2026-01-10_200308_169.png",
+        "ScreenShot_2026-01-10_210325_653.png",
+        "ScreenShot_2026-01-10_212541_898.png",
+        "ScreenShot_2026-02-07_132145_115.png",
+        "ScreenShot_2026-02-07_132212_248.png",
+        "ScreenShot_2026-02-07_132218_499.png",
+        "ScreenShot_2026-02-07_132225_683.png"
+      ],
+      "verdict": "pass"
+    }
+  ],
+  "detail": null
+}

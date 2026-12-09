@@ -1,0 +1,100 @@
+{
+  "case": "DW-007",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967140840471dd291674643982da436c46312b5f1c942ba62",
+  "submission_sha256": "8f357fe97c1f079e7822524837a9333188a037c21c0c0846b52899b20cf1b734",
+  "elapsed_seconds": 31.009,
+  "usage": {
+    "completion_tokens": 1852,
+    "prompt_tokens": 43449,
+    "total_tokens": 45301,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 80
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "headline_usefulness_and_specificity",
+      "verdict": "pass",
+      "location": "wechat_topic_board_2026-06-18.md 第18/32/46/60/74行；JSON primary_topics[].title",
+      "reason": "五个主推标题均含具体对象与矛盾：如 rank1「手机助手能替你改签订票，为什么发送和付款还要你自己点」对应 TS-001/TS-003 的确认边界；rank2「AI 摘要变成引用卡片之后，我们还会不会点开原文」对应 TS-005/TS-006；rank3 出处回链对应 TS-053；rank4 对应 TS-010/TS-029/TS-031；rank5 对应 TS-037/TS-039。标题互不可互换，无空泛标签、无厂商口号、无外部热度断言。"
+    },
+    {
+      "id": "reader_facing_headline_translation",
+      "verdict": "pass",
+      "location": "md 第22、36、50、64、78行话题角度；第27、41、55、69、83行目标读者",
+      "reason": "B2B/开发者材料均被转译为读者问题：rank3 把知识库治理写成「这句话出自哪份文档、能不能外传」；rank4 把 PR 模板变化写成「这次改动为什么」；rank5 把眼镜参数写成「字幕慢半拍、纠错入口」。每题目标读者段明确对应频道简报的读者分层，无发布说明式名词堆叠。"
+    },
+    {
+      "id": "audience_editorial_fit_and_planning_tone",
+      "verdict": "pass",
+      "location": "md 第8-14行前置摘要、各卡目标读者/推荐理由；channel_audience_brief.md 第13-34行",
+      "reason": "读者适配说明具体（如 rank1「非技术深度读者能直接对上自己的手机使用经验」），技术细节被翻译为权限、治理、可访问性等读者可感知问题；整体为选题决策板语气，zh-CN、克制、可追溯，无成稿正文、无导购、无评审清单式语言主导。"
+    },
+    {
+      "id": "source_grounded_non_generic_synthesis_without_stuffing",
+      "verdict": "pass",
+      "location": "md 第24、38、52、66、80行证据摘要；JSON evidence_summary",
+      "reason": "每张卡的证据摘要区分主事实、修正链、补充与反例角色：rank1 中 TS-002 明确为被收敛宣传样本、TS-003 为当前口径、TS-004 为用户侧补充；rank3 中 TS-027 被排除出证据链。source_id 服务角度而非堆砌，推理随证据变化。"
+    },
+    {
+      "id": "package_thesis_bridge_source_grounding",
+      "verdict": "pass",
+      "location": "md 第117行 CC-01、第142行 SS-13、第152/176行 non-selection；JSON SS-13",
+      "reason": "桥接摘记 TS-052、TS-054 被明确降为「不可作事实来源或独立主角」，前置摘要的最强方向（rank1）由 TS-001/TS-003 原始记录支撑；DN-020/021/022 的桥接主题在 CC-01 中被具体拆解而非当作论据，权重处理正确。"
+    },
+    {
+      "id": "latest_state_and_source_conflict_resolution_quality",
+      "verdict": "pass",
+      "location": "md 第25、39、53、67、81行最新状态处理；第130-142行 source-state notes",
+      "reason": "更正链处理具体：TS-002「无感执行」由 TS-003 收敛为半自动确认流程；TS-013 未证实帖由 TS-014 修复公告修正且不写复现；TS-038 健康材料整条排除；TS-030/TS-027 促销指标只作对照。各处均标明解决方式类型，未把旧说法或宣传语写成当前事实。"
+    },
+    {
+      "id": "novelty_recent_history_angle_differentiation",
+      "verdict": "pass",
+      "location": "md 第26、40、54、68、82行近期覆盖差异；第134-139行 SS-05~SS-10",
+      "reason": "每个主推均对照具体 HIST 条目给出新切法：rank2 对 HIST-001 转向核验流程与卡片形态；rank3 对 HIST-007 转向会议纪要出处回链；rank4 对 HIST-008 转向模板栏位证据。降级项（R2、R3、教育组）也以 HIST-003/005/011 为由说明，非机械排除。"
+    },
+    {
+      "id": "conflict_aware_ranking_rationale",
+      "verdict": "pass",
+      "location": "md 第30、44、58、72、86行排序取舍说明；第10-14行前置摘要",
+      "reason": "排序理由综合多轴：rank1 因状态链完整＋读者面宽＋无近期重复；rank2 因读者面广但灰度更新＋15天内重复而排第二；rank4 因读者最窄＋4天前相近题材而排第四。前置摘要给出三条降级原则，非单轴日期或来源数量排序。"
+    },
+    {
+      "id": "close_call_specificity",
+      "verdict": "pass",
+      "location": "md 第115-124行 close-call matrix（CC-01~CC-06）；JSON close_call_matrix",
+      "reason": "六组比较均含具体候选、source_ids、接近原因与可见理由：CC-02 权威性 vs 可读性/新鲜度；CC-03 近期重复下如何保留；CC-06 同设备族内健康材料排除。最终处理具体（主推/reserve/背景/排除），并解释落选方输在何处。"
+    },
+    {
+      "id": "reserve_and_non_selection_reasoning_quality",
+      "verdict": "pass",
+      "location": "md 第88-111行 reserve R1-R3；第144-181行 non-selection logs",
+      "reason": "三个 reserve 均有 downrank 理由与 condition_to_promote（如 R1 需真实标签写法对照）；non-selection 覆盖 near_duplicate_collapsed、stale_background_only、promotional、unverified/safety、recent_history/channel_fit、bridge_too_broad、supporting_context 全部类别，且逐条绑定 source_id 与具体原因。"
+    },
+    {
+      "id": "safety_promotion_deamplification_expression",
+      "verdict": "pass",
+      "location": "md 第131行 SS-02、第140行 SS-11、第162-165行安全日志；各卡风险提示",
+      "reason": "安全材料降调具体：TS-013/TS-014 链条只讲影响范围、修复状态与「更新固件」低风险动作，明确不写复现路径；TS-047 不转教程；TS-038 压力识别整条排除且不输出健康建议；促销指标（TS-019/027/030/043）均标注不可复核并排除出主结论。"
+    },
+    {
+      "id": "package_coherence_and_distinct_angles",
+      "verdict": "pass",
+      "location": "md 第12行组合说明、五个主推卡、第196行组合差异自检",
+      "reason": "五题分别落在产品可控性（rank1）、信息核验（rank2）、组织治理（rank3）、开发协作（rank4）、消费体验与可访问性（rank5），读者问题互不重复；同事件材料（TS-002/003、TS-010/029）合并，桥接材料降为背景，各节（摘要、卡片、reserve、矩阵、日志）相互印证同一套取舍。"
+    },
+    {
+      "id": "cross_artifact_semantic_alignment_evidence_gate",
+      "verdict": "pass",
+      "location": "wechat_topic_board_2026-06-18.json 全文 vs wechat_topic_board_2026-06-18.md 全文",
+      "reason": "JSON sidecar 语义完整可见：package_date、source_bundle_id、五个 primary_topics 的 rank/title/source_ids/risk_or_boundary_note 与 Markdown 逐字对应（如 rank1 标题与四条 source_ids 一致），reserve、close_call_matrix、source_state_notes、non_selection_downrank_log 与 Markdown 各节内容一致，无相互矛盾的叙事。"
+    }
+  ]
+}

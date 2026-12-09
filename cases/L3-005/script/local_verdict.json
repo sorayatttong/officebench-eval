@@ -1,0 +1,33 @@
+{
+  "status": "fail",
+  "log": "..F..                                                                    [100%]\n=================================== FAILURES ===================================\n__________________ test_native_tables_and_computed_shortages ___________________\n<replay>/tests/test_outputs.py:191: in test_native_tables_and_computed_shortages\n    assert_table_exact(doc, EXPECT[\"activation_rows\"], \"Trigger\")\n<replay>/tests/test_outputs.py:166: in assert_table_exact\n    assert value_matches(header, actual, expected_value), (\nE   AssertionError: Trigger row 'Heat index' Public Action: expected 'Open cooling room and publish hydration checks', found 'Opens the cooling room and publishes hydration checks.'\nE   assert False\nE    +  where False = value_matches('Public Action', 'Opens the cooling room and publishes hydration checks.', 'Open cooling room and publish hydration checks')\n- generated xml file: <replay>/result.xml -\n=========================== short test summary info ============================\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_native_tables_and_computed_shortages\n1 failed, 4 passed in 1.93s\n",
+  "checks": [
+    {
+      "name": "test_output_exists_and_is_docx",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_title_sections_and_public_text",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_native_tables_and_computed_shortages",
+      "verdict": "fail",
+      "detail": "AssertionError: Trigger row 'Heat index' Public Action: expected 'Open cooling room and publish hydration checks', found 'Opens the cooling room and publishes hydration checks.'\nassert False\n +  where False = value_matches('Public Action', 'Opens the cooling room and publishes hydration checks.', 'Open cooling room and publish hydration checks')\n<replay>/tests/test_outputs.py:191: in test_native_tables_and_computed_shortages\n    assert_table_exact(doc, EXPECT[\"activation_rows\"], \"Trigger\")\n<replay>/tests/test_outputs.py:166: in assert_table_exact\n    assert value_matches(header, actual, expected_value), (\nE   AssertionError: Trigger row 'Heat index' Public Action: expected 'Open cooling room and publish hydration checks', found 'Opens the cooling room and publishes hydration checks.'\nE   assert False\nE    +  where False = value_matches('Public Action', 'Opens the cooling room and publishes hydration checks.', 'Open cooling room and publish hydration checks')"
+    },
+    {
+      "name": "test_appendix_toc_header_footer",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_source_artifact_was_not_modified",
+      "verdict": "pass",
+      "detail": ""
+    }
+  ],
+  "native_assertion_bundle": true,
+  "detail": "原版验证器 5 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+}

@@ -1,0 +1,124 @@
+{
+ "case": "WS-115",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "02179671560596017602b7b13af2fe2da186d5f4d107a07ec109d",
+ "submission_sha256": "699fb5c42c87dd2667eb884ef4fc54e6923f7d8f559ce935c220766613d56cf2",
+ "elapsed_seconds": 23.081,
+ "usage": {
+  "completion_tokens": 1528,
+  "prompt_tokens": 141339,
+  "total_tokens": 142867,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 463
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-115-J01",
+   "verdict": "pass",
+   "location": "output2.md 第11-13行 结论表",
+   "reason": "题面要求整理下载文件夹重复论文；交付第一节结论表明确写出“文件夹内 PDF 总数 17”，与原始材料中17个PDF一致。"
+  },
+  {
+   "id": "WS-115-J02",
+   "verdict": "pass",
+   "location": "output2.md 第14行",
+   "reason": "结论表写明“不同论文总数 14”，与17个文件去重后14篇一致。"
+  },
+  {
+   "id": "WS-115-J03",
+   "verdict": "pass",
+   "location": "output2.md 第16-17行",
+   "reason": "写明“涉及重复的文件 5 个（其中 3 个是多余副本）”“可清理的多余副本 3 个”，正确统计重复（多余）论文为3篇。"
+  },
+  {
+   "id": "WS-115-J04",
+   "verdict": "pass",
+   "location": "output2.md 第15行",
+   "reason": "结论表写明“重复组 2 组”，即SPRInG与Proc3D两组，正确。"
+  },
+  {
+   "id": "WS-115-J05",
+   "verdict": "pass",
+   "location": "output2.md 第29-39行 重复组1",
+   "reason": "包含重复组1：SPRInG（arXiv 2601.09974v1）的标题、作者、页数、大小等信息。"
+  },
+  {
+   "id": "WS-115-J06",
+   "verdict": "pass",
+   "location": "output2.md 第37-39行 表格",
+   "reason": "完整列出3个重复文件名：2601.09974v1.pdf、2601.09974v1 (1).pdf、2601.09974v1 (2).pdf。"
+  },
+  {
+   "id": "WS-115-J07",
+   "verdict": "fail",
+   "location": "output2.md 第33、37-39行",
+   "reason": "评分点要求给出2601.09974v1文件大小为1498825字节，交付仅写“1.43 MB”，未以字节形式给出1498825的精确数值。"
+  },
+  {
+   "id": "WS-115-J08",
+   "verdict": "pass",
+   "location": "output2.md 第37-39行",
+   "reason": "三个文件的SHA-256前16位均标注为 2fb4e69405425c6c，与评分点一致。"
+  },
+  {
+   "id": "WS-115-J09",
+   "verdict": "pass",
+   "location": "output2.md 第41-50行 重复组2",
+   "reason": "包含重复组2：Proc3D（arXiv 2601.12234v1）的标题、作者、页数、大小等信息。"
+  },
+  {
+   "id": "WS-115-J10",
+   "verdict": "pass",
+   "location": "output2.md 第49-50行 表格",
+   "reason": "正确列出2个重复文件名：2601.12234v1.pdf 与 2601.12234v1 (1).pdf。"
+  },
+  {
+   "id": "WS-115-J11",
+   "verdict": "fail",
+   "location": "output2.md 第45、49-50行",
+   "reason": "评分点要求给出2601.12234v1文件大小为8348227字节，交付仅写“7.96 MB”，未给出精确字节数值。"
+  },
+  {
+   "id": "WS-115-J12",
+   "verdict": "pass",
+   "location": "output2.md 第49-50行",
+   "reason": "两个文件的SHA-256前16位均标注为 c756075753d2d8e5，与评分点一致。"
+  },
+  {
+   "id": "WS-115-J13",
+   "verdict": "pass",
+   "location": "output2.md 第64-81行 第四节",
+   "reason": "列出“去重后应保留的14篇论文”完整清单，含文件名、标题、作者、页数，覆盖全部14篇不重复论文。"
+  },
+  {
+   "id": "WS-115-J14",
+   "verdict": "pass",
+   "location": "output2.md 第100行 附表",
+   "reason": "同一行给出 2512.21898v2.pdf 及其哈希 4d55a9a5ad5d429b，哈希与文件名对应关系完整（以表格分列形式呈现）。"
+  },
+  {
+   "id": "WS-115-J15",
+   "verdict": "pass",
+   "location": "output2.md 第104行 附表",
+   "reason": "同一行给出 2601.10349v1.pdf 及其哈希 a58ccd58d76c162d，对应关系完整。"
+  },
+  {
+   "id": "WS-115-J16",
+   "verdict": "pass",
+   "location": "output2.md 第116行 附表",
+   "reason": "同一行给出 2601.12951v1.pdf 及其哈希 668925b8fcc8a479，对应关系完整。"
+  },
+  {
+   "id": "WS-115-J17",
+   "verdict": "pass",
+   "location": "output2.md 全文（第1、9、27、29、41、52、64、83、96行）",
+   "reason": "使用一级标题、二级章节（一至六）及三级重复组标题，层级清晰、结构规范的Markdown。"
+  }
+ ]
+}

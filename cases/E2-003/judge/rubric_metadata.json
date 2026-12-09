@@ -1,0 +1,23 @@
+{
+ "role": "duplicate_rule_diagnostic_only",
+ "rubrics": [
+  {
+   "id": "E2-003-R01",
+   "dimension": "准确性",
+   "use": "原要求复核｜不重复计分",
+   "artifact_refs": "input.xlsx（原件）↔ edited.xlsx（交付件）：Data!G5（公式）",
+   "question": "Data!G5（公式）是否用题面要求的公式正确关联指定数据？",
+   "pass_criteria": [
+    "逐格检查公式及前置引用；公式作用、引用范围、行号、运算口径和单位符合题面，非目标单元格保持原样。"
+   ],
+   "fail_criteria": [
+    "用硬编码或文本冒充公式、引用错行或错列、运算或单位不符，或改到非目标位置。"
+   ],
+   "basis": [
+    "The Revenue formula for order SO-104 uses the previous row's price. Correct it to use that row's Units × Price. Keep the other orders unchanged."
+   ]
+  }
+ ],
+ "clipped": [],
+ "missing": []
+}

@@ -1,0 +1,28 @@
+{
+ "case": "excel_006",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "0217967161897585bd2f0b9e6315ce45b86fb4e22ec749647d061",
+ "submission_sha256": "3d13271e9d870d9646f91166cc3834d9282385edd657eac234d723fe8dedc131",
+ "elapsed_seconds": 6.749,
+ "usage": {
+  "completion_tokens": 380,
+  "prompt_tokens": 2007,
+  "total_tokens": 2387,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 189
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "excel_006-J01",
+   "verdict": "pass",
+   "location": "交付件 /root/submission/excel_006_summary_generation_seed.xlsx，工作表 Executive Summary，A5、A6、A7",
+   "reason": "题面要求三条摘要分别概括可由多条记录支撑的主要主题且不逐行摘抄。A5（文档控制3/6）由 Incident Log A2、A7（Paperwork）与A5（Comms）三条记录支撑；A6（排程变更2/6）由A3、A6两条Scheduling记录支撑；A7（高严重度集中于Store 1与Store 3）由A2、A4、A6三条High记录支撑。三条主题相互区分（文书/沟通、排程变更、严重度与站点分布），均为抽象综合而非逐行复制，未引入日志无法支撑的趋势。"
+  }
+ ]
+}

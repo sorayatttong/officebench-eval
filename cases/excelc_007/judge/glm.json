@@ -1,0 +1,28 @@
+{
+ "case": "excelc_007",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "0217967161968814d276ae6b5ce6fd767138ff54dc0bd267ab1fd",
+ "submission_sha256": "6a1c8c39e7c322d14da3aeb4af7995452817a20af0c6d5b39e669b72e1cd1c1e",
+ "elapsed_seconds": 5.824,
+ "usage": {
+  "completion_tokens": 162,
+  "prompt_tokens": 1240,
+  "total_tokens": 1402,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 15
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "excelc_007-J01",
+   "verdict": "pass",
+   "location": "交付件 /root/submission/excelc_007_delete_archive_and_generate_cover_note_seed.xlsx，Cover!B3",
+   "reason": "题面要求审阅说明准确反映交付范围且不依赖已删除的归档页。交付中 Cover!B3 为“Supplier: delay carries over into the next window. / Inspection: backlog still blocks turnover.”，内容与保留的 Data!A2、A3（供应商延误、检验积压）一致，未提及旧归档页，也未承诺工作簿中不存在的内容；Archive_OLD 已不在交付工作表中，说明不依赖已移除页面。"
+  }
+ ]
+}

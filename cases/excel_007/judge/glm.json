@@ -1,0 +1,28 @@
+{
+  "case": "excel_007",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967182274072d2adc5f67699b5065fc2ee83bfd4d907be23a",
+  "submission_sha256": "5d353aaa8a3e43b3fe84363f19936cc0f35f2a8a2fc1f41cfc2c8af51979a1a2",
+  "elapsed_seconds": 4.718,
+  "usage": {
+    "completion_tokens": 132,
+    "prompt_tokens": 1877,
+    "total_tokens": 2009,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "excel_007-R01",
+      "verdict": "pass",
+      "location": "/root/submission/final_answer.txt 第1-3行",
+      "reason": "交付严格按题面3行模板输出：Request ID: CR-1184、Condition: shipment goes out after Apr 18、Final approved credit: $6,950。金额与 Email Trail!A10（Jan 09 inspection update：若 Apr 18 后发货批准 $6,950）一致，未误用 CR-1184A 或已作废的 $7,800 草稿金额，符合仅内容提取的要求。"
+    }
+  ]
+}

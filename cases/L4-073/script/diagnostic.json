@@ -1,0 +1,19 @@
+{
+  "id": "L4-073",
+  "group": "docops",
+  "scene": "数据分析",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/docops_v2_l4_073_word_xlsx_disaster_grant_reimbursement_drawdown_reimbursement_request.docx": "2f8734e8cd0160b2092001146b1d875b5a7017439e9d955dd7aa16a25503c310",
+    "submission/docops_v2_l4_073_word_xlsx_disaster_grant_reimbursement_drawdown_workbook.xlsx": "8f31d564f8295fe10df7ceaf310e267e60c9e34e64d805bf40100bbcc449814e"
+  },
+  "capture_status": "verified",
+  "rule_status": "partial",
+  "passed": 1,
+  "checks": 3,
+  "detail": "部分原测试未完成；详见逐项日志。",
+  "elapsed_seconds": 5.393
+}

@@ -1,0 +1,28 @@
+{
+ "case": "L4-077",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "021796716168469402946030ad657addf9d55ed099bf216611bf9",
+ "submission_sha256": "0250cd51b73a6fae3df4d8c19a1b7eac264f8d30ae93964209a677fc7cc4d2ba",
+ "elapsed_seconds": 14.099,
+ "usage": {
+  "completion_tokens": 585,
+  "prompt_tokens": 6493,
+  "total_tokens": 7078,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 182
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "L4-077-J01",
+   "verdict": "evidence_error",
+   "location": "清洁稿 docops_v2_l4_077_word_xlsx_contract_redline_obligation_change_clean_doc.docx 第3/5/7/9/11/13行；修订稿 docops_v2_l4_077_word_xlsx_contract_redline_obligation_change_redline_doc.docx 第3/5/7/9/11/13行；change_log.xlsx 的 Change Log 表 A4:K11 与 Obligations 表 A4:M14",
+   "reason": "清洁稿与变化日志可完全对应：CHG-001至CHG-007 分别对应清洁稿第5行（两小时）、第7行（月度证据包第五个工作日）、第9行（6%信用）、第11行（数据提取排除）、第13行（vendor-notices@northwind.example 与 Priya Nair）、第3行（2026-09-01），且日志将标题状态调整（CHG-008）标为 Deletion/Low，区分了措辞调整与实质义务变更，Obligations 表 OBL-001至OBL-011 亦逐条引用来源变更号。但修订稿文本提取中所有变更位置均为空白（第3行'Effective date'后无内容、第5行'Priority 1 response time: .'、第7行'Supplier will provide a '、第9行'Service credit is  of'、第11行整行空白、第13行'mailbox:  '），插入与删除文本未被提取，无法核实修订稿的最终变更结论（如是否插入'two business hours'、'6%'、'vendor-notices@northwind.example'）是否与清洁稿一致。需要修订稿中 w:ins/w:del 修订标记内的实际文本内容才能判定。"
+  }
+ ]
+}

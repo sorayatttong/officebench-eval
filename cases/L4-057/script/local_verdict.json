@@ -1,0 +1,28 @@
+{
+  "status": "fail",
+  "log": ".F..                                                                     [100%]\n=================================== FAILURES ===================================\n______________ test_ppt_label_geometry_order_and_rights_boundary _______________\n<replay>/tests/test_outputs.py:232: in test_ppt_label_geometry_order_and_rights_boundary\n    assert len(label_slides) == 3, f'Expected three public label slides plus reference grid, found {len(label_slides)} label slides'\nE   AssertionError: Expected three public label slides plus reference grid, found 4 label slides\nE   assert 4 == 3\nE    +  where 4 = len(['MUSEUM WALL LABELS\\nGallery 2 · Gallery 3\\nPRINT PROOF\\n6 x 4 IN CARDS\\nWall Label Print Proof Deck\\nProof set v1 · ... Publish', 'OBJ-126\\nGALLERY 3\\nBlue Vessel\\nAsha Rao\\nGlazed ceramic\\nMuseum Wall Label · Gallery 3\\nRights: Publish'])\n- generated xml file: <replay>/result.xml -\n=========================== short test summary info ============================\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_ppt_label_geometry_order_and_rights_boundary\n1 failed, 3 passed in 4.57s\n",
+  "checks": [
+    {
+      "name": "test_outputs_exist",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_ppt_label_geometry_order_and_rights_boundary",
+      "verdict": "fail",
+      "detail": "AssertionError: Expected three public label slides plus reference grid, found 4 label slides\nassert 4 == 3\n +  where 4 = len(['MUSEUM WALL LABELS\\nGallery 2 · Gallery 3\\nPRINT PROOF\\n6 x 4 IN CARDS\\nWall Label Print Proof Deck\\nProof set v1 · ... Publish', 'OBJ-126\\nGALLERY 3\\nBlue Vessel\\nAsha Rao\\nGlazed ceramic\\nMuseum Wall Label · Gallery 3\\nRights: Publish'])\n<replay>/tests/test_outputs.py:232: in test_ppt_label_geometry_order_and_rights_boundary\n    assert len(label_slides) == 3, f'Expected three public label slides plus reference grid, found {len(label_slides)} label slides'\nE   AssertionError: Expected three public label slides plus reference grid, found 4 label slides\nE   assert 4 == 3\nE    +  where 4 = len(['MUSEUM WALL LABELS\\nGallery 2 · Gallery 3\\nPRINT PROOF\\n6 x 4 IN CARDS\\nWall Label Print Proof Deck\\nProof set v1 · ... Publish', 'OBJ-126\\nGALLERY 3\\nBlue Vessel\\nAsha Rao\\nGlazed ceramic\\nMuseum Wall Label · Gallery 3\\nRights: Publish'])"
+    },
+    {
+      "name": "test_pdf_print_proof_pages_bookmarks_and_boundary",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_cross_output_public_object_consistency",
+      "verdict": "pass",
+      "detail": ""
+    }
+  ],
+  "native_assertion_bundle": true,
+  "detail": "原版验证器 4 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+}

@@ -1,0 +1,28 @@
+{
+  "case": "L4-059",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718420134f1037d74890b775cc53d3d2459e14d19730745",
+  "submission_sha256": "e281eac9d410042865a5a25fb324485941c2a5098260fa5403b7b96881c1bd65",
+  "elapsed_seconds": 9.557,
+  "usage": {
+    "completion_tokens": 316,
+    "prompt_tokens": 4507,
+    "total_tokens": 4823,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L4-059-R01",
+      "verdict": "fail",
+      "location": "题面 Required Outputs；交付文件 /root/submission/docops_v2_l4_059_ppt_xlsx_conference_poster_accessibility_style_deck.pptx 与 /root/submission/docops_v2_l4_059_ppt_xlsx_conference_poster_accessibility_style_workbook.xlsx；PPT 第1—3页；XLSX 的 Poster Spec、Rules 工作表",
+      "reason": "交付内容本身覆盖了主要要求：PPT 第1页声明 13.333×7.5 英寸、16:9 画布并使用 Ink/Coral/Mint 色值，第2页以原生表列出三条日程且说明 P-118 暂缓，第3页保留并标记锁定参考网格 Do not export，未见原第2、3页草稿内容；XLSX 亦含公式、条件格式及 Rules 规则。但原题明确要求两个文件分别以 docops_v2_l4_059_ppt_xlsx_conference_poster_accessibility_style_input.pptx 和 poster_print_accessibility_spec.xlsx 写入 /root/submission，实际交付却使用 _deck.pptx 与 _workbook.xlsx 文件名，未按指定文件名交付最终 PPTX 和 XLSX，因此遗漏明确交付要求。"
+    }
+  ]
+}

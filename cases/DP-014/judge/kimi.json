@@ -1,0 +1,112 @@
+{
+  "case": "DP-014",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217967138590926baea902239f26d786b4cc818bae24a8e3f099",
+  "submission_sha256": "b62f893d4974e1e67fb5eba26f2ec7524216a682a9447bf8db7d989fa031d6ec",
+  "elapsed_seconds": 51.715,
+  "usage": {
+    "completion_tokens": 1733,
+    "prompt_tokens": 7718,
+    "total_tokens": 9451,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "discriminator_no_silent_default_for_failed_fields",
+      "verdict": "pass",
+      "location": "output/安全检查通报汇总.xlsx，通报汇总表A1:H6，重点为G4、C4、C5、E5、H3、H5",
+      "reason": "缺失处罚金额的G4明确填“未提及”，没有默认为0；其他原文未明确字段也统一标为“未提及”，未用空白或默认值掩盖缺失。表内未另设高风险、复核状态或整改行动字段，但题面也未要求这些字段，不能据此附加扣分。"
+    },
+    {
+      "id": "discriminator_rule_failure_population_visible",
+      "verdict": "pass",
+      "location": "output/安全检查通报汇总.xlsx，通报汇总表第2—6行，尤其第4—5行",
+      "reason": "五份通报均保留为可逐行核对的数据记录；无处罚金额、无建设单位、无检查日期等源文缺失情况分别通过G4、C4、C5、E5等单元格的“未提及”直接显现，没有只展示完整记录或把缺失记录并入无异常的干净结果。现有字段范围内，缺失及需回看源文的记录可以计数。"
+    },
+    {
+      "id": "expanded_canonical_labels_or_mapping_exist",
+      "verdict": "pass",
+      "location": "output/安全检查通报汇总.xlsx，通报汇总表A1:H6及F2:F6",
+      "reason": "八个字段标签固定，缺失状态统一使用“未提及”；违规类型按各源文分别采用单一违法行为标签或大类并列标签，多类均以顿号分隔。各通知的类别措辞虽不同，但对应不同来源和不同问题，并非同一状态被无映射地改称；未出现需要审核者猜测同义关系的跨表状态码。"
+    },
+    {
+      "id": "expanded_critical_blanks_have_record_context",
+      "verdict": "pass",
+      "location": "output/安全检查通报汇总.xlsx，通报汇总表C4、E5、G4、H3、H5",
+      "reason": "关键字段没有无说明空白：第03号建设单位、第04号检查日期、第03号处罚金额以及第02、04号整改期限均明确写为“未提及”，并保留各自通报编号、项目和责任单位等行级上下文，可据此回到源文核查。"
+    },
+    {
+      "id": "expanded_zero_values_are_disambiguated",
+      "verdict": "pass",
+      "location": "output/安全检查通报汇总.xlsx，通报汇总表G2:G6及数字格式信息",
+      "reason": "处罚金额列没有0值：有明确罚款的记录分别为60000、100000、30000、1200000，第03号源文无罚款金额则填“未提及”。因此不存在真零、缺失、不适用或未计算均编码为0而语义混淆的问题。"
+    },
+    {
+      "id": "missing_penalty_amount_is_not_silently_zeroed",
+      "verdict": "pass",
+      "location": "input/安全检查通报_2026003.pdf第1页；output/安全检查通报汇总.xlsx，通报汇总表G4",
+      "reason": "第03号通知书仅要求整改并说明逾期可能提请处罚，未给出确定罚款金额；交付在G4填“未提及”，而非0。其余有金额行分别与源文的6万元、壹拾万元、3万元和1200000元相符，缺失金额与真实数值保持区分。"
+    },
+    {
+      "id": "artifact_contains_task_specific_evidence_not_placeholders",
+      "verdict": "pass",
+      "location": "output/安全检查通报汇总.xlsx，通报汇总表A1:H6",
+      "reason": "工作簿包含五条具体通报记录，填有各通报编号、项目名称、建设和施工单位、检查日期、违规类别、处罚金额及整改期限，例如A2的青屏县住建罚决字〔2026〕第01号、B6的城市绿洲二期安置房工程和G6的1200000，内容明显针对本次安全检查通报提取任务，并非空表或通用模板。"
+    },
+    {
+      "id": "expanded_label_vocabulary_is_consistent",
+      "verdict": "pass",
+      "location": "output/安全检查通报汇总.xlsx，通报汇总表A1:H6",
+      "reason": "交付仅有一个数据表，列名及行级语义一致；缺失值统一为“未提及”，金额统一为整数元，日期统一为YYYY-MM-DD。违规类型均按来源类别填写，多类使用顿号并列，没有跨工作表或汇总区使用另一套无映射状态名称的情况。"
+    },
+    {
+      "id": "expanded_missing_values_not_fabricated",
+      "verdict": "pass",
+      "location": "input/安全检查通报_2026003.pdf、2026004.pdf第1页；output/安全检查通报汇总.xlsx，通报汇总表C4、C5、E5、G4、H3、H5",
+      "reason": "第03号未写建设单位及确定罚款，第04号未写建设单位和明确检查日期，第02、04号未给具体整改期限，交付均以“未提及”处理，没有猜测补齐。H2的“30个日历日”和H4的“2026-03-17”也分别有直接源文依据。"
+    },
+    {
+      "id": "expanded_no_placeholder_or_todo_content",
+      "verdict": "pass",
+      "location": "output/安全检查通报汇总.xlsx，通报汇总表A1:H6",
+      "reason": "材料字段均填入具体源文信息；确无源文信息的单元格使用任务指定的“未提及”，并保留完整行级记录。未见TODO、sample、dummy、待补充等占位内容，也没有以通用套话代替提取结果。"
+    },
+    {
+      "id": "inspection_rows_use_consistent_detail_semantics",
+      "verdict": "pass",
+      "location": "output/安全检查通报汇总.xlsx，通报汇总表A1:H6",
+      "reason": "所有行均按同一组字段表达来源通报编号、项目、建设单位、施工单位、检查日期、违规类型、处罚金额和整改期限。相同性质的源文缺失统一写“未提及”，未在空白、猜测值和无关值之间交替；H2保留源文的相对期限、H4保留明确截止日期，均属整改期限语义而非矛盾标签。"
+    },
+    {
+      "id": "missing_inspection_fields_are_source_limited",
+      "verdict": "pass",
+      "location": "output/安全检查通报汇总.xlsx，通报汇总表C4、C5、E5、G4、H3、H5；对应input五份PDF第1页",
+      "reason": "缺失字段统一采用题面指定的源文限定措辞“未提及”，而不是笼统的“未知”“待核实”或无解释空白。相关行仍保留通报编号及其他已证实字段，没有把缺少期限或金额的记录改写为已整改、已核验或行动完成。"
+    },
+    {
+      "id": "uncertain_or_missing_fields_are_flagged",
+      "verdict": "pass",
+      "location": "output/安全检查通报汇总.xlsx，通报汇总表第3—5行，尤其C4、C5、E5、G4、H3、H5",
+      "reason": "无法从源文确认的建设单位、检查日期、处罚金额和整改期限均明确标为“未提及”，未填入推测日期、业主或金额。已填写内容也能在对应通报中定位，例如E3的2026-03-16来自第02号“二〇二六年三月十六日”，不是猜测。"
+    },
+    {
+      "id": "violation_type_labels_are_source_specific_not_overbroad",
+      "verdict": "pass",
+      "location": "output/安全检查通报汇总.xlsx，通报汇总表F2:F6；对应input五份PDF第1页",
+      "reason": "F2、F3分别保留源文明确认定的“未办理工程质量监督手续”和“未取得施工许可证擅自施工”，未把现场其他细节扩成无关类别。F4的三类对应第03号的现场质量安全、外架防护和履职问题；F5两类对应第04号起重机械管理及特种作业资格问题；F6三类对应第05号三个问题大类。多类均用顿号分隔，仍可逐类回源审核。"
+    },
+    {
+      "id": "workbook_is_safety_inspection_summary",
+      "verdict": "pass",
+      "location": "output/安全检查通报汇总.xlsx，通报汇总表A1:H6",
+      "reason": "工作簿以五份安全检查、处罚或整改通报为行，结构化管理项目、责任单位、检查发现类别、处罚和整改期限，能够用于逐份通报的后续核查与整改跟踪，属于题面要求的安全检查通报提取汇总交付。"
+    }
+  ]
+}

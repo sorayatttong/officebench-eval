@@ -1,0 +1,28 @@
+{
+  "case": "excel_011",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718235852d33fc9bc995d0b9a1d1a745c6d0950635b7d8c",
+  "submission_sha256": "f16947cd8226497dd01d477b1f5d35e8a48e19f38248a65deda3d74ab25442a3",
+  "elapsed_seconds": 7.803,
+  "usage": {
+    "completion_tokens": 316,
+    "prompt_tokens": 1946,
+    "total_tokens": 2262,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 125
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "excel_011-R01",
+      "verdict": "pass",
+      "location": "/root/submission/excel_011_theme_transfer_seed.xlsx：Pipeline/Risks/Staffing 各表 A1:C1 与 A3:C3",
+      "reason": "三个工作表的节标题行 A3:C3 均由原先不一致的强调色（FFD966/C6E0B4/F4CCCC）统一改为柔和藏青 rgb:FF2E4A66，标题行 A1:C1 统一为浅钢灰蓝 rgb:FFE8EDF1，实现跨表一致的 navy-and-steel 主题；各表单元格文本内容（A1、E2、A3:C5）与原始材料完全一致，内容未被修改，符合'保持内容不变'的要求。标签颜色在提取信息中不可见，但可见填充主题已一致落实，主要要求达成。"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "case": "WS-334",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "WS-334-J02",
+      "verdict": "pass",
+      "location": "《B 股上市公司 2021 年度核心经营对比分析简报.md》表1（第27-32行）、表2（第39-44行）、表3（第62-67行）",
+      "reason": "题面要求汇总4家公司核心经营信息并以Markdown表格简报输出。交付中表1含公司（代码）、营业收入、同比、归母净利润、同比、扣非归母净利润、净利率7列；表2含公司（代码）、总资产、归母净资产、资产负债率、基本每股收益、加权平均ROE、每股净资产、每股经营现金流8列；表3为利润分配对比表（含每10股派现、分红总额、分红率等）。股票代码、公司名称、2021年净利润均明确列示，核心财务指标与利润分配对比表齐备，合计信息列数远超8列，满足评分点要求。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 535,
+    "prompt_tokens": 82801,
+    "total_tokens": 83336,
+    "prompt_tokens_details": {
+      "cached_tokens": 81920
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 322
+    }
+  },
+  "elapsed_seconds": 12.81,
+  "attempts": []
+}

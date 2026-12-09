@@ -1,0 +1,124 @@
+{
+ "case": "WS-381",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "021796715868383fb89e181bd9b21545a0eb5a18e7fe8de42dcac",
+ "submission_sha256": "2847b925014842ebd3166c317ec3649f041b0356b0b8a11f039eb7ab34748701",
+ "elapsed_seconds": 22.165,
+ "usage": {
+  "completion_tokens": 1333,
+  "prompt_tokens": 31071,
+  "total_tokens": 32404,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 250
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-381-J01",
+   "verdict": "fail",
+   "location": "Hospital_Finance_Disease_Report.pptx 全文页码标记（各页“xx / 16”）",
+   "reason": "题面要求6页幻灯片（标题页+5章），交付共16页（第2页标注“02 / 16”至第16页“16 / 16”），页数不符。"
+  },
+  {
+   "id": "WS-381-J02",
+   "verdict": "fail",
+   "location": "第1页 对象3、对象4",
+   "reason": "标题页标题为“2023 年卫生健康统计 · 五表核验”及副题“医院收支、机构资产负债、省级次均费用、调查地区慢病率与药品生产流通”，不含要求标题“医院财务健康度与疾病负担关联分析报告”，也无分析覆盖地区数量信息。"
+  },
+  {
+   "id": "WS-381-J03",
+   "verdict": "fail",
+   "location": "第4页 对象17-18",
+   "reason": "交付给出公立医院收支结余率 4.99%（(收入−费用)/收入），并非题面要求的86.06%。"
+  },
+  {
+   "id": "WS-381-J04",
+   "verdict": "pass",
+   "location": "第6页 对象25 图1 序列“资产负债率”中“一、医院”=48.85；第6页正文“医院占八成，资产负债率 48.9%”",
+   "reason": "医院资产负债率 301,858,195/617,931,503≈48.85%，与题面一致。"
+  },
+  {
+   "id": "WS-381-J05",
+   "verdict": "fail",
+   "location": "第10页 对象7-9、对象26；第15页 对象8",
+   "reason": "交付明确拒绝将36.1按‰读作3.61%，而是按%呈现36.1%，与题面要求转换为3.61%不符。"
+  },
+  {
+   "id": "WS-381-J06",
+   "verdict": "pass",
+   "location": "第12页 对象7-8",
+   "reason": "“药品生产许可证 8,460 件”，与原表 Sheet1!B4=8460 一致。"
+  },
+  {
+   "id": "WS-381-J07",
+   "verdict": "pass",
+   "location": "第2页 对象22；第3页 表5",
+   "reason": "数据来源列出“4-12 / 4-6 / 4-20 / 9-10 / 4-4-2（均为 2023 年）”，五个数据源齐全，且第3页口径地图逐表列示。"
+  },
+  {
+   "id": "WS-381-J09",
+   "verdict": "fail",
+   "location": "全文（第1-16页）",
+   "reason": "交付未做任何相关性分析，无Pearson相关系数或P值；第13页仅做可关联性判定并声明不做跨表合并计算。"
+  },
+  {
+   "id": "WS-381-J10",
+   "verdict": "fail",
+   "location": "第13页 表5 第4行、第8行",
+   "reason": "交付判定4-20×4-4-2、4-12×4-4-2不可关联（缺药品销售额等键），未得出药品产业规模与医药费用相关的结论。"
+  },
+  {
+   "id": "WS-381-J11",
+   "verdict": "fail",
+   "location": "全文（第1-16页）",
+   "reason": "交付无任何风险分级内容，不存在低5/中23/高3的地区划分。"
+  },
+  {
+   "id": "WS-381-J12",
+   "verdict": "fail",
+   "location": "全文（第1-16页）",
+   "reason": "交付无高风险区域列表，未出现北京、江苏、广东为高风险地区的表述。"
+  },
+  {
+   "id": "WS-381-J14",
+   "verdict": "fail",
+   "location": "全文（第1-16页）",
+   "reason": "交付无高风险区域特征分析，未指出“门诊费用高且药品产业规模小”等结论。"
+  },
+  {
+   "id": "WS-381-J16",
+   "verdict": "fail",
+   "location": "全文（第1-16页）",
+   "reason": "交付为数据核验型报告，无“对高风险地区增加财政投入”的建议。"
+  },
+  {
+   "id": "WS-381-J17",
+   "verdict": "fail",
+   "location": "全文（第1-16页）",
+   "reason": "交付无“促进高风险地区医药产业发展以降低成本”的建议。"
+  },
+  {
+   "id": "WS-381-J18",
+   "verdict": "fail",
+   "location": "全文（第1-16页）",
+   "reason": "交付无“加强慢性病防控体系建设”的全国性建议，第10-11页仅展示慢病率数据。"
+  },
+  {
+   "id": "WS-381-J19",
+   "verdict": "fail",
+   "location": "第13页 对象7",
+   "reason": "交付结论为“只有 4-20 与 4-12 可关联，其余不可连接，不做此类计算”，未说明区域药品产业规模与医疗费用呈负相关。"
+  },
+  {
+   "id": "WS-381-J20",
+   "verdict": "evidence_error",
+   "location": "Hospital_Finance_Disease_Report.pptx",
+   "reason": "提供的材料未包含文件字节数信息，无法核验文件大小是否在50KB-200KB之间。"
+  }
+ ]
+}

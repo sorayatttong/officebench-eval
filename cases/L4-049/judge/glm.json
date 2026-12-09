@@ -1,0 +1,28 @@
+{
+  "case": "L4-049",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718512209e47635ed4409d744027d1eb06218e8363cbc07",
+  "submission_sha256": "fe45eb7d334a16f3c6101893efcbbbf8a14d6bb1781e7e032ee1f874ba4413aa",
+  "elapsed_seconds": 9.05,
+  "usage": {
+    "completion_tokens": 532,
+    "prompt_tokens": 11044,
+    "total_tokens": 11576,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 242
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L4-049-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission 三个交付件（PDF 4页、工作簿各表、DOCX 全文）",
+      "reason": "可验证部分均符合：PDF 共4页且仅含 FA-01 至 FA-06（第2页表格），未出现 FA-INT-07、FA-LEGAL-08、PILOT-77、LOT-2199X、ASIC、客户名/ID/开放单元数；工作簿 Notice Reconciliation!A12:A13 保留两条内部行，G6:J13、E17:G22 等为公式，Publication Summary 引用 tblPublicNoticeRows/tblCustomerResponse 原生表，条件格式范围存在，Rules 与 Internal Notes 表存在；DOCX 第25段声明三份交付物一致为 FA-01 至 FA-06。但提取内容未覆盖以下评分点必需证据：PDF 书签（summary/affected products/customer actions/response form 四个书签）是否存在；Rules 与 Internal Notes 工作表的隐藏状态；打印区域、数据验证、定义名称是否存在；DOCX 目录是否为真实 TOC 域（仅见静态目录文本，第5-13行）。这些均为题面明确要求，现有证据无法判定，故无法给出 pass/fail。"
+    }
+  ]
+}

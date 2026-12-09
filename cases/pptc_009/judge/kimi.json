@@ -1,0 +1,28 @@
+{
+  "case": "pptc_009",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718340364512ed3a70d67442f5607912a998d47363663b1",
+  "submission_sha256": "726c9d05aaacdfde9e49de1d420e2a9828f6296d37b31d6b4de0f44461a8d8e7",
+  "elapsed_seconds": 8.404,
+  "usage": {
+    "completion_tokens": 274,
+    "prompt_tokens": 1497,
+    "total_tokens": 1771,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pptc_009-R01",
+      "verdict": "pass",
+      "location": "/root/submission/pptc_009_reorder_and_theme_governance_deck_seed.pptx，第1—4页标题与正文对象及各页显式RGB记录",
+      "reason": "题面要求将页面重排为“Overview -> Risks -> Actions -> Appendix”，并在全 deck 将标题文本框改为藏青色标题栏、正文文本框改为相配的浅蓝色卡片。交付件第1页至第4页标题依次为 Overview、Risks、Actions、Appendix，顺序正确；原正文内容也随对应页面保留，包括第2页 Risks 的两条风险、第3页 Actions 的两条行动及第4页 Appendix 的 Reference metrics。四页均出现统一的藏青色 1F3864、浅蓝色 DCE7F7，并配有 9DBADD 和白色 FFFFFF，且不再出现原材料各页的 333333 显色记录，与所要求的统一 navy 主题及浅蓝卡片配色一致。提取证据中未发现遗漏明确操作、改错页面或正文与原材料冲突的情况。"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "case": "excel_009",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718231505ab79f6879f8ec5b26b921097f6929cb593eb77",
+  "submission_sha256": "7cfdb0b8d795a7e32c6486837a1de0206560adb69009211b81d86e8612e392ba",
+  "elapsed_seconds": 5.823,
+  "usage": {
+    "completion_tokens": 215,
+    "prompt_tokens": 1898,
+    "total_tokens": 2113,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 37
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "excel_009-R01",
+      "verdict": "pass",
+      "location": "/root/submission/excel_009_body_style_consistency_seed.xlsx，工作表 Hiring Tracker，行4:10 与行3、行13",
+      "reason": "题面要求行4:10统一为行4样式且标题行、表头行、行13注释不变。交付中行5、6、7、9、10原有的实色填充（FDE9D9、D9EAD3、FFF2CC、EAD1DC、D9D2E9）均已移除，仅剩表头行3的1F4E78填充，与行4（无填充）一致；A1标题、A3:D3表头、A13注释文本均与原始材料一致，未改动非目标内容。"
+    }
+  ]
+}

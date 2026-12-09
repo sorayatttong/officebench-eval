@@ -1,0 +1,29 @@
+{
+  "task_id": "E2-037_deck_046",
+  "title": "完善培训材料说明文字",
+  "category": "pptx",
+  "checks": [
+    {
+      "name": "可读的交付文件",
+      "passed": true,
+      "detail": "edited.pptx"
+    },
+    {
+      "name": "幻灯片及对象结构保持",
+      "passed": true,
+      "detail": "页数、对象数及对象顺序"
+    },
+    {
+      "name": "目标修改正确",
+      "passed": true,
+      "detail": "text @ 第3页"
+    },
+    {
+      "name": "非目标内容保持",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "passed": true,
+  "score": 100
+}

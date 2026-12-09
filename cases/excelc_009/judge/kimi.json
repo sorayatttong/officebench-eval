@@ -1,0 +1,28 @@
+{
+  "case": "excelc_009",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718321943de59e7b01c771a1e3349b49844f89aae4273d1",
+  "submission_sha256": "615e1627a6b77d79cb14cc49bd32636fe64a0b3ba4df3695aaec9e13f8b51c81",
+  "elapsed_seconds": 5.067,
+  "usage": {
+    "completion_tokens": 174,
+    "prompt_tokens": 1407,
+    "total_tokens": 1581,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "excelc_009-R01",
+      "verdict": "pass",
+      "location": "交付文件 /root/submission/excelc_009_insert_owner_column_from_lookup_seed.xlsx 的 Plan 工作表 A1:C4；Owner Lookup 工作表 A1:B4",
+      "reason": "原题要求在 Plan 的 Milestone 与 Due Date 之间插入 Owner 列，并从 Owner Lookup 提取匹配负责人。交付件 Plan!A1:C1 为 Milestone、Owner、Due Date，B2:B4 分别为 Maya Chen、Ravi Shah、Elena Park，与 Owner Lookup!A2:B4 的对应关系一致；A2:A4 的里程碑及 C2:C4 的日期也与原始材料一致，未见改错对象或范围。"
+    }
+  ]
+}

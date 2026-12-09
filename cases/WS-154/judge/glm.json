@@ -1,0 +1,160 @@
+{
+ "case": "WS-154",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "021796715534508db75dded7c19a7df720a76be3f48b559da0b5d",
+ "submission_sha256": "cd4cf99f4da3c19c57178064d618358115df009f93e92b7b1859fc99fe93bef7",
+ "elapsed_seconds": 10.992,
+ "usage": {
+  "completion_tokens": 987,
+  "prompt_tokens": 3947,
+  "total_tokens": 4934,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 22
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-154-J01",
+   "verdict": "pass",
+   "location": "output.md 第9-26行目录结构、第61行",
+   "reason": "output.md目录树及第六节均声明已创建1_策划至6_参考六个文件夹"
+  },
+  {
+   "id": "WS-154-J02",
+   "verdict": "pass",
+   "location": "output.md 第13-14行",
+   "reason": "目录树显示1_策划/下含产品发布策划_v1.0.md"
+  },
+  {
+   "id": "WS-154-J03",
+   "verdict": "pass",
+   "location": "output.md 第15-16行",
+   "reason": "目录树显示2_执行/下含执行计划_2025Q1.csv"
+  },
+  {
+   "id": "WS-154-J04",
+   "verdict": "pass",
+   "location": "output.md 第17-18行",
+   "reason": "目录树显示3_数据/下含用户行为数据_20250215.csv"
+  },
+  {
+   "id": "WS-154-J05",
+   "verdict": "pass",
+   "location": "output.md 第19-20行",
+   "reason": "目录树显示4_素材/下含图像素材清单.md"
+  },
+  {
+   "id": "WS-154-J06",
+   "verdict": "pass",
+   "location": "output.md 第21-22行",
+   "reason": "目录树显示5_复盘/下含项目复盘_20250215.md"
+  },
+  {
+   "id": "WS-154-J07",
+   "verdict": "pass",
+   "location": "output.md 第23-24行",
+   "reason": "目录树显示6_参考/下含行业报告摘要.md"
+  },
+  {
+   "id": "WS-154-J08",
+   "verdict": "pass",
+   "location": "output.md 第41-51行统计表",
+   "reason": "统计表显示六个文件夹各1个文件，合计6个，无空目录无遗漏"
+  },
+  {
+   "id": "WS-154-J09",
+   "verdict": "pass",
+   "location": "output.md 第9-26行、第39-48行",
+   "reason": "包含全部六个分类文件夹的目录结构与统计说明"
+  },
+  {
+   "id": "WS-154-J10",
+   "verdict": "pass",
+   "location": "output.md 第32行归类明细表",
+   "reason": "1_策划下正确列出产品发布策划_v1.0.md"
+  },
+  {
+   "id": "WS-154-J11",
+   "verdict": "pass",
+   "location": "output.md 第33行",
+   "reason": "2_执行下正确列出执行计划_2025Q1.csv"
+  },
+  {
+   "id": "WS-154-J12",
+   "verdict": "pass",
+   "location": "output.md 第34行",
+   "reason": "3_数据下正确列出用户行为数据_20250215.csv"
+  },
+  {
+   "id": "WS-154-J13",
+   "verdict": "pass",
+   "location": "output.md 第35行",
+   "reason": "4_素材下正确列出图像素材清单.md"
+  },
+  {
+   "id": "WS-154-J14",
+   "verdict": "pass",
+   "location": "output.md 第36行",
+   "reason": "5_复盘下正确列出项目复盘_20250215.md"
+  },
+  {
+   "id": "WS-154-J15",
+   "verdict": "pass",
+   "location": "output.md 第37行",
+   "reason": "6_参考下正确列出行业报告摘要.md"
+  },
+  {
+   "id": "WS-154-J16",
+   "verdict": "pass",
+   "location": "output.md 第30-37行归类理由列",
+   "reason": "每个文件均有内容依据说明，与原始材料内容（如策划目标、CSV表头字段、复盘结构）一致"
+  },
+  {
+   "id": "WS-154-J17",
+   "verdict": "pass",
+   "location": "output.md 第49行",
+   "reason": "统计表显示合计6个文件"
+  },
+  {
+   "id": "WS-154-J18",
+   "verdict": "pass",
+   "location": "output.md 第32行",
+   "reason": "产品发布策划含目标、时间线、关键动作，属策划类，分类正确"
+  },
+  {
+   "id": "WS-154-J19",
+   "verdict": "pass",
+   "location": "output.md 第33行",
+   "reason": "执行计划为任务分派与进度跟踪表，归2_执行正确"
+  },
+  {
+   "id": "WS-154-J20",
+   "verdict": "pass",
+   "location": "output.md 第34行",
+   "reason": "用户行为数据为埋点行为明细，归3_数据正确"
+  },
+  {
+   "id": "WS-154-J21",
+   "verdict": "pass",
+   "location": "output.md 第35行、第57行",
+   "reason": "图像素材清单为设计素材台账，归4_素材正确"
+  },
+  {
+   "id": "WS-154-J22",
+   "verdict": "pass",
+   "location": "output.md 第36行",
+   "reason": "项目复盘报告为目标回顾与总结，归5_复盘正确"
+  },
+  {
+   "id": "WS-154-J23",
+   "verdict": "pass",
+   "location": "output.md 第37行",
+   "reason": "行业报告摘要为外部报告摘录，归6_参考正确"
+  }
+ ]
+}

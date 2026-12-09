@@ -1,0 +1,22 @@
+{
+ "role": "candidate_overlap",
+ "rubrics": [
+  {
+   "id": "L3-033-R01",
+   "dimension": "准确性",
+   "use": "原要求复核｜与脚本重合诊断",
+   "question": "交付物是否落实原题明确要求：Complete the ordered workflow: clean confidential material, apply correction-log facts, rebuild reliability summary, station uptime register, outage timeline, maintenance log, equity commitments, payment incident, communications timeline, then apply public style and metadata.；Only the requested strict-order PDF workflow edits are in scope; corrected public EV charging reliability facts, page order, table content, header bands, footer, page numbering, and metadata must be preserved.；A revised .pdf artifact that completes the requested strict-order single-PDF workflow.",
+   "pass_criteria": [
+    "在原题指定的对象和范围内完成明确要求的操作，结果与题面、原始材料一致。"
+   ],
+   "fail_criteria": [
+    "遗漏明确要求、改错对象或范围，或交付内容与原始材料冲突。"
+   ],
+   "basis": [
+    "Complete the ordered workflow: clean confidential material, apply correction-log facts, rebuild reliability summary, station uptime register, outage timeline, maintenance log, equity commitments, payment incident, communications timeline, then apply public style and metadata.；Only the requested strict-order PDF workflow edits are in scope; corrected public EV charging reliability facts, page order, table content, header bands, footer, page numbering, and metadata must be preserved.；A revised .pdf artifact that completes the requested strict-order single-PDF workflow."
+   ]
+  }
+ ],
+ "clipped": [],
+ "missing": []
+}

@@ -1,0 +1,28 @@
+{
+ "case": "L4-069",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "021796716244858cb51a7f1ce26cb17e4ce27a7e81503bd53af67",
+ "submission_sha256": "cea8bef49d0b05a5e84a4c7dc6b338afb8ce696318def2ec9cffe97ee39225ee",
+ "elapsed_seconds": 9.07,
+ "usage": {
+  "completion_tokens": 375,
+  "prompt_tokens": 7369,
+  "total_tokens": 7744,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "L4-069-J01",
+   "verdict": "pass",
+   "location": "交付件 docops_v2_l4_069_word_xlsx_accreditation_self_study_evidence_matrix_self_study_response.docx 第23-44、59-79段；docops_v2_l4_069_word_xlsx_accreditation_self_study_evidence_matrix_evidence_matrix.xlsx 的 Standards Status!A3:H7、PLO Achievement!A3:F10、Evidence Matrix!A3:G9、Cover!A7:B10",
+   "reason": "题面要求 STD-1、STD-3、STD-4 公开报告为 met，STD-2 因 PLO-2 为72%、低于75%阈值而报告为 action required，并仅引用六个可发布证据。回复第59-63段将四项状态、聚合结果与证据逐项对应，且能在工作簿 Standards Status 第4-7行及 Evidence Matrix 第4-9行定位到同一标准和证据；PLO Achievement 第4-8行以 Assessed、Met、Achievement、Threshold、Status 同一指标口径支撑数值。回复第29、37、40段明确将 STD-1、STD-3、STD-4 判为已满足，第33-34段则明确 STD-2 不能报告为已满足，须待校准行动完成并重新测量；第41-44、64-66段进一步列出2026-10-15和2026-11-01的待办行动，与委员会记录一致。因此交付区分了充分证明的标准与仍待补证、复测的 STD-2，未把待补证写成已验证，也未用无关证据支持指标或扩大结论。"
+  }
+ ]
+}

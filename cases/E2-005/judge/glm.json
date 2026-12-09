@@ -1,0 +1,28 @@
+{
+  "case": "E2-005",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718232414402c3547e09b7409e300241a04980e22122ea4",
+  "submission_sha256": "57f38995df3da523e68d83ea21b014ea34276a9500c658585d52a26f51e7dd45",
+  "elapsed_seconds": 3.443,
+  "usage": {
+    "completion_tokens": 100,
+    "prompt_tokens": 2695,
+    "total_tokens": 2795,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-005-R01",
+      "verdict": "pass",
+      "location": "edited.xlsx Data!C5",
+      "reason": "Data!C5 由 Guangzhou 改为 Chengdu，与题面一致；SO-104 其余字段（B5、D5、E5、F5、G5公式=E5*F5、H5）及其他记录、公式、填充和数字格式均与原件一致，未改动其他内容。"
+    }
+  ]
+}

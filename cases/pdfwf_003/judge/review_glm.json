@@ -1,0 +1,26 @@
+{
+  "case": "pdfwf_003",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "pdfwf_003-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/pdfwf_003_policy_appendix_rebuild_seed.pdf 全文（第1-5页）",
+      "reason": "文本证据显示：Draft: 前缀已全部移除，第6页 Obsolete Appendix 已删除，页面顺序恢复为 Cover、Index、Policy A、Policy B、Appendix（第1-5页），Index 页保留，措辞未改动，这些均符合题面。但题面明确要求'add bookmarks for each live page'，而提供的内容提取仅含页面文本，不含书签/大纲信息，无法确认交付 PDF 是否为5个活跃页面添加了书签。缺少交付文件的书签（outline）结构证据，故无法给出 pass/fail。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 345,
+    "prompt_tokens": 1019,
+    "total_tokens": 1364,
+    "prompt_tokens_details": {
+      "cached_tokens": 896
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 169
+    }
+  },
+  "elapsed_seconds": 6.553,
+  "attempts": []
+}

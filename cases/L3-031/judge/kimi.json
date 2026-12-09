@@ -1,0 +1,28 @@
+{
+  "case": "L3-031",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "02179671839416942a46ce056799cb50504a40b3c32c4d0ee9b51",
+  "submission_sha256": "2ac415ba9616ed5eb5aeca61073b75c3915da98fad22535d074d2a36baa75ce5",
+  "elapsed_seconds": 9.595,
+  "usage": {
+    "completion_tokens": 321,
+    "prompt_tokens": 3282,
+    "total_tokens": 3603,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L3-031-R01",
+      "verdict": "evidence_error",
+      "location": "交付件 `/root/submission/docops_v2_l3_031_pdf_public_hearing_packet_flatten_release_output.pdf` 第1—5页提取文本；原始材料 `docops_v2_l3_031_pdf_public_hearing_packet_flatten_release_input.pdf` 第1—2页及 `original_task_description.txt` 第1行",
+      "reason": "提取文本已覆盖五页顺序、指定标题、更正后的日期2026-03-14、评论数128、回复期限2026-09-15、公共联系人Public Hearing Desk、案卷号ZA-2026-041及逐页页脚和页码，且未见原材料中的DRAFT、PRIVATE、INTERNAL、Vivian Holt、555-0198、Marco Ruiz、法律保全或未发布审议文字；但原题还要求实际移除AcroForm字段、注释、嵌入文件、JavaScript动作及私有元数据，重建五个书签，设置Letter页面、0B3D91页眉色、F59E0B状态强调色和指定PDF元数据，并不得修改源PDF。第5页“Release Controls and Appendix Index”的控制表只是交付件自述，不能证明这些文件级操作和视觉属性已经实现；现有证据也未提供PDF对象、书签、元数据、页面尺寸、颜色或源文件校验信息，因此无法判定整个明确要求是否全部落实。"
+    }
+  ]
+}

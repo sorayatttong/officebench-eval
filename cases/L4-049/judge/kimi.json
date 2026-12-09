@@ -1,0 +1,28 @@
+{
+  "case": "L4-049",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718511763c2c27a4fa99c9a23708f547e9737abc1bb7f9b",
+  "submission_sha256": "fe45eb7d334a16f3c6101893efcbbbf8a14d6bb1781e7e032ee1f874ba4413aa",
+  "elapsed_seconds": 11.704,
+  "usage": {
+    "completion_tokens": 271,
+    "prompt_tokens": 10950,
+    "total_tokens": 11221,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L4-049-R01",
+      "verdict": "fail",
+      "location": "交付目录/root/submission；PDF全文第1-4页；工作簿Notice Reconciliation!A6:J13、G17:G22、Customer Response Matrix!A6:K12、Rules!A12:B16、Publication Summary!A14:B21；DOCX第5-13段及第41-44段",
+      "reason": "PDF正文四页且仅列FA-01至FA-06，工作簿保留两条内部行和七条客户回复，并含公式、条件格式及Rules、Internal Notes内容，DOCX也有跨输出核对表述；但交付文件名是docops_v2_l4_049_pdf_xlsx_docx_device_field_safety_recall_packet_notice_pdf.pdf、..._reconciliation_workbook.xlsx和..._cover_memo.docx，并非题面指定的customer_field_safety_notice.pdf、field_action_reconciliation.xlsx、regulatory_cover_memo.docx。另有关键原生结构无法由现有提取证实：PDF书签、DOCX真实TOC域和高亮、工作簿原生表/打印区域/数据验证/定义名称及Rules与Internal Notes隐藏状态均未提供证据，不能据此认定全部明确要求已落实。"
+    }
+  ]
+}

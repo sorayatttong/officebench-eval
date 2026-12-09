@@ -1,0 +1,25 @@
+{
+  "id": "DP-006",
+  "scene": "文档处理",
+  "input_hashes": {
+    "input/fund_product_summaries/anqiao_income_A_summary.pdf": "8c590b9688773c7cde9c6ea9d09c3fee5fbefc7f42a46e8a6f62ff6806f456ad",
+    "input/fund_product_summaries/anqiao_income_C_summary.pdf": "68029962ad9d83ffbdf382cc327fb2badf3c1bd1f606ed2d2a71823988e9ea96",
+    "input/fund_product_summaries/baizhou_growth_A_summary.pdf": "c5afd8d91d1f095b11b7835966d222b3c9ec80d1a20194e3d92740363b22a8fe",
+    "input/fund_product_summaries/chengyue_balanced_A_summary.pdf": "ef642a04285ea23abfc606ea977921e16638d517bbd85c18f7ea7955c7c970d2",
+    "input/ops_profile_notes.md": "2f65aa17ee032f515ff4b6e1fdd1ab3e40b1b7570a42b220bfac5ce6f5b2d470",
+    "input/raw_fee_table.xlsx": "15c182cd5dac6f406048e686b47a508528beea174c4c305dfb39bffb112b900d",
+    "input/risk_codebook.xlsx": "e09b26f7ee1fad85de247d80119a1b808e097ed814ea5b811e85b23344d77e15",
+    "input/standard_schema.json": "480cd3916920d752d636b35e2336650e8fdfa6a6d1f4616185e7a4259c6b739c"
+  },
+  "answer_hashes": {
+    "output/fund_product_normalized.xlsx": "b6f93710cd1395923f2ad9b3a145123979fdfed267c75053e46c8f63d966d5a7"
+  },
+  "rubric_count": 9,
+  "rubric_sha256": "2cc2b2740c6684246514728a2ea7309f8618bf365625beb3fa3ef2e4c7582239",
+  "payload_chars": 39968,
+  "clipped_inputs": [],
+  "clipped_outputs": [],
+  "unreadable_inputs": [],
+  "unreadable_outputs": [],
+  "missing_outputs": []
+}

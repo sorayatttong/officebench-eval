@@ -1,0 +1,32 @@
+{
+  "case": "WS-120",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "WS-120-J06",
+      "verdict": "evidence_error",
+      "location": "原始材料 ScreenShot_2026-01-10_210325_653.png（无法提取文本）；交付 ScreenShot_summary.md 第28、53-60行",
+      "reason": "交付将 210325_653 描述为\"框架图 v1（四宫格式）\"完整架构图，而非 Planning-Then-Execution 流程的放大图，与评分点描述相反。但原始图片无法提取文本，无法独立确认该图真实内容是流程放大图还是完整框架图，缺少图片内容证据，无法判定交付描述是否错误。"
+    },
+    {
+      "id": "WS-120-J13",
+      "verdict": "fail",
+      "location": "ScreenShot_summary.md 第92-93行（B-2 小节）",
+      "reason": "交付第92行说明 Category 2 Rule System Application 的子类为\"新游戏机制、数学形式化、编程语法、技术标准\"，包含 game mechanics 与 programming syntax，但未将 legal regulations 列入该类别；第93行饼图子类中虽出现\"Legal & Regulatory\"，却与其他多项一并归入\"其余 4%\"，未说明其属于 Category 2。三个子类别未完整归属，判不通过。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 790,
+    "prompt_tokens": 6240,
+    "total_tokens": 7030,
+    "prompt_tokens_details": {
+      "cached_tokens": 5120
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 517
+    }
+  },
+  "elapsed_seconds": 12.621,
+  "attempts": []
+}

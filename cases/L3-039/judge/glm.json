@@ -1,0 +1,28 @@
+{
+  "case": "L3-039",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718403774e475229d5cee955ec639fde26adb617b6f7c7f",
+  "submission_sha256": "1ef41067ce6cbccd403a0cb104d91fbc7e15884bdf5ecebfddc60228ac8a5968",
+  "elapsed_seconds": 8.581,
+  "usage": {
+    "completion_tokens": 450,
+    "prompt_tokens": 4368,
+    "total_tokens": 4818,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 73
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L3-039-R01",
+      "verdict": "pass",
+      "location": "交付件 /root/submission/docops_v2_l3_039_pdf_night_work_variance_hearing_repair_output.pdf 第1-6页",
+      "reason": "交付件为6页，页序与题面要求一致（第1页封面、第2页Corrected Case Summary、第3页Hearing Notice Workflow、第4页Mitigation and Monitoring Matrix、第5页Resident Comment Routing、第6页Release Checklist）；修正事实全部落实：Case ID NV-2026-417、申请人Metro Utilities Joint Trench Program、走廊Cedar Street between 3rd Avenue and 7th Avenue、工期2026-09-14 to 2026-09-18、夜间9:00 PM to 5:00 AM、听证2026-08-27、评论截止2026-08-25 at 5:00 PM、公共联系noisevariance@city.example（见第1页Key Facts及第2页汇总表）；五张公共表格齐备且填写完整（第2、3、4、5、6页）；每页页脚均为'Night Work Variance Hearing Packet | NV-2026-417'；全文未出现DRAFT、INTERNAL ONLY、PRIVATE contact、do not circulate、NV-24-7781、Ridgeway Paving、Maple Avenue、2026-08-08、2026-09-01 to 2026-09-05、555-0166、enforcement score、staff-only、phone tree等禁用残留。颜色、书签与元数据无法从文本提取核验，但可核验的明确要求均已满足，无遗漏或冲突。"
+    }
+  ]
+}

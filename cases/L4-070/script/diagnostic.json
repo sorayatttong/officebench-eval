@@ -1,0 +1,19 @@
+{
+  "id": "L4-070",
+  "group": "docops",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/docops_v2_l4_070_word_xlsx_retail_lease_abstract_obligation_calendar_lease_abstract_memo.docx": "e23dd9258273840d3923ccafb195f1affc911e22022957802f389aedcd9117c2",
+    "submission/docops_v2_l4_070_word_xlsx_retail_lease_abstract_obligation_calendar_obligation_calendar.xlsx": "16dfd3e85c4fd7ac935017494630ef2fa2eb67aacf3a9cae8d24ce5a702d7b4d"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 0,
+  "checks": 1,
+  "detail": "原版验证器 5 个测试入口；其中断言可能多条，遇首条失败即停止该入口。",
+  "elapsed_seconds": 5.205
+}

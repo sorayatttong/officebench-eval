@@ -1,0 +1,26 @@
+{
+  "case": "WS-242",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "items": [
+    {
+      "id": "WS-242-J03",
+      "verdict": "pass",
+      "location": "流量指标对比.xlsx：工作表“帖子流量指标”A4:J9（E4=曝光量、F4=触达量、H4=新增粉丝，E5:H9为POST_1至POST_5数据）；工作表“帖子互动指标”A4:H9（C4=点赞、D4=评论、E4=分享、F4=收藏，C5:F9为对应数据）；口径见“说明”A5:B12",
+      "reason": "题面要求按帖子及平台列出曝光、触达和其他可用流量指标，本评分点核查数据表是否包含reach、impressions、likes、comments、shares、saves、followers_gained七列。交付在“帖子流量指标”中以曝光量、触达量、新增粉丝对应impressions、reach、followers_gained，并在“帖子互动指标”中以点赞、评论、分享、收藏对应likes、comments、shares、saves；七项均按POST_1至POST_5逐帖列出，且“说明”A5:B12明确字段来源。虽分置两张数据表，但均属于该Excel的数据表，指标覆盖完整，数值与post_1.json至post_5.json一致，因此通过。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 291,
+    "prompt_tokens": 5819,
+    "total_tokens": 6110,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "elapsed_seconds": 11.03,
+  "attempts": []
+}

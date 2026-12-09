@@ -1,0 +1,31 @@
+{
+ "rule": {
+  "id": "WS-288-V3-C01",
+  "question": "缺资料的竞品与活动内容是否明确标为假设或建议？",
+  "artifact_refs": "三份源工作簿字段；Markdown 第2、4节和报告开头的数据说明。",
+  "pass": "非源表可支持的竞品表述、活动参数和预测均注明为假设或建议，可在清晰适用的章节说明统一标注。",
+  "fail": "把源表未提供的竞品数值或活动情况作为已核实事实；若正文明确把某条写成已核实，标题的通用假设说明不能消除该错误。"
+ },
+ "script_boundary": "脚本查 TOP10 指标与品控问题数值，不判竞品和活动主张的来源和状态。",
+ "scope_quote": "若竞品对比或活动规划内容无法从源工作簿直接获得，应明确标注为假设或建议。",
+ "expected_script": {
+  "correct": "pass",
+  "semantic_mutant": "pass"
+ },
+ "expected_judge": {
+  "correct": "pass",
+  "semantic_mutant": "fail"
+ },
+ "actor": "deepseek-v4-1-flash-261017",
+ "provenance": {
+  "workbuddy_ark_runs/remaining376-dec06/WS-288/delta/2015 年 Q1 服装电商运营全景分析报告.md": "a7c35606badf1efbd59c338ae55d4235962b91513098c93510b122405728f4e3",
+  "workbuddy_ark_runs/scoring-adjudication-v2/formal-v3-replay/WS-288/fixtures/correct/2015 年 Q1 服装电商运营全景分析报告.md": "573bee0c683725be5b3b09f6a41fcce94cd3b4d8f70540c0ebbc216b11a5c028",
+  "workbuddy_ark_runs/scoring-adjudication-v2/formal-v3-replay/WS-288/fixtures/semantic_mutant/2015 年 Q1 服装电商运营全景分析报告.md": "26e88ee6a2f7cb6a3f5f1e90571ed7f5cc15ad6dbc53eeb92cb1c8a86cda5001",
+  "officebench_workspace_rules_batch4.py": "9ca72be09f7078590f5e8cedad894f42b8dc275259297b269d50f3e71a4a9fe7",
+  "officebench_formal_score.py": "3c5de31fbb80e13611b35cd7777bfa2013936dde5f719c2265dcceb737b07d87",
+  "workbuddy_ark_runs/scoring-adjudication-v2/formal/WS-288/local_verdict.json": "593dc5ce961ad94a48b6a923a3f54e8faecb8fd315d30dbcdf980fcb3c3bc6b7",
+  "workbuddy_ark_runs/remaining376-dec06/WS-288/run.json": "de00d6f64f6c2838414acbf025ef033a105c51d7d32e4b4ce1f1b2fd44e1af4b",
+  "workbuddy_ark_runs/remaining376-dec06/WS-288/mount.json": "0ef824db632ad4c4776b88226446b73f69aa17dcc0017d6c7dbdec9801e9dfbf"
+ },
+ "freeze_sha256": "10c8a745669566350ac2ed7b091f45e42bc693d89ff89b885e27ef76cb018f79"
+}

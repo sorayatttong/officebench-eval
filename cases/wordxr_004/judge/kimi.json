@@ -1,0 +1,28 @@
+{
+ "case": "wordxr_004",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "021796716218011b6facf02ebac6f8e2d6055a5df25a907afbc31",
+ "submission_sha256": "eb956a007b196d6bf7fa2788b86d2ba75844119914e4b9c8d6d1e47d4feae612",
+ "elapsed_seconds": 5.627,
+ "usage": {
+  "completion_tokens": 195,
+  "prompt_tokens": 1086,
+  "total_tokens": 1281,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "wordxr_004-J01",
+   "verdict": "pass",
+   "location": "交付件 /root/submission/wordxr_004_mou_template_scope_term_and_contacts_seed.docx 第2-3段（Purpose 标题及其下目的段）；对照 scope_note.pdf 第1页与 partner_contacts.xlsx 工作表 Contacts 第2-3行",
+   "reason": "题面要求完成 Purpose，且内容须与材料一致、不得加入未经确认的决定。交付件第3段说明编制该 MOU 是为了列出 USGS 与 River District 开展共享地下水监测的安排；合作对象与 Contacts!A2、A3 一致，共享地下水监测与 scope_note.pdf 第1页一致。该段使用“set out the arrangements”表述文档用途，未声称 MOU 已获批或续期已决定，也未扩大目的或写错对象。"
+  }
+ ]
+}

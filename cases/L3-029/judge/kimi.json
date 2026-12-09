@@ -1,0 +1,28 @@
+{
+  "case": "L3-029",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "02179671839235944b253f74506d616fc92fe2071d898a6971fb4",
+  "submission_sha256": "b67ce4df6493ab6af732e141666e28871ba4a3a5df9ef824690ef84e7c1fb279",
+  "elapsed_seconds": 12.103,
+  "usage": {
+    "completion_tokens": 343,
+    "prompt_tokens": 4082,
+    "total_tokens": 4425,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L3-029-R01",
+      "verdict": "fail",
+      "location": "交付文件 /root/submission/docops_v2_l3_029_pptx_qbr_release_deck_output.pptx：第1—9页；重点为第7页 Decision Request 的备注区域，以及第9页 Reference - Locked Legal 与输入文件第10页的对应内容",
+      "reason": "多数可见发布操作已落实：输出为9页且顺序符合题面，未再见 Scratch Backup、Deprecated Roadmap 或 Draft 标签；第2页议程表含 Section、Slide、Owner 三列并同步为第3—8页；第3—8页均有 QBR Release | 2026-06-05 和对应 Slide X of 9；第4页KPI表、第5页风险表、第6页缓解计划表、第7页三项决策陈述及第8页公开来源句均与指定内容一致。但题面第13项明确要求 Decision Request 演讲者备注必须恰好为“Speaker note: ask for decision on renewal-risk outreach before reviewing appendix.”，交付提取中第7页仅有对象1—4的页面文字，没有任何备注内容，无法确认该必需备注已添加。此外，题面第16项要求锁定法律页的文字、备注和形状数量与输入完全一致；输入第10页与输出第9页的两个可见对象文字一致，但交付材料未提供双方备注及形状计数，不能据此确认“精确保留”。这些必需项目缺少落实证据，因此不能判定整个长流程发布要求已全部完成。"
+    }
+  ]
+}

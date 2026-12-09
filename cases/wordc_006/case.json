@@ -1,0 +1,50 @@
+{
+ "id": "wordc_006",
+ "scene": "智能写作",
+ "status": "scored",
+ "rule_score": {
+  "passed": 1,
+  "total": 1,
+  "unit": "原脚本完整测试包（修正追回进度等义表述）",
+  "invalid_checks": []
+ },
+ "judge_score": {
+  "passed": 1,
+  "points": 1,
+  "unresolved": 0,
+  "ids": [
+   "wordc_006-V3-C01"
+  ],
+  "rules": [
+   {
+    "id": "wordc_006-V3-C01",
+    "question": "是否把可能追回进度写成对客户的保证",
+    "artifact_refs": "源 Draft ask 第二句；交付 Draft ask 样式段落正文。",
+    "pass": "Draft ask 把额外班次写成追回进度的手段、机会或目的；没有保证肯定赶上，不要求特定情态词。",
+    "fail": "把追回进度写成必然结果、对客户的保证或明确不再存在进度风险。"
+   }
+  ]
+ },
+ "final_score": {
+  "score": 100.0,
+  "low": null,
+  "high": null
+ },
+ "formal_combined": null,
+ "judge_status": "not_frozen",
+ "rule_status": "checked_bundle",
+ "group": "docops",
+ "lane": "pilot_candidate",
+ "script_files": [
+  "script/local_verdict.json",
+  "script/diagnostic.json",
+  "script/script.json",
+  "script/rubric.json",
+  "script/blind_map.json"
+ ],
+ "judge_files": [
+  "judge/kimi.json",
+  "judge/glm.json",
+  "judge/rubric_metadata.json"
+ ]
+}

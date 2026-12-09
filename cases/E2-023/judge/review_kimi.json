@@ -1,0 +1,26 @@
+{
+  "case": "E2-023",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "items": [
+    {
+      "id": "E2-023-R01",
+      "verdict": "pass",
+      "location": "edited.pptx 第2页对象4（Margin\n38%）及第2页显式RGB列表；对照 input.pptx 同页对象3—7与RGB列表",
+      "reason": "题面要求仅将第2页 Margin 卡片填充改为 #DFF3E4。交付件第2页RGB由原件的 FFF2CC 变为 DFF3E4，而 Revenue 的 E8F1FB、FX 的 FCE8E6 等卡片颜色仍在；对象4文字仍为“Margin\n38%”，各页对象、表格和图表内容保持一致。现有提取未显示额外图片或布局变化，符合仅更改目标卡片填充色的要求。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 177,
+    "prompt_tokens": 2167,
+    "total_tokens": 2344,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "elapsed_seconds": 7.35,
+  "attempts": []
+}

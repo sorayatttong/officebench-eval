@@ -1,0 +1,178 @@
+{
+ "case": "WS-146",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "021796715517376588022a43ae333bc02487ccce5f6a128f58e8c",
+ "submission_sha256": "3748ba6d58958b5358c614b0246280690520d93b00c9a3c796932c3adbc6e00f",
+ "elapsed_seconds": 44.885,
+ "usage": {
+  "completion_tokens": 2587,
+  "prompt_tokens": 31954,
+  "total_tokens": 34541,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-146-J01",
+   "verdict": "pass",
+   "location": "sops_output.md 第1行、第8-31行",
+   "reason": "题面要求在根目录下创建sops文件夹。交付件以“SOP 文档目录（sops）”为标题，文件树第8行明确以“sops/”为根节点，并在其下展示分类目录和文件，能够证明已建立该目录。"
+  },
+  {
+   "id": "WS-146-J02",
+   "verdict": "pass",
+   "location": "sops_output.md 第3行、第8-31行、第42-62行",
+   "reason": "题面要求sops文件夹共包含19个SOP文件。文件树中“01_研发运维”8份、“02_数据标注与评测”6份、“03_业务运营”5份，合计19份；第3行亦明确写明“共19份”，文件清单序号1至19与之一致。"
+  },
+  {
+   "id": "WS-146-J03",
+   "verdict": "pass",
+   "location": "匿名交付文件 sops_output.md；其文件树第31行",
+   "reason": "题面要求生成sops_output.md并放在sops目录中。实际交付文件名为sops_output.md，且文件树第31行在“sops/”根节点下列出“└── sops_output.md”，符合名称和位置要求。"
+  },
+  {
+   "id": "WS-146-J04",
+   "verdict": "pass",
+   "location": "sops_output.md 第8-31行及第42-62行“文件清单”表",
+   "reason": "题面要求正确列出全部19个SOP文件名。文件清单逐项列出19个原始文件名，包括带前导下划线的“_SOP_预发布灰度线上流量隔离.md”和带空格的“删除演练 SOP.md”“封禁违规应用 SOP.md”“数据标注 SOP.md”，与原始材料文件名逐一对应，无遗漏。"
+  },
+  {
+   "id": "WS-146-J05",
+   "verdict": "pass",
+   "location": "sops_output.md 第5-32行“文件树”部分",
+   "reason": "题面要求包含markdown格式的文件树结构展示。交付件设有“## 文件树”标题，并在代码块中使用“sops/”“├──”“│”“└──”等树形符号展示目录层级和全部文件，属于清晰的Markdown文件树展示。"
+  },
+  {
+   "id": "WS-146-J06",
+   "verdict": "pass",
+   "location": "sops_output.md 第3行、第34-38行、第42-62行",
+   "reason": "题面要求包含SOP文件统计信息且总数标注为19个。第3行明确写明“全部 SOP 文件，共19份”；分类说明进一步列出8份、6份、5份，合计19份，文件清单也编号至19，统计信息完整且一致。"
+  },
+  {
+   "id": "WS-146-J07",
+   "verdict": "pass",
+   "location": "sops_output.md 第19行及第56行文件清单第13项",
+   "reason": "题面要求sops目录中存在SOP_L1.md。文件树在“sops/02_数据标注与评测/”下明确列出“SOP_L1.md”，文件清单亦记录该文件及其电子表格布局标注内容。"
+  },
+  {
+   "id": "WS-146-J08",
+   "verdict": "pass",
+   "location": "sops_output.md 第12行及第48行文件清单第5项",
+   "reason": "题面要求sops目录中存在写入报警处理SOP.md。文件树在“sops/01_研发运维/”下明确列出该文件，清单中的名称与原始材料完全一致。"
+  },
+  {
+   "id": "WS-146-J09",
+   "verdict": "pass",
+   "location": "sops_output.md 第11行及第49行文件清单第6项",
+   "reason": "题面要求sops目录中存在_SOP_预发布灰度线上流量隔离.md。文件树和文件清单均完整保留前导下划线并列出该文件名，位于“01_研发运维”分类下。"
+  },
+  {
+   "id": "WS-146-J10",
+   "verdict": "pass",
+   "location": "sops_output.md 第10行及第44行文件清单第1项",
+   "reason": "题面要求sops目录中存在MySQL升级标准操作流程SOP.md。文件树在“sops/01_研发运维/”下明确列出该文件，文件清单也给出相同名称。"
+  },
+  {
+   "id": "WS-146-J11",
+   "verdict": "pass",
+   "location": "sops_output.md 第29行及第62行文件清单第19项",
+   "reason": "题面要求sops目录中存在“封禁违规应用 SOP.md”。文件树在“sops/03_业务运营/”下列出该文件，保留了“违规应用”与“SOP”之间的空格，名称准确。"
+  },
+  {
+   "id": "WS-146-J12",
+   "verdict": "pass",
+   "location": "sops_output.md 第28行及第60行文件清单第17项",
+   "reason": "题面要求sops目录中存在SOP_issue_escalation.md。文件树和文件清单均列出该文件，位于“03_业务运营”分类下，文件名与原始材料一致。"
+  },
+  {
+   "id": "WS-146-J13",
+   "verdict": "pass",
+   "location": "sops_output.md 第26行及第58行文件清单第15项",
+   "reason": "题面要求sops目录中存在SOP_campaign_launch.md。文件树在“sops/03_业务运营/”下明确列出该文件，文件清单亦准确记录其名称。"
+  },
+  {
+   "id": "WS-146-J14",
+   "verdict": "pass",
+   "location": "sops_output.md 第27行及第59行文件清单第16项",
+   "reason": "题面要求sops目录中存在SOP_customer_feedback_handling.md。文件树和文件清单均完整列出该文件名，位于“03_业务运营”分类下。"
+  },
+  {
+   "id": "WS-146-J15",
+   "verdict": "pass",
+   "location": "sops_output.md 第24行及第57行文件清单第14项",
+   "reason": "题面要求sops目录中存在通用SOP草案.md。文件树在“sops/02_数据标注与评测/”下明确列出该文件，清单名称与原始材料一致。"
+  },
+  {
+   "id": "WS-146-J16",
+   "verdict": "pass",
+   "location": "sops_output.md 第17行及第50行文件清单第7项",
+   "reason": "题面要求sops目录中存在限流缩容批量调整限流值SOP.md。文件树在“sops/01_研发运维/”下完整列出该长文件名，文件清单亦准确对应。"
+  },
+  {
+   "id": "WS-146-J17",
+   "verdict": "pass",
+   "location": "sops_output.md 第16行及第51行文件清单第8项",
+   "reason": "题面要求sops目录中存在通用SOP.md。文件树和文件清单均列出“通用SOP.md”，位于“01_研发运维”分类下，且与“通用SOP草案.md”分别列示。"
+  },
+  {
+   "id": "WS-146-J18",
+   "verdict": "pass",
+   "location": "sops_output.md 第15行及第45行文件清单第2项",
+   "reason": "题面要求sops目录中存在迁移部署SOP.md。文件树在“sops/01_研发运维/”下明确列出该文件，文件清单中的名称完全一致。"
+  },
+  {
+   "id": "WS-146-J19",
+   "verdict": "pass",
+   "location": "sops_output.md 第23行及第53行文件清单第10项",
+   "reason": "题面要求sops目录中存在评测标注SOP.md。文件树在“sops/02_数据标注与评测/”下明确列出该文件，且与“评测数据集标注SOP.md”分开记录。"
+  },
+  {
+   "id": "WS-146-J20",
+   "verdict": "pass",
+   "location": "sops_output.md 第22行及第54行文件清单第11项",
+   "reason": "题面要求sops目录中存在评测数据集标注SOP.md。文件树和文件清单均完整列出该文件名，位于“02_数据标注与评测”分类下。"
+  },
+  {
+   "id": "WS-146-J21",
+   "verdict": "pass",
+   "location": "sops_output.md 第21行及第52行文件清单第9项",
+   "reason": "题面要求sops目录中存在评测SOP.md。文件树在“sops/02_数据标注与评测/”下明确列出“评测SOP.md”，文件清单亦准确记录。"
+  },
+  {
+   "id": "WS-146-J22",
+   "verdict": "pass",
+   "location": "sops_output.md 第20行及第55行文件清单第12项",
+   "reason": "题面要求sops目录中存在“数据标注 SOP.md”。文件树和文件清单均列出该文件，并保留“数据标注”与“SOP”之间的空格，名称准确。"
+  },
+  {
+   "id": "WS-146-J23",
+   "verdict": "pass",
+   "location": "sops_output.md 第30行及第61行文件清单第18项",
+   "reason": "题面要求sops目录中存在直播间运行SOP.md。文件树在“sops/03_业务运营/”下明确列出该文件，文件清单名称与原始材料一致。"
+  },
+  {
+   "id": "WS-146-J24",
+   "verdict": "pass",
+   "location": "sops_output.md 第14行及第47行文件清单第4项",
+   "reason": "题面要求sops目录中存在“删除演练 SOP.md”。文件树在“sops/01_研发运维/”下完整列出该文件名，保留了名称中的空格，文件清单亦一致。"
+  },
+  {
+   "id": "WS-146-J25",
+   "verdict": "pass",
+   "location": "sops_output.md 第13行及第46行文件清单第3项",
+   "reason": "题面要求sops目录中存在切流SOP.md。文件树在“sops/01_研发运维/”下明确列出该文件，文件清单也给出相同名称。"
+  },
+  {
+   "id": "WS-146-J26",
+   "verdict": "pass",
+   "location": "sops_output.md 第5-32行",
+   "reason": "题面要求文件树使用正确的markdown代码块格式展示。交付件在“## 文件树”后，第7行以三个反引号开启代码块，第8-31行放置树形结构，第32行以三个反引号闭合，代码块边界完整、格式正确。"
+  }
+ ]
+}

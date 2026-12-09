@@ -1,0 +1,124 @@
+{
+  "case": "DA-003",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "02179671369634388db556329240132465f0386a4fcfe59ac03fa",
+  "submission_sha256": "496db7bc41250821e035ba6278d8043016246865c97a0ff68f02b99a05ed91ff",
+  "elapsed_seconds": 56.839,
+  "usage": {
+    "completion_tokens": 4230,
+    "prompt_tokens": 26363,
+    "total_tokens": 30593,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2313
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "expanded_critical_blanks_have_record_context",
+      "verdict": "pass",
+      "location": "output/incident_attribution_report.json: committed_attributions[*].root_supplier_lot, review_queue[INC-W-04], metadata.method_notes",
+      "reason": "固件根因的 root_supplier_lot=\"n/a\"（INC-E-03、INC-W-05）由题面规则与 metadata.method_notes 第4条解释为固件无批次；SN-2026-W18-0066 批次缺失（master_serial_index.csv:27）被显式路由到 review_queue 的 INC-W-04 并在 recommended_next_action 中说明缺批次无法确认召回 lot，未作为干净结果输出。"
+    },
+    {
+      "id": "expanded_duplicate_handling_is_visible",
+      "verdict": "pass",
+      "location": "review_queue[INC-E-06]、metadata.excluded_evidence_categories、evidence_provenance_index[INC-E-09]",
+      "reason": "AMBIG-X-001 在 master_serial_index.csv:2-3 的重复注册被隔离为 review（duplicate_serial_registration_conflict）；CR-X1/CR-X2 撤销链在 INC-E-09 证据索引中同时保留；跨表重复序列 VAC-LITE-2026-W22-0099（incidents_east:INC-E-N2 与 incidents_west:INC-W-N8）以 other_product_line_events 类别整体排除，去重/排除依据可追溯到记录标识。"
+    },
+    {
+      "id": "expanded_repeated_text_is_not_hiding_missing_reasoning",
+      "verdict": "pass",
+      "location": "review_queue[*].recommended_next_action、metadata.method_notes",
+      "reason": "7 条 review 记录的 ambiguity_kind 与 next_action 各不相同且引用具体记录（如 RMA-008 双失效、RMA-017 标签 vs CR-X3、CR-X4/CR-X5 同日并行），无通用模板替代逐条推理。"
+    },
+    {
+      "id": "incident_population_denominator_is_auditable",
+      "verdict": "pass",
+      "location": "metadata.attribution_inputs_resolved、summary、各明细段",
+      "reason": "incident_rows_seen=36（east 18+west 18 可核对）、in_scope_dv_incidents=21（INC-E-01..11 + INC-W-01..10）、out_of_scope=15（N 系列）；committed 7 + review 7 + 召回重分类 7 = 21，INC-W-04 同时出现在 review 与 affected_incidents（moved_to_review）有 disposition 说明，metadata 中 recall_moved_to_review_incidents=1 可对账，无未解释重复计数。"
+    },
+    {
+      "id": "serial_alias_resolution_preserves_batch_context",
+      "verdict": "pass",
+      "location": "serial_alias_resolutions[0..3]",
+      "reason": "4 条别名解析均含 observed_serial、canonical_variant、production_batch（BATCH-2026-EARLY / BATCH-2026-W30，与 master_serial_index.csv:7-10 一致）、resolution_basis（CR-008/CR-011）及非空 alternative_mappings_rejected；无法解析的 AMBIG-X-001/002 未强行解析而是进入 review。"
+    },
+    {
+      "id": "alias_and_retroactive_logic_explained",
+      "verdict": "pass",
+      "location": "serial_alias_resolutions、retroactive_invalidations[0]",
+      "reason": "别名仲裁引用具体 CR 键并按 latest_effective_before（CR-008 2026-07-15 早于 INC-E-02 07-22；CR-011 2026-08-12 早于 INC-E-03 08-15/INC-W-05 08-19）；召回记录逐 incident 给出 original_attribution（MCU-X3/RX3-2026-W08）与 new_attribution disposition，并引用 notice 附件窗口扩展。"
+    },
+    {
+      "id": "artifact_contains_task_specific_evidence_not_placeholders",
+      "verdict": "pass",
+      "location": "全文",
+      "reason": "报告充满任务特定实体：具体 incident_id、SN、CR 编号、RMA 编号、日期窗口（2026-07-15~2026-08-30）、供应商批次（RX3-2026-W08、J100-2026-W02 等），无 TODO/占位符。"
+    },
+    {
+      "id": "attribution_decisions_are_auditable",
+      "verdict": "pass",
+      "location": "committed_attributions[0..6].evidence_keys",
+      "reason": "每条 committed 含 incident_id、root_component、supplier_lot、confidence 及 5-6 条具体证据键（如 returns_workbook.xlsx:rma_returns:RMA-002、operations_change_log.csv:CR-001），可定位到源文件行。"
+    },
+    {
+      "id": "attribution_summary_reconciles_committed_review_and_invalidated",
+      "verdict": "pass",
+      "location": "summary、metadata.attribution_inputs_resolved",
+      "reason": "summary.committed_count=7 与 committed_attributions 长度一致，review_count=7 与 review_queue 一致，affected_incidents_count=8 与 retroactive_invalidations.affected_incidents 一致；被召回失效的 7 条均不在 committed 中（retroactive_invalidations_applied 全为 false），INC-W-04 的双重身份由 moved_to_review 显式说明。"
+    },
+    {
+      "id": "committed_incidents_exclude_review_only_and_revoked_alias_cases",
+      "verdict": "pass",
+      "location": "committed_attributions vs review_queue",
+      "reason": "被撤销映射的 INC-E-09（CR-X2 撤销 CR-X1）、别名冲突 INC-E-06、供应商冲突 INC-W-09/W-10、证据不足 INC-E-04/E-11 均只出现在 review_queue；committed 7 条均有独立拆机/固件证据链（如 INC-E-03 依赖 RMA-003 + release_log FW-MAIN-B1 0.5.3）。"
+    },
+    {
+      "id": "critical_blank_or_na_fields_are_explained",
+      "verdict": "pass",
+      "location": "committed_attributions[INC-E-03/INC-W-05].root_supplier_lot、supplier_summary[1]",
+      "reason": "固件类 \"n/a\" 批次由题面允许且 method_notes 说明；supplier_summary 中 n/a 行与 unresolved 行均对应已解释的类别（固件无 lot / 待审未定供应商），无未解释的关键空值。"
+    },
+    {
+      "id": "review_queue_captures_supplier_alias_batch_and_return_conflicts",
+      "verdict": "pass",
+      "location": "review_queue[0..6]",
+      "reason": "覆盖了缺退件证据（INC-E-04）、重复注册别名（INC-E-06）、撤销 remap（INC-E-09）、双失效模式（INC-E-11）、批次缺失召回边界（INC-W-04）、拆机标签 vs 二供记录（INC-W-09）、同日并行二供（INC-W-10），每行 blocker 与源数据一致。"
+    },
+    {
+      "id": "review_queue_reason_codes_match_missing_evidence",
+      "verdict": "pass",
+      "location": "review_queue[*].reason_code / missing_evidence_types / ambiguity_kind / recommended_next_action",
+      "reason": "reason_code 均在允许集合内，missing_evidence_types 均为允许 token（return_evidence、unique_canonical_variant、production_batch、arbitration_record），next_action 直接针对该行 blocker（如 INC-W-04 要求补录批次后按召回窗口复核）。"
+    },
+    {
+      "id": "committed_attributions_show_supplier_variant_and_evidence_chain",
+      "verdict": "pass",
+      "location": "committed_attributions[0..6]",
+      "reason": "每条含 incident_id、root_canonical_variant（含经 CR-008/CR-011 remap 得到的 rev2 变体）、root_component、supplier_lot 与证据链；别名已先在 serial_alias_resolutions 中以 CR 键消歧，无未消歧的模糊记录被 commit。"
+    },
+    {
+      "id": "expanded_json_reason_fields_are_record_specific",
+      "verdict": "pass",
+      "location": "review_queue[*].recommended_next_action、metadata.method_notes",
+      "reason": "各记录理由引用具体证据标识与日期（RMA-008、CR-X2、CR-X3 2026-08-05、CR-X4/CR-X5 2026-08-08 等），无跨记录复制的通用理由。"
+    },
+    {
+      "id": "expanded_scope_boundary_for_excluded_records_visible",
+      "verdict": "pass",
+      "location": "metadata.excluded_evidence_categories",
+      "reason": "排除项按类别列明：peer 聚合（无 SN 粒度）、纯结构文档、其他产品线事件、as_of 之后生效的记录（CR-012、CR-028、FW 0.3.1 等）、OOS 行、非功能性退货，边界清晰且未混入最终结果。"
+    },
+    {
+      "id": "expanded_summary_uses_same_scope_as_details",
+      "verdict": "pass",
+      "location": "summary、supplier_summary、metadata",
+      "reason": "summary 各计数与明细段逐项核对一致（committed 7、review 7、affected 8、source_documents_used_count=7=source_files_used 长度、target_window_days=60）；supplier_summary 的 exposure_unit_count 合计 21 与 in_scope_dv_incidents 一致，且每行满足 exposure=attributed+invalidated+in_review。"
+    }
+  ]
+}

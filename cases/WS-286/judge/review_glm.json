@@ -1,0 +1,50 @@
+{
+  "case": "WS-286",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "WS-286-J02",
+      "verdict": "evidence_error",
+      "location": "EntityIntegrationTest_Suite.txt 第18-41行文件清单及 FILE 1/6、FILE 2/6 段；第614行后内容被截断",
+      "reason": "题面要求代码包含基类+5个差异化测试类共6个文件。交付件清单（第18-28行）列出6个文件且 FILE 1/6（基类，第38-475行）与 FILE 2/6（第477-604行）完整可见，但 FILE 3/6~6/6 的源码因材料截断无法核实其是否完整存在；《测试重构说明.txt》第五节虽有各文件用例描述，但不能替代对 Suite 文件本身完整性的验证，故证据不足。"
+    },
+    {
+      "id": "WS-286-J07",
+      "verdict": "fail",
+      "location": "《测试重构说明.txt》5.2节（第133-148行）；EntityIntegrationTest_Suite.txt FILE 3/6 起始段（第606行起，内容截断）",
+      "reason": "评分点要求边界值类包含空名称、最大长度名称、超长名称、ID为0、超大ID、特殊字符共6个用例。交付的边界值类（对应 IntegrationTest_2，映射见说明第七节）用例清单含空名称（blankNamesAreRejected）、最大长度（namesAtBoundaryLengthsAreAccepted，255）、超长名称（nameOneCharacterBeyondMaximumIsRejected，256）、超大ID（idAtNumericUpperBoundReturnsNotFound，Long.MAX_VALUE），但清单中无『ID为0』用例，特殊字符用例（sqlMetacharactersAreStoredAsPlainText）被归入异常场景类而非边界值类，6项要求缺2项，不满足。"
+    },
+    {
+      "id": "WS-286-J08",
+      "verdict": "fail",
+      "location": "《测试重构说明.txt》5.3节（第150-166行）",
+      "reason": "评分点要求异常场景类包含不存在ID查询、无效JSON、缺必填字段、非法状态、重复删除、更新不存在、缺Content-Type共7个用例。交付的异常类用例（第153-165行）覆盖不存在ID（unknownIdReturnsNotFound）、无效JSON、缺必填字段、更新不存在（updateUnknownIdReturnsNotFound），但『非法状态』用例（statusOutsideEnumIsRejected）被归入边界值类（5.2节），『缺Content-Type』仅有 wrongContentTypeReturnsUnsupportedMediaType（错误类型415）而非缺失，『重复删除』仅有 deleteUnknownIdReturnsNotFound（删除不存在ID）而非对同一实体重复删除，7项要求至少缺2-3项，不满足。"
+    },
+    {
+      "id": "WS-286-J14",
+      "verdict": "fail",
+      "location": "《测试重构说明.txt》5.5节第190行（collectionSizeTracksCreatedRows）",
+      "reason": "评分点要求数据一致性类的计数测试验证『创建N个后总数增加N，删除后恢复原值』。交付中该用例描述为『新增 3 条，集合恰好增加 3 条』，仅验证创建后计数增加，未包含删除后计数恢复原值的断言，要求只满足一半，判不通过。"
+    },
+    {
+      "id": "WS-286-J16",
+      "verdict": "pass",
+      "location": "EntityIntegrationTest_Suite.txt FILE 1/6 基类第269-274行 execute() 及第362-421行 createEntity/fetchEntity/fetchAll/updateEntity/deleteEntity",
+      "reason": "题面要求实现超时断言。基类中 execute(RequestSpec)（第269-274行）用 assertTimeoutPreemptively(REQUEST_TIMEOUT=5s) 包裹每次 mockMvc.perform；createEntity（第366行）、fetchEntity（第378行）、fetchAll（第388/398行）、updateEntity（第409行）、deleteEntity（第417行）五个通用CRUD方法均经由 execute() 发起请求，即每个方法都带响应时间（超时）断言，满足要求。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 1568,
+    "prompt_tokens": 18126,
+    "total_tokens": 19694,
+    "prompt_tokens_details": {
+      "cached_tokens": 17408
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 678
+    }
+  },
+  "elapsed_seconds": 23.548,
+  "attempts": []
+}

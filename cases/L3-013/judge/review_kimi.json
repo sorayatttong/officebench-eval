@@ -1,0 +1,26 @@
+{
+  "case": "L3-013",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "items": [
+    {
+      "id": "L3-013-R01",
+      "verdict": "evidence_error",
+      "location": "交付工作簿各工作表：Vendor Register!A2:F6、Requirements Scoring!B2:B16、Price Normalization!C2:C6、Conflict-of-Interest Log!B2:B6、Debrief Register!D2:D6、Publication Style Guide!A2:E20；以及内容提取未覆盖的工作簿级元数据（工作簿 sheet 顺序、定义名称、数据验证、超链接、字体）",
+      "reason": "可核实的部分：工作表按 Evaluation Summary、Vendor Register、Requirements Scoring、Price Normalization、Conflict-of-Interest Log、Award Recommendation、Debrief Register、Data Validation Guide、Publication Style Guide、Appendix Index 排列，未出现 DRAFT/PRIVATE/INTERNAL/scratch/legal hold 等内部表；修正项已全部落实（Vendor Register!A4=VND-003、B4=Northstar Analytics、Conflict-of-Interest Log!D2=Leah Moore、Price Normalization!C4=1204000、各表状态列为 Responsive）；Price Normalization 价格为 $#,##0，Requirements Scoring!E 列为 0%，各表表头填充为 4F2D7F。但题面的多项关键非文本要求无法由现有证据判定：(1) 定义名称 VendorIDs 是否指向 'Vendor Register'!$A$2:$A$6，证据中未列出任何 defined names；(2) Requirements Scoring!B2:B16 与 Conflict-of-Interest Log!B2:B6 是否实际挂载 =VendorIDs 数据验证，证据中无数据验证记录；(3) Debrief Register!D2:D6 是否为 mailto: 超链接，证据仅显示单元格文本为邮箱，未见超链接信息；(4) 各公共表是否冻结首行、是否启用 autofilter，证据未提供；(5) 表头字体是否为白色加粗 Aptos、正文是否为 Aptos，证据仅有填充色与数字格式；(6) 各工作表标签页颜色是否与 Publication Style Guide 中 SG-10 至 SG-19 定义一致，证据未列出 tab color；(7) 公式是否按重建后的引用正确（如 Award Recommendation!D2 的 SUMIF、E2 的 INDEX/MATCH），证据仅给出公式文本，未给计算值。上述均为题面明确要求，证据不足，无法判定 pass 或 fail。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 530,
+    "prompt_tokens": 11705,
+    "total_tokens": 12235,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "elapsed_seconds": 4.47,
+  "attempts": []
+}

@@ -1,0 +1,33 @@
+{
+  "status": "pass",
+  "checks": [
+    {
+      "rule": "S01",
+      "source": "题面：抽象基类；五个原材料 IntegrationTest_*.java",
+      "evidence": "EntityIntegrationTest_Suite.txt 抽象基类声明",
+      "expected": "唯一 abstract class BaseEntityIntegrationTest",
+      "actual": [
+        [
+          "abstract",
+          ""
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "题面：基类由 5 个差异化测试类引用",
+      "evidence": "EntityIntegrationTest_Suite.txt 直接子类",
+      "expected": 5,
+      "actual": [
+        "EntityBoundaryValueIntegrationTest",
+        "EntityConcurrencyIntegrationTest",
+        "EntityDataConsistencyIntegrationTest",
+        "EntityExceptionIntegrationTest",
+        "EntityHappyPathIntegrationTest"
+      ],
+      "verdict": "pass"
+    }
+  ],
+  "detail": null
+}

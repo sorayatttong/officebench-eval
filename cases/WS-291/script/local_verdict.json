@@ -1,0 +1,47 @@
+{
+  "status": "pass",
+  "checks": [
+    {
+      "rule": "S01-来源年度合计",
+      "source": "旗舰店年度广告投入计划表.xlsx!Sheet1 B:G；只核源计划款项与目标并区分万元",
+      "evidence": "旗舰店年度运营执行方案.xlsx 计划对照表行47 销售指标(元)",
+      "expected": "2241000.0",
+      "actual": "2241000",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01-来源年度合计",
+      "source": "旗舰店年度广告投入计划表.xlsx!Sheet1 B:G；只核源计划款项与目标并区分万元",
+      "evidence": "旗舰店年度运营执行方案.xlsx 计划对照表行48 广告总预算(元)",
+      "expected": "366000.0",
+      "actual": "366000",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01-来源年度合计",
+      "source": "旗舰店年度广告投入计划表.xlsx!Sheet1 B:G；只核源计划款项与目标并区分万元",
+      "evidence": "旗舰店年度运营执行方案.xlsx 计划对照表行50 直通车(元)",
+      "expected": "252000.0",
+      "actual": "252000",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01-来源年度合计",
+      "source": "旗舰店年度广告投入计划表.xlsx!Sheet1 B:G；只核源计划款项与目标并区分万元",
+      "evidence": "旗舰店年度运营执行方案.xlsx 计划对照表行51 淘宝客(元)",
+      "expected": "84000.0",
+      "actual": "84000",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01-来源年度合计",
+      "source": "旗舰店年度广告投入计划表.xlsx!Sheet1 B:G；只核源计划款项与目标并区分万元",
+      "evidence": "旗舰店年度运营执行方案.xlsx 计划对照表行52 钻展(元)",
+      "expected": "30000.0",
+      "actual": "30000",
+      "verdict": "pass"
+    }
+  ],
+  "unevaluated": [],
+  "detail": "旧版要求执行方案逐月照抄来源广告表，超出题面；仅核对答卷明确引用的源表五个年度合计，未评投放方案"
+}

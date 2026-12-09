@@ -1,0 +1,28 @@
+{
+  "case": "L4-064",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718513235a7468c13ae862cf181a1dbcac0db1f8298039a",
+  "submission_sha256": "e1a8caf1b39cb4878f3040d40b4de142ea71a16733835f33e6d72ad231971601",
+  "elapsed_seconds": 10.234,
+  "usage": {
+    "completion_tokens": 446,
+    "prompt_tokens": 3859,
+    "total_tokens": 4305,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L4-064-R01",
+      "verdict": "evidence_error",
+      "location": "交付目录 /root/submission；已提取的 docops_v2_l4_064_word_pdf_policy_exception_memo_public_appendix_memo.docx 第1—58段及 docops_v2_l4_064_word_pdf_policy_exception_memo_public_appendix_appendix.pdf 第1—2页；需核查实际 DOCX 的域代码、页眉、段落高亮、标题样式与分节/分页符，以及 PDF 书签和完整文本层。",
+      "reason": "现有文本证据能核对主要内容：memo 第16、24—25、37、42—50行列明四项例外及两个开放阻断项 EX-102、EX-131，状态、负责人、到期日等与 policy_exception_log.xlsx 的 Exception Log 第2—5行一致；memo 第33—34、40、45、55—58行及 PDF 第1—2页将公开范围限定为 EX-102、EX-118、EX-131，PDF 提取文本未见 EX-144 或内部法律策略、补偿性控制细节。但仍有多项明确要求无法由文本提取判定：题面要求写入 /root/submission/docops_v2_l4_064_word_pdf_policy_exception_memo_public_appendix_input.docx 和 public_policy_exception_appendix.pdf，而当前仅见不同文件名的 memo.docx 与 appendix.pdf，需确认是否另有指定文件；memo 第7—12行只是目录样式文本，不能证明已用真实 TOC 域替换手工占位符；未见页眉中精确文本“Open blocking exceptions: 2”；第24—25段的两个阻断例外段落是否实际高亮、原 DOCX 标题结构及 Appendix A 前的分节/分页符是否保留均无证据；PDF 是否重建书签也未提供。需补充实际交付文件清单及 DOCX 结构/格式和 PDF 书签检查证据后才能判定。"
+    }
+  ]
+}

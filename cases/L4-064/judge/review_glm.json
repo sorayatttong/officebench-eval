@@ -1,0 +1,26 @@
+{
+  "case": "L4-064",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "L4-064-R01",
+      "verdict": "fail",
+      "location": "/root/submission/ 交付文件名",
+      "reason": "题面明确要求输出文件名为 docops_v2_l4_064_word_pdf_policy_exception_memo_public_appendix_input.docx 与 public_policy_exception_appendix.pdf，但交付件实际命名为 docops_v2_l4_064_word_pdf_policy_exception_memo_public_appendix_memo.docx 和 docops_v2_l4_064_word_pdf_policy_exception_memo_public_appendix_appendix.pdf，两个文件名均与题面指定名称不符，属于改错交付对象。内容层面基本正确（备忘录含 Scope/Release Matrix/Exception Register/Appendix A，阻塞数 2 与日志一致，公开 PDF 仅含 EX-102/EX-118/EX-131，排除 EX-144 与内部法律策略，DOCX 与 PDF 异常 ID 一致），但文件名不符已构成明确要求未落实。此外，提取文本中第 7-12 行 'Contents' 为静态目录文本，无法证明已替换为真实 TOC 域；页眉 'Open blocking exceptions: 2' 与两段阻塞异常的高亮也无法从提取内容证实，但仅凭文件名错误即可判 fail。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 484,
+    "prompt_tokens": 3949,
+    "total_tokens": 4433,
+    "prompt_tokens_details": {
+      "cached_tokens": 3840
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 210
+    }
+  },
+  "elapsed_seconds": 8.33,
+  "attempts": []
+}

@@ -1,0 +1,28 @@
+{
+  "status": "pass",
+  "log": "....                                                                     [100%]\n- generated xml file: <replay>/result.xml -\n4 passed in 2.22s\n",
+  "checks": [
+    {
+      "name": "test_output_exists_and_is_pptx",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_content_tables_notes_and_privacy",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_style",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_source_artifact_was_not_modified",
+      "verdict": "pass",
+      "detail": ""
+    }
+  ],
+  "native_assertion_bundle": true,
+  "detail": "原版验证器 4 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+}

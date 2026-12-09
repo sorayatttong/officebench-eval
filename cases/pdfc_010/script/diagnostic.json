@@ -1,0 +1,18 @@
+{
+  "id": "pdfc_010",
+  "group": "docops",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/pdfc_010_theme_and_align_callout_boxes_seed.pdf": "8e8b15f2062d70c2bc5918a7f237d1de6984ffc33773fea719e088db872cf53f"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 0,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 3.103
+}

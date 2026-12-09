@@ -1,0 +1,18 @@
+{
+  "id": "WS-055",
+  "group": "workspace",
+  "scene": "智能写作",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "产品侧校验清单及待办事项汇总.doc": "0e8bb06e6a98c012bcd78d4507bb38061f128eedf7fd259f71c801e6e3403830"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked",
+  "passed": 1,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 0.289
+}

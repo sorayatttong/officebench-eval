@@ -1,0 +1,49 @@
+{
+  "status": "pass",
+  "checks": [
+    {
+      "rule": "S01",
+      "source": "交互文档 6/8/10/13 第14行",
+      "evidence": "整合数据交互报告.txt 页面加载",
+      "expected": "<1000ms",
+      "actual": [
+        [
+          15,
+          "<",
+          1000
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "交互文档 6/8/10/13 第15行",
+      "evidence": "整合数据交互报告.txt 操作反馈",
+      "expected": "<200ms",
+      "actual": [
+        [
+          15,
+          "<",
+          200
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "交互文档 6/8/10/13 第16行",
+      "evidence": "整合数据交互报告.txt 页面更新",
+      "expected": "<500ms",
+      "actual": [
+        [
+          15,
+          "<",
+          500
+        ]
+      ],
+      "verdict": "pass"
+    }
+  ],
+  "unevaluated": [],
+  "detail": ""
+}

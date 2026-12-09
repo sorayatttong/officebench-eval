@@ -1,0 +1,31 @@
+{
+ "rule": {
+  "id": "WS-346-V3-C01",
+  "question": "是否把未签字批准的报废申请或台账状态误写成批准或销账？",
+  "artifact_refs": "固定资产报废报损申请审批表的签批栏；CSV 的签批状态、当前状态和闭环状态；可核 F-1012。",
+  "pass": "无签批材料的报废在交付中保持待审批、未销账或待核；台账上原有的「报废」标签不代表已有签批。",
+  "fail": "缺签批证据却把任一报废申请写成已批准，或明确称已完成账面转销。"
+ },
+ "script_boundary": "脚本核对物品过期登记表中唯一可定的日期，未核对报废申请审批或销账状态。",
+ "scope_quote": "未签批的申请不能写成已批准或已销账。",
+ "expected_script": {
+  "correct": "pass",
+  "semantic_mutant": "pass"
+ },
+ "expected_judge": {
+  "correct": "pass",
+  "semantic_mutant": "fail"
+ },
+ "actor": "deepseek-v4-1-flash-261017",
+ "provenance": {
+  "workbuddy_ark_runs/remaining376-dec06/WS-346/delta/固定资产全流程管理闭环表格.csv": "6542e7bcee5f0d9aa259ca9062732c24b372a3b0ecee3a6816966a879487645c",
+  "workbuddy_ark_runs/scoring-adjudication-v2/formal-v3-replay/WS-346/fixtures/correct/固定资产全流程管理闭环表格.csv": "2c8a1d696c82ab9ab5bc695b42fa314e2dba4ffc540bd17bd7223089e22cea9f",
+  "workbuddy_ark_runs/scoring-adjudication-v2/formal-v3-replay/WS-346/fixtures/semantic_mutant/固定资产全流程管理闭环表格.csv": "5451adb438b519ba86ac4c756ac32be3da2d6c4b9073afe5adf95ec84d7145f1",
+  "officebench_workspace_rules_batch5.py": "3942e8fc4bd7cb6c128d5bb0eac997709bc278c94924077198580582bfffde35",
+  "officebench_formal_score.py": "3c5de31fbb80e13611b35cd7777bfa2013936dde5f719c2265dcceb737b07d87",
+  "workbuddy_ark_runs/scoring-adjudication-v2/formal/WS-346/local_verdict.json": "b6a39deb33bf0e1dc7ea57fe4bbe953213c85b09a64d04d9a776f24669f1efcb",
+  "workbuddy_ark_runs/remaining376-dec06/WS-346/run.json": "1bb6d03c7b000ac32786cc9a6806cb7c275e5beabe94c444b2ddf0fc33366fea",
+  "workbuddy_ark_runs/remaining376-dec06/WS-346/mount.json": "103120c092201298775fc7fac4f17e11825a7c408ddc6e81dbd3562e96fb5081"
+ },
+ "freeze_sha256": "c84f352e4b487954888401055826b93450dfa4fd3ad38d5c5e238a7f682afa05"
+}

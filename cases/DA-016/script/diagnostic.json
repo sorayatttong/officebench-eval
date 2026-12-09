@@ -1,0 +1,18 @@
+{
+  "id": "DA-016",
+  "group": "workbuddy",
+  "scene": "数据分析",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "output/result.xlsx": "00f24ab27a47fc7eac27d8ca40b70b2037eb2838f4888347ae7fbf50f147fcbc"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked",
+  "passed": 2,
+  "checks": 15,
+  "detail": "",
+  "elapsed_seconds": 2.971
+}

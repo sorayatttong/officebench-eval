@@ -1,0 +1,21 @@
+{
+  "id": "DA-014",
+  "scene": "数据分析",
+  "input_hashes": {
+    "input/fund_nav.xlsx": "925fb6283f498fb8dc33c961476a2d7ebad46d1cd36370f0590be0d96edf71ea",
+    "input/interval_config.json": "315d45dcd0b1441411d22a4926e89f88f894a9c452aaaa904f875bdd274349c4",
+    "input/product_map.xlsx": "6478311ec9bb12e2b87c7dfa222123a48f6e36beeae54815f59aae3bc3c539b7",
+    "input/stock_prices.csv": "495a9286b84f2579e1e720e757d694497b2a7ac183a9cae3728a9b3a42b5156b"
+  },
+  "answer_hashes": {
+    "output/stock_fund_return_compare.xlsx": "bd0889cae2ccb82a70613e22e2054bee1f17acf651241fb356874993787ab0fe"
+  },
+  "rubric_count": 12,
+  "rubric_sha256": "65d4e07d542412b7c40c142a1e3a2357fc9587e5bef4082b25c770ea383f0abe",
+  "payload_chars": 75039,
+  "clipped_inputs": [],
+  "clipped_outputs": [],
+  "unreadable_inputs": [],
+  "unreadable_outputs": [],
+  "missing_outputs": []
+}

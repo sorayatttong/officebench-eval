@@ -1,0 +1,28 @@
+{
+  "case": "pdf_004",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718251251f513ed7fef0849b399d81a53a07056178b3e4e",
+  "submission_sha256": "1070d625364eeffb5be8c8e09d4ecd0e7d0e3774bcfe0ef127689f52775ac1ab",
+  "elapsed_seconds": 5.576,
+  "usage": {
+    "completion_tokens": 112,
+    "prompt_tokens": 1263,
+    "total_tokens": 1375,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pdf_004-R01",
+      "verdict": "pass",
+      "location": "/root/submission/pdf_004_audit_pages_reorder_seed.pdf 第1-4页",
+      "reason": "交付PDF页序为第1页1. Scope、第2页2. Findings、第3页3. Recommendations、第4页4. Appendix，符合题面要求的 Scope -> Findings -> Recommendations -> Appendix 顺序；各页正文与原始材料逐页一致，仅完成重排，未改动其他内容。"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "case": "word_003",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967185042532a51c224ea338a1d4ed46bbd1d2016cace78d5",
+  "submission_sha256": "5767d221533475025716d279ba9ec1afd371c0348023a70f81dfb56f4d7b4781",
+  "elapsed_seconds": 2.966,
+  "usage": {
+    "completion_tokens": 127,
+    "prompt_tokens": 1508,
+    "total_tokens": 1635,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "word_003-R01",
+      "verdict": "pass",
+      "location": "/root/submission/word_003_client_letter_editing_seed.docx 第6行（Draft opening）与第10行（Draft ask）",
+      "reason": "两处指定段落均已改写为专业、得体的客户沟通措辞，保留了原事实（上周四到期的文件、缺失的变更单/安装日历/停业窗口清单）与紧迫性（要求今日发送），其余段落（Background、Key facts、Closing note等）未改动，符合仅限文本编辑的范围要求。"
+    }
+  ]
+}

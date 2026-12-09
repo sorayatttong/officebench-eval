@@ -1,0 +1,28 @@
+{
+  "case": "L3-008",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718373527bcd9e2286c8e630eb6bd21bb14e8ed8fba9439",
+  "submission_sha256": "56779e5c3b88a2d008ff5db20302ffdc176aab995ddd6265f81f8276ae79c21f",
+  "elapsed_seconds": 13.413,
+  "usage": {
+    "completion_tokens": 347,
+    "prompt_tokens": 4800,
+    "total_tokens": 5147,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L3-008-R01",
+      "verdict": "evidence_error",
+      "location": "交付文件 /root/submission/docops_v2_l3_008_docx_mobility_board_packet_release_output.docx 的文本提取第1-90行；原题要求位于原题 Single-Document Workflow Instruction 与 Output Requirements",
+      "reason": "文本证据可核对部分内容：交付件第14、19、21、23、26、28、30、37行的章节顺序符合题面；第40-90行呈现了七类表格数据，预算第57-64行的差额计算及合计与原始材料一致；第15-17、31-36行保留了6.4英里、42个路缘管理区、14个TSP交叉口、9场快闪、3场线上简报及多语言大字版信息，且提取文本未出现要求删除的内部标记或敏感备注。但原题还要求“Keep a real Word TOC field after the title”“Move Appendix A - Public Contact Directory to a new page”“Normalize the release header to Northbank Mobility Pilot | Public Board Packet 2026-11-04 and include a page-number footer”，并要求保留原生Word表格结构。现有纯文本提取无法确认第4-12行目录是否为真实TOC域、第37行附录是否实际另起一页、页眉是否精确规范化及是否存在页码页脚，也无法确认第40-90行数据是否位于原生Word表格中。缺少该docx的域代码、分页符/分节符、页眉页脚及表格XML或相应版式结构证据，故不能判定整个工作流通过。"
+    }
+  ]
+}

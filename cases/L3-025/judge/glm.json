@@ -1,0 +1,28 @@
+{
+ "case": "L3-025",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "021796716231848a5f7f353bde1da5db62ca0b3bf37282ed17b9d",
+ "submission_sha256": "0060af3ecbd4831b11651244b2e3ed15533dbc8c2ecda8139ac9148e1644db55",
+ "elapsed_seconds": 7.0,
+ "usage": {
+  "completion_tokens": 236,
+  "prompt_tokens": 4520,
+  "total_tokens": 4756,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 34
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "L3-025-J01",
+   "verdict": "pass",
+   "location": "交付件第3页表3（Corrected Incident Timeline）、第4页表3（Affected Services Matrix）、第5页表3、第6页表3、第7页清单",
+   "reason": "交付叙述与题面规定的公开口径一致：更正后的事实（CivicHelp Chatbot v2.2、1,240 sessions、2026-04-02 首次公告、Jules Renner、Contained）在时间线、影响矩阵、控制、透明度登记和清单各页均一致使用，未在任何页面沿用已更正的旧事实（v2.1-beta、2,900、2026-04-03、Jules Ren、Containted 均未出现），也未将未经证实的归因或状态写成既定结论；第7页清单明确以已确认口径陈述更正已应用。"
+  }
+ ]
+}

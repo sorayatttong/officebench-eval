@@ -1,0 +1,28 @@
+{
+  "case": "wordwf_002",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718447643ed95513e461b85a83ff8b942ff8c8617f275f4",
+  "submission_sha256": "8b0703cd30bd8f250505393bad3d1524fc1020677f1b0e2a50072b2c527173b3",
+  "elapsed_seconds": 4.35,
+  "usage": {
+    "completion_tokens": 233,
+    "prompt_tokens": 1207,
+    "total_tokens": 1440,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 45
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "wordwf_002-R01",
+      "verdict": "pass",
+      "location": "/root/submission/wordwf_002_policy_manual_resection_and_numbering_seed.docx 全文（第1-21行）",
+      "reason": "交付件已移除全部 Draft: 前缀（第1、5-6、8-9、11-12、14-15、21-22行原文中的前缀均不再出现）；章节标题 Policy Scope、Safety Procedures、Incident Reporting、Appendix A - Forms 与原文完全一致且顺序恢复为正文在前、附录在后；占位符 TOC 已替换为含页码的真实目录（第2-5行，附录显示第3页，与另起一页一致）；表格值 A-1 | Incident log、A-2 | Supervisor review 保持不变；Obsolete Draft Notes 草稿节已删除。"
+    }
+  ]
+}

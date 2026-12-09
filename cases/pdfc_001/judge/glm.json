@@ -1,0 +1,28 @@
+{
+  "case": "pdfc_001",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967183253909f692f7ff6be1138110b3bb1f50bdb067d0e95",
+  "submission_sha256": "af787a4e73294d918bf42b83abe0048f2639789bc01f6aa78a29c25e2846c13f",
+  "elapsed_seconds": 8.149,
+  "usage": {
+    "completion_tokens": 160,
+    "prompt_tokens": 1087,
+    "total_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 13
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pdfc_001-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/pdfc_001_payment_conflict_highlight_seed.pdf 第1页全文",
+      "reason": "题面要求对第1页中构成付款时限矛盾的三行（Clause 4.1 的30天、Schedule B 的45天、Late payment fee 自第46天起）进行可视高亮且不改写文本。交付件文本与原文完全一致，可确认未改写文字，但文本提取无法反映高亮标注（annotation/背景色）是否存在及其覆盖范围，无法判定是否仅高亮了真正的冲突行。缺少交付PDF的标注对象或渲染样式信息。"
+    }
+  ]
+}

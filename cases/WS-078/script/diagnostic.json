@@ -1,0 +1,18 @@
+{
+  "id": "WS-078",
+  "group": "workspace",
+  "scene": "智能写作",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "公司节水节电管理规范手册.doc": "1dfb46c130320bca1b56c3e122939e0ded1a5c7392ed71aef3787bf5cdcd8a4f"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked",
+  "passed": 2,
+  "checks": 2,
+  "detail": null,
+  "elapsed_seconds": 0.153
+}

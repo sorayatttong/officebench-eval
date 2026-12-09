@@ -1,0 +1,22 @@
+{
+ "role": "candidate_overlap",
+ "rubrics": [
+  {
+   "id": "L4-063-R01",
+   "dimension": "准确性",
+   "use": "原要求复核｜与脚本重合诊断",
+   "question": "交付物是否落实原题明确要求：Create the final DOCX and PDF. Repair Word heading hierarchy and TOC, apply final headers/footers, highlight formatting exceptions, promote Data Processing and Service Level sections to Exhibit A/B, remove obsolete/internal Exhibit C material, and rebuild PDF bookmarks.；Word/PDF cross-document style repair with native TOC and PDF outline validation.；A final .docx agreement and .pdf exhibit packet saved to /root/submission.",
+   "pass_criteria": [
+    "在原题指定的对象和范围内完成明确要求的操作，结果与题面、原始材料一致。"
+   ],
+   "fail_criteria": [
+    "遗漏明确要求、改错对象或范围，或交付内容与原始材料冲突。"
+   ],
+   "basis": [
+    "Create the final DOCX and PDF. Repair Word heading hierarchy and TOC, apply final headers/footers, highlight formatting exceptions, promote Data Processing and Service Level sections to Exhibit A/B, remove obsolete/internal Exhibit C material, and rebuild PDF bookmarks.；Word/PDF cross-document style repair with native TOC and PDF outline validation.；A final .docx agreement and .pdf exhibit packet saved to /root/submission."
+   ]
+  }
+ ],
+ "clipped": [],
+ "missing": []
+}

@@ -1,0 +1,40 @@
+{
+  "case": "DW-006",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796553541771502581f8d00332242c2f23708347b5a8bfdcb6",
+  "submission_sha256": "3c299d11842f3ade54e3a2503366ca4ee9ec7e1dfe5d06fbe7d53e2be40f3bcf",
+  "elapsed_seconds": 11.653,
+  "usage": {
+    "completion_tokens": 537,
+    "prompt_tokens": 31910,
+    "total_tokens": 32447,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 101
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "operational_tips_are_evidence_grounded",
+      "verdict": "pass",
+      "location": "service_channel_daily_report.md「## 需要关注的运营提示」第1-8条（行96-103）",
+      "reason": "每条提示均引用具体工单号、可见状态/进展、due_at/first_response_at/last_responded_at 字段或排除/别名事实（如 TCK-CS-3116 alias 合并、TCK-CS-3113 等 first_response_at 为空、8 个 due_at 早于最新回填的工单逐一列出时间），时间先后方向与明细表一致，未引入未公开 SLA 违约结论或外部系统事实，并明确声明不推导罚分。"
+    },
+    {
+      "id": "report_sections_are_state_consistent",
+      "verdict": "pass",
+      "location": "service_channel_daily_report.md 今日总览（行17-37）、状态与进展摘要（行57-90）、明细审计表（行109-129）、排除与去重说明（行131-173）",
+      "reason": "各节对同一工单的状态/进展/latest_eligible_update 一致：如 TCK-CS-3101 各处均为 resolved/100、R-003，窗口外 R-004 仅作排除说明；TCK-CS-3116 alias 合并后末次取 R-046 reopened/70，与去重说明中 east-manual→east 合并描述一致；snapshot 窗口外状态均标注为未用于覆盖当日口径，无跨节矛盾。"
+    },
+    {
+      "id": "reader_ready_markdown_daily_report_style",
+      "verdict": "pass",
+      "location": "service_channel_daily_report.md 全文（行1-174）",
+      "reason": "报告为完整中文日报，按口径要求的章节层级组织（范围与数据来源、今日总览、分类汇总、状态与进展摘要、运营提示、明细审计表、排除与去重说明），使用清晰的标题、表格与编号列表，先总览后明细，正文无助手过程叙述、调试残留或未完成模板痕迹。"
+    }
+  ]
+}

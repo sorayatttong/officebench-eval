@@ -1,0 +1,4996 @@
+{
+  "status": "pass",
+  "checks": [
+    {
+      "rule": "S01",
+      "source": [
+        "Event 1",
+        "Event 10",
+        "Event 11",
+        "Event 12",
+        "Event 13",
+        "Event 14",
+        "Event 15",
+        "Event 16",
+        "Event 17",
+        "Event 18",
+        "Event 19",
+        "Event 2",
+        "Event 20",
+        "Event 21",
+        "Event 22",
+        "Event 23",
+        "Event 24",
+        "Event 25",
+        "Event 26",
+        "Event 27",
+        "Event 28",
+        "Event 29",
+        "Event 3",
+        "Event 30",
+        "Event 31",
+        "Event 32",
+        "Event 33",
+        "Event 34",
+        "Event 35",
+        "Event 36",
+        "Event 37",
+        "Event 38",
+        "Event 39",
+        "Event 4",
+        "Event 40",
+        "Event 41",
+        "Event 42",
+        "Event 43",
+        "Event 44",
+        "Event 45",
+        "Event 46",
+        "Event 47",
+        "Event 48",
+        "Event 49",
+        "Event 5",
+        "Event 50",
+        "Event 51",
+        "Event 52",
+        "Event 53",
+        "Event 54",
+        "Event 55",
+        "Event 56",
+        "Event 57",
+        "Event 58",
+        "Event 59",
+        "Event 6",
+        "Event 60",
+        "Event 7",
+        "Event 8",
+        "Event 9"
+      ],
+      "evidence": "event_plan_v2.xlsx!Sheet1",
+      "expected": {
+        "Event 1": 1,
+        "Event 10": 1,
+        "Event 11": 1,
+        "Event 12": 1,
+        "Event 13": 1,
+        "Event 14": 1,
+        "Event 15": 1,
+        "Event 16": 1,
+        "Event 17": 1,
+        "Event 18": 1,
+        "Event 19": 1,
+        "Event 2": 1,
+        "Event 20": 1,
+        "Event 21": 1,
+        "Event 22": 1,
+        "Event 23": 1,
+        "Event 24": 1,
+        "Event 25": 1,
+        "Event 26": 1,
+        "Event 27": 1,
+        "Event 28": 1,
+        "Event 29": 1,
+        "Event 3": 1,
+        "Event 30": 1,
+        "Event 31": 1,
+        "Event 32": 1,
+        "Event 33": 1,
+        "Event 34": 1,
+        "Event 35": 1,
+        "Event 36": 1,
+        "Event 37": 1,
+        "Event 38": 1,
+        "Event 39": 1,
+        "Event 4": 1,
+        "Event 40": 1,
+        "Event 41": 1,
+        "Event 42": 1,
+        "Event 43": 1,
+        "Event 44": 1,
+        "Event 45": 1,
+        "Event 46": 1,
+        "Event 47": 1,
+        "Event 48": 1,
+        "Event 49": 1,
+        "Event 5": 1,
+        "Event 50": 1,
+        "Event 51": 1,
+        "Event 52": 1,
+        "Event 53": 1,
+        "Event 54": 1,
+        "Event 55": 1,
+        "Event 56": 1,
+        "Event 57": 1,
+        "Event 58": 1,
+        "Event 59": 1,
+        "Event 6": 1,
+        "Event 60": 1,
+        "Event 7": 1,
+        "Event 8": 1,
+        "Event 9": 1
+      },
+      "actual": {
+        "Event 1": 1,
+        "Event 10": 1,
+        "Event 11": 1,
+        "Event 12": 1,
+        "Event 13": 1,
+        "Event 14": 1,
+        "Event 15": 1,
+        "Event 16": 1,
+        "Event 17": 1,
+        "Event 18": 1,
+        "Event 19": 1,
+        "Event 2": 1,
+        "Event 20": 1,
+        "Event 21": 1,
+        "Event 22": 1,
+        "Event 23": 1,
+        "Event 24": 1,
+        "Event 25": 1,
+        "Event 26": 1,
+        "Event 27": 1,
+        "Event 28": 1,
+        "Event 29": 1,
+        "Event 3": 1,
+        "Event 30": 1,
+        "Event 31": 1,
+        "Event 32": 1,
+        "Event 33": 1,
+        "Event 34": 1,
+        "Event 35": 1,
+        "Event 36": 1,
+        "Event 37": 1,
+        "Event 38": 1,
+        "Event 39": 1,
+        "Event 4": 1,
+        "Event 40": 1,
+        "Event 41": 1,
+        "Event 42": 1,
+        "Event 43": 1,
+        "Event 44": 1,
+        "Event 45": 1,
+        "Event 46": 1,
+        "Event 47": 1,
+        "Event 48": 1,
+        "Event 49": 1,
+        "Event 5": 1,
+        "Event 50": 1,
+        "Event 51": 1,
+        "Event 52": 1,
+        "Event 53": 1,
+        "Event 54": 1,
+        "Event 55": 1,
+        "Event 56": 1,
+        "Event 57": 1,
+        "Event 58": 1,
+        "Event 59": 1,
+        "Event 6": 1,
+        "Event 60": 1,
+        "Event 7": 1,
+        "Event 8": 1,
+        "Event 9": 1
+      },
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_1.md",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第2行 Filename",
+      "expected": "event_plan_1.md",
+      "actual": "event_plan_1.md",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_1.md:1",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第2行 Event ID",
+      "expected": "Event 1",
+      "actual": "Event 1",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_1.md:4",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第2行 Event Name",
+      "expected": "Product Launch Event 1",
+      "actual": "Product Launch Event 1",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_1.md:5",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第2行 Date",
+      "expected": "2024-02-02",
+      "actual": "2024-02-02",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_1.md:6",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第2行 Location",
+      "expected": "Virtual / City 1",
+      "actual": "Virtual / City 1",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_1.md:7",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第2行 Expected Attendees",
+      "expected": 15879500,
+      "actual": 15879500,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_1.md:11",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第2行 Lead Generation Target",
+      "expected": 2526800,
+      "actual": 2526800,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_1.md:50",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第2行 Event Manager",
+      "expected": "Team Lead 1",
+      "actual": "Team Lead 1",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_1.md:51",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第2行 Marketing Lead",
+      "expected": "Marketing Manager 1",
+      "actual": "Marketing Manager 1",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_1.md:64",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第2行 Status",
+      "expected": "Active Planning",
+      "actual": "Active Planning",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_10.md",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第3行 Filename",
+      "expected": "event_plan_10.md",
+      "actual": "event_plan_10.md",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_10.md:1",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第3行 Event ID",
+      "expected": "Event 10",
+      "actual": "Event 10",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_10.md:4",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第3行 Event Name",
+      "expected": "Product Launch Event 10",
+      "actual": "Product Launch Event 10",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_10.md:5",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第3行 Date",
+      "expected": "2024-02-11",
+      "actual": "2024-02-11",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_10.md:6",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第3行 Location",
+      "expected": "Virtual / City 10",
+      "actual": "Virtual / City 10",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_10.md:7",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第3行 Expected Attendees",
+      "expected": 445500,
+      "actual": 445500,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_10.md:11",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第3行 Lead Generation Target",
+      "expected": 412400,
+      "actual": 412400,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_10.md:50",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第3行 Event Manager",
+      "expected": "Team Lead 10",
+      "actual": "Team Lead 10",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_10.md:51",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第3行 Marketing Lead",
+      "expected": "Marketing Manager 10",
+      "actual": "Marketing Manager 10",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_10.md:64",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第3行 Status",
+      "expected": "Active Planning",
+      "actual": "Active Planning",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_11.md",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第4行 Filename",
+      "expected": "event_plan_11.md",
+      "actual": "event_plan_11.md",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_11.md:1",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第4行 Event ID",
+      "expected": "Event 11",
+      "actual": "Event 11",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_11.md:4",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第4行 Event Name",
+      "expected": "Product Launch Event 11",
+      "actual": "Product Launch Event 11",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_11.md:5",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第4行 Date",
+      "expected": "2024-02-12",
+      "actual": "2024-02-12",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_11.md:6",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第4行 Location",
+      "expected": "Virtual / City 11",
+      "actual": "Virtual / City 11",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_11.md:7",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第4行 Expected Attendees",
+      "expected": 10828000,
+      "actual": 10828000,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_11.md:11",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第4行 Lead Generation Target",
+      "expected": 2227400,
+      "actual": 2227400,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_11.md:50",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第4行 Event Manager",
+      "expected": "Team Lead 11",
+      "actual": "Team Lead 11",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_11.md:51",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第4行 Marketing Lead",
+      "expected": "Marketing Manager 11",
+      "actual": "Marketing Manager 11",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_11.md:64",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第4行 Status",
+      "expected": "Active Planning",
+      "actual": "Active Planning",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_12.md",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第5行 Filename",
+      "expected": "event_plan_12.md",
+      "actual": "event_plan_12.md",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_12.md:1",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第5行 Event ID",
+      "expected": "Event 12",
+      "actual": "Event 12",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_12.md:4",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第5行 Event Name",
+      "expected": "Product Launch Event 12",
+      "actual": "Product Launch Event 12",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_12.md:5",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第5行 Date",
+      "expected": "2024-02-13",
+      "actual": "2024-02-13",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_12.md:6",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第5行 Location",
+      "expected": "Virtual / City 12",
+      "actual": "Virtual / City 12",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_12.md:7",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第5行 Expected Attendees",
+      "expected": 7575000,
+      "actual": 7575000,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_12.md:11",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第5行 Lead Generation Target",
+      "expected": 3191800,
+      "actual": 3191800,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_12.md:50",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第5行 Event Manager",
+      "expected": "Team Lead 12",
+      "actual": "Team Lead 12",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_12.md:51",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第5行 Marketing Lead",
+      "expected": "Marketing Manager 12",
+      "actual": "Marketing Manager 12",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_12.md:64",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第5行 Status",
+      "expected": "Active Planning",
+      "actual": "Active Planning",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_13.md",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第6行 Filename",
+      "expected": "event_plan_13.md",
+      "actual": "event_plan_13.md",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_13.md:1",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第6行 Event ID",
+      "expected": "Event 13",
+      "actual": "Event 13",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_13.md:4",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第6行 Event Name",
+      "expected": "Product Launch Event 13",
+      "actual": "Product Launch Event 13",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_13.md:5",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第6行 Date",
+      "expected": "2024-02-14",
+      "actual": "2024-02-14",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_13.md:6",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第6行 Location",
+      "expected": "Virtual / City 13",
+      "actual": "Virtual / City 13",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_13.md:7",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第6行 Expected Attendees",
+      "expected": 13626000,
+      "actual": 13626000,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_13.md:11",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第6行 Lead Generation Target",
+      "expected": 391900,
+      "actual": 391900,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_13.md:50",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第6行 Event Manager",
+      "expected": "Team Lead 13",
+      "actual": "Team Lead 13",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_13.md:51",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第6行 Marketing Lead",
+      "expected": "Marketing Manager 13",
+      "actual": "Marketing Manager 13",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_13.md:64",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第6行 Status",
+      "expected": "Active Planning",
+      "actual": "Active Planning",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_14.md",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第7行 Filename",
+      "expected": "event_plan_14.md",
+      "actual": "event_plan_14.md",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_14.md:1",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第7行 Event ID",
+      "expected": "Event 14",
+      "actual": "Event 14",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_14.md:4",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第7行 Event Name",
+      "expected": "Product Launch Event 14",
+      "actual": "Product Launch Event 14",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_14.md:5",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第7行 Date",
+      "expected": "2024-02-15",
+      "actual": "2024-02-15",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_14.md:6",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第7行 Location",
+      "expected": "Virtual / City 14",
+      "actual": "Virtual / City 14",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_14.md:7",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第7行 Expected Attendees",
+      "expected": 3579500,
+      "actual": 3579500,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_14.md:11",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第7行 Lead Generation Target",
+      "expected": 2300100,
+      "actual": 2300100,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_14.md:50",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第7行 Event Manager",
+      "expected": "Team Lead 14",
+      "actual": "Team Lead 14",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_14.md:51",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第7行 Marketing Lead",
+      "expected": "Marketing Manager 14",
+      "actual": "Marketing Manager 14",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_14.md:64",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第7行 Status",
+      "expected": "Active Planning",
+      "actual": "Active Planning",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_15.md",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第8行 Filename",
+      "expected": "event_plan_15.md",
+      "actual": "event_plan_15.md",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_15.md:1",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第8行 Event ID",
+      "expected": "Event 15",
+      "actual": "Event 15",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_15.md:4",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第8行 Event Name",
+      "expected": "Product Launch Event 15",
+      "actual": "Product Launch Event 15",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_15.md:5",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第8行 Date",
+      "expected": "2024-02-16",
+      "actual": "2024-02-16",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_15.md:6",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第8行 Location",
+      "expected": "Virtual / City 15",
+      "actual": "Virtual / City 15",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_15.md:7",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第8行 Expected Attendees",
+      "expected": 5821500,
+      "actual": 5821500,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_15.md:11",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第8行 Lead Generation Target",
+      "expected": 2955300,
+      "actual": 2955300,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_15.md:50",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第8行 Event Manager",
+      "expected": "Team Lead 15",
+      "actual": "Team Lead 15",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_15.md:51",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第8行 Marketing Lead",
+      "expected": "Marketing Manager 15",
+      "actual": "Marketing Manager 15",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_15.md:64",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第8行 Status",
+      "expected": "Active Planning",
+      "actual": "Active Planning",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_16.md",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第9行 Filename",
+      "expected": "event_plan_16.md",
+      "actual": "event_plan_16.md",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_16.md:1",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第9行 Event ID",
+      "expected": "Event 16",
+      "actual": "Event 16",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_16.md:4",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第9行 Event Name",
+      "expected": "Product Launch Event 16",
+      "actual": "Product Launch Event 16",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_16.md:5",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第9行 Date",
+      "expected": "2024-02-17",
+      "actual": "2024-02-17",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_16.md:6",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第9行 Location",
+      "expected": "Virtual / City 16",
+      "actual": "Virtual / City 16",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_16.md:7",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第9行 Expected Attendees",
+      "expected": 12448500,
+      "actual": 12448500,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_16.md:11",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第9行 Lead Generation Target",
+      "expected": 2096600,
+      "actual": 2096600,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_16.md:50",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第9行 Event Manager",
+      "expected": "Team Lead 16",
+      "actual": "Team Lead 16",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_16.md:51",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第9行 Marketing Lead",
+      "expected": "Marketing Manager 16",
+      "actual": "Marketing Manager 16",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_16.md:64",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第9行 Status",
+      "expected": "Active Planning",
+      "actual": "Active Planning",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_17.md",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第10行 Filename",
+      "expected": "event_plan_17.md",
+      "actual": "event_plan_17.md",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_17.md:1",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第10行 Event ID",
+      "expected": "Event 17",
+      "actual": "Event 17",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_17.md:4",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第10行 Event Name",
+      "expected": "Product Launch Event 17",
+      "actual": "Product Launch Event 17",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_17.md:5",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第10行 Date",
+      "expected": "2024-02-18",
+      "actual": "2024-02-18",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_17.md:6",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第10行 Location",
+      "expected": "Virtual / City 17",
+      "actual": "Virtual / City 17",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_17.md:7",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第10行 Expected Attendees",
+      "expected": 830500,
+      "actual": 830500,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_17.md:11",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第10行 Lead Generation Target",
+      "expected": 1879800,
+      "actual": 1879800,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_17.md:50",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第10行 Event Manager",
+      "expected": "Team Lead 17",
+      "actual": "Team Lead 17",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_17.md:51",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第10行 Marketing Lead",
+      "expected": "Marketing Manager 17",
+      "actual": "Marketing Manager 17",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_17.md:64",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第10行 Status",
+      "expected": "Active Planning",
+      "actual": "Active Planning",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_18.md",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第11行 Filename",
+      "expected": "event_plan_18.md",
+      "actual": "event_plan_18.md",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_18.md:1",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第11行 Event ID",
+      "expected": "Event 18",
+      "actual": "Event 18",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_18.md:4",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第11行 Event Name",
+      "expected": "Product Launch Event 18",
+      "actual": "Product Launch Event 18",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_18.md:5",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第11行 Date",
+      "expected": "2024-02-19",
+      "actual": "2024-02-19",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_18.md:6",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第11行 Location",
+      "expected": "Virtual / City 18",
+      "actual": "Virtual / City 18",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_18.md:7",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第11行 Expected Attendees",
+      "expected": 6151000,
+      "actual": 6151000,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_18.md:11",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第11行 Lead Generation Target",
+      "expected": 2207000,
+      "actual": 2207000,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_18.md:50",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第11行 Event Manager",
+      "expected": "Team Lead 18",
+      "actual": "Team Lead 18",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_18.md:51",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第11行 Marketing Lead",
+      "expected": "Marketing Manager 18",
+      "actual": "Marketing Manager 18",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_18.md:64",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第11行 Status",
+      "expected": "Active Planning",
+      "actual": "Active Planning",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_19.md",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第12行 Filename",
+      "expected": "event_plan_19.md",
+      "actual": "event_plan_19.md",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_19.md:1",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第12行 Event ID",
+      "expected": "Event 19",
+      "actual": "Event 19",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_19.md:4",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第12行 Event Name",
+      "expected": "Product Launch Event 19",
+      "actual": "Product Launch Event 19",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_19.md:5",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第12行 Date",
+      "expected": "2024-02-20",
+      "actual": "2024-02-20",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_19.md:6",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第12行 Location",
+      "expected": "Virtual / City 19",
+      "actual": "Virtual / City 19",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_19.md:7",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第12行 Expected Attendees",
+      "expected": 2596000,
+      "actual": 2596000,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_19.md:11",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第12行 Lead Generation Target",
+      "expected": 2362700,
+      "actual": 2362700,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_19.md:50",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第12行 Event Manager",
+      "expected": "Team Lead 19",
+      "actual": "Team Lead 19",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_19.md:51",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第12行 Marketing Lead",
+      "expected": "Marketing Manager 19",
+      "actual": "Marketing Manager 19",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_19.md:64",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第12行 Status",
+      "expected": "Active Planning",
+      "actual": "Active Planning",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_2.md",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第13行 Filename",
+      "expected": "event_plan_2.md",
+      "actual": "event_plan_2.md",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_2.md:1",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第13行 Event ID",
+      "expected": "Event 2",
+      "actual": "Event 2",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_2.md:4",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第13行 Event Name",
+      "expected": "Product Launch Event 2",
+      "actual": "Product Launch Event 2",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_2.md:5",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第13行 Date",
+      "expected": "2024-02-03",
+      "actual": "2024-02-03",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_2.md:6",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第13行 Location",
+      "expected": "Virtual / City 2",
+      "actual": "Virtual / City 2",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_2.md:7",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第13行 Expected Attendees",
+      "expected": 16110500,
+      "actual": 16110500,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_2.md:11",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第13行 Lead Generation Target",
+      "expected": 586300,
+      "actual": 586300,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_2.md:50",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第13行 Event Manager",
+      "expected": "Team Lead 2",
+      "actual": "Team Lead 2",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_2.md:51",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第13行 Marketing Lead",
+      "expected": "Marketing Manager 2",
+      "actual": "Marketing Manager 2",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_2.md:64",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第13行 Status",
+      "expected": "Active Planning",
+      "actual": "Active Planning",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_20.md",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第14行 Filename",
+      "expected": "event_plan_20.md",
+      "actual": "event_plan_20.md",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_20.md:1",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第14行 Event ID",
+      "expected": "Event 20",
+      "actual": "Event 20",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_20.md:4",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第14行 Event Name",
+      "expected": "Product Launch Event 20",
+      "actual": "Product Launch Event 20",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_20.md:5",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第14行 Date",
+      "expected": "2024-02-21",
+      "actual": "2024-02-21",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_20.md:6",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第14行 Location",
+      "expected": "Virtual / City 20",
+      "actual": "Virtual / City 20",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_20.md:7",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第14行 Expected Attendees",
+      "expected": 10777500,
+      "actual": 10777500,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_20.md:11",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第14行 Lead Generation Target",
+      "expected": 2650400,
+      "actual": 2650400,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_20.md:50",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第14行 Event Manager",
+      "expected": "Team Lead 20",
+      "actual": "Team Lead 20",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_20.md:51",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第14行 Marketing Lead",
+      "expected": "Marketing Manager 20",
+      "actual": "Marketing Manager 20",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_20.md:64",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第14行 Status",
+      "expected": "Active Planning",
+      "actual": "Active Planning",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_21.md",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第15行 Filename",
+      "expected": "event_plan_21.md",
+      "actual": "event_plan_21.md",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_21.md:1",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第15行 Event ID",
+      "expected": "Event 21",
+      "actual": "Event 21",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_21.md:4",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第15行 Event Name",
+      "expected": "Product Launch Event 21",
+      "actual": "Product Launch Event 21",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_21.md:5",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第15行 Date",
+      "expected": "2024-02-22",
+      "actual": "2024-02-22",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_21.md:6",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第15行 Location",
+      "expected": "Virtual / City 21",
+      "actual": "Virtual / City 21",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_21.md:7",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第15行 Expected Attendees",
+      "expected": 2428000,
+      "actual": 2428000,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_21.md:11",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第15行 Lead Generation Target",
+      "expected": 1624900,
+      "actual": 1624900,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_21.md:50",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第15行 Event Manager",
+      "expected": "Team Lead 21",
+      "actual": "Team Lead 21",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_21.md:51",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第15行 Marketing Lead",
+      "expected": "Marketing Manager 21",
+      "actual": "Marketing Manager 21",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_21.md:64",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第15行 Status",
+      "expected": "Active Planning",
+      "actual": "Active Planning",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_22.md",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第16行 Filename",
+      "expected": "event_plan_22.md",
+      "actual": "event_plan_22.md",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_22.md:1",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第16行 Event ID",
+      "expected": "Event 22",
+      "actual": "Event 22",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_22.md:4",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第16行 Event Name",
+      "expected": "Product Launch Event 22",
+      "actual": "Product Launch Event 22",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_22.md:5",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第16行 Date",
+      "expected": "2024-02-23",
+      "actual": "2024-02-23",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_22.md:6",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第16行 Location",
+      "expected": "Virtual / City 22",
+      "actual": "Virtual / City 22",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_22.md:7",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第16行 Expected Attendees",
+      "expected": 14778500,
+      "actual": 14778500,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_22.md:11",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第16行 Lead Generation Target",
+      "expected": 458200,
+      "actual": 458200,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_22.md:50",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第16行 Event Manager",
+      "expected": "Team Lead 22",
+      "actual": "Team Lead 22",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_22.md:51",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第16行 Marketing Lead",
+      "expected": "Marketing Manager 22",
+      "actual": "Marketing Manager 22",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_22.md:64",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第16行 Status",
+      "expected": "Active Planning",
+      "actual": "Active Planning",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_23.md",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第17行 Filename",
+      "expected": "event_plan_23.md",
+      "actual": "event_plan_23.md",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_23.md:1",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第17行 Event ID",
+      "expected": "Event 23",
+      "actual": "Event 23",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_23.md:4",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第17行 Event Name",
+      "expected": "Product Launch Event 23",
+      "actual": "Product Launch Event 23",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_23.md:5",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第17行 Date",
+      "expected": "2024-02-24",
+      "actual": "2024-02-24",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_23.md:6",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第17行 Location",
+      "expected": "Virtual / City 23",
+      "actual": "Virtual / City 23",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_23.md:7",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第17行 Expected Attendees",
+      "expected": 10072000,
+      "actual": 10072000,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_23.md:11",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第17行 Lead Generation Target",
+      "expected": 2902300,
+      "actual": 2902300,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_23.md:50",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第17行 Event Manager",
+      "expected": "Team Lead 23",
+      "actual": "Team Lead 23",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_23.md:51",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第17行 Marketing Lead",
+      "expected": "Marketing Manager 23",
+      "actual": "Marketing Manager 23",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_23.md:64",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第17行 Status",
+      "expected": "Active Planning",
+      "actual": "Active Planning",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_24.md",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第18行 Filename",
+      "expected": "event_plan_24.md",
+      "actual": "event_plan_24.md",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_24.md:1",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第18行 Event ID",
+      "expected": "Event 24",
+      "actual": "Event 24",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_24.md:4",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第18行 Event Name",
+      "expected": "Product Launch Event 24",
+      "actual": "Product Launch Event 24",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_24.md:5",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第18行 Date",
+      "expected": "2024-02-25",
+      "actual": "2024-02-25",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_24.md:6",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第18行 Location",
+      "expected": "Virtual / City 24",
+      "actual": "Virtual / City 24",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_24.md:7",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第18行 Expected Attendees",
+      "expected": 4112000,
+      "actual": 4112000,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_24.md:11",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第18行 Lead Generation Target",
+      "expected": 2573300,
+      "actual": 2573300,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_24.md:50",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第18行 Event Manager",
+      "expected": "Team Lead 24",
+      "actual": "Team Lead 24",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_24.md:51",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第18行 Marketing Lead",
+      "expected": "Marketing Manager 24",
+      "actual": "Marketing Manager 24",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_24.md:64",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第18行 Status",
+      "expected": "Active Planning",
+      "actual": "Active Planning",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_25.md",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第19行 Filename",
+      "expected": "event_plan_25.md",
+      "actual": "event_plan_25.md",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_25.md:1",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第19行 Event ID",
+      "expected": "Event 25",
+      "actual": "Event 25",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_25.md:4",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第19行 Event Name",
+      "expected": "Product Launch Event 25",
+      "actual": "Product Launch Event 25",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_25.md:5",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第19行 Date",
+      "expected": "2024-02-26",
+      "actual": "2024-02-26",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_25.md:6",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第19行 Location",
+      "expected": "Virtual / City 25",
+      "actual": "Virtual / City 25",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_25.md:7",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第19行 Expected Attendees",
+      "expected": 10883000,
+      "actual": 10883000,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_25.md:11",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第19行 Lead Generation Target",
+      "expected": 1282600,
+      "actual": 1282600,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_25.md:50",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第19行 Event Manager",
+      "expected": "Team Lead 25",
+      "actual": "Team Lead 25",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_25.md:51",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第19行 Marketing Lead",
+      "expected": "Marketing Manager 25",
+      "actual": "Marketing Manager 25",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_25.md:64",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第19行 Status",
+      "expected": "Active Planning",
+      "actual": "Active Planning",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_26.md",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第20行 Filename",
+      "expected": "event_plan_26.md",
+      "actual": "event_plan_26.md",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_26.md:1",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第20行 Event ID",
+      "expected": "Event 26",
+      "actual": "Event 26",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_26.md:4",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第20行 Event Name",
+      "expected": "Product Launch Event 26",
+      "actual": "Product Launch Event 26",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_26.md:5",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第20行 Date",
+      "expected": "2024-02-27",
+      "actual": "2024-02-27",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_26.md:6",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第20行 Location",
+      "expected": "Virtual / City 26",
+      "actual": "Virtual / City 26",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_26.md:7",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第20行 Expected Attendees",
+      "expected": 6165000,
+      "actual": 6165000,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_26.md:11",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第20行 Lead Generation Target",
+      "expected": 621900,
+      "actual": 621900,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_26.md:50",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第20行 Event Manager",
+      "expected": "Team Lead 26",
+      "actual": "Team Lead 26",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_26.md:51",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第20行 Marketing Lead",
+      "expected": "Marketing Manager 26",
+      "actual": "Marketing Manager 26",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_26.md:64",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第20行 Status",
+      "expected": "Active Planning",
+      "actual": "Active Planning",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_27.md",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第21行 Filename",
+      "expected": "event_plan_27.md",
+      "actual": "event_plan_27.md",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_27.md:1",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第21行 Event ID",
+      "expected": "Event 27",
+      "actual": "Event 27",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_27.md:4",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第21行 Event Name",
+      "expected": "Product Launch Event 27",
+      "actual": "Product Launch Event 27",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_27.md:5",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第21行 Date",
+      "expected": "2024-02-28",
+      "actual": "2024-02-28",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_27.md:6",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第21行 Location",
+      "expected": "Virtual / City 27",
+      "actual": "Virtual / City 27",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_27.md:7",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第21行 Expected Attendees",
+      "expected": 1140500,
+      "actual": 1140500,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_27.md:11",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第21行 Lead Generation Target",
+      "expected": 2679200,
+      "actual": 2679200,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_27.md:50",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第21行 Event Manager",
+      "expected": "Team Lead 27",
+      "actual": "Team Lead 27",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_27.md:51",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第21行 Marketing Lead",
+      "expected": "Marketing Manager 27",
+      "actual": "Marketing Manager 27",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_27.md:64",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第21行 Status",
+      "expected": "Active Planning",
+      "actual": "Active Planning",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_28.md",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第22行 Filename",
+      "expected": "event_plan_28.md",
+      "actual": "event_plan_28.md",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_28.md:1",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第22行 Event ID",
+      "expected": "Event 28",
+      "actual": "Event 28",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_28.md:4",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第22行 Event Name",
+      "expected": "Product Launch Event 28",
+      "actual": "Product Launch Event 28",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_28.md:5",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第22行 Date",
+      "expected": "2024-02-01",
+      "actual": "2024-02-01",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_28.md:6",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第22行 Location",
+      "expected": "Virtual / City 28",
+      "actual": "Virtual / City 28",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_28.md:7",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第22行 Expected Attendees",
+      "expected": 5230500,
+      "actual": 5230500,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_28.md:11",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第22行 Lead Generation Target",
+      "expected": 13100,
+      "actual": 13100,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_28.md:50",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第22行 Event Manager",
+      "expected": "Team Lead 28",
+      "actual": "Team Lead 28",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_28.md:51",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第22行 Marketing Lead",
+      "expected": "Marketing Manager 28",
+      "actual": "Marketing Manager 28",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_28.md:64",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第22行 Status",
+      "expected": "Active Planning",
+      "actual": "Active Planning",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_29.md",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第23行 Filename",
+      "expected": "event_plan_29.md",
+      "actual": "event_plan_29.md",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_29.md:1",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第23行 Event ID",
+      "expected": "Event 29",
+      "actual": "Event 29",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_29.md:4",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第23行 Event Name",
+      "expected": "Product Launch Event 29",
+      "actual": "Product Launch Event 29",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_29.md:5",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第23行 Date",
+      "expected": "2024-02-02",
+      "actual": "2024-02-02",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_29.md:6",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第23行 Location",
+      "expected": "Virtual / City 29",
+      "actual": "Virtual / City 29",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_29.md:7",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第23行 Expected Attendees",
+      "expected": 11505500,
+      "actual": 11505500,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_29.md:11",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第23行 Lead Generation Target",
+      "expected": 52100,
+      "actual": 52100,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_29.md:50",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第23行 Event Manager",
+      "expected": "Team Lead 29",
+      "actual": "Team Lead 29",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_29.md:51",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第23行 Marketing Lead",
+      "expected": "Marketing Manager 29",
+      "actual": "Marketing Manager 29",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_29.md:64",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第23行 Status",
+      "expected": "Active Planning",
+      "actual": "Active Planning",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_3.md",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第24行 Filename",
+      "expected": "event_plan_3.md",
+      "actual": "event_plan_3.md",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_3.md:1",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第24行 Event ID",
+      "expected": "Event 3",
+      "actual": "Event 3",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_3.md:4",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第24行 Event Name",
+      "expected": "Product Launch Event 3",
+      "actual": "Product Launch Event 3",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_3.md:5",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第24行 Date",
+      "expected": "2024-02-04",
+      "actual": "2024-02-04",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_3.md:6",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第24行 Location",
+      "expected": "Virtual / City 3",
+      "actual": "Virtual / City 3",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_3.md:7",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第24行 Expected Attendees",
+      "expected": 3547000,
+      "actual": 3547000,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_3.md:11",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第24行 Lead Generation Target",
+      "expected": 1632200,
+      "actual": 1632200,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_3.md:50",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第24行 Event Manager",
+      "expected": "Team Lead 3",
+      "actual": "Team Lead 3",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_3.md:51",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第24行 Marketing Lead",
+      "expected": "Marketing Manager 3",
+      "actual": "Marketing Manager 3",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_3.md:64",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第24行 Status",
+      "expected": "Active Planning",
+      "actual": "Active Planning",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_30.md",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第25行 Filename",
+      "expected": "event_plan_30.md",
+      "actual": "event_plan_30.md",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_30.md:1",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第25行 Event ID",
+      "expected": "Event 30",
+      "actual": "Event 30",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_30.md:4",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第25行 Event Name",
+      "expected": "Product Launch Event 30",
+      "actual": "Product Launch Event 30",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_30.md:5",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第25行 Date",
+      "expected": "2024-02-03",
+      "actual": "2024-02-03",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_30.md:6",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第25行 Location",
+      "expected": "Virtual / City 30",
+      "actual": "Virtual / City 30",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_30.md:7",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第25行 Expected Attendees",
+      "expected": 11596000,
+      "actual": 11596000,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_30.md:11",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第25行 Lead Generation Target",
+      "expected": 2475300,
+      "actual": 2475300,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_30.md:50",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第25行 Event Manager",
+      "expected": "Team Lead 30",
+      "actual": "Team Lead 30",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_30.md:51",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第25行 Marketing Lead",
+      "expected": "Marketing Manager 30",
+      "actual": "Marketing Manager 30",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_30.md:64",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第25行 Status",
+      "expected": "Active Planning",
+      "actual": "Active Planning",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_31.md",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第26行 Filename",
+      "expected": "event_plan_31.md",
+      "actual": "event_plan_31.md",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_31.md:1",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第26行 Event ID",
+      "expected": "Event 31",
+      "actual": "Event 31",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_31.md:4",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第26行 Event Name",
+      "expected": "Product Launch Event 31",
+      "actual": "Product Launch Event 31",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_31.md:5",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第26行 Date",
+      "expected": "2024-02-04",
+      "actual": "2024-02-04",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_31.md:6",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第26行 Location",
+      "expected": "Virtual / City 31",
+      "actual": "Virtual / City 31",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_31.md:7",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第26行 Expected Attendees",
+      "expected": 704000,
+      "actual": 704000,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_31.md:11",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第26行 Lead Generation Target",
+      "expected": 2845100,
+      "actual": 2845100,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_31.md:50",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第26行 Event Manager",
+      "expected": "Team Lead 31",
+      "actual": "Team Lead 31",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_31.md:51",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第26行 Marketing Lead",
+      "expected": "Marketing Manager 31",
+      "actual": "Marketing Manager 31",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_31.md:64",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第26行 Status",
+      "expected": "Active Planning",
+      "actual": "Active Planning",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_32.md",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第27行 Filename",
+      "expected": "event_plan_32.md",
+      "actual": "event_plan_32.md",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_32.md:1",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第27行 Event ID",
+      "expected": "Event 32",
+      "actual": "Event 32",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_32.md:4",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第27行 Event Name",
+      "expected": "Product Launch Event 32",
+      "actual": "Product Launch Event 32",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_32.md:5",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第27行 Date",
+      "expected": "2024-02-05",
+      "actual": "2024-02-05",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_32.md:6",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第27行 Location",
+      "expected": "Virtual / City 32",
+      "actual": "Virtual / City 32",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_32.md:7",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第27行 Expected Attendees",
+      "expected": 12871000,
+      "actual": 12871000,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_32.md:11",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第27行 Lead Generation Target",
+      "expected": 3223700,
+      "actual": 3223700,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_32.md:50",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第27行 Event Manager",
+      "expected": "Team Lead 32",
+      "actual": "Team Lead 32",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_32.md:51",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第27行 Marketing Lead",
+      "expected": "Marketing Manager 32",
+      "actual": "Marketing Manager 32",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_32.md:64",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第27行 Status",
+      "expected": "Active Planning",
+      "actual": "Active Planning",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_33.md",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第28行 Filename",
+      "expected": "event_plan_33.md",
+      "actual": "event_plan_33.md",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_33.md:1",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第28行 Event ID",
+      "expected": "Event 33",
+      "actual": "Event 33",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_33.md:4",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第28行 Event Name",
+      "expected": "Product Launch Event 33",
+      "actual": "Product Launch Event 33",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_33.md:5",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第28行 Date",
+      "expected": "2024-02-06",
+      "actual": "2024-02-06",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_33.md:6",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第28行 Location",
+      "expected": "Virtual / City 33",
+      "actual": "Virtual / City 33",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_33.md:7",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第28行 Expected Attendees",
+      "expected": 6885000,
+      "actual": 6885000,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_33.md:11",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第28行 Lead Generation Target",
+      "expected": 146400,
+      "actual": 146400,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_33.md:50",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第28行 Event Manager",
+      "expected": "Team Lead 33",
+      "actual": "Team Lead 33",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_33.md:51",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第28行 Marketing Lead",
+      "expected": "Marketing Manager 33",
+      "actual": "Marketing Manager 33",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_33.md:64",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第28行 Status",
+      "expected": "Active Planning",
+      "actual": "Active Planning",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_34.md",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第29行 Filename",
+      "expected": "event_plan_34.md",
+      "actual": "event_plan_34.md",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_34.md:1",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第29行 Event ID",
+      "expected": "Event 34",
+      "actual": "Event 34",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_34.md:4",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第29行 Event Name",
+      "expected": "Product Launch Event 34",
+      "actual": "Product Launch Event 34",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_34.md:5",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第29行 Date",
+      "expected": "2024-02-07",
+      "actual": "2024-02-07",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_34.md:6",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第29行 Location",
+      "expected": "Virtual / City 34",
+      "actual": "Virtual / City 34",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_34.md:7",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第29行 Expected Attendees",
+      "expected": 15043500,
+      "actual": 15043500,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_34.md:11",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第29行 Lead Generation Target",
+      "expected": 188700,
+      "actual": 188700,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_34.md:50",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第29行 Event Manager",
+      "expected": "Team Lead 34",
+      "actual": "Team Lead 34",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_34.md:51",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第29行 Marketing Lead",
+      "expected": "Marketing Manager 34",
+      "actual": "Marketing Manager 34",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_34.md:64",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第29行 Status",
+      "expected": "Active Planning",
+      "actual": "Active Planning",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_35.md",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第30行 Filename",
+      "expected": "event_plan_35.md",
+      "actual": "event_plan_35.md",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_35.md:1",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第30行 Event ID",
+      "expected": "Event 35",
+      "actual": "Event 35",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_35.md:4",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第30行 Event Name",
+      "expected": "Product Launch Event 35",
+      "actual": "Product Launch Event 35",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_35.md:5",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第30行 Date",
+      "expected": "2024-02-08",
+      "actual": "2024-02-08",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_35.md:6",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第30行 Location",
+      "expected": "Virtual / City 35",
+      "actual": "Virtual / City 35",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_35.md:7",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第30行 Expected Attendees",
+      "expected": 7284000,
+      "actual": 7284000,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_35.md:11",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第30行 Lead Generation Target",
+      "expected": 1273500,
+      "actual": 1273500,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_35.md:50",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第30行 Event Manager",
+      "expected": "Team Lead 35",
+      "actual": "Team Lead 35",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_35.md:51",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第30行 Marketing Lead",
+      "expected": "Marketing Manager 35",
+      "actual": "Marketing Manager 35",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_35.md:64",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第30行 Status",
+      "expected": "Active Planning",
+      "actual": "Active Planning",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_36.md",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第31行 Filename",
+      "expected": "event_plan_36.md",
+      "actual": "event_plan_36.md",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_36.md:1",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第31行 Event ID",
+      "expected": "Event 36",
+      "actual": "Event 36",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_36.md:4",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第31行 Event Name",
+      "expected": "Product Launch Event 36",
+      "actual": "Product Launch Event 36",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_36.md:5",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第31行 Date",
+      "expected": "2024-02-09",
+      "actual": "2024-02-09",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_36.md:6",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第31行 Location",
+      "expected": "Virtual / City 36",
+      "actual": "Virtual / City 36",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_36.md:7",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第31行 Expected Attendees",
+      "expected": 1840500,
+      "actual": 1840500,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_36.md:11",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第31行 Lead Generation Target",
+      "expected": 1810700,
+      "actual": 1810700,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_36.md:50",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第31行 Event Manager",
+      "expected": "Team Lead 36",
+      "actual": "Team Lead 36",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_36.md:51",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第31行 Marketing Lead",
+      "expected": "Marketing Manager 36",
+      "actual": "Marketing Manager 36",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_36.md:64",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第31行 Status",
+      "expected": "Active Planning",
+      "actual": "Active Planning",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_37.md",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第32行 Filename",
+      "expected": "event_plan_37.md",
+      "actual": "event_plan_37.md",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_37.md:1",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第32行 Event ID",
+      "expected": "Event 37",
+      "actual": "Event 37",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_37.md:4",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第32行 Event Name",
+      "expected": "Product Launch Event 37",
+      "actual": "Product Launch Event 37",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_37.md:5",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第32行 Date",
+      "expected": "2024-02-10",
+      "actual": "2024-02-10",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_37.md:6",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第32行 Location",
+      "expected": "Virtual / City 37",
+      "actual": "Virtual / City 37",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_37.md:7",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第32行 Expected Attendees",
+      "expected": 7666000,
+      "actual": 7666000,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_37.md:11",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第32行 Lead Generation Target",
+      "expected": 553400,
+      "actual": 553400,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_37.md:50",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第32行 Event Manager",
+      "expected": "Team Lead 37",
+      "actual": "Team Lead 37",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_37.md:51",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第32行 Marketing Lead",
+      "expected": "Marketing Manager 37",
+      "actual": "Marketing Manager 37",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_37.md:64",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第32行 Status",
+      "expected": "Active Planning",
+      "actual": "Active Planning",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_38.md",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第33行 Filename",
+      "expected": "event_plan_38.md",
+      "actual": "event_plan_38.md",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_38.md:1",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第33行 Event ID",
+      "expected": "Event 38",
+      "actual": "Event 38",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_38.md:4",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第33行 Event Name",
+      "expected": "Product Launch Event 38",
+      "actual": "Product Launch Event 38",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_38.md:5",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第33行 Date",
+      "expected": "2024-02-11",
+      "actual": "2024-02-11",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_38.md:6",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第33行 Location",
+      "expected": "Virtual / City 38",
+      "actual": "Virtual / City 38",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_38.md:7",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第33行 Expected Attendees",
+      "expected": 1814500,
+      "actual": 1814500,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_38.md:11",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第33行 Lead Generation Target",
+      "expected": 2214700,
+      "actual": 2214700,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_38.md:50",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第33行 Event Manager",
+      "expected": "Team Lead 38",
+      "actual": "Team Lead 38",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_38.md:51",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第33行 Marketing Lead",
+      "expected": "Marketing Manager 38",
+      "actual": "Marketing Manager 38",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_38.md:64",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第33行 Status",
+      "expected": "Active Planning",
+      "actual": "Active Planning",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_39.md",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第34行 Filename",
+      "expected": "event_plan_39.md",
+      "actual": "event_plan_39.md",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_39.md:1",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第34行 Event ID",
+      "expected": "Event 39",
+      "actual": "Event 39",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_39.md:4",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第34行 Event Name",
+      "expected": "Product Launch Event 39",
+      "actual": "Product Launch Event 39",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_39.md:5",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第34行 Date",
+      "expected": "2024-02-12",
+      "actual": "2024-02-12",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_39.md:6",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第34行 Location",
+      "expected": "Virtual / City 39",
+      "actual": "Virtual / City 39",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_39.md:7",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第34行 Expected Attendees",
+      "expected": 5444000,
+      "actual": 5444000,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_39.md:11",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第34行 Lead Generation Target",
+      "expected": 186300,
+      "actual": 186300,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_39.md:50",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第34行 Event Manager",
+      "expected": "Team Lead 39",
+      "actual": "Team Lead 39",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_39.md:51",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第34行 Marketing Lead",
+      "expected": "Marketing Manager 39",
+      "actual": "Marketing Manager 39",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_39.md:64",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第34行 Status",
+      "expected": "Active Planning",
+      "actual": "Active Planning",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_4.md",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第35行 Filename",
+      "expected": "event_plan_4.md",
+      "actual": "event_plan_4.md",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_4.md:1",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第35行 Event ID",
+      "expected": "Event 4",
+      "actual": "Event 4",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_4.md:4",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第35行 Event Name",
+      "expected": "Product Launch Event 4",
+      "actual": "Product Launch Event 4",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_4.md:5",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第35行 Date",
+      "expected": "2024-02-05",
+      "actual": "2024-02-05",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_4.md:6",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第35行 Location",
+      "expected": "Virtual / City 4",
+      "actual": "Virtual / City 4",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_4.md:7",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第35行 Expected Attendees",
+      "expected": 12690500,
+      "actual": 12690500,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_4.md:11",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第35行 Lead Generation Target",
+      "expected": 79600,
+      "actual": 79600,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_4.md:50",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第35行 Event Manager",
+      "expected": "Team Lead 4",
+      "actual": "Team Lead 4",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_4.md:51",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第35行 Marketing Lead",
+      "expected": "Marketing Manager 4",
+      "actual": "Marketing Manager 4",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_4.md:64",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第35行 Status",
+      "expected": "Active Planning",
+      "actual": "Active Planning",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_40.md",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第36行 Filename",
+      "expected": "event_plan_40.md",
+      "actual": "event_plan_40.md",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_40.md:1",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第36行 Event ID",
+      "expected": "Event 40",
+      "actual": "Event 40",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_40.md:4",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第36行 Event Name",
+      "expected": "Product Launch Event 40",
+      "actual": "Product Launch Event 40",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_40.md:5",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第36行 Date",
+      "expected": "2024-02-13",
+      "actual": "2024-02-13",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_40.md:6",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第36行 Location",
+      "expected": "Virtual / City 40",
+      "actual": "Virtual / City 40",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_40.md:7",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第36行 Expected Attendees",
+      "expected": 8141500,
+      "actual": 8141500,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_40.md:11",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第36行 Lead Generation Target",
+      "expected": 2809300,
+      "actual": 2809300,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_40.md:50",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第36行 Event Manager",
+      "expected": "Team Lead 40",
+      "actual": "Team Lead 40",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_40.md:51",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第36行 Marketing Lead",
+      "expected": "Marketing Manager 40",
+      "actual": "Marketing Manager 40",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_40.md:64",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第36行 Status",
+      "expected": "Active Planning",
+      "actual": "Active Planning",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_41.md",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第37行 Filename",
+      "expected": "event_plan_41.md",
+      "actual": "event_plan_41.md",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_41.md:1",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第37行 Event ID",
+      "expected": "Event 41",
+      "actual": "Event 41",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_41.md:4",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第37行 Event Name",
+      "expected": "Product Launch Event 41",
+      "actual": "Product Launch Event 41",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_41.md:5",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第37行 Date",
+      "expected": "2024-02-14",
+      "actual": "2024-02-14",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_41.md:6",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第37行 Location",
+      "expected": "Virtual / City 41",
+      "actual": "Virtual / City 41",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_41.md:7",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第37行 Expected Attendees",
+      "expected": 11669000,
+      "actual": 11669000,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_41.md:11",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第37行 Lead Generation Target",
+      "expected": 418200,
+      "actual": 418200,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_41.md:50",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第37行 Event Manager",
+      "expected": "Team Lead 41",
+      "actual": "Team Lead 41",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_41.md:51",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第37行 Marketing Lead",
+      "expected": "Marketing Manager 41",
+      "actual": "Marketing Manager 41",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_41.md:64",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第37行 Status",
+      "expected": "Active Planning",
+      "actual": "Active Planning",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_42.md",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第38行 Filename",
+      "expected": "event_plan_42.md",
+      "actual": "event_plan_42.md",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_42.md:1",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第38行 Event ID",
+      "expected": "Event 42",
+      "actual": "Event 42",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_42.md:4",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第38行 Event Name",
+      "expected": "Product Launch Event 42",
+      "actual": "Product Launch Event 42",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_42.md:5",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第38行 Date",
+      "expected": "2024-02-15",
+      "actual": "2024-02-15",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_42.md:6",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第38行 Location",
+      "expected": "Virtual / City 42",
+      "actual": "Virtual / City 42",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_42.md:7",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第38行 Expected Attendees",
+      "expected": 7662000,
+      "actual": 7662000,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_42.md:11",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第38行 Lead Generation Target",
+      "expected": 1098000,
+      "actual": 1098000,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_42.md:50",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第38行 Event Manager",
+      "expected": "Team Lead 42",
+      "actual": "Team Lead 42",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_42.md:51",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第38行 Marketing Lead",
+      "expected": "Marketing Manager 42",
+      "actual": "Marketing Manager 42",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_42.md:64",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第38行 Status",
+      "expected": "Active Planning",
+      "actual": "Active Planning",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_43.md",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第39行 Filename",
+      "expected": "event_plan_43.md",
+      "actual": "event_plan_43.md",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_43.md:1",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第39行 Event ID",
+      "expected": "Event 43",
+      "actual": "Event 43",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_43.md:4",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第39行 Event Name",
+      "expected": "Product Launch Event 43",
+      "actual": "Product Launch Event 43",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_43.md:5",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第39行 Date",
+      "expected": "2024-02-16",
+      "actual": "2024-02-16",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_43.md:6",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第39行 Location",
+      "expected": "Virtual / City 43",
+      "actual": "Virtual / City 43",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_43.md:7",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第39行 Expected Attendees",
+      "expected": 14232000,
+      "actual": 14232000,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_43.md:11",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第39行 Lead Generation Target",
+      "expected": 1886100,
+      "actual": 1886100,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_43.md:50",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第39行 Event Manager",
+      "expected": "Team Lead 43",
+      "actual": "Team Lead 43",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_43.md:51",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第39行 Marketing Lead",
+      "expected": "Marketing Manager 43",
+      "actual": "Marketing Manager 43",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_43.md:64",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第39行 Status",
+      "expected": "Active Planning",
+      "actual": "Active Planning",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_44.md",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第40行 Filename",
+      "expected": "event_plan_44.md",
+      "actual": "event_plan_44.md",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_44.md:1",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第40行 Event ID",
+      "expected": "Event 44",
+      "actual": "Event 44",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_44.md:4",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第40行 Event Name",
+      "expected": "Product Launch Event 44",
+      "actual": "Product Launch Event 44",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_44.md:5",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第40行 Date",
+      "expected": "2024-02-17",
+      "actual": "2024-02-17",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_44.md:6",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第40行 Location",
+      "expected": "Virtual / City 44",
+      "actual": "Virtual / City 44",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_44.md:7",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第40行 Expected Attendees",
+      "expected": 15646000,
+      "actual": 15646000,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_44.md:11",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第40行 Lead Generation Target",
+      "expected": 1504000,
+      "actual": 1504000,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_44.md:50",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第40行 Event Manager",
+      "expected": "Team Lead 44",
+      "actual": "Team Lead 44",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_44.md:51",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第40行 Marketing Lead",
+      "expected": "Marketing Manager 44",
+      "actual": "Marketing Manager 44",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_44.md:64",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第40行 Status",
+      "expected": "Active Planning",
+      "actual": "Active Planning",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_45.md",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第41行 Filename",
+      "expected": "event_plan_45.md",
+      "actual": "event_plan_45.md",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_45.md:1",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第41行 Event ID",
+      "expected": "Event 45",
+      "actual": "Event 45",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_45.md:4",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第41行 Event Name",
+      "expected": "Product Launch Event 45",
+      "actual": "Product Launch Event 45",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_45.md:5",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第41行 Date",
+      "expected": "2024-02-18",
+      "actual": "2024-02-18",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_45.md:6",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第41行 Location",
+      "expected": "Virtual / City 45",
+      "actual": "Virtual / City 45",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_45.md:7",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第41行 Expected Attendees",
+      "expected": 4969500,
+      "actual": 4969500,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_45.md:11",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第41行 Lead Generation Target",
+      "expected": 323500,
+      "actual": 323500,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_45.md:50",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第41行 Event Manager",
+      "expected": "Team Lead 45",
+      "actual": "Team Lead 45",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_45.md:51",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第41行 Marketing Lead",
+      "expected": "Marketing Manager 45",
+      "actual": "Marketing Manager 45",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_45.md:64",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第41行 Status",
+      "expected": "Active Planning",
+      "actual": "Active Planning",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_46.md",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第42行 Filename",
+      "expected": "event_plan_46.md",
+      "actual": "event_plan_46.md",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_46.md:1",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第42行 Event ID",
+      "expected": "Event 46",
+      "actual": "Event 46",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_46.md:4",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第42行 Event Name",
+      "expected": "Product Launch Event 46",
+      "actual": "Product Launch Event 46",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_46.md:5",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第42行 Date",
+      "expected": "2024-02-19",
+      "actual": "2024-02-19",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_46.md:6",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第42行 Location",
+      "expected": "Virtual / City 46",
+      "actual": "Virtual / City 46",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_46.md:7",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第42行 Expected Attendees",
+      "expected": 11753500,
+      "actual": 11753500,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_46.md:11",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第42行 Lead Generation Target",
+      "expected": 3065600,
+      "actual": 3065600,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_46.md:50",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第42行 Event Manager",
+      "expected": "Team Lead 46",
+      "actual": "Team Lead 46",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_46.md:51",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第42行 Marketing Lead",
+      "expected": "Marketing Manager 46",
+      "actual": "Marketing Manager 46",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_46.md:64",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第42行 Status",
+      "expected": "Active Planning",
+      "actual": "Active Planning",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_47.md",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第43行 Filename",
+      "expected": "event_plan_47.md",
+      "actual": "event_plan_47.md",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_47.md:1",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第43行 Event ID",
+      "expected": "Event 47",
+      "actual": "Event 47",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_47.md:4",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第43行 Event Name",
+      "expected": "Product Launch Event 47",
+      "actual": "Product Launch Event 47",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_47.md:5",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第43行 Date",
+      "expected": "2024-02-20",
+      "actual": "2024-02-20",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_47.md:6",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第43行 Location",
+      "expected": "Virtual / City 47",
+      "actual": "Virtual / City 47",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_47.md:7",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第43行 Expected Attendees",
+      "expected": 12036500,
+      "actual": 12036500,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_47.md:11",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第43行 Lead Generation Target",
+      "expected": 1449300,
+      "actual": 1449300,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_47.md:50",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第43行 Event Manager",
+      "expected": "Team Lead 47",
+      "actual": "Team Lead 47",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_47.md:51",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第43行 Marketing Lead",
+      "expected": "Marketing Manager 47",
+      "actual": "Marketing Manager 47",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_47.md:64",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第43行 Status",
+      "expected": "Active Planning",
+      "actual": "Active Planning",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_48.md",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第44行 Filename",
+      "expected": "event_plan_48.md",
+      "actual": "event_plan_48.md",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_48.md:1",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第44行 Event ID",
+      "expected": "Event 48",
+      "actual": "Event 48",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_48.md:4",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第44行 Event Name",
+      "expected": "Product Launch Event 48",
+      "actual": "Product Launch Event 48",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_48.md:5",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第44行 Date",
+      "expected": "2024-02-21",
+      "actual": "2024-02-21",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_48.md:6",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第44行 Location",
+      "expected": "Virtual / City 48",
+      "actual": "Virtual / City 48",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_48.md:7",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第44行 Expected Attendees",
+      "expected": 374000,
+      "actual": 374000,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_48.md:11",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第44行 Lead Generation Target",
+      "expected": 1691000,
+      "actual": 1691000,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_48.md:50",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第44行 Event Manager",
+      "expected": "Team Lead 48",
+      "actual": "Team Lead 48",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_48.md:51",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第44行 Marketing Lead",
+      "expected": "Marketing Manager 48",
+      "actual": "Marketing Manager 48",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_48.md:64",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第44行 Status",
+      "expected": "Active Planning",
+      "actual": "Active Planning",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_49.md",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第45行 Filename",
+      "expected": "event_plan_49.md",
+      "actual": "event_plan_49.md",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_49.md:1",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第45行 Event ID",
+      "expected": "Event 49",
+      "actual": "Event 49",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_49.md:4",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第45行 Event Name",
+      "expected": "Product Launch Event 49",
+      "actual": "Product Launch Event 49",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_49.md:5",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第45行 Date",
+      "expected": "2024-02-22",
+      "actual": "2024-02-22",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_49.md:6",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第45行 Location",
+      "expected": "Virtual / City 49",
+      "actual": "Virtual / City 49",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_49.md:7",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第45行 Expected Attendees",
+      "expected": 14037500,
+      "actual": 14037500,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_49.md:11",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第45行 Lead Generation Target",
+      "expected": 705000,
+      "actual": 705000,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_49.md:50",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第45行 Event Manager",
+      "expected": "Team Lead 49",
+      "actual": "Team Lead 49",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_49.md:51",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第45行 Marketing Lead",
+      "expected": "Marketing Manager 49",
+      "actual": "Marketing Manager 49",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_49.md:64",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第45行 Status",
+      "expected": "Active Planning",
+      "actual": "Active Planning",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_5.md",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第46行 Filename",
+      "expected": "event_plan_5.md",
+      "actual": "event_plan_5.md",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_5.md:1",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第46行 Event ID",
+      "expected": "Event 5",
+      "actual": "Event 5",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_5.md:4",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第46行 Event Name",
+      "expected": "Product Launch Event 5",
+      "actual": "Product Launch Event 5",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_5.md:5",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第46行 Date",
+      "expected": "2024-02-06",
+      "actual": "2024-02-06",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_5.md:6",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第46行 Location",
+      "expected": "Virtual / City 5",
+      "actual": "Virtual / City 5",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_5.md:7",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第46行 Expected Attendees",
+      "expected": 8160500,
+      "actual": 8160500,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_5.md:11",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第46行 Lead Generation Target",
+      "expected": 2537600,
+      "actual": 2537600,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_5.md:50",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第46行 Event Manager",
+      "expected": "Team Lead 5",
+      "actual": "Team Lead 5",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_5.md:51",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第46行 Marketing Lead",
+      "expected": "Marketing Manager 5",
+      "actual": "Marketing Manager 5",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_5.md:64",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第46行 Status",
+      "expected": "Active Planning",
+      "actual": "Active Planning",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_50.md",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第47行 Filename",
+      "expected": "event_plan_50.md",
+      "actual": "event_plan_50.md",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_50.md:1",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第47行 Event ID",
+      "expected": "Event 50",
+      "actual": "Event 50",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_50.md:4",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第47行 Event Name",
+      "expected": "Product Launch Event 50",
+      "actual": "Product Launch Event 50",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_50.md:5",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第47行 Date",
+      "expected": "2024-02-23",
+      "actual": "2024-02-23",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_50.md:6",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第47行 Location",
+      "expected": "Virtual / City 50",
+      "actual": "Virtual / City 50",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_50.md:7",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第47行 Expected Attendees",
+      "expected": 12523500,
+      "actual": 12523500,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_50.md:11",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第47行 Lead Generation Target",
+      "expected": 822900,
+      "actual": 822900,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_50.md:50",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第47行 Event Manager",
+      "expected": "Team Lead 50",
+      "actual": "Team Lead 50",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_50.md:51",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第47行 Marketing Lead",
+      "expected": "Marketing Manager 50",
+      "actual": "Marketing Manager 50",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_50.md:64",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第47行 Status",
+      "expected": "Active Planning",
+      "actual": "Active Planning",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_51.md",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第48行 Filename",
+      "expected": "event_plan_51.md",
+      "actual": "event_plan_51.md",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_51.md:1",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第48行 Event ID",
+      "expected": "Event 51",
+      "actual": "Event 51",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_51.md:4",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第48行 Event Name",
+      "expected": "Product Launch Event 51",
+      "actual": "Product Launch Event 51",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_51.md:5",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第48行 Date",
+      "expected": "2024-02-24",
+      "actual": "2024-02-24",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_51.md:6",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第48行 Location",
+      "expected": "Virtual / City 51",
+      "actual": "Virtual / City 51",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_51.md:7",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第48行 Expected Attendees",
+      "expected": 3799500,
+      "actual": 3799500,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_51.md:11",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第48行 Lead Generation Target",
+      "expected": 1919000,
+      "actual": 1919000,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_51.md:50",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第48行 Event Manager",
+      "expected": "Team Lead 51",
+      "actual": "Team Lead 51",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_51.md:51",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第48行 Marketing Lead",
+      "expected": "Marketing Manager 51",
+      "actual": "Marketing Manager 51",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_51.md:64",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第48行 Status",
+      "expected": "Active Planning",
+      "actual": "Active Planning",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_52.md",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第49行 Filename",
+      "expected": "event_plan_52.md",
+      "actual": "event_plan_52.md",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_52.md:1",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第49行 Event ID",
+      "expected": "Event 52",
+      "actual": "Event 52",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_52.md:4",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第49行 Event Name",
+      "expected": "Product Launch Event 52",
+      "actual": "Product Launch Event 52",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_52.md:5",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第49行 Date",
+      "expected": "2024-02-25",
+      "actual": "2024-02-25",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_52.md:6",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第49行 Location",
+      "expected": "Virtual / City 52",
+      "actual": "Virtual / City 52",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_52.md:7",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第49行 Expected Attendees",
+      "expected": 2555000,
+      "actual": 2555000,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_52.md:11",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第49行 Lead Generation Target",
+      "expected": 246200,
+      "actual": 246200,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_52.md:50",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第49行 Event Manager",
+      "expected": "Team Lead 52",
+      "actual": "Team Lead 52",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_52.md:51",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第49行 Marketing Lead",
+      "expected": "Marketing Manager 52",
+      "actual": "Marketing Manager 52",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_52.md:64",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第49行 Status",
+      "expected": "Active Planning",
+      "actual": "Active Planning",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_53.md",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第50行 Filename",
+      "expected": "event_plan_53.md",
+      "actual": "event_plan_53.md",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_53.md:1",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第50行 Event ID",
+      "expected": "Event 53",
+      "actual": "Event 53",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_53.md:4",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第50行 Event Name",
+      "expected": "Product Launch Event 53",
+      "actual": "Product Launch Event 53",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_53.md:5",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第50行 Date",
+      "expected": "2024-02-26",
+      "actual": "2024-02-26",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_53.md:6",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第50行 Location",
+      "expected": "Virtual / City 53",
+      "actual": "Virtual / City 53",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_53.md:7",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第50行 Expected Attendees",
+      "expected": 4656500,
+      "actual": 4656500,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_53.md:11",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第50行 Lead Generation Target",
+      "expected": 840600,
+      "actual": 840600,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_53.md:50",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第50行 Event Manager",
+      "expected": "Team Lead 53",
+      "actual": "Team Lead 53",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_53.md:51",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第50行 Marketing Lead",
+      "expected": "Marketing Manager 53",
+      "actual": "Marketing Manager 53",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_53.md:64",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第50行 Status",
+      "expected": "Active Planning",
+      "actual": "Active Planning",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_54.md",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第51行 Filename",
+      "expected": "event_plan_54.md",
+      "actual": "event_plan_54.md",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_54.md:1",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第51行 Event ID",
+      "expected": "Event 54",
+      "actual": "Event 54",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_54.md:4",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第51行 Event Name",
+      "expected": "Product Launch Event 54",
+      "actual": "Product Launch Event 54",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_54.md:5",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第51行 Date",
+      "expected": "2024-02-27",
+      "actual": "2024-02-27",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_54.md:6",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第51行 Location",
+      "expected": "Virtual / City 54",
+      "actual": "Virtual / City 54",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_54.md:7",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第51行 Expected Attendees",
+      "expected": 13734000,
+      "actual": 13734000,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_54.md:11",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第51行 Lead Generation Target",
+      "expected": 2129900,
+      "actual": 2129900,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_54.md:50",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第51行 Event Manager",
+      "expected": "Team Lead 54",
+      "actual": "Team Lead 54",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_54.md:51",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第51行 Marketing Lead",
+      "expected": "Marketing Manager 54",
+      "actual": "Marketing Manager 54",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_54.md:64",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第51行 Status",
+      "expected": "Active Planning",
+      "actual": "Active Planning",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_55.md",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第52行 Filename",
+      "expected": "event_plan_55.md",
+      "actual": "event_plan_55.md",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_55.md:1",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第52行 Event ID",
+      "expected": "Event 55",
+      "actual": "Event 55",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_55.md:4",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第52行 Event Name",
+      "expected": "Product Launch Event 55",
+      "actual": "Product Launch Event 55",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_55.md:5",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第52行 Date",
+      "expected": "2024-02-28",
+      "actual": "2024-02-28",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_55.md:6",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第52行 Location",
+      "expected": "Virtual / City 55",
+      "actual": "Virtual / City 55",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_55.md:7",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第52行 Expected Attendees",
+      "expected": 12027500,
+      "actual": 12027500,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_55.md:11",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第52行 Lead Generation Target",
+      "expected": 2798300,
+      "actual": 2798300,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_55.md:50",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第52行 Event Manager",
+      "expected": "Team Lead 55",
+      "actual": "Team Lead 55",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_55.md:51",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第52行 Marketing Lead",
+      "expected": "Marketing Manager 55",
+      "actual": "Marketing Manager 55",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_55.md:64",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第52行 Status",
+      "expected": "Active Planning",
+      "actual": "Active Planning",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_56.md",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第53行 Filename",
+      "expected": "event_plan_56.md",
+      "actual": "event_plan_56.md",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_56.md:1",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第53行 Event ID",
+      "expected": "Event 56",
+      "actual": "Event 56",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_56.md:4",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第53行 Event Name",
+      "expected": "Product Launch Event 56",
+      "actual": "Product Launch Event 56",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_56.md:5",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第53行 Date",
+      "expected": "2024-02-01",
+      "actual": "2024-02-01",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_56.md:6",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第53行 Location",
+      "expected": "Virtual / City 56",
+      "actual": "Virtual / City 56",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_56.md:7",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第53行 Expected Attendees",
+      "expected": 9550000,
+      "actual": 9550000,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_56.md:11",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第53行 Lead Generation Target",
+      "expected": 2935600,
+      "actual": 2935600,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_56.md:50",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第53行 Event Manager",
+      "expected": "Team Lead 56",
+      "actual": "Team Lead 56",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_56.md:51",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第53行 Marketing Lead",
+      "expected": "Marketing Manager 56",
+      "actual": "Marketing Manager 56",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_56.md:64",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第53行 Status",
+      "expected": "Active Planning",
+      "actual": "Active Planning",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_57.md",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第54行 Filename",
+      "expected": "event_plan_57.md",
+      "actual": "event_plan_57.md",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_57.md:1",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第54行 Event ID",
+      "expected": "Event 57",
+      "actual": "Event 57",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_57.md:4",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第54行 Event Name",
+      "expected": "Product Launch Event 57",
+      "actual": "Product Launch Event 57",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_57.md:5",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第54行 Date",
+      "expected": "2024-02-02",
+      "actual": "2024-02-02",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_57.md:6",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第54行 Location",
+      "expected": "Virtual / City 57",
+      "actual": "Virtual / City 57",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_57.md:7",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第54行 Expected Attendees",
+      "expected": 11581500,
+      "actual": 11581500,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_57.md:11",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第54行 Lead Generation Target",
+      "expected": 1605800,
+      "actual": 1605800,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_57.md:50",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第54行 Event Manager",
+      "expected": "Team Lead 57",
+      "actual": "Team Lead 57",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_57.md:51",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第54行 Marketing Lead",
+      "expected": "Marketing Manager 57",
+      "actual": "Marketing Manager 57",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_57.md:64",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第54行 Status",
+      "expected": "Active Planning",
+      "actual": "Active Planning",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_58.md",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第55行 Filename",
+      "expected": "event_plan_58.md",
+      "actual": "event_plan_58.md",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_58.md:1",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第55行 Event ID",
+      "expected": "Event 58",
+      "actual": "Event 58",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_58.md:4",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第55行 Event Name",
+      "expected": "Product Launch Event 58",
+      "actual": "Product Launch Event 58",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_58.md:5",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第55行 Date",
+      "expected": "2024-02-03",
+      "actual": "2024-02-03",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_58.md:6",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第55行 Location",
+      "expected": "Virtual / City 58",
+      "actual": "Virtual / City 58",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_58.md:7",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第55行 Expected Attendees",
+      "expected": 1295500,
+      "actual": 1295500,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_58.md:11",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第55行 Lead Generation Target",
+      "expected": 1633200,
+      "actual": 1633200,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_58.md:50",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第55行 Event Manager",
+      "expected": "Team Lead 58",
+      "actual": "Team Lead 58",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_58.md:51",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第55行 Marketing Lead",
+      "expected": "Marketing Manager 58",
+      "actual": "Marketing Manager 58",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_58.md:64",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第55行 Status",
+      "expected": "Active Planning",
+      "actual": "Active Planning",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_59.md",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第56行 Filename",
+      "expected": "event_plan_59.md",
+      "actual": "event_plan_59.md",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_59.md:1",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第56行 Event ID",
+      "expected": "Event 59",
+      "actual": "Event 59",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_59.md:4",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第56行 Event Name",
+      "expected": "Product Launch Event 59",
+      "actual": "Product Launch Event 59",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_59.md:5",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第56行 Date",
+      "expected": "2024-02-04",
+      "actual": "2024-02-04",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_59.md:6",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第56行 Location",
+      "expected": "Virtual / City 59",
+      "actual": "Virtual / City 59",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_59.md:7",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第56行 Expected Attendees",
+      "expected": 6418500,
+      "actual": 6418500,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_59.md:11",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第56行 Lead Generation Target",
+      "expected": 2929800,
+      "actual": 2929800,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_59.md:50",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第56行 Event Manager",
+      "expected": "Team Lead 59",
+      "actual": "Team Lead 59",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_59.md:51",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第56行 Marketing Lead",
+      "expected": "Marketing Manager 59",
+      "actual": "Marketing Manager 59",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_59.md:64",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第56行 Status",
+      "expected": "Active Planning",
+      "actual": "Active Planning",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_6.md",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第57行 Filename",
+      "expected": "event_plan_6.md",
+      "actual": "event_plan_6.md",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_6.md:1",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第57行 Event ID",
+      "expected": "Event 6",
+      "actual": "Event 6",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_6.md:4",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第57行 Event Name",
+      "expected": "Product Launch Event 6",
+      "actual": "Product Launch Event 6",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_6.md:5",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第57行 Date",
+      "expected": "2024-02-07",
+      "actual": "2024-02-07",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_6.md:6",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第57行 Location",
+      "expected": "Virtual / City 6",
+      "actual": "Virtual / City 6",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_6.md:7",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第57行 Expected Attendees",
+      "expected": 3522500,
+      "actual": 3522500,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_6.md:11",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第57行 Lead Generation Target",
+      "expected": 2356700,
+      "actual": 2356700,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_6.md:50",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第57行 Event Manager",
+      "expected": "Team Lead 6",
+      "actual": "Team Lead 6",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_6.md:51",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第57行 Marketing Lead",
+      "expected": "Marketing Manager 6",
+      "actual": "Marketing Manager 6",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_6.md:64",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第57行 Status",
+      "expected": "Active Planning",
+      "actual": "Active Planning",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_60.md",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第58行 Filename",
+      "expected": "event_plan_60.md",
+      "actual": "event_plan_60.md",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_60.md:1",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第58行 Event ID",
+      "expected": "Event 60",
+      "actual": "Event 60",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_60.md:4",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第58行 Event Name",
+      "expected": "Product Launch Event 60",
+      "actual": "Product Launch Event 60",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_60.md:5",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第58行 Date",
+      "expected": "2024-02-05",
+      "actual": "2024-02-05",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_60.md:6",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第58行 Location",
+      "expected": "Virtual / City 60",
+      "actual": "Virtual / City 60",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_60.md:7",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第58行 Expected Attendees",
+      "expected": 2510000,
+      "actual": 2510000,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_60.md:11",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第58行 Lead Generation Target",
+      "expected": 1985300,
+      "actual": 1985300,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_60.md:50",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第58行 Event Manager",
+      "expected": "Team Lead 60",
+      "actual": "Team Lead 60",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_60.md:51",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第58行 Marketing Lead",
+      "expected": "Marketing Manager 60",
+      "actual": "Marketing Manager 60",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_60.md:64",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第58行 Status",
+      "expected": "Active Planning",
+      "actual": "Active Planning",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_7.md",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第59行 Filename",
+      "expected": "event_plan_7.md",
+      "actual": "event_plan_7.md",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_7.md:1",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第59行 Event ID",
+      "expected": "Event 7",
+      "actual": "Event 7",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_7.md:4",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第59行 Event Name",
+      "expected": "Product Launch Event 7",
+      "actual": "Product Launch Event 7",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_7.md:5",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第59行 Date",
+      "expected": "2024-02-08",
+      "actual": "2024-02-08",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_7.md:6",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第59行 Location",
+      "expected": "Virtual / City 7",
+      "actual": "Virtual / City 7",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_7.md:7",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第59行 Expected Attendees",
+      "expected": 1930500,
+      "actual": 1930500,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_7.md:11",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第59行 Lead Generation Target",
+      "expected": 2903500,
+      "actual": 2903500,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_7.md:50",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第59行 Event Manager",
+      "expected": "Team Lead 7",
+      "actual": "Team Lead 7",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_7.md:51",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第59行 Marketing Lead",
+      "expected": "Marketing Manager 7",
+      "actual": "Marketing Manager 7",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_7.md:64",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第59行 Status",
+      "expected": "Active Planning",
+      "actual": "Active Planning",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_8.md",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第60行 Filename",
+      "expected": "event_plan_8.md",
+      "actual": "event_plan_8.md",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_8.md:1",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第60行 Event ID",
+      "expected": "Event 8",
+      "actual": "Event 8",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_8.md:4",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第60行 Event Name",
+      "expected": "Product Launch Event 8",
+      "actual": "Product Launch Event 8",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_8.md:5",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第60行 Date",
+      "expected": "2024-02-09",
+      "actual": "2024-02-09",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_8.md:6",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第60行 Location",
+      "expected": "Virtual / City 8",
+      "actual": "Virtual / City 8",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_8.md:7",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第60行 Expected Attendees",
+      "expected": 10049000,
+      "actual": 10049000,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_8.md:11",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第60行 Lead Generation Target",
+      "expected": 1162200,
+      "actual": 1162200,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_8.md:50",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第60行 Event Manager",
+      "expected": "Team Lead 8",
+      "actual": "Team Lead 8",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_8.md:51",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第60行 Marketing Lead",
+      "expected": "Marketing Manager 8",
+      "actual": "Marketing Manager 8",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_8.md:64",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第60行 Status",
+      "expected": "Active Planning",
+      "actual": "Active Planning",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_9.md",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第61行 Filename",
+      "expected": "event_plan_9.md",
+      "actual": "event_plan_9.md",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_9.md:1",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第61行 Event ID",
+      "expected": "Event 9",
+      "actual": "Event 9",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_9.md:4",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第61行 Event Name",
+      "expected": "Product Launch Event 9",
+      "actual": "Product Launch Event 9",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_9.md:5",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第61行 Date",
+      "expected": "2024-02-10",
+      "actual": "2024-02-10",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_9.md:6",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第61行 Location",
+      "expected": "Virtual / City 9",
+      "actual": "Virtual / City 9",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_9.md:7",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第61行 Expected Attendees",
+      "expected": 4669000,
+      "actual": 4669000,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_9.md:11",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第61行 Lead Generation Target",
+      "expected": 2398300,
+      "actual": 2398300,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_9.md:50",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第61行 Event Manager",
+      "expected": "Team Lead 9",
+      "actual": "Team Lead 9",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_9.md:51",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第61行 Marketing Lead",
+      "expected": "Marketing Manager 9",
+      "actual": "Marketing Manager 9",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "event_plan_9.md:64",
+      "evidence": "event_plan_v2.xlsx!Sheet1 第61行 Status",
+      "expected": "Active Planning",
+      "actual": "Active Planning",
+      "verdict": "pass"
+    }
+  ]
+}

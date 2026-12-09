@@ -1,0 +1,22 @@
+{
+ "role": "candidate_overlap",
+ "rubrics": [
+  {
+   "id": "L4-052-R01",
+   "dimension": "准确性",
+   "use": "原要求复核｜与脚本重合诊断",
+   "question": "交付物是否落实原题明确要求：Remove internal-only draft material, publish a final owner closeout PDF binder, and create warranty_followup_tracker.xlsx. Carry only open punchlist and unresolved warranty follow-up items, exclude closed/received items, and keep binder cover counts consistent with tracker rows.；Cross-document, multi-output workflow with PDF packet assembly and XLSX tracker preservation.；A revised .pdf binder and .xlsx follow-up tracker saved to /root/submission.",
+   "pass_criteria": [
+    "在原题指定的对象和范围内完成明确要求的操作，结果与题面、原始材料一致。"
+   ],
+   "fail_criteria": [
+    "遗漏明确要求、改错对象或范围，或交付内容与原始材料冲突。"
+   ],
+   "basis": [
+    "Remove internal-only draft material, publish a final owner closeout PDF binder, and create warranty_followup_tracker.xlsx. Carry only open punchlist and unresolved warranty follow-up items, exclude closed/received items, and keep binder cover counts consistent with tracker rows.；Cross-document, multi-output workflow with PDF packet assembly and XLSX tracker preservation.；A revised .pdf binder and .xlsx follow-up tracker saved to /root/submission."
+   ]
+  }
+ ],
+ "clipped": [],
+ "missing": []
+}

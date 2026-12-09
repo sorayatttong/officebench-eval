@@ -1,0 +1,22 @@
+{
+ "role": "candidate",
+ "rubrics": [
+  {
+   "id": "wordc_004-J01",
+   "dimension": "准确性",
+   "use": "语义补评候选｜试跑用，暂不纳入总分",
+   "artifact_refs": "行动追踪表新增字段与备注；源 DOCX 对应行动项；需定位原件与交付证据",
+   "question": "是否满足以下可核实的内容要求：新增或改写的备注仍附在正确的行动项上，保留原材料可确认的责任或行动含义？",
+   "pass_criteria": [
+    "新增或改写的备注仍附在正确的行动项上，保留原材料可确认的责任或行动含义。"
+   ],
+   "fail_criteria": [
+    "把约束或备注错配给其他行动，或补造负责人、期限或已完成状态。"
+   ],
+   "basis": [
+    "https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/composite_same_type__wordc_004_insert_status_column_and_formalize_notes_seed/instruction.md"
+   ]
+  }
+ ],
+ "clipped": []
+}

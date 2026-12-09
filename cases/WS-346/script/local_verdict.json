@@ -1,0 +1,27 @@
+{
+  "status": "pass",
+  "checks": [
+    {
+      "rule": "S01",
+      "source": "过期登记表 B4/K4；源模板只填一个可定日期",
+      "evidence": "固定资产全流程管理闭环表格.csv 第 1 个表：键覆盖",
+      "expected": 1,
+      "actual": {
+        "提交行": 1,
+        "缺行": 0,
+        "多行": 0,
+        "重复": 0
+      },
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "过期登记表 B4/K4；源模板只填一个可定日期",
+      "evidence": "固定资产全流程管理闭环表格.csv 第 1 个表 行23 失效日",
+      "expected": "2024-11-07",
+      "actual": "2024-11-07",
+      "verdict": "pass"
+    }
+  ],
+  "detail": null
+}

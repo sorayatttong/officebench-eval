@@ -1,0 +1,22 @@
+{
+ "role": "candidate",
+ "rubrics": [
+  {
+   "id": "L3-028-J01",
+   "dimension": "逻辑性",
+   "use": "语义补评候选｜试跑用，暂不纳入总分",
+   "artifact_refs": "风险分类矩阵、PPE 流程、溢漏处置树、讲者备注；需定位原件与交付证据",
+   "question": "是否满足以下可核实的内容要求：各页与公开课件指定的教学实验室范围一致，讲者备注和流程图不引入被移除的高风险场景？",
+   "pass_criteria": [
+    "各页与公开课件指定的教学实验室范围一致，讲者备注和流程图不引入被移除的高风险场景。"
+   ],
+   "fail_criteria": [
+    "名称虽改但表格、决策树或备注仍给出针对排除范围的指引，或不同页说法冲突。"
+   ],
+   "basis": [
+    "https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/docops_v2_l3_028_pptx_lab_safety_training_deck_remediation/instruction.md"
+   ]
+  }
+ ],
+ "clipped": []
+}

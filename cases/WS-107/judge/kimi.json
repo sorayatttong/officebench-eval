@@ -1,0 +1,160 @@
+{
+ "case": "WS-107",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "0217967155960504ab1b857f955f8c19d0609a2b480a31e810284",
+ "submission_sha256": "4650f4bdc3060bf2deda03e541eddc54976b6ee0fced7b1197d03b48192d70ad",
+ "elapsed_seconds": 78.581,
+ "usage": {
+  "completion_tokens": 2387,
+  "prompt_tokens": 79967,
+  "total_tokens": 82354,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-107-J01",
+   "verdict": "pass",
+   "location": "匿名交付 Global_Product_Strategy.md 第1-422行",
+   "reason": "题面要求生成并保存 Global_Product_Strategy.md；交付中该文件完整可读，含标题、十个章节及结尾。"
+  },
+  {
+   "id": "WS-107-J02",
+   "verdict": "pass",
+   "location": "Global_Product_Strategy.md 第7-11行、第42-48行、第54-55行、第414行",
+   "reason": "题面要求遍历五个市场订单数据；报告明确列出 USCA、Asia Pacific、Europe、LATAM、Africa，订单行记录量为200/365/248/133/54，合计1000行，并在分群口径中再次核对505+300+195=1000行。"
+  },
+  {
+   "id": "WS-107-J03",
+   "verdict": "pass",
+   "location": "Global_Product_Strategy.md 第11行、第102行、第202-207行、第411-415行",
+   "reason": "报告基准规模明确为总销售额1,710,971.47、总利润288,920.44、整体利润率16.89%，附录亦列出利润加总及利润率计算等式，与评分点一致。"
+  },
+  {
+   "id": "WS-107-J04",
+   "verdict": "pass",
+   "location": "Global_Product_Strategy.md 第20行、第96-100行、第107行、第117-120行",
+   "reason": "表1-1将 Asia Pacific 销售额列为800,511.75且为最高，Africa 利润率列为23.91%且为最高，LATAM 利润率列为14.78%且为最低；正文也分别作了说明。"
+  },
+  {
+   "id": "WS-107-J05",
+   "verdict": "pass",
+   "location": "Global_Product_Strategy.md 第97行、第100行、第119行",
+   "reason": "表1-1明确列出 Europe 销售额503,568.21、利润率17.70%，USCA 利润率22.15%，与评分点数值完全一致。"
+  },
+  {
+   "id": "WS-107-J06",
+   "verdict": "pass",
+   "location": "Global_Product_Strategy.md 第22行、第130-136行、第189-190行",
+   "reason": "表2-1明确给出 Technology 整体利润率19.16%、Furniture 13.66%；核心结论称 Technology 为利润引擎、Furniture 为利润漏斗，正文说明两者相差5.50个百分点，三类目比较中 Technology 最高、Furniture 最低。"
+  },
+  {
+   "id": "WS-107-J07",
+   "verdict": "pass",
+   "location": "Global_Product_Strategy.md 第132-134行、第191行",
+   "reason": "表2-1列明 Office Supplies 整体利润率17.49%，介于 Technology 的19.16%与 Furniture 的13.66%之间，正文将其定位为稳定现金牛。"
+  },
+  {
+   "id": "WS-107-J08",
+   "verdict": "pass",
+   "location": "Global_Product_Strategy.md 第24行、第102行、第200-207行、第222行、第413行",
+   "reason": "报告明确统计运费合计272,384.90，占总销售额15.92%，并在合计行写为272,385、15.9%；附录说明与 shipping_by_mode.csv 加总一致。"
+  },
+  {
+   "id": "WS-107-J09",
+   "verdict": "pass",
+   "location": "Global_Product_Strategy.md 第231-236行；原始材料 shipping_by_mode.csv 第2-5行",
+   "reason": "表3-2中 Standard Class 单行运费220元、平均时效4.92天，Same Day 单行运费334元、平均时效0.02天；220和334分别是对源文件219.75与333.80的整数取整，成本精度有损失但对应数值和配送天数均正确呈现。"
+  },
+  {
+   "id": "WS-107-J10",
+   "verdict": "fail",
+   "location": "Global_Product_Strategy.md 第231-236行；原始材料 shipping_by_mode.csv 第2行、第4行",
+   "reason": "题面及评分点要求准确呈现 First Class 和 Second Class 的订单数、平均成本、配送天数。报告表3-2虽列出 First Class 317行、平均时效2.09天及 Second Class 239行、平均时效2.81天，但平均成本仅写292和296的整数，未准确呈现源文件及物流汇总中的292.11和295.81；且表头使用“订单行”而非汇总文件的 Order_Count，未完整准确再现所要求数据。"
+  },
+  {
+   "id": "WS-107-J11",
+   "verdict": "pass",
+   "location": "Global_Product_Strategy.md 第30行、第268行、第294行；原始材料 segment_performance.csv 第2行",
+   "reason": "表4-1将 Consumer 销售额列为873,512、利润率18.11%，正文明确其为利润基本盘且销售、利润、利润率三项均为分群第一；销售额是源值873,512.42的整数呈现，贡献度判断一致。"
+  },
+  {
+   "id": "WS-107-J12",
+   "verdict": "pass",
+   "location": "Global_Product_Strategy.md 第30行、第270行、第296行；原始材料 segment_performance.csv 第4行",
+   "reason": "表4-1列明 Home Office 利润率13.34%、平均折扣9.7%，正文称其为明确短板、三个分群中唯一利润率低于15%且折扣最高；9.7%对应源文件0.0971的百分比四舍五入。"
+  },
+  {
+   "id": "WS-107-J13",
+   "verdict": "fail",
+   "location": "Global_Product_Strategy.md 第55行、第269行、第295行、第414行；原始材料 segment_performance.csv 第3行",
+   "reason": "评分点要求 Corporate 标注订单量300、销售额524,287.05、利润率16.96%。报告表4-1仅列销售额524,287、利润率16.96%，订单数写为262（唯一订单口径），未在该分群数据表中标注300；第55和414行虽说明汇总文件 Order_Count 的300实为订单行数，但没有按评分点将“订单量300”作为 Corporate 数据呈现，且销售额未保留到分。"
+  },
+  {
+   "id": "WS-107-J14",
+   "verdict": "pass",
+   "location": "Global_Product_Strategy.md 第28行、第306-316行、第321行",
+   "reason": "报告明确折扣>20%的101个订单行销售额144,163、合计利润-50,455，属于整体亏损；按报告同组数据计算利润率为-50,455/144,163=-35.00%，与评分点要求的101个订单及-35.00%整体利润率一致。"
+  },
+  {
+   "id": "WS-107-J15",
+   "verdict": "pass",
+   "location": "Global_Product_Strategy.md 第139-169行",
+   "reason": "题面要求分析各产品类目在不同市场的盈利表现；报告分别提供表2-2五个市场×三类目销售额矩阵、表2-3利润矩阵、表2-4利润率矩阵，覆盖 USCA、Asia Pacific、Europe、LATAM、Africa 每个市场的 Technology、Furniture、Office Supplies 三项指标。"
+  },
+  {
+   "id": "WS-107-J16",
+   "verdict": "pass",
+   "location": "Global_Product_Strategy.md 第330-338行、第351行",
+   "reason": "第8.1节提出 Asia Pacific 扩 Technology 份额并修复利润、Africa 复制低折扣和 Technology 主导模式且谨慎扩量、LATAM 通过合并发运、承运商比价和客单价门槛将利润率由14.78%提升至17.0%，覆盖深耕 Asia Pacific、保持 Africa 优势、改善 LATAM 利润率三类市场建议。"
+  },
+  {
+   "id": "WS-107-J17",
+   "verdict": "pass",
+   "location": "Global_Product_Strategy.md 第340-345行",
+   "reason": "第8.2节明确将 Technology 全类目列为增长投资方向，重点推广 Phones、Copiers、Accessories；将 Furniture 的 Tables、Chairs 列为改造对象，提出运费进定价、重新定价和限制促销深度，符合优先推广 Technology、重新评估 Furniture 定价的要求。"
+  },
+  {
+   "id": "WS-107-J18",
+   "verdict": "fail",
+   "location": "Global_Product_Strategy.md 第336行、第347-352行、第387行",
+   "reason": "报告提出默认 Standard Class、加急改为付费增值服务及压缩加急占比，可覆盖非紧急订单引导；但未提出“Same Day 仅限高价值高利润订单使用”这一具体限制规则，反而在第336行建议 LATAM 取消 Same Day，因此评分点所列物流优化建议未完整落实。"
+  },
+  {
+   "id": "WS-107-J19",
+   "verdict": "pass",
+   "location": "Global_Product_Strategy.md 第354-358行、第366-367行",
+   "reason": "第8.4节将 Consumer 作为复购与捆绑销售主战场并保持重点经营；对 Home Office 要求从折扣驱动转为产品组合驱动，并在低利润市场单设改善目标，结合第8.5节折扣硬上限、审批带和月度复核，构成收紧其折扣的具体管理建议。"
+  },
+  {
+   "id": "WS-107-J20",
+   "verdict": "pass",
+   "location": "Global_Product_Strategy.md 第28行、第304-324行、第360-368行",
+   "reason": "报告用折扣区间表证明20%以上转为亏损、>20%合计亏50,455，并在第8.5节明确“单行折扣≤20%；>20%需区域总经理+财务双签”，同时设审批带、品类差异和复盘机制，符合禁止超过20%无审批折扣及高折扣致亏的建议要求。"
+  },
+  {
+   "id": "WS-107-J21",
+   "verdict": "fail",
+   "location": "Global_Product_Strategy.md 第18-34行、第328-389行、第393-422行",
+   "reason": "评分点要求报告最后总结高吸引力市场（Africa/USCA）、最盈利类目 Technology、最大成本因素物流及四大政策修正方向。报告核心结论虽涵盖 Technology、物流及策略方向，并将 Africa 列为高利润样板，但对 USCA 的定位是“数据补齐前不投规模”（第338行），未将其总结为高吸引力市场；末尾为风险、附录和生成说明，也没有集中概括四大政策修正方向，故未完成所要求的最终总结。"
+  },
+  {
+   "id": "WS-107-J24",
+   "verdict": "pass",
+   "location": "Global_Product_Strategy.md 第34行、第370-380行",
+   "reason": "报告基线利润率为16.89%，情景S1为19.84%、S3为21.43%，并建议2016年以利润率20%为承诺目标、21.4%为挑战目标；整体利润率由16.89%至21.43%的表述对应提升约4.54个百分点，但明确落在19%-21%附近的预期目标区间且另有20%承诺目标，已给出可执行的提升预期。"
+  },
+  {
+   "id": "WS-107-J25",
+   "verdict": "pass",
+   "location": "Global_Product_Strategy.md 第360-368行、第386行",
+   "reason": "第8.5节明确建立管理层审批机制：超过20%须区域总经理与财务双签，15%-20%须区域负责人审批并登记，且月度复核、连续两月为负取消折扣资格；Q1路线亦安排折扣审批制度交付。"
+  }
+ ]
+}

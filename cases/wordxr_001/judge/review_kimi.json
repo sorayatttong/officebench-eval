@@ -1,0 +1,26 @@
+{
+  "case": "wordxr_001",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "items": [
+    {
+      "id": "wordxr_001-J01",
+      "verdict": "pass",
+      "location": "交付件 /root/submission/wordxr_001_publish_minutes_from_agenda_attendance_and_motion_log_seed.docx 第5—21行；对照原始材料 published_agenda_notes.pdf 第1页、attendance_rows.docx 第1—3行及 posting_fields.xlsx 的 Fields!A2:B4",
+      "reason": "题面要求在既有标题下发布纪要并正确填写参会信息、记录议案处理。交付件第5—10行依次保留 Call to Order、Licensure Renewals、Action Log 原有小节，并分别填入议程材料中的开会说明、三项许可续期无异议及工作人员将于2025年2月14日传阅更新版FAQ草案，未将议程项目改写为另一项已通过的动议或混淆处理结果。第13、18—21行在 Attendance 下按 attendance_rows.docx 正确列出 Chair—Dr. Karen Holt、Member A—Eli Monroe、Member B—Priya Singh，角色与姓名未错配，也未虚构缺席等出席状态；第15—17行的 Meeting Status、Chair、Posting Date 与 Fields!A2:B4 一致。第11—12行 Exception Watch 的“No exceptions reported.”虽无直接来源，但属于例外观察小结，并未新增关于参会人员、具体动议或其处理结果的无来源结论，故不构成本评分点所列失败情形。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 339,
+    "prompt_tokens": 1348,
+    "total_tokens": 1687,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "elapsed_seconds": 8.176,
+  "attempts": []
+}

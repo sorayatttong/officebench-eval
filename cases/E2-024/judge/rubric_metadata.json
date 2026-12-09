@@ -1,0 +1,23 @@
+{
+ "role": "duplicate_rule_diagnostic_only",
+ "rubrics": [
+  {
+   "id": "E2-024-R01",
+   "dimension": "准确性",
+   "use": "原要求复核｜不重复计分",
+   "artifact_refs": "input.pptx（原件）↔ edited.pptx（交付件）：第 4 页的 performance_table，第 4 行第 3 列（含表头）",
+   "question": "第 4 页的 performance_table，第 4 行第 3 列（含表头）是否已按题面纠正且仍为可编辑表格？",
+   "pass_criteria": [
+    "原生表格中的指定记录得到修正，表格仍可编辑，其他单元格保持。"
+   ],
+   "fail_criteria": [
+    "更正写在错误的区域，错改别的表格单元格，或用图片或文本框替代原生表格。"
+   ],
+   "basis": [
+    "The regional lead confirms APAC's Q2 value is 128 in the editable table on slide 4. Change only that table cell and keep the table editable."
+   ]
+  }
+ ],
+ "clipped": [],
+ "missing": []
+}

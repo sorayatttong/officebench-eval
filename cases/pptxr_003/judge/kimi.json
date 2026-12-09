@@ -1,0 +1,28 @@
+{
+  "case": "pptxr_003",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "02179671836208219937eadc6258ad89b117be868ee33edff28d9",
+  "submission_sha256": "86da8a9797b12edc88126ab428ff3735e6d20a6070d093a993c00a96f397b8a0",
+  "elapsed_seconds": 11.377,
+  "usage": {
+    "completion_tokens": 362,
+    "prompt_tokens": 2331,
+    "total_tokens": 2693,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pptxr_003-R01",
+      "verdict": "pass",
+      "location": "交付文件 /root/submission/pptxr_003_security_readout_appendix_refresh_from_questionnaire_and_evidence_seed.pptx：第1—9页；重点为第2页对象2、第3页表2、第5页对象1/4/5、第6页对象1/3—6、第8—9页",
+      "reason": "题面要求更新客户答案网格、复制附录参考页生成 Evidence Highlights、填写三条证据及 ID、保留主题与参考页几何，并按规定顺序排列七张实况页及两张未改参考页。交付第6页为 Customer Answer Grid，三个问题分别采用 quote_note.pdf 第1页原文，并填入与 summary_note.docx、control_status.xlsx 一致的答案；第5页标题为 Evidence Highlights，含 EVD-01、EVD-02、EVD-03 三条证据及来源内容。第1—7页依次为 Policy Readout、Summary、Risks、Evidence Divider、Evidence Highlights、Customer Answer Grid、Closing，第8—9页保留两张 Layout Reference 页且其可见文本与原始第6—7页一致。第2页摘要三条及第3页风险表也已按材料更新。第5、6页显式颜色延续相应参考页的 384A5B、FFFFFF、E6F1E7、FDF1CF 等用色；未重建为不同布局的版式迹象。现有文本与颜色提取未提供可直接核验的几何数值，但也没有参考页被改动或几何不符的证据，故不据此判失败。"
+    }
+  ]
+}

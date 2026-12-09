@@ -1,0 +1,28 @@
+{
+  "case": "excel_004",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718227437d33fc9bc995d0b9a1d1a745c6d0950638e1e2f",
+  "submission_sha256": "f172f2b914ca06dedae0712396609174b0fee972e036ddf0209973a94fd0cb30",
+  "elapsed_seconds": 11.671,
+  "usage": {
+    "completion_tokens": 185,
+    "prompt_tokens": 1931,
+    "total_tokens": 2116,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "excel_004-R01",
+      "verdict": "pass",
+      "location": "/root/submission/excel_004_project_sheet_structure_seed.xlsx：工作表 Project_A 的 A3:E6、工作表 Project_B 的 A3:E6，并对照原始材料同名工作表的 A3:D6",
+      "reason": "原题要求在 Project_A 和 Project_B 的 Task 与 Owner 之间插入 Priority 列并保留既有行数据，且仅进行表/工作表结构变更。交付中两张项目表均在 B3 设置 Priority，原 Owner、Due Date、Status 分别顺延至 C、D、E 列；第4至6行的任务、负责人、日期和状态均与原始材料逐行一致，未改变行顺序或遗漏数据，符合指定范围和 .xlsx 修订工作簿要求。"
+    }
+  ]
+}

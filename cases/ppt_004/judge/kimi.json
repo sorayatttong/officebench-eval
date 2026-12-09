@@ -1,0 +1,28 @@
+{
+  "case": "ppt_004",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718278257d335b84ce8255b194a031442d80d4f2116ae0e",
+  "submission_sha256": "e608364384c8368c259fc4dcc2bfa538b5f59b7f61aed31d0fce5540e208d5d5",
+  "elapsed_seconds": 6.991,
+  "usage": {
+    "completion_tokens": 210,
+    "prompt_tokens": 1605,
+    "total_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "ppt_004-R01",
+      "verdict": "pass",
+      "location": "/root/submission/ppt_004_slide_reorder_seed.pptx 第1页至第4页（各页对象1、对象2）",
+      "reason": "题面明确要求将幻灯片重排为 Executive Summary -> Root Cause -> Implementation Plan -> Appendix，并交付修正顺序的 .pptx。交付件第1页对象1为“1. Executive Summary”，第2页对象1为“2. Root Cause”，第3页对象1为“3. Implementation Plan”，第4页对象1为“4. Appendix”，顺序完全符合要求；各页对象2的说明文字也与原始材料对应页面一致，未见改错对象或内容冲突。交付路径及扩展名符合 /root/submission/ppt_004_slide_reorder_seed.pptx 的输出要求。"
+    }
+  ]
+}

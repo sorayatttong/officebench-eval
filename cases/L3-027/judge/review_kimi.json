@@ -1,0 +1,26 @@
+{
+  "case": "L3-027",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "items": [
+    {
+      "id": "L3-027-R01",
+      "verdict": "pass",
+      "location": "/root/submission/docops_v2_l3_027_pptx_food_recall_public_briefing_repair_output.pptx 第1—7页；重点为第1页对象2、7、8，第2页表10第2—7行，第3页表10，第6页表10及第7页表10",
+      "reason": "交付件按题面顺序保留并重建了7页公开简报：第1至7页标题依次为 Public Food Recall Briefing、Correction Register Applied、Affected Product Summary、Consumer Action Workflow、Retailer Removal Checklist、Communication Timeline、Final Release Checklist，原材料中的 PRIVATE Correction Scratch、INTERNAL Consumer Notes、Private Appendix、Legal Hold 等非公开页均未保留。明确事实均已落实：第1页对象2载明 FR-2407-B、2026-08-22、Undeclared sesame、126 affected stores，对象7和8载明 1-888-555-0134 与指定公开网址；第2页表10逐项列为 Applied，第3、5、6、7页相应表格也一致使用这些事实。交付文本中未见题面要求删除的 DRAFT、PRIVATE、INTERNAL、peanut、FR-2407-D、2026-08-12、162 stores、555-0100 或 do not publish。消费者流程、零售商清单、时间线和发布检查表均已重建为公开内容；现有提取证据未发现遗漏明确要求、改错对象或与原始材料冲突之处。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 342,
+    "prompt_tokens": 4371,
+    "total_tokens": 4713,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "elapsed_seconds": 11.333,
+  "attempts": []
+}

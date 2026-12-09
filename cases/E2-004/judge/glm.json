@@ -1,0 +1,28 @@
+{
+  "case": "E2-004",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718227407d33fc9bc995d0b9a1d1a745c6d095063f2d92b",
+  "submission_sha256": "db87cfe918d8191159114e7a8ff9272c0464511156b8b504d10768ed902d9854",
+  "elapsed_seconds": 4.157,
+  "usage": {
+    "completion_tokens": 107,
+    "prompt_tokens": 2695,
+    "total_tokens": 2802,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-004-R01",
+      "verdict": "pass",
+      "location": "edited.xlsx：Assumptions!B3；Summary!B4",
+      "reason": "题面要求将汇率更新为7.00且保持Summary公式链接。交付件Assumptions!B3由7.2改为7（数值等于7.00，格式0.00），Summary!B4仍为=Data!G2/Assumptions!B3，其他单元格与原件一致。"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "case": "L3-029",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "items": [
+    {
+      "id": "L3-029-R01",
+      "verdict": "evidence_error",
+      "location": "交付文件 /root/submission/docops_v2_l3_029_pptx_qbr_release_deck_output.pptx：第1—9页、第2页表2、第4页表3、第5页表2、第6页表2、第7页对象2、第8页对象2、第9页对象1—2；对照输入文件第10页及题面第13、16项",
+      "reason": "已提取内容显示：9页顺序及标题正确，Scratch Backup 和 Deprecated Roadmap 不再出现；Agenda 表含 Section、Slide、Owner 且页码与最终页序一致；第3—8页均有指定发布标识和 Slide X of 9；KPI、Customer Risks、Mitigation Plan、Decision Request 三句及 Appendix 公共来源句均符合题面，也未见 Draft 或原内部升级文本。但 Decision Request 的必需演讲者备注没有任何提取内容，无法确认其是否恰好为“Speaker note: ask for decision on renewal-risk outreach before reviewing appendix.”；同时锁定法律页虽保留了两段可见文字且未加页脚，但输入与交付均未提供该页备注及完整形状数量，无法核验题面第16项要求的文字、备注和形状数量完全不变。缺少 Decision Request 备注文本，以及输入和输出第10页/第9页锁定法律页的备注与形状清单，故不能判定完整工作流通过，也不能据此认定这些要求失败。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 342,
+    "prompt_tokens": 4159,
+    "total_tokens": 4501,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "elapsed_seconds": 15.407,
+  "attempts": []
+}

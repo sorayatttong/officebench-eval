@@ -1,0 +1,323 @@
+{
+  "status": "pass",
+  "checks": [
+    {
+      "rule": "S01",
+      "source": "盘点报告 14 段实际/账面数量",
+      "evidence": "Inventory_Optimization_Report.txt 物品14 盘点数量；表块/行 [(1, 14), (2, 15)]",
+      "expected": 537,
+      "actual": [
+        "537",
+        "537"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "盘点报告 14 段实际/账面数量",
+      "evidence": "Inventory_Optimization_Report.txt 物品14 账面数量；表块/行 [(1, 14), (2, 15)]",
+      "expected": 374,
+      "actual": [
+        "374",
+        "374"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "盘点报告 14 段实际/账面数量",
+      "evidence": "Inventory_Optimization_Report.txt 物品4 盘点数量；表块/行 [(1, 5), (2, 6)]",
+      "expected": 570,
+      "actual": [
+        "570",
+        "570"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "盘点报告 14 段实际/账面数量",
+      "evidence": "Inventory_Optimization_Report.txt 物品4 账面数量；表块/行 [(1, 5), (2, 6)]",
+      "expected": 202,
+      "actual": [
+        "202",
+        "202"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "盘点报告 14 段实际/账面数量",
+      "evidence": "Inventory_Optimization_Report.txt 物品10 盘点数量；表块/行 [(1, 10), (2, 11)]",
+      "expected": 520,
+      "actual": [
+        "520",
+        "520"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "盘点报告 14 段实际/账面数量",
+      "evidence": "Inventory_Optimization_Report.txt 物品10 账面数量；表块/行 [(1, 10), (2, 11)]",
+      "expected": 444,
+      "actual": [
+        "444",
+        "444"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "盘点报告 14 段实际/账面数量",
+      "evidence": "Inventory_Optimization_Report.txt 物品9 盘点数量；表块/行 [(1, 9), (2, 10)]",
+      "expected": 340,
+      "actual": [
+        "340",
+        "340"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "盘点报告 14 段实际/账面数量",
+      "evidence": "Inventory_Optimization_Report.txt 物品9 账面数量；表块/行 [(1, 9), (2, 10)]",
+      "expected": 341,
+      "actual": [
+        "341",
+        "341"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "盘点报告 14 段实际/账面数量",
+      "evidence": "Inventory_Optimization_Report.txt 物品2 盘点数量；表块/行 [(1, 3), (2, 4)]",
+      "expected": 419,
+      "actual": [
+        "419",
+        "419"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "盘点报告 14 段实际/账面数量",
+      "evidence": "Inventory_Optimization_Report.txt 物品2 账面数量；表块/行 [(1, 3), (2, 4)]",
+      "expected": 500,
+      "actual": [
+        "500",
+        "500"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "盘点报告 14 段实际/账面数量",
+      "evidence": "Inventory_Optimization_Report.txt 物品3 盘点数量；表块/行 [(1, 4), (2, 5)]",
+      "expected": 389,
+      "actual": [
+        "389",
+        "389"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "盘点报告 14 段实际/账面数量",
+      "evidence": "Inventory_Optimization_Report.txt 物品3 账面数量；表块/行 [(1, 4), (2, 5)]",
+      "expected": 369,
+      "actual": [
+        "369",
+        "369"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "盘点报告 14 段实际/账面数量",
+      "evidence": "Inventory_Optimization_Report.txt 物品15 盘点数量；表块/行 [(1, 15), (2, 16)]",
+      "expected": 310,
+      "actual": [
+        "310",
+        "310"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "盘点报告 14 段实际/账面数量",
+      "evidence": "Inventory_Optimization_Report.txt 物品15 账面数量；表块/行 [(1, 15), (2, 16)]",
+      "expected": 125,
+      "actual": [
+        "125",
+        "125"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "盘点报告 14 段实际/账面数量",
+      "evidence": "Inventory_Optimization_Report.txt 物品13 盘点数量；表块/行 [(1, 13), (2, 14)]",
+      "expected": 293,
+      "actual": [
+        "293",
+        "293"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "盘点报告 14 段实际/账面数量",
+      "evidence": "Inventory_Optimization_Report.txt 物品13 账面数量；表块/行 [(1, 13), (2, 14)]",
+      "expected": 212,
+      "actual": [
+        "212",
+        "212"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "盘点报告 14 段实际/账面数量",
+      "evidence": "Inventory_Optimization_Report.txt 物品8 盘点数量；表块/行 [(1, 8), (2, 9)]",
+      "expected": 404,
+      "actual": [
+        "404",
+        "404"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "盘点报告 14 段实际/账面数量",
+      "evidence": "Inventory_Optimization_Report.txt 物品8 账面数量；表块/行 [(1, 8), (2, 9)]",
+      "expected": 212,
+      "actual": [
+        "212",
+        "212"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "盘点报告 14 段实际/账面数量",
+      "evidence": "Inventory_Optimization_Report.txt 物品5 盘点数量；表块/行 [(1, 6), (2, 7)]",
+      "expected": 223,
+      "actual": [
+        "223",
+        "223"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "盘点报告 14 段实际/账面数量",
+      "evidence": "Inventory_Optimization_Report.txt 物品5 账面数量；表块/行 [(1, 6), (2, 7)]",
+      "expected": 588,
+      "actual": [
+        "588",
+        "588"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "盘点报告 14 段实际/账面数量",
+      "evidence": "Inventory_Optimization_Report.txt 物品12 盘点数量；表块/行 [(1, 12), (2, 13)]",
+      "expected": 102,
+      "actual": [
+        "102",
+        "102"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "盘点报告 14 段实际/账面数量",
+      "evidence": "Inventory_Optimization_Report.txt 物品12 账面数量；表块/行 [(1, 12), (2, 13)]",
+      "expected": 277,
+      "actual": [
+        "277",
+        "277"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "盘点报告 14 段实际/账面数量",
+      "evidence": "Inventory_Optimization_Report.txt 物品11 盘点数量；表块/行 [(1, 11), (2, 12)]",
+      "expected": 101,
+      "actual": [
+        "101",
+        "101"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "盘点报告 14 段实际/账面数量",
+      "evidence": "Inventory_Optimization_Report.txt 物品11 账面数量；表块/行 [(1, 11), (2, 12)]",
+      "expected": 170,
+      "actual": [
+        "170",
+        "170"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "盘点报告 14 段实际/账面数量",
+      "evidence": "Inventory_Optimization_Report.txt 物品7 盘点数量；表块/行 [(1, 7), (2, 8)]",
+      "expected": 368,
+      "actual": [
+        "368",
+        "368"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "盘点报告 14 段实际/账面数量",
+      "evidence": "Inventory_Optimization_Report.txt 物品7 账面数量；表块/行 [(1, 7), (2, 8)]",
+      "expected": 167,
+      "actual": [
+        "167",
+        "167"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "盘点报告 14 段实际/账面数量",
+      "evidence": "Inventory_Optimization_Report.txt 物品1 盘点数量；表块/行 [(1, 2), (2, 3)]",
+      "expected": 277,
+      "actual": [
+        "277",
+        "277"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "盘点报告 14 段实际/账面数量",
+      "evidence": "Inventory_Optimization_Report.txt 物品1 账面数量；表块/行 [(1, 2), (2, 3)]",
+      "expected": 335,
+      "actual": [
+        "335",
+        "335"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "盘点报告 14 段实际/账面数量",
+      "evidence": "Inventory_Optimization_Report.txt 原件键覆盖",
+      "expected": 14,
+      "actual": 14,
+      "verdict": "pass"
+    }
+  ],
+  "unevaluated": [],
+  "detail": ""
+}

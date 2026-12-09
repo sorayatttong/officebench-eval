@@ -1,0 +1,28 @@
+{
+  "case": "L3-021",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718387658427deff93a3e6360e32202b6d931cb3033a85a",
+  "submission_sha256": "8f58aa8a4fe119321db28cdba32f6b55b21acbf10deb1c8d8544dcd9164bba68",
+  "elapsed_seconds": 7.692,
+  "usage": {
+    "completion_tokens": 445,
+    "prompt_tokens": 3846,
+    "total_tokens": 4291,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 133
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L3-021-R01",
+      "verdict": "pass",
+      "location": "/root/submission/docops_v2_l3_021_pptx_shelter_accessibility_public_remediation_output.pptx 第1-8页",
+      "reason": "交付件按题面要求重建为恰好8页且顺序正确（第1页 Emergency Shelter Public Briefing 至第8页 Accessibility Checklist）；修正项均落实：第1页与第2页显示18个避难所、14个无障碍（非16/11），第6页热线为1-800-555-0148、网站为https://city.example/shelters/public并含accessibility@city.example，更新日期2026-07-20（第1、3、4、7页）；原始材料中的DRAFT/PRIVATE/INTERNAL、个人电话555-0199、内部链接internal.example、EOC及隐私备注均未出现在交付件中；样式迁移有证据：第1页含102A43与F59E0B，第2-8页含F7FBFF背景、102A43标题色、F59E0B强调色，表格页含0B5CAD表头填充；每页均有页脚 Public Shelter Accessibility Briefing | 2026。alt文本与超链接的实际对象属性在提取内容中不可见，但第8页清单声明已配置，且无任何与题面冲突的证据，故判定通过。"
+    }
+  ]
+}

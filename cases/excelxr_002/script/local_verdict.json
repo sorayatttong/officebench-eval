@@ -1,0 +1,5 @@
+{
+  "status": "fail",
+  "log": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/var/folders/3y/8chyvg8x3jb80qq5nmc2tgwh0000gn/T/officebench-docops-tt11yah4/test_outputs.py\", line 463, in test_semantic_verifier\n    verify_excel()\n  File \"/var/folders/3y/8chyvg8x3jb80qq5nmc2tgwh0000gn/T/officebench-docops-tt11yah4/test_outputs.py\", line 253, in verify_excel\n    assert actual == expected, f'{ref}: expected formula {expected!r}, found {actual!r}'\n           ^^^^^^^^^^^^^^^^^^\nAssertionError: Returned Sheets!H2: expected formula '=IF(F2=\"Late\",MAX(0,TODAY()-G2),0)', found '=IF($I2=\"\",0,MAX(0,$I2-$G2))'\n",
+  "native_assertion_bundle": true
+}

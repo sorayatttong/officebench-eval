@@ -1,0 +1,154 @@
+{
+ "case": "WS-159",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "0217967156290139a5685e33c81ebc7a325510351e9b158a4d900",
+ "submission_sha256": "cbb7f6a98c06a02be35bd6920c5ad8c20ba767cd1db26a0a4460877d87c2e5d7",
+ "elapsed_seconds": 39.351,
+ "usage": {
+  "completion_tokens": 1936,
+  "prompt_tokens": 44098,
+  "total_tokens": 46034,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-159-J01",
+   "verdict": "pass",
+   "location": "event_plan_v2.xlsx，Sheet1，A2:J61",
+   "reason": "题面要求结合原有计划文件补充修正表格并输出event_plan_v2.xlsx。交付件Sheet1第1行为表头，第2至61行共60条活动记录，覆盖event_plan_1.md至event_plan_60.md，记录数完整。"
+  },
+  {
+   "id": "WS-159-J02",
+   "verdict": "pass",
+   "location": "event_plan_v2.xlsx，Sheet1，B2:B61及A2:A61",
+   "reason": "评分点要求Event 1至Event 60连续且无缺失。B列60条记录逐一覆盖Event 1、2、3……60，A列对应文件名也覆盖event_plan_1.md至event_plan_60.md，未发现缺号或重复编号。"
+  },
+  {
+   "id": "WS-159-J03",
+   "verdict": "pass",
+   "location": "event_plan_v2.xlsx，Sheet1，A1:J1",
+   "reason": "A1:J1依次为Filename、Event ID、Event Name、Date、Location、Expected Attendees、Lead Generation Target、Event Manager、Marketing Lead、Status，与指定的10列名称及顺序完全一致。"
+  },
+  {
+   "id": "WS-159-J04",
+   "verdict": "pass",
+   "location": "event_plan_v2.xlsx，Sheet1，第35行（B35、F35、G35）；对照event_plan_4.md第7、11行",
+   "reason": "B35为Event 4，F35=12690500，G35=79600，与评分点指定数值一致，也与event_plan_4.md的Expected Attendees和Lead generation目标一致。"
+  },
+  {
+   "id": "WS-159-J05",
+   "verdict": "pass",
+   "location": "event_plan_v2.xlsx，Sheet1，第46行（B46、F46、G46）；对照event_plan_5.md第7、11行",
+   "reason": "B46为Event 5，F46=8160500，G46=2537600，与评分点指定数值及原计划文件内容一致。"
+  },
+  {
+   "id": "WS-159-J06",
+   "verdict": "pass",
+   "location": "event_plan_v2.xlsx，Sheet1，第5行（B5、F5、G5）；对照event_plan_12.md第7、11行",
+   "reason": "B5为Event 12，F5=7575000，G5=3191800，补入的记录数值正确，符合评分点要求。"
+  },
+  {
+   "id": "WS-159-J07",
+   "verdict": "pass",
+   "location": "event_plan_v2.xlsx，Sheet1，第27行（B27、F27、G27）；对照event_plan_32.md第7、11行",
+   "reason": "B27为Event 32，F27=12871000，G27=3223700，与评分点指定数值及event_plan_32.md一致。"
+  },
+  {
+   "id": "WS-159-J08",
+   "verdict": "pass",
+   "location": "event_plan_v2.xlsx，Sheet1，第37行（B37、F37、G37）；对照event_plan_41.md第7、11行",
+   "reason": "B37为Event 41，F37=11669000，G37=418200，与评分点指定数值及原计划文件一致。"
+  },
+  {
+   "id": "WS-159-J09",
+   "verdict": "pass",
+   "location": "event_plan_v2.xlsx，Sheet1，第40行（B40、F40、G40）；对照event_plan_44.md第7、11行",
+   "reason": "B40为Event 44，F40=15646000，G40=1504000，与评分点指定数值及event_plan_44.md一致。"
+  },
+  {
+   "id": "WS-159-J10",
+   "verdict": "pass",
+   "location": "event_plan_v2.xlsx，Sheet1，第41行（B41、F41、G41）；对照event_plan_45.md第7、11行",
+   "reason": "B41为Event 45，F41=4969500，G41=323500，与评分点指定数值及原计划文件一致。"
+  },
+  {
+   "id": "WS-159-J11",
+   "verdict": "pass",
+   "location": "event_plan_v2.xlsx，Sheet1，第42行（B42、F42、G42）；对照event_plan_46.md第7、11行",
+   "reason": "B42为Event 46，F42=11753500，G42=3065600，与评分点指定数值及event_plan_46.md一致。"
+  },
+  {
+   "id": "WS-159-J12",
+   "verdict": "pass",
+   "location": "event_plan_v2.xlsx，Sheet1，第48行（B48、F48、G48）；对照event_plan_51.md第7、11行",
+   "reason": "B48为Event 51，F48=3799500，G48=1919000，与评分点指定数值及原计划文件一致。"
+  },
+  {
+   "id": "WS-159-J13",
+   "verdict": "pass",
+   "location": "event_plan_v2.xlsx，Sheet1，第51行（B51、F51、G51）；对照event_plan_54.md第7、11行",
+   "reason": "B51为Event 54，F51=13734000，G51=2129900，与评分点指定数值及event_plan_54.md一致。"
+  },
+  {
+   "id": "WS-159-J14",
+   "verdict": "pass",
+   "location": "event_plan_v2.xlsx，Sheet1，第56行（B56、F56、G56）；对照event_plan_59.md第7、11行",
+   "reason": "B56为Event 59，F56=6418500，G56=2929800，与评分点指定数值及原计划文件一致。"
+  },
+  {
+   "id": "WS-159-J15",
+   "verdict": "pass",
+   "location": "event_plan_v2.xlsx，Sheet1，D2:D61；数字格式抽取信息",
+   "reason": "D列60个单元格均以“YYYY-MM-DD 00:00:00”的日期时间值呈现，无空值、错误文本或无效日期；抽取信息还显示D2:D5数字格式为mm-dd-yy。各日期与对应md第5行一致，例如Event 16的D9已修正为2024-02-17，Event 52的D49为2024-02-25。"
+  },
+  {
+   "id": "WS-159-J16",
+   "verdict": "pass",
+   "location": "event_plan_v2.xlsx，Sheet1，B2:B61与E2:E61",
+   "reason": "逐行核对60条记录，E列均为“Virtual / City X”，且X与B列Event编号一致；原表错误已修正，例如E2=Virtual / City 1对应Event 1，E49=Virtual / City 52对应Event 52。"
+  },
+  {
+   "id": "WS-159-J17",
+   "verdict": "pass",
+   "location": "event_plan_v2.xlsx，Sheet1，B2:B61与H2:H61",
+   "reason": "H列60个值均为“Team Lead X”格式，且X与同行Event编号一致，如H2=Team Lead 1、H27=Team Lead 32、H58=Team Lead 60，未发现不一致或空值。"
+  },
+  {
+   "id": "WS-159-J18",
+   "verdict": "pass",
+   "location": "event_plan_v2.xlsx，Sheet1，B2:B61与I2:I61",
+   "reason": "I列60个值均为“Marketing Manager X”格式，且X与同行Event编号一致，如I2=Marketing Manager 1、I37=Marketing Manager 41、I56=Marketing Manager 59，未发现不一致或空值。"
+  },
+  {
+   "id": "WS-159-J19",
+   "verdict": "pass",
+   "location": "event_plan_v2.xlsx，Sheet1，F2:F61",
+   "reason": "Expected Attendees列60个值均为正整数，无零值、空值或非整数；最小可见值包括F10=830500、F26=704000、F44=374000，其余也均为非零整数。"
+  },
+  {
+   "id": "WS-159-J20",
+   "verdict": "pass",
+   "location": "event_plan_v2.xlsx，Sheet1，G2:G61",
+   "reason": "Lead Generation Target列60个值均为正整数，无零值、空值或非整数；包括较小的G22=13100、G23=52100、G35=79600等，均满足非零整数要求。"
+  },
+  {
+   "id": "WS-159-J21",
+   "verdict": "pass",
+   "location": "event_plan_v2.xlsx，Sheet1，J2:J61",
+   "reason": "J列全部60条记录均为Active Planning，与各event_plan_md文件第64行的Status一致，未发现其他状态或空值。"
+  },
+  {
+   "id": "WS-159-J22",
+   "verdict": "pass",
+   "location": "匿名交付文件event_plan_v2.xlsx，Sheet1内容抽取结果",
+   "reason": "交付文件名为题面指定的event_plan_v2.xlsx，扩展名为xlsx；其Sheet1表头、A1:J61单元格及数字格式均已被正常解析读取，证据足以确认文件可正常打开读取。"
+  }
+ ]
+}

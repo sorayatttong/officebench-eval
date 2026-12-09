@@ -1,0 +1,34 @@
+{
+  "case": "excel_008",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796553633783a7a0bc1f87b315ef8703bc143baa2e73f84e17",
+  "submission_sha256": "b030c81c1fb4e372f441dc82b5a26c3b6b49b121fbc406f24ad022fa583ca2b4",
+  "elapsed_seconds": 9.768,
+  "usage": {
+    "completion_tokens": 319,
+    "prompt_tokens": 1693,
+    "total_tokens": 2012,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "excel_008-J01",
+      "verdict": "pass",
+      "location": "交付件 /root/submission/excel_008_client_update_editing_seed.xlsx，工作表 Status Draft，单元格 B8；对照源文件同表 B8",
+      "reason": "题面要求仅重写 B8，使其更正式、适合客户沟通，同时保留进度不确定的含义；评分点进一步要求不得新增确认日期、承诺或确定性表述。交付 B8 写明供应商曾多次晚于约定截止日期交付且文件不完整，并明确“the schedule dates provided remain provisional pending completion of validation”，保留了日期仍属暂定、尚待验证的风险信号，未给出确认日期或兑现承诺，也未引入原文不支持的进度结论。"
+    },
+    {
+      "id": "excel_008-J02",
+      "verdict": "pass",
+      "location": "交付件 /root/submission/excel_008_client_update_editing_seed.xlsx，工作表 Status Draft，单元格 B8；对照源文件同表 B8",
+      "reason": "题面要求 B8 的措辞正式且 client-safe，并以中性事实表达进度风险。交付文本以“On more than one occasion”客观说明多次延期，以“provided an incomplete file”陈述文件不完整，再用“as a result”说明日期暂定的后果；相较源 B8 的“missed the deadline again”和“we cannot trust the dates they gave us”，已去除直接指责及不信任供应商的情绪化表达，同时让客户能够清楚判断进度风险，未使用掩盖风险的回避性措辞。"
+    }
+  ]
+}

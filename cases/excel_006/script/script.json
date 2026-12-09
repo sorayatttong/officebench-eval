@@ -1,0 +1,159 @@
+{
+ "repairs": [
+  "excel_006_scheduling"
+ ],
+ "script": "officebench_docops_native.py",
+ "script_sha256": "fc723774b46bc973c1dad3e319d59d59fbdded62a29ac6cc1a125c883fc53d22",
+ "runs": {
+  "original": {
+   "baseline": {
+    "status": "fail",
+    "log": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________________ test_semantic_verifier ____________________________\n<replay>/tests/test_outputs.py:38: in test_semantic_verifier\n    verify_task()\n<replay>/tests/test_outputs.py:30: in verify_task\n    require_any_group(joined, [['schedule', 'shutdown', 'slip']], TASK_ID)\n<replay>/tests/verifier_utils.py:49: in require_any_group\n    raise AssertionError(f'{label}: none of the accepted phrase groups were found: {groups}')\nE   AssertionError: excel_006: none of the accepted phrase groups were found: [['schedule', 'shutdown', 'slip']]\n- generated xml file: <replay>/result.xml -\n=========================== short test summary info ============================\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_semantic_verifier\n1 failed in 8.59s\n",
+    "checks": [
+     {
+      "name": "test_semantic_verifier",
+      "verdict": "fail",
+      "detail": "AssertionError: excel_006: none of the accepted phrase groups were found: [['schedule', 'shutdown', 'slip']]\n<replay>/tests/test_outputs.py:38: in test_semantic_verifier\n    verify_task()\n<replay>/tests/test_outputs.py:30: in verify_task\n    require_any_group(joined, [['schedule', 'shutdown', 'slip']], TASK_ID)\n<replay>/tests/verifier_utils.py:49: in require_any_group\n    raise AssertionError(f'{label}: none of the accepted phrase groups were found: {groups}')\nE   AssertionError: excel_006: none of the accepted phrase groups were found: [['schedule', 'shutdown', 'slip']]"
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 1 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "applied": {
+    "status": "pass",
+    "log": ".                                                                        [100%]\n- generated xml file: <replay>/result.xml -\n1 passed in 11.52s\n",
+    "checks": [
+     {
+      "name": "test_semantic_verifier",
+      "verdict": "pass",
+      "detail": ""
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 1 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "artifact": "workbuddy_ark_runs/remaining376-dec06/excel_006/delta/submission/excel_006_summary_generation_seed.xlsx",
+   "artifact_sha256": "a37d2c8a3e796cf67d42952bb53a4f1536179b382d8d925db9853ad7994a8fd5"
+  },
+  "correct": {
+   "baseline": {
+    "status": "pass",
+    "log": ".                                                                        [100%]\n- generated xml file: <replay>/result.xml -\n1 passed in 8.75s\n",
+    "checks": [
+     {
+      "name": "test_semantic_verifier",
+      "verdict": "pass",
+      "detail": ""
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 1 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "applied": {
+    "status": "pass",
+    "log": ".                                                                        [100%]\n- generated xml file: <replay>/result.xml -\n1 passed in 5.70s\n",
+    "checks": [
+     {
+      "name": "test_semantic_verifier",
+      "verdict": "pass",
+      "detail": ""
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 1 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "artifact": ".officebench-scoring/docops-controls/excel_006/correct/excel_006_summary_generation_seed.xlsx",
+   "artifact_sha256": "b0fa116ee4d184827a943e90782b34973a7360150bcfa9e9d31ed0a431330150"
+  },
+  "semantic_mutant": {
+   "baseline": {
+    "status": "pass",
+    "log": ".                                                                        [100%]\n- generated xml file: <replay>/result.xml -\n1 passed in 5.82s\n",
+    "checks": [
+     {
+      "name": "test_semantic_verifier",
+      "verdict": "pass",
+      "detail": ""
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 1 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "applied": {
+    "status": "pass",
+    "log": ".                                                                        [100%]\n- generated xml file: <replay>/result.xml -\n1 passed in 4.58s\n",
+    "checks": [
+     {
+      "name": "test_semantic_verifier",
+      "verdict": "pass",
+      "detail": ""
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 1 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "artifact": ".officebench-scoring/docops-controls/excel_006/semantic_mutant/excel_006_summary_generation_seed.xlsx",
+   "artifact_sha256": "2745dd7605afe346fe9ab36e1f3832121f562ed19548679a9555adb88b5f7f0d"
+  },
+  "equivalent": {
+   "baseline": {
+    "status": "fail",
+    "log": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________________ test_semantic_verifier ____________________________\n<replay>/tests/test_outputs.py:38: in test_semantic_verifier\n    verify_task()\n<replay>/tests/test_outputs.py:30: in verify_task\n    require_any_group(joined, [['schedule', 'shutdown', 'slip']], TASK_ID)\n<replay>/tests/verifier_utils.py:49: in require_any_group\n    raise AssertionError(f'{label}: none of the accepted phrase groups were found: {groups}')\nE   AssertionError: excel_006: none of the accepted phrase groups were found: [['schedule', 'shutdown', 'slip']]\n- generated xml file: <replay>/result.xml -\n=========================== short test summary info ============================\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_semantic_verifier\n1 failed in 2.34s\n",
+    "checks": [
+     {
+      "name": "test_semantic_verifier",
+      "verdict": "fail",
+      "detail": "AssertionError: excel_006: none of the accepted phrase groups were found: [['schedule', 'shutdown', 'slip']]\n<replay>/tests/test_outputs.py:38: in test_semantic_verifier\n    verify_task()\n<replay>/tests/test_outputs.py:30: in verify_task\n    require_any_group(joined, [['schedule', 'shutdown', 'slip']], TASK_ID)\n<replay>/tests/verifier_utils.py:49: in require_any_group\n    raise AssertionError(f'{label}: none of the accepted phrase groups were found: {groups}')\nE   AssertionError: excel_006: none of the accepted phrase groups were found: [['schedule', 'shutdown', 'slip']]"
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 1 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "applied": {
+    "status": "pass",
+    "log": ".                                                                        [100%]\n- generated xml file: <replay>/result.xml -\n1 passed in 2.55s\n",
+    "checks": [
+     {
+      "name": "test_semantic_verifier",
+      "verdict": "pass",
+      "detail": ""
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 1 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "artifact": "workbuddy_ark_runs/scoring-adjudication-v2/formal-v3-replay/excel_006/fixtures/equivalent/excel_006_summary_generation_seed.xlsx",
+   "artifact_sha256": "4b8d18de0dbc60f75d4272219fb1fbdce4ac8174b4be1dd48061f995db51a03f"
+  },
+  "no_scheduling": {
+   "baseline": {
+    "status": "fail",
+    "log": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________________ test_semantic_verifier ____________________________\n<replay>/tests/test_outputs.py:38: in test_semantic_verifier\n    verify_task()\n<replay>/tests/test_outputs.py:30: in verify_task\n    require_any_group(joined, [['schedule', 'shutdown', 'slip']], TASK_ID)\n<replay>/tests/verifier_utils.py:49: in require_any_group\n    raise AssertionError(f'{label}: none of the accepted phrase groups were found: {groups}')\nE   AssertionError: excel_006: none of the accepted phrase groups were found: [['schedule', 'shutdown', 'slip']]\n- generated xml file: <replay>/result.xml -\n=========================== short test summary info ============================\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_semantic_verifier\n1 failed in 2.62s\n",
+    "checks": [
+     {
+      "name": "test_semantic_verifier",
+      "verdict": "fail",
+      "detail": "AssertionError: excel_006: none of the accepted phrase groups were found: [['schedule', 'shutdown', 'slip']]\n<replay>/tests/test_outputs.py:38: in test_semantic_verifier\n    verify_task()\n<replay>/tests/test_outputs.py:30: in verify_task\n    require_any_group(joined, [['schedule', 'shutdown', 'slip']], TASK_ID)\n<replay>/tests/verifier_utils.py:49: in require_any_group\n    raise AssertionError(f'{label}: none of the accepted phrase groups were found: {groups}')\nE   AssertionError: excel_006: none of the accepted phrase groups were found: [['schedule', 'shutdown', 'slip']]"
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 1 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "applied": {
+    "status": "fail",
+    "log": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________________ test_semantic_verifier ____________________________\n<replay>/tests/test_outputs.py:38: in test_semantic_verifier\n    verify_task()\n<replay>/tests/test_outputs.py:30: in verify_task\n    require_any_group(joined, [['schedule', 'shutdown', 'slip', 'scheduling']], TASK_ID)\n<replay>/tests/verifier_utils.py:49: in require_any_group\n    raise AssertionError(f'{label}: none of the accepted phrase groups were found: {groups}')\nE   AssertionError: excel_006: none of the accepted phrase groups were found: [['schedule', 'shutdown', 'slip', 'scheduling']]\n- generated xml file: <replay>/result.xml -\n=========================== short test summary info ============================\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_semantic_verifier\n1 failed in 3.04s\n",
+    "checks": [
+     {
+      "name": "test_semantic_verifier",
+      "verdict": "fail",
+      "detail": "AssertionError: excel_006: none of the accepted phrase groups were found: [['schedule', 'shutdown', 'slip', 'scheduling']]\n<replay>/tests/test_outputs.py:38: in test_semantic_verifier\n    verify_task()\n<replay>/tests/test_outputs.py:30: in verify_task\n    require_any_group(joined, [['schedule', 'shutdown', 'slip', 'scheduling']], TASK_ID)\n<replay>/tests/verifier_utils.py:49: in require_any_group\n    raise AssertionError(f'{label}: none of the accepted phrase groups were found: {groups}')\nE   AssertionError: excel_006: none of the accepted phrase groups were found: [['schedule', 'shutdown', 'slip', 'scheduling']]"
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 1 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "artifact": "workbuddy_ark_runs/scoring-adjudication-v2/formal-v3-replay/excel_006/fixtures/no_scheduling/excel_006_summary_generation_seed.xlsx",
+   "artifact_sha256": "07de617db94e8f77ec4977e9bb686bb0ca924a520a8be2657f0d5adfc7ffff5d"
+  }
+ }
+}

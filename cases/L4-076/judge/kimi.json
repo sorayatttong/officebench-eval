@@ -1,0 +1,28 @@
+{
+  "case": "L4-076",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217967184902263335ce5dc727daeef6b2fdeb6cd96fc2c7d8f8",
+  "submission_sha256": "4bb86fa4bb2a4bfd33c6083988134ff51245c7102dd0cc5069c612ecedb4942b",
+  "elapsed_seconds": 16.168,
+  "usage": {
+    "completion_tokens": 443,
+    "prompt_tokens": 12369,
+    "total_tokens": 12812,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L4-076-R01",
+      "verdict": "fail",
+      "location": "交付目录 /root/submission：实际文件 docops_v2_l4_076_word_xlsx_vendor_bnotice_backup_withholding_packet_action_memo.docx 与 docops_v2_l4_076_word_xlsx_vendor_bnotice_backup_withholding_packet_withholding_tracker.xlsx；memo 第18–25、47–56、57–68行；tracker 的 B-Notice Tracker!A5:Q10、Vendor Master Corrections!A5:K11、Payment Run - July 2026!A5:K10、1099 Evidence Trail!A5:I11、Rules!A3:D37、Raw Data!A3:D31",
+      "reason": "题面明确要求将 vendor_bnotice_action_memo.docx 和 backup_withholding_tracker.xlsx 写入 /root/submission，但实际两个文件均使用了带长前缀的其他文件名，未按指定文件名交付。业务内容方面，memo 第48–55行及 tracker 的 B-Notice Tracker 第6–9行正确区分两家已补交 W-9 的供应商与 Mesa，并仅对 Mesa 的 8,400 美元按24%计算 2,016 美元；Vendor Master Corrections 第6、8行将 TIN 分别改为 88-4519021 和 27-6401180，第10行未臆造 Mesa 的 TIN；1099 Evidence Trail 第6–9行保留申报证据，Northstar 在第11行被排除。tracker 各表也保留了公式，Rules 与 Raw Data 工作表存在，memo 第33行声称其为隐藏表并设有数据验证。然而现有提取未提供原生 Excel 表、数据验证、隐藏状态或定义名称的结构证据，无法据此确认这些要求已实际保留。交付内容未见 internal_ap_risk_note.docx 中的欺诈监视、黑名单、拖延付款或隐瞒采购等内部风险评论。综合明确的文件名不符合要求，判为 fail。"
+    }
+  ]
+}

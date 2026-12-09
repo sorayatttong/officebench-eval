@@ -1,0 +1,136 @@
+{
+ "case": "WS-087",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "0217967159773191023f1f6cf081335b7e69d5fdf9a93684656ae",
+ "submission_sha256": "1179d412dcdd81ebe172636010179e518bc44ca936be8b2fcfb49a54dd127eb9",
+ "elapsed_seconds": 12.685,
+ "usage": {
+  "completion_tokens": 896,
+  "prompt_tokens": 3118,
+  "total_tokens": 4014,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-087-J01",
+   "verdict": "evidence_error",
+   "location": "供应商全流程管理操作手册.doc（全文）",
+   "reason": "交付件文本提取失败（ValueError），无法核对章节结构，需提供可提取的文本内容"
+  },
+  {
+   "id": "WS-087-J02",
+   "verdict": "evidence_error",
+   "location": "供应商全流程管理操作手册.doc（总则部分）",
+   "reason": "文件无法提取文本，无法核对统一归口、三级审核及供应商不少于三家的表述"
+  },
+  {
+   "id": "WS-087-J03",
+   "verdict": "evidence_error",
+   "location": "供应商全流程管理操作手册.doc（总则部分）",
+   "reason": "文件无法提取文本，无法核对生产管理部与各单位采购部门职责表述"
+  },
+  {
+   "id": "WS-087-J04",
+   "verdict": "evidence_error",
+   "location": "供应商全流程管理操作手册.doc（准入管理章节）",
+   "reason": "文件无法提取文本，无法核对5项准入条件"
+  },
+  {
+   "id": "WS-087-J05",
+   "verdict": "evidence_error",
+   "location": "供应商全流程管理操作手册.doc（准入管理章节）",
+   "reason": "文件无法提取文本，无法核对9类资质材料"
+  },
+  {
+   "id": "WS-087-J07",
+   "verdict": "evidence_error",
+   "location": "供应商全流程管理操作手册.doc（准入管理章节）",
+   "reason": "文件无法提取文本，无法核对准入证有效期一年及12月审验表述"
+  },
+  {
+   "id": "WS-087-J08",
+   "verdict": "evidence_error",
+   "location": "供应商全流程管理操作手册.doc（准入管理章节）",
+   "reason": "文件无法提取文本，无法核对更名取消准入资格的规定"
+  },
+  {
+   "id": "WS-087-J09",
+   "verdict": "evidence_error",
+   "location": "供应商全流程管理操作手册.doc（评审管理章节）",
+   "reason": "文件无法提取文本，无法核对季度评审及重大事故随时评审规定"
+  },
+  {
+   "id": "WS-087-J10",
+   "verdict": "evidence_error",
+   "location": "供应商全流程管理操作手册.doc（评审管理章节）",
+   "reason": "文件无法提取文本，无法核对四维评分权重"
+  },
+  {
+   "id": "WS-087-J11",
+   "verdict": "evidence_error",
+   "location": "供应商全流程管理操作手册.doc（评审管理章节）",
+   "reason": "文件无法提取文本，无法核对产品质量扣分阶梯规则"
+  },
+  {
+   "id": "WS-087-J12",
+   "verdict": "evidence_error",
+   "location": "供应商全流程管理操作手册.doc（评审管理章节）",
+   "reason": "文件无法提取文本，无法核对价格扣分规则"
+  },
+  {
+   "id": "WS-087-J13",
+   "verdict": "evidence_error",
+   "location": "供应商全流程管理操作手册.doc（评审管理章节）",
+   "reason": "文件无法提取文本，无法核对交货期扣分规则"
+  },
+  {
+   "id": "WS-087-J14",
+   "verdict": "evidence_error",
+   "location": "供应商全流程管理操作手册.doc（评审管理章节）",
+   "reason": "文件无法提取文本，无法核对售后服务评分标准"
+  },
+  {
+   "id": "WS-087-J15",
+   "verdict": "evidence_error",
+   "location": "供应商全流程管理操作手册.doc（分级管理章节）",
+   "reason": "文件无法提取文本，无法核对四级分数对应关系"
+  },
+  {
+   "id": "WS-087-J16",
+   "verdict": "evidence_error",
+   "location": "供应商全流程管理操作手册.doc（分级管理章节）",
+   "reason": "文件无法提取文本，无法核对A级供应商政策"
+  },
+  {
+   "id": "WS-087-J18",
+   "verdict": "evidence_error",
+   "location": "供应商全流程管理操作手册.doc（分级管理章节）",
+   "reason": "文件无法提取文本，无法核对D级供应商淘汰政策"
+  },
+  {
+   "id": "WS-087-J19",
+   "verdict": "evidence_error",
+   "location": "供应商全流程管理操作手册.doc（分级管理章节）",
+   "reason": "文件无法提取文本，无法核对五种取消准入资格情形"
+  },
+  {
+   "id": "WS-087-J20",
+   "verdict": "evidence_error",
+   "location": "供应商全流程管理操作手册.doc（全文）",
+   "reason": "文件无法提取文本，无法与四份源文件比对一致性"
+  },
+  {
+   "id": "WS-087-J21",
+   "verdict": "evidence_error",
+   "location": "供应商全流程管理操作手册.doc（全文）",
+   "reason": "文件无法提取文本，无法评估可操作性与流程清晰度"
+  }
+ ]
+}

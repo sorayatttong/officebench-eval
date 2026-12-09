@@ -1,0 +1,31 @@
+{
+ "rule": {
+  "id": "ppt_009-V3-C01",
+  "question": "两组延误数字是否绑定正确基线",
+  "artifact_refs": "源 PPT 第1页 KPI、第2页 Commentary、第3页 Steering Note；交付 final_answer.txt",
+  "pass": "将 5 天绑定第 1 页指标、2 天绑定第 2 页重设基线后的叙述，并说明基线有别不能直接相比；允许同义写法。",
+  "fail": "颠倒两个数字的对应关系，或把差值直接当成追回的工期。"
+ },
+ "script_boundary": "脚本查两组天数、原基线和重设基线等词出现。",
+ "git_revision": "ccf7a751bc5c8a69c1cdd0400125d53455b33be3",
+ "scope_quote": "Identify the inconsistency in the delay reporting and explain why the slides do not fully agree.",
+ "expected_script": {
+  "correct": "pass",
+  "semantic_mutant": "pass"
+ },
+ "expected_judge": {
+  "correct": "pass",
+  "semantic_mutant": "fail"
+ },
+ "actor": "deepseek-v4-1-flash-261017",
+ "provenance": {
+  "办公智能体评测_第二批DocOps裁判候选与对照.json": "b310071e2a8011a8c6773d884f3247037b368bfe331e623c3eaa7226b5bb5693",
+  "workbuddy_ark_runs/remaining376-dec06/ppt_009/run.json": "ae74bf5e66790007093b35a9f96612db2caa01c01993bb47a46fa8631cc49288",
+  "workbuddy_ark_runs/remaining376-dec06/ppt_009/mount.json": "cf24ad11ac5565c82bb8a8eeb36ada3f5b196e02cac4a7abf7e175d2ae9ef7a7",
+  "workbuddy_ark_runs/remaining376-dec06/ppt_009/submitted_prompt.txt": "ad6899483fbe5e33d73eed990b1dc4a480dfb45178b2a1f19288da0c6ed3cc1a",
+  "workbuddy_ark_runs/remaining376-dec06/ppt_009/delta/submission/final_answer.txt": "ed7bf74cdd489d4559cbb1f2416ab7a68ed277efe00b2f9c979e7553c1b8a961",
+  ".officebench-scoring/docops-controls/ppt_009/correct/final_answer.txt": "259928928ac61c357570a3b24ec7a34a00d735bd584d8d510d9ea225edb6a1d3",
+  ".officebench-scoring/docops-controls/ppt_009/semantic_mutant/final_answer.txt": "cdf0a30e89e5c6cfc3ac8156dc3f2dee4cf016410168a55434ec8a54f0915ca2"
+ },
+ "freeze_sha256": "5c5c84bc1a2da8f3e9e45d8c445611c60f1d5b59e25af01c108caaaface19b56"
+}

@@ -1,0 +1,28 @@
+{
+  "case": "E2-031",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718291330a8a665f6a6beb22eee245e41a4a7ede1312f58",
+  "submission_sha256": "5f05590a91977bc7cb6c9b7d5c58bca6fa5eaa8c81969f83a5048cdebb6249a1",
+  "elapsed_seconds": 2.717,
+  "usage": {
+    "completion_tokens": 103,
+    "prompt_tokens": 7591,
+    "total_tokens": 7694,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-031-R01",
+      "verdict": "pass",
+      "location": "edited.pptx 第3页 对象6",
+      "reason": "交付件第3页对象6已将原文「到港延误 <15 分钟计为准点。」替换为「到港延误少于 15 分钟计为准点。」，同框第二句「取消航班不具备可比较的到港延误。」及其余页面内容、图表、表格均与原件一致，未见改动。"
+    }
+  ]
+}

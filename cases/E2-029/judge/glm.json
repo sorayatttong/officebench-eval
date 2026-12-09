@@ -1,0 +1,28 @@
+{
+  "case": "E2-029",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718287520d43c98a3a6422f05688e398a72cec5f4ce81e5",
+  "submission_sha256": "1b996732963eab5ed9dcd2f91f499bba97ebd2a8bf11c047b47844b4eceb87a2",
+  "elapsed_seconds": 3.484,
+  "usage": {
+    "completion_tokens": 118,
+    "prompt_tokens": 6729,
+    "total_tokens": 6847,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-029-R01",
+      "verdict": "pass",
+      "location": "edited.pptx 第1页 对象4",
+      "reason": "题面要求将封面标题“加州月度销售复核”改为“加州月度电力销售复核”，其他内容不动。交付件第1页对象4已改为“加州月度电力销售复核”，其余对象（对象5至10、第2–12页文本、第4页表11、第6页图表数据）与原件逐项一致，无遗漏或误改。"
+    }
+  ]
+}

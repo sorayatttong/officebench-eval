@@ -1,0 +1,54 @@
+{
+ "id": "DA-012",
+ "scene": "数据分析",
+ "status": "interval",
+ "rule_score": {
+  "passed": 840,
+  "total": 920,
+  "pct": 91.3,
+  "invalid_checks": []
+ },
+ "judge_score": {
+  "points": 14,
+  "passed": 12,
+  "unresolved": 2,
+  "score": 17.1,
+  "low": 17.1,
+  "high": 20.0,
+  "ids": [
+   "expanded_source_granularity_is_sufficient",
+   "hardcheck_source_trace_granularity",
+   "selected_and_excluded_rows_have_record_level_source_trace",
+   "source_trace_or_rule_context_visible",
+   "expanded_human_review_boundary_is_clear",
+   "artifact_contains_task_specific_evidence_not_placeholders",
+   "critical_blank_or_na_fields_are_explained",
+   "edge_case_decision_basis_is_specific",
+   "exclusion_reasons_visible",
+   "exclusion_rules_expose_triggering_values_and_rule_codes",
+   "hardcheck_canonical_tokens_or_mapping",
+   "no_buy_sell_or_target_price_advice",
+   "screen_summary_separates_universe_denominators",
+   "workbook_is_rule_based_screen"
+  ]
+ },
+ "final_score": {
+  "score": null,
+  "low": 90.2,
+  "high": 93.0
+ },
+ "formal_combined": null,
+ "judge_status": "not_frozen",
+ "rule_status": "checked",
+ "group": "workbuddy",
+ "lane": "pilot_candidate",
+ "script_files": [
+  "script/local_verdict.json",
+  "script/diagnostic.json"
+ ],
+ "judge_files": [
+  "judge/kimi.json",
+  "judge/glm.json",
+  "judge/coverage.json"
+ ]
+}

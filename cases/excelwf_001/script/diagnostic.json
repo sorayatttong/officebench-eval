@@ -1,0 +1,18 @@
+{
+  "id": "excelwf_001",
+  "group": "docops",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/excelwf_001_monthly_close_workbook_finalize_seed.xlsx": "dd66d3833c012d8e7dd1c3899ae8be422a15c5676ecee5fb26c00e838982c43e"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 0,
+  "checks": 1,
+  "detail": "原版验证器 1 个测试入口；其中断言可能多条，遇首条失败即停止该入口。",
+  "elapsed_seconds": 3.525
+}

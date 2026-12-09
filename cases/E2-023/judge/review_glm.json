@@ -1,0 +1,26 @@
+{
+  "case": "E2-023",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "E2-023-R01",
+      "verdict": "pass",
+      "location": "edited.pptx 第2页显式RGB统计（对象3-7 KPI卡片区域）",
+      "reason": "题面要求仅将第2页Margin卡片填充色改为#DFF3E4。对比原件与交付：第2页颜色统计中原有的FFF2CC（1次）在交付中消失，新增DFF3E4（1次），其余颜色及各页统计完全一致，说明仅替换了一张卡片的填充色；第2页对象3-8的文字内容（Revenue/$12.4M、Margin/38%、NPS/54、FX/7.20等）与原件逐字一致，布局未变，无额外图片模拟。第5页原有DFF3E4保持不变，未受影响。符合通过标准。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 382,
+    "prompt_tokens": 2173,
+    "total_tokens": 2555,
+    "prompt_tokens_details": {
+      "cached_tokens": 2048
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 196
+    }
+  },
+  "elapsed_seconds": 8.068,
+  "attempts": []
+}

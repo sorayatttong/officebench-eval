@@ -1,0 +1,130 @@
+{
+  "case": "WS-108",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796553560105c26ebaa89f61563ae66be53d1b05a6aaa0d10d",
+  "submission_sha256": "cba17f0c95f9db2a1bb88ad3809a20b0b96307faf1844b713812753cdce88a4e",
+  "elapsed_seconds": 44.923,
+  "usage": {
+    "completion_tokens": 2062,
+    "prompt_tokens": 15973,
+    "total_tokens": 18035,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "WS-108-J01",
+      "verdict": "pass",
+      "location": "Regional_Sales_Analysis_Report.md 第98-187行（第四、五节交叉汇总）、第189-225行（第六节利润率极值）、第227-278行（第七节高折扣分析）",
+      "reason": "题面要求生成 Regional_Sales_Analysis_Report.md 并覆盖双维度交叉汇总、利润率极值分析、高折扣订单亏损分析。交付文件已生成，第四节 Category×Region、第五节 Category×Segment 均含销售额/利润/订单数三维表，第六节明确指出 Technology 最高、Furniture 最低，第七节专项分析折扣≥50%订单亏损情况，完整覆盖任务要求。"
+    },
+    {
+      "id": "WS-108-J02",
+      "verdict": "pass",
+      "location": "Regional_Sales_Analysis_Report.md 第100-125行（4.1销售额、4.2利润、4.3订单数三张表）",
+      "reason": "题面要求 Category×Region 交叉汇总含12个分组及销售额、利润、订单数。4.1-4.3三张表均以3个Category（Technology/Office Supplies/Furniture）×4个Region（East/West/Central/South）共12个交叉单元格呈现，三项指标齐全。"
+    },
+    {
+      "id": "WS-108-J03",
+      "verdict": "pass",
+      "location": "Regional_Sales_Analysis_Report.md 第106行（4.1销售额表 Furniture 行 Central 列 163,797.16）、第115行（4.2利润表 Furniture 行 Central 列 −2,871.05）",
+      "reason": "题面要求 Furniture in Central 销售额约163797、利润约-2871.05。报告中销售额163,797.16、利润−2,871.05，与脚本复算参考值163797.16/-2871.05一致。"
+    },
+    {
+      "id": "WS-108-J04",
+      "verdict": "pass",
+      "location": "Regional_Sales_Analysis_Report.md 第104行（4.1销售额表 Technology 行 West 列 251,991.83）、第122行（4.3订单数表 Technology 行 West 列 490）",
+      "reason": "题面要求 Technology in West 去重订单数约490、销售额约251992。报告中订单数490、销售额251,991.83，与复算参考值一致，且第38行明确订单数按去重 Order ID 计数。"
+    },
+    {
+      "id": "WS-108-J05",
+      "verdict": "pass",
+      "location": "Regional_Sales_Analysis_Report.md 第146-171行（5.1销售额、5.2利润、5.3订单数三张表）",
+      "reason": "题面要求 Category×Segment 含9个交叉分组及三项指标。三张表均以3个Category×3个Segment（Consumer/Corporate/Home Office）共9个交叉单元格呈现，销售额、利润、订单数齐全。"
+    },
+    {
+      "id": "WS-108-J06",
+      "verdict": "pass",
+      "location": "Regional_Sales_Analysis_Report.md 第159行（5.2利润表 Technology 行 Consumer 列 70,797.81）、第168行（5.3订单数表 Technology 行 Consumer 列 809）",
+      "reason": "题面要求 Technology in Consumer 总利润约70797.8、去重订单数约809。报告中利润70,797.81、订单数809，与复算参考值70797.81/809一致。"
+    },
+    {
+      "id": "WS-108-J08",
+      "verdict": "pass",
+      "location": "Regional_Sales_Analysis_Report.md 第13行（执行摘要）、第193行及第197行（第六节排名表与结论）",
+      "reason": "题面要求找出利润率最高的Category。报告明确“利润率最高：Technology（17.40%）”，销售额$836,154.03、利润$145,454.95，与复算参考值17.40%一致。"
+    },
+    {
+      "id": "WS-108-J09",
+      "verdict": "pass",
+      "location": "Regional_Sales_Analysis_Report.md 第195行及第199行（第六节）",
+      "reason": "题面要求找出利润率最低的Category。报告明确“利润率最低：Furniture（2.49%）”，利润$18,451.27，与复算参考值2.49%（约2.5%）一致。"
+    },
+    {
+      "id": "WS-108-J10",
+      "verdict": "pass",
+      "location": "Regional_Sales_Analysis_Report.md 第85行（分品类表）、第194行（第六节排名表）",
+      "reason": "题面要求 Office Supplies 利润率约17.0%。报告显示 Office Supplies 利润率17.04%，与复算参考值17.04%一致。"
+    },
+    {
+      "id": "WS-108-J11",
+      "verdict": "pass",
+      "location": "Regional_Sales_Analysis_Report.md 第15行（执行摘要）、第234行（7.1表涉及订单数729）、第241行",
+      "reason": "题面要求分析折扣≥50%订单并明确去重订单数729单。报告第七节课专项分析，明确“922条明细、729个订单”，且第38行定义订单数为去重 Order ID 计数，与 high_discount_orders.csv 复算去重订单数729一致。"
+    },
+    {
+      "id": "WS-108-J12",
+      "verdict": "pass",
+      "location": "Regional_Sales_Analysis_Report.md 第241行（7.1节）、第286行（8.1核心结论第3条）",
+      "reason": "题面要求统计折扣≥50%亏损订单数729单、亏损占比100%。报告明确“729/729个订单（100.0%）为净亏损”，且922条明细全部亏损、盈利行数为0，与复算参考（922行利润均小于0、去重729单）一致。"
+    },
+    {
+      "id": "WS-108-J13",
+      "verdict": "pass",
+      "location": "Regional_Sales_Analysis_Report.md 第229行（7.1标题“总体：全部亏损”）、第236-237行（利润−$97,065.48、利润率−78.82%）、第286行",
+      "reason": "题面要求明确折扣≥50%订单整体是否亏损。报告结论“折扣≥50%的订单100%亏损”，整体利润−$97,065.48、利润率−78.82%，明确得出整体亏损结论。"
+    },
+    {
+      "id": "WS-108-J14",
+      "verdict": "pass",
+      "location": "Regional_Sales_Analysis_Report.md 第4行（5,009个唯一订单）、第65行（总体概览订单数5,009）、第84-86行（三个品类）",
+      "reason": "题面要求列出去重订单分析数5,009单及三个产品品类。报告数据覆盖5,009个唯一订单，分品类表列出 Technology、Office Supplies、Furniture 三个品类，与复算参考5009一致。"
+    },
+    {
+      "id": "WS-108-J15",
+      "verdict": "pass",
+      "location": "Regional_Sales_Analysis_Report.md 第93-95行（Consumer/Corporate/Home Office 三细分）、第74-77行（East/West/Central/South 四区域）",
+      "reason": "题面要求列出三个客户细分和四个区域。报告分客户细表列出 Consumer、Corporate、Home Office，分区域表列出 East、West、Central、South，齐全。"
+    },
+    {
+      "id": "WS-108-J16",
+      "verdict": "pass",
+      "location": "Regional_Sales_Analysis_Report.md 第98行（四、Category×Region 交叉汇总）、第144行（五、Category×Segment 交叉汇总）",
+      "reason": "题面要求同时包含两个维度的交叉汇总表。报告第四节为 Category×Region、第五节为 Category×Segment，两维度交叉汇总表同时存在。"
+    },
+    {
+      "id": "WS-108-J17",
+      "verdict": "pass",
+      "location": "Regional_Sales_Analysis_Report.md 第100-134行（4.1-4.4）、第146-180行（5.1-5.4）",
+      "reason": "题面要求交叉汇总表销售额、利润、订单数计算准确、表格清晰、维度完整。逐格核对：Category×Region 12格销售额/利润/订单数与复算参考值一致（仅 Office Supplies–East 销售额报告205,516.05 vs 参考205,516.06，属第299行声明的±0.01尾差）；Category×Segment 9格亦全部与参考值一致；各表行列合计与总计吻合，Markdown表格结构清晰、含合计行列，维度完整。"
+    },
+    {
+      "id": "WS-108-J20",
+      "verdict": "pass",
+      "location": "Regional_Sales_Analysis_Report.md 第231-243行（7.1 折扣≥50% vs 折扣<50% vs 全公司对比表及说明）、第284-286行",
+      "reason": "题面要求将高折扣订单利润表现与全量订单整体利润水平对比并呈现其对整体利润的影响。7.1表并列三组数据（销售额、利润、利润率、占比），并指出高折扣明细仅占销售额5.36%却抵消全公司利润33.89%、剔除后其余明细利润率可达17.64%，完整呈现对整体利润的影响。"
+    },
+    {
+      "id": "WS-108-J21",
+      "verdict": "pass",
+      "location": "Regional_Sales_Analysis_Report.md 第38行（2.2指标定义）、第127行（4.4标题“利润率（利润 / 销售额）”）、第173行（5.4标题）",
+      "reason": "题面要求明确标注利润率统一计算公式为利润÷销售额×100%。第38行明确“利润率 = 利润 / 销售额”，4.4与5.4节标题再次标注“利润率（利润 / 销售额）”，各表均以百分比呈现，公式口径统一且与分析要求一致。"
+    }
+  ]
+}

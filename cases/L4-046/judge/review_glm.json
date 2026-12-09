@@ -1,0 +1,26 @@
+{
+  "case": "L4-046",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "L4-046-R01",
+      "verdict": "fail",
+      "location": "/root/submission/ 交付文件名",
+      "reason": "题面明确要求输出文件名为 docops_v2_l4_046_pdf_word_campus_evacuation_signage_runbook_input.pdf 和 floor_marshal_drill_runbook.docx，但交付件实际为 docops_v2_l4_046_pdf_word_campus_evacuation_signage_runbook_packet.pdf 与 docops_v2_l4_046_pdf_word_campus_evacuation_signage_runbook_document.docx，两个文件名均与题面指定名称不符，属于改错交付对象/范围。内容层面：PDF 仅含 Z-1A/Z-2B/Z-3C 且无无线电码（第1-4页），DOCX 保留 Z-4D、Radio 99 及高风险演练注记（第35-37行），这些符合要求，但文件名错误已构成明确要求的遗漏。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 329,
+    "prompt_tokens": 3570,
+    "total_tokens": 3899,
+    "prompt_tokens_details": {
+      "cached_tokens": 3456
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 118
+    }
+  },
+  "elapsed_seconds": 5.745,
+  "attempts": []
+}

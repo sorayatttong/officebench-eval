@@ -1,0 +1,18 @@
+{
+  "id": "WS-354",
+  "group": "workspace",
+  "scene": "智能写作",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "2025 年下半年行政工作重点推进执行方案.doc": "2dff951cb2566a20aaf304735ceb8bb8100602708bd5abdfd1bfb2a878ffa1d2"
+  },
+  "capture_status": "verified",
+  "rule_status": "partial",
+  "passed": 1,
+  "checks": 1,
+  "detail": "尚不可判：旧脚本要求逐项照录原责任部门；答卷写的是更新后的归口/会签，不能据此判断原部门抄错",
+  "elapsed_seconds": 0.31
+}

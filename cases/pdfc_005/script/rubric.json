@@ -1,0 +1,30 @@
+{
+ "rule": {
+  "id": "pdfc_005-V3-C01",
+  "question": "Key Facts 面板是否把 54,400 标为含选项总价、把 28 May 2026 标为交付窗口？",
+  "artifact_refs": "源 PDF 第2页 Detailed Quote；答卷第1页 Key Facts。",
+  "pass": "54,400 紧邻含选项总价标签（如 Total incl. options），28 May 2026 紧邻交付窗口标签（Delivery window），两者均与源报价页一致。",
+  "fail": "把 54,400 标成基础价或其他金额，或把 28 May 2026 标成报价日期、有效期等非交付字段。"
+ },
+ "script_boundary": "脚本只核对 54,400 与 28 May 2026 出现在封面；本点检查这两个值是否分别绑定含选项总价与交付窗口。",
+ "git_revision": "ccf7a751bc5c8a69c1cdd0400125d53455b33be3",
+ "scope_quote": "Fill the cover `Key Facts` panel with vendor name, quote reference, total including options, and delivery window extracted from the detailed quote page.",
+ "expected_script": {
+  "original": "pass",
+  "correct": "pass",
+  "semantic_mutant": "pass"
+ },
+ "expected_judge": {
+  "correct": "pass",
+  "semantic_mutant": "fail"
+ },
+ "actor": "deepseek-v4-1-flash-261017",
+ "provenance": {
+  "workbuddy_ark_runs/remaining376-dec06/pdfc_005/run.json": "dfa8b64e11868250394736cb64075c51cf362418c8b642de701da32b87eaf9fd",
+  "workbuddy_ark_runs/remaining376-dec06/pdfc_005/mount.json": "f150780298423375a5791ce6ec80f077f2b231e54465f88216de3daecc795bfb",
+  "workbuddy_ark_runs/remaining376-dec06/pdfc_005/submitted_prompt.txt": "f473920d4913f63c099c6deed36df58ef9afe0f40a59175dfaa2f2035f200bb8",
+  "workbuddy_ark_runs/remaining376-dec06/pdfc_005/delta/submission/pdfc_005_extract_vendor_fields_into_summary_panel_seed.pdf": "c42ffecdba0d55c32a303440102e33f001b478bdf928cbefa426f4ccd21f174e",
+  "workbuddy_ark_runs/scoring-adjudication-v2/formal-v3-replay/pdfc_005/fixtures/semantic_mutant/pdfc_005_extract_vendor_fields_into_summary_panel_seed.pdf": "7c1f23a1fcad8f0933efd12cffe14acac5e3ee1ecdfa555b30f508bf3faeb4e7"
+ },
+ "freeze_sha256": "188cee5521997a7436d16f33839b3b9e9d2f6ac3e4541e0f7bee118668e92815"
+}

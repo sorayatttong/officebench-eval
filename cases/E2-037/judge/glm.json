@@ -1,0 +1,28 @@
+{
+  "case": "E2-037",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718303182ad573fde1d3a0c584eb2d5cd74b76b3f4d1418",
+  "submission_sha256": "68115d634878a5444aae3c57a80b058431e6d0465d1892837aa4b715cbcd703a",
+  "elapsed_seconds": 2.15,
+  "usage": {
+    "completion_tokens": 107,
+    "prompt_tokens": 6373,
+    "total_tokens": 6480,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-037-R01",
+      "verdict": "pass",
+      "location": "edited.pptx 第3页 对象6",
+      "reason": "第3页对象6中原文「备注供讲者使用，不能替代替代文字。」已准确替换为「讲者备注供现场说明，不能替代图片的替代文字。」，同文本框内首句「替代文字应描述图中信息，不重复标题。」及其余各页内容与原件一致，未见改动其他内容。"
+    }
+  ]
+}

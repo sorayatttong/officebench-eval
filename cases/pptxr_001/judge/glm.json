@@ -1,0 +1,28 @@
+{
+  "case": "pptxr_001",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "02179671846157255d6dbe4b306b972eebdfb6995ad11418fb5ca",
+  "submission_sha256": "252e0037f3f279e5235e32fc2dd219655c0fa7ceb4def64a3df0b7a089c7c8dc",
+  "elapsed_seconds": 3.282,
+  "usage": {
+    "completion_tokens": 170,
+    "prompt_tokens": 1920,
+    "total_tokens": 2090,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pptxr_001-R01",
+      "verdict": "pass",
+      "location": "交付件第2页对象2-4、第3页表2、第4页、第5页、第6页",
+      "reason": "指标块已刷新为5/2/8与metrics.xlsx一致；第3页表2填入Mia Torres/Release FAQ/2025-02-14与Devin Park/Post packet/2025-02-15，与action_log.xlsx一致；第4页插入Decision Snapshot，内容来自decision_note.docx三条决策，且RGB配色与参考页一致（384A5B/E6F1E7/FDF1CF），位于Closing（第5页）之前；参考页（第6页）保持原样未改。"
+    }
+  ]
+}

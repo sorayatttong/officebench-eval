@@ -1,0 +1,33 @@
+{
+  "status": "fail",
+  "log": "..F.F                                                                    [100%]\n=================================== FAILURES ===================================\n_________________________ test_xlsx_style_when_present _________________________\n<replay>/tests/test_outputs.py:325: in test_xlsx_style_when_present\n    assert wb.sheetnames == EXPECT['xlsx']['sheet_order']\nE   AssertionError: assert ['Budget Register', 'Rules'] == ['Styled Register', 'Rules']\nE     \nE     At index 0 diff: 'Budget Register' != 'Styled Register'\nE     Use -v to get more diff\n_________________________ test_pdf_style_when_present __________________________\n<replay>/tests/test_outputs.py:375: in test_pdf_style_when_present\n    assert expected_title in page_text, f\"Missing PDF title {expected_title!r} on its expected page\"\nE   AssertionError: Missing PDF title 'Variance Summary' on its expected page\nE   assert 'Variance Summary' in 'Budget Register\\nApproved cost-center amounts with final status.\\nID Description Amount Status\\nB-101 Program reserve...in USD. Status follows the controlled rules on the next page.\\nFINAL Budget Print Packet | Budget Register Page 2 of 3'\n- generated xml file: <replay>/result.xml -\n=========================== short test summary info ============================\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_xlsx_style_when_present\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_pdf_style_when_present\n2 failed, 3 passed in 2.80s\n",
+  "checks": [
+    {
+      "name": "test_outputs_exist",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_docx_style_when_present",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_xlsx_style_when_present",
+      "verdict": "fail",
+      "detail": "AssertionError: assert ['Budget Register', 'Rules'] == ['Styled Register', 'Rules']\n  \n  At index 0 diff: 'Budget Register' != 'Styled Register'\n  Use -v to get more diff\n<replay>/tests/test_outputs.py:325: in test_xlsx_style_when_present\n    assert wb.sheetnames == EXPECT['xlsx']['sheet_order']\nE   AssertionError: assert ['Budget Register', 'Rules'] == ['Styled Register', 'Rules']\nE     \nE     At index 0 diff: 'Budget Register' != 'Styled Register'\nE     Use -v to get more diff"
+    },
+    {
+      "name": "test_pptx_style_when_present",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_pdf_style_when_present",
+      "verdict": "fail",
+      "detail": "AssertionError: Missing PDF title 'Variance Summary' on its expected page\nassert 'Variance Summary' in 'Budget Register\\nApproved cost-center amounts with final status.\\nID Description Amount Status\\nB-101 Program reserve...in USD. Status follows the controlled rules on the next page.\\nFINAL Budget Print Packet | Budget Register Page 2 of 3'\n<replay>/tests/test_outputs.py:375: in test_pdf_style_when_present\n    assert expected_title in page_text, f\"Missing PDF title {expected_title!r} on its expected page\"\nE   AssertionError: Missing PDF title 'Variance Summary' on its expected page\nE   assert 'Variance Summary' in 'Budget Register\\nApproved cost-center amounts with final status.\\nID Description Amount Status\\nB-101 Program reserve...in USD. Status follows the controlled rules on the next page.\\nFINAL Budget Print Packet | Budget Register Page 2 of 3'"
+    }
+  ],
+  "native_assertion_bundle": true,
+  "detail": "原版验证器 5 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+}

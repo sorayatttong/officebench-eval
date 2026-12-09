@@ -1,0 +1,18 @@
+{
+  "id": "WS-363",
+  "group": "workspace",
+  "scene": "智能写作",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "LLM个性化记忆综述.pdf": "78e47bf0d2de081dbc142061be20b178814940adaa2e9a0878da7b3f3024ba2d"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked",
+  "passed": 1,
+  "checks": 1,
+  "detail": null,
+  "elapsed_seconds": 0.06
+}

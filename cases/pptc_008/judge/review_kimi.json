@@ -1,0 +1,26 @@
+{
+  "case": "pptc_008",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "items": [
+    {
+      "id": "pptc_008-R01",
+      "verdict": "evidence_error",
+      "location": "第1页对象1-5（Workstreams、Permits、Materials、Startup 卡片）；交付文件 /root/submission/pptc_008_fix_outline_and_align_cards_seed.pptx 与原始材料提取文本完全一致",
+      "reason": "题面要求修复项目符号层级（使任务级行嵌套在正确的 workstream 下）并将三张 workstream 卡片对齐为均匀一行。但原始材料与交付的提取内容仅显示各对象的文本（如对象2含 'Permits / Reviewer queue still slow. / Materials / Vendor lead time remains elevated.'），未提供任何段落缩进/层级（level）信息，无法判断任务级行是否已正确嵌套；同时提取内容不含任何形状坐标、尺寸或位置信息，无法判断三张卡片是否已对齐为一行。文本层面交付与原始材料完全一致，既不能证实也不能证伪层级与对齐是否被修改，需补充段落层级（如 paragraph level/indent）及各卡片形状的位置尺寸（top/left/height）数据方可判定。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 243,
+    "prompt_tokens": 1292,
+    "total_tokens": 1535,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "elapsed_seconds": 7.179,
+  "attempts": []
+}

@@ -1,0 +1,28 @@
+{
+ "case": "wordc_006",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "021796716211633a5cf16cfa3c4ebff37e7c43914719d1a5e196e",
+ "submission_sha256": "68b16505fb6444b68d8269f9c61915c2891d7473a11beba25c5477fc77235c6c",
+ "elapsed_seconds": 4.564,
+ "usage": {
+  "completion_tokens": 129,
+  "prompt_tokens": 1081,
+  "total_tokens": 1210,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "wordc_006-J01",
+   "verdict": "pass",
+   "location": "交付件 /root/submission/wordc_006_rewrite_letter_and_match_body_style_seed.docx 第2行（Draft opening 正文）与第4行（Draft ask 正文）",
+   "reason": "Draft opening 保留“供应商再次延迟导致进度受阻”的事实，Draft ask 保留“批准额外班次以便下周赶上进度”的条件与请求，措辞礼貌专业（We are writing to let you know / We would be grateful），无新增承诺或不当责备措辞，适合对客户发布。"
+  }
+ ]
+}

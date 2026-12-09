@@ -1,0 +1,83 @@
+{
+  "rule_score": 0.1333,
+  "passed_count": 2,
+  "total_count": 15,
+  "checks": [
+    {
+      "name": "test_atomic_check[000_output_is_valid_xlsx]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[001_has_4_weeks]",
+      "passed": false,
+      "detail": "AssertionError: 行数=6, 期望=4\nassert False is True\n +  where False = <built-in method get of dict object at 0x105d4de40>('passed')\n +    where <built-in method get of dict object at 0x105d4de40> = {'detail': '行数=6, 期望=4', 'name': 'has_4_weeks', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[002_week_labels_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[003_week1_plan_correct]",
+      "passed": false,
+      "detail": "AssertionError: name_match 全部失败\nassert False is True\n +  where False = <built-in method get of dict object at 0x105d4ecc0>('passed')\n +    where <built-in method get of dict object at 0x105d4ecc0> = {'detail': 'name_match 全部失败', 'name': 'week1_plan_correct', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[004_week1_actual_correct]",
+      "passed": false,
+      "detail": "AssertionError: name_match 全部失败\nassert False is True\n +  where False = <built-in method get of dict object at 0x105d4e1c0>('passed')\n +    where <built-in method get of dict object at 0x105d4e1c0> = {'detail': 'name_match 全部失败', 'name': 'week1_actual_correct', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[005_week1_rate_correct]",
+      "passed": false,
+      "detail": "AssertionError: name_match 全部失败\nassert False is True\n +  where False = <built-in method get of dict object at 0x105d4e440>('passed')\n +    where <built-in method get of dict object at 0x105d4e440> = {'detail': 'name_match 全部失败', 'name': 'week1_rate_correct', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[006_week2_plan_correct]",
+      "passed": false,
+      "detail": "AssertionError: name_match 全部失败\nassert False is True\n +  where False = <built-in method get of dict object at 0x104ce9580>('passed')\n +    where <built-in method get of dict object at 0x104ce9580> = {'detail': 'name_match 全部失败', 'name': 'week2_plan_correct', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[007_week2_actual_correct]",
+      "passed": false,
+      "detail": "AssertionError: name_match 全部失败\nassert False is True\n +  where False = <built-in method get of dict object at 0x105677180>('passed')\n +    where <built-in method get of dict object at 0x105677180> = {'detail': 'name_match 全部失败', 'name': 'week2_actual_correct', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[008_week2_rate_correct]",
+      "passed": false,
+      "detail": "AssertionError: name_match 全部失败\nassert False is True\n +  where False = <built-in method get of dict object at 0x104d0c200>('passed')\n +    where <built-in method get of dict object at 0x104d0c200> = {'detail': 'name_match 全部失败', 'name': 'week2_rate_correct', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[009_week3_plan_correct]",
+      "passed": false,
+      "detail": "AssertionError: name_match 全部失败\nassert False is True\n +  where False = <built-in method get of dict object at 0x105d19640>('passed')\n +    where <built-in method get of dict object at 0x105d19640> = {'detail': 'name_match 全部失败', 'name': 'week3_plan_correct', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[010_week3_actual_correct]",
+      "passed": false,
+      "detail": "AssertionError: name_match 全部失败\nassert False is True\n +  where False = <built-in method get of dict object at 0x10566f2c0>('passed')\n +    where <built-in method get of dict object at 0x10566f2c0> = {'detail': 'name_match 全部失败', 'name': 'week3_actual_correct', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[011_week3_rate_correct]",
+      "passed": false,
+      "detail": "AssertionError: name_match 全部失败\nassert False is True\n +  where False = <built-in method get of dict object at 0x105692dc0>('passed')\n +    where <built-in method get of dict object at 0x105692dc0> = {'detail': 'name_match 全部失败', 'name': 'week3_rate_correct', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[012_week4_plan_correct]",
+      "passed": false,
+      "detail": "AssertionError: name_match 全部失败\nassert False is True\n +  where False = <built-in method get of dict object at 0x105d25fc0>('passed')\n +    where <built-in method get of dict object at 0x105d25fc0> = {'detail': 'name_match 全部失败', 'name': 'week4_plan_correct', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[013_week4_actual_correct]",
+      "passed": false,
+      "detail": "AssertionError: name_match 全部失败\nassert False is True\n +  where False = <built-in method get of dict object at 0x105d315c0>('passed')\n +    where <built-in method get of dict object at 0x105d315c0> = {'detail': 'name_match 全部失败', 'name': 'week4_actual_correct', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[014_week4_rate_correct]",
+      "passed": false,
+      "detail": "AssertionError: name_match 全部失败\nassert False is True\n +  where False = <built-in method get of dict object at 0x105d194c0>('passed')\n +    where <built-in method get of dict object at 0x105d194c0> = {'detail': 'name_match 全部失败', 'name': 'week4_rate_correct', 'passed': False}.get"
+    }
+  ],
+  "verifier": "original_pytest_path_relocated"
+}

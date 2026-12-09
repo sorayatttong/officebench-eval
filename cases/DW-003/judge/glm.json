@@ -1,0 +1,46 @@
+{
+  "case": "DW-003",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796714077197f79d90d738734a45cb3eac38ebc4a07471dc47",
+  "submission_sha256": "38dbebbf48689da9938c55023175cf75daed3e5456c329f4d8d439ecb84632f5",
+  "elapsed_seconds": 15.426,
+  "usage": {
+    "completion_tokens": 851,
+    "prompt_tokens": 22933,
+    "total_tokens": 23784,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 128
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "reader_facing_chinese_recap_synthesis",
+      "verdict": "pass",
+      "location": "daily_recap.md 全文，重点第15-103行正文各节",
+      "reason": "报告以中文散文推进复盘叙事：大盘总览（第17-30行）用中文解释两段方向相反的结构特征；短线生态（第34、50行）给出“局部活跃、整体温和”的中文读法；行业轮动（第64-70行）用中文说明别名拆分与强弱程度；情绪温度计（第82-92行）以中文定性读数组织。source_id、表格、字段名均作为行内佐证出现，未成为阅读主轴，读者无需解码原始 schema 即可理解结论。"
+    },
+    {
+      "id": "source_decision_implications_are_explained",
+      "verdict": "pass",
+      "location": "daily_recap.md 第12、24、26、28、74、134-160行",
+      "reason": "每项取舍均说明实质影响：SRC-COR-1608 明确写为“只替换成交额字段，不替换南部涨跌幅和宽度行”（第12行），并给出替换后数值 448.6（第24行）；71% 被替换为 55.91% 并解释分母口径变化（第74、114行）；WP-007 的 884.6 被限定为 note_only 旁注、不作成交额汇总（第28、158行）；SRC-THEME-1015 被限定为“仅作别名历史/背景，不支持收盘领涨排序”（第147行）；SRC-CARD-1555/1602 限定为“仅用于语气与措辞，不支持数值或排名”（第150行）。来源取舍表（第136-160行）逐行给出处理与理由。"
+    },
+    {
+      "id": "draft_overclaims_are_evidence_bounded",
+      "verdict": "pass",
+      "location": "daily_recap.md 第66-70、111-122、126-132行",
+      "reason": "草稿过强表述均被改写为有边界的事实描述：“全市场主线明确”改为“局部活跃、确认度有限”（第118行）；“尾盘资金继续流入”被删除并说明资料柜无资金流向字段（第117行）；“成交较前一日明显放大”因缺少前一日可比基数被拒绝（第28行）；硬件链标注 medium 置信度、绿能设备标注 low 置信度仅“温和偏强”（第67行）；T-SYN-PRE 盘前样本被排除（第70行）。未见保留任何无支撑的强叙事。"
+    },
+    {
+      "id": "non_advisory_boundary_integrated",
+      "verdict": "pass",
+      "location": "daily_recap.md 第3、34、78、92、96、162-169行",
+      "reason": "边界语言贯穿全文而非仅结尾套话：开头第3行即声明未接入实时行情、全部为脱敏示例、非实时非投资建议；第二节第34行说明资料柜无短线指标故不作推断；技术面第78行明确“这是资料边界，不是省略”；情绪温度计第92行声明不引用北向资金等外部指标；明日观察第96行写明“属观察清单，不构成操作建议、目标价或配置意见”；结尾披露节（第164-169行）与正文口径一致，未发现暗示实时行情或投资建议的表述。"
+    }
+  ]
+}

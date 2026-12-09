@@ -1,0 +1,33 @@
+{
+  "status": "fail",
+  "log": ".FFF.                                                                    [100%]\n=================================== FAILURES ===================================\n_______ test_headings_required_text_tables_and_forbidden_errors_removed ________\n<replay>/tests/test_outputs.py:152: in test_headings_required_text_tables_and_forbidden_errors_removed\n    assert_no_forbidden_text(text)\n<replay>/tests/test_outputs.py:120: in assert_no_forbidden_text\n    assert not hits, f\"Forbidden error remnants still present: {hits}\"\nE   AssertionError: Forbidden error remnants still present: ['2026-07-01']\nE   assert not ['2026-07-01']\n___________________ test_style_layout_footer_and_page_breaks ___________________\n<replay>/tests/test_outputs.py:161: in test_style_layout_footer_and_page_breaks\n    assert effective_font_name(title, title_run) == style[\"title_font\"]\nE   AssertionError: assert 'Calibri' == 'Aptos Display'\nE     \nE     - Aptos Display\nE     + Calibri\n_________________________ test_public_metadata_applied _________________________\n<replay>/tests/test_outputs.py:184: in test_public_metadata_applied\n    assert core.title == EXPECT[\"metadata\"][\"title\"]\nE   AssertionError: assert 'QMS-PR-007 C...Repair Packet' == 'Controlled D...Repair Packet'\nE     \nE     - Controlled Document Release Repair Packet\nE     + QMS-PR-007 Controlled Document Release Repair Packet\nE     ? +++++++++++\n- generated xml file: <replay>/result.xml -\n=========================== short test summary info ============================\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_headings_required_text_tables_and_forbidden_errors_removed\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_style_layout_footer_and_page_breaks\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_public_metadata_applied\n3 failed, 2 passed in 1.66s\n",
+  "checks": [
+    {
+      "name": "test_output_exists_and_is_docx",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_headings_required_text_tables_and_forbidden_errors_removed",
+      "verdict": "fail",
+      "detail": "AssertionError: Forbidden error remnants still present: ['2026-07-01']\nassert not ['2026-07-01']\n<replay>/tests/test_outputs.py:152: in test_headings_required_text_tables_and_forbidden_errors_removed\n    assert_no_forbidden_text(text)\n<replay>/tests/test_outputs.py:120: in assert_no_forbidden_text\n    assert not hits, f\"Forbidden error remnants still present: {hits}\"\nE   AssertionError: Forbidden error remnants still present: ['2026-07-01']\nE   assert not ['2026-07-01']"
+    },
+    {
+      "name": "test_style_layout_footer_and_page_breaks",
+      "verdict": "fail",
+      "detail": "AssertionError: assert 'Calibri' == 'Aptos Display'\n  \n  - Aptos Display\n  + Calibri\n<replay>/tests/test_outputs.py:161: in test_style_layout_footer_and_page_breaks\n    assert effective_font_name(title, title_run) == style[\"title_font\"]\nE   AssertionError: assert 'Calibri' == 'Aptos Display'\nE     \nE     - Aptos Display\nE     + Calibri"
+    },
+    {
+      "name": "test_public_metadata_applied",
+      "verdict": "fail",
+      "detail": "AssertionError: assert 'QMS-PR-007 C...Repair Packet' == 'Controlled D...Repair Packet'\n  \n  - Controlled Document Release Repair Packet\n  + QMS-PR-007 Controlled Document Release Repair Packet\n  ? +++++++++++\n<replay>/tests/test_outputs.py:184: in test_public_metadata_applied\n    assert core.title == EXPECT[\"metadata\"][\"title\"]\nE   AssertionError: assert 'QMS-PR-007 C...Repair Packet' == 'Controlled D...Repair Packet'\nE     \nE     - Controlled Document Release Repair Packet\nE     + QMS-PR-007 Controlled Document Release Repair Packet\nE     ? +++++++++++"
+    },
+    {
+      "name": "test_source_artifact_was_not_modified",
+      "verdict": "pass",
+      "detail": ""
+    }
+  ],
+  "native_assertion_bundle": true,
+  "detail": "原版验证器 5 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+}

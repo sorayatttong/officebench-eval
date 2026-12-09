@@ -1,0 +1,28 @@
+{
+  "case": "excelwf_004",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718497941b0479337ddee81756514a17e7255424eedc9dc",
+  "submission_sha256": "3b36a07af5c1a3c73235187757a0d6e9f6e3474720a11a51cbf6fef134059bbc",
+  "elapsed_seconds": 8.352,
+  "usage": {
+    "completion_tokens": 280,
+    "prompt_tokens": 1530,
+    "total_tokens": 1810,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 82
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "excelwf_004-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/excelwf_004_capex_register_cleanup_seed.xlsx，Capex Register 表 A1:D3",
+      "reason": "可见证据显示：Draft: 前缀已删除（Capex Register A2:C3、Owners A2:B3），Late Days 公式已修复（D2、D3 为 IF 公式而非硬编码），行高亮已添加（A2:D2 红色 FFE0E0、A3:D3 绿色 E2EFDA），表头样式已设置。但提取内容未包含：是否已转换为名为 CapexRegister 的正式表格、C2:C3 是否添加状态下拉验证、表头行是否冻结、是否按风险排序——这些均为题面明确要求，现有证据无法判定，需补充表格定义、数据验证和冻结窗格信息。"
+    }
+  ]
+}

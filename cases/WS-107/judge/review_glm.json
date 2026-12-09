@@ -1,0 +1,44 @@
+{
+  "case": "WS-107",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "WS-107-J10",
+      "verdict": "pass",
+      "location": "Global_Product_Strategy.md 表3-2（第229-236行）",
+      "reason": "报告表3-2呈现 First Class 订单行317、单行运费292、平均时效2.09天；Second Class 订单行239、单行运费296、平均时效2.81天，与 shipping_by_mode.csv 第2-5行（First Class 317/292.11/2.09，Second Class 239/295.81/2.81）一致（仅做整数四舍五入），数据准确。"
+    },
+    {
+      "id": "WS-107-J13",
+      "verdict": "pass",
+      "location": "Global_Product_Strategy.md 表4-1（第266-270行）及2.2节口径说明（第55行）、附录校验（第414行）",
+      "reason": "表4-1标注 Corporate 销售额524,287、利润率16.96%，与 segment_performance.csv 第3行（524287.05/16.96%）一致；订单量300在2.2节和附录中明确标注为'订单行数505+300+195=1000'，并对汇总文件 Order_Count 实为行数作了口径澄清（唯一订单262），数据呈现准确且有据。"
+    },
+    {
+      "id": "WS-107-J18",
+      "verdict": "pass",
+      "location": "Global_Product_Strategy.md 8.3节物流策略（第347-352行）及8.1节LATAM行动（第336行）",
+      "reason": "报告提出'默认提供 Standard Class；加急改为付费增值服务'（引导非紧急订单使用标准配送），并对 LATAM 提出'取消 Same Day（利润率仅4.46%）'、加急重定价等具体物流成本优化建议，方向与评分点要求一致且可落地。"
+    },
+    {
+      "id": "WS-107-J21",
+      "verdict": "pass",
+      "location": "Global_Product_Strategy.md 第一节核心结论（第18-34行）及第八节策略（第328-389行）",
+      "reason": "报告以'核心结论+一句话策略'作总结概括：利润率最高市场 Africa 23.91%/USCA 22.15%（结论1）、Technology 为利润引擎（结论2）、物流成本为最大利润侵蚀项（结论3），并在第八节给出四大政策方向（品类组合8.2、物流策略8.3、分群策略8.4、折扣治理8.5），各要素齐备；总结位于报告前部执行摘要而非末尾，但内容完整满足概括要求。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 1440,
+    "prompt_tokens": 84942,
+    "total_tokens": 86382,
+    "prompt_tokens_details": {
+      "cached_tokens": 83968
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 869
+    }
+  },
+  "elapsed_seconds": 24.629,
+  "attempts": []
+}

@@ -1,0 +1,28 @@
+{
+  "case": "ppt_006",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967182830286ccf9412c566ef0a3e60cd40e04646758b799c",
+  "submission_sha256": "4fe3250d6f1f027761efb075ab32126c1c1a5b669f5925c015d82cddd5e68b02",
+  "elapsed_seconds": 4.425,
+  "usage": {
+    "completion_tokens": 104,
+    "prompt_tokens": 1337,
+    "total_tokens": 1441,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "ppt_006-R01",
+      "verdict": "pass",
+      "location": "/root/submission/ppt_006_delete_outdated_slide_seed.pptx 第1-2页",
+      "reason": "交付件仅含2页：第1页 Program Update、第2页 Current Risks，标题为 Old Appendix (DELETE ME) 的幻灯片已删除，其余两页内容与原稿一致，页序保持连贯，符合仅删除指定幻灯片的要求。"
+    }
+  ]
+}

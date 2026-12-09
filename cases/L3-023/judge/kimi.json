@@ -1,0 +1,28 @@
+{
+  "case": "L3-023",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "02179671838894981bcf3888af47e0bb18c2d03241a33e78a40ab",
+  "submission_sha256": "a0f44f97815a235bfce03706c558eba5cafa42f1edac359cce10768b32688b98",
+  "elapsed_seconds": 7.44,
+  "usage": {
+    "completion_tokens": 217,
+    "prompt_tokens": 4827,
+    "total_tokens": 5044,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L3-023-R01",
+      "verdict": "evidence_error",
+      "location": "交付文件 /root/submission/docops_v2_l3_023_pptx_transit_board_deck_style_cleanup_output.pptx：已覆盖第1—7页正文、表格及显式RGB统计；未提供各页 speaker notes、背景填充类型和标题字体属性",
+      "reason": "题面要求完成整套清理、重排、纠错、样式迁移、内容重建并保留简洁公开演讲者备注。现有正文证据支持七页顺序正确、五处纠错落实、公开表格/结构块已重建，且未见内部页及机密正文；但无法核验每页是否确有简洁公开 speaker notes、机密备注和个人联系方式是否已从备注中清除，也不能仅凭RGB出现次数确认标题页背景12355B、内容页背景F7F3EA及Georgia粗体标题已实际应用。需补充全部七页备注文本及背景、标题字体属性后才能判定。"
+    }
+  ]
+}

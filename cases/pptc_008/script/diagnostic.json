@@ -1,0 +1,18 @@
+{
+  "id": "pptc_008",
+  "group": "docops",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/pptc_008_fix_outline_and_align_cards_seed.pptx": "972b36c690af034fc8368e4f7bea0fb50f03bdfe415dc79fdf778c4e55f03d2f"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 1,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 3.794
+}

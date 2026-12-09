@@ -1,0 +1,28 @@
+{
+  "case": "E2-042",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "02179671852304439f35c71c8ce3e4a3f933a145650ead99256ce",
+  "submission_sha256": "f975d96be5d19097e778d42ff638353bb9caccd954e68ea4de1e8d138f6fdd7a",
+  "elapsed_seconds": 5.821,
+  "usage": {
+    "completion_tokens": 207,
+    "prompt_tokens": 821,
+    "total_tokens": 1028,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-042-R01",
+      "verdict": "pass",
+      "location": "input.docx 第9-12行（Working extract 表格）与 edited.docx 第9-12行（同一张表第1行第2列）",
+      "reason": "题面要求仅将表头“Current status”改为“Approval status”，并保留 memo 与数据行。交付件 edited.docx 第9行对应表头已由原件的“Current status”改为“Approval status”，第1列“Contract ID”和第3列“Expiry date”未变；第10-12行数据 C-0042/Approved/2027-06-30、C-0108/Under review/2026-12-31、C-0211/Active/2027-03-31 与原件一致，第1-8行 memo 文字亦保留，未见改错列表或改动数据行。"
+    }
+  ]
+}

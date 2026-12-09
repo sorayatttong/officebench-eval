@@ -1,0 +1,18 @@
+{
+  "id": "wordwf_004",
+  "group": "docops",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/wordwf_004_contract_schedule_cleanup_seed.docx": "e7289a6b9fa7302e0a7be70c40fb2722a6ed11208b83eeaadcd9ac2a27940a0f"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 1,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 3.445
+}

@@ -1,0 +1,28 @@
+{
+ "case": "L3-025",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "02179671623142738521d8aeb1173234c174f01c4d2f3c11cde3d",
+ "submission_sha256": "0060af3ecbd4831b11651244b2e3ed15533dbc8c2ecda8139ac9148e1644db55",
+ "elapsed_seconds": 13.283,
+ "usage": {
+  "completion_tokens": 411,
+  "prompt_tokens": 4508,
+  "total_tokens": 4919,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "L3-025-J01",
+   "verdict": "pass",
+   "location": "/root/submission/docops_v2_l3_025_pptx_ai_incident_disclosure_packet_output.pptx：第1页对象2，第2页对象3，第3页表3第2—4行，第4页表3第2行，第5页表3第2行，第6页表3第2行，第7页对象3，第8页对象3；对照原始材料 docops_v2_l3_025_pptx_ai_incident_disclosure_packet_input.pptx 第2页对象2的更正日志",
+   "reason": "题面要求先应用更正日志，再按更正后的事实重建公开内容，并避免把未经证实的归因或状态写成既定结论。交付件第1页将系统与影响范围写为“CivicHelp Chatbot v2.2 — 1,240 sessions”，第2页将事件窗口写至2026-04-02 08:30的首次公开通知；第3页表3分别记载v2.2、1,240 sessions、2026-04-02 08:30及Contained，第4页表3同样使用v2.2、1,240和Contained，第5页表3使用Jules Renner，第6页表3使用2026-04-02，均与原件第2页对象2的五项更正一致。第7页对象3明确将这些内容表述为已应用的更正和已发布口径，第8页对象3的董事会行动也沿用相同事实。交付内容仅描述已检测到的路由异常、受影响会话复核、公开通知及控制状态，没有新增未经证实的原因归因，也未在不同页继续沿用v2.1-beta、2,900、2026-04-03、Jules Ren或Containted等已更正事实。"
+  }
+ ]
+}

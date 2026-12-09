@@ -1,0 +1,21 @@
+{
+  "id": "DW-001",
+  "group": "workbuddy",
+  "scene": "智能写作",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "artifact_text/final_answer.md": "46ca44166ac67273e97d52807b06e0399336bf376cb178b169d6fa592fcef474",
+    "artifact_text/deterministic_eval_result.json": "4ac53242a9939efd3f1d92f0bc386a1b70d0c646db84f58e5a9db72b423b0e7d",
+    "artifact_text/citation_records.json": "44f24161dd09b6f332ccc788e286738eed0294f7a846d0851b2826285781526a",
+    "final_answer.md": "46ca44166ac67273e97d52807b06e0399336bf376cb178b169d6fa592fcef474"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked",
+  "passed": 55,
+  "checks": 61,
+  "detail": "",
+  "elapsed_seconds": 1.436
+}

@@ -1,0 +1,28 @@
+{
+  "case": "L3-014",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "02179671837609279d2e7c3cf49a9962db0730ac2d5dd13d63989",
+  "submission_sha256": "d67045c40582bade6b134cc0af08c42e6c92387aa535c0f34114d5c3252b0a20",
+  "elapsed_seconds": 16.271,
+  "usage": {
+    "completion_tokens": 681,
+    "prompt_tokens": 10215,
+    "total_tokens": 10896,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 207
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L3-014-R01",
+      "verdict": "pass",
+      "location": "交付件 /root/submission/docops_v2_l3_014_xlsx_disaster_housing_grant_public_release_output.xlsx 全部五个工作表",
+      "reason": "交付件包含且仅包含题面要求的五个工作表且顺序正确（Funding Dashboard、Eligibility Register、County Rollup、Appeal Queue、Publication Controls）；已删除 Raw Intake PRIVATE、Correction Bulletin DRAFT、duplicate scratch、legal hold、DRAFT Dashboard 等私有表，无姓名、电话、私人备注残留。去重正确：Eligibility Register 仅保留 H-107 的 2026-05-21 行（A8/I8），旧 2026-05-10 行已删除，共 12 条唯一申请。更正公告已落实：H-104 县为 North Fork（B5）、H-109 损害类别为 Major（C10）、H-112 收入档为 Low（F13），上限 12000/18000/28000/42000 体现在 J 列公式中。J/K/L 列公式与题面规则等价（MAX(0,MIN(D-E,上限))、优先级评分加权、Senior/Appeal/Ready 判定）。County Rollup B2:F5 与 Funding Dashboard B4:B8 均为引用 Eligibility Register 的公式，覆盖总申请数、总合格金额、Senior/Appeal 计数、平均优先分。Appeal Queue 仅含 H-103、H-105、H-109 三个 Appeal Flag=Yes 的申请。样式证据：各表表头填充 rgb:FF1F4E79，货币格式 $#,##0;($#,##0);- 应用于 D/E/J 列及 County Rollup C 列、Appeal Queue E 列，Eligibility Register 条件格式范围为 K2:K13 与 J2:J13，与题面一致。图表、冻结窗格、保护与标签颜色在提取内容中无直接证据，但 Publication Controls A21:D26 记录了相应设置且所有可验证内容均与题面一致，无冲突。"
+    }
+  ]
+}

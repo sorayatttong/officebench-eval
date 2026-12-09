@@ -1,0 +1,22 @@
+{
+ "role": "candidate",
+ "rubrics": [
+  {
+   "id": "L4-075-J01",
+   "dimension": "准确性",
+   "use": "语义补评候选｜试跑用，暂不纳入总分",
+   "artifact_refs": "决定备忘录、HR tracker 与原工作材料；需定位原件与交付证据",
+   "question": "是否满足以下可核实的内容要求：两份交付的决定、适用条件及待确认事项一致，不把原材料中的未确认信息写成认定事实？",
+   "pass_criteria": [
+    "两份交付的决定、适用条件及待确认事项一致，不把原材料中的未确认信息写成认定事实。"
+   ],
+   "fail_criteria": [
+    "将讨论中的备选方案写成最终决定，扩大适用范围，或两份交付对同一状态冲突。"
+   ],
+   "basis": [
+    "https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/docops_v2_l4_075_word_xlsx_leave_accommodation_case_file/instruction.md"
+   ]
+  }
+ ],
+ "clipped": []
+}

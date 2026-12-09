@@ -1,0 +1,28 @@
+{
+ "case": "L3-024",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "02179671623046438521d8aeb1173234c174f01c4d2f3c131cbcb",
+ "submission_sha256": "6b37d042b1c3703526863081e413bf086421e9f71df9849083fb1d57e83be10f",
+ "elapsed_seconds": 3.795,
+ "usage": {
+  "completion_tokens": 188,
+  "prompt_tokens": 5634,
+  "total_tokens": 5822,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 31
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "L3-024-J01",
+   "verdict": "pass",
+   "location": "交付件第3页表4（Patient Movement Timeline）、第8页表4（Corrective Action Commitments）",
+   "reason": "交付件中观察与处置（第3页时间线各状态 Confirmed/Complete）与源材料第5页一致，未夸大；后续动作在第8页仍以承诺形式呈现（含 Owner 与 Due 日期，如 Update evacuation unit map for West Tower 5C | Facilities | 2026-09-30），未把演练缺口改写为已落实整改，也未混淆演练与实际事件（第1页明确为 Public exercise briefing，Exercise date 2026-09-12）。"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+  "case": "L3-039",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217967184016354de950134829ff25bce119eef8760b743c6868",
+  "submission_sha256": "1ef41067ce6cbccd403a0cb104d91fbc7e15884bdf5ecebfddc60228ac8a5968",
+  "elapsed_seconds": 3.896,
+  "usage": {
+    "completion_tokens": 397,
+    "prompt_tokens": 4330,
+    "total_tokens": 4727,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L3-039-R01",
+      "verdict": "pass",
+      "location": "全文六页；第1页标题及Key Facts表、Packet Contents表；第2页Corrected Case Summary表；第3页Hearing Notice Workflow表；第4页Mitigation and Monitoring Matrix表；第5页Resident Comment Routing表；第6页Release Checklist表及每页页脚",
+      "reason": "题面明确要求的操作均已落实：第1页标题为Night Work Variance Hearing Packet，其后依次为Corrected Case Summary、Hearing Notice Workflow、Mitigation and Monitoring Matrix、Resident Comment Routing、Release Checklist，共6页；第2页Corrected Case Summary表使用Case ID NV-2026-417、Applicant Metro Utilities Joint Trench Program、Corridor Cedar Street between 3rd Avenue and 7th Avenue、Work window 2026-09-14 to 2026-09-18、Night hours 9:00 PM to 5:00 AM、Hearing date 2026-08-27、Public comment deadline 2026-08-25 at 5:00 PM、Public contact noisevariance@city.example，五项公开表格齐全；第3页Hearing Notice Workflow表按1 of 6至6 of 6顺序排列，并说明须依序完成；每页页脚均为Night Work Variance Hearing Packet | NV-2026-417；全文未出现DRAFT、INTERNAL ONLY、PRIVATE contact、do not circulate、NV-24-7781、Ridgeway Paving、Maple Avenue、2026-08-08、2026-09-01 to 2026-09-05、555-0166、enforcement score、staff-only、phone tree等应删除内容。交付内容与题面及原始材料一致，未发现遗漏或冲突。"
+    }
+  ]
+}

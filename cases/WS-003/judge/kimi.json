@@ -1,0 +1,124 @@
+{
+ "case": "WS-003",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "021796715459692c458c1b9272f050d2cdcabf77631faf43165fc",
+ "submission_sha256": "41d7e68391405b33a8a845d61b0d378f728d2c4ec3ffb49cd37115af2398fae0",
+ "elapsed_seconds": 21.094,
+ "usage": {
+  "completion_tokens": 1262,
+  "prompt_tokens": 19072,
+  "total_tokens": 20334,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-003-J01",
+   "verdict": "pass",
+   "location": "匿名交付/project_dependencies_unique_list.md 第1行",
+   "reason": "题面要求生成 project_dependencies_unique_list.md；交付中确有该文件，并以“# 项目依赖去重清单 / Project Dependencies — Unique List”开头。"
+  },
+  {
+   "id": "WS-003-J02",
+   "verdict": "fail",
+   "location": "project_dependencies_unique_list.md 第13、20、24-59行",
+   "reason": "评分点要求表格包含正好43个唯一依赖项；交付第13行明确写“去重后唯一依赖 31 个”，第1.1节列26项、第1.2节列5项，编号1至31，并非43项。"
+  },
+  {
+   "id": "WS-003-J03",
+   "verdict": "fail",
+   "location": "project_dependencies_unique_list.md 第7-16行“概览”及第81-85行“四、结论要点”",
+   "reason": "评分点要求总结写明“Total unique dependencies: **43**”；交付仅写“去重后唯一依赖 31 个”和“唯一依赖共 31 个”，没有指定的43项总结文本。"
+  },
+  {
+   "id": "WS-003-J04",
+   "verdict": "pass",
+   "location": "project_dependencies_unique_list.md 第32行（唯一依赖清单第9项）",
+   "reason": "评分点要求包含 Apache Commons；该行明确列出“Apache Commons”，并注明 commons-lang3 及来源。"
+  },
+  {
+   "id": "WS-003-J05",
+   "verdict": "pass",
+   "location": "project_dependencies_unique_list.md 第24行（唯一依赖清单第1项）",
+   "reason": "评分点要求包含 Spring Boot；该行明确列出“Spring Boot”，并给出报告和 pom.xml 的版本来源。"
+  },
+  {
+   "id": "WS-003-J06",
+   "verdict": "pass",
+   "location": "project_dependencies_unique_list.md 第26行（唯一依赖清单第3项）",
+   "reason": "评分点要求包含 Spring Security；该行明确列出“Spring Security”，对应 spring-boot-starter-security 和 spring-security-test。"
+  },
+  {
+   "id": "WS-003-J07",
+   "verdict": "pass",
+   "location": "project_dependencies_unique_list.md 第25行（唯一依赖清单第2项）",
+   "reason": "评分点要求包含 Spring Cloud；该行明确列出“Spring Cloud”，版本为2021.0.1。"
+  },
+  {
+   "id": "WS-003-J08",
+   "verdict": "pass",
+   "location": "project_dependencies_unique_list.md 第57-59行（构建与运行环境表第29-31项）",
+   "reason": "评分点要求包含 Docker、Kubernetes、Helm；三行分别明确列出这三个工具及版本20.10.0、1.23.0、3.7.0。"
+  },
+  {
+   "id": "WS-003-J09",
+   "verdict": "pass",
+   "location": "project_dependencies_unique_list.md 第31、33行（唯一依赖清单第8、10项）",
+   "reason": "评分点要求包含 Hibernate 和 Jackson；第31行列出 Hibernate（ORM框架），第33行列出 Jackson（JSON序列化库）。"
+  },
+  {
+   "id": "WS-003-J10",
+   "verdict": "pass",
+   "location": "project_dependencies_unique_list.md 第34-35行（唯一依赖清单第11-12项）",
+   "reason": "评分点要求包含 JUnit 和 Mockito；两行分别明确列出 JUnit 单元测试框架和 Mockito 测试 Mock 框架。"
+  },
+  {
+   "id": "WS-003-J13",
+   "verdict": "pass",
+   "location": "project_dependencies_unique_list.md 第39、67行",
+   "reason": "评分点要求从 pom.xml 提取 mysql-connector-java；第39行以“MySQL Connector/J”列出该依赖并明确标注构件名“mysql-connector-java”，第67行 pom.xml 提取明细也再次列出该名称。"
+  },
+  {
+   "id": "WS-003-J14",
+   "verdict": "pass",
+   "location": "project_dependencies_unique_list.md 第36、67行",
+   "reason": "评分点要求从 pom.xml 提取 lombok；第36行列出“Lombok”及版本1.18.28，第67行 pom.xml 提取明细明确包含“lombok”。"
+  },
+  {
+   "id": "WS-003-J15",
+   "verdict": "pass",
+   "location": "project_dependencies_unique_list.md 第32、67行",
+   "reason": "评分点要求从 pom.xml 提取 commons-lang3；第32行 Apache Commons 条目明确写出“commons-lang3”，第67行 pom.xml 提取明细也明确列出该构件名。"
+  },
+  {
+   "id": "WS-003-J16",
+   "verdict": "pass",
+   "location": "project_dependencies_unique_list.md 第40、67行",
+   "reason": "评分点要求从 pom.xml 提取 h2；第40行列出“H2 Database”并注明 test scope，第67行 pom.xml 提取明细明确包含“h2”。"
+  },
+  {
+   "id": "WS-003-J17",
+   "verdict": "pass",
+   "location": "project_dependencies_unique_list.md 第38、67、73行",
+   "reason": "评分点要求提取 jjwt-api、jjwt-impl、jjwt-jackson 三个JWT依赖；第38行明确写出三个构件并合并为JJWT，第67行列出“jjwt-api/impl/jackson”，第73行再次完整写出三个名称，去重合并后仍可核验三项均已提取。"
+  },
+  {
+   "id": "WS-003-J18",
+   "verdict": "pass",
+   "location": "project_dependencies_unique_list.md 第37、67行",
+   "reason": "评分点要求从 pom.xml 提取 springdoc-openapi-ui；第37行“SpringDoc OpenAPI”条目明确标注“springdoc-openapi-ui”，第67行 pom.xml 提取明细也列出该名称。"
+  },
+  {
+   "id": "WS-003-J21",
+   "verdict": "pass",
+   "location": "project_dependencies_unique_list.md 第9-14、22-49、53-59、63-67行",
+   "reason": "评分点要求使用 Markdown 表格展示依赖列表；交付使用带表头分隔行的 Markdown 表格，唯一依赖清单在第22-49行和第53-59行以表格形式展示。"
+  }
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "case": "WS-373",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "0217967158444888e05db81a26ab4b44637eb56f02aba94dca3cb",
+ "submission_sha256": "17e2640481af95f54e366e5016b6bcd2f1ce3298eaf144bce591e048df55a087",
+ "elapsed_seconds": 29.008,
+ "usage": {
+  "completion_tokens": 1884,
+  "prompt_tokens": 14016,
+  "total_tokens": 15900,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-373-J01",
+   "verdict": "pass",
+   "location": "Logistics_Dept_Summary.md 第1行",
+   "reason": "题面要求生成物流部业务运行情况汇总文件，评分点要求一级标题为“物流部业务运行情况汇总”。交付件第1行为“# 物流部业务运行情况汇总”，标题文字及一级 Markdown 标题格式均符合。"
+  },
+  {
+   "id": "WS-373-J02",
+   "verdict": "pass",
+   "location": "Logistics_Dept_Summary.md 第3行、第14行、第67行",
+   "reason": "评分点要求总体统计显示物流部业务记录共55条。第3行明确写明物流部记录55条，第14行状态统计合计为55，第67行各文件分布合计也为55。按原始材料20个CSV逐文件计数，物流部记录确为55条。"
+  },
+  {
+   "id": "WS-373-J03",
+   "verdict": "pass",
+   "location": "Logistics_Dept_Summary.md 第18—20行、第41行、第80行",
+   "reason": "评分点要求总体统计显示涉及相关人员16人。第20行明确写“共涉及 16 名人员”，第41行列出去重人员清单，第80行说明按人员字段精确去重共16个不同姓名，与原始材料中的物流部人员去重结果一致。"
+  },
+  {
+   "id": "WS-373-J04",
+   "verdict": "pass",
+   "location": "Logistics_Dept_Summary.md 第8—14行，尤其第12行",
+   "reason": "评分点要求按状态分组统计表包含“已批准”且计数15。第12行表格为“已批准 | 15 | 27.3%”，第16行也再次写明已批准15条，与原始材料汇总结果一致。"
+  },
+  {
+   "id": "WS-373-J05",
+   "verdict": "pass",
+   "location": "Logistics_Dept_Summary.md 第8—14行，尤其第10行",
+   "reason": "评分点要求按状态分组统计表包含“待处理”且计数15。第10行表格为“待处理 | 15 | 27.3%”，第16行再次写明待处理15条，与原始材料汇总结果一致。"
+  },
+  {
+   "id": "WS-373-J06",
+   "verdict": "pass",
+   "location": "Logistics_Dept_Summary.md 第8—14行，尤其第11行",
+   "reason": "评分点要求按状态分组统计表包含“进行中”且计数15。第11行表格为“进行中 | 15 | 27.3%”，第16行再次写明进行中15条，与原始材料汇总结果一致。"
+  },
+  {
+   "id": "WS-373-J07",
+   "verdict": "pass",
+   "location": "Logistics_Dept_Summary.md 第8—14行，尤其第13行",
+   "reason": "评分点要求按状态分组统计表包含“完成”且计数10。第13行表格为“完成 | 10 | 18.2%”，第16行再次写明完成10条，与原始材料汇总结果一致。"
+  },
+  {
+   "id": "WS-373-J08",
+   "verdict": "pass",
+   "location": "Logistics_Dept_Summary.md 第8—14行",
+   "reason": "评分点要求状态统计表包含占比，已批准、待处理、进行中各27.3%，完成18.2%。表中第10—13行分别列出待处理27.3%、进行中27.3%、已批准27.3%、完成18.2%，第14行合计100.0%；这些数值分别对应15/55和10/55的四舍五入结果。"
+  },
+  {
+   "id": "WS-373-J09",
+   "verdict": "pass",
+   "location": "Logistics_Dept_Summary.md 第18—41行",
+   "reason": "评分点要求人员名单按顺序排列且共16个不重复姓名。第22—39行以序号1至16依次列出16人，第41行另给出完整去重清单；姓名无重复，且覆盖原始材料中全部物流部人员。"
+  },
+  {
+   "id": "WS-373-J10",
+   "verdict": "pass",
+   "location": "Logistics_Dept_Summary.md 第25行、第41行",
+   "reason": "评分点要求人员名单包含“张丽”。第25行人员表第2项为张丽，第41行去重人员清单也包含张丽；原始材料中名单_7464.csv、审批表_2637.csv等文件确有物流部张丽记录。"
+  },
+  {
+   "id": "WS-373-J11",
+   "verdict": "pass",
+   "location": "Logistics_Dept_Summary.md 第29行、第41行",
+   "reason": "评分点要求人员名单包含“李明”。第29行人员表第6项为李明，第41行去重人员清单也包含李明；原始材料中人数统计_8521.csv、名单_1719.csv等文件确有物流部李明记录。"
+  },
+  {
+   "id": "WS-373-J12",
+   "verdict": "pass",
+   "location": "Logistics_Dept_Summary.md 第31行、第41行",
+   "reason": "评分点要求人员名单包含“张三”。第31行人员表第8项为张三，第41行去重人员清单也包含张三；原始材料中审批表_2637.csv、购置申请_8054.csv、项目计划_1673.csv确有物流部张三记录。"
+  },
+  {
+   "id": "WS-373-J13",
+   "verdict": "pass",
+   "location": "Logistics_Dept_Summary.md 第28行、第41行",
+   "reason": "评分点要求人员名单包含“郑十”。第28行人员表第5项为郑十，第41行去重人员清单也包含郑十；原始材料中名单_1719.csv、批准单_6511.csv等文件确有物流部郑十记录。"
+  },
+  {
+   "id": "WS-373-J14",
+   "verdict": "pass",
+   "location": "Logistics_Dept_Summary.md 第32行、第41行",
+   "reason": "评分点要求人员名单包含“黄欢”。第32行人员表第9项为黄欢，第41行去重人员清单也包含黄欢；原始材料中名单_1719.csv、名单_3027.csv、物资申请_4437.csv确有物流部黄欢记录。"
+  },
+  {
+   "id": "WS-373-J16",
+   "verdict": "fail",
+   "location": "Logistics_Dept_Summary.md 第1—82行，章节标题见第1、6、18、43、69、75行",
+   "reason": "评分点要求包含“总体统计”“按状态分组统计”“涉及人员名单”三个主要章节。交付件虽有第6行“一、物流部按状态分组统计”和第18行“二、涉及人员名单（去重）”，但没有名为“总体统计”的章节；第1行是文档标题，第3—4行只是未设章节标题的引言，不能视为该主要章节。"
+  },
+  {
+   "id": "WS-373-J17",
+   "verdict": "pass",
+   "location": "Logistics_Dept_Summary.md 第8—14行",
+   "reason": "评分点要求状态统计使用 Markdown 表格并包含业务状态、记录数量、占比三列。第8—14行采用标准 Markdown 表格，三列表头为“状态”“记录数”“占比”，分别对应所要求的业务状态、记录数量和占比，并列出四种状态及合计。"
+  },
+  {
+   "id": "WS-373-J20",
+   "verdict": "fail",
+   "location": "Logistics_Dept_Summary.md 第20—41行",
+   "reason": "评分点要求人员名单按字母（拼音）顺序排序。第20行明确说明名单“按记录数降序”，实际顺序以周八、张丽、李四、王五、郑十等开头，并非拼音升序；例如陈芳、黄欢、李四等按拼音应处于更前位置，因此不符合。"
+  }
+ ]
+}

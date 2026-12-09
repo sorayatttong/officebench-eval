@@ -1,0 +1,18 @@
+{
+  "id": "DA-018",
+  "group": "workbuddy",
+  "scene": "数据分析",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "output/warranty_recovery_allocation.xlsx": "78aa60ea5d04373d4ab52351f8e9ea1944f17653da103e67b4a479d97b82ad42"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked",
+  "passed": 302,
+  "checks": 342,
+  "detail": "",
+  "elapsed_seconds": 2.814
+}

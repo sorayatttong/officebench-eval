@@ -1,0 +1,28 @@
+{
+  "case": "L3-011",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718465220139663acfcb9459f67ee30b34f6b9765a706dc",
+  "submission_sha256": "145806d94670e299c267eea7cde6358856b7b2881b5661c413323b71074c5326",
+  "elapsed_seconds": 11.584,
+  "usage": {
+    "completion_tokens": 278,
+    "prompt_tokens": 10297,
+    "total_tokens": 10575,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L3-011-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/docops_v2_l3_011_xlsx_service_recovery_closeout_output.xlsx；已覆盖 Dashboard、Release Queue、Exception Review、Customer Notices 及各源表的单元格内容，并检查条件格式范围；原生 Excel 表、数据验证、冻结窗格和工作表可见性需查工作簿表定义、dataValidations、sheetViews 及 workbook sheet state",
+      "reason": "题面明确要求原生表、Release Queue!G2:G10 状态验证、冻结发布队列表头、发布顺序及隐藏 Raw Intake、Scratch Notes、Archive。现有证据能确认新 Dashboard 和三个派生表、九行 Release Queue、优先级/负责人/SLA/成本映射、Dashboard!B2 驱动的 Age Hours 公式、迟到关闭也标记 breach、异常与客户通知内容，以及 Release Queue 条件格式范围 A2:T10 和 G2:G10；源表值也与原始材料一致。但材料未提供任何原生表名称及范围、G2:G10 数据验证规则、冻结窗格设置、工作表排列顺序或隐藏状态，因此无法判定这些明确要求是否完成，不能仅凭单元格文本推定通过。"
+    }
+  ]
+}

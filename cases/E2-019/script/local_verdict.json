@@ -1,0 +1,29 @@
+{
+  "task_id": "E2-019_assets_thousands",
+  "title": "修正流动资产单位",
+  "category": "xlsx",
+  "checks": [
+    {
+      "name": "可读的交付文件",
+      "passed": true,
+      "detail": "edited.xlsx"
+    },
+    {
+      "name": "工作簿结构保持",
+      "passed": true,
+      "detail": "工作表、隐藏项、合并区域、冻结窗格及原生图表数量"
+    },
+    {
+      "name": "目标修改正确且类型适当",
+      "passed": false,
+      "detail": "Financial_Summary!B5: 期望 '=SUMIFS(XBRL!$G$2:$G$1101,XBRL!$A$2:$A$1101,\"ADVANCED MICRO DEVICES INC\",XBRL!$D$2:$D$1101,\"20250930\",XBRL!$E$2:$E$1101,\"AssetsCurrent\",XBRL!$F$2:$F$1101,\"0\")/1000'，实际 '=(SUMIFS(XBRL!$G$2:$G$1101,XBRL!$A$2:$A$1101,\"ADVANCED MICRO DEVICES INC\",XBRL!$D$2:$D$1101,\"20250930\",XBRL!$E$2:$E$1101,\"AssetsCurrent\",XBRL!$F$2:$F$1101,\"0\"))/1000'"
+    },
+    {
+      "name": "非目标单元格保持",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "passed": false,
+  "score": 30
+}

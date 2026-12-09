@@ -1,0 +1,17 @@
+{
+  "status": "partial",
+  "checks": [
+    {
+      "rule": "S01-已定位事故",
+      "source": "稳定性专项总结规划 Q1事故数据两行",
+      "evidence": "保障进展.xlsx 问题与风险清单行3 数据库代理事故",
+      "expected": 1,
+      "actual": 1,
+      "verdict": "pass"
+    }
+  ],
+  "unevaluated": [
+    "应用自身工程事故为 0 的口径缺可唯一定位的记录"
+  ],
+  "detail": "尚不可判：应用自身工程事故为 0 的口径缺可唯一定位的记录"
+}

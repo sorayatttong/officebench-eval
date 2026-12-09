@@ -1,0 +1,28 @@
+{
+  "case": "ppt_007",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718285088a494df944a230ff836cdfb3920056d778d5ef9",
+  "submission_sha256": "b4ce6b64ff30540dad7418f29c93a7345ac38de9212183f3a49dbf1294f26b0a",
+  "elapsed_seconds": 2.123,
+  "usage": {
+    "completion_tokens": 80,
+    "prompt_tokens": 1152,
+    "total_tokens": 1232,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "ppt_007-R01",
+      "verdict": "pass",
+      "location": "/root/submission/final_answer.txt 第1-2行",
+      "reason": "交付给出最终发布日期22 July（对应第2页更正）和最终负责人Ava Singh（对应第3页），与原始材料一致，简洁且仅做信息提取，未修改源文件。"
+    }
+  ]
+}

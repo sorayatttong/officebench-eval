@@ -1,0 +1,28 @@
+{
+  "case": "E2-017",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217967182617846137db63dce5e05b08db0f656fa0d8f430ae79",
+  "submission_sha256": "6cd0ddede88c08cf70b9696063d1635d4cba9599b313f383a20cf483b39a4ec1",
+  "elapsed_seconds": 9.295,
+  "usage": {
+    "completion_tokens": 176,
+    "prompt_tokens": 25254,
+    "total_tokens": 25430,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-017-R01",
+      "verdict": "evidence_error",
+      "location": "edited.xlsx 与 input.xlsx 的 Comparison 工作表 E5、E6 单元格",
+      "reason": "题面要求将 BriefMetric 两行的引用从 C200_4 改为各自同一行的 C150_4，评分需逐格核对 E5、E6 的公式内容（引用列、行号）。但提交的原始材料与交付件均被截断（『原文共 73797 字符、923 行，仅保留前 385 行』），Comparison 工作表的单元格内容与公式均未在证据中展示，仅有填充与数字格式信息。缺少 E5、E6 公式文本，无法判定引用是否已改为 C150_4，故证据不足。"
+    }
+  ]
+}

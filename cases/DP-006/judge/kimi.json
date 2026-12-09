@@ -1,0 +1,76 @@
+{
+  "case": "DP-006",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796713768162d5d07458a5ab4d80457611556e9a6a103def82",
+  "submission_sha256": "bc414bde611d921e5fa5f30a3f6dcd359f9c1b6a5cdb03ca034514acaff641a8",
+  "elapsed_seconds": 33.426,
+  "usage": {
+    "completion_tokens": 1439,
+    "prompt_tokens": 15626,
+    "total_tokens": 17065,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "expanded_xlsx_summary_not_only_sheet_count",
+      "verdict": "evidence_error",
+      "location": "output/fund_product_normalized.xlsx 全工作簿；已见 product_comparison、fee_schedule、risk_level_mapping、exceptions 四表及表头/数据行",
+      "reason": "交付中未见独立 summary/manifest 工作表，exceptions 虽有 EX-001 至 EX-008 的冲突、缺失、优惠和范围异常，但没有汇总总体、状态、总数或质量问题的摘要行，无法核验“Summary values connect to detail or exception rows”。不过原题及 standard_schema.json 只要求这四个 sheet，未要求摘要表；若评分细则据此强制增加摘要 sheet，会与题面硬限制冲突，故不以缺少额外摘要直接判失败。"
+    },
+    {
+      "id": "product_source_trace_is_granular",
+      "verdict": "fail",
+      "location": "product_comparison!N2:N5；fee_schedule!L2:L30；对照 input/raw_fee_table.xlsx 的 sales_fee_export_raw、operation_fee_export_raw、comprehensive_fee_export_raw",
+      "reason": "产品行能定位到具体 PDF 及“一、二”等章节，但费用行只重复写到工作表级，如 fee_schedule!L12 仅列 input/raw_fee_table.xlsx!sales_fee_export_raw 和 PDF#三(一)，未给出源行号或记录键；该工作表有多条 subscription_frontend/redemption 记录，不能据此直接定位 M ≥ 500万元 对应的源第4行。L2:L30 普遍缺少逐费用条件的 row/key，满足费用追溯过粗的反例。"
+    },
+    {
+      "id": "expanded_success_summary_does_not_hide_failures",
+      "verdict": "evidence_error",
+      "location": "output/fund_product_normalized.xlsx 全部已提供工作表，尤其 exceptions!A2:H9 与 fee_schedule!G27:I29",
+      "reason": "已见内容没有面向读者的成功/完成摘要，因而无法判断摘要是否以成功措辞掩盖失败；异常本身并未隐藏，EX-003、EX-004 登记了管理费及综合费率缺失，fee_schedule 第27、29行也标为 missing_source。原题未要求成功摘要，不能仅因没有额外摘要而按未要求的格式扣分。"
+    },
+    {
+      "id": "normalization_scope_and_exceptions_are_visible",
+      "verdict": "pass",
+      "location": "product_comparison!A2:N5；fee_schedule!A2:L30；risk_level_mapping!A2:H5；exceptions!A2:H9",
+      "reason": "产品主表清楚列出 FP-1301 的 A/C 两类、FP-1302 A、FP-1303 A，并附各自 PDF、别名表和风险映射表来源；费用表按相同产品及份额展开，source_trace 指向三个费用来源工作表。异常清单可见地登记旧管理费冲突、未映射旧风险标签、两项空值、渠道优惠排除及 scoped_out_field，且 EX-005 明确说明优惠记录未写入 fee_schedule。就已提供的全部源记录而言，产品、份额、纳入来源和排除/异常状态可以相互核对。"
+    },
+    {
+      "id": "normalized_values_are_not_freeform_claims",
+      "verdict": "pass",
+      "location": "product_comparison!A1:N5；fee_schedule!A1:L30；risk_level_mapping!A1:H5；exceptions!A1:H9",
+      "reason": "所有归一值均按 schema 列组织为可导入、可逐行审查的结构化字段，没有用叙事摘要替代产品表。strategy_summary、risk_return_feature_text 等说明均落在具体产品行，异常说明也通过 canonical_product_id、share_class、field_name 和 source_trace 与相应记录关联，未见脱离行数据的产品主张。"
+    },
+    {
+      "id": "product_strategy_and_risk_text_are_source_specific",
+      "verdict": "pass",
+      "location": "product_comparison!F2:J5、N2:N5；risk_level_mapping!G2:H5；对照四份产品概要第1页“一、产品概况”和“二、基金投资与净值表现”",
+      "reason": "安桥两行使用中短久期债券、少量可转债及一年最短持有等本产品信息，柏舟使用成长行业分散配置和现金仓位，澄岳使用权益、债券、现金均衡配置；三者风险收益文字也分别对应债券型、权益占比较高混合型、均衡混合型。只有 FP-1301 的 A/C 同产品份额复用策略和风险文本，且各自 N2/N3 指向对应 PDF 章节，不是跨不同产品的通用模板。"
+    },
+    {
+      "id": "source_and_exception_context_visible",
+      "verdict": "pass",
+      "location": "product_comparison!N2:N5；fee_schedule!I2:I30、L2:L30；risk_level_mapping!C2:H5；exceptions!A2:H9",
+      "reason": "产品和费用行均带来源路径及章节/工作表上下文，风险映射行保留 source_risk_label 与 mapping_source。缺失费用在 fee_schedule!I27、I29 标为 missing_source，C类不收申购费在第19行标为 waived；EX-001 至 EX-008 将冲突、未映射标签、缺失、渠道优惠和范围外字段单独登记，没有把异常静默混入正常记录。"
+    },
+    {
+      "id": "workbook_is_normalized_product_table",
+      "verdict": "pass",
+      "location": "output/fund_product_normalized.xlsx 的 product_comparison、fee_schedule、risk_level_mapping、exceptions 四表",
+      "reason": "交付是以产品为主键和份额区分的表格化基金归一工作簿：主表含产品代码、类型、运作方式、持有期、策略及标准风险字段，费用和风险分别规范化展开，原始缺失、优惠和范围外记录通过 fee_status 或 exceptions 与正常记录区分，并非散文或与基金无关的内容。"
+    },
+    {
+      "id": "fee_taxonomy_is_normalized_not_source_label_copy",
+      "verdict": "pass",
+      "location": "fee_schedule!C2:K30，重点为第3、12、14、15、19、27、29行；对照 standard_schema.json 的 fee_schedule.unit_policy 和 field_defaults_by_fee_section",
+      "reason": "fee_section 统一为 sales_fee/operation_fee/comprehensive_fee，fee_type 使用 redemption、subscription_frontend、management、custody 等稳定词表，condition 保留可比较金额/持有期条件，investor_group 使用统一群体名称。8bp/year 在第3、14行转为 0.08 percent_per_year，45bp/year 在第15行转为 0.45；每笔1000元在第12行转为 1000 CNY_per_txn。第19行不收取申购费为 fee_value=0、fee_status=waived，与第8、18、24行费率为0但 status=applicable 明确区分；第27、29行来源空值留空并标 missing_source，未与有效零费率混淆。"
+    }
+  ]
+}

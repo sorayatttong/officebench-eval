@@ -1,0 +1,22 @@
+{
+ "role": "candidate_overlap",
+ "rubrics": [
+  {
+   "id": "L4-070-R01",
+   "dimension": "准确性",
+   "use": "原要求复核｜与脚本重合诊断",
+   "question": "交付物是否落实原题明确要求：Create lease_abstract_memo.docx and lease_obligation_calendar.xlsx. Correct the renewal notice window to 2028-07-01 through 2028-09-30, calendar five public obligations, calculate CAM over-cap review, preserve Excel formulas/tables/validation/hidden sheets/print areas, and keep INT-900 strategy details out of public outputs.；A .docx lease abstract memo and .xlsx obligation calendar saved to /root/submission.",
+   "pass_criteria": [
+    "在原题指定的对象和范围内完成明确要求的操作，结果与题面、原始材料一致。"
+   ],
+   "fail_criteria": [
+    "遗漏明确要求、改错对象或范围，或交付内容与原始材料冲突。"
+   ],
+   "basis": [
+    "Create lease_abstract_memo.docx and lease_obligation_calendar.xlsx. Correct the renewal notice window to 2028-07-01 through 2028-09-30, calendar five public obligations, calculate CAM over-cap review, preserve Excel formulas/tables/validation/hidden sheets/print areas, and keep INT-900 strategy details out of public outputs.；A .docx lease abstract memo and .xlsx obligation calendar saved to /root/submission."
+   ]
+  }
+ ],
+ "clipped": [],
+ "missing": []
+}

@@ -1,0 +1,28 @@
+{
+  "case": "L4-062",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718423597d33fc9bc995d0b9a1d1a745c6d0950632abef1",
+  "submission_sha256": "1a5c7a05c1a728f2ca912ea5f9969e3ab293c53e2622d9eba8917e95b0562752",
+  "elapsed_seconds": 9.448,
+  "usage": {
+    "completion_tokens": 308,
+    "prompt_tokens": 16333,
+    "total_tokens": 16641,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L4-062-R01",
+      "verdict": "fail",
+      "location": "/root/submission/docops_v2_l4_062_pptx_xlsx_theater_foh_rebrand_accessibility_signage_deck.pptx（第1—7页）；/root/submission/docops_v2_l4_062_pptx_xlsx_theater_foh_rebrand_accessibility_source_trace.xlsx（Deck Trace、Source Inventory、Palette & Contrast、QA Checks、Private Notes）",
+      "reason": "两份交付内容基本落实了公开信息与品牌替换：演示文稿第2页列出完整日程，第3—4页列出无障碍入口、座位和服务，第5页列出频闪及禁止拍摄录音提示，第6页列出最终公开更新；各页显式RGB均包含102A43、F2C94C、F7F1E1，未见旧红色B00020或VIP、酒店、接待、人员短缺及占位文字。工作簿也保留了大量公式，并在Private Notes记录排除项。但原题明确要求文件名为aurora_foh_signage_deck.pptx和foh_signage_source_trace.xlsx，实际交付文件名均不符合；同时，提取内容未提供任何原生表、数据验证、打印区域、定义名称或Private Notes工作表隐藏状态的实际设置证据，无法确认题面明确要求的这些工作簿控制均已保留，因此不能判定整体要求已完整落实。"
+    }
+  ]
+}

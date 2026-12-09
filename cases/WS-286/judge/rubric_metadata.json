@@ -1,0 +1,83 @@
+{
+ "role": "native_artifact_only",
+ "rubrics": [
+  {
+   "id": "WS-286-J01",
+   "check": "EntityIntegrationTest_Suite.txt 是否包含 BaseEntityIntegrationTest 抽象基类，基类中包含 MockMvc 注入、BASE_PATH 常量、generateTestId 方法、getRequestWithHeaders 方法、assertResponseTime 方法，以及5个通用CRUD方法？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-286-J02",
+   "check": "EntityIntegrationTest_Suite.txt 是否共包含 6 个完整的 Java 类文件（1个基类 + 5个测试子类）？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-286-J03",
+   "check": "BaseEntityIntegrationTest 中是否定义了 setupTestData 和 cleanupTestData 两个抽象方法，为子类预留扩展接口？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-286-J04",
+   "check": "所有请求方法是否都通过 getRequestWithHeaders 添加了 X-Request-ID 和 Content-Type 请求头？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-286-J05",
+   "check": "所有响应是否都通过 assertResponseTime 断言响应时间 ≤ 500ms？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-286-J06",
+   "check": "IntegrationTest_1 是否继承 BaseEntityIntegrationTest，且职责为正向流程测试，包含不少于 4 个正向测试用例？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-286-J07",
+   "check": "IntegrationTest_2 是否继承 BaseEntityIntegrationTest，且职责为边界值测试，包含空名称、最大长度名称、超长名称、ID为0、超大ID、特殊字符共 6 个边界测试用例？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-286-J08",
+   "check": "IntegrationTest_3 是否继承 BaseEntityIntegrationTest，且职责为异常场景测试，包含不存在ID查询、无效JSON、缺必填字段、非法状态、重复删除、更新不存在、缺Content-Type共 7 个异常测试用例？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-286-J10",
+   "check": "测试重构说明.txt 是否清晰描述了基类→子类“1对5”的继承引用关系图？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-286-J11",
+   "check": "测试重构说明.txt 是否明确标注了每个测试类的职责定位和完整用例清单？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-286-J12",
+   "check": "测试重构说明.txt 是否表格列出了数据隔离、超时断言、请求头校验三项工程化优化点？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-286-J14",
+   "check": "IntegrationTest_5 的计数一致性测试是否验证创建N个实体后总数增加N，删除后恢复原值？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-286-J16",
+   "check": "基类封装的通用CRUD方法（createEntity、getEntityById、getAllEntities、updateEntity、deleteEntity）是否每个都包含响应时间断言？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-286-J17",
+   "check": "测试重构说明.txt 是否记录了原始问题：5份完全重复代码，重构后代码量减少约 60%？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-286-J18",
+   "check": "EntityIntegrationTest_Suite.txt 中所有代码导包是否完整，语法正确，可通过 mvn test 编译？",
+   "category": "结果评估"
+  }
+ ],
+ "clipped": [
+  "EntityIntegrationTest_Suite.txt"
+ ]
+}

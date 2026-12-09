@@ -1,0 +1,28 @@
+{
+  "case": "E2-032",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718294032bed15afc0092f915eb01246432c6f7b6e7d1ed",
+  "submission_sha256": "9bb44bd8083eaf63252fb65a4ed25b68f1a20715503d9957fb1eb3ef9127da1f",
+  "elapsed_seconds": 4.834,
+  "usage": {
+    "completion_tokens": 152,
+    "prompt_tokens": 6763,
+    "total_tokens": 6915,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-032-R01",
+      "verdict": "pass",
+      "location": "edited.pptx 第1页对象4（封面标题文本框）；对照 input.pptx 第1页对象4及第1—13页全部对象、表格和图表",
+      "reason": "题面要求将封面标题“月度能源汇报”改为“月度电力销售汇报”，其他内容不动。交付件第1页对象4已准确显示“月度电力销售汇报”，未见旧标题残留；第1页其余对象以及第2—13页的文字、第4页表11、第6页对象9图1的分类与序列均与原件一致，未发现保留内容被改变。"
+    }
+  ]
+}

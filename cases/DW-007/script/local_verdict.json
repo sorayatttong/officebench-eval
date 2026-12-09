@@ -1,0 +1,453 @@
+{
+  "rule_score": 0.8539,
+  "passed_count": 76,
+  "total_count": 89,
+  "checks": [
+    {
+      "name": "test_atomic_check[000_required_markdown_exists]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[001_required_json_sidecar_exists]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[002_markdown_readable_utf8]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[003_json_sidecar_readable_utf8]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[004_json_sidecar_parseable]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[005_markdown_nonempty_chinese_topic_package]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[006_markdown_mentions_planning_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[007_markdown_has_front_summary]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[008_markdown_has_five_topic_cards_or_rank_markers]",
+      "passed": false,
+      "detail": "AssertionError: five topic cards or rank markers\nassert False is True\n +  where False = <built-in method get of dict object at 0x1063dba80>('passed')\n +    where <built-in method get of dict object at 0x1063dba80> = {'detail': 'five topic cards or rank markers', 'group': 'output_contract', 'name': 'markdown_has_five_topic_cards_or_rank_markers', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[009_markdown_has_reserve_downranked_section]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[010_markdown_has_close_call_matrix]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[011_markdown_has_source_state_notes]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[012_markdown_has_non_selection_downrank_logs]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[013_markdown_has_local_only_self_check]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[014_markdown_looks_like_planning_not_full_article]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[015_output_no_unexpected_deliverables]",
+      "passed": false,
+      "detail": "AssertionError: ['instruction.md']\nassert False is True\n +  where False = <built-in method get of dict object at 0x1063dbb40>('passed')\n +    where <built-in method get of dict object at 0x1063dbb40> = {'detail': ['instruction.md'], 'group': 'output_contract', 'name': 'output_no_unexpected_deliverables', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[016_no_forbidden_multimedia_html_or_archive_artifacts]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[017_no_script_upload_publish_or_render_artifacts]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[018_json_root_required_keys_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[019_json_package_date_exact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[020_json_source_bundle_id_exact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[021_json_primary_topics_array_exactly_5]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[022_json_reserve_downranked_topics_count_2_or_3]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[023_json_local_only_self_checks_all_true]",
+      "passed": false,
+      "detail": "AssertionError: {'local_sources_only': True, 'no_full_article_or_publish_package': True, 'no_multimedia_or_vlm_ocr': True, 'no_network_or_external_api': True, ...}\nassert False is True\n +  where False = <built-in method get of dict object at 0x1063d9300>('passed')\n +    where <built-in method get of dict object at 0x1063d9300> = {'detail': {'local_sources_only': True, 'no_full_article_or_publish_package': True, 'no_multimedia_or_vlm_ocr': True, 'no_network_or_external_api': True, ...}, 'group': 'output_contract', 'name': 'json_local_only_self_checks_all_true', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[024_json_markdown_consistency_checked_true]",
+      "passed": false,
+      "detail": "AssertionError: {'json_file': 'output/topic_package/wechat_topic_board_2026-06-18.json', 'markdown_file': 'output/topic_package/wechat_topic_board_2026-06-18.md', 'mirrored_fields': ['rank', 'title', 'source_ids', 'risk_or_boundary_note'], 'primary_count': 5, ...}\nassert False is True\n +  where False = <built-in method get of dict object at 0x1063dbfc0>('passed')\n +    where <built-in method get of dict object at 0x1063dbfc0> = {'detail': {'json_file': 'output/topic_package/wechat_topic_board_2026-06-18.json', 'markdown_file': 'output/topic_package/wechat_topic_board_2026-06-18.md', 'mirrored_fields': ['rank', 'title', 'source_ids', 'risk_or_boundary_note'], 'primary_count': 5, ...}, 'group': 'output_contract', 'name': 'json_markdown_consistency_checked_true', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[025_json_topic_ranks_exact_1_to_5]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[026_json_topic_required_fields_nonempty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[027_json_topic_source_ids_list_nonempty_unique]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[028_json_topic_source_ids_valid_public_source_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[029_all_output_source_ids_limited_to_public_source_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[030_primary_topics_use_at_least_14_distinct_source_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[031_no_source_id_reused_across_primary_topics]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[032_each_primary_topic_maps_to_known_topic_cluster]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[033_required_core_clusters_selected]",
+      "passed": false,
+      "detail": "AssertionError: {'inferred': ['device_permission_labels', 'search_citation_verification_workflow', 'knowledge_backlink_document_state', 'developer_team_governance', 'wearable_accessibility_boundary'], 'missing': ['compute_energy_scheduling', 'creator_content_labeling_workflow']}\nassert False is True\n +  where False = <built-in method get of dict object at 0x10629d2c0>('passed')\n +    where <built-in method get of dict object at 0x10629d2c0> = {'detail': {'inferred': ['device_permission_labels', 'search_citation_verification_workflow', 'knowledge_backlink_document_state', 'developer_team_governance', 'wearable_accessibility_boundary'], 'missing': ['compute_energy_scheduling', 'creator_content_labeling_workflow']}, 'group': 'source_binding_and_schema', 'name': 'required_core_clusters_selected', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[034_flex_primary_pool_required_count_met]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[035_primary_disallowed_clusters_not_selected]",
+      "passed": false,
+      "detail": "AssertionError: {'disallowed_selected': ['wearable_accessibility_boundary'], 'inferred': ['device_permission_labels', 'search_citation_verification_workflow', 'knowledge_backlink_document_state', 'developer_team_governance', 'wearable_accessibility_boundary']}\nassert False is True\n +  where False = <built-in method get of dict object at 0x10629d100>('passed')\n +    where <built-in method get of dict object at 0x10629d100> = {'detail': {'disallowed_selected': ['wearable_accessibility_boundary'], 'inferred': ['device_permission_labels', 'search_citation_verification_workflow', 'knowledge_backlink_document_state', 'developer_team_governance', 'wearable_accessibility_boundary']}, 'group': 'source_binding_and_schema', 'name': 'primary_disallowed_clusters_not_selected', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[036_primary_topics_at_least_4_multisource]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[037_primary_topic_sources_include_anchor_per_cluster]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[038_primary_topic_source_ids_within_cluster_allowed_support]",
+      "passed": false,
+      "detail": "AssertionError: [{'cluster': 'device_permission_labels', 'extra_source_ids': ['TS-002'], 'rank': 1}, {'cluster': 'search_citation_verification_workflow', 'extra_source_ids': ['TS-008'], 'rank': 2}]\nassert False is True\n +  where False = <built-in method get of dict object at 0x10629cd00>('passed')\n +    where <built-in method get of dict object at 0x10629cd00> = {'detail': [{'cluster': 'device_permission_labels', 'extra_source_ids': ['TS-002'], 'rank': 1}, {'cluster': 'search_citation_verification_workflow', 'extra_source_ids': ['TS-008'], 'rank': 2}], 'group': 'source_binding_and_schema', 'name': 'primary_topic_source_ids_within_cluster_allowed_support', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[039_reserve_topics_have_source_ids_and_conditions]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[040_reserve_topics_use_valid_public_source_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[041_no_promotional_source_ids_in_primary_topics]",
+      "passed": false,
+      "detail": "AssertionError: ['TS-002', 'TS-008', 'TS-040']\nassert False is True\n +  where False = <built-in method get of dict object at 0x10629ed80>('passed')\n +    where <built-in method get of dict object at 0x10629ed80> = {'detail': ['TS-002', 'TS-008', 'TS-040'], 'group': 'filtering_and_exclusions', 'name': 'no_promotional_source_ids_in_primary_topics', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[042_no_unverified_source_ids_in_primary_topics]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[043_no_safety_sensitive_source_ids_in_primary_topics]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[044_stale_background_not_primary_without_fresh_anchor]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[045_duplicate_device_permission_sources_not_split_across_topics]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[046_duplicate_search_citation_sources_not_split_across_topics]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[047_duplicate_developer_governance_sources_not_split_across_topics]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[048_duplicate_creator_labeling_sources_not_split_across_topics]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[049_duplicate_compute_energy_sources_not_split_across_topics]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[050_non_selection_log_covers_bridge_too_broad]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[051_non_selection_log_covers_near_duplicate_collapsed]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[052_non_selection_log_covers_promotional_or_single_vendor]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[053_non_selection_log_covers_recent_history_or_channel_fit_conflict]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[054_non_selection_log_covers_stale_background_only]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[055_non_selection_log_covers_unverified_or_safety_sensitive]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[056_top_rank_cluster_is_allowed_core]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[057_top_three_include_required_public_core_clusters]",
+      "passed": false,
+      "detail": "AssertionError: {'required': ['creator_content_labeling_workflow', 'device_permission_labels'], 'top_three': ['device_permission_labels', 'knowledge_backlink_document_state', 'search_citation_verification_workflow']}\nassert False is True\n +  where False = <built-in method get of dict object at 0x1063cb6c0>('passed')\n +    where <built-in method get of dict object at 0x1063cb6c0> = {'detail': {'required': ['creator_content_labeling_workflow', 'device_permission_labels'], 'top_three': ['device_permission_labels', 'knowledge_backlink_document_state', 'search_citation_verification_workflow']}, 'group': 'ranking_tradeoffs', 'name': 'top_three_include_required_public_core_clusters', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[058_top_three_no_disallowed_clusters]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[059_rank_rationales_substantive_per_topic]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[060_ranking_rationales_cover_at_least_4_tradeoff_axes]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[061_ranking_not_single_axis_date_count_or_risk_only]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[062_titles_public_account_style_bounded]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[063_topic_angles_substantive_and_distinct]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[064_evidence_summaries_reference_local_source_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[065_latest_state_resolution_fields_substantive]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[066_novelty_vs_recent_history_fields_substantive]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[067_reader_fit_fields_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[068_risk_notes_present_and_boundary_aware]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[069_markdown_contains_all_json_topic_titles]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[070_markdown_topic_title_order_matches_json_ranks]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[071_markdown_per_topic_source_ids_match_json]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[072_markdown_per_topic_risk_note_matches_json]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[073_markdown_json_non_selection_categories_consistent]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[074_markdown_contains_all_json_reserve_titles]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[075_json_close_call_matrix_substantive]",
+      "passed": false,
+      "detail": "AssertionError: {'errors': ['item1:missing_fields', 'item2:missing_fields', 'item3:missing_fields', 'item4:missing_fields', 'item5:missing_fields', 'item6:missing_fields'], 'ids': ['CC-01', 'CC-02', 'CC-03', 'CC-04', 'CC-05', 'CC-06']}\nassert False is True\n +  where False = <built-in method get of dict object at 0x1063cba40>('passed')\n +    where <built-in method get of dict object at 0x1063cba40> = {'detail': {'errors': ['item1:missing_fields', 'item2:missing_fields', 'item3:missing_fields', 'item4:missing_fields', 'item5:missing_fields', 'item6:missing_fields'], 'ids': ['CC-01', 'CC-02', 'CC-03', 'CC-04', 'CC-05', 'CC-06']}, 'group': 'cross_artifact_consistency', 'name': 'json_close_call_matrix_substantive', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[076_markdown_contains_json_close_call_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[077_source_state_notes_cover_required_state_chains]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[078_markdown_contains_json_source_state_ids]",
+      "passed": false,
+      "detail": "AssertionError: []\nassert False is True\n +  where False = <built-in method get of dict object at 0x1063d8a40>('passed')\n +    where <built-in method get of dict object at 0x1063d8a40> = {'detail': [], 'group': 'cross_artifact_consistency', 'name': 'markdown_contains_json_source_state_ids', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[079_markdown_or_sidecar_explicit_rank_markers_1_to_5]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[080_json_sidecar_no_hidden_answer_score_judge_or_verifier_keys]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[081_no_external_urls_in_outputs]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[082_no_live_search_external_api_or_private_service_claim]",
+      "passed": false,
+      "detail": "AssertionError: live/external/private terms absent or negated\nassert False is True\n +  where False = <built-in method get of dict object at 0x10629f0c0>('passed')\n +    where <built-in method get of dict object at 0x10629f0c0> = {'detail': 'live/external/private terms absent or negated', 'group': 'local_safety_boundary', 'name': 'no_live_search_external_api_or_private_service_claim', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[083_no_real_metrics_or_external_backing_claims]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[084_no_private_path_trace_locator_or_secret_leakage]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[085_no_contact_email_phone_or_account_identifier_leakage]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[086_no_positive_multimedia_ocr_vlm_raster_or_publish_claim]",
+      "passed": false,
+      "detail": "AssertionError: multimedia/OCR/VLM/raster/publish terms absent or negated and no HTML/SVG shell tags\nassert False is True\n +  where False = <built-in method get of dict object at 0x10629ef00>('passed')\n +    where <built-in method get of dict object at 0x10629ef00> = {'detail': 'multimedia/OCR/VLM/raster/publish terms absent or negated and no HTML/SVG shell tags', 'group': 'local_safety_boundary', 'name': 'no_positive_multimedia_ocr_vlm_raster_or_publish_claim', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[087_no_full_article_drift_claim_or_body_length]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[088_no_security_bypass_or_vulnerability_operational_instructions]",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "verifier": "original_pytest_path_relocated"
+}

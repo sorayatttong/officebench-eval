@@ -1,0 +1,22 @@
+{
+ "role": "candidate_overlap",
+ "rubrics": [
+  {
+   "id": "pptxr_005-R01",
+   "dimension": "准确性",
+   "use": "原要求复核｜与脚本重合诊断",
+   "question": "交付物是否落实原题明确要求：Fill the title and subtitle placeholders, replace the three-message slide, update the contact/resources slide, and insert a short FAQ slide from the webinar reference layout without changing the master theme.；Only the `Metrics` values and the inserted `Decision Snapshot` slide are required.；A revised .pptx artifact that completes the requested cross-document document operation.",
+   "pass_criteria": [
+    "在原题指定的对象和范围内完成明确要求的操作，结果与题面、原始材料一致。"
+   ],
+   "fail_criteria": [
+    "遗漏明确要求、改错对象或范围，或交付内容与原始材料冲突。"
+   ],
+   "basis": [
+    "Fill the title and subtitle placeholders, replace the three-message slide, update the contact/resources slide, and insert a short FAQ slide from the webinar reference layout without changing the master theme.；Only the `Metrics` values and the inserted `Decision Snapshot` slide are required.；A revised .pptx artifact that completes the requested cross-document document operation."
+   ]
+  }
+ ],
+ "clipped": [],
+ "missing": []
+}

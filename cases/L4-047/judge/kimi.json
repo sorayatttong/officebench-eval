@@ -1,0 +1,28 @@
+{
+ "case": "L4-047",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "02179671623596055bd7859e9bdce9ab882fc6e5c4df2c5c72392",
+ "submission_sha256": "53dc05dc8cf9136e3d46ddbaf718754257c6c9f5c45d21f332a02a9afb78aedd",
+ "elapsed_seconds": 14.502,
+ "usage": {
+  "completion_tokens": 380,
+  "prompt_tokens": 11691,
+  "total_tokens": 12071,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "L4-047-J01",
+   "verdict": "pass",
+   "location": "申诉信 /root/submission/docops_v2_l4_047_pdf_docx_xlsx_prior_auth_denial_appeal_packet_appeal_letter.docx 第14-16段、第18-28段及第58-63行标准映射表；工作簿 /root/submission/docops_v2_l4_047_pdf_docx_xlsx_prior_auth_denial_appeal_packet_evidence_tracker.xlsx 的 Criteria_Map!A4:G9、Request_Verification!A4:F13、Evidence_Log!A4:G9",
+   "reason": "满足该评分点。申诉信第14段逐项复述拒绝通知的三个理由（缺 MIDAS、缺两种首选曲坦失败或不耐受证明、缺无重复 CGRP 治疗确认），第15段分别将其对应到 MIDAS 42、舒马曲坦不耐受与利扎曲坦无效、以及 PA-6110 已到期且无后续 CGRP 赔付的事实；第58-63行又按 payer_policy_excerpt.pdf 第1页的 C-01 至 C-05 逐条给出政策原文、记录事实和附件编号，并非只罗列证据文件。工作簿 Criteria_Map!A5:G9 同样逐条映射五项条件，C-03 明确列出曲坦用药史，C-04 单独列此前授权到期、无现行授权和无重复用药，C-05 单独核对当前数量。Request_Verification!A5:F11 将当前请求的药名规格、75 mg、每30天8片、G43.709、成员及拒绝编号分别核验，没有把既往用药史、此前授权和当前请求混成一项。"
+  }
+ ]
+}

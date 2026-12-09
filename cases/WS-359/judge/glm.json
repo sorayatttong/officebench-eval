@@ -1,0 +1,82 @@
+{
+ "case": "WS-359",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "021796715835283cce2401563a599058e9b0af086f4966d8fe2c0",
+ "submission_sha256": "b29de279cfcc829dbca460b71bbd5b1453109730c52ec092455102ad1ef4e1c3",
+ "elapsed_seconds": 9.141,
+ "usage": {
+  "completion_tokens": 648,
+  "prompt_tokens": 2389,
+  "total_tokens": 3037,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 68
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-359-J01",
+   "verdict": "pass",
+   "location": "医疗器械分类汇总表.xlsx!C4:C8",
+   "reason": "表格包含04骨科手术器械、05放射治疗器械、17口腔科器械、18妇产科、辅助生殖和避孕器械、20中医器械共5个一级类别"
+  },
+  {
+   "id": "WS-359-J02",
+   "verdict": "pass",
+   "location": "医疗器械分类汇总表.xlsx!F4:I4",
+   "reason": "04骨科手术器械行：Ⅰ类=7、Ⅱ类=4、Ⅲ类=0、合计=11，与评分点一致"
+  },
+  {
+   "id": "WS-359-J03",
+   "verdict": "pass",
+   "location": "医疗器械分类汇总表.xlsx!F9:I9",
+   "reason": "合计行：Ⅰ类=18、Ⅱ类=46、Ⅲ类=16、总计=80，与评分点一致"
+  },
+  {
+   "id": "WS-359-J04",
+   "verdict": "fail",
+   "location": "医疗器械分类汇总表.xlsx 工作表名称",
+   "reason": "仅有一个sheet页，但sheet名称为\"医疗器械分类汇总表\"，不是要求的\"分类汇总表\""
+  },
+  {
+   "id": "WS-359-J07",
+   "verdict": "fail",
+   "location": "医疗器械分类汇总表.xlsx!A3:J3",
+   "reason": "表头为10列（序号、一级产品类别代码、一级产品类别名称、二级产品类别数、产品条目数、Ⅰ/Ⅱ/Ⅲ类、合计、二级构成），并非要求的8列结构，且缺少\"一级产品类别完整名称\"列"
+  },
+  {
+   "id": "WS-359-J09",
+   "verdict": "fail",
+   "location": "医疗器械分类汇总表.xlsx!B9:C9",
+   "reason": "总计行中一级产品类别名称列为\"合计\"，不是要求的\"汇总\"，且无\"一级产品类别完整名称\"列无法为\"总计\""
+  },
+  {
+   "id": "WS-359-J10",
+   "verdict": "pass",
+   "location": "医疗器械分类汇总表.xlsx!I4:I9",
+   "reason": "各类别合计11+9+20+20+20=80，与总计行I9=80一致"
+  },
+  {
+   "id": "WS-359-J11",
+   "verdict": "pass",
+   "location": "医疗器械分类汇总表.xlsx!F5:I5",
+   "reason": "05放射治疗器械行：Ⅰ=0、Ⅱ=0、Ⅲ=9、合计=9，全部为Ⅲ类"
+  },
+  {
+   "id": "WS-359-J13",
+   "verdict": "pass",
+   "location": "医疗器械分类汇总表.xlsx!F6",
+   "reason": "17口腔科器械行Ⅰ类数量为2，与评分点一致"
+  },
+  {
+   "id": "WS-359-J14",
+   "verdict": "pass",
+   "location": "医疗器械分类汇总表.xlsx!H8",
+   "reason": "20中医器械行Ⅲ类数量为1，与评分点一致"
+  }
+ ]
+}

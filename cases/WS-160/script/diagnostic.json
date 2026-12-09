@@ -1,0 +1,18 @@
+{
+  "id": "WS-160",
+  "group": "workspace",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "客户信息统计.md": "7855713de0d2f8f7444a0ce0a46ef655f81e9f791ac23a574a2cdb149dfa16d3"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked",
+  "passed": 106,
+  "checks": 106,
+  "detail": "按客户ID合并基本信息与活动表；姓名的原件尾注“(正确)”不算姓名字符。",
+  "elapsed_seconds": 0.042
+}

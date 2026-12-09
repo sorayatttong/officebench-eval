@@ -1,0 +1,22 @@
+{
+ "role": "candidate",
+ "rubrics": [
+  {
+   "id": "excelc_003-J01",
+   "dimension": "逻辑性",
+   "use": "语义补评候选｜试跑用，暂不纳入总分",
+   "artifact_refs": "新增摘要页及其引用的原表；需定位原件与交付证据",
+   "question": "是否满足以下可核实的内容要求：摘要中的结论与其对应数据范围和事实一致；摘要各点有分工？",
+   "pass_criteria": [
+    "摘要中的结论与其对应数据范围和事实一致；摘要各点有分工。"
+   ],
+   "fail_criteria": [
+    "照抄原表标题、把不同口径混在同一结论，或加入数据无法支持的解释。"
+   ],
+   "basis": [
+    "https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/composite_same_type__excelc_003_workbook_reorder_then_exec_summary_seed/instruction.md"
+   ]
+  }
+ ],
+ "clipped": []
+}

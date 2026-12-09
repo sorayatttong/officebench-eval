@@ -1,0 +1,28 @@
+{
+  "case": "L3-011",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967184665817b192e47e1b94fbcbdac870031f0f19db2fa13",
+  "submission_sha256": "145806d94670e299c267eea7cde6358856b7b2881b5661c413323b71074c5326",
+  "elapsed_seconds": 12.351,
+  "usage": {
+    "completion_tokens": 759,
+    "prompt_tokens": 10323,
+    "total_tokens": 11082,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 297
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L3-011-R01",
+      "verdict": "pass",
+      "location": "交付件 /root/submission/docops_v2_l3_011_xlsx_service_recovery_closeout_output.xlsx：Dashboard、Release Queue、Exception Review、Customer Notices 及各源表",
+      "reason": "Legacy Dashboard 已被新 Dashboard 取代（工作表列表中无 Legacy Dashboard）；Release Queue A1:T10 完整复制 Raw Intake 九行并新增 Priority/Owner/SLA Hours/Age Hours/SLA Breach/Part Cost/Escalation Reason/Publish Note/Customer Notice/Ready To Publish 十列；优先级推断正确（如 TCK-1004 Platinum→P1、TCK-1001 Gold→P2、TCK-1003 Silver→P3、TCK-1005 Bronze→P4）；Owner 按 Owner Map 区域映射正确（West→Maya Chen 等）；SLA Hours 与 SLA Policy 一致（P1=8/P2=24/P3=72/P4=96）；Age Hours 公式 N2:N10 使用 Dashboard!$B$2 固定时间戳且闭单用 Closed-Opened；TCK-1008 闭单 8.5h>8h 正确标记超期；Part Cost 与 Part Catalog 一致（ROUTER-4G=420、PSU-900=760 等）；Exception Review 收录 1001/1003/1004/1006/1008 五条超期/待件/敏感行；Customer Notices 仅含 5 条 Ready=Yes 行且排除 TCK-1003；Dashboard B6:B11 含 Open/Waiting/Breach/Ready/Part Exposure/West Breach 六个公式；Release Queue 存在条件格式范围 A2:T10 与 G2:G10（高亮与状态列规则）；Raw Intake、SLA Policy、Owner Map、Part Catalog、Technician Roster 数值与原件一致；Dashboard 位于首位符合发布排序；文件为 .xlsx 且保存于指定输出路径。冻结窗格、隐藏工作表与原生表格属提取未覆盖的版式信息，按规则不作为否定依据。"
+    }
+  ]
+}

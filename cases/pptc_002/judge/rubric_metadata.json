@@ -1,0 +1,22 @@
+{
+ "role": "candidate",
+ "rubrics": [
+  {
+   "id": "pptc_002-J01",
+   "dimension": "逻辑性",
+   "use": "语义补评候选｜试跑用，暂不纳入总分",
+   "artifact_refs": "新开篇摘要页；重新排序后的正文幻灯片；需定位原件与交付证据",
+   "question": "是否满足以下可核实的内容要求：执行摘要概括后文确有的重点，且在相同口径下没有冲突？",
+   "pass_criteria": [
+    "执行摘要概括后文确有的重点，且在相同口径下没有冲突。"
+   ],
+   "fail_criteria": [
+    "摘要提前承诺后文未支持的结论，或只是重述标题而没有概括。"
+   ],
+   "basis": [
+    "https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/composite_same_type__pptc_002_reorder_storyline_and_add_exec_summary_seed/instruction.md"
+   ]
+  }
+ ],
+ "clipped": []
+}

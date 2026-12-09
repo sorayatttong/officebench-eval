@@ -1,0 +1,56 @@
+{
+  "case": "WS-267",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "WS-267-J06",
+      "verdict": "pass",
+      "location": "交付件第24行及表4第55行",
+      "reason": "交付第24行引年报第2页大事记'2024年，新增发明专利3项'，表4列示发明专利本期9项、上期6项、变动+3，与年报第2页、第25页原文一致。"
+    },
+    {
+      "id": "WS-267-J07",
+      "verdict": "pass",
+      "location": "交付件第20行",
+      "reason": "交付明确记录'研发支出金额本期26,478,113.31元'，与年报第24页研发支出情况表一致。"
+    },
+    {
+      "id": "WS-267-J08",
+      "verdict": "pass",
+      "location": "交付件第20行",
+      "reason": "交付记录'研发支出占营业收入的比例本期4.18%'，与年报第24页原文一致。"
+    },
+    {
+      "id": "WS-267-J09",
+      "verdict": "pass",
+      "location": "交付件表1—表4及页码索引表（第27—64行）",
+      "reason": "四组数据均以表格呈现，含统计指标、数值、单位（表题标注'单位：人/项'）及备注/变动列，表头清晰。"
+    },
+    {
+      "id": "WS-267-J13",
+      "verdict": "evidence_error",
+      "location": "交付件《胜业电气2024年度员工与研发统计报告.docx》整体版式",
+      "reason": "文本提取仅能获得段落与表格内容顺序，无法核实表格对齐、排版整洁等版式信息，证据不足。"
+    },
+    {
+      "id": "WS-267-J16",
+      "verdict": "pass",
+      "location": "交付件全文文本提取结果",
+      "reason": "docx文本可完整提取，中文无乱码、编码正常，内容连贯可读，未见文件损坏迹象。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 604,
+    "prompt_tokens": 23944,
+    "total_tokens": 24548,
+    "prompt_tokens_details": {
+      "cached_tokens": 22528
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 219
+    }
+  },
+  "elapsed_seconds": 11.947,
+  "attempts": []
+}

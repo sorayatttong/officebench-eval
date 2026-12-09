@@ -1,0 +1,28 @@
+{
+  "case": "L4-045",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967185072117d46cab540986aba59a78ad1a4bc64cef29677",
+  "submission_sha256": "bf508e61473dcf8686f80b59523c2dcc0b5ab741c9cbbe5d3d2855006015582f",
+  "elapsed_seconds": 7.044,
+  "usage": {
+    "completion_tokens": 281,
+    "prompt_tokens": 2972,
+    "total_tokens": 3253,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 78
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L4-045-R01",
+      "verdict": "fail",
+      "location": "/root/submission/docops_v2_l4_045_pdf_word_cafe_allergen_menu_board_style_packet.pdf；/root/submission/docops_v2_l4_045_pdf_word_cafe_allergen_menu_board_style_document.docx",
+      "reason": "题面明确要求输出文件名为 docops_v2_l4_045_pdf_word_cafe_allergen_menu_board_style_input.pdf 和 kitchen_allergen_print_sheet.docx，但交付件使用了 _packet.pdf 和 _document.docx 两个错误文件名，未按指定名称写入 /root/submission。内容层面基本符合：PDF 仅含 M-101/M-118/M-126 且无 M-140 与内部备注；DOCX 保留 M-140 及全部交叉接触控制并声明高亮高风险控制。但文件名属于明确要求，交付与题面冲突，判 fail。"
+    }
+  ]
+}

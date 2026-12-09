@@ -1,0 +1,28 @@
+{
+  "case": "L4-052",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718412320f2db16a35fd4123502b4c452e33b37e426c6b9",
+  "submission_sha256": "13bd01cd84da9fbcfc52b4b2dfed66e0f2b1fd9fe3b52120e3c299d8483f7019",
+  "elapsed_seconds": 7.775,
+  "usage": {
+    "completion_tokens": 272,
+    "prompt_tokens": 3243,
+    "total_tokens": 3515,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L4-052-R01",
+      "verdict": "fail",
+      "location": "交付目录 /root/submission；PDF：docops_v2_l4_052_pdf_xlsx_closeout_binder_and_warranty_tracker_binder.pdf 第1—4页；XLSX：docops_v2_l4_052_pdf_xlsx_closeout_binder_and_warranty_tracker_tracker.xlsx 的 Follow-up Tracker!A2:I5 与 Release Summary!A3:B5",
+      "reason": "内容范围基本正确：PDF第1页标明最终业主发布、2项未结整改、2项未结保修及关键跟进“PL-04 and W-18”，第2—4页仅列PL-04、PL-07、W-18、W-29及对应照片，未见内部QA页、PL-11或W-22；XLSX四行也与PDF一致。但原题明确要求两个输出文件写入/root/submission，文件名必须为docops_v2_l4_052_pdf_xlsx_closeout_binder_and_warranty_tracker_input.pdf和warranty_followup_tracker.xlsx；实际分别使用..._binder.pdf和..._tracker.xlsx，两个指定文件名均未交付，属于遗漏明确的交付要求。"
+    }
+  ]
+}

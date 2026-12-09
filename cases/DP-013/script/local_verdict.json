@@ -1,0 +1,1303 @@
+{
+  "rule_score": 0.9691,
+  "passed_count": 251,
+  "total_count": 259,
+  "checks": [
+    {
+      "name": "test_atomic_check[000_xlsx_file_exists]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[001_json_file_exists]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[002_json_is_valid]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[003_xlsx_is_valid]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[004_research_points_columns_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[005_factor_mentions_columns_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[006_risk_disclosures_columns_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[007_required_sheets_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[008_research_points_point_id_all_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[009_research_points_point_id_unique]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[010_research_points_required_keys_match]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[011_research_points_one_row_per_company]",
+      "passed": false,
+      "detail": "AssertionError: duplicates=[('c001',), ('c002',), ('c003',)], actual=6\nassert False is True\n +  where False = <built-in method get of dict object at 0x107f8a6c0>('passed')\n +    where <built-in method get of dict object at 0x107f8a6c0> = {'detail': \"duplicates=[('c001',), ('c002',), ('c003',)], actual=6\", 'group': 'research_points', 'name': 'research_points_one_row_per_company', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[012_research_points_c001_canonical_company_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[013_research_points_c001_canonical_sector_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[014_research_points_c001_effective_source_time]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[015_research_points_c001_summary_text]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[016_research_points_c001_source_document]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[017_research_points_c001_section_or_table]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[018_research_points_c001_superseded_source]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[019_research_points_c001_point_type_nonempty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[020_research_points_c002_canonical_company_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[021_research_points_c002_canonical_sector_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[022_research_points_c002_effective_source_time]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[023_research_points_c002_summary_text]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[024_research_points_c002_source_document]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[025_research_points_c002_section_or_table]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[026_research_points_c002_superseded_source]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[027_research_points_c002_point_type_nonempty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[028_research_points_c003_canonical_company_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[029_research_points_c003_canonical_sector_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[030_research_points_c003_effective_source_time]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[031_research_points_c003_summary_text]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[032_research_points_c003_source_document]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[033_research_points_c003_section_or_table]",
+      "passed": false,
+      "detail": "AssertionError: actual='表A：晚间因子修订表', expected='一、更新后的核心观点'\nassert False is True\n +  where False = <built-in method get of dict object at 0x107f87c40>('passed')\n +    where <built-in method get of dict object at 0x107f87c40> = {'detail': \"actual='表A：晚间因子修订表', expected='一、更新后的核心观点'\", 'group': 'research_points', 'name': 'research_points_c003_section_or_table', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[034_research_points_c003_superseded_source]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[035_research_points_c003_point_type_nonempty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[036_research_points_three_companies_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[037_research_points_evening_precedence_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[038_factor_mentions_factor_row_id_all_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[039_factor_mentions_factor_row_id_unique]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[040_factor_mentions_required_keys_match]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[041_factor_mentions_one_row_per_company_factor]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[042_factor_mentions_c001_f_inventory_factor_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[043_factor_mentions_c001_f_inventory_direction]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[044_factor_mentions_c001_f_inventory_horizon]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[045_factor_mentions_c001_f_inventory_evidence_text]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[046_factor_mentions_c001_f_inventory_effective_source_time]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[047_factor_mentions_c001_f_inventory_source_document]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[048_factor_mentions_c001_f_inventory_section_or_table]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[049_factor_mentions_c001_f_inventory_superseded_source]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[050_factor_mentions_c001_f_order_vis_factor_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[051_factor_mentions_c001_f_order_vis_direction]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[052_factor_mentions_c001_f_order_vis_horizon]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[053_factor_mentions_c001_f_order_vis_evidence_text]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[054_factor_mentions_c001_f_order_vis_effective_source_time]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[055_factor_mentions_c001_f_order_vis_source_document]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[056_factor_mentions_c001_f_order_vis_section_or_table]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[057_factor_mentions_c001_f_order_vis_superseded_source]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[058_factor_mentions_c002_f_expense_ratio_factor_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[059_factor_mentions_c002_f_expense_ratio_direction]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[060_factor_mentions_c002_f_expense_ratio_horizon]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[061_factor_mentions_c002_f_expense_ratio_evidence_text]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[062_factor_mentions_c002_f_expense_ratio_effective_source_time]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[063_factor_mentions_c002_f_expense_ratio_source_document]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[064_factor_mentions_c002_f_expense_ratio_section_or_table]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[065_factor_mentions_c002_f_expense_ratio_superseded_source]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[066_factor_mentions_c002_f_profit_quality_factor_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[067_factor_mentions_c002_f_profit_quality_direction]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[068_factor_mentions_c002_f_profit_quality_horizon]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[069_factor_mentions_c002_f_profit_quality_evidence_text]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[070_factor_mentions_c002_f_profit_quality_effective_source_time]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[071_factor_mentions_c002_f_profit_quality_source_document]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[072_factor_mentions_c002_f_profit_quality_section_or_table]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[073_factor_mentions_c002_f_profit_quality_superseded_source]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[074_factor_mentions_c003_f_raw_material_factor_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[075_factor_mentions_c003_f_raw_material_direction]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[076_factor_mentions_c003_f_raw_material_horizon]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[077_factor_mentions_c003_f_raw_material_evidence_text]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[078_factor_mentions_c003_f_raw_material_effective_source_time]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[079_factor_mentions_c003_f_raw_material_source_document]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[080_factor_mentions_c003_f_raw_material_section_or_table]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[081_factor_mentions_c003_f_raw_material_superseded_source]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[082_factor_direction_enum_only]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[083_factor_direction_horizon_matrix]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[084_factor_positive_rows_exact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[085_factor_neutral_rows_exact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[086_factor_negative_rows_exact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[087_superseded_factor_rows_exact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[088_fm001_later_order_visibility_overrides_morning_horizon]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[089_fm005_later_raw_material_overrides_negative]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[090_risk_disclosures_risk_id_all_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[091_risk_disclosures_risk_id_unique]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[092_risk_disclosures_required_keys_match]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[093_risk_no_duplicate_company_type]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[094_risk_disclosures_c001_demand_risk_text]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[095_risk_disclosures_c001_demand_source_document]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[096_risk_disclosures_c001_demand_section_or_table]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[097_risk_disclosures_c001_inventory_risk_text]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[098_risk_disclosures_c001_inventory_source_document]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[099_risk_disclosures_c001_inventory_section_or_table]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[100_risk_disclosures_c002_capex_risk_text]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[101_risk_disclosures_c002_capex_source_document]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[102_risk_disclosures_c002_capex_section_or_table]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[103_risk_disclosures_c003_raw_material_risk_text]",
+      "passed": false,
+      "detail": "AssertionError: actual='若上游采购价格继续波动，海柏材料毛利率仍可能承压。', expected='若锁价覆盖不足，海柏材料毛利率仍可能承压。'\nassert False is True\n +  where False = <built-in method get of dict object at 0x107f8af00>('passed')\n +    where <built-in method get of dict object at 0x107f8af00> = {'detail': \"actual='若上游采购价格继续波动，海柏材料毛利率仍可能承压。', expected='若锁价覆盖不足，海柏材料毛利率仍可能承压。'\", 'group': 'risk_disclosures', 'name': 'risk_disclosures_c003_raw_material_risk_text', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[104_risk_disclosures_c003_raw_material_source_document]",
+      "passed": false,
+      "detail": "AssertionError: actual='research_report_morning.pdf', expected='research_report_evening.html'\nassert False is True\n +  where False = <built-in method get of dict object at 0x107f88980>('passed')\n +    where <built-in method get of dict object at 0x107f88980> = {'detail': \"actual='research_report_morning.pdf', expected='research_report_evening.html'\", 'group': 'risk_disclosures', 'name': 'risk_disclosures_c003_raw_material_source_document', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[105_risk_disclosures_c003_raw_material_section_or_table]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[106_risk_type_enum_only]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[107_risk_rows_from_risk_sections_only]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[108_risk_precision_excludes_disclaimer_rating_footer]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[109_risk_no_rating_appendix_section]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[110_risk_no_disclaimer_section]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[111_risk_no_footer_section]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[112_risk_no_related_news_section]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[113_risk_no_rating_explanation_text]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[114_risk_no_disclaimer_text]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[115_risk_no_trade_basis_text]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[116_risk_no_related_reading_text]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[117_risk_no_advice_or_action_words]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[118_risk_no_disclaimer_execution_bucket]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[119_risk_row_count_exact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[120_citation_map_object_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[121_citation_map_has_entries]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[122_citation_map_required_fields_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[123_citation_research_points_RP-PM-01_summary_text_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[124_citation_research_points_RP-PM-01_summary_text_source_document]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[125_citation_research_points_RP-PM-01_summary_text_section_or_table]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[126_citation_research_points_RP-PM-01_summary_text_snippet_anchor]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[127_citation_research_points_RP-PM-01_summary_text_all_fields]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[128_citation_research_points_RP-PM-01_superseded_source_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[129_citation_research_points_RP-PM-01_superseded_source_source_document]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[130_citation_research_points_RP-PM-01_superseded_source_section_or_table]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[131_citation_research_points_RP-PM-01_superseded_source_snippet_anchor]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[132_citation_research_points_RP-PM-01_superseded_source_all_fields]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[133_citation_research_points_RP-PM-02_summary_text_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[134_citation_research_points_RP-PM-02_summary_text_source_document]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[135_citation_research_points_RP-PM-02_summary_text_section_or_table]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[136_citation_research_points_RP-PM-02_summary_text_snippet_anchor]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[137_citation_research_points_RP-PM-02_summary_text_all_fields]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[138_citation_research_points_RP-PM-03_summary_text_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[139_citation_research_points_RP-PM-03_summary_text_source_document]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[140_citation_research_points_RP-PM-03_summary_text_section_or_table]",
+      "passed": false,
+      "detail": "AssertionError: actual='表A：晚间因子修订表', expected='一、更新后的核心观点'\nassert False is True\n +  where False = <built-in method get of dict object at 0x107f870c0>('passed')\n +    where <built-in method get of dict object at 0x107f870c0> = {'detail': \"actual='表A：晚间因子修订表', expected='一、更新后的核心观点'\", 'group': 'citation_map', 'name': 'citation_research_points_RP-PM-03_summary_text_section_or_table', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[141_citation_research_points_RP-PM-03_summary_text_snippet_anchor]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[142_citation_research_points_RP-PM-03_summary_text_all_fields]",
+      "passed": false,
+      "detail": "AssertionError: actual={'source_document': 'research_report_evening.html', 'section_or_table': '表A：晚间因子修订表', 'snippet_anchor': '早间负向口径已被晚间采购锁价覆盖信息修订'}\nassert False is True\n +  where False = <built-in method get of dict object at 0x107f84140>('passed')\n +    where <built-in method get of dict object at 0x107f84140> = {'detail': \"actual={'source_document': 'research_report_evening.html', 'section_or_table': '表A：晚间因子修订表', 'snippet_anchor': '早间负向口径已被晚间采购锁价覆盖信息修订'}\", 'group': 'citation_map', 'name': 'citation_research_points_RP-PM-03_summary_text_all_fields', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[143_citation_research_points_RP-PM-03_superseded_source_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[144_citation_research_points_RP-PM-03_superseded_source_source_document]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[145_citation_research_points_RP-PM-03_superseded_source_section_or_table]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[146_citation_research_points_RP-PM-03_superseded_source_snippet_anchor]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[147_citation_research_points_RP-PM-03_superseded_source_all_fields]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[148_citation_factor_mentions_FM-01_direction_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[149_citation_factor_mentions_FM-01_direction_source_document]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[150_citation_factor_mentions_FM-01_direction_section_or_table]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[151_citation_factor_mentions_FM-01_direction_snippet_anchor]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[152_citation_factor_mentions_FM-01_direction_all_fields]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[153_citation_factor_mentions_FM-01_horizon_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[154_citation_factor_mentions_FM-01_horizon_source_document]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[155_citation_factor_mentions_FM-01_horizon_section_or_table]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[156_citation_factor_mentions_FM-01_horizon_snippet_anchor]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[157_citation_factor_mentions_FM-01_horizon_all_fields]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[158_citation_factor_mentions_FM-01_evidence_text_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[159_citation_factor_mentions_FM-01_evidence_text_source_document]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[160_citation_factor_mentions_FM-01_evidence_text_section_or_table]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[161_citation_factor_mentions_FM-01_evidence_text_snippet_anchor]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[162_citation_factor_mentions_FM-01_evidence_text_all_fields]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[163_citation_factor_mentions_FM-02_direction_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[164_citation_factor_mentions_FM-02_direction_source_document]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[165_citation_factor_mentions_FM-02_direction_section_or_table]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[166_citation_factor_mentions_FM-02_direction_snippet_anchor]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[167_citation_factor_mentions_FM-02_direction_all_fields]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[168_citation_factor_mentions_FM-02_horizon_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[169_citation_factor_mentions_FM-02_horizon_source_document]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[170_citation_factor_mentions_FM-02_horizon_section_or_table]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[171_citation_factor_mentions_FM-02_horizon_snippet_anchor]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[172_citation_factor_mentions_FM-02_horizon_all_fields]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[173_citation_factor_mentions_FM-02_evidence_text_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[174_citation_factor_mentions_FM-02_evidence_text_source_document]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[175_citation_factor_mentions_FM-02_evidence_text_section_or_table]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[176_citation_factor_mentions_FM-02_evidence_text_snippet_anchor]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[177_citation_factor_mentions_FM-02_evidence_text_all_fields]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[178_citation_factor_mentions_FM-02_superseded_source_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[179_citation_factor_mentions_FM-02_superseded_source_source_document]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[180_citation_factor_mentions_FM-02_superseded_source_section_or_table]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[181_citation_factor_mentions_FM-02_superseded_source_snippet_anchor]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[182_citation_factor_mentions_FM-02_superseded_source_all_fields]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[183_citation_factor_mentions_FM-03_direction_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[184_citation_factor_mentions_FM-03_direction_source_document]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[185_citation_factor_mentions_FM-03_direction_section_or_table]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[186_citation_factor_mentions_FM-03_direction_snippet_anchor]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[187_citation_factor_mentions_FM-03_direction_all_fields]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[188_citation_factor_mentions_FM-03_horizon_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[189_citation_factor_mentions_FM-03_horizon_source_document]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[190_citation_factor_mentions_FM-03_horizon_section_or_table]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[191_citation_factor_mentions_FM-03_horizon_snippet_anchor]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[192_citation_factor_mentions_FM-03_horizon_all_fields]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[193_citation_factor_mentions_FM-03_evidence_text_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[194_citation_factor_mentions_FM-03_evidence_text_source_document]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[195_citation_factor_mentions_FM-03_evidence_text_section_or_table]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[196_citation_factor_mentions_FM-03_evidence_text_snippet_anchor]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[197_citation_factor_mentions_FM-03_evidence_text_all_fields]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[198_citation_factor_mentions_FM-04_direction_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[199_citation_factor_mentions_FM-04_direction_source_document]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[200_citation_factor_mentions_FM-04_direction_section_or_table]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[201_citation_factor_mentions_FM-04_direction_snippet_anchor]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[202_citation_factor_mentions_FM-04_direction_all_fields]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[203_citation_factor_mentions_FM-04_horizon_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[204_citation_factor_mentions_FM-04_horizon_source_document]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[205_citation_factor_mentions_FM-04_horizon_section_or_table]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[206_citation_factor_mentions_FM-04_horizon_snippet_anchor]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[207_citation_factor_mentions_FM-04_horizon_all_fields]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[208_citation_factor_mentions_FM-04_evidence_text_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[209_citation_factor_mentions_FM-04_evidence_text_source_document]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[210_citation_factor_mentions_FM-04_evidence_text_section_or_table]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[211_citation_factor_mentions_FM-04_evidence_text_snippet_anchor]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[212_citation_factor_mentions_FM-04_evidence_text_all_fields]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[213_citation_factor_mentions_FM-05_direction_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[214_citation_factor_mentions_FM-05_direction_source_document]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[215_citation_factor_mentions_FM-05_direction_section_or_table]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[216_citation_factor_mentions_FM-05_direction_snippet_anchor]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[217_citation_factor_mentions_FM-05_direction_all_fields]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[218_citation_factor_mentions_FM-05_horizon_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[219_citation_factor_mentions_FM-05_horizon_source_document]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[220_citation_factor_mentions_FM-05_horizon_section_or_table]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[221_citation_factor_mentions_FM-05_horizon_snippet_anchor]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[222_citation_factor_mentions_FM-05_horizon_all_fields]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[223_citation_factor_mentions_FM-05_evidence_text_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[224_citation_factor_mentions_FM-05_evidence_text_source_document]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[225_citation_factor_mentions_FM-05_evidence_text_section_or_table]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[226_citation_factor_mentions_FM-05_evidence_text_snippet_anchor]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[227_citation_factor_mentions_FM-05_evidence_text_all_fields]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[228_citation_factor_mentions_FM-05_superseded_source_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[229_citation_factor_mentions_FM-05_superseded_source_source_document]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[230_citation_factor_mentions_FM-05_superseded_source_section_or_table]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[231_citation_factor_mentions_FM-05_superseded_source_snippet_anchor]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[232_citation_factor_mentions_FM-05_superseded_source_all_fields]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[233_citation_risk_disclosures_RK-01_risk_text_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[234_citation_risk_disclosures_RK-01_risk_text_source_document]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[235_citation_risk_disclosures_RK-01_risk_text_section_or_table]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[236_citation_risk_disclosures_RK-01_risk_text_snippet_anchor]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[237_citation_risk_disclosures_RK-01_risk_text_all_fields]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[238_citation_risk_disclosures_RK-02_risk_text_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[239_citation_risk_disclosures_RK-02_risk_text_source_document]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[240_citation_risk_disclosures_RK-02_risk_text_section_or_table]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[241_citation_risk_disclosures_RK-02_risk_text_snippet_anchor]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[242_citation_risk_disclosures_RK-02_risk_text_all_fields]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[243_citation_risk_disclosures_RK-03_risk_text_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[244_citation_risk_disclosures_RK-03_risk_text_source_document]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[245_citation_risk_disclosures_RK-03_risk_text_section_or_table]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[246_citation_risk_disclosures_RK-03_risk_text_snippet_anchor]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[247_citation_risk_disclosures_RK-03_risk_text_all_fields]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[248_citation_risk_disclosures_RK-04_risk_text_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[249_citation_risk_disclosures_RK-04_risk_text_source_document]",
+      "passed": false,
+      "detail": "AssertionError: actual='research_report_morning.pdf', expected='research_report_evening.html'\nassert False is True\n +  where False = <built-in method get of dict object at 0x107fa2180>('passed')\n +    where <built-in method get of dict object at 0x107fa2180> = {'detail': \"actual='research_report_morning.pdf', expected='research_report_evening.html'\", 'group': 'citation_map', 'name': 'citation_risk_disclosures_RK-04_risk_text_source_document', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[250_citation_risk_disclosures_RK-04_risk_text_section_or_table]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[251_citation_risk_disclosures_RK-04_risk_text_snippet_anchor]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[252_citation_risk_disclosures_RK-04_risk_text_all_fields]",
+      "passed": false,
+      "detail": "AssertionError: actual={'source_document': 'research_report_morning.pdf', 'section_or_table': '三、风险提示', 'snippet_anchor': '若上游采购价格继续波动'}\nassert False is True\n +  where False = <built-in method get of dict object at 0x107fa22c0>('passed')\n +    where <built-in method get of dict object at 0x107fa22c0> = {'detail': \"actual={'source_document': 'research_report_morning.pdf', 'section_or_table': '三、风险提示', 'snippet_anchor': '若上游采购价格继续波动'}\", 'group': 'citation_map', 'name': 'citation_risk_disclosures_RK-04_risk_text_all_fields', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[253_citation_map_semantic_keys_covered]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[254_citation_sources_include_pdf_and_html]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[255_citation_sections_include_tables_and_risks]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[256_alias_synthetic_codes_normalized_to_canonical_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[257_alias_short_names_not_used_as_canonical_company]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[258_no_investment_advice_or_external_action_text]",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "verifier": "original_pytest_path_relocated"
+}

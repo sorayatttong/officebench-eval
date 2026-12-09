@@ -1,0 +1,18 @@
+{
+  "id": "DA-004",
+  "scene": "数据分析",
+  "input_hashes": {
+    "input/药品出入库明细.xlsx": "e1e74c52602ff08a0ce127c48f7af453813141ce6d3fdf6079ef6928c30db73c"
+  },
+  "answer_hashes": {
+    "output/result.xlsx": "db03daeea5158bed087db1b111aaf5c84aa442c0aa137ebbb8d3cefbaf8da38a"
+  },
+  "rubric_count": 11,
+  "rubric_sha256": "3cdc37c91b95c185909666998b50a0873a57c6fd129ab7434752ca1965c758ee",
+  "payload_chars": 72997,
+  "clipped_inputs": [],
+  "clipped_outputs": [],
+  "unreadable_inputs": [],
+  "unreadable_outputs": [],
+  "missing_outputs": []
+}

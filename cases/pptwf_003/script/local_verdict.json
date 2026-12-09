@@ -1,0 +1,5 @@
+{
+  "status": "fail",
+  "log": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/var/folders/3y/8chyvg8x3jb80qq5nmc2tgwh0000gn/T/officebench-docops-efrd3tsu/test_outputs.py\", line 489, in test_semantic_verifier\n    verify_ppt()\n  File \"/var/folders/3y/8chyvg8x3jb80qq5nmc2tgwh0000gn/T/officebench-docops-efrd3tsu/test_outputs.py\", line 397, in verify_ppt\n    assert normalize_text(expected) in normalize_text(current), f'Expected slide title containing {expected!r}, found {actual!r}'\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Expected slide title containing 'Training Deck', found ['Layout Reference - Comparison', 'Training Deck', 'Overview', 'Checklist', 'Appendix Divider']\n",
+  "native_assertion_bundle": true
+}

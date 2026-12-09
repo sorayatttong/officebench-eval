@@ -1,0 +1,18 @@
+{
+  "id": "DA-011",
+  "group": "workbuddy",
+  "scene": "数据分析",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "output/rank_ic_topn_report.xlsx": "35863aa5170267d81d4e9e3617c67be1fa22712b5a74eb456e02735c2e65c01c"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked",
+  "passed": 458,
+  "checks": 609,
+  "detail": "",
+  "elapsed_seconds": 3.855
+}

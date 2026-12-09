@@ -1,0 +1,28 @@
+{
+  "case": "excelc_001",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796553658684006c460d0b2d36d003716bcb3522c0d1451b50",
+  "submission_sha256": "8212b357c88556d3b33b03dae9706254bfbd855a7ac72a811bfa0457cdd754a5",
+  "elapsed_seconds": 6.969,
+  "usage": {
+    "completion_tokens": 190,
+    "prompt_tokens": 1662,
+    "total_tokens": 1852,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "excelc_001-J01",
+      "verdict": "evidence_error",
+      "location": "交付件 /root/submission/excelc_001_ops_note_repair_and_evidence_highlight_seed.xlsx：Ops Summary!B8；Monthly Data 第2—5行（提取内容未提供高亮信息）",
+      "reason": "题面要求更正后的备注解除原误导，且依据的数据与高亮证据指向同一范围。交付的 Ops Summary!B8 已改为 North 积压增长最陡，并指出 North Alpha 以14起事故超过12起阈值，与 Monthly Data 第2—5行数据一致，文字层面已解除原误导；但内容提取未覆盖 Monthly Data 的单元格填充、高亮或其他格式，无法核实是否仅高亮支持该结论的证据行及其范围，因此缺少判定高亮证据一致性的必要信息。"
+    }
+  ]
+}

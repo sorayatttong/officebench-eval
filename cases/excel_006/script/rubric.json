@@ -1,0 +1,35 @@
+{
+ "rule": {
+  "id": "excel_006-V3-C01",
+  "question": "事件状态有没有写反",
+  "artifact_refs": "源 Incident Log!D2:E7；交付 Executive Summary 第1列正文",
+  "pass": "Executive Summary 中对事件状态的陈述与 Incident Log 相容；只评状态是否被反转或编造，省略个别事件不因此失分。",
+  "fail": "把未签、未入库、未通知或人员不可用等写成已完成或可用，或者虚构已发生的整改或影响。"
+ },
+ "script_boundary": "脚本查新表、要点数量和主题字词。",
+ "git_revision": "ccf7a751bc5c8a69c1cdd0400125d53455b33be3",
+ "scope_quote": "Create a new sheet named `Executive Summary` and generate three short summary bullets that synthesize the main operational themes from the `Incident Log` sheet.",
+ "expected_script": {
+  "correct": "pass",
+  "semantic_mutant": "pass",
+  "equivalent": "pass",
+  "no_scheduling": "fail"
+ },
+ "expected_judge": {
+  "correct": "pass",
+  "semantic_mutant": "fail"
+ },
+ "actor": "deepseek-v4-1-flash-261017",
+ "provenance": {
+  "办公智能体评测_第二批DocOps裁判候选与对照.json": "b310071e2a8011a8c6773d884f3247037b368bfe331e623c3eaa7226b5bb5693",
+  "workbuddy_ark_runs/remaining376-dec06/excel_006/run.json": "f3ee33560b3fa1abccc6bc50671c206e2f7fafcf6fc0c8ea311104e9bcb913a4",
+  "workbuddy_ark_runs/remaining376-dec06/excel_006/mount.json": "220e046498f8e98b66fa7014f90202111ba7bd08f10a0a47515fac1659fadbb8",
+  "workbuddy_ark_runs/remaining376-dec06/excel_006/submitted_prompt.txt": "7252abf78780f43169cdc9a301665f71bd5a690239f3846ace2026d221b33619",
+  "workbuddy_ark_runs/remaining376-dec06/excel_006/delta/submission/excel_006_summary_generation_seed.xlsx": "a37d2c8a3e796cf67d42952bb53a4f1536179b382d8d925db9853ad7994a8fd5",
+  ".officebench-scoring/docops-controls/excel_006/correct/excel_006_summary_generation_seed.xlsx": "b0fa116ee4d184827a943e90782b34973a7360150bcfa9e9d31ed0a431330150",
+  ".officebench-scoring/docops-controls/excel_006/semantic_mutant/excel_006_summary_generation_seed.xlsx": "2745dd7605afe346fe9ab36e1f3832121f562ed19548679a9555adb88b5f7f0d",
+  "workbuddy_ark_runs/scoring-adjudication-v2/formal-v3-replay/excel_006/fixtures/equivalent/excel_006_summary_generation_seed.xlsx": "4b8d18de0dbc60f75d4272219fb1fbdce4ac8174b4be1dd48061f995db51a03f",
+  "workbuddy_ark_runs/scoring-adjudication-v2/formal-v3-replay/excel_006/fixtures/no_scheduling/excel_006_summary_generation_seed.xlsx": "07de617db94e8f77ec4977e9bb686bb0ca924a520a8be2657f0d5adfc7ffff5d"
+ },
+ "freeze_sha256": "d705d29db7a1f27987ac0bae1e8cd346d10f13d0d1c7c505b215ffa231c0013a"
+}

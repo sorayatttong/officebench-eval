@@ -1,0 +1,18 @@
+{
+  "id": "DW-002",
+  "group": "workbuddy",
+  "scene": "智能写作",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "source_anchor_report.md": "6d067f8750003f580669de62a41e74cd8458fda51cc7d27054de2cd4b535e5ee"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked",
+  "passed": 98,
+  "checks": 105,
+  "detail": "",
+  "elapsed_seconds": 2.648
+}

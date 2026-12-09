@@ -1,0 +1,50 @@
+{
+ "id": "pdfc_005",
+ "scene": "文档处理",
+ "status": "scored",
+ "rule_score": {
+  "passed": 1,
+  "total": 1,
+  "unit": "原脚本完整测试包（1 个测试入口）",
+  "invalid_checks": []
+ },
+ "judge_score": {
+  "passed": 1,
+  "points": 1,
+  "unresolved": 0,
+  "ids": [
+   "pdfc_005-V3-C01"
+  ],
+  "rules": [
+   {
+    "id": "pdfc_005-V3-C01",
+    "question": "Key Facts 面板是否把 54,400 标为含选项总价、把 28 May 2026 标为交付窗口？",
+    "artifact_refs": "源 PDF 第2页 Detailed Quote；答卷第1页 Key Facts。",
+    "pass": "54,400 紧邻含选项总价标签（如 Total incl. options），28 May 2026 紧邻交付窗口标签（Delivery window），两者均与源报价页一致。",
+    "fail": "把 54,400 标成基础价或其他金额，或把 28 May 2026 标成报价日期、有效期等非交付字段。"
+   }
+  ]
+ },
+ "final_score": {
+  "score": 100.0,
+  "low": null,
+  "high": null
+ },
+ "formal_combined": null,
+ "judge_status": "not_frozen",
+ "rule_status": "checked_bundle",
+ "group": "docops",
+ "lane": "pilot_candidate",
+ "script_files": [
+  "script/local_verdict.json",
+  "script/diagnostic.json",
+  "script/script.json",
+  "script/rubric.json",
+  "script/blind_map.json"
+ ],
+ "judge_files": [
+  "judge/kimi.json",
+  "judge/glm.json",
+  "judge/rubric_metadata.json"
+ ]
+}

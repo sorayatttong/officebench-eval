@@ -1,0 +1,19 @@
+{
+  "id": "L4-062",
+  "group": "docops",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/docops_v2_l4_062_pptx_xlsx_theater_foh_rebrand_accessibility_signage_deck.pptx": "61ba06568b738198bfeda6023ed49fbe7b56b0791583f0b3d02e93428f9b1dfe",
+    "submission/docops_v2_l4_062_pptx_xlsx_theater_foh_rebrand_accessibility_source_trace.xlsx": "fdad7c6f5f98a00bd156643901cee3b166ec686b01039a6607ec43082017ae34"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 0,
+  "checks": 1,
+  "detail": "原版验证器 5 个测试入口；其中断言可能多条，遇首条失败即停止该入口。",
+  "elapsed_seconds": 5.877
+}

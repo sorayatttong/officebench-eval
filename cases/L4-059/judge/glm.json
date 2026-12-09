@@ -1,0 +1,28 @@
+{
+  "case": "L4-059",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "02179671842140592ba3f24219314d52f8585356a862613c37a14",
+  "submission_sha256": "e281eac9d410042865a5a25fb324485941c2a5098260fa5403b7b96881c1bd65",
+  "elapsed_seconds": 4.994,
+  "usage": {
+    "completion_tokens": 335,
+    "prompt_tokens": 4526,
+    "total_tokens": 4861,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 74
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L4-059-R01",
+      "verdict": "fail",
+      "location": "/root/submission/docops_v2_l4_059_ppt_xlsx_conference_poster_accessibility_style_deck.pptx；/root/submission/docops_v2_l4_059_ppt_xlsx_conference_poster_accessibility_style_workbook.xlsx",
+      "reason": "题面明确要求输出文件名为 docops_v2_l4_059_ppt_xlsx_conference_poster_accessibility_style_input.pptx 和 poster_print_accessibility_spec.xlsx，但交付件改名为 ..._style_deck.pptx 和 ..._style_workbook.xlsx，未按指定文件名交付。内容层面基本达标（第1页声明13.333×7.5英寸画布与Ink/Coral/Mint调色板，第2页为原生表格含P-104/P-118/P-126三行并标注P-118因缺说明性字幕暂缓，第3页保留锁定参考网格并标注DO NOT EXPORT；工作簿含合并标题、公式H5:I7、条件格式范围E5:E7等、隐藏Rules表），但文件名不符属于改错交付范围，按fail_criteria判fail。"
+    }
+  ]
+}

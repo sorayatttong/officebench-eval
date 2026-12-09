@@ -1,0 +1,26 @@
+{
+  "case": "wordxr_001",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "wordxr_001-J01",
+      "verdict": "fail",
+      "location": "交付件第12行 Exception Watch 段落；对照 published_agenda_notes.pdf 第1页",
+      "reason": "参会信息正确：交付第19-21行 Chair/Dr. Karen Holt、Member A/Eli Monroe、Member B/Priya Singh 与 attendance_rows.docx 一致，且放在原有 Attendance 表内；第6、8、10行分别对应议程各节，未把议程项目当作已通过动议。但第12行 Exception Watch 填写为“No exceptions reported.”，原始材料（PDF 仅要求移除内部 speaker-prep note 并保持页眉页脚不变）中没有任何关于例外情况为空白的来源，属于新增无来源结论，符合 fail_criteria。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 273,
+    "prompt_tokens": 1333,
+    "total_tokens": 1606,
+    "prompt_tokens_details": {
+      "cached_tokens": 1216
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 104
+    }
+  },
+  "elapsed_seconds": 6.148,
+  "attempts": []
+}

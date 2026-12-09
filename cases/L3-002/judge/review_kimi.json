@@ -1,0 +1,26 @@
+{
+  "case": "L3-002",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "items": [
+    {
+      "id": "L3-002-R01",
+      "verdict": "fail",
+      "location": "/root/submission/docops_v2_l3_002_docx_meeting_minutes_public_repair_output.docx 第1-30行；第31-56行表1、表2；第65-66行表4；第82-93行表7；题面“Apply title/font/table/footer/style requirements from metadata”及“adjournment 8:42 PM”",
+      "reason": "主要更正值和七个指定标题已出现，但交付未完整落实原题。8:42 PM 仅在第46行更正登记表和第90行自检声明中出现，正文、会议表决记录及休会记录均未实际记载休会时间，第90行“confirmed in the meeting record”缺少对应内容。更关键的是，题面要求按 metadata 应用标题、字体、表格、页脚和样式要求，而现有材料未提供这些 metadata 的具体要求；交付虽在第92-93行自行声明页脚和元数据完成，但文本提取无法核实字体、样式、页脚及文档属性，不能据此判定全部明确要求均已落实。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 252,
+    "prompt_tokens": 2511,
+    "total_tokens": 2763,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "elapsed_seconds": 8.108,
+  "attempts": []
+}

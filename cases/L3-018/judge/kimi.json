@@ -1,0 +1,28 @@
+{
+  "case": "L3-018",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217967183813893462842069ee0828bfbcf630188a27c1328d35",
+  "submission_sha256": "e3f3651b00584d9a43356ec730a308b1ac35f9676dd88c573717103f337d5da6",
+  "elapsed_seconds": 4.119,
+  "usage": {
+    "completion_tokens": 439,
+    "prompt_tokens": 11255,
+    "total_tokens": 11694,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L3-018-R01",
+      "verdict": "pass",
+      "location": "交付工作簿 /root/submission/docops_v2_l3_018_xlsx_ai_governance_inventory_release_output.xlsx：工作表顺序 Governance Summary→Appendix Index（共10表）；AI System Inventory!B2=Chatbot Triage v1.0、D2=Govern、E2=Ravi Sharma、H2=2026-06-10；D3=Mapping；Risk Assessment Register!H2/M2、H3/M3等着色 C00000/F4B183/70AD47；AI System Inventory!H2/I2、RMF Function Matrix!E2、Evaluation Evidence!E2/F2、Risk Assessment Register!O2、Public Transparency Register!G2等数字格式；Governance Summary!B2:B16 公式",
+      "reason": "题面各项明确要求均已落实：内部表（AI_Risk_DRAFT_PRIVATE、Correction_Log_INTERNAL、Style_Reference_PRIVATE、legal hold）已移除，10张公开表按指定顺序重建；更正日志5项修正全部生效（Goven→Govern、Mappping→Mapping、Chatbot Triage v0.8→v1.0、2026-05-01→2026-06-10、Ravi Shah→Ravi Sharma，见 AI System Inventory A2:E2、D3）；汇总计数、风险计数与平均评估覆盖率均为 COUNTA/COUNTIF/AVERAGE 公式（Governance Summary B2:B16），风险评估 G/L 列亦为乘积公式；各公开表表头填充 243B53、日期列 yyyy-mm-dd、百分比列 0%、风险评估列按 High=C00000/Medium=F4B183/Low=70AD47 着色，均与题面一致。题面要求的公开事实（各系统记录、事故日志、透明度登记）被保留且未泄露被排除的敏感内容（注入记录、基准分、员工绩效、电话、法律保留等）。"
+    }
+  ]
+}

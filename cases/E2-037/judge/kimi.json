@@ -1,0 +1,28 @@
+{
+  "case": "E2-037",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217967183024281f1c2502e2c4024a5d577df8bf366bf39ab765",
+  "submission_sha256": "68115d634878a5444aae3c57a80b058431e6d0465d1892837aa4b715cbcd703a",
+  "elapsed_seconds": 9.155,
+  "usage": {
+    "completion_tokens": 212,
+    "prompt_tokens": 6165,
+    "total_tokens": 6377,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-037-R01",
+      "verdict": "pass",
+      "location": "edited.pptx 第3页对象6；对照 input.pptx 第3页对象6及第1—12页全部对象、表格和显式RGB统计",
+      "reason": "题面要求将第3页原文本框中的“备注供讲者使用，不能替代替代文字。”准确替换为“讲者备注供现场说明，不能替代图片的替代文字。”并保留原文本框和版式。交付件第3页对象6已显示目标新句，旧措辞不再出现，且同文本框首句“替代文字应描述图中信息，不重复标题。”保持不变；第3页对象数量、其余文本及各页显式RGB统计与原件一致，其他页对象和第4页表11内容也未变。现有证据支持限定范围替换准确且保留内容未改，未见改错位置、改漏或遮挡迹象。"
+    }
+  ]
+}

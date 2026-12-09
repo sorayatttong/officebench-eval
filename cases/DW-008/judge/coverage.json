@@ -1,0 +1,24 @@
+{
+  "id": "DW-008",
+  "scene": "智能写作",
+  "input_hashes": {
+    "input/复用与署名冲突便签.csv": "95ad63763ad376b780e12634ee88bd0fef5656de858d5ddc9b55c629c249f172",
+    "input/安全改写口径便签.md": "2e06923f0bca1100987c4e0e8e8dfab9a7c586a2736500882768315a35959773",
+    "input/旧稿包_6月一轮稿.md": "7a9f173a3155d615e2589eca1dc148095422203df269774fccfdd32346f4b554",
+    "input/素材与安全边界摘记.csv": "6d0a94d4bf6265357677106f15a525b8ff4e09b2d38ea68a0be1ce0668f9c4f0",
+    "input/编辑交接与变更单.md": "b42ef798222ba48372d9f04ebfae2958a454179770ccffceea218033d34dad81",
+    "input/编辑简报_情绪练习笔记包.md": "1925c223f2af3cb0be700c5bedf56ace06a912727a03dda1d1ea00003eadd761"
+  },
+  "answer_hashes": {
+    "content_plan.csv": "3c1c3dd62c4c27f474c950d3c6f68b34fbaa7ff0b07cfa02c534220fabaf9d50",
+    "xiaohongshu_note_pack.md": "5f41bdd1b5f6598566df39618e72f579646a28ff1ba6347ad84dd42396c4d3ce"
+  },
+  "rubric_count": 8,
+  "rubric_sha256": "6a202c17e0f439a19e24903f917a9df0e76ea6884caf06e32af558dd5c931b20",
+  "payload_chars": 43800,
+  "clipped_inputs": [],
+  "clipped_outputs": [],
+  "unreadable_inputs": [],
+  "unreadable_outputs": [],
+  "missing_outputs": []
+}

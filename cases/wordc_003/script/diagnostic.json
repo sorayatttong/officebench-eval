@@ -1,0 +1,18 @@
+{
+  "id": "wordc_003",
+  "group": "docops",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/wordc_003_find_conflict_and_highlight_evidence_seed.docx": "fec01c6440eba21fa5516352114b561c37845020dd08c4bebe09e4fcfc881c94"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 1,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 3.427
+}

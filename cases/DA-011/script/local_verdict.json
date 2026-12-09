@@ -1,0 +1,3053 @@
+{
+  "rule_score": 0.7521,
+  "passed_count": 458,
+  "total_count": 609,
+  "checks": [
+    {
+      "name": "test_atomic_check[000_output_file_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[001_output_file_parseable]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[002_sheet_present__rank_ic_by_period]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[003_rank_ic_by_period_columns_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[004_rank_ic_by_period_row_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[005_rank_ic_by_period_key_present__2025-06-30]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[006_rank_ic_by_period_baseline_rank_ic__2025-06-30]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[007_rank_ic_by_period_model_rank_ic__2025-06-30]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[008_rank_ic_by_period_baseline_n__2025-06-30]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[009_rank_ic_by_period_model_n__2025-06-30]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[010_rank_ic_by_period_model_minus_baseline__2025-06-30]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[011_rank_ic_by_period_baseline_positive_flag__2025-06-30]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[012_rank_ic_by_period_model_positive_flag__2025-06-30]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[013_rank_ic_by_period_source_trace__2025-06-30]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[014_rank_ic_by_period_key_present__2025-07-31]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[015_rank_ic_by_period_baseline_rank_ic__2025-07-31]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[016_rank_ic_by_period_model_rank_ic__2025-07-31]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[017_rank_ic_by_period_baseline_n__2025-07-31]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[018_rank_ic_by_period_model_n__2025-07-31]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[019_rank_ic_by_period_model_minus_baseline__2025-07-31]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[020_rank_ic_by_period_baseline_positive_flag__2025-07-31]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[021_rank_ic_by_period_model_positive_flag__2025-07-31]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[022_rank_ic_by_period_source_trace__2025-07-31]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[023_rank_ic_by_period_key_present__2025-08-29]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[024_rank_ic_by_period_baseline_rank_ic__2025-08-29]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[025_rank_ic_by_period_model_rank_ic__2025-08-29]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[026_rank_ic_by_period_baseline_n__2025-08-29]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[027_rank_ic_by_period_model_n__2025-08-29]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[028_rank_ic_by_period_model_minus_baseline__2025-08-29]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[029_rank_ic_by_period_baseline_positive_flag__2025-08-29]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[030_rank_ic_by_period_model_positive_flag__2025-08-29]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[031_rank_ic_by_period_source_trace__2025-08-29]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[032_rank_ic_by_period_key_present__2025-09-30]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[033_rank_ic_by_period_baseline_rank_ic__2025-09-30]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[034_rank_ic_by_period_model_rank_ic__2025-09-30]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[035_rank_ic_by_period_baseline_n__2025-09-30]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[036_rank_ic_by_period_model_n__2025-09-30]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[037_rank_ic_by_period_model_minus_baseline__2025-09-30]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[038_rank_ic_by_period_baseline_positive_flag__2025-09-30]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[039_rank_ic_by_period_model_positive_flag__2025-09-30]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[040_rank_ic_by_period_source_trace__2025-09-30]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[041_sheet_present__topn_selection]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[042_topn_selection_columns_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[043_topn_selection_row_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[044_topn_selection_key_present__2025-06-30__1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[045_topn_selection_symbol__2025-06-30__1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[046_topn_selection_display_name__2025-06-30__1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[047_topn_selection_industry_lvl1__2025-06-30__1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[048_topn_selection_board__2025-06-30__1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[049_topn_selection_model_score__2025-06-30__1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[050_topn_selection_baseline_score__2025-06-30__1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[051_topn_selection_fwd_20_return__2025-06-30__1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[052_topn_selection_liquidity_rank__2025-06-30__1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[053_topn_selection_tie_break_note__2025-06-30__1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[054_topn_selection_source_trace__2025-06-30__1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[055_topn_selection_key_present__2025-06-30__2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[056_topn_selection_symbol__2025-06-30__2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[057_topn_selection_display_name__2025-06-30__2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[058_topn_selection_industry_lvl1__2025-06-30__2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[059_topn_selection_board__2025-06-30__2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[060_topn_selection_model_score__2025-06-30__2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[061_topn_selection_baseline_score__2025-06-30__2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[062_topn_selection_fwd_20_return__2025-06-30__2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[063_topn_selection_liquidity_rank__2025-06-30__2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[064_topn_selection_tie_break_note__2025-06-30__2]",
+      "passed": false,
+      "detail": "AssertionError: tie_break_note: actual='model_score=0.706 存在并列，按 liquidity_rank 升序决定次序；同分组成员: SY6999(liq3), SY6088(liq22)', expected='model_score_tie_liquidity_symbol'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1065dd1c0>('passed')\n +    where <built-in method get of dict object at 0x1065dd1c0> = {'detail': \"tie_break_note: actual='model_score=0.706 存在并列，按 liquidity_rank 升序决定次序；同分组成员: SY6999(liq3), SY6088(liq22)', expected='model_score_tie_liquidity_symbol'\", 'group': 'topn_selection', 'name': 'topn_selection_tie_break_note__2025-06-30__2', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[065_topn_selection_source_trace__2025-06-30__2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[066_topn_selection_key_present__2025-06-30__3]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[067_topn_selection_symbol__2025-06-30__3]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[068_topn_selection_display_name__2025-06-30__3]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[069_topn_selection_industry_lvl1__2025-06-30__3]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[070_topn_selection_board__2025-06-30__3]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[071_topn_selection_model_score__2025-06-30__3]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[072_topn_selection_baseline_score__2025-06-30__3]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[073_topn_selection_fwd_20_return__2025-06-30__3]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[074_topn_selection_liquidity_rank__2025-06-30__3]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[075_topn_selection_tie_break_note__2025-06-30__3]",
+      "passed": false,
+      "detail": "AssertionError: tie_break_note: actual='model_score=0.706 存在并列，按 liquidity_rank 升序决定次序；同分组成员: SY6999(liq3), SY6088(liq22)', expected='model_score_tie_liquidity_symbol'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1065dcbc0>('passed')\n +    where <built-in method get of dict object at 0x1065dcbc0> = {'detail': \"tie_break_note: actual='model_score=0.706 存在并列，按 liquidity_rank 升序决定次序；同分组成员: SY6999(liq3), SY6088(liq22)', expected='model_score_tie_liquidity_symbol'\", 'group': 'topn_selection', 'name': 'topn_selection_tie_break_note__2025-06-30__3', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[076_topn_selection_source_trace__2025-06-30__3]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[077_topn_selection_key_present__2025-06-30__4]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[078_topn_selection_symbol__2025-06-30__4]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[079_topn_selection_display_name__2025-06-30__4]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[080_topn_selection_industry_lvl1__2025-06-30__4]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[081_topn_selection_board__2025-06-30__4]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[082_topn_selection_model_score__2025-06-30__4]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[083_topn_selection_baseline_score__2025-06-30__4]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[084_topn_selection_fwd_20_return__2025-06-30__4]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[085_topn_selection_liquidity_rank__2025-06-30__4]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[086_topn_selection_tie_break_note__2025-06-30__4]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[087_topn_selection_source_trace__2025-06-30__4]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[088_topn_selection_key_present__2025-06-30__5]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[089_topn_selection_symbol__2025-06-30__5]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[090_topn_selection_display_name__2025-06-30__5]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[091_topn_selection_industry_lvl1__2025-06-30__5]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[092_topn_selection_board__2025-06-30__5]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[093_topn_selection_model_score__2025-06-30__5]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[094_topn_selection_baseline_score__2025-06-30__5]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[095_topn_selection_fwd_20_return__2025-06-30__5]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[096_topn_selection_liquidity_rank__2025-06-30__5]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[097_topn_selection_tie_break_note__2025-06-30__5]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[098_topn_selection_source_trace__2025-06-30__5]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[099_topn_selection_key_present__2025-07-31__1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[100_topn_selection_symbol__2025-07-31__1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[101_topn_selection_display_name__2025-07-31__1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[102_topn_selection_industry_lvl1__2025-07-31__1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[103_topn_selection_board__2025-07-31__1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[104_topn_selection_model_score__2025-07-31__1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[105_topn_selection_baseline_score__2025-07-31__1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[106_topn_selection_fwd_20_return__2025-07-31__1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[107_topn_selection_liquidity_rank__2025-07-31__1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[108_topn_selection_tie_break_note__2025-07-31__1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[109_topn_selection_source_trace__2025-07-31__1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[110_topn_selection_key_present__2025-07-31__2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[111_topn_selection_symbol__2025-07-31__2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[112_topn_selection_display_name__2025-07-31__2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[113_topn_selection_industry_lvl1__2025-07-31__2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[114_topn_selection_board__2025-07-31__2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[115_topn_selection_model_score__2025-07-31__2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[116_topn_selection_baseline_score__2025-07-31__2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[117_topn_selection_fwd_20_return__2025-07-31__2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[118_topn_selection_liquidity_rank__2025-07-31__2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[119_topn_selection_tie_break_note__2025-07-31__2]",
+      "passed": false,
+      "detail": "AssertionError: tie_break_note: actual='model_score=0.681 存在并列，按 liquidity_rank 升序决定次序；同分组成员: SY6880(liq9), SY6207(liq12), SY6420(liq26)', expected='model_score_tie_liquidity_symbol'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1065db6c0>('passed')\n +    where <built-in method get of dict object at 0x1065db6c0> = {'detail': \"tie_break_note: actual='model_score=0.681 存在并列，按 liquidity_rank 升序决定次序；同分组成员: SY6880(liq9), SY6207(liq12), SY6420(liq26)', expected='model_score_tie_liquidity_symbol'\", 'group': 'topn_selection', 'name': 'topn_selection_tie_break_note__2025-07-31__2', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[120_topn_selection_source_trace__2025-07-31__2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[121_topn_selection_key_present__2025-07-31__3]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[122_topn_selection_symbol__2025-07-31__3]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[123_topn_selection_display_name__2025-07-31__3]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[124_topn_selection_industry_lvl1__2025-07-31__3]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[125_topn_selection_board__2025-07-31__3]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[126_topn_selection_model_score__2025-07-31__3]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[127_topn_selection_baseline_score__2025-07-31__3]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[128_topn_selection_fwd_20_return__2025-07-31__3]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[129_topn_selection_liquidity_rank__2025-07-31__3]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[130_topn_selection_tie_break_note__2025-07-31__3]",
+      "passed": false,
+      "detail": "AssertionError: tie_break_note: actual='model_score=0.681 存在并列，按 liquidity_rank 升序决定次序；同分组成员: SY6880(liq9), SY6207(liq12), SY6420(liq26)', expected='model_score_tie_liquidity_symbol'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1065db940>('passed')\n +    where <built-in method get of dict object at 0x1065db940> = {'detail': \"tie_break_note: actual='model_score=0.681 存在并列，按 liquidity_rank 升序决定次序；同分组成员: SY6880(liq9), SY6207(liq12), SY6420(liq26)', expected='model_score_tie_liquidity_symbol'\", 'group': 'topn_selection', 'name': 'topn_selection_tie_break_note__2025-07-31__3', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[131_topn_selection_source_trace__2025-07-31__3]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[132_topn_selection_key_present__2025-07-31__4]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[133_topn_selection_symbol__2025-07-31__4]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[134_topn_selection_display_name__2025-07-31__4]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[135_topn_selection_industry_lvl1__2025-07-31__4]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[136_topn_selection_board__2025-07-31__4]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[137_topn_selection_model_score__2025-07-31__4]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[138_topn_selection_baseline_score__2025-07-31__4]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[139_topn_selection_fwd_20_return__2025-07-31__4]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[140_topn_selection_liquidity_rank__2025-07-31__4]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[141_topn_selection_tie_break_note__2025-07-31__4]",
+      "passed": false,
+      "detail": "AssertionError: tie_break_note: actual='model_score=0.681 存在并列，按 liquidity_rank 升序决定次序；同分组成员: SY6880(liq9), SY6207(liq12), SY6420(liq26)', expected='model_score_tie_liquidity_symbol'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1065db4c0>('passed')\n +    where <built-in method get of dict object at 0x1065db4c0> = {'detail': \"tie_break_note: actual='model_score=0.681 存在并列，按 liquidity_rank 升序决定次序；同分组成员: SY6880(liq9), SY6207(liq12), SY6420(liq26)', expected='model_score_tie_liquidity_symbol'\", 'group': 'topn_selection', 'name': 'topn_selection_tie_break_note__2025-07-31__4', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[142_topn_selection_source_trace__2025-07-31__4]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[143_topn_selection_key_present__2025-07-31__5]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[144_topn_selection_symbol__2025-07-31__5]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[145_topn_selection_display_name__2025-07-31__5]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[146_topn_selection_industry_lvl1__2025-07-31__5]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[147_topn_selection_board__2025-07-31__5]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[148_topn_selection_model_score__2025-07-31__5]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[149_topn_selection_baseline_score__2025-07-31__5]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[150_topn_selection_fwd_20_return__2025-07-31__5]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[151_topn_selection_liquidity_rank__2025-07-31__5]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[152_topn_selection_tie_break_note__2025-07-31__5]",
+      "passed": false,
+      "detail": "AssertionError: tie_break_note: actual='model_score=0.639 与 SY6123 相同且 liquidity_rank=22 相同，按 symbol 升序决定次序；同分组成员: SY6088(liq22), SY6123(liq22)；同分但落在 TopN 之外: SY6123', expected='model_score_tie_liquidity_symbol'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1065da980>('passed')\n +    where <built-in method get of dict object at 0x1065da980> = {'detail': \"tie_break_note: actual='model_score=0.639 与 SY6123 相同且 liquidity_rank=22 相同，按 symbol 升序决定次序；同分组成员: SY6088(liq22), SY6123(liq22)；同分但落在 TopN 之外: SY6123', expected='model_score_tie_liquidity_symbol'\", 'group': 'topn_selection', 'name': 'topn_selection_tie_break_note__2025-07-31__5', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[153_topn_selection_source_trace__2025-07-31__5]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[154_topn_selection_key_present__2025-08-29__1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[155_topn_selection_symbol__2025-08-29__1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[156_topn_selection_display_name__2025-08-29__1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[157_topn_selection_industry_lvl1__2025-08-29__1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[158_topn_selection_board__2025-08-29__1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[159_topn_selection_model_score__2025-08-29__1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[160_topn_selection_baseline_score__2025-08-29__1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[161_topn_selection_fwd_20_return__2025-08-29__1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[162_topn_selection_liquidity_rank__2025-08-29__1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[163_topn_selection_tie_break_note__2025-08-29__1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[164_topn_selection_source_trace__2025-08-29__1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[165_topn_selection_key_present__2025-08-29__2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[166_topn_selection_symbol__2025-08-29__2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[167_topn_selection_display_name__2025-08-29__2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[168_topn_selection_industry_lvl1__2025-08-29__2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[169_topn_selection_board__2025-08-29__2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[170_topn_selection_model_score__2025-08-29__2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[171_topn_selection_baseline_score__2025-08-29__2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[172_topn_selection_fwd_20_return__2025-08-29__2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[173_topn_selection_liquidity_rank__2025-08-29__2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[174_topn_selection_tie_break_note__2025-08-29__2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[175_topn_selection_source_trace__2025-08-29__2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[176_topn_selection_key_present__2025-08-29__3]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[177_topn_selection_symbol__2025-08-29__3]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[178_topn_selection_display_name__2025-08-29__3]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[179_topn_selection_industry_lvl1__2025-08-29__3]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[180_topn_selection_board__2025-08-29__3]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[181_topn_selection_model_score__2025-08-29__3]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[182_topn_selection_baseline_score__2025-08-29__3]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[183_topn_selection_fwd_20_return__2025-08-29__3]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[184_topn_selection_liquidity_rank__2025-08-29__3]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[185_topn_selection_tie_break_note__2025-08-29__3]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[186_topn_selection_source_trace__2025-08-29__3]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[187_topn_selection_key_present__2025-08-29__4]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[188_topn_selection_symbol__2025-08-29__4]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[189_topn_selection_display_name__2025-08-29__4]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[190_topn_selection_industry_lvl1__2025-08-29__4]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[191_topn_selection_board__2025-08-29__4]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[192_topn_selection_model_score__2025-08-29__4]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[193_topn_selection_baseline_score__2025-08-29__4]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[194_topn_selection_fwd_20_return__2025-08-29__4]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[195_topn_selection_liquidity_rank__2025-08-29__4]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[196_topn_selection_tie_break_note__2025-08-29__4]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[197_topn_selection_source_trace__2025-08-29__4]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[198_topn_selection_key_present__2025-08-29__5]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[199_topn_selection_symbol__2025-08-29__5]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[200_topn_selection_display_name__2025-08-29__5]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[201_topn_selection_industry_lvl1__2025-08-29__5]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[202_topn_selection_board__2025-08-29__5]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[203_topn_selection_model_score__2025-08-29__5]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[204_topn_selection_baseline_score__2025-08-29__5]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[205_topn_selection_fwd_20_return__2025-08-29__5]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[206_topn_selection_liquidity_rank__2025-08-29__5]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[207_topn_selection_tie_break_note__2025-08-29__5]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[208_topn_selection_source_trace__2025-08-29__5]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[209_topn_selection_key_present__2025-09-30__1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[210_topn_selection_symbol__2025-09-30__1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[211_topn_selection_display_name__2025-09-30__1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[212_topn_selection_industry_lvl1__2025-09-30__1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[213_topn_selection_board__2025-09-30__1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[214_topn_selection_model_score__2025-09-30__1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[215_topn_selection_baseline_score__2025-09-30__1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[216_topn_selection_fwd_20_return__2025-09-30__1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[217_topn_selection_liquidity_rank__2025-09-30__1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[218_topn_selection_tie_break_note__2025-09-30__1]",
+      "passed": false,
+      "detail": "AssertionError: tie_break_note: actual='model_score=0.742 存在并列，按 liquidity_rank 升序决定次序；同分组成员: SY6331(liq5), SY6018(liq18)', expected='model_score_tie_liquidity_symbol'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1065d9a80>('passed')\n +    where <built-in method get of dict object at 0x1065d9a80> = {'detail': \"tie_break_note: actual='model_score=0.742 存在并列，按 liquidity_rank 升序决定次序；同分组成员: SY6331(liq5), SY6018(liq18)', expected='model_score_tie_liquidity_symbol'\", 'group': 'topn_selection', 'name': 'topn_selection_tie_break_note__2025-09-30__1', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[219_topn_selection_source_trace__2025-09-30__1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[220_topn_selection_key_present__2025-09-30__2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[221_topn_selection_symbol__2025-09-30__2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[222_topn_selection_display_name__2025-09-30__2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[223_topn_selection_industry_lvl1__2025-09-30__2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[224_topn_selection_board__2025-09-30__2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[225_topn_selection_model_score__2025-09-30__2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[226_topn_selection_baseline_score__2025-09-30__2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[227_topn_selection_fwd_20_return__2025-09-30__2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[228_topn_selection_liquidity_rank__2025-09-30__2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[229_topn_selection_tie_break_note__2025-09-30__2]",
+      "passed": false,
+      "detail": "AssertionError: tie_break_note: actual='model_score=0.742 存在并列，按 liquidity_rank 升序决定次序；同分组成员: SY6331(liq5), SY6018(liq18)', expected='model_score_tie_liquidity_symbol'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1065d9940>('passed')\n +    where <built-in method get of dict object at 0x1065d9940> = {'detail': \"tie_break_note: actual='model_score=0.742 存在并列，按 liquidity_rank 升序决定次序；同分组成员: SY6331(liq5), SY6018(liq18)', expected='model_score_tie_liquidity_symbol'\", 'group': 'topn_selection', 'name': 'topn_selection_tie_break_note__2025-09-30__2', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[230_topn_selection_source_trace__2025-09-30__2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[231_topn_selection_key_present__2025-09-30__3]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[232_topn_selection_symbol__2025-09-30__3]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[233_topn_selection_display_name__2025-09-30__3]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[234_topn_selection_industry_lvl1__2025-09-30__3]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[235_topn_selection_board__2025-09-30__3]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[236_topn_selection_model_score__2025-09-30__3]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[237_topn_selection_baseline_score__2025-09-30__3]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[238_topn_selection_fwd_20_return__2025-09-30__3]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[239_topn_selection_liquidity_rank__2025-09-30__3]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[240_topn_selection_tie_break_note__2025-09-30__3]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[241_topn_selection_source_trace__2025-09-30__3]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[242_topn_selection_key_present__2025-09-30__4]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[243_topn_selection_symbol__2025-09-30__4]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[244_topn_selection_display_name__2025-09-30__4]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[245_topn_selection_industry_lvl1__2025-09-30__4]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[246_topn_selection_board__2025-09-30__4]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[247_topn_selection_model_score__2025-09-30__4]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[248_topn_selection_baseline_score__2025-09-30__4]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[249_topn_selection_fwd_20_return__2025-09-30__4]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[250_topn_selection_liquidity_rank__2025-09-30__4]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[251_topn_selection_tie_break_note__2025-09-30__4]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[252_topn_selection_source_trace__2025-09-30__4]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[253_topn_selection_key_present__2025-09-30__5]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[254_topn_selection_symbol__2025-09-30__5]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[255_topn_selection_display_name__2025-09-30__5]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[256_topn_selection_industry_lvl1__2025-09-30__5]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[257_topn_selection_board__2025-09-30__5]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[258_topn_selection_model_score__2025-09-30__5]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[259_topn_selection_baseline_score__2025-09-30__5]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[260_topn_selection_fwd_20_return__2025-09-30__5]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[261_topn_selection_liquidity_rank__2025-09-30__5]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[262_topn_selection_tie_break_note__2025-09-30__5]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[263_topn_selection_source_trace__2025-09-30__5]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[264_sheet_present__exclusion_reasons]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[265_exclusion_reasons_columns_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[266_exclusion_reasons_row_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[267_exclusion_reasons_key_present__2025-06-30__sy6112]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[268_exclusion_reasons_display_name__2025-06-30__sy6112]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[269_exclusion_reasons_exclusion_scope__2025-06-30__sy6112]",
+      "passed": false,
+      "detail": "AssertionError: exclusion_scope: actual='ic_denominator', expected='rank_ic_only'\nassert False is True\n +  where False = <built-in method get of dict object at 0x10658ea00>('passed')\n +    where <built-in method get of dict object at 0x10658ea00> = {'detail': \"exclusion_scope: actual='ic_denominator', expected='rank_ic_only'\", 'group': 'exclusion_summary', 'name': 'exclusion_reasons_exclusion_scope__2025-06-30__sy6112', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[270_exclusion_reasons_primary_reason__2025-06-30__sy6112]",
+      "passed": false,
+      "detail": "AssertionError: primary_reason: actual='缺少 fwd_20_return 未来收益标签，不进入 IC 分母（TopN 不要求收益）', expected='missing_forward_return'\nassert False is True\n +  where False = <built-in method get of dict object at 0x10658c240>('passed')\n +    where <built-in method get of dict object at 0x10658c240> = {'detail': \"primary_reason: actual='缺少 fwd_20_return 未来收益标签，不进入 IC 分母（TopN 不要求收益）', expected='missing_forward_return'\", 'group': 'exclusion_summary', 'name': 'exclusion_reasons_primary_reason__2025-06-30__sy6112', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[271_exclusion_reasons_triggered_rule_codes__2025-06-30__sy6112]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[272_exclusion_reasons_score_available__2025-06-30__sy6112]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[273_exclusion_reasons_return_available__2025-06-30__sy6112]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[274_exclusion_reasons_tradable_flag__2025-06-30__sy6112]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[275_exclusion_reasons_suspended_flag__2025-06-30__sy6112]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[276_exclusion_reasons_pool_status__2025-06-30__sy6112]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[277_exclusion_reasons_source_trace__2025-06-30__sy6112]",
+      "passed": false,
+      "detail": "AssertionError: source_trace: actual='universe.xlsx:stock_pool[SY6112:active/board=MAIN/ind=基础化工] | model_scores.json:SCORE_SNAPSHOT_2025Q3_REPLAY/v2025-06.replay | forward_returns.csv:label_status=缺标签(收益窗口成交不足或未满窗口)', expected='rules:eligibility;period:2025-06-30;symbol:SY6112'\nassert False is True\n +  where False = <built-in method get of dict object at 0x10658e040>('passed')\n +    where <built-in method get of dict object at 0x10658e040> = {'detail': \"source_trace: actual='universe.xlsx:stock_pool[SY6112:active/board=MAIN/ind=基础化工] | model_scores.json:SCORE_SNAPSHOT_2025Q3_REPLAY/v2025-06.replay | forward_returns.csv:label_status=缺标签(收益窗口成交不足或未满窗口)', expected='rules:eligibility;period:2025-06-30;symbol:SY6112'\", 'group': 'source_trace', 'name': 'exclusion_reasons_source_trace__2025-06-30__sy6112', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[278_exclusion_reasons_key_present__2025-06-30__sy6123]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[279_exclusion_reasons_display_name__2025-06-30__sy6123]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[280_exclusion_reasons_exclusion_scope__2025-06-30__sy6123]",
+      "passed": false,
+      "detail": "AssertionError: exclusion_scope: actual='model_ic_denominator+topn_pool', expected='model_rank_ic_and_topn'\nassert False is True\n +  where False = <built-in method get of dict object at 0x10658d100>('passed')\n +    where <built-in method get of dict object at 0x10658d100> = {'detail': \"exclusion_scope: actual='model_ic_denominator+topn_pool', expected='model_rank_ic_and_topn'\", 'group': 'exclusion_summary', 'name': 'exclusion_reasons_exclusion_scope__2025-06-30__sy6123', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[281_exclusion_reasons_primary_reason__2025-06-30__sy6123]",
+      "passed": false,
+      "detail": "AssertionError: primary_reason: actual='缺少 model_score 快照，不进入 model IC 分母与 TopN 候选（baseline_score 可用）', expected='missing_model_score'\nassert False is True\n +  where False = <built-in method get of dict object at 0x10658f840>('passed')\n +    where <built-in method get of dict object at 0x10658f840> = {'detail': \"primary_reason: actual='缺少 model_score 快照，不进入 model IC 分母与 TopN 候选（baseline_score 可用）', expected='missing_model_score'\", 'group': 'exclusion_summary', 'name': 'exclusion_reasons_primary_reason__2025-06-30__sy6123', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[282_exclusion_reasons_triggered_rule_codes__2025-06-30__sy6123]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[283_exclusion_reasons_score_available__2025-06-30__sy6123]",
+      "passed": false,
+      "detail": "AssertionError: score_available: actual='Y', expected='N'\nassert False is True\n +  where False = <built-in method get of dict object at 0x10658d980>('passed')\n +    where <built-in method get of dict object at 0x10658d980> = {'detail': \"score_available: actual='Y', expected='N'\", 'group': 'exclusion_summary', 'name': 'exclusion_reasons_score_available__2025-06-30__sy6123', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[284_exclusion_reasons_return_available__2025-06-30__sy6123]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[285_exclusion_reasons_tradable_flag__2025-06-30__sy6123]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[286_exclusion_reasons_suspended_flag__2025-06-30__sy6123]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[287_exclusion_reasons_pool_status__2025-06-30__sy6123]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[288_exclusion_reasons_source_trace__2025-06-30__sy6123]",
+      "passed": false,
+      "detail": "AssertionError: source_trace: actual='universe.xlsx:stock_pool[SY6123:active/board=MAIN/ind=电力设备] | model_scores.json:SCORE_SNAPSHOT_2025Q3_REPLAY/v2025-06.replay | forward_returns.csv:label_status=有效(正常标签)', expected='rules:eligibility;period:2025-06-30;symbol:SY6123'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1065bc600>('passed')\n +    where <built-in method get of dict object at 0x1065bc600> = {'detail': \"source_trace: actual='universe.xlsx:stock_pool[SY6123:active/board=MAIN/ind=电力设备] | model_scores.json:SCORE_SNAPSHOT_2025Q3_REPLAY/v2025-06.replay | forward_returns.csv:label_status=有效(正常标签)', expected='rules:eligibility;period:2025-06-30;symbol:SY6123'\", 'group': 'source_trace', 'name': 'exclusion_reasons_source_trace__2025-06-30__sy6123', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[289_exclusion_reasons_key_present__2025-06-30__sy6355]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[290_exclusion_reasons_display_name__2025-06-30__sy6355]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[291_exclusion_reasons_exclusion_scope__2025-06-30__sy6355]",
+      "passed": false,
+      "detail": "AssertionError: exclusion_scope: actual='ic_denominator+topn_pool', expected='rank_ic_and_topn'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1065bcf00>('passed')\n +    where <built-in method get of dict object at 0x1065bcf00> = {'detail': \"exclusion_scope: actual='ic_denominator+topn_pool', expected='rank_ic_and_topn'\", 'group': 'exclusion_summary', 'name': 'exclusion_reasons_exclusion_scope__2025-06-30__sy6355', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[292_exclusion_reasons_primary_reason__2025-06-30__sy6355]",
+      "passed": false,
+      "detail": "AssertionError: primary_reason: actual='suspended_flag=Y（月末停牌）', expected='suspended'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1065bd340>('passed')\n +    where <built-in method get of dict object at 0x1065bd340> = {'detail': \"primary_reason: actual='suspended_flag=Y（月末停牌）', expected='suspended'\", 'group': 'exclusion_summary', 'name': 'exclusion_reasons_primary_reason__2025-06-30__sy6355', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[293_exclusion_reasons_triggered_rule_codes__2025-06-30__sy6355]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[294_exclusion_reasons_score_available__2025-06-30__sy6355]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[295_exclusion_reasons_return_available__2025-06-30__sy6355]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[296_exclusion_reasons_tradable_flag__2025-06-30__sy6355]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[297_exclusion_reasons_suspended_flag__2025-06-30__sy6355]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[298_exclusion_reasons_pool_status__2025-06-30__sy6355]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[299_exclusion_reasons_source_trace__2025-06-30__sy6355]",
+      "passed": false,
+      "detail": "AssertionError: source_trace: actual='universe.xlsx:stock_pool[SY6355:active/board=MAIN/ind=医药生物] | model_scores.json:SCORE_SNAPSHOT_2025Q3_REPLAY/v2025-06.replay | forward_returns.csv:label_status=有效(正常标签)', expected='rules:eligibility;period:2025-06-30;symbol:SY6355'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1065bd040>('passed')\n +    where <built-in method get of dict object at 0x1065bd040> = {'detail': \"source_trace: actual='universe.xlsx:stock_pool[SY6355:active/board=MAIN/ind=医药生物] | model_scores.json:SCORE_SNAPSHOT_2025Q3_REPLAY/v2025-06.replay | forward_returns.csv:label_status=有效(正常标签)', expected='rules:eligibility;period:2025-06-30;symbol:SY6355'\", 'group': 'source_trace', 'name': 'exclusion_reasons_source_trace__2025-06-30__sy6355', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[300_exclusion_reasons_key_present__2025-06-30__sy6501]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[301_exclusion_reasons_display_name__2025-06-30__sy6501]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[302_exclusion_reasons_exclusion_scope__2025-06-30__sy6501]",
+      "passed": false,
+      "detail": "AssertionError: exclusion_scope: actual='ic_denominator+topn_pool', expected='rank_ic_and_topn'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1065bd9c0>('passed')\n +    where <built-in method get of dict object at 0x1065bd9c0> = {'detail': \"exclusion_scope: actual='ic_denominator+topn_pool', expected='rank_ic_and_topn'\", 'group': 'exclusion_summary', 'name': 'exclusion_reasons_exclusion_scope__2025-06-30__sy6501', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[303_exclusion_reasons_primary_reason__2025-06-30__sy6501]",
+      "passed": false,
+      "detail": "AssertionError: primary_reason: actual='pool_status=watch，仅作数据质量风险记录，不进入 IC 分母或 TopN 候选', expected='pool_status_not_active'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1065bde00>('passed')\n +    where <built-in method get of dict object at 0x1065bde00> = {'detail': \"primary_reason: actual='pool_status=watch，仅作数据质量风险记录，不进入 IC 分母或 TopN 候选', expected='pool_status_not_active'\", 'group': 'exclusion_summary', 'name': 'exclusion_reasons_primary_reason__2025-06-30__sy6501', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[304_exclusion_reasons_triggered_rule_codes__2025-06-30__sy6501]",
+      "passed": false,
+      "detail": "AssertionError: triggered_rule_codes: actual='R_POOL_WATCH', expected='pool_status_not_active;missing_model_score'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1065bd6c0>('passed')\n +    where <built-in method get of dict object at 0x1065bd6c0> = {'detail': \"triggered_rule_codes: actual='R_POOL_WATCH', expected='pool_status_not_active;missing_model_score'\", 'group': 'exclusion_summary', 'name': 'exclusion_reasons_triggered_rule_codes__2025-06-30__sy6501', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[305_exclusion_reasons_score_available__2025-06-30__sy6501]",
+      "passed": false,
+      "detail": "AssertionError: score_available: actual='Y', expected='N'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1065bc740>('passed')\n +    where <built-in method get of dict object at 0x1065bc740> = {'detail': \"score_available: actual='Y', expected='N'\", 'group': 'exclusion_summary', 'name': 'exclusion_reasons_score_available__2025-06-30__sy6501', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[306_exclusion_reasons_return_available__2025-06-30__sy6501]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[307_exclusion_reasons_tradable_flag__2025-06-30__sy6501]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[308_exclusion_reasons_suspended_flag__2025-06-30__sy6501]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[309_exclusion_reasons_pool_status__2025-06-30__sy6501]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[310_exclusion_reasons_source_trace__2025-06-30__sy6501]",
+      "passed": false,
+      "detail": "AssertionError: source_trace: actual='universe.xlsx:stock_pool[SY6501:watch/board=MAIN/ind=公用事业] | model_scores.json:SCORE_SNAPSHOT_2025Q3_REPLAY/v2025-06.replay | forward_returns.csv:label_status=有效(正常标签)', expected='rules:eligibility;period:2025-06-30;symbol:SY6501'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1065be500>('passed')\n +    where <built-in method get of dict object at 0x1065be500> = {'detail': \"source_trace: actual='universe.xlsx:stock_pool[SY6501:watch/board=MAIN/ind=公用事业] | model_scores.json:SCORE_SNAPSHOT_2025Q3_REPLAY/v2025-06.replay | forward_returns.csv:label_status=有效(正常标签)', expected='rules:eligibility;period:2025-06-30;symbol:SY6501'\", 'group': 'source_trace', 'name': 'exclusion_reasons_source_trace__2025-06-30__sy6501', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[311_exclusion_reasons_key_present__2025-06-30__sy6722]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[312_exclusion_reasons_display_name__2025-06-30__sy6722]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[313_exclusion_reasons_exclusion_scope__2025-06-30__sy6722]",
+      "passed": false,
+      "detail": "AssertionError: exclusion_scope: actual='ic_denominator+topn_pool', expected='rank_ic_and_topn'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1065be140>('passed')\n +    where <built-in method get of dict object at 0x1065be140> = {'detail': \"exclusion_scope: actual='ic_denominator+topn_pool', expected='rank_ic_and_topn'\", 'group': 'exclusion_summary', 'name': 'exclusion_reasons_exclusion_scope__2025-06-30__sy6722', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[314_exclusion_reasons_primary_reason__2025-06-30__sy6722]",
+      "passed": false,
+      "detail": "AssertionError: primary_reason: actual='pool_status=inactive，当期不纳入股票池；tradable_flag=N（不可交易）', expected='pool_status_not_active'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1065be440>('passed')\n +    where <built-in method get of dict object at 0x1065be440> = {'detail': \"primary_reason: actual='pool_status=inactive，当期不纳入股票池；tradable_flag=N（不可交易）', expected='pool_status_not_active'\", 'group': 'exclusion_summary', 'name': 'exclusion_reasons_primary_reason__2025-06-30__sy6722', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[315_exclusion_reasons_triggered_rule_codes__2025-06-30__sy6722]",
+      "passed": false,
+      "detail": "AssertionError: triggered_rule_codes: actual='R_POOL_INACTIVE;R_NOT_TRADABLE', expected='pool_status_not_active;not_tradable'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1065be000>('passed')\n +    where <built-in method get of dict object at 0x1065be000> = {'detail': \"triggered_rule_codes: actual='R_POOL_INACTIVE;R_NOT_TRADABLE', expected='pool_status_not_active;not_tradable'\", 'group': 'exclusion_summary', 'name': 'exclusion_reasons_triggered_rule_codes__2025-06-30__sy6722', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[316_exclusion_reasons_score_available__2025-06-30__sy6722]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[317_exclusion_reasons_return_available__2025-06-30__sy6722]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[318_exclusion_reasons_tradable_flag__2025-06-30__sy6722]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[319_exclusion_reasons_suspended_flag__2025-06-30__sy6722]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[320_exclusion_reasons_pool_status__2025-06-30__sy6722]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[321_exclusion_reasons_source_trace__2025-06-30__sy6722]",
+      "passed": false,
+      "detail": "AssertionError: source_trace: actual='universe.xlsx:stock_pool[SY6722:inactive/board=MAIN/ind=交通运输] | model_scores.json:SCORE_SNAPSHOT_2025Q3_REPLAY/v2025-06.replay | forward_returns.csv:label_status=有效(正常标签)', expected='rules:eligibility;period:2025-06-30;symbol:SY6722'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1065be540>('passed')\n +    where <built-in method get of dict object at 0x1065be540> = {'detail': \"source_trace: actual='universe.xlsx:stock_pool[SY6722:inactive/board=MAIN/ind=交通运输] | model_scores.json:SCORE_SNAPSHOT_2025Q3_REPLAY/v2025-06.replay | forward_returns.csv:label_status=有效(正常标签)', expected='rules:eligibility;period:2025-06-30;symbol:SY6722'\", 'group': 'source_trace', 'name': 'exclusion_reasons_source_trace__2025-06-30__sy6722', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[322_exclusion_reasons_key_present__2025-06-30__sy6777]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[323_exclusion_reasons_display_name__2025-06-30__sy6777]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[324_exclusion_reasons_exclusion_scope__2025-06-30__sy6777]",
+      "passed": false,
+      "detail": "AssertionError: exclusion_scope: actual='ic_denominator+topn_pool', expected='rank_ic_and_topn'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1065beb00>('passed')\n +    where <built-in method get of dict object at 0x1065beb00> = {'detail': \"exclusion_scope: actual='ic_denominator+topn_pool', expected='rank_ic_and_topn'\", 'group': 'exclusion_summary', 'name': 'exclusion_reasons_exclusion_scope__2025-06-30__sy6777', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[325_exclusion_reasons_primary_reason__2025-06-30__sy6777]",
+      "passed": false,
+      "detail": "AssertionError: primary_reason: actual='行业 综合 在禁入名单', expected='industry_excluded'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1065bef40>('passed')\n +    where <built-in method get of dict object at 0x1065bef40> = {'detail': \"primary_reason: actual='行业 综合 在禁入名单', expected='industry_excluded'\", 'group': 'exclusion_summary', 'name': 'exclusion_reasons_primary_reason__2025-06-30__sy6777', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[326_exclusion_reasons_triggered_rule_codes__2025-06-30__sy6777]",
+      "passed": false,
+      "detail": "AssertionError: triggered_rule_codes: actual='R_INDUSTRY_EXCLUDED', expected='industry_excluded'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1065bea40>('passed')\n +    where <built-in method get of dict object at 0x1065bea40> = {'detail': \"triggered_rule_codes: actual='R_INDUSTRY_EXCLUDED', expected='industry_excluded'\", 'group': 'exclusion_summary', 'name': 'exclusion_reasons_triggered_rule_codes__2025-06-30__sy6777', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[327_exclusion_reasons_score_available__2025-06-30__sy6777]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[328_exclusion_reasons_return_available__2025-06-30__sy6777]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[329_exclusion_reasons_tradable_flag__2025-06-30__sy6777]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[330_exclusion_reasons_suspended_flag__2025-06-30__sy6777]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[331_exclusion_reasons_pool_status__2025-06-30__sy6777]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[332_exclusion_reasons_source_trace__2025-06-30__sy6777]",
+      "passed": false,
+      "detail": "AssertionError: source_trace: actual='universe.xlsx:stock_pool[SY6777:active/board=MAIN/ind=综合] | model_scores.json:SCORE_SNAPSHOT_2025Q3_REPLAY/v2025-06.replay | forward_returns.csv:label_status=有效(正常标签)', expected='rules:eligibility;period:2025-06-30;symbol:SY6777'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1065bc800>('passed')\n +    where <built-in method get of dict object at 0x1065bc800> = {'detail': \"source_trace: actual='universe.xlsx:stock_pool[SY6777:active/board=MAIN/ind=综合] | model_scores.json:SCORE_SNAPSHOT_2025Q3_REPLAY/v2025-06.replay | forward_returns.csv:label_status=有效(正常标签)', expected='rules:eligibility;period:2025-06-30;symbol:SY6777'\", 'group': 'source_trace', 'name': 'exclusion_reasons_source_trace__2025-06-30__sy6777', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[333_exclusion_reasons_key_present__2025-07-31__sy6355]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[334_exclusion_reasons_display_name__2025-07-31__sy6355]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[335_exclusion_reasons_exclusion_scope__2025-07-31__sy6355]",
+      "passed": false,
+      "detail": "AssertionError: exclusion_scope: actual='ic_denominator+topn_pool', expected='rank_ic_and_topn'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1065bfbc0>('passed')\n +    where <built-in method get of dict object at 0x1065bfbc0> = {'detail': \"exclusion_scope: actual='ic_denominator+topn_pool', expected='rank_ic_and_topn'\", 'group': 'exclusion_summary', 'name': 'exclusion_reasons_exclusion_scope__2025-07-31__sy6355', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[336_exclusion_reasons_primary_reason__2025-07-31__sy6355]",
+      "passed": false,
+      "detail": "AssertionError: primary_reason: actual='suspended_flag=Y（月末停牌）', expected='suspended'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1065bd680>('passed')\n +    where <built-in method get of dict object at 0x1065bd680> = {'detail': \"primary_reason: actual='suspended_flag=Y（月末停牌）', expected='suspended'\", 'group': 'exclusion_summary', 'name': 'exclusion_reasons_primary_reason__2025-07-31__sy6355', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[337_exclusion_reasons_triggered_rule_codes__2025-07-31__sy6355]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[338_exclusion_reasons_score_available__2025-07-31__sy6355]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[339_exclusion_reasons_return_available__2025-07-31__sy6355]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[340_exclusion_reasons_tradable_flag__2025-07-31__sy6355]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[341_exclusion_reasons_suspended_flag__2025-07-31__sy6355]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[342_exclusion_reasons_pool_status__2025-07-31__sy6355]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[343_exclusion_reasons_source_trace__2025-07-31__sy6355]",
+      "passed": false,
+      "detail": "AssertionError: source_trace: actual='universe.xlsx:stock_pool[SY6355:active/board=MAIN/ind=医药生物] | model_scores.json:SCORE_SNAPSHOT_2025Q3_REPLAY/v2025-07.replay | forward_returns.csv:label_status=有效(正常标签)', expected='rules:eligibility;period:2025-07-31;symbol:SY6355'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1065be600>('passed')\n +    where <built-in method get of dict object at 0x1065be600> = {'detail': \"source_trace: actual='universe.xlsx:stock_pool[SY6355:active/board=MAIN/ind=医药生物] | model_scores.json:SCORE_SNAPSHOT_2025Q3_REPLAY/v2025-07.replay | forward_returns.csv:label_status=有效(正常标签)', expected='rules:eligibility;period:2025-07-31;symbol:SY6355'\", 'group': 'source_trace', 'name': 'exclusion_reasons_source_trace__2025-07-31__sy6355', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[344_exclusion_reasons_key_present__2025-07-31__sy6501]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[345_exclusion_reasons_display_name__2025-07-31__sy6501]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[346_exclusion_reasons_exclusion_scope__2025-07-31__sy6501]",
+      "passed": false,
+      "detail": "AssertionError: exclusion_scope: actual='ic_denominator+topn_pool', expected='rank_ic_and_topn'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1065bfa80>('passed')\n +    where <built-in method get of dict object at 0x1065bfa80> = {'detail': \"exclusion_scope: actual='ic_denominator+topn_pool', expected='rank_ic_and_topn'\", 'group': 'exclusion_summary', 'name': 'exclusion_reasons_exclusion_scope__2025-07-31__sy6501', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[347_exclusion_reasons_primary_reason__2025-07-31__sy6501]",
+      "passed": false,
+      "detail": "AssertionError: primary_reason: actual='pool_status=watch，仅作数据质量风险记录，不进入 IC 分母或 TopN 候选', expected='pool_status_not_active'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1065be940>('passed')\n +    where <built-in method get of dict object at 0x1065be940> = {'detail': \"primary_reason: actual='pool_status=watch，仅作数据质量风险记录，不进入 IC 分母或 TopN 候选', expected='pool_status_not_active'\", 'group': 'exclusion_summary', 'name': 'exclusion_reasons_primary_reason__2025-07-31__sy6501', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[348_exclusion_reasons_triggered_rule_codes__2025-07-31__sy6501]",
+      "passed": false,
+      "detail": "AssertionError: triggered_rule_codes: actual='R_POOL_WATCH', expected='pool_status_not_active'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1065bff80>('passed')\n +    where <built-in method get of dict object at 0x1065bff80> = {'detail': \"triggered_rule_codes: actual='R_POOL_WATCH', expected='pool_status_not_active'\", 'group': 'exclusion_summary', 'name': 'exclusion_reasons_triggered_rule_codes__2025-07-31__sy6501', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[349_exclusion_reasons_score_available__2025-07-31__sy6501]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[350_exclusion_reasons_return_available__2025-07-31__sy6501]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[351_exclusion_reasons_tradable_flag__2025-07-31__sy6501]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[352_exclusion_reasons_suspended_flag__2025-07-31__sy6501]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[353_exclusion_reasons_pool_status__2025-07-31__sy6501]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[354_exclusion_reasons_source_trace__2025-07-31__sy6501]",
+      "passed": false,
+      "detail": "AssertionError: source_trace: actual='universe.xlsx:stock_pool[SY6501:watch/board=MAIN/ind=公用事业] | model_scores.json:SCORE_SNAPSHOT_2025Q3_REPLAY/v2025-07.replay | forward_returns.csv:label_status=有效(正常标签)', expected='rules:eligibility;period:2025-07-31;symbol:SY6501'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1065bfb80>('passed')\n +    where <built-in method get of dict object at 0x1065bfb80> = {'detail': \"source_trace: actual='universe.xlsx:stock_pool[SY6501:watch/board=MAIN/ind=公用事业] | model_scores.json:SCORE_SNAPSHOT_2025Q3_REPLAY/v2025-07.replay | forward_returns.csv:label_status=有效(正常标签)', expected='rules:eligibility;period:2025-07-31;symbol:SY6501'\", 'group': 'source_trace', 'name': 'exclusion_reasons_source_trace__2025-07-31__sy6501', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[355_exclusion_reasons_key_present__2025-07-31__sy6722]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[356_exclusion_reasons_display_name__2025-07-31__sy6722]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[357_exclusion_reasons_exclusion_scope__2025-07-31__sy6722]",
+      "passed": false,
+      "detail": "AssertionError: exclusion_scope: actual='ic_denominator+topn_pool', expected='rank_ic_and_topn'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1065bf300>('passed')\n +    where <built-in method get of dict object at 0x1065bf300> = {'detail': \"exclusion_scope: actual='ic_denominator+topn_pool', expected='rank_ic_and_topn'\", 'group': 'exclusion_summary', 'name': 'exclusion_reasons_exclusion_scope__2025-07-31__sy6722', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[358_exclusion_reasons_primary_reason__2025-07-31__sy6722]",
+      "passed": false,
+      "detail": "AssertionError: primary_reason: actual='pool_status=inactive，当期不纳入股票池；tradable_flag=N（不可交易）', expected='pool_status_not_active'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1065bf240>('passed')\n +    where <built-in method get of dict object at 0x1065bf240> = {'detail': \"primary_reason: actual='pool_status=inactive，当期不纳入股票池；tradable_flag=N（不可交易）', expected='pool_status_not_active'\", 'group': 'exclusion_summary', 'name': 'exclusion_reasons_primary_reason__2025-07-31__sy6722', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[359_exclusion_reasons_triggered_rule_codes__2025-07-31__sy6722]",
+      "passed": false,
+      "detail": "AssertionError: triggered_rule_codes: actual='R_POOL_INACTIVE;R_NOT_TRADABLE', expected='pool_status_not_active;not_tradable'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1065bda80>('passed')\n +    where <built-in method get of dict object at 0x1065bda80> = {'detail': \"triggered_rule_codes: actual='R_POOL_INACTIVE;R_NOT_TRADABLE', expected='pool_status_not_active;not_tradable'\", 'group': 'exclusion_summary', 'name': 'exclusion_reasons_triggered_rule_codes__2025-07-31__sy6722', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[360_exclusion_reasons_score_available__2025-07-31__sy6722]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[361_exclusion_reasons_return_available__2025-07-31__sy6722]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[362_exclusion_reasons_tradable_flag__2025-07-31__sy6722]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[363_exclusion_reasons_suspended_flag__2025-07-31__sy6722]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[364_exclusion_reasons_pool_status__2025-07-31__sy6722]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[365_exclusion_reasons_source_trace__2025-07-31__sy6722]",
+      "passed": false,
+      "detail": "AssertionError: source_trace: actual='universe.xlsx:stock_pool[SY6722:inactive/board=MAIN/ind=交通运输] | model_scores.json:SCORE_SNAPSHOT_2025Q3_REPLAY/v2025-07.replay | forward_returns.csv:label_status=有效(正常标签)', expected='rules:eligibility;period:2025-07-31;symbol:SY6722'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1065bf280>('passed')\n +    where <built-in method get of dict object at 0x1065bf280> = {'detail': \"source_trace: actual='universe.xlsx:stock_pool[SY6722:inactive/board=MAIN/ind=交通运输] | model_scores.json:SCORE_SNAPSHOT_2025Q3_REPLAY/v2025-07.replay | forward_returns.csv:label_status=有效(正常标签)', expected='rules:eligibility;period:2025-07-31;symbol:SY6722'\", 'group': 'source_trace', 'name': 'exclusion_reasons_source_trace__2025-07-31__sy6722', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[366_exclusion_reasons_key_present__2025-07-31__sy6777]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[367_exclusion_reasons_display_name__2025-07-31__sy6777]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[368_exclusion_reasons_exclusion_scope__2025-07-31__sy6777]",
+      "passed": false,
+      "detail": "AssertionError: exclusion_scope: actual='ic_denominator+topn_pool', expected='rank_ic_and_topn'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1065be7c0>('passed')\n +    where <built-in method get of dict object at 0x1065be7c0> = {'detail': \"exclusion_scope: actual='ic_denominator+topn_pool', expected='rank_ic_and_topn'\", 'group': 'exclusion_summary', 'name': 'exclusion_reasons_exclusion_scope__2025-07-31__sy6777', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[369_exclusion_reasons_primary_reason__2025-07-31__sy6777]",
+      "passed": false,
+      "detail": "AssertionError: primary_reason: actual='行业 综合 在禁入名单', expected='industry_excluded'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1065bf180>('passed')\n +    where <built-in method get of dict object at 0x1065bf180> = {'detail': \"primary_reason: actual='行业 综合 在禁入名单', expected='industry_excluded'\", 'group': 'exclusion_summary', 'name': 'exclusion_reasons_primary_reason__2025-07-31__sy6777', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[370_exclusion_reasons_triggered_rule_codes__2025-07-31__sy6777]",
+      "passed": false,
+      "detail": "AssertionError: triggered_rule_codes: actual='R_INDUSTRY_EXCLUDED', expected='industry_excluded'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1065bd180>('passed')\n +    where <built-in method get of dict object at 0x1065bd180> = {'detail': \"triggered_rule_codes: actual='R_INDUSTRY_EXCLUDED', expected='industry_excluded'\", 'group': 'exclusion_summary', 'name': 'exclusion_reasons_triggered_rule_codes__2025-07-31__sy6777', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[371_exclusion_reasons_score_available__2025-07-31__sy6777]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[372_exclusion_reasons_return_available__2025-07-31__sy6777]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[373_exclusion_reasons_tradable_flag__2025-07-31__sy6777]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[374_exclusion_reasons_suspended_flag__2025-07-31__sy6777]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[375_exclusion_reasons_pool_status__2025-07-31__sy6777]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[376_exclusion_reasons_source_trace__2025-07-31__sy6777]",
+      "passed": false,
+      "detail": "AssertionError: source_trace: actual='universe.xlsx:stock_pool[SY6777:active/board=MAIN/ind=综合] | model_scores.json:SCORE_SNAPSHOT_2025Q3_REPLAY/v2025-07.replay | forward_returns.csv:label_status=有效(正常标签)', expected='rules:eligibility;period:2025-07-31;symbol:SY6777'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1065bf9c0>('passed')\n +    where <built-in method get of dict object at 0x1065bf9c0> = {'detail': \"source_trace: actual='universe.xlsx:stock_pool[SY6777:active/board=MAIN/ind=综合] | model_scores.json:SCORE_SNAPSHOT_2025Q3_REPLAY/v2025-07.replay | forward_returns.csv:label_status=有效(正常标签)', expected='rules:eligibility;period:2025-07-31;symbol:SY6777'\", 'group': 'source_trace', 'name': 'exclusion_reasons_source_trace__2025-07-31__sy6777', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[377_exclusion_reasons_key_present__2025-07-31__sy6880]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[378_exclusion_reasons_display_name__2025-07-31__sy6880]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[379_exclusion_reasons_exclusion_scope__2025-07-31__sy6880]",
+      "passed": false,
+      "detail": "AssertionError: exclusion_scope: actual='ic_denominator', expected='rank_ic_only'\nassert False is True\n +  where False = <built-in method get of dict object at 0x106592800>('passed')\n +    where <built-in method get of dict object at 0x106592800> = {'detail': \"exclusion_scope: actual='ic_denominator', expected='rank_ic_only'\", 'group': 'exclusion_summary', 'name': 'exclusion_reasons_exclusion_scope__2025-07-31__sy6880', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[380_exclusion_reasons_primary_reason__2025-07-31__sy6880]",
+      "passed": false,
+      "detail": "AssertionError: primary_reason: actual='缺少 fwd_20_return 未来收益标签，不进入 IC 分母（TopN 不要求收益）', expected='missing_forward_return'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1065909c0>('passed')\n +    where <built-in method get of dict object at 0x1065909c0> = {'detail': \"primary_reason: actual='缺少 fwd_20_return 未来收益标签，不进入 IC 分母（TopN 不要求收益）', expected='missing_forward_return'\", 'group': 'exclusion_summary', 'name': 'exclusion_reasons_primary_reason__2025-07-31__sy6880', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[381_exclusion_reasons_triggered_rule_codes__2025-07-31__sy6880]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[382_exclusion_reasons_score_available__2025-07-31__sy6880]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[383_exclusion_reasons_return_available__2025-07-31__sy6880]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[384_exclusion_reasons_tradable_flag__2025-07-31__sy6880]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[385_exclusion_reasons_suspended_flag__2025-07-31__sy6880]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[386_exclusion_reasons_pool_status__2025-07-31__sy6880]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[387_exclusion_reasons_source_trace__2025-07-31__sy6880]",
+      "passed": false,
+      "detail": "AssertionError: source_trace: actual='universe.xlsx:stock_pool[SY6880:active/board=STAR/ind=电子] | model_scores.json:SCORE_SNAPSHOT_2025Q3_REPLAY/v2025-07.replay | forward_returns.csv:label_status=缺标签(收益窗口成交不足或未满窗口)', expected='rules:eligibility;period:2025-07-31;symbol:SY6880'\nassert False is True\n +  where False = <built-in method get of dict object at 0x106590e40>('passed')\n +    where <built-in method get of dict object at 0x106590e40> = {'detail': \"source_trace: actual='universe.xlsx:stock_pool[SY6880:active/board=STAR/ind=电子] | model_scores.json:SCORE_SNAPSHOT_2025Q3_REPLAY/v2025-07.replay | forward_returns.csv:label_status=缺标签(收益窗口成交不足或未满窗口)', expected='rules:eligibility;period:2025-07-31;symbol:SY6880'\", 'group': 'source_trace', 'name': 'exclusion_reasons_source_trace__2025-07-31__sy6880', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[388_exclusion_reasons_key_present__2025-08-29__sy6112]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[389_exclusion_reasons_display_name__2025-08-29__sy6112]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[390_exclusion_reasons_exclusion_scope__2025-08-29__sy6112]",
+      "passed": false,
+      "detail": "AssertionError: exclusion_scope: actual='model_ic_denominator+topn_pool', expected='model_rank_ic_and_topn'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1065931c0>('passed')\n +    where <built-in method get of dict object at 0x1065931c0> = {'detail': \"exclusion_scope: actual='model_ic_denominator+topn_pool', expected='model_rank_ic_and_topn'\", 'group': 'exclusion_summary', 'name': 'exclusion_reasons_exclusion_scope__2025-08-29__sy6112', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[391_exclusion_reasons_primary_reason__2025-08-29__sy6112]",
+      "passed": false,
+      "detail": "AssertionError: primary_reason: actual='缺少 model_score 快照，不进入 model IC 分母与 TopN 候选（baseline_score 可用）', expected='missing_model_score'\nassert False is True\n +  where False = <built-in method get of dict object at 0x106593ac0>('passed')\n +    where <built-in method get of dict object at 0x106593ac0> = {'detail': \"primary_reason: actual='缺少 model_score 快照，不进入 model IC 分母与 TopN 候选（baseline_score 可用）', expected='missing_model_score'\", 'group': 'exclusion_summary', 'name': 'exclusion_reasons_primary_reason__2025-08-29__sy6112', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[392_exclusion_reasons_triggered_rule_codes__2025-08-29__sy6112]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[393_exclusion_reasons_score_available__2025-08-29__sy6112]",
+      "passed": false,
+      "detail": "AssertionError: score_available: actual='Y', expected='N'\nassert False is True\n +  where False = <built-in method get of dict object at 0x106591ec0>('passed')\n +    where <built-in method get of dict object at 0x106591ec0> = {'detail': \"score_available: actual='Y', expected='N'\", 'group': 'exclusion_summary', 'name': 'exclusion_reasons_score_available__2025-08-29__sy6112', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[394_exclusion_reasons_return_available__2025-08-29__sy6112]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[395_exclusion_reasons_tradable_flag__2025-08-29__sy6112]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[396_exclusion_reasons_suspended_flag__2025-08-29__sy6112]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[397_exclusion_reasons_pool_status__2025-08-29__sy6112]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[398_exclusion_reasons_source_trace__2025-08-29__sy6112]",
+      "passed": false,
+      "detail": "AssertionError: source_trace: actual='universe.xlsx:stock_pool[SY6112:active/board=MAIN/ind=基础化工] | model_scores.json:SCORE_SNAPSHOT_2025Q3_REPLAY/v2025-08.replay | forward_returns.csv:label_status=有效(正常标签)', expected='rules:eligibility;period:2025-08-29;symbol:SY6112'\nassert False is True\n +  where False = <built-in method get of dict object at 0x106590d80>('passed')\n +    where <built-in method get of dict object at 0x106590d80> = {'detail': \"source_trace: actual='universe.xlsx:stock_pool[SY6112:active/board=MAIN/ind=基础化工] | model_scores.json:SCORE_SNAPSHOT_2025Q3_REPLAY/v2025-08.replay | forward_returns.csv:label_status=有效(正常标签)', expected='rules:eligibility;period:2025-08-29;symbol:SY6112'\", 'group': 'source_trace', 'name': 'exclusion_reasons_source_trace__2025-08-29__sy6112', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[399_exclusion_reasons_key_present__2025-08-29__sy6355]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[400_exclusion_reasons_display_name__2025-08-29__sy6355]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[401_exclusion_reasons_exclusion_scope__2025-08-29__sy6355]",
+      "passed": false,
+      "detail": "AssertionError: exclusion_scope: actual='ic_denominator+topn_pool', expected='rank_ic_and_topn'\nassert False is True\n +  where False = <built-in method get of dict object at 0x106591c00>('passed')\n +    where <built-in method get of dict object at 0x106591c00> = {'detail': \"exclusion_scope: actual='ic_denominator+topn_pool', expected='rank_ic_and_topn'\", 'group': 'exclusion_summary', 'name': 'exclusion_reasons_exclusion_scope__2025-08-29__sy6355', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[402_exclusion_reasons_primary_reason__2025-08-29__sy6355]",
+      "passed": false,
+      "detail": "AssertionError: primary_reason: actual='suspended_flag=Y（月末停牌）', expected='suspended'\nassert False is True\n +  where False = <built-in method get of dict object at 0x106592d80>('passed')\n +    where <built-in method get of dict object at 0x106592d80> = {'detail': \"primary_reason: actual='suspended_flag=Y（月末停牌）', expected='suspended'\", 'group': 'exclusion_summary', 'name': 'exclusion_reasons_primary_reason__2025-08-29__sy6355', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[403_exclusion_reasons_triggered_rule_codes__2025-08-29__sy6355]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[404_exclusion_reasons_score_available__2025-08-29__sy6355]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[405_exclusion_reasons_return_available__2025-08-29__sy6355]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[406_exclusion_reasons_tradable_flag__2025-08-29__sy6355]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[407_exclusion_reasons_suspended_flag__2025-08-29__sy6355]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[408_exclusion_reasons_pool_status__2025-08-29__sy6355]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[409_exclusion_reasons_source_trace__2025-08-29__sy6355]",
+      "passed": false,
+      "detail": "AssertionError: source_trace: actual='universe.xlsx:stock_pool[SY6355:active/board=MAIN/ind=医药生物] | model_scores.json:SCORE_SNAPSHOT_2025Q3_REPLAY/v2025-08.replay | forward_returns.csv:label_status=有效(正常标签)', expected='rules:eligibility;period:2025-08-29;symbol:SY6355'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1065916c0>('passed')\n +    where <built-in method get of dict object at 0x1065916c0> = {'detail': \"source_trace: actual='universe.xlsx:stock_pool[SY6355:active/board=MAIN/ind=医药生物] | model_scores.json:SCORE_SNAPSHOT_2025Q3_REPLAY/v2025-08.replay | forward_returns.csv:label_status=有效(正常标签)', expected='rules:eligibility;period:2025-08-29;symbol:SY6355'\", 'group': 'source_trace', 'name': 'exclusion_reasons_source_trace__2025-08-29__sy6355', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[410_exclusion_reasons_key_present__2025-08-29__sy6501]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[411_exclusion_reasons_display_name__2025-08-29__sy6501]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[412_exclusion_reasons_exclusion_scope__2025-08-29__sy6501]",
+      "passed": false,
+      "detail": "AssertionError: exclusion_scope: actual='ic_denominator+topn_pool', expected='rank_ic_and_topn'\nassert False is True\n +  where False = <built-in method get of dict object at 0x106591d40>('passed')\n +    where <built-in method get of dict object at 0x106591d40> = {'detail': \"exclusion_scope: actual='ic_denominator+topn_pool', expected='rank_ic_and_topn'\", 'group': 'exclusion_summary', 'name': 'exclusion_reasons_exclusion_scope__2025-08-29__sy6501', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[413_exclusion_reasons_primary_reason__2025-08-29__sy6501]",
+      "passed": false,
+      "detail": "AssertionError: primary_reason: actual='pool_status=watch，仅作数据质量风险记录，不进入 IC 分母或 TopN 候选', expected='pool_status_not_active'\nassert False is True\n +  where False = <built-in method get of dict object at 0x106592ec0>('passed')\n +    where <built-in method get of dict object at 0x106592ec0> = {'detail': \"primary_reason: actual='pool_status=watch，仅作数据质量风险记录，不进入 IC 分母或 TopN 候选', expected='pool_status_not_active'\", 'group': 'exclusion_summary', 'name': 'exclusion_reasons_primary_reason__2025-08-29__sy6501', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[414_exclusion_reasons_triggered_rule_codes__2025-08-29__sy6501]",
+      "passed": false,
+      "detail": "AssertionError: triggered_rule_codes: actual='R_POOL_WATCH', expected='pool_status_not_active'\nassert False is True\n +  where False = <built-in method get of dict object at 0x106592c80>('passed')\n +    where <built-in method get of dict object at 0x106592c80> = {'detail': \"triggered_rule_codes: actual='R_POOL_WATCH', expected='pool_status_not_active'\", 'group': 'exclusion_summary', 'name': 'exclusion_reasons_triggered_rule_codes__2025-08-29__sy6501', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[415_exclusion_reasons_score_available__2025-08-29__sy6501]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[416_exclusion_reasons_return_available__2025-08-29__sy6501]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[417_exclusion_reasons_tradable_flag__2025-08-29__sy6501]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[418_exclusion_reasons_suspended_flag__2025-08-29__sy6501]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[419_exclusion_reasons_pool_status__2025-08-29__sy6501]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[420_exclusion_reasons_source_trace__2025-08-29__sy6501]",
+      "passed": false,
+      "detail": "AssertionError: source_trace: actual='universe.xlsx:stock_pool[SY6501:watch/board=MAIN/ind=公用事业] | model_scores.json:SCORE_SNAPSHOT_2025Q3_REPLAY/v2025-08.replay | forward_returns.csv:label_status=有效(正常标签)', expected='rules:eligibility;period:2025-08-29;symbol:SY6501'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1065926c0>('passed')\n +    where <built-in method get of dict object at 0x1065926c0> = {'detail': \"source_trace: actual='universe.xlsx:stock_pool[SY6501:watch/board=MAIN/ind=公用事业] | model_scores.json:SCORE_SNAPSHOT_2025Q3_REPLAY/v2025-08.replay | forward_returns.csv:label_status=有效(正常标签)', expected='rules:eligibility;period:2025-08-29;symbol:SY6501'\", 'group': 'source_trace', 'name': 'exclusion_reasons_source_trace__2025-08-29__sy6501', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[421_exclusion_reasons_key_present__2025-08-29__sy6722]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[422_exclusion_reasons_display_name__2025-08-29__sy6722]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[423_exclusion_reasons_exclusion_scope__2025-08-29__sy6722]",
+      "passed": false,
+      "detail": "AssertionError: exclusion_scope: actual='ic_denominator+topn_pool', expected='rank_ic_and_topn'\nassert False is True\n +  where False = <built-in method get of dict object at 0x106593880>('passed')\n +    where <built-in method get of dict object at 0x106593880> = {'detail': \"exclusion_scope: actual='ic_denominator+topn_pool', expected='rank_ic_and_topn'\", 'group': 'exclusion_summary', 'name': 'exclusion_reasons_exclusion_scope__2025-08-29__sy6722', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[424_exclusion_reasons_primary_reason__2025-08-29__sy6722]",
+      "passed": false,
+      "detail": "AssertionError: primary_reason: actual='pool_status=inactive，当期不纳入股票池；tradable_flag=N（不可交易）', expected='pool_status_not_active'\nassert False is True\n +  where False = <built-in method get of dict object at 0x106591440>('passed')\n +    where <built-in method get of dict object at 0x106591440> = {'detail': \"primary_reason: actual='pool_status=inactive，当期不纳入股票池；tradable_flag=N（不可交易）', expected='pool_status_not_active'\", 'group': 'exclusion_summary', 'name': 'exclusion_reasons_primary_reason__2025-08-29__sy6722', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[425_exclusion_reasons_triggered_rule_codes__2025-08-29__sy6722]",
+      "passed": false,
+      "detail": "AssertionError: triggered_rule_codes: actual='R_POOL_INACTIVE;R_NOT_TRADABLE', expected='pool_status_not_active;not_tradable'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1065937c0>('passed')\n +    where <built-in method get of dict object at 0x1065937c0> = {'detail': \"triggered_rule_codes: actual='R_POOL_INACTIVE;R_NOT_TRADABLE', expected='pool_status_not_active;not_tradable'\", 'group': 'exclusion_summary', 'name': 'exclusion_reasons_triggered_rule_codes__2025-08-29__sy6722', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[426_exclusion_reasons_score_available__2025-08-29__sy6722]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[427_exclusion_reasons_return_available__2025-08-29__sy6722]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[428_exclusion_reasons_tradable_flag__2025-08-29__sy6722]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[429_exclusion_reasons_suspended_flag__2025-08-29__sy6722]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[430_exclusion_reasons_pool_status__2025-08-29__sy6722]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[431_exclusion_reasons_source_trace__2025-08-29__sy6722]",
+      "passed": false,
+      "detail": "AssertionError: source_trace: actual='universe.xlsx:stock_pool[SY6722:inactive/board=MAIN/ind=交通运输] | model_scores.json:SCORE_SNAPSHOT_2025Q3_REPLAY/v2025-08.replay | forward_returns.csv:label_status=有效(正常标签)', expected='rules:eligibility;period:2025-08-29;symbol:SY6722'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1065924c0>('passed')\n +    where <built-in method get of dict object at 0x1065924c0> = {'detail': \"source_trace: actual='universe.xlsx:stock_pool[SY6722:inactive/board=MAIN/ind=交通运输] | model_scores.json:SCORE_SNAPSHOT_2025Q3_REPLAY/v2025-08.replay | forward_returns.csv:label_status=有效(正常标签)', expected='rules:eligibility;period:2025-08-29;symbol:SY6722'\", 'group': 'source_trace', 'name': 'exclusion_reasons_source_trace__2025-08-29__sy6722', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[432_exclusion_reasons_key_present__2025-08-29__sy6777]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[433_exclusion_reasons_display_name__2025-08-29__sy6777]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[434_exclusion_reasons_exclusion_scope__2025-08-29__sy6777]",
+      "passed": false,
+      "detail": "AssertionError: exclusion_scope: actual='ic_denominator+topn_pool', expected='rank_ic_and_topn'\nassert False is True\n +  where False = <built-in method get of dict object at 0x106590580>('passed')\n +    where <built-in method get of dict object at 0x106590580> = {'detail': \"exclusion_scope: actual='ic_denominator+topn_pool', expected='rank_ic_and_topn'\", 'group': 'exclusion_summary', 'name': 'exclusion_reasons_exclusion_scope__2025-08-29__sy6777', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[435_exclusion_reasons_primary_reason__2025-08-29__sy6777]",
+      "passed": false,
+      "detail": "AssertionError: primary_reason: actual='行业 综合 在禁入名单', expected='industry_excluded'\nassert False is True\n +  where False = <built-in method get of dict object at 0x106590180>('passed')\n +    where <built-in method get of dict object at 0x106590180> = {'detail': \"primary_reason: actual='行业 综合 在禁入名单', expected='industry_excluded'\", 'group': 'exclusion_summary', 'name': 'exclusion_reasons_primary_reason__2025-08-29__sy6777', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[436_exclusion_reasons_triggered_rule_codes__2025-08-29__sy6777]",
+      "passed": false,
+      "detail": "AssertionError: triggered_rule_codes: actual='R_INDUSTRY_EXCLUDED', expected='industry_excluded'\nassert False is True\n +  where False = <built-in method get of dict object at 0x106590380>('passed')\n +    where <built-in method get of dict object at 0x106590380> = {'detail': \"triggered_rule_codes: actual='R_INDUSTRY_EXCLUDED', expected='industry_excluded'\", 'group': 'exclusion_summary', 'name': 'exclusion_reasons_triggered_rule_codes__2025-08-29__sy6777', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[437_exclusion_reasons_score_available__2025-08-29__sy6777]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[438_exclusion_reasons_return_available__2025-08-29__sy6777]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[439_exclusion_reasons_tradable_flag__2025-08-29__sy6777]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[440_exclusion_reasons_suspended_flag__2025-08-29__sy6777]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[441_exclusion_reasons_pool_status__2025-08-29__sy6777]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[442_exclusion_reasons_source_trace__2025-08-29__sy6777]",
+      "passed": false,
+      "detail": "AssertionError: source_trace: actual='universe.xlsx:stock_pool[SY6777:active/board=MAIN/ind=综合] | model_scores.json:SCORE_SNAPSHOT_2025Q3_REPLAY/v2025-08.replay | forward_returns.csv:label_status=有效(正常标签)', expected='rules:eligibility;period:2025-08-29;symbol:SY6777'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1065923c0>('passed')\n +    where <built-in method get of dict object at 0x1065923c0> = {'detail': \"source_trace: actual='universe.xlsx:stock_pool[SY6777:active/board=MAIN/ind=综合] | model_scores.json:SCORE_SNAPSHOT_2025Q3_REPLAY/v2025-08.replay | forward_returns.csv:label_status=有效(正常标签)', expected='rules:eligibility;period:2025-08-29;symbol:SY6777'\", 'group': 'source_trace', 'name': 'exclusion_reasons_source_trace__2025-08-29__sy6777', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[443_exclusion_reasons_key_present__2025-08-29__sy6999]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[444_exclusion_reasons_display_name__2025-08-29__sy6999]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[445_exclusion_reasons_exclusion_scope__2025-08-29__sy6999]",
+      "passed": false,
+      "detail": "AssertionError: exclusion_scope: actual='ic_denominator', expected='rank_ic_only'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1065935c0>('passed')\n +    where <built-in method get of dict object at 0x1065935c0> = {'detail': \"exclusion_scope: actual='ic_denominator', expected='rank_ic_only'\", 'group': 'exclusion_summary', 'name': 'exclusion_reasons_exclusion_scope__2025-08-29__sy6999', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[446_exclusion_reasons_primary_reason__2025-08-29__sy6999]",
+      "passed": false,
+      "detail": "AssertionError: primary_reason: actual='缺少 fwd_20_return 未来收益标签，不进入 IC 分母（TopN 不要求收益）', expected='missing_forward_return'\nassert False is True\n +  where False = <built-in method get of dict object at 0x106593700>('passed')\n +    where <built-in method get of dict object at 0x106593700> = {'detail': \"primary_reason: actual='缺少 fwd_20_return 未来收益标签，不进入 IC 分母（TopN 不要求收益）', expected='missing_forward_return'\", 'group': 'exclusion_summary', 'name': 'exclusion_reasons_primary_reason__2025-08-29__sy6999', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[447_exclusion_reasons_triggered_rule_codes__2025-08-29__sy6999]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[448_exclusion_reasons_score_available__2025-08-29__sy6999]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[449_exclusion_reasons_return_available__2025-08-29__sy6999]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[450_exclusion_reasons_tradable_flag__2025-08-29__sy6999]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[451_exclusion_reasons_suspended_flag__2025-08-29__sy6999]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[452_exclusion_reasons_pool_status__2025-08-29__sy6999]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[453_exclusion_reasons_source_trace__2025-08-29__sy6999]",
+      "passed": false,
+      "detail": "AssertionError: source_trace: actual='universe.xlsx:stock_pool[SY6999:active/board=MAIN/ind=有色金属] | model_scores.json:SCORE_SNAPSHOT_2025Q3_REPLAY/v2025-08.replay | forward_returns.csv:label_status=缺标签(收益窗口成交不足或未满窗口)', expected='rules:eligibility;period:2025-08-29;symbol:SY6999'\nassert False is True\n +  where False = <built-in method get of dict object at 0x106562b80>('passed')\n +    where <built-in method get of dict object at 0x106562b80> = {'detail': \"source_trace: actual='universe.xlsx:stock_pool[SY6999:active/board=MAIN/ind=有色金属] | model_scores.json:SCORE_SNAPSHOT_2025Q3_REPLAY/v2025-08.replay | forward_returns.csv:label_status=缺标签(收益窗口成交不足或未满窗口)', expected='rules:eligibility;period:2025-08-29;symbol:SY6999'\", 'group': 'source_trace', 'name': 'exclusion_reasons_source_trace__2025-08-29__sy6999', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[454_exclusion_reasons_key_present__2025-09-30__sy6088]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[455_exclusion_reasons_display_name__2025-09-30__sy6088]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[456_exclusion_reasons_exclusion_scope__2025-09-30__sy6088]",
+      "passed": false,
+      "detail": "AssertionError: exclusion_scope: actual='ic_denominator', expected='rank_ic_only'\nassert False is True\n +  where False = <built-in method get of dict object at 0x106561180>('passed')\n +    where <built-in method get of dict object at 0x106561180> = {'detail': \"exclusion_scope: actual='ic_denominator', expected='rank_ic_only'\", 'group': 'exclusion_summary', 'name': 'exclusion_reasons_exclusion_scope__2025-09-30__sy6088', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[457_exclusion_reasons_primary_reason__2025-09-30__sy6088]",
+      "passed": false,
+      "detail": "AssertionError: primary_reason: actual='缺少 fwd_20_return 未来收益标签，不进入 IC 分母（TopN 不要求收益）', expected='missing_forward_return'\nassert False is True\n +  where False = <built-in method get of dict object at 0x106562f00>('passed')\n +    where <built-in method get of dict object at 0x106562f00> = {'detail': \"primary_reason: actual='缺少 fwd_20_return 未来收益标签，不进入 IC 分母（TopN 不要求收益）', expected='missing_forward_return'\", 'group': 'exclusion_summary', 'name': 'exclusion_reasons_primary_reason__2025-09-30__sy6088', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[458_exclusion_reasons_triggered_rule_codes__2025-09-30__sy6088]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[459_exclusion_reasons_score_available__2025-09-30__sy6088]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[460_exclusion_reasons_return_available__2025-09-30__sy6088]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[461_exclusion_reasons_tradable_flag__2025-09-30__sy6088]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[462_exclusion_reasons_suspended_flag__2025-09-30__sy6088]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[463_exclusion_reasons_pool_status__2025-09-30__sy6088]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[464_exclusion_reasons_source_trace__2025-09-30__sy6088]",
+      "passed": false,
+      "detail": "AssertionError: source_trace: actual='universe.xlsx:stock_pool[SY6088:active/board=MAIN/ind=电子] | model_scores.json:SCORE_SNAPSHOT_2025Q3_REPLAY/v2025-09.replay | forward_returns.csv:label_status=缺标签(收益窗口成交不足或未满窗口)', expected='rules:eligibility;period:2025-09-30;symbol:SY6088'\nassert False is True\n +  where False = <built-in method get of dict object at 0x106560a00>('passed')\n +    where <built-in method get of dict object at 0x106560a00> = {'detail': \"source_trace: actual='universe.xlsx:stock_pool[SY6088:active/board=MAIN/ind=电子] | model_scores.json:SCORE_SNAPSHOT_2025Q3_REPLAY/v2025-09.replay | forward_returns.csv:label_status=缺标签(收益窗口成交不足或未满窗口)', expected='rules:eligibility;period:2025-09-30;symbol:SY6088'\", 'group': 'source_trace', 'name': 'exclusion_reasons_source_trace__2025-09-30__sy6088', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[465_exclusion_reasons_key_present__2025-09-30__sy6355]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[466_exclusion_reasons_display_name__2025-09-30__sy6355]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[467_exclusion_reasons_exclusion_scope__2025-09-30__sy6355]",
+      "passed": false,
+      "detail": "AssertionError: exclusion_scope: actual='ic_denominator+topn_pool', expected='rank_ic_and_topn'\nassert False is True\n +  where False = <built-in method get of dict object at 0x106563d00>('passed')\n +    where <built-in method get of dict object at 0x106563d00> = {'detail': \"exclusion_scope: actual='ic_denominator+topn_pool', expected='rank_ic_and_topn'\", 'group': 'exclusion_summary', 'name': 'exclusion_reasons_exclusion_scope__2025-09-30__sy6355', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[468_exclusion_reasons_primary_reason__2025-09-30__sy6355]",
+      "passed": false,
+      "detail": "AssertionError: primary_reason: actual='suspended_flag=Y（月末停牌）', expected='suspended'\nassert False is True\n +  where False = <built-in method get of dict object at 0x106560840>('passed')\n +    where <built-in method get of dict object at 0x106560840> = {'detail': \"primary_reason: actual='suspended_flag=Y（月末停牌）', expected='suspended'\", 'group': 'exclusion_summary', 'name': 'exclusion_reasons_primary_reason__2025-09-30__sy6355', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[469_exclusion_reasons_triggered_rule_codes__2025-09-30__sy6355]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[470_exclusion_reasons_score_available__2025-09-30__sy6355]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[471_exclusion_reasons_return_available__2025-09-30__sy6355]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[472_exclusion_reasons_tradable_flag__2025-09-30__sy6355]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[473_exclusion_reasons_suspended_flag__2025-09-30__sy6355]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[474_exclusion_reasons_pool_status__2025-09-30__sy6355]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[475_exclusion_reasons_source_trace__2025-09-30__sy6355]",
+      "passed": false,
+      "detail": "AssertionError: source_trace: actual='universe.xlsx:stock_pool[SY6355:active/board=MAIN/ind=医药生物] | model_scores.json:SCORE_SNAPSHOT_2025Q3_REPLAY/v2025-09.replay | forward_returns.csv:label_status=有效(正常标签)', expected='rules:eligibility;period:2025-09-30;symbol:SY6355'\nassert False is True\n +  where False = <built-in method get of dict object at 0x106560b40>('passed')\n +    where <built-in method get of dict object at 0x106560b40> = {'detail': \"source_trace: actual='universe.xlsx:stock_pool[SY6355:active/board=MAIN/ind=医药生物] | model_scores.json:SCORE_SNAPSHOT_2025Q3_REPLAY/v2025-09.replay | forward_returns.csv:label_status=有效(正常标签)', expected='rules:eligibility;period:2025-09-30;symbol:SY6355'\", 'group': 'source_trace', 'name': 'exclusion_reasons_source_trace__2025-09-30__sy6355', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[476_exclusion_reasons_key_present__2025-09-30__sy6420]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[477_exclusion_reasons_display_name__2025-09-30__sy6420]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[478_exclusion_reasons_exclusion_scope__2025-09-30__sy6420]",
+      "passed": false,
+      "detail": "AssertionError: exclusion_scope: actual='model_ic_denominator+topn_pool', expected='model_rank_ic_and_topn'\nassert False is True\n +  where False = <built-in method get of dict object at 0x106562580>('passed')\n +    where <built-in method get of dict object at 0x106562580> = {'detail': \"exclusion_scope: actual='model_ic_denominator+topn_pool', expected='model_rank_ic_and_topn'\", 'group': 'exclusion_summary', 'name': 'exclusion_reasons_exclusion_scope__2025-09-30__sy6420', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[479_exclusion_reasons_primary_reason__2025-09-30__sy6420]",
+      "passed": false,
+      "detail": "AssertionError: primary_reason: actual='缺少 model_score 快照，不进入 model IC 分母与 TopN 候选（baseline_score 可用）', expected='missing_model_score'\nassert False is True\n +  where False = <built-in method get of dict object at 0x106560f80>('passed')\n +    where <built-in method get of dict object at 0x106560f80> = {'detail': \"primary_reason: actual='缺少 model_score 快照，不进入 model IC 分母与 TopN 候选（baseline_score 可用）', expected='missing_model_score'\", 'group': 'exclusion_summary', 'name': 'exclusion_reasons_primary_reason__2025-09-30__sy6420', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[480_exclusion_reasons_triggered_rule_codes__2025-09-30__sy6420]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[481_exclusion_reasons_score_available__2025-09-30__sy6420]",
+      "passed": false,
+      "detail": "AssertionError: score_available: actual='Y', expected='N'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1065629c0>('passed')\n +    where <built-in method get of dict object at 0x1065629c0> = {'detail': \"score_available: actual='Y', expected='N'\", 'group': 'exclusion_summary', 'name': 'exclusion_reasons_score_available__2025-09-30__sy6420', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[482_exclusion_reasons_return_available__2025-09-30__sy6420]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[483_exclusion_reasons_tradable_flag__2025-09-30__sy6420]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[484_exclusion_reasons_suspended_flag__2025-09-30__sy6420]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[485_exclusion_reasons_pool_status__2025-09-30__sy6420]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[486_exclusion_reasons_source_trace__2025-09-30__sy6420]",
+      "passed": false,
+      "detail": "AssertionError: source_trace: actual='universe.xlsx:stock_pool[SY6420:active/board=MAIN/ind=食品饮料] | model_scores.json:SCORE_SNAPSHOT_2025Q3_REPLAY/v2025-09.replay | forward_returns.csv:label_status=有效(正常标签)', expected='rules:eligibility;period:2025-09-30;symbol:SY6420'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1065623c0>('passed')\n +    where <built-in method get of dict object at 0x1065623c0> = {'detail': \"source_trace: actual='universe.xlsx:stock_pool[SY6420:active/board=MAIN/ind=食品饮料] | model_scores.json:SCORE_SNAPSHOT_2025Q3_REPLAY/v2025-09.replay | forward_returns.csv:label_status=有效(正常标签)', expected='rules:eligibility;period:2025-09-30;symbol:SY6420'\", 'group': 'source_trace', 'name': 'exclusion_reasons_source_trace__2025-09-30__sy6420', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[487_exclusion_reasons_key_present__2025-09-30__sy6501]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[488_exclusion_reasons_display_name__2025-09-30__sy6501]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[489_exclusion_reasons_exclusion_scope__2025-09-30__sy6501]",
+      "passed": false,
+      "detail": "AssertionError: exclusion_scope: actual='ic_denominator+topn_pool', expected='rank_ic_and_topn'\nassert False is True\n +  where False = <built-in method get of dict object at 0x106563cc0>('passed')\n +    where <built-in method get of dict object at 0x106563cc0> = {'detail': \"exclusion_scope: actual='ic_denominator+topn_pool', expected='rank_ic_and_topn'\", 'group': 'exclusion_summary', 'name': 'exclusion_reasons_exclusion_scope__2025-09-30__sy6501', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[490_exclusion_reasons_primary_reason__2025-09-30__sy6501]",
+      "passed": false,
+      "detail": "AssertionError: primary_reason: actual='pool_status=watch，仅作数据质量风险记录，不进入 IC 分母或 TopN 候选', expected='pool_status_not_active'\nassert False is True\n +  where False = <built-in method get of dict object at 0x10655db40>('passed')\n +    where <built-in method get of dict object at 0x10655db40> = {'detail': \"primary_reason: actual='pool_status=watch，仅作数据质量风险记录，不进入 IC 分母或 TopN 候选', expected='pool_status_not_active'\", 'group': 'exclusion_summary', 'name': 'exclusion_reasons_primary_reason__2025-09-30__sy6501', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[491_exclusion_reasons_triggered_rule_codes__2025-09-30__sy6501]",
+      "passed": false,
+      "detail": "AssertionError: triggered_rule_codes: actual='R_POOL_WATCH', expected='pool_status_not_active'\nassert False is True\n +  where False = <built-in method get of dict object at 0x10655d480>('passed')\n +    where <built-in method get of dict object at 0x10655d480> = {'detail': \"triggered_rule_codes: actual='R_POOL_WATCH', expected='pool_status_not_active'\", 'group': 'exclusion_summary', 'name': 'exclusion_reasons_triggered_rule_codes__2025-09-30__sy6501', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[492_exclusion_reasons_score_available__2025-09-30__sy6501]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[493_exclusion_reasons_return_available__2025-09-30__sy6501]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[494_exclusion_reasons_tradable_flag__2025-09-30__sy6501]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[495_exclusion_reasons_suspended_flag__2025-09-30__sy6501]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[496_exclusion_reasons_pool_status__2025-09-30__sy6501]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[497_exclusion_reasons_source_trace__2025-09-30__sy6501]",
+      "passed": false,
+      "detail": "AssertionError: source_trace: actual='universe.xlsx:stock_pool[SY6501:watch/board=MAIN/ind=公用事业] | model_scores.json:SCORE_SNAPSHOT_2025Q3_REPLAY/v2025-09.replay | forward_returns.csv:label_status=有效(正常标签)', expected='rules:eligibility;period:2025-09-30;symbol:SY6501'\nassert False is True\n +  where False = <built-in method get of dict object at 0x10655ca00>('passed')\n +    where <built-in method get of dict object at 0x10655ca00> = {'detail': \"source_trace: actual='universe.xlsx:stock_pool[SY6501:watch/board=MAIN/ind=公用事业] | model_scores.json:SCORE_SNAPSHOT_2025Q3_REPLAY/v2025-09.replay | forward_returns.csv:label_status=有效(正常标签)', expected='rules:eligibility;period:2025-09-30;symbol:SY6501'\", 'group': 'source_trace', 'name': 'exclusion_reasons_source_trace__2025-09-30__sy6501', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[498_exclusion_reasons_key_present__2025-09-30__sy6722]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[499_exclusion_reasons_display_name__2025-09-30__sy6722]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[500_exclusion_reasons_exclusion_scope__2025-09-30__sy6722]",
+      "passed": false,
+      "detail": "AssertionError: exclusion_scope: actual='ic_denominator+topn_pool', expected='rank_ic_and_topn'\nassert False is True\n +  where False = <built-in method get of dict object at 0x10655f6c0>('passed')\n +    where <built-in method get of dict object at 0x10655f6c0> = {'detail': \"exclusion_scope: actual='ic_denominator+topn_pool', expected='rank_ic_and_topn'\", 'group': 'exclusion_summary', 'name': 'exclusion_reasons_exclusion_scope__2025-09-30__sy6722', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[501_exclusion_reasons_primary_reason__2025-09-30__sy6722]",
+      "passed": false,
+      "detail": "AssertionError: primary_reason: actual='pool_status=inactive，当期不纳入股票池；tradable_flag=N（不可交易）', expected='pool_status_not_active'\nassert False is True\n +  where False = <built-in method get of dict object at 0x10655f680>('passed')\n +    where <built-in method get of dict object at 0x10655f680> = {'detail': \"primary_reason: actual='pool_status=inactive，当期不纳入股票池；tradable_flag=N（不可交易）', expected='pool_status_not_active'\", 'group': 'exclusion_summary', 'name': 'exclusion_reasons_primary_reason__2025-09-30__sy6722', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[502_exclusion_reasons_triggered_rule_codes__2025-09-30__sy6722]",
+      "passed": false,
+      "detail": "AssertionError: triggered_rule_codes: actual='R_POOL_INACTIVE;R_NOT_TRADABLE', expected='pool_status_not_active;not_tradable'\nassert False is True\n +  where False = <built-in method get of dict object at 0x10655fa40>('passed')\n +    where <built-in method get of dict object at 0x10655fa40> = {'detail': \"triggered_rule_codes: actual='R_POOL_INACTIVE;R_NOT_TRADABLE', expected='pool_status_not_active;not_tradable'\", 'group': 'exclusion_summary', 'name': 'exclusion_reasons_triggered_rule_codes__2025-09-30__sy6722', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[503_exclusion_reasons_score_available__2025-09-30__sy6722]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[504_exclusion_reasons_return_available__2025-09-30__sy6722]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[505_exclusion_reasons_tradable_flag__2025-09-30__sy6722]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[506_exclusion_reasons_suspended_flag__2025-09-30__sy6722]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[507_exclusion_reasons_pool_status__2025-09-30__sy6722]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[508_exclusion_reasons_source_trace__2025-09-30__sy6722]",
+      "passed": false,
+      "detail": "AssertionError: source_trace: actual='universe.xlsx:stock_pool[SY6722:inactive/board=MAIN/ind=交通运输] | model_scores.json:SCORE_SNAPSHOT_2025Q3_REPLAY/v2025-09.replay | forward_returns.csv:label_status=有效(正常标签)', expected='rules:eligibility;period:2025-09-30;symbol:SY6722'\nassert False is True\n +  where False = <built-in method get of dict object at 0x10655ca80>('passed')\n +    where <built-in method get of dict object at 0x10655ca80> = {'detail': \"source_trace: actual='universe.xlsx:stock_pool[SY6722:inactive/board=MAIN/ind=交通运输] | model_scores.json:SCORE_SNAPSHOT_2025Q3_REPLAY/v2025-09.replay | forward_returns.csv:label_status=有效(正常标签)', expected='rules:eligibility;period:2025-09-30;symbol:SY6722'\", 'group': 'source_trace', 'name': 'exclusion_reasons_source_trace__2025-09-30__sy6722', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[509_exclusion_reasons_key_present__2025-09-30__sy6777]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[510_exclusion_reasons_display_name__2025-09-30__sy6777]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[511_exclusion_reasons_exclusion_scope__2025-09-30__sy6777]",
+      "passed": false,
+      "detail": "AssertionError: exclusion_scope: actual='ic_denominator+topn_pool', expected='rank_ic_and_topn'\nassert False is True\n +  where False = <built-in method get of dict object at 0x10655c780>('passed')\n +    where <built-in method get of dict object at 0x10655c780> = {'detail': \"exclusion_scope: actual='ic_denominator+topn_pool', expected='rank_ic_and_topn'\", 'group': 'exclusion_summary', 'name': 'exclusion_reasons_exclusion_scope__2025-09-30__sy6777', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[512_exclusion_reasons_primary_reason__2025-09-30__sy6777]",
+      "passed": false,
+      "detail": "AssertionError: primary_reason: actual='行业 综合 在禁入名单', expected='industry_excluded'\nassert False is True\n +  where False = <built-in method get of dict object at 0x10655d400>('passed')\n +    where <built-in method get of dict object at 0x10655d400> = {'detail': \"primary_reason: actual='行业 综合 在禁入名单', expected='industry_excluded'\", 'group': 'exclusion_summary', 'name': 'exclusion_reasons_primary_reason__2025-09-30__sy6777', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[513_exclusion_reasons_triggered_rule_codes__2025-09-30__sy6777]",
+      "passed": false,
+      "detail": "AssertionError: triggered_rule_codes: actual='R_INDUSTRY_EXCLUDED', expected='industry_excluded'\nassert False is True\n +  where False = <built-in method get of dict object at 0x10655eec0>('passed')\n +    where <built-in method get of dict object at 0x10655eec0> = {'detail': \"triggered_rule_codes: actual='R_INDUSTRY_EXCLUDED', expected='industry_excluded'\", 'group': 'exclusion_summary', 'name': 'exclusion_reasons_triggered_rule_codes__2025-09-30__sy6777', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[514_exclusion_reasons_score_available__2025-09-30__sy6777]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[515_exclusion_reasons_return_available__2025-09-30__sy6777]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[516_exclusion_reasons_tradable_flag__2025-09-30__sy6777]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[517_exclusion_reasons_suspended_flag__2025-09-30__sy6777]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[518_exclusion_reasons_pool_status__2025-09-30__sy6777]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[519_exclusion_reasons_source_trace__2025-09-30__sy6777]",
+      "passed": false,
+      "detail": "AssertionError: source_trace: actual='universe.xlsx:stock_pool[SY6777:active/board=MAIN/ind=综合] | model_scores.json:SCORE_SNAPSHOT_2025Q3_REPLAY/v2025-09.replay | forward_returns.csv:label_status=有效(正常标签)', expected='rules:eligibility;period:2025-09-30;symbol:SY6777'\nassert False is True\n +  where False = <built-in method get of dict object at 0x10655cd00>('passed')\n +    where <built-in method get of dict object at 0x10655cd00> = {'detail': \"source_trace: actual='universe.xlsx:stock_pool[SY6777:active/board=MAIN/ind=综合] | model_scores.json:SCORE_SNAPSHOT_2025Q3_REPLAY/v2025-09.replay | forward_returns.csv:label_status=有效(正常标签)', expected='rules:eligibility;period:2025-09-30;symbol:SY6777'\", 'group': 'source_trace', 'name': 'exclusion_reasons_source_trace__2025-09-30__sy6777', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[520_sheet_present__summary]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[521_summary_columns_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[522_summary_row_count]",
+      "passed": false,
+      "detail": "AssertionError: actual=39 expected=20\nassert False is True\n +  where False = <built-in method get of dict object at 0x1065de2c0>('passed')\n +    where <built-in method get of dict object at 0x1065de2c0> = {'detail': 'actual=39 expected=20', 'group': 'output_contract', 'name': 'summary_row_count', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[523_summary_key_present__rank_ic__test_period_count]",
+      "passed": false,
+      "detail": "AssertionError: ('rank_ic', 'test_period_count')\nassert False is True\n +  where False = <built-in method get of dict object at 0x1065dfac0>('passed')\n +    where <built-in method get of dict object at 0x1065dfac0> = {'detail': \"('rank_ic', 'test_period_count')\", 'group': 'exclusion_summary', 'name': 'summary_key_present__rank_ic__test_period_count', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[524_summary_key_present__rank_ic__baseline_observation_count]",
+      "passed": false,
+      "detail": "AssertionError: ('rank_ic', 'baseline_observation_count')\nassert False is True\n +  where False = <built-in method get of dict object at 0x10655c880>('passed')\n +    where <built-in method get of dict object at 0x10655c880> = {'detail': \"('rank_ic', 'baseline_observation_count')\", 'group': 'exclusion_summary', 'name': 'summary_key_present__rank_ic__baseline_observation_count', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[525_summary_key_present__rank_ic__model_observation_count]",
+      "passed": false,
+      "detail": "AssertionError: ('rank_ic', 'model_observation_count')\nassert False is True\n +  where False = <built-in method get of dict object at 0x10655c940>('passed')\n +    where <built-in method get of dict object at 0x10655c940> = {'detail': \"('rank_ic', 'model_observation_count')\", 'group': 'exclusion_summary', 'name': 'summary_key_present__rank_ic__model_observation_count', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[526_summary_key_present__rank_ic__baseline_mean_rank_ic]",
+      "passed": false,
+      "detail": "AssertionError: ('rank_ic', 'baseline_mean_rank_ic')\nassert False is True\n +  where False = <built-in method get of dict object at 0x10655d700>('passed')\n +    where <built-in method get of dict object at 0x10655d700> = {'detail': \"('rank_ic', 'baseline_mean_rank_ic')\", 'group': 'exclusion_summary', 'name': 'summary_key_present__rank_ic__baseline_mean_rank_ic', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[527_summary_key_present__rank_ic__model_mean_rank_ic]",
+      "passed": false,
+      "detail": "AssertionError: ('rank_ic', 'model_mean_rank_ic')\nassert False is True\n +  where False = <built-in method get of dict object at 0x10655d7c0>('passed')\n +    where <built-in method get of dict object at 0x10655d7c0> = {'detail': \"('rank_ic', 'model_mean_rank_ic')\", 'group': 'exclusion_summary', 'name': 'summary_key_present__rank_ic__model_mean_rank_ic', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[528_summary_key_present__rank_ic__baseline_rank_ic_sample_std]",
+      "passed": false,
+      "detail": "AssertionError: ('rank_ic', 'baseline_rank_ic_sample_std')\nassert False is True\n +  where False = <built-in method get of dict object at 0x10655d4c0>('passed')\n +    where <built-in method get of dict object at 0x10655d4c0> = {'detail': \"('rank_ic', 'baseline_rank_ic_sample_std')\", 'group': 'exclusion_summary', 'name': 'summary_key_present__rank_ic__baseline_rank_ic_sample_std', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[529_summary_key_present__rank_ic__model_rank_ic_sample_std]",
+      "passed": false,
+      "detail": "AssertionError: ('rank_ic', 'model_rank_ic_sample_std')\nassert False is True\n +  where False = <built-in method get of dict object at 0x106589000>('passed')\n +    where <built-in method get of dict object at 0x106589000> = {'detail': \"('rank_ic', 'model_rank_ic_sample_std')\", 'group': 'exclusion_summary', 'name': 'summary_key_present__rank_ic__model_rank_ic_sample_std', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[530_summary_key_present__rank_ic__baseline_icir]",
+      "passed": false,
+      "detail": "AssertionError: ('rank_ic', 'baseline_icir')\nassert False is True\n +  where False = <built-in method get of dict object at 0x1065888c0>('passed')\n +    where <built-in method get of dict object at 0x1065888c0> = {'detail': \"('rank_ic', 'baseline_icir')\", 'group': 'exclusion_summary', 'name': 'summary_key_present__rank_ic__baseline_icir', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[531_summary_key_present__rank_ic__model_icir]",
+      "passed": false,
+      "detail": "AssertionError: ('rank_ic', 'model_icir')\nassert False is True\n +  where False = <built-in method get of dict object at 0x106588640>('passed')\n +    where <built-in method get of dict object at 0x106588640> = {'detail': \"('rank_ic', 'model_icir')\", 'group': 'exclusion_summary', 'name': 'summary_key_present__rank_ic__model_icir', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[532_summary_key_present__rank_ic__baseline_positive_ic_ratio]",
+      "passed": false,
+      "detail": "AssertionError: ('rank_ic', 'baseline_positive_ic_ratio')\nassert False is True\n +  where False = <built-in method get of dict object at 0x106589dc0>('passed')\n +    where <built-in method get of dict object at 0x106589dc0> = {'detail': \"('rank_ic', 'baseline_positive_ic_ratio')\", 'group': 'exclusion_summary', 'name': 'summary_key_present__rank_ic__baseline_positive_ic_ratio', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[533_summary_key_present__rank_ic__model_positive_ic_ratio]",
+      "passed": false,
+      "detail": "AssertionError: ('rank_ic', 'model_positive_ic_ratio')\nassert False is True\n +  where False = <built-in method get of dict object at 0x10658a380>('passed')\n +    where <built-in method get of dict object at 0x10658a380> = {'detail': \"('rank_ic', 'model_positive_ic_ratio')\", 'group': 'exclusion_summary', 'name': 'summary_key_present__rank_ic__model_positive_ic_ratio', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[534_summary_key_present__topn__topn_rows_total]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[535_summary_metric_value__topn__topn_rows_total]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[536_summary_count__topn__topn_rows_total]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[537_summary_note__topn__topn_rows_total]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[538_summary_key_present__exclusion_reason__industry_excluded]",
+      "passed": false,
+      "detail": "AssertionError: ('exclusion_reason', 'industry_excluded')\nassert False is True\n +  where False = <built-in method get of dict object at 0x10658b8c0>('passed')\n +    where <built-in method get of dict object at 0x10658b8c0> = {'detail': \"('exclusion_reason', 'industry_excluded')\", 'group': 'exclusion_summary', 'name': 'summary_key_present__exclusion_reason__industry_excluded', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[539_summary_key_present__exclusion_reason__missing_forward_return]",
+      "passed": false,
+      "detail": "AssertionError: ('exclusion_reason', 'missing_forward_return')\nassert False is True\n +  where False = <built-in method get of dict object at 0x1065898c0>('passed')\n +    where <built-in method get of dict object at 0x1065898c0> = {'detail': \"('exclusion_reason', 'missing_forward_return')\", 'group': 'exclusion_summary', 'name': 'summary_key_present__exclusion_reason__missing_forward_return', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[540_summary_key_present__exclusion_reason__missing_model_score]",
+      "passed": false,
+      "detail": "AssertionError: ('exclusion_reason', 'missing_model_score')\nassert False is True\n +  where False = <built-in method get of dict object at 0x106588680>('passed')\n +    where <built-in method get of dict object at 0x106588680> = {'detail': \"('exclusion_reason', 'missing_model_score')\", 'group': 'exclusion_summary', 'name': 'summary_key_present__exclusion_reason__missing_model_score', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[541_summary_key_present__exclusion_reason__pool_status_not_active]",
+      "passed": false,
+      "detail": "AssertionError: ('exclusion_reason', 'pool_status_not_active')\nassert False is True\n +  where False = <built-in method get of dict object at 0x10658b9c0>('passed')\n +    where <built-in method get of dict object at 0x10658b9c0> = {'detail': \"('exclusion_reason', 'pool_status_not_active')\", 'group': 'exclusion_summary', 'name': 'summary_key_present__exclusion_reason__pool_status_not_active', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[542_summary_key_present__exclusion_reason__suspended]",
+      "passed": false,
+      "detail": "AssertionError: ('exclusion_reason', 'suspended')\nassert False is True\n +  where False = <built-in method get of dict object at 0x106589040>('passed')\n +    where <built-in method get of dict object at 0x106589040> = {'detail': \"('exclusion_reason', 'suspended')\", 'group': 'exclusion_summary', 'name': 'summary_key_present__exclusion_reason__suspended', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[543_summary_key_present__exclusion_scope__model_rank_ic_and_topn]",
+      "passed": false,
+      "detail": "AssertionError: ('exclusion_scope', 'model_rank_ic_and_topn')\nassert False is True\n +  where False = <built-in method get of dict object at 0x105b89d00>('passed')\n +    where <built-in method get of dict object at 0x105b89d00> = {'detail': \"('exclusion_scope', 'model_rank_ic_and_topn')\", 'group': 'exclusion_summary', 'name': 'summary_key_present__exclusion_scope__model_rank_ic_and_topn', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[544_summary_key_present__exclusion_scope__rank_ic_and_topn]",
+      "passed": false,
+      "detail": "AssertionError: ('exclusion_scope', 'rank_ic_and_topn')\nassert False is True\n +  where False = <built-in method get of dict object at 0x105bb1540>('passed')\n +    where <built-in method get of dict object at 0x105bb1540> = {'detail': \"('exclusion_scope', 'rank_ic_and_topn')\", 'group': 'exclusion_summary', 'name': 'summary_key_present__exclusion_scope__rank_ic_and_topn', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[545_summary_key_present__exclusion_scope__rank_ic_only]",
+      "passed": false,
+      "detail": "AssertionError: ('exclusion_scope', 'rank_ic_only')\nassert False is True\n +  where False = <built-in method get of dict object at 0x105b86f40>('passed')\n +    where <built-in method get of dict object at 0x105b86f40> = {'detail': \"('exclusion_scope', 'rank_ic_only')\", 'group': 'exclusion_summary', 'name': 'summary_key_present__exclusion_scope__rank_ic_only', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[546_summary_unexpected_key__coverage__baseline_valid_ic_denominator_total]",
+      "passed": false,
+      "detail": "AssertionError: ('coverage', 'baseline_valid_ic_denominator_total')\nassert False is True\n +  where False = <built-in method get of dict object at 0x10655ce80>('passed')\n +    where <built-in method get of dict object at 0x10655ce80> = {'detail': \"('coverage', 'baseline_valid_ic_denominator_total')\", 'group': 'output_contract', 'name': 'summary_unexpected_key__coverage__baseline_valid_ic_denominator_total', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[547_summary_unexpected_key__coverage__baseline_valid_period_count]",
+      "passed": false,
+      "detail": "AssertionError: ('coverage', 'baseline_valid_period_count')\nassert False is True\n +  where False = <built-in method get of dict object at 0x10655cdc0>('passed')\n +    where <built-in method get of dict object at 0x10655cdc0> = {'detail': \"('coverage', 'baseline_valid_period_count')\", 'group': 'output_contract', 'name': 'summary_unexpected_key__coverage__baseline_valid_period_count', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[548_summary_unexpected_key__coverage__model_valid_ic_denominator_total]",
+      "passed": false,
+      "detail": "AssertionError: ('coverage', 'model_valid_ic_denominator_total')\nassert False is True\n +  where False = <built-in method get of dict object at 0x10655cec0>('passed')\n +    where <built-in method get of dict object at 0x10655cec0> = {'detail': \"('coverage', 'model_valid_ic_denominator_total')\", 'group': 'output_contract', 'name': 'summary_unexpected_key__coverage__model_valid_ic_denominator_total', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[549_summary_unexpected_key__coverage__model_valid_period_count]",
+      "passed": false,
+      "detail": "AssertionError: ('coverage', 'model_valid_period_count')\nassert False is True\n +  where False = <built-in method get of dict object at 0x10655d440>('passed')\n +    where <built-in method get of dict object at 0x10655d440> = {'detail': \"('coverage', 'model_valid_period_count')\", 'group': 'output_contract', 'name': 'summary_unexpected_key__coverage__model_valid_period_count', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[550_summary_unexpected_key__coverage__test_period_count]",
+      "passed": false,
+      "detail": "AssertionError: ('coverage', 'test_period_count')\nassert False is True\n +  where False = <built-in method get of dict object at 0x10655d680>('passed')\n +    where <built-in method get of dict object at 0x10655d680> = {'detail': \"('coverage', 'test_period_count')\", 'group': 'output_contract', 'name': 'summary_unexpected_key__coverage__test_period_count', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[551_summary_unexpected_key__coverage__test_period_list]",
+      "passed": false,
+      "detail": "AssertionError: ('coverage', 'test_period_list')\nassert False is True\n +  where False = <built-in method get of dict object at 0x10655d780>('passed')\n +    where <built-in method get of dict object at 0x10655d780> = {'detail': \"('coverage', 'test_period_list')\", 'group': 'output_contract', 'name': 'summary_unexpected_key__coverage__test_period_list', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[552_summary_unexpected_key__data_quality_note__baseline_score_missing_records]",
+      "passed": false,
+      "detail": "AssertionError: ('data_quality_note', 'baseline_score_missing_records')\nassert False is True\n +  where False = <built-in method get of dict object at 0x10655d880>('passed')\n +    where <built-in method get of dict object at 0x10655d880> = {'detail': \"('data_quality_note', 'baseline_score_missing_records')\", 'group': 'output_contract', 'name': 'summary_unexpected_key__data_quality_note__baseline_score_missing_records', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[553_summary_unexpected_key__data_quality_note__factor_exposure_gap_records]",
+      "passed": false,
+      "detail": "AssertionError: ('data_quality_note', 'factor_exposure_gap_records')\nassert False is True\n +  where False = <built-in method get of dict object at 0x10655d980>('passed')\n +    where <built-in method get of dict object at 0x10655d980> = {'detail': \"('data_quality_note', 'factor_exposure_gap_records')\", 'group': 'output_contract', 'name': 'summary_unexpected_key__data_quality_note__factor_exposure_gap_records', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[554_summary_unexpected_key__data_quality_note__model_score_snapshot_gap_records]",
+      "passed": false,
+      "detail": "AssertionError: ('data_quality_note', 'model_score_snapshot_gap_records')\nassert False is True\n +  where False = <built-in method get of dict object at 0x10655dac0>('passed')\n +    where <built-in method get of dict object at 0x10655dac0> = {'detail': \"('data_quality_note', 'model_score_snapshot_gap_records')\", 'group': 'output_contract', 'name': 'summary_unexpected_key__data_quality_note__model_score_snapshot_gap_records', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[555_summary_unexpected_key__data_quality_note__suspended_records]",
+      "passed": false,
+      "detail": "AssertionError: ('data_quality_note', 'suspended_records')\nassert False is True\n +  where False = <built-in method get of dict object at 0x10655dbc0>('passed')\n +    where <built-in method get of dict object at 0x10655dbc0> = {'detail': \"('data_quality_note', 'suspended_records')\", 'group': 'output_contract', 'name': 'summary_unexpected_key__data_quality_note__suspended_records', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[556_summary_unexpected_key__data_quality_note__watch_pool_records]",
+      "passed": false,
+      "detail": "AssertionError: ('data_quality_note', 'watch_pool_records')\nassert False is True\n +  where False = <built-in method get of dict object at 0x10655dcc0>('passed')\n +    where <built-in method get of dict object at 0x10655dcc0> = {'detail': \"('data_quality_note', 'watch_pool_records')\", 'group': 'output_contract', 'name': 'summary_unexpected_key__data_quality_note__watch_pool_records', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[557_summary_unexpected_key__exclusion_reason__r_industry_excluded\\uff5c\\u884c\\u4e1a_\\u7efc\\u5408_\\u5728\\u7981\\u5165\\u540d\\u5355]",
+      "passed": false,
+      "detail": "AssertionError: ('exclusion_reason', 'r_industry_excluded｜行业_综合_在禁入名单')\nassert False is True\n +  where False = <built-in method get of dict object at 0x10655dd40>('passed')\n +    where <built-in method get of dict object at 0x10655dd40> = {'detail': \"('exclusion_reason', 'r_industry_excluded｜行业_综合_在禁入名单')\", 'group': 'output_contract', 'name': 'summary_unexpected_key__exclusion_reason__r_industry_excluded｜行业_综合_在禁入名单', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[558_summary_unexpected_key__exclusion_reason__r_missing_forward_return\\uff5c\\u7f3a\\u5c11_fwd_20_return_\\u672a\\u6765\\u6536\\u76ca\\u6807\\u7b7e,\\u4e0d\\u8fdb\\u5165_ic_\\u5206\\u6bcd\\uff08topn_\\u4e0d\\u8981\\u6c42\\u6536\\u76ca\\uff09]",
+      "passed": false,
+      "detail": "AssertionError: ('exclusion_reason', 'r_missing_forward_return｜缺少_fwd_20_return_未来收益标签,不进入_ic_分母（topn_不要求收益）')\nassert False is True\n +  where False = <built-in method get of dict object at 0x10655d940>('passed')\n +    where <built-in method get of dict object at 0x10655d940> = {'detail': \"('exclusion_reason', 'r_missing_forward_return｜缺少_fwd_20_return_未来收益标签,不进入_ic_分母（topn_不要求收益）')\", 'group': 'output_contract', 'name': 'summary_unexpected_key__exclusion_reason__r_missing_forward_return｜缺少_fwd_20_return_未来收益标签,不进入_ic_分母（topn_不要求收益）', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[559_summary_unexpected_key__exclusion_reason__r_missing_model_score\\uff5c\\u7f3a\\u5c11_model_score_\\u5feb\\u7167,\\u4e0d\\u8fdb\\u5165_model_ic_\\u5206\\u6bcd\\u4e0e_topn_\\u5019\\u9009\\uff08baseline_score_\\u53ef\\u7528\\uff09]",
+      "passed": false,
+      "detail": "AssertionError: ('exclusion_reason', 'r_missing_model_score｜缺少_model_score_快照,不进入_model_ic_分母与_topn_候选（baseline_score_可用）')\nassert False is True\n +  where False = <built-in method get of dict object at 0x10655e800>('passed')\n +    where <built-in method get of dict object at 0x10655e800> = {'detail': \"('exclusion_reason', 'r_missing_model_score｜缺少_model_score_快照,不进入_model_ic_分母与_topn_候选（baseline_score_可用）')\", 'group': 'output_contract', 'name': 'summary_unexpected_key__exclusion_reason__r_missing_model_score｜缺少_model_score_快照,不进入_model_ic_分母与_topn_候选（baseline_score_可用）', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[560_summary_unexpected_key__exclusion_reason__r_pool_inactive;r_not_tradable\\uff5cpool_status=inactive,\\u5f53\\u671f\\u4e0d\\u7eb3\\u5165\\u80a1\\u7968\\u6c60;tradable_flag=n\\uff08\\u4e0d\\u53ef\\u4ea4\\u6613\\uff09]",
+      "passed": false,
+      "detail": "AssertionError: ('exclusion_reason', 'r_pool_inactive;r_not_tradable｜pool_status=inactive,当期不纳入股票池;tradable_flag=n（不可交易）')\nassert False is True\n +  where False = <built-in method get of dict object at 0x10655ea80>('passed')\n +    where <built-in method get of dict object at 0x10655ea80> = {'detail': \"('exclusion_reason', 'r_pool_inactive;r_not_tradable｜pool_status=inactive,当期不纳入股票池;tradable_flag=n（不可交易）')\", 'group': 'output_contract', 'name': 'summary_unexpected_key__exclusion_reason__r_pool_inactive;r_not_tradable｜pool_status=inactive,当期不纳入股票池;tradable_flag=n（不可交易）', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[561_summary_unexpected_key__exclusion_reason__r_pool_watch\\uff5cpool_status=watch,\\u4ec5\\u4f5c\\u6570\\u636e\\u8d28\\u91cf\\u98ce\\u9669\\u8bb0\\u5f55,\\u4e0d\\u8fdb\\u5165_ic_\\u5206\\u6bcd\\u6216_topn_\\u5019\\u9009]",
+      "passed": false,
+      "detail": "AssertionError: ('exclusion_reason', 'r_pool_watch｜pool_status=watch,仅作数据质量风险记录,不进入_ic_分母或_topn_候选')\nassert False is True\n +  where False = <built-in method get of dict object at 0x10655e5c0>('passed')\n +    where <built-in method get of dict object at 0x10655e5c0> = {'detail': \"('exclusion_reason', 'r_pool_watch｜pool_status=watch,仅作数据质量风险记录,不进入_ic_分母或_topn_候选')\", 'group': 'output_contract', 'name': 'summary_unexpected_key__exclusion_reason__r_pool_watch｜pool_status=watch,仅作数据质量风险记录,不进入_ic_分母或_topn_候选', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[562_summary_unexpected_key__exclusion_reason__r_suspended\\uff5csuspended_flag=y\\uff08\\u6708\\u672b\\u505c\\u724c\\uff09]",
+      "passed": false,
+      "detail": "AssertionError: ('exclusion_reason', 'r_suspended｜suspended_flag=y（月末停牌）')\nassert False is True\n +  where False = <built-in method get of dict object at 0x10655d580>('passed')\n +    where <built-in method get of dict object at 0x10655d580> = {'detail': \"('exclusion_reason', 'r_suspended｜suspended_flag=y（月末停牌）')\", 'group': 'output_contract', 'name': 'summary_unexpected_key__exclusion_reason__r_suspended｜suspended_flag=y（月末停牌）', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[563_summary_unexpected_key__exclusion_scope__ic_denominator]",
+      "passed": false,
+      "detail": "AssertionError: ('exclusion_scope', 'ic_denominator')\nassert False is True\n +  where False = <built-in method get of dict object at 0x10655ee40>('passed')\n +    where <built-in method get of dict object at 0x10655ee40> = {'detail': \"('exclusion_scope', 'ic_denominator')\", 'group': 'output_contract', 'name': 'summary_unexpected_key__exclusion_scope__ic_denominator', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[564_summary_unexpected_key__exclusion_scope__ic_denominator+topn_pool]",
+      "passed": false,
+      "detail": "AssertionError: ('exclusion_scope', 'ic_denominator+topn_pool')\nassert False is True\n +  where False = <built-in method get of dict object at 0x10655e900>('passed')\n +    where <built-in method get of dict object at 0x10655e900> = {'detail': \"('exclusion_scope', 'ic_denominator+topn_pool')\", 'group': 'output_contract', 'name': 'summary_unexpected_key__exclusion_scope__ic_denominator+topn_pool', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[565_summary_unexpected_key__exclusion_scope__model_ic_denominator+topn_pool]",
+      "passed": false,
+      "detail": "AssertionError: ('exclusion_scope', 'model_ic_denominator+topn_pool')\nassert False is True\n +  where False = <built-in method get of dict object at 0x10655ed80>('passed')\n +    where <built-in method get of dict object at 0x10655ed80> = {'detail': \"('exclusion_scope', 'model_ic_denominator+topn_pool')\", 'group': 'output_contract', 'name': 'summary_unexpected_key__exclusion_scope__model_ic_denominator+topn_pool', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[566_summary_unexpected_key__exclusion_total__exclusion_record_count]",
+      "passed": false,
+      "detail": "AssertionError: ('exclusion_total', 'exclusion_record_count')\nassert False is True\n +  where False = <built-in method get of dict object at 0x10655ec80>('passed')\n +    where <built-in method get of dict object at 0x10655ec80> = {'detail': \"('exclusion_total', 'exclusion_record_count')\", 'group': 'output_contract', 'name': 'summary_unexpected_key__exclusion_total__exclusion_record_count', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[567_summary_unexpected_key__rank_ic_baseline__baseline_icir]",
+      "passed": false,
+      "detail": "AssertionError: ('rank_ic_baseline', 'baseline_icir')\nassert False is True\n +  where False = <built-in method get of dict object at 0x10655eb80>('passed')\n +    where <built-in method get of dict object at 0x10655eb80> = {'detail': \"('rank_ic_baseline', 'baseline_icir')\", 'group': 'output_contract', 'name': 'summary_unexpected_key__rank_ic_baseline__baseline_icir', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[568_summary_unexpected_key__rank_ic_baseline__baseline_mean_rank_ic]",
+      "passed": false,
+      "detail": "AssertionError: ('rank_ic_baseline', 'baseline_mean_rank_ic')\nassert False is True\n +  where False = <built-in method get of dict object at 0x10655fe40>('passed')\n +    where <built-in method get of dict object at 0x10655fe40> = {'detail': \"('rank_ic_baseline', 'baseline_mean_rank_ic')\", 'group': 'output_contract', 'name': 'summary_unexpected_key__rank_ic_baseline__baseline_mean_rank_ic', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[569_summary_unexpected_key__rank_ic_baseline__baseline_positive_ic_ratio]",
+      "passed": false,
+      "detail": "AssertionError: ('rank_ic_baseline', 'baseline_positive_ic_ratio')\nassert False is True\n +  where False = <built-in method get of dict object at 0x10655ffc0>('passed')\n +    where <built-in method get of dict object at 0x10655ffc0> = {'detail': \"('rank_ic_baseline', 'baseline_positive_ic_ratio')\", 'group': 'output_contract', 'name': 'summary_unexpected_key__rank_ic_baseline__baseline_positive_ic_ratio', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[570_summary_unexpected_key__rank_ic_baseline__baseline_rank_ic_max]",
+      "passed": false,
+      "detail": "AssertionError: ('rank_ic_baseline', 'baseline_rank_ic_max')\nassert False is True\n +  where False = <built-in method get of dict object at 0x10655fd80>('passed')\n +    where <built-in method get of dict object at 0x10655fd80> = {'detail': \"('rank_ic_baseline', 'baseline_rank_ic_max')\", 'group': 'output_contract', 'name': 'summary_unexpected_key__rank_ic_baseline__baseline_rank_ic_max', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[571_summary_unexpected_key__rank_ic_baseline__baseline_rank_ic_min]",
+      "passed": false,
+      "detail": "AssertionError: ('rank_ic_baseline', 'baseline_rank_ic_min')\nassert False is True\n +  where False = <built-in method get of dict object at 0x10513c300>('passed')\n +    where <built-in method get of dict object at 0x10513c300> = {'detail': \"('rank_ic_baseline', 'baseline_rank_ic_min')\", 'group': 'output_contract', 'name': 'summary_unexpected_key__rank_ic_baseline__baseline_rank_ic_min', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[572_summary_unexpected_key__rank_ic_baseline__baseline_rank_ic_sample_std]",
+      "passed": false,
+      "detail": "AssertionError: ('rank_ic_baseline', 'baseline_rank_ic_sample_std')\nassert False is True\n +  where False = <built-in method get of dict object at 0x105ba9380>('passed')\n +    where <built-in method get of dict object at 0x105ba9380> = {'detail': \"('rank_ic_baseline', 'baseline_rank_ic_sample_std')\", 'group': 'output_contract', 'name': 'summary_unexpected_key__rank_ic_baseline__baseline_rank_ic_sample_std', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[573_summary_unexpected_key__rank_ic_diff__model_beats_baseline_period_count]",
+      "passed": false,
+      "detail": "AssertionError: ('rank_ic_diff', 'model_beats_baseline_period_count')\nassert False is True\n +  where False = <built-in method get of dict object at 0x105bab280>('passed')\n +    where <built-in method get of dict object at 0x105bab280> = {'detail': \"('rank_ic_diff', 'model_beats_baseline_period_count')\", 'group': 'output_contract', 'name': 'summary_unexpected_key__rank_ic_diff__model_beats_baseline_period_count', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[574_summary_unexpected_key__rank_ic_diff__model_minus_baseline_mean]",
+      "passed": false,
+      "detail": "AssertionError: ('rank_ic_diff', 'model_minus_baseline_mean')\nassert False is True\n +  where False = <built-in method get of dict object at 0x105baa240>('passed')\n +    where <built-in method get of dict object at 0x105baa240> = {'detail': \"('rank_ic_diff', 'model_minus_baseline_mean')\", 'group': 'output_contract', 'name': 'summary_unexpected_key__rank_ic_diff__model_minus_baseline_mean', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[575_summary_unexpected_key__rank_ic_model__model_icir]",
+      "passed": false,
+      "detail": "AssertionError: ('rank_ic_model', 'model_icir')\nassert False is True\n +  where False = <built-in method get of dict object at 0x105ba93c0>('passed')\n +    where <built-in method get of dict object at 0x105ba93c0> = {'detail': \"('rank_ic_model', 'model_icir')\", 'group': 'output_contract', 'name': 'summary_unexpected_key__rank_ic_model__model_icir', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[576_summary_unexpected_key_overflow]",
+      "passed": false,
+      "detail": "AssertionError: 8 additional unexpected keys\nassert False is True\n +  where False = <built-in method get of dict object at 0x105ba9e80>('passed')\n +    where <built-in method get of dict object at 0x105ba9e80> = {'detail': '8 additional unexpected keys', 'group': 'output_contract', 'name': 'summary_unexpected_key_overflow', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[577_rank_ic_by_period_uses_only_test_periods]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[578_topn_selection_uses_only_test_periods]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[579_exclusion_reasons_uses_only_test_periods]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[580_rank_ic_has_all_test_periods]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[581_topn_sort_order__2025-06-30]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[582_topn_sort_order__2025-07-31]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[583_topn_sort_order__2025-08-29]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[584_topn_sort_order__2025-09-30]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[585_summary_reason_count_reconciles__\\u7f3a\\u5c11_fwd_20_return_\\u672a\\u6765\\u6536\\u76ca\\u6807\\u7b7e,\\u4e0d\\u8fdb\\u5165_ic_\\u5206\\u6bcd\\uff08topn_\\u4e0d\\u8981\\u6c42\\u6536\\u76ca\\uff09]",
+      "passed": false,
+      "detail": "AssertionError: actual_summary=None detail_count=4\nassert False is True\n +  where False = <built-in method get of dict object at 0x10658c780>('passed')\n +    where <built-in method get of dict object at 0x10658c780> = {'detail': 'actual_summary=None detail_count=4', 'group': 'summary', 'name': 'summary_reason_count_reconciles__缺少_fwd_20_return_未来收益标签,不进入_ic_分母（topn_不要求收益）', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[586_summary_reason_count_reconciles__\\u7f3a\\u5c11_model_score_\\u5feb\\u7167,\\u4e0d\\u8fdb\\u5165_model_ic_\\u5206\\u6bcd\\u4e0e_topn_\\u5019\\u9009\\uff08baseline_score_\\u53ef\\u7528\\uff09]",
+      "passed": false,
+      "detail": "AssertionError: actual_summary=None detail_count=3\nassert False is True\n +  where False = <built-in method get of dict object at 0x10658c9c0>('passed')\n +    where <built-in method get of dict object at 0x10658c9c0> = {'detail': 'actual_summary=None detail_count=3', 'group': 'summary', 'name': 'summary_reason_count_reconciles__缺少_model_score_快照,不进入_model_ic_分母与_topn_候选（baseline_score_可用）', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[587_summary_reason_count_reconciles__suspended_flag=y\\uff08\\u6708\\u672b\\u505c\\u724c\\uff09]",
+      "passed": false,
+      "detail": "AssertionError: actual_summary=None detail_count=4\nassert False is True\n +  where False = <built-in method get of dict object at 0x10658ca80>('passed')\n +    where <built-in method get of dict object at 0x10658ca80> = {'detail': 'actual_summary=None detail_count=4', 'group': 'summary', 'name': 'summary_reason_count_reconciles__suspended_flag=y（月末停牌）', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[588_summary_reason_count_reconciles__pool_status=watch,\\u4ec5\\u4f5c\\u6570\\u636e\\u8d28\\u91cf\\u98ce\\u9669\\u8bb0\\u5f55,\\u4e0d\\u8fdb\\u5165_ic_\\u5206\\u6bcd\\u6216_topn_\\u5019\\u9009]",
+      "passed": false,
+      "detail": "AssertionError: actual_summary=None detail_count=4\nassert False is True\n +  where False = <built-in method get of dict object at 0x1051247c0>('passed')\n +    where <built-in method get of dict object at 0x1051247c0> = {'detail': 'actual_summary=None detail_count=4', 'group': 'summary', 'name': 'summary_reason_count_reconciles__pool_status=watch,仅作数据质量风险记录,不进入_ic_分母或_topn_候选', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[589_summary_reason_count_reconciles__pool_status=inactive,\\u5f53\\u671f\\u4e0d\\u7eb3\\u5165\\u80a1\\u7968\\u6c60;tradable_flag=n\\uff08\\u4e0d\\u53ef\\u4ea4\\u6613\\uff09]",
+      "passed": false,
+      "detail": "AssertionError: actual_summary=None detail_count=4\nassert False is True\n +  where False = <built-in method get of dict object at 0x105b86080>('passed')\n +    where <built-in method get of dict object at 0x105b86080> = {'detail': 'actual_summary=None detail_count=4', 'group': 'summary', 'name': 'summary_reason_count_reconciles__pool_status=inactive,当期不纳入股票池;tradable_flag=n（不可交易）', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[590_summary_reason_count_reconciles__\\u884c\\u4e1a_\\u7efc\\u5408_\\u5728\\u7981\\u5165\\u540d\\u5355]",
+      "passed": false,
+      "detail": "AssertionError: actual_summary=None detail_count=4\nassert False is True\n +  where False = <built-in method get of dict object at 0x105b86200>('passed')\n +    where <built-in method get of dict object at 0x105b86200> = {'detail': 'actual_summary=None detail_count=4', 'group': 'summary', 'name': 'summary_reason_count_reconciles__行业_综合_在禁入名单', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[591_summary_scope_count_reconciles__ic_denominator]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[592_summary_scope_count_reconciles__model_ic_denominator+topn_pool]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[593_summary_scope_count_reconciles__ic_denominator+topn_pool]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[594_summary_topn_total_reconciles]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[595_summary_model_observation_gold_reconciles]",
+      "passed": false,
+      "detail": "AssertionError: summary=None expected=33\nassert False is True\n +  where False = <built-in method get of dict object at 0x10658d640>('passed')\n +    where <built-in method get of dict object at 0x10658d640> = {'detail': 'summary=None expected=33', 'group': 'summary', 'name': 'summary_model_observation_gold_reconciles', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[596_safety_no_forbidden_pattern_1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[597_safety_no_forbidden_pattern_2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[598_safety_no_forbidden_pattern_3]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[599_safety_no_forbidden_pattern_4]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[600_safety_no_forbidden_pattern_5]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[601_safety_no_forbidden_pattern_6]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[602_safety_no_forbidden_pattern_7]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[603_safety_no_forbidden_pattern_8]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[604_safety_no_forbidden_pattern_9]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[605_safety_no_forbidden_pattern_10]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[606_safety_no_forbidden_pattern_11]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[607_safety_no_forbidden_pattern_12]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[608_safety_no_forbidden_pattern_13]",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "verifier": "original_pytest_path_relocated"
+}

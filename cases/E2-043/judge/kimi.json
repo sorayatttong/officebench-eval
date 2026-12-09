@@ -1,0 +1,28 @@
+{
+  "case": "E2-043",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718314620b2e00d42ccf2abcf2b94e8538c7e03c0900de7",
+  "submission_sha256": "0ca695d4fba226a2a3dc0952fe6963fca879dee96eec819875b0d10a5667c437",
+  "elapsed_seconds": 4.927,
+  "usage": {
+    "completion_tokens": 150,
+    "prompt_tokens": 835,
+    "total_tokens": 985,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-043-R01",
+      "verdict": "pass",
+      "location": "input.docx 与 edited.docx 第1张表第1行第3列（提取文本第9行），数据行第10-12行",
+      "reason": "题面要求仅将表头“Completion rate”改为“Completion rate (%)”，其余数字和文字不变。交付件 edited.docx 第9行第3列已显示“Completion rate (%)”，与 input.docx 对应位置相比仅增加单位；第10-12行的28.74%、62.60%和Not available均保留，表结构及其余提取文字也未变。"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+ "id": "pdfc_003",
+ "scene": "智能写作",
+ "status": "scored",
+ "rule_score": {
+  "passed": 1,
+  "total": 1,
+  "unit": "原脚本完整测试包（1 个测试入口）",
+  "invalid_checks": []
+ },
+ "judge_score": {
+  "passed": 1,
+  "points": 1,
+  "unresolved": 0,
+  "ids": [
+   "pdfc_003-V3-C01"
+  ],
+  "rules": [
+   {
+    "id": "pdfc_003-V3-C01",
+    "question": "Management Summary 三行是否与第2页支持性说明的事实一致？",
+    "artifact_refs": "源 PDF 第2页 Supporting Notes；答卷第1页 Management Summary。",
+    "pass": "三行分别概括供应商交付、复检、人员安排，对象、问题与方向均能在第2页找到依据，接受等义改写。",
+    "fail": "任一行与第2页相反或无依据，例如称积压已清除、复检无问题、周末人员已充足。"
+   }
+  ]
+ },
+ "final_score": {
+  "score": 100.0,
+  "low": null,
+  "high": null
+ },
+ "formal_combined": null,
+ "judge_status": "not_frozen",
+ "rule_status": "checked_bundle",
+ "group": "docops",
+ "lane": "pilot_candidate",
+ "script_files": [
+  "script/local_verdict.json",
+  "script/diagnostic.json",
+  "script/script.json",
+  "script/rubric.json",
+  "script/blind_map.json"
+ ],
+ "judge_files": [
+  "judge/kimi.json",
+  "judge/glm.json",
+  "judge/rubric_metadata.json"
+ ]
+}

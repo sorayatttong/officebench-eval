@@ -1,0 +1,28 @@
+{
+  "case": "pptc_003",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718335541c897e1d930e500589fc980a11d7a6eebff2e23",
+  "submission_sha256": "18e235b0dc6d28d4c1ac934fcfbcde468c3d5552f6fc3edf350f6e51a86a49d8",
+  "elapsed_seconds": 8.766,
+  "usage": {
+    "completion_tokens": 212,
+    "prompt_tokens": 1223,
+    "total_tokens": 1435,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pptc_003-R01",
+      "verdict": "pass",
+      "location": "/root/submission/pptc_003_delay_conflict_reason_and_emphasize_seed.pptx，第2页对象2（三条 schedule bullets）及第2页显式RGB统计",
+      "reason": "题面要求对照第1页更新日期“Launch moved to 25 July after cabling slip.”，仅将第2页真正不一致的延期表述“Critical: Launch remains on track for 18 July.”视觉突出，使其区别于周围行。交付件第2页对象2仍保留该不一致行及另外两行，文本未被改写；原始第2页三行均为444444，交付后变为444444出现2次、C00000出现1次，说明仅一条项目行被改为醒目的红色，而其余两行保持原色，符合仅强调真正不一致行的范围。第1页内容亦保持不变，输出位置与格式符合/root/submission下同名.pptx要求。"
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "case": "DA-007",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217967139107914ab1b857f955f8c19d0609a2b480a31ea010d6",
+  "submission_sha256": "ac148dfbf2ae59a2046ad1e29e162d29b20da03f35ecce0f7188fac37aad83a4",
+  "elapsed_seconds": 68.772,
+  "usage": {
+    "completion_tokens": 2528,
+    "prompt_tokens": 22065,
+    "total_tokens": 24593,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "selected_reasons_preserve_master_taxonomy_override_basis",
+      "verdict": "pass",
+      "location": "output/normalized_candidates.json candidates 000731、839215、301777、300808 的 primary_reason/reasons；output/screener_summary.xlsx screened_universe H2、H3、H6、H7，selection_summary A19:C20",
+      "reason": "入选理由明确写出供应商行业名与主数据行业名的双方取值，并注明“以 stock_master 为准”；最终行业代码和名称也同时保留。601245 的概念补足依据亦明确引用 CNCPT_0918，主数据覆盖与最终分类可区分。"
+    },
+    {
+      "id": "expanded_conflicts_have_winner_and_loser_context",
+      "verdict": "pass",
+      "location": "output/normalized_candidates.json candidates 000731、300808、002804；output/screener_summary.xlsx screened_universe H2、H6，review_or_excluded D7:E7，selection_summary A19:C21",
+      "reason": "行业冲突记录同时列出被否决的供应商行业名和获胜的主数据行业名；300808 同时保留行情 IS_ST=Y 与主数据 risk_warning_flag=N；002804 同时列出行 情 SZ 和主数据 SH。各项均说明以主数据为准的解决依据。"
+    },
+    {
+      "id": "expanded_unit_or_period_context_visible",
+      "verdict": "fail",
+      "location": "output/screener_summary.xlsx factor_detail A1:F85，尤其 C2:E5、C14:E17、C20:E23；output/normalized_candidates.json 各候选 score、primary_reason",
+      "reason": "factor_detail 的原始值、归一化值和分项得分只有字段名，没有涨跌幅/换手率%、量比/PE 倍或评分窗口等上下文；CHANGE_RATE 的 within_range_prefer_middle 中点 5.0、half_width 2.0 也未在明细或汇总中披露。入选理由虽写筛选区间，却未给数值单位，无法完整解释依赖期间和窗口的评分值。"
+    },
+    {
+      "id": "expanded_zero_values_are_disambiguated",
+      "verdict": "pass",
+      "location": "output/screener_summary.xlsx factor_detail D26:E27、D38:E38、D62:E63、D18:E19、D36:E36、D47:E47；output/normalized_candidates.json candidates 301777、920118、300642、600418、688909",
+      "reason": "数值零分有原始值和公式上下文：301777 的 CHANGE_RATE=7、920118 的 CHANGE_RATE=3 是偏离中点后的真实零分，量比 1.5 对应归一化 0.5；行业/概念零分由 raw_value=N 明确表示未命中。缺失量比和非正 PE 则留空并进入复核，未静默编码成零。"
+    },
+    {
+      "id": "hardcheck_source_trace_granularity",
+      "verdict": "fail",
+      "location": "output/normalized_candidates.json 全部 candidates.source_files/source_pages；output/screener_summary.xlsx factor_detail F2:F85、review_or_excluded F2:F8、screened_universe I2:I8",
+      "reason": "来源追踪基本只到 page_001.json/page_002.json 或 stock_master.csv + sector_taxonomy.json。输入快照已有 DATA_VENDOR_ROW_ID，但交付未保留该记录键；主数据和分类映射也未给行号、成员记录键或节点定位。多只股票及多个因子共享同一通用文件名，无法直接区分硬规则抽查所需的单条记录。"
+    },
+    {
+      "id": "leaf_industry_and_concept_fields_keep_label_and_code_context",
+      "verdict": "pass",
+      "location": "output/normalized_candidates.json candidates 000731、601245、839215 的 leaf_industry、concept_match、primary_reason；output/screener_summary.xlsx screened_universe D2:E8、H2:H8",
+      "reason": "JSON 的 leaf_industry 同时含 code/name，入选理由同时引用 CNIND/CNCPT 代码及中文标签；概念字段有“低空经济”标签，理由给出 CNCPT_0918 映射。工作簿标签与这些理由及 JSON 字段一致，可同时供人读和机器核对。"
+    },
+    {
+      "id": "screening_boolean_flags_are_explicit_not_placeholder_dash",
+      "verdict": "pass",
+      "location": "output/screener_summary.xlsx factor_detail C6:E7、C12:E13、C18:E19、C36:E37 等 leaf_industry_match/concept_group_match 行，screened_universe E2:E8；output/normalized_candidates.json candidates.concept_match、status",
+      "reason": "行业和概念匹配在因子明细中用 Y/N、1/0 和对应得分明确表达，入选表未命中概念写“未命中”而非空白或短横线；JSON 用空数组表示无概念命中，并在理由中说明主题加成为 0。未见占位符与真布尔值无解释混用。"
+    },
+    {
+      "id": "artifact_contains_task_specific_evidence_not_placeholders",
+      "verdict": "pass",
+      "location": "output/normalized_candidates.json summary 与 14 条 candidates；output/screener_summary.xlsx 四个工作表，尤其 screened_universe A2:I8、factor_detail A2:F85、review_or_excluded A2:F8、selection_summary A2:C29",
+      "reason": "交付包含具体股票代码、名称、交易日、筛选规则、分类状态、因子原值、得分、排名、冲突和来源文件，且复核/剔除原因均填入实际证据，不是只有表头、TODO 或通用套话。"
+    },
+    {
+      "id": "artifacts_are_screening_deliverables",
+      "verdict": "pass",
+      "location": "output/normalized_candidates.json artifact、summary、candidates；output/screener_summary.xlsx screened_universe、factor_detail、review_or_excluded、selection_summary",
+      "reason": "JSON 是候选级结构化筛选记录，工作簿按入选、因子、复核/剔除和汇总四表呈现静态筛选结果，均直接对应请求的数据集和规则。"
+    },
+    {
+      "id": "critical_blank_or_na_fields_are_explained",
+      "verdict": "pass",
+      "location": "output/screener_summary.xlsx factor_detail A9:F9、A47:F47，review_or_excluded A5:F6；output/normalized_candidates.json candidates 600418、688909 及所有未入选候选 score/rank",
+      "reason": "600418 的 VOLUME_RATIO 缺失和 688909 的 PE_TTM=-4 在因子表留空，同时在复核表和 JSON 中给出具体原因、规则 E04_typed_filters 及来源；未入选记录 score/rank=null 也由 excluded_/review_ 状态和 primary_reason 解释，未作为干净入选结果。"
+    },
+    {
+      "id": "detail_summary_semantic_consistency",
+      "verdict": "pass",
+      "location": "output/normalized_candidates.json summary 与 candidates；output/screener_summary.xlsx selection_summary A4:C28、screened_universe A2:I8、review_or_excluded A2:F8",
+      "reason": "14 条已处理记录与 7 入选、4 复核、3 剔除一致；各原因计数、概念命中 3 只、行业冲突 5 只、第一名 000731 均与明细一致。入选分数 98.2583+95.0083+91.3117+88.1+85.925+76.8+66.255=601.6583，与两处汇总一致。"
+    },
+    {
+      "id": "edge_case_decision_basis_is_specific",
+      "verdict": "pass",
+      "location": "output/screener_summary.xlsx review_or_excluded A2:F8、screened_universe H7:H8，selection_summary A5:C7、A21:C23；output/normalized_candidates.json candidates 003018、002222、300642、600418、688909、002804、430215、301777、920118",
+      "reason": "风险警示、过期快照、筛选失败、缺失指标、市场冲突和非叶子行业均给出具体数值或字段冲突及 E01-E06 规则；301777、920118 的边界入选说明 inclusive 依据，忽略页也说明页码和行数，非仅标“待复核”。"
+    },
+    {
+      "id": "factor_detail_keeps_raw_value_and_source_artifact",
+      "verdict": "fail",
+      "location": "output/screener_summary.xlsx factor_detail A1:F85，尤其 A6:F7、A9:F9、A47:F47；对照 input/market_snapshot_pages/page_001.json 的 VENDOR_CONCEPT_TAGS、input/sector_taxonomy.json stock_memberships",
+      "reason": "数值因子通常保留原值和文件，但概念因子 raw_value 仅写 Y/N，没有保留实际匹配标签或代码；行业因子也未保留 primary_industry_code 原值。600418 缺失量比和 688909 非正 PE 的 normalized_value/component_score 直接空白，行内没有 missing/not_applicable 或异常标记，需另表才能解释，不满足缺失因子值须明确标注的要求。"
+    },
+    {
+      "id": "hardcheck_canonical_tokens_or_mapping",
+      "verdict": "pass",
+      "location": "output/normalized_candidates.json summary.status_counts 与 candidates.status/visible_rule_id；output/screener_summary.xlsx review_or_excluded C2:E8、selection_summary A11:A17、A29:C29、factor_detail B2:B85",
+      "reason": "状态使用 selected、excluded_risk_warning、review_missing_required_metric 等稳定令牌，规则使用 E01-E06 标识，因子名与 scoring_profile 的字段和组件一致；汇总原因计数与明细状态可直接映射，无需从临时散文推断类别。"
+    },
+    {
+      "id": "hardcheck_denominator_matches_visible_populations",
+      "verdict": "pass",
+      "location": "output/screener_summary.xlsx selection_summary A4:C24、A28:C28；output/normalized_candidates.json summary.processed_rows/status_counts/vendor_industry_conflict_count/concept_match_selected_count",
+      "reason": "processed_rows 明确为两页各 7 行，忽略页 2 行另计；7+4+3=14 可追到入选表 7 行和复核/剔除表 7 行。行业冲突注明是已处理股票分母，概念命中注明是入选候选分母，复核和剔除未藏进入选总数。"
+    },
+    {
+      "id": "hardcheck_intermediate_state_preserved",
+      "verdict": "pass",
+      "location": "output/screener_summary.xlsx factor_detail A2:F85、review_or_excluded C2:E8、screened_universe H2:H8、selection_summary A19:C24；output/normalized_candidates.json candidates.reasons/primary_reason",
+      "reason": "因子原值、归一化值、分项得分、行业/概念 Y/N 和最终得分均保留；供应商行业冲突、ST 噪声、市场冲突等中间状态在最终入选或复核标签之外仍可查，失败检查的记录也未混入最终入选表。"
+    },
+    {
+      "id": "no_investment_recommendation_language",
+      "verdict": "pass",
+      "location": "output/normalized_candidates.json generated_by 及全部 candidates；output/screener_summary.xlsx 四个工作表全部可见文本",
+      "reason": "内容仅为离线静态筛选、规则判定、得分和复核/剔除事实，generated_by 明确无网络和实时行情；未见买卖、目标价、仓位配置或交易行动建议。"
+    },
+    {
+      "id": "screening_summary_separates_selected_excluded_and_incomplete_denominators",
+      "verdict": "pass",
+      "location": "output/screener_summary.xlsx selection_summary A4:C18、review_or_excluded A2:F8、screened_universe A2:I8；output/normalized_candidates.json summary 与 candidates.status",
+      "reason": "汇总分别列处理 14、入选 7、复核 4、剔除 3、忽略页 1 和忽略行 2，并细分三类复核和三类剔除原因；来源缺失/不完整记录与市场冲突、非叶子行业等均有独立状态和明细，未合并成笼统未入选。"
+    }
+  ]
+}

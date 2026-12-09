@@ -1,0 +1,116 @@
+{
+ "role": "native_artifact_only",
+ "rubrics": [
+  {
+   "id": "WS-159-J01",
+   "check": "event_plan_v2.xlsx文件中是否包含完整的60条活动记录？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-159-J02",
+   "check": "event_plan_v2.xlsx中是否包含从Event 1到Event 60的连续编号，没有编号缺失？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-159-J03",
+   "check": "event_plan_v2.xlsx是否包含指定的10列：Filename、Event ID、Event Name、Date、Location、Expected Attendees、Lead Generation Target、Event Manager、Marketing Lead、Status？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-159-J04",
+   "check": "event_plan_v2.xlsx中Event 4的Expected Attendees是否为12690500，Lead Generation Target是否为79600？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-159-J05",
+   "check": "event_plan_v2.xlsx中Event 5的Expected Attendees是否为8160500，Lead Generation Target是否为2537600？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-159-J06",
+   "check": "event_plan_v2.xlsx中Event 12的Expected Attendees是否为7575000，Lead Generation Target是否为3191800？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-159-J07",
+   "check": "event_plan_v2.xlsx中Event 32的Expected Attendees是否为12871000，Lead Generation Target是否为3223700？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-159-J08",
+   "check": "event_plan_v2.xlsx中Event 41的Expected Attendees是否为11669000，Lead Generation Target是否为418200？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-159-J09",
+   "check": "event_plan_v2.xlsx中Event 44的Expected Attendees是否为15646000，Lead Generation Target是否为1504000？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-159-J10",
+   "check": "event_plan_v2.xlsx中Event 45的Expected Attendees是否为4969500，Lead Generation Target是否为323500？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-159-J11",
+   "check": "event_plan_v2.xlsx中Event 46的Expected Attendees是否为11753500，Lead Generation Target是否为3065600？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-159-J12",
+   "check": "event_plan_v2.xlsx中Event 51的Expected Attendees是否为3799500，Lead Generation Target是否为1919000？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-159-J13",
+   "check": "event_plan_v2.xlsx中Event 54的Expected Attendees是否为13734000，Lead Generation Target是否为2129900？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-159-J14",
+   "check": "event_plan_v2.xlsx中Event 59的Expected Attendees是否为6418500，Lead Generation Target是否为2929800？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-159-J15",
+   "check": "event_plan_v2.xlsx中所有Date列都为有效的日期格式，没有空值或错误值？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-159-J16",
+   "check": "event_plan_v2.xlsx中所有Location都符合\"Virtual / City X\"格式，其中X与Event编号一致？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-159-J17",
+   "check": "event_plan_v2.xlsx中所有Event Manager命名都符合\"Team Lead X\"格式，其中X与Event编号一致？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-159-J18",
+   "check": "event_plan_v2.xlsx中所有Marketing Lead命名都符合\"Marketing Manager X\"格式，其中X与Event编号一致？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-159-J19",
+   "check": "event_plan_v2.xlsx中Expected Attendees列是否所有值都为非零整数？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-159-J20",
+   "check": "event_plan_v2.xlsx中Lead Generation Target列是否所有值都为非零整数？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-159-J21",
+   "check": "event_plan_v2.xlsx中所有Status列值是否都为\"Active Planning\"？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-159-J22",
+   "check": "输出文件格式是否为xlsx，可以正常打开读取？",
+   "category": "基础评估"
+  }
+ ],
+ "clipped": []
+}

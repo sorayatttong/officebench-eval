@@ -1,0 +1,26 @@
+{
+  "case": "wordwf_004",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "wordwf_004-R01",
+      "verdict": "pass",
+      "location": "/root/submission/wordwf_004_contract_schedule_cleanup_seed.docx 全文（第1-22行）",
+      "reason": "交付中所有 Draft: 前缀已移除（标题、正文段落及表格单元格如第21-22行 'Milestone A | Ops | On track'）；章节顺序恢复为 Contract Overview→Clause Hierarchy→Schedule→Conflict Note→Appendix，与原题可见标题一致；占位 TOC 替换为带页码的目录（第2-6行），Appendix 显示第3页，表明另起一页；Obsolete Draft Notes 草稿节已删除；表格值 Milestone A/B、Ops/Legal、On track/Pending 与原值一致；正文措辞未改写。文本证据足以判定主要要求均落实。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 283,
+    "prompt_tokens": 1301,
+    "total_tokens": 1584,
+    "prompt_tokens_details": {
+      "cached_tokens": 1216
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 91
+    }
+  },
+  "elapsed_seconds": 7.564,
+  "attempts": []
+}

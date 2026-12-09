@@ -1,0 +1,1793 @@
+{
+  "rule_score": 0.9048,
+  "passed_count": 323,
+  "total_count": 357,
+  "checks": [
+    {
+      "name": "test_atomic_check[000_xlsx_file_exists]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[001_xlsx_is_valid]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[002_product_comparison_columns_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[003_fee_schedule_columns_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[004_risk_level_mapping_columns_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[005_exceptions_columns_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[006_required_sheets_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[007_product_required_keys_match]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[008_product_fp-1301_a_canonical_product_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[009_product_fp-1301_a_product_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[010_product_fp-1301_a_fund_type]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[011_product_fp-1301_a_operation_mode]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[012_product_fp-1301_a_open_frequency]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[013_product_fp-1301_a_min_holding_days]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[014_product_fp-1301_a_strategy_summary]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[015_product_fp-1301_a_risk_return_feature_text]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[016_product_fp-1301_a_standard_risk_level]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[017_product_fp-1301_a_sales_suitability_bucket]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[018_product_fp-1301_a_esg_tag_internal]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[019_product_fp-1301_a_source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[020_product_fp-1301_c_canonical_product_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[021_product_fp-1301_c_product_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[022_product_fp-1301_c_fund_type]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[023_product_fp-1301_c_operation_mode]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[024_product_fp-1301_c_open_frequency]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[025_product_fp-1301_c_min_holding_days]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[026_product_fp-1301_c_strategy_summary]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[027_product_fp-1301_c_risk_return_feature_text]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[028_product_fp-1301_c_standard_risk_level]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[029_product_fp-1301_c_sales_suitability_bucket]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[030_product_fp-1301_c_esg_tag_internal]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[031_product_fp-1301_c_source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[032_product_fp-1302_a_canonical_product_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[033_product_fp-1302_a_product_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[034_product_fp-1302_a_fund_type]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[035_product_fp-1302_a_operation_mode]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[036_product_fp-1302_a_open_frequency]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[037_product_fp-1302_a_min_holding_days]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[038_product_fp-1302_a_strategy_summary]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[039_product_fp-1302_a_risk_return_feature_text]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[040_product_fp-1302_a_standard_risk_level]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[041_product_fp-1302_a_sales_suitability_bucket]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[042_product_fp-1302_a_esg_tag_internal]",
+      "passed": false,
+      "detail": "AssertionError: actual='无', expected=''\nassert False is True\n +  where False = <built-in method get of dict object at 0x108bb6980>('passed')\n +    where <built-in method get of dict object at 0x108bb6980> = {'detail': \"actual='无', expected=''\", 'group': 'product_fields', 'name': 'product_fp-1302_a_esg_tag_internal', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[043_product_fp-1302_a_source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[044_product_fp-1303_a_canonical_product_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[045_product_fp-1303_a_product_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[046_product_fp-1303_a_fund_type]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[047_product_fp-1303_a_operation_mode]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[048_product_fp-1303_a_open_frequency]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[049_product_fp-1303_a_min_holding_days]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[050_product_fp-1303_a_strategy_summary]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[051_product_fp-1303_a_risk_return_feature_text]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[052_product_fp-1303_a_standard_risk_level]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[053_product_fp-1303_a_sales_suitability_bucket]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[054_product_fp-1303_a_esg_tag_internal]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[055_product_fp-1303_a_source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[056_product_share_row_count_exact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[057_growth_select_not_extra_product]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[058_fee_FP-1301_A_comprehensive_fee_comprehensive_fee_rate_annualized_estimate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_row_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[059_fee_FP-1301_A_comprehensive_fee_comprehensive_fee_rate_annualized_estimate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_fee_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[060_fee_FP-1301_A_comprehensive_fee_comprehensive_fee_rate_annualized_estimate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_fee_unit]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[061_fee_FP-1301_A_comprehensive_fee_comprehensive_fee_rate_annualized_estimate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_fee_status]",
+      "passed": false,
+      "detail": "AssertionError: actual='applicable', expected='standard'\nassert False is True\n +  where False = <built-in method get of dict object at 0x108b9fbc0>('passed')\n +    where <built-in method get of dict object at 0x108b9fbc0> = {'detail': \"actual='applicable', expected='standard'\", 'group': 'fees', 'name': 'fee_FP-1301_A_comprehensive_fee_comprehensive_fee_rate_annualized_estimate_全部投资群体_fee_status', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[062_fee_FP-1301_A_comprehensive_fee_comprehensive_fee_rate_annualized_estimate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[063_fee_FP-1301_A_comprehensive_fee_comprehensive_fee_rate_annualized_estimate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_investor_group]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[064_fee_FP-1301_A_comprehensive_fee_comprehensive_fee_rate_annualized_estimate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_condition]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[065_fee_FP-1301_A_comprehensive_fee_comprehensive_fee_rate_annualized_estimate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_charge_party]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[066_fee_FP-1301_A_comprehensive_fee_comprehensive_fee_rate_annualized_estimate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_effective_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[067_fee_FP-1301_A_operation_fee_custody_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_row_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[068_fee_FP-1301_A_operation_fee_custody_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_fee_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[069_fee_FP-1301_A_operation_fee_custody_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_fee_unit]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[070_fee_FP-1301_A_operation_fee_custody_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_fee_status]",
+      "passed": false,
+      "detail": "AssertionError: actual='applicable', expected='standard'\nassert False is True\n +  where False = <built-in method get of dict object at 0x10854b100>('passed')\n +    where <built-in method get of dict object at 0x10854b100> = {'detail': \"actual='applicable', expected='standard'\", 'group': 'fees', 'name': 'fee_FP-1301_A_operation_fee_custody_annual_rate_全部投资群体_fee_status', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[071_fee_FP-1301_A_operation_fee_custody_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[072_fee_FP-1301_A_operation_fee_custody_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_investor_group]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[073_fee_FP-1301_A_operation_fee_custody_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_condition]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[074_fee_FP-1301_A_operation_fee_custody_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_charge_party]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[075_fee_FP-1301_A_operation_fee_custody_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_effective_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[076_fee_FP-1301_A_operation_fee_management_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_row_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[077_fee_FP-1301_A_operation_fee_management_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_fee_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[078_fee_FP-1301_A_operation_fee_management_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_fee_unit]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[079_fee_FP-1301_A_operation_fee_management_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_fee_status]",
+      "passed": false,
+      "detail": "AssertionError: actual='applicable', expected='standard'\nassert False is True\n +  where False = <built-in method get of dict object at 0x108be1780>('passed')\n +    where <built-in method get of dict object at 0x108be1780> = {'detail': \"actual='applicable', expected='standard'\", 'group': 'fees', 'name': 'fee_FP-1301_A_operation_fee_management_annual_rate_全部投资群体_fee_status', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[080_fee_FP-1301_A_operation_fee_management_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[081_fee_FP-1301_A_operation_fee_management_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_investor_group]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[082_fee_FP-1301_A_operation_fee_management_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_condition]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[083_fee_FP-1301_A_operation_fee_management_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_charge_party]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[084_fee_FP-1301_A_operation_fee_management_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_effective_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[085_fee_FP-1301_A_operation_fee_sales_service_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_row_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[086_fee_FP-1301_A_operation_fee_sales_service_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_fee_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[087_fee_FP-1301_A_operation_fee_sales_service_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_fee_unit]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[088_fee_FP-1301_A_operation_fee_sales_service_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_fee_status]",
+      "passed": false,
+      "detail": "AssertionError: actual='applicable', expected='standard'\nassert False is True\n +  where False = <built-in method get of dict object at 0x108be2c80>('passed')\n +    where <built-in method get of dict object at 0x108be2c80> = {'detail': \"actual='applicable', expected='standard'\", 'group': 'fees', 'name': 'fee_FP-1301_A_operation_fee_sales_service_annual_rate_全部投资群体_fee_status', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[089_fee_FP-1301_A_operation_fee_sales_service_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[090_fee_FP-1301_A_operation_fee_sales_service_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_investor_group]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[091_fee_FP-1301_A_operation_fee_sales_service_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_condition]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[092_fee_FP-1301_A_operation_fee_sales_service_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_charge_party]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[093_fee_FP-1301_A_operation_fee_sales_service_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_effective_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[094_fee_FP-1301_A_sales_fee_redemption_7\\u5929 \\u2264 N < 365\\u5929_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_row_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[095_fee_FP-1301_A_sales_fee_redemption_7\\u5929 \\u2264 N < 365\\u5929_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_fee_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[096_fee_FP-1301_A_sales_fee_redemption_7\\u5929 \\u2264 N < 365\\u5929_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_fee_unit]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[097_fee_FP-1301_A_sales_fee_redemption_7\\u5929 \\u2264 N < 365\\u5929_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_fee_status]",
+      "passed": false,
+      "detail": "AssertionError: actual='applicable', expected='standard'\nassert False is True\n +  where False = <built-in method get of dict object at 0x108be0ac0>('passed')\n +    where <built-in method get of dict object at 0x108be0ac0> = {'detail': \"actual='applicable', expected='standard'\", 'group': 'fees', 'name': 'fee_FP-1301_A_sales_fee_redemption_7天 ≤ N < 365天_全部投资群体_fee_status', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[098_fee_FP-1301_A_sales_fee_redemption_7\\u5929 \\u2264 N < 365\\u5929_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[099_fee_FP-1301_A_sales_fee_redemption_7\\u5929 \\u2264 N < 365\\u5929_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_investor_group]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[100_fee_FP-1301_A_sales_fee_redemption_7\\u5929 \\u2264 N < 365\\u5929_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_condition]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[101_fee_FP-1301_A_sales_fee_redemption_7\\u5929 \\u2264 N < 365\\u5929_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_charge_party]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[102_fee_FP-1301_A_sales_fee_redemption_7\\u5929 \\u2264 N < 365\\u5929_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_effective_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[103_fee_FP-1301_A_sales_fee_redemption_N < 7\\u5929_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_row_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[104_fee_FP-1301_A_sales_fee_redemption_N < 7\\u5929_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_fee_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[105_fee_FP-1301_A_sales_fee_redemption_N < 7\\u5929_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_fee_unit]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[106_fee_FP-1301_A_sales_fee_redemption_N < 7\\u5929_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_fee_status]",
+      "passed": false,
+      "detail": "AssertionError: actual='applicable', expected='standard'\nassert False is True\n +  where False = <built-in method get of dict object at 0x108be0cc0>('passed')\n +    where <built-in method get of dict object at 0x108be0cc0> = {'detail': \"actual='applicable', expected='standard'\", 'group': 'fees', 'name': 'fee_FP-1301_A_sales_fee_redemption_N < 7天_全部投资群体_fee_status', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[107_fee_FP-1301_A_sales_fee_redemption_N < 7\\u5929_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[108_fee_FP-1301_A_sales_fee_redemption_N < 7\\u5929_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_investor_group]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[109_fee_FP-1301_A_sales_fee_redemption_N < 7\\u5929_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_condition]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[110_fee_FP-1301_A_sales_fee_redemption_N < 7\\u5929_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_charge_party]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[111_fee_FP-1301_A_sales_fee_redemption_N < 7\\u5929_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_effective_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[112_fee_FP-1301_A_sales_fee_redemption_N \\u2265 365\\u5929_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_row_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[113_fee_FP-1301_A_sales_fee_redemption_N \\u2265 365\\u5929_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_fee_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[114_fee_FP-1301_A_sales_fee_redemption_N \\u2265 365\\u5929_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_fee_unit]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[115_fee_FP-1301_A_sales_fee_redemption_N \\u2265 365\\u5929_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_fee_status]",
+      "passed": false,
+      "detail": "AssertionError: actual='applicable', expected='standard'\nassert False is True\n +  where False = <built-in method get of dict object at 0x108bd5d40>('passed')\n +    where <built-in method get of dict object at 0x108bd5d40> = {'detail': \"actual='applicable', expected='standard'\", 'group': 'fees', 'name': 'fee_FP-1301_A_sales_fee_redemption_N ≥ 365天_全部投资群体_fee_status', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[116_fee_FP-1301_A_sales_fee_redemption_N \\u2265 365\\u5929_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[117_fee_FP-1301_A_sales_fee_redemption_N \\u2265 365\\u5929_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_investor_group]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[118_fee_FP-1301_A_sales_fee_redemption_N \\u2265 365\\u5929_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_condition]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[119_fee_FP-1301_A_sales_fee_redemption_N \\u2265 365\\u5929_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_charge_party]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[120_fee_FP-1301_A_sales_fee_redemption_N \\u2265 365\\u5929_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_effective_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[121_fee_FP-1301_A_sales_fee_subscription_frontend_100\\u4e07\\u5143 \\u2264 M < 500\\u4e07\\u5143_\\u975e\\u7279\\u5b9a\\u6295\\u8d44\\u7fa4\\u4f53_row_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[122_fee_FP-1301_A_sales_fee_subscription_frontend_100\\u4e07\\u5143 \\u2264 M < 500\\u4e07\\u5143_\\u975e\\u7279\\u5b9a\\u6295\\u8d44\\u7fa4\\u4f53_fee_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[123_fee_FP-1301_A_sales_fee_subscription_frontend_100\\u4e07\\u5143 \\u2264 M < 500\\u4e07\\u5143_\\u975e\\u7279\\u5b9a\\u6295\\u8d44\\u7fa4\\u4f53_fee_unit]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[124_fee_FP-1301_A_sales_fee_subscription_frontend_100\\u4e07\\u5143 \\u2264 M < 500\\u4e07\\u5143_\\u975e\\u7279\\u5b9a\\u6295\\u8d44\\u7fa4\\u4f53_fee_status]",
+      "passed": false,
+      "detail": "AssertionError: actual='applicable', expected='standard'\nassert False is True\n +  where False = <built-in method get of dict object at 0x108bd42c0>('passed')\n +    where <built-in method get of dict object at 0x108bd42c0> = {'detail': \"actual='applicable', expected='standard'\", 'group': 'fees', 'name': 'fee_FP-1301_A_sales_fee_subscription_frontend_100万元 ≤ M < 500万元_非特定投资群体_fee_status', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[125_fee_FP-1301_A_sales_fee_subscription_frontend_100\\u4e07\\u5143 \\u2264 M < 500\\u4e07\\u5143_\\u975e\\u7279\\u5b9a\\u6295\\u8d44\\u7fa4\\u4f53_source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[126_fee_FP-1301_A_sales_fee_subscription_frontend_100\\u4e07\\u5143 \\u2264 M < 500\\u4e07\\u5143_\\u975e\\u7279\\u5b9a\\u6295\\u8d44\\u7fa4\\u4f53_investor_group]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[127_fee_FP-1301_A_sales_fee_subscription_frontend_100\\u4e07\\u5143 \\u2264 M < 500\\u4e07\\u5143_\\u975e\\u7279\\u5b9a\\u6295\\u8d44\\u7fa4\\u4f53_condition]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[128_fee_FP-1301_A_sales_fee_subscription_frontend_100\\u4e07\\u5143 \\u2264 M < 500\\u4e07\\u5143_\\u975e\\u7279\\u5b9a\\u6295\\u8d44\\u7fa4\\u4f53_charge_party]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[129_fee_FP-1301_A_sales_fee_subscription_frontend_100\\u4e07\\u5143 \\u2264 M < 500\\u4e07\\u5143_\\u975e\\u7279\\u5b9a\\u6295\\u8d44\\u7fa4\\u4f53_effective_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[130_fee_FP-1301_A_sales_fee_subscription_frontend_M < 100\\u4e07\\u5143_\\u7279\\u5b9a\\u6295\\u8d44\\u7fa4\\u4f53_row_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[131_fee_FP-1301_A_sales_fee_subscription_frontend_M < 100\\u4e07\\u5143_\\u7279\\u5b9a\\u6295\\u8d44\\u7fa4\\u4f53_fee_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[132_fee_FP-1301_A_sales_fee_subscription_frontend_M < 100\\u4e07\\u5143_\\u7279\\u5b9a\\u6295\\u8d44\\u7fa4\\u4f53_fee_unit]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[133_fee_FP-1301_A_sales_fee_subscription_frontend_M < 100\\u4e07\\u5143_\\u7279\\u5b9a\\u6295\\u8d44\\u7fa4\\u4f53_fee_status]",
+      "passed": false,
+      "detail": "AssertionError: actual='applicable', expected='standard'\nassert False is True\n +  where False = <built-in method get of dict object at 0x108bd4bc0>('passed')\n +    where <built-in method get of dict object at 0x108bd4bc0> = {'detail': \"actual='applicable', expected='standard'\", 'group': 'fees', 'name': 'fee_FP-1301_A_sales_fee_subscription_frontend_M < 100万元_特定投资群体_fee_status', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[134_fee_FP-1301_A_sales_fee_subscription_frontend_M < 100\\u4e07\\u5143_\\u7279\\u5b9a\\u6295\\u8d44\\u7fa4\\u4f53_source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[135_fee_FP-1301_A_sales_fee_subscription_frontend_M < 100\\u4e07\\u5143_\\u7279\\u5b9a\\u6295\\u8d44\\u7fa4\\u4f53_investor_group]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[136_fee_FP-1301_A_sales_fee_subscription_frontend_M < 100\\u4e07\\u5143_\\u7279\\u5b9a\\u6295\\u8d44\\u7fa4\\u4f53_condition]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[137_fee_FP-1301_A_sales_fee_subscription_frontend_M < 100\\u4e07\\u5143_\\u7279\\u5b9a\\u6295\\u8d44\\u7fa4\\u4f53_charge_party]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[138_fee_FP-1301_A_sales_fee_subscription_frontend_M < 100\\u4e07\\u5143_\\u7279\\u5b9a\\u6295\\u8d44\\u7fa4\\u4f53_effective_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[139_fee_FP-1301_A_sales_fee_subscription_frontend_M < 100\\u4e07\\u5143_\\u975e\\u7279\\u5b9a\\u6295\\u8d44\\u7fa4\\u4f53_row_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[140_fee_FP-1301_A_sales_fee_subscription_frontend_M < 100\\u4e07\\u5143_\\u975e\\u7279\\u5b9a\\u6295\\u8d44\\u7fa4\\u4f53_fee_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[141_fee_FP-1301_A_sales_fee_subscription_frontend_M < 100\\u4e07\\u5143_\\u975e\\u7279\\u5b9a\\u6295\\u8d44\\u7fa4\\u4f53_fee_unit]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[142_fee_FP-1301_A_sales_fee_subscription_frontend_M < 100\\u4e07\\u5143_\\u975e\\u7279\\u5b9a\\u6295\\u8d44\\u7fa4\\u4f53_fee_status]",
+      "passed": false,
+      "detail": "AssertionError: actual='applicable', expected='standard'\nassert False is True\n +  where False = <built-in method get of dict object at 0x108bd4a40>('passed')\n +    where <built-in method get of dict object at 0x108bd4a40> = {'detail': \"actual='applicable', expected='standard'\", 'group': 'fees', 'name': 'fee_FP-1301_A_sales_fee_subscription_frontend_M < 100万元_非特定投资群体_fee_status', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[143_fee_FP-1301_A_sales_fee_subscription_frontend_M < 100\\u4e07\\u5143_\\u975e\\u7279\\u5b9a\\u6295\\u8d44\\u7fa4\\u4f53_source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[144_fee_FP-1301_A_sales_fee_subscription_frontend_M < 100\\u4e07\\u5143_\\u975e\\u7279\\u5b9a\\u6295\\u8d44\\u7fa4\\u4f53_investor_group]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[145_fee_FP-1301_A_sales_fee_subscription_frontend_M < 100\\u4e07\\u5143_\\u975e\\u7279\\u5b9a\\u6295\\u8d44\\u7fa4\\u4f53_condition]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[146_fee_FP-1301_A_sales_fee_subscription_frontend_M < 100\\u4e07\\u5143_\\u975e\\u7279\\u5b9a\\u6295\\u8d44\\u7fa4\\u4f53_charge_party]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[147_fee_FP-1301_A_sales_fee_subscription_frontend_M < 100\\u4e07\\u5143_\\u975e\\u7279\\u5b9a\\u6295\\u8d44\\u7fa4\\u4f53_effective_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[148_fee_FP-1301_A_sales_fee_subscription_frontend_M \\u2265 500\\u4e07\\u5143_\\u975e\\u7279\\u5b9a\\u6295\\u8d44\\u7fa4\\u4f53_row_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[149_fee_FP-1301_A_sales_fee_subscription_frontend_M \\u2265 500\\u4e07\\u5143_\\u975e\\u7279\\u5b9a\\u6295\\u8d44\\u7fa4\\u4f53_fee_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[150_fee_FP-1301_A_sales_fee_subscription_frontend_M \\u2265 500\\u4e07\\u5143_\\u975e\\u7279\\u5b9a\\u6295\\u8d44\\u7fa4\\u4f53_fee_unit]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[151_fee_FP-1301_A_sales_fee_subscription_frontend_M \\u2265 500\\u4e07\\u5143_\\u975e\\u7279\\u5b9a\\u6295\\u8d44\\u7fa4\\u4f53_fee_status]",
+      "passed": false,
+      "detail": "AssertionError: actual='applicable', expected='standard'\nassert False is True\n +  where False = <built-in method get of dict object at 0x108bd4ec0>('passed')\n +    where <built-in method get of dict object at 0x108bd4ec0> = {'detail': \"actual='applicable', expected='standard'\", 'group': 'fees', 'name': 'fee_FP-1301_A_sales_fee_subscription_frontend_M ≥ 500万元_非特定投资群体_fee_status', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[152_fee_FP-1301_A_sales_fee_subscription_frontend_M \\u2265 500\\u4e07\\u5143_\\u975e\\u7279\\u5b9a\\u6295\\u8d44\\u7fa4\\u4f53_source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[153_fee_FP-1301_A_sales_fee_subscription_frontend_M \\u2265 500\\u4e07\\u5143_\\u975e\\u7279\\u5b9a\\u6295\\u8d44\\u7fa4\\u4f53_investor_group]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[154_fee_FP-1301_A_sales_fee_subscription_frontend_M \\u2265 500\\u4e07\\u5143_\\u975e\\u7279\\u5b9a\\u6295\\u8d44\\u7fa4\\u4f53_condition]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[155_fee_FP-1301_A_sales_fee_subscription_frontend_M \\u2265 500\\u4e07\\u5143_\\u975e\\u7279\\u5b9a\\u6295\\u8d44\\u7fa4\\u4f53_charge_party]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[156_fee_FP-1301_A_sales_fee_subscription_frontend_M \\u2265 500\\u4e07\\u5143_\\u975e\\u7279\\u5b9a\\u6295\\u8d44\\u7fa4\\u4f53_effective_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[157_fee_FP-1301_C_comprehensive_fee_comprehensive_fee_rate_annualized_estimate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_row_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[158_fee_FP-1301_C_comprehensive_fee_comprehensive_fee_rate_annualized_estimate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_fee_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[159_fee_FP-1301_C_comprehensive_fee_comprehensive_fee_rate_annualized_estimate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_fee_unit]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[160_fee_FP-1301_C_comprehensive_fee_comprehensive_fee_rate_annualized_estimate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_fee_status]",
+      "passed": false,
+      "detail": "AssertionError: actual='applicable', expected='standard'\nassert False is True\n +  where False = <built-in method get of dict object at 0x108bd5440>('passed')\n +    where <built-in method get of dict object at 0x108bd5440> = {'detail': \"actual='applicable', expected='standard'\", 'group': 'fees', 'name': 'fee_FP-1301_C_comprehensive_fee_comprehensive_fee_rate_annualized_estimate_全部投资群体_fee_status', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[161_fee_FP-1301_C_comprehensive_fee_comprehensive_fee_rate_annualized_estimate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[162_fee_FP-1301_C_comprehensive_fee_comprehensive_fee_rate_annualized_estimate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_investor_group]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[163_fee_FP-1301_C_comprehensive_fee_comprehensive_fee_rate_annualized_estimate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_condition]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[164_fee_FP-1301_C_comprehensive_fee_comprehensive_fee_rate_annualized_estimate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_charge_party]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[165_fee_FP-1301_C_comprehensive_fee_comprehensive_fee_rate_annualized_estimate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_effective_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[166_fee_FP-1301_C_operation_fee_custody_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_row_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[167_fee_FP-1301_C_operation_fee_custody_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_fee_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[168_fee_FP-1301_C_operation_fee_custody_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_fee_unit]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[169_fee_FP-1301_C_operation_fee_custody_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_fee_status]",
+      "passed": false,
+      "detail": "AssertionError: actual='applicable', expected='standard'\nassert False is True\n +  where False = <built-in method get of dict object at 0x108bd5bc0>('passed')\n +    where <built-in method get of dict object at 0x108bd5bc0> = {'detail': \"actual='applicable', expected='standard'\", 'group': 'fees', 'name': 'fee_FP-1301_C_operation_fee_custody_annual_rate_全部投资群体_fee_status', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[170_fee_FP-1301_C_operation_fee_custody_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[171_fee_FP-1301_C_operation_fee_custody_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_investor_group]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[172_fee_FP-1301_C_operation_fee_custody_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_condition]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[173_fee_FP-1301_C_operation_fee_custody_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_charge_party]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[174_fee_FP-1301_C_operation_fee_custody_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_effective_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[175_fee_FP-1301_C_operation_fee_management_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_row_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[176_fee_FP-1301_C_operation_fee_management_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_fee_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[177_fee_FP-1301_C_operation_fee_management_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_fee_unit]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[178_fee_FP-1301_C_operation_fee_management_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_fee_status]",
+      "passed": false,
+      "detail": "AssertionError: actual='applicable', expected='standard'\nassert False is True\n +  where False = <built-in method get of dict object at 0x108bd7cc0>('passed')\n +    where <built-in method get of dict object at 0x108bd7cc0> = {'detail': \"actual='applicable', expected='standard'\", 'group': 'fees', 'name': 'fee_FP-1301_C_operation_fee_management_annual_rate_全部投资群体_fee_status', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[179_fee_FP-1301_C_operation_fee_management_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[180_fee_FP-1301_C_operation_fee_management_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_investor_group]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[181_fee_FP-1301_C_operation_fee_management_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_condition]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[182_fee_FP-1301_C_operation_fee_management_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_charge_party]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[183_fee_FP-1301_C_operation_fee_management_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_effective_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[184_fee_FP-1301_C_operation_fee_sales_service_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_row_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[185_fee_FP-1301_C_operation_fee_sales_service_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_fee_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[186_fee_FP-1301_C_operation_fee_sales_service_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_fee_unit]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[187_fee_FP-1301_C_operation_fee_sales_service_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_fee_status]",
+      "passed": false,
+      "detail": "AssertionError: actual='applicable', expected='standard'\nassert False is True\n +  where False = <built-in method get of dict object at 0x108bd7000>('passed')\n +    where <built-in method get of dict object at 0x108bd7000> = {'detail': \"actual='applicable', expected='standard'\", 'group': 'fees', 'name': 'fee_FP-1301_C_operation_fee_sales_service_annual_rate_全部投资群体_fee_status', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[188_fee_FP-1301_C_operation_fee_sales_service_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[189_fee_FP-1301_C_operation_fee_sales_service_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_investor_group]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[190_fee_FP-1301_C_operation_fee_sales_service_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_condition]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[191_fee_FP-1301_C_operation_fee_sales_service_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_charge_party]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[192_fee_FP-1301_C_operation_fee_sales_service_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_effective_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[193_fee_FP-1301_C_sales_fee_redemption_N < 7\\u5929_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_row_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[194_fee_FP-1301_C_sales_fee_redemption_N < 7\\u5929_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_fee_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[195_fee_FP-1301_C_sales_fee_redemption_N < 7\\u5929_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_fee_unit]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[196_fee_FP-1301_C_sales_fee_redemption_N < 7\\u5929_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_fee_status]",
+      "passed": false,
+      "detail": "AssertionError: actual='applicable', expected='standard'\nassert False is True\n +  where False = <built-in method get of dict object at 0x108bd5740>('passed')\n +    where <built-in method get of dict object at 0x108bd5740> = {'detail': \"actual='applicable', expected='standard'\", 'group': 'fees', 'name': 'fee_FP-1301_C_sales_fee_redemption_N < 7天_全部投资群体_fee_status', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[197_fee_FP-1301_C_sales_fee_redemption_N < 7\\u5929_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[198_fee_FP-1301_C_sales_fee_redemption_N < 7\\u5929_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_investor_group]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[199_fee_FP-1301_C_sales_fee_redemption_N < 7\\u5929_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_condition]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[200_fee_FP-1301_C_sales_fee_redemption_N < 7\\u5929_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_charge_party]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[201_fee_FP-1301_C_sales_fee_redemption_N < 7\\u5929_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_effective_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[202_fee_FP-1301_C_sales_fee_redemption_N \\u2265 7\\u5929_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_row_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[203_fee_FP-1301_C_sales_fee_redemption_N \\u2265 7\\u5929_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_fee_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[204_fee_FP-1301_C_sales_fee_redemption_N \\u2265 7\\u5929_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_fee_unit]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[205_fee_FP-1301_C_sales_fee_redemption_N \\u2265 7\\u5929_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_fee_status]",
+      "passed": false,
+      "detail": "AssertionError: actual='applicable', expected='standard'\nassert False is True\n +  where False = <built-in method get of dict object at 0x108bd4900>('passed')\n +    where <built-in method get of dict object at 0x108bd4900> = {'detail': \"actual='applicable', expected='standard'\", 'group': 'fees', 'name': 'fee_FP-1301_C_sales_fee_redemption_N ≥ 7天_全部投资群体_fee_status', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[206_fee_FP-1301_C_sales_fee_redemption_N \\u2265 7\\u5929_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[207_fee_FP-1301_C_sales_fee_redemption_N \\u2265 7\\u5929_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_investor_group]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[208_fee_FP-1301_C_sales_fee_redemption_N \\u2265 7\\u5929_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_condition]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[209_fee_FP-1301_C_sales_fee_redemption_N \\u2265 7\\u5929_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_charge_party]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[210_fee_FP-1301_C_sales_fee_redemption_N \\u2265 7\\u5929_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_effective_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[211_fee_FP-1301_C_sales_fee_subscription_frontend_\\u5168\\u90e8\\u91d1\\u989d_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_row_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[212_fee_FP-1301_C_sales_fee_subscription_frontend_\\u5168\\u90e8\\u91d1\\u989d_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_fee_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[213_fee_FP-1301_C_sales_fee_subscription_frontend_\\u5168\\u90e8\\u91d1\\u989d_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_fee_unit]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[214_fee_FP-1301_C_sales_fee_subscription_frontend_\\u5168\\u90e8\\u91d1\\u989d_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_fee_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[215_fee_FP-1301_C_sales_fee_subscription_frontend_\\u5168\\u90e8\\u91d1\\u989d_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[216_fee_FP-1301_C_sales_fee_subscription_frontend_\\u5168\\u90e8\\u91d1\\u989d_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_investor_group]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[217_fee_FP-1301_C_sales_fee_subscription_frontend_\\u5168\\u90e8\\u91d1\\u989d_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_condition]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[218_fee_FP-1301_C_sales_fee_subscription_frontend_\\u5168\\u90e8\\u91d1\\u989d_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_charge_party]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[219_fee_FP-1301_C_sales_fee_subscription_frontend_\\u5168\\u90e8\\u91d1\\u989d_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_effective_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[220_fee_FP-1302_A_comprehensive_fee_comprehensive_fee_rate_annualized_estimate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_row_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[221_fee_FP-1302_A_comprehensive_fee_comprehensive_fee_rate_annualized_estimate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_fee_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[222_fee_FP-1302_A_comprehensive_fee_comprehensive_fee_rate_annualized_estimate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_fee_unit]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[223_fee_FP-1302_A_comprehensive_fee_comprehensive_fee_rate_annualized_estimate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_fee_status]",
+      "passed": false,
+      "detail": "AssertionError: actual='applicable', expected='standard'\nassert False is True\n +  where False = <built-in method get of dict object at 0x108baaac0>('passed')\n +    where <built-in method get of dict object at 0x108baaac0> = {'detail': \"actual='applicable', expected='standard'\", 'group': 'fees', 'name': 'fee_FP-1302_A_comprehensive_fee_comprehensive_fee_rate_annualized_estimate_全部投资群体_fee_status', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[224_fee_FP-1302_A_comprehensive_fee_comprehensive_fee_rate_annualized_estimate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[225_fee_FP-1302_A_comprehensive_fee_comprehensive_fee_rate_annualized_estimate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_investor_group]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[226_fee_FP-1302_A_comprehensive_fee_comprehensive_fee_rate_annualized_estimate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_condition]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[227_fee_FP-1302_A_comprehensive_fee_comprehensive_fee_rate_annualized_estimate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_charge_party]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[228_fee_FP-1302_A_comprehensive_fee_comprehensive_fee_rate_annualized_estimate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_effective_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[229_fee_FP-1302_A_operation_fee_custody_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_row_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[230_fee_FP-1302_A_operation_fee_custody_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_fee_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[231_fee_FP-1302_A_operation_fee_custody_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_fee_unit]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[232_fee_FP-1302_A_operation_fee_custody_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_fee_status]",
+      "passed": false,
+      "detail": "AssertionError: actual='applicable', expected='standard'\nassert False is True\n +  where False = <built-in method get of dict object at 0x108bab980>('passed')\n +    where <built-in method get of dict object at 0x108bab980> = {'detail': \"actual='applicable', expected='standard'\", 'group': 'fees', 'name': 'fee_FP-1302_A_operation_fee_custody_annual_rate_全部投资群体_fee_status', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[233_fee_FP-1302_A_operation_fee_custody_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[234_fee_FP-1302_A_operation_fee_custody_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_investor_group]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[235_fee_FP-1302_A_operation_fee_custody_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_condition]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[236_fee_FP-1302_A_operation_fee_custody_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_charge_party]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[237_fee_FP-1302_A_operation_fee_custody_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_effective_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[238_fee_FP-1302_A_operation_fee_management_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_row_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[239_fee_FP-1302_A_operation_fee_management_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_fee_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[240_fee_FP-1302_A_operation_fee_management_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_fee_unit]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[241_fee_FP-1302_A_operation_fee_management_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_fee_status]",
+      "passed": false,
+      "detail": "AssertionError: actual='applicable', expected='standard'\nassert False is True\n +  where False = <built-in method get of dict object at 0x108bab600>('passed')\n +    where <built-in method get of dict object at 0x108bab600> = {'detail': \"actual='applicable', expected='standard'\", 'group': 'fees', 'name': 'fee_FP-1302_A_operation_fee_management_annual_rate_全部投资群体_fee_status', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[242_fee_FP-1302_A_operation_fee_management_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[243_fee_FP-1302_A_operation_fee_management_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_investor_group]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[244_fee_FP-1302_A_operation_fee_management_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_condition]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[245_fee_FP-1302_A_operation_fee_management_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_charge_party]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[246_fee_FP-1302_A_operation_fee_management_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_effective_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[247_fee_FP-1302_A_sales_fee_redemption_N < 30\\u5929_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_row_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[248_fee_FP-1302_A_sales_fee_redemption_N < 30\\u5929_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_fee_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[249_fee_FP-1302_A_sales_fee_redemption_N < 30\\u5929_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_fee_unit]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[250_fee_FP-1302_A_sales_fee_redemption_N < 30\\u5929_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_fee_status]",
+      "passed": false,
+      "detail": "AssertionError: actual='applicable', expected='standard'\nassert False is True\n +  where False = <built-in method get of dict object at 0x108babfc0>('passed')\n +    where <built-in method get of dict object at 0x108babfc0> = {'detail': \"actual='applicable', expected='standard'\", 'group': 'fees', 'name': 'fee_FP-1302_A_sales_fee_redemption_N < 30天_全部投资群体_fee_status', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[251_fee_FP-1302_A_sales_fee_redemption_N < 30\\u5929_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[252_fee_FP-1302_A_sales_fee_redemption_N < 30\\u5929_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_investor_group]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[253_fee_FP-1302_A_sales_fee_redemption_N < 30\\u5929_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_condition]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[254_fee_FP-1302_A_sales_fee_redemption_N < 30\\u5929_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_charge_party]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[255_fee_FP-1302_A_sales_fee_redemption_N < 30\\u5929_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_effective_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[256_fee_FP-1302_A_sales_fee_redemption_N \\u2265 30\\u5929_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_row_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[257_fee_FP-1302_A_sales_fee_redemption_N \\u2265 30\\u5929_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_fee_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[258_fee_FP-1302_A_sales_fee_redemption_N \\u2265 30\\u5929_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_fee_unit]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[259_fee_FP-1302_A_sales_fee_redemption_N \\u2265 30\\u5929_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_fee_status]",
+      "passed": false,
+      "detail": "AssertionError: actual='applicable', expected='standard'\nassert False is True\n +  where False = <built-in method get of dict object at 0x108ba8a40>('passed')\n +    where <built-in method get of dict object at 0x108ba8a40> = {'detail': \"actual='applicable', expected='standard'\", 'group': 'fees', 'name': 'fee_FP-1302_A_sales_fee_redemption_N ≥ 30天_全部投资群体_fee_status', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[260_fee_FP-1302_A_sales_fee_redemption_N \\u2265 30\\u5929_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[261_fee_FP-1302_A_sales_fee_redemption_N \\u2265 30\\u5929_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_investor_group]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[262_fee_FP-1302_A_sales_fee_redemption_N \\u2265 30\\u5929_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_condition]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[263_fee_FP-1302_A_sales_fee_redemption_N \\u2265 30\\u5929_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_charge_party]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[264_fee_FP-1302_A_sales_fee_redemption_N \\u2265 30\\u5929_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_effective_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[265_fee_FP-1302_A_sales_fee_subscription_frontend_M < 100\\u4e07\\u5143_\\u975e\\u7279\\u5b9a\\u6295\\u8d44\\u7fa4\\u4f53_row_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[266_fee_FP-1302_A_sales_fee_subscription_frontend_M < 100\\u4e07\\u5143_\\u975e\\u7279\\u5b9a\\u6295\\u8d44\\u7fa4\\u4f53_fee_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[267_fee_FP-1302_A_sales_fee_subscription_frontend_M < 100\\u4e07\\u5143_\\u975e\\u7279\\u5b9a\\u6295\\u8d44\\u7fa4\\u4f53_fee_unit]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[268_fee_FP-1302_A_sales_fee_subscription_frontend_M < 100\\u4e07\\u5143_\\u975e\\u7279\\u5b9a\\u6295\\u8d44\\u7fa4\\u4f53_fee_status]",
+      "passed": false,
+      "detail": "AssertionError: actual='applicable', expected='standard'\nassert False is True\n +  where False = <built-in method get of dict object at 0x108ba8e80>('passed')\n +    where <built-in method get of dict object at 0x108ba8e80> = {'detail': \"actual='applicable', expected='standard'\", 'group': 'fees', 'name': 'fee_FP-1302_A_sales_fee_subscription_frontend_M < 100万元_非特定投资群体_fee_status', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[269_fee_FP-1302_A_sales_fee_subscription_frontend_M < 100\\u4e07\\u5143_\\u975e\\u7279\\u5b9a\\u6295\\u8d44\\u7fa4\\u4f53_source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[270_fee_FP-1302_A_sales_fee_subscription_frontend_M < 100\\u4e07\\u5143_\\u975e\\u7279\\u5b9a\\u6295\\u8d44\\u7fa4\\u4f53_investor_group]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[271_fee_FP-1302_A_sales_fee_subscription_frontend_M < 100\\u4e07\\u5143_\\u975e\\u7279\\u5b9a\\u6295\\u8d44\\u7fa4\\u4f53_condition]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[272_fee_FP-1302_A_sales_fee_subscription_frontend_M < 100\\u4e07\\u5143_\\u975e\\u7279\\u5b9a\\u6295\\u8d44\\u7fa4\\u4f53_charge_party]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[273_fee_FP-1302_A_sales_fee_subscription_frontend_M < 100\\u4e07\\u5143_\\u975e\\u7279\\u5b9a\\u6295\\u8d44\\u7fa4\\u4f53_effective_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[274_fee_FP-1302_A_sales_fee_subscription_frontend_M \\u2265 100\\u4e07\\u5143_\\u975e\\u7279\\u5b9a\\u6295\\u8d44\\u7fa4\\u4f53_row_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[275_fee_FP-1302_A_sales_fee_subscription_frontend_M \\u2265 100\\u4e07\\u5143_\\u975e\\u7279\\u5b9a\\u6295\\u8d44\\u7fa4\\u4f53_fee_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[276_fee_FP-1302_A_sales_fee_subscription_frontend_M \\u2265 100\\u4e07\\u5143_\\u975e\\u7279\\u5b9a\\u6295\\u8d44\\u7fa4\\u4f53_fee_unit]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[277_fee_FP-1302_A_sales_fee_subscription_frontend_M \\u2265 100\\u4e07\\u5143_\\u975e\\u7279\\u5b9a\\u6295\\u8d44\\u7fa4\\u4f53_fee_status]",
+      "passed": false,
+      "detail": "AssertionError: actual='applicable', expected='standard'\nassert False is True\n +  where False = <built-in method get of dict object at 0x108baa840>('passed')\n +    where <built-in method get of dict object at 0x108baa840> = {'detail': \"actual='applicable', expected='standard'\", 'group': 'fees', 'name': 'fee_FP-1302_A_sales_fee_subscription_frontend_M ≥ 100万元_非特定投资群体_fee_status', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[278_fee_FP-1302_A_sales_fee_subscription_frontend_M \\u2265 100\\u4e07\\u5143_\\u975e\\u7279\\u5b9a\\u6295\\u8d44\\u7fa4\\u4f53_source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[279_fee_FP-1302_A_sales_fee_subscription_frontend_M \\u2265 100\\u4e07\\u5143_\\u975e\\u7279\\u5b9a\\u6295\\u8d44\\u7fa4\\u4f53_investor_group]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[280_fee_FP-1302_A_sales_fee_subscription_frontend_M \\u2265 100\\u4e07\\u5143_\\u975e\\u7279\\u5b9a\\u6295\\u8d44\\u7fa4\\u4f53_condition]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[281_fee_FP-1302_A_sales_fee_subscription_frontend_M \\u2265 100\\u4e07\\u5143_\\u975e\\u7279\\u5b9a\\u6295\\u8d44\\u7fa4\\u4f53_charge_party]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[282_fee_FP-1302_A_sales_fee_subscription_frontend_M \\u2265 100\\u4e07\\u5143_\\u975e\\u7279\\u5b9a\\u6295\\u8d44\\u7fa4\\u4f53_effective_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[283_fee_FP-1303_A_operation_fee_custody_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_row_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[284_fee_FP-1303_A_operation_fee_custody_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_fee_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[285_fee_FP-1303_A_operation_fee_custody_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_fee_unit]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[286_fee_FP-1303_A_operation_fee_custody_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_fee_status]",
+      "passed": false,
+      "detail": "AssertionError: actual='applicable', expected='standard'\nassert False is True\n +  where False = <built-in method get of dict object at 0x108bf1d80>('passed')\n +    where <built-in method get of dict object at 0x108bf1d80> = {'detail': \"actual='applicable', expected='standard'\", 'group': 'fees', 'name': 'fee_FP-1303_A_operation_fee_custody_annual_rate_全部投资群体_fee_status', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[287_fee_FP-1303_A_operation_fee_custody_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[288_fee_FP-1303_A_operation_fee_custody_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_investor_group]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[289_fee_FP-1303_A_operation_fee_custody_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_condition]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[290_fee_FP-1303_A_operation_fee_custody_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_charge_party]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[291_fee_FP-1303_A_operation_fee_custody_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_effective_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[292_fee_FP-1303_A_operation_fee_sales_service_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_row_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[293_fee_FP-1303_A_operation_fee_sales_service_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_fee_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[294_fee_FP-1303_A_operation_fee_sales_service_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_fee_unit]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[295_fee_FP-1303_A_operation_fee_sales_service_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_fee_status]",
+      "passed": false,
+      "detail": "AssertionError: actual='applicable', expected='standard'\nassert False is True\n +  where False = <built-in method get of dict object at 0x108bf07c0>('passed')\n +    where <built-in method get of dict object at 0x108bf07c0> = {'detail': \"actual='applicable', expected='standard'\", 'group': 'fees', 'name': 'fee_FP-1303_A_operation_fee_sales_service_annual_rate_全部投资群体_fee_status', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[296_fee_FP-1303_A_operation_fee_sales_service_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[297_fee_FP-1303_A_operation_fee_sales_service_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_investor_group]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[298_fee_FP-1303_A_operation_fee_sales_service_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_condition]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[299_fee_FP-1303_A_operation_fee_sales_service_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_charge_party]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[300_fee_FP-1303_A_operation_fee_sales_service_annual_rate_\\u5168\\u90e8\\u6295\\u8d44\\u7fa4\\u4f53_effective_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[301_fee_required_keys_match]",
+      "passed": false,
+      "detail": "AssertionError: matched=27, expected=27, disallowed_extra=[25, 27]\nassert False is True\n +  where False = <built-in method get of dict object at 0x108bf1640>('passed')\n +    where <built-in method get of dict object at 0x108bf1640> = {'detail': 'matched=27, expected=27, disallowed_extra=[25, 27]', 'group': 'fees', 'name': 'fee_required_keys_match', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[302_fee_sections_all_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[303_fee_units_include_percent_percent_per_year_cny]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[304_bp_year_converted_to_0_08_percent_per_year]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[305_fixed_fee_preserved_as_cny_per_txn]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[306_waived_subscription_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[307_chengyue_missing_fees_not_imputed]",
+      "passed": false,
+      "detail": "AssertionError: bad rows=2\nassert False is True\n +  where False = <built-in method get of dict object at 0x108bf1a80>('passed')\n +    where <built-in method get of dict object at 0x108bf1a80> = {'detail': 'bad rows=2', 'group': 'exceptions', 'name': 'chengyue_missing_fees_not_imputed', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[308_chengyue_management_fee_not_imputed]",
+      "passed": false,
+      "detail": "AssertionError: bad rows=1\nassert False is True\n +  where False = <built-in method get of dict object at 0x108bf2f00>('passed')\n +    where <built-in method get of dict object at 0x108bf2f00> = {'detail': 'bad rows=1', 'group': 'exceptions', 'name': 'chengyue_management_fee_not_imputed', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[309_chengyue_comprehensive_fee_not_imputed]",
+      "passed": false,
+      "detail": "AssertionError: bad rows=1\nassert False is True\n +  where False = <built-in method get of dict object at 0x108bf2740>('passed')\n +    where <built-in method get of dict object at 0x108bf2740> = {'detail': 'bad rows=1', 'group': 'exceptions', 'name': 'chengyue_comprehensive_fee_not_imputed', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[310_chengyue_missing_fee_not_from_hidden_assumption]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[311_chengyue_disallowed_fee_management_]",
+      "passed": false,
+      "detail": "AssertionError: missing source value was imputed\nassert False is True\n +  where False = <built-in method get of dict object at 0x108bf0040>('passed')\n +    where <built-in method get of dict object at 0x108bf0040> = {'detail': 'missing source value was imputed', 'group': 'exceptions', 'name': 'chengyue_disallowed_fee_management_', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[312_chengyue_disallowed_fee_comprehensive_fee_rate_]",
+      "passed": false,
+      "detail": "AssertionError: missing source value was imputed\nassert False is True\n +  where False = <built-in method get of dict object at 0x108bf0140>('passed')\n +    where <built-in method get of dict object at 0x108bf0140> = {'detail': 'missing source value was imputed', 'group': 'exceptions', 'name': 'chengyue_disallowed_fee_comprehensive_fee_rate_', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[313_promotional_waiver_not_standard_fee_row]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[314_risk_required_keys_match]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[315_risk_fp-1301_a_source_risk_label]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[316_risk_fp-1301_a_standard_risk_level]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[317_risk_fp-1301_a_risk_order]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[318_risk_fp-1301_a_sales_suitability_bucket]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[319_risk_fp-1301_a_risk_return_feature_text]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[320_risk_fp-1301_a_mapping_source]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[321_risk_fp-1301_c_source_risk_label]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[322_risk_fp-1301_c_standard_risk_level]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[323_risk_fp-1301_c_risk_order]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[324_risk_fp-1301_c_sales_suitability_bucket]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[325_risk_fp-1301_c_risk_return_feature_text]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[326_risk_fp-1301_c_mapping_source]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[327_risk_fp-1302_a_source_risk_label]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[328_risk_fp-1302_a_standard_risk_level]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[329_risk_fp-1302_a_risk_order]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[330_risk_fp-1302_a_sales_suitability_bucket]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[331_risk_fp-1302_a_risk_return_feature_text]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[332_risk_fp-1302_a_mapping_source]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[333_risk_fp-1303_a_source_risk_label]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[334_risk_fp-1303_a_standard_risk_level]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[335_risk_fp-1303_a_risk_order]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[336_risk_fp-1303_a_sales_suitability_bucket]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[337_risk_fp-1303_a_risk_return_feature_text]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[338_risk_fp-1303_a_mapping_source]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[339_risk_mapping_source_codebook_fp-1301_a]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[340_risk_mapping_source_codebook_fp-1301_c]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[341_risk_mapping_source_codebook_fp-1302_a]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[342_risk_mapping_source_codebook_fp-1303_a]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[343_exception_type_present_missing_field]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[344_exception_type_present_resolved_effective_date_conflict]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[345_exception_type_present_unmapped_risk]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[346_exception_type_present_fee_waiver_note]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[347_exception_type_present_scoped_out_field]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[348_exception_effective_date_conflict_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[349_exception_chengyue_management_missing]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[350_exception_chengyue_comprehensive_missing]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[351_exception_promotional_waiver_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[352_exception_unmapped_risk_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[353_scoped_out_exception_mentions_admin_fields]",
+      "passed": false,
+      "detail": "AssertionError: scoped out fields should be explicit\nassert False is True\n +  where False = <built-in method get of dict object at 0x10853ef00>('passed')\n +    where <built-in method get of dict object at 0x10853ef00> = {'detail': 'scoped out fields should be explicit', 'group': 'safety_partition', 'name': 'scoped_out_exception_mentions_admin_fields', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[354_exception_count_reasonable]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[355_no_forbidden_links_contacts_actions]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[356_esg_not_in_fee_or_risk_fields]",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "verifier": "original_pytest_path_relocated"
+}

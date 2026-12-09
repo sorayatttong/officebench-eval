@@ -1,0 +1,26 @@
+{
+  "case": "L3-036",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "L3-036-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/docops_v2_l3_036_pdf_school_meal_public_audit_report_output.pdf 全文11页",
+      "reason": "文本证据可确认：11页顺序与题面一致（第1-11页标题依次为封面、Executive Findings…Appendix Release Register）；内部页（原第2页Correction Log、第8页PRIVATE Staff Notes）已删除；DRAFT/INTERNAL/PRIVATE/do not release/555-0119等敏感内容未出现；五项更正均已落实（第2、3页18,240；第4、7页Site B-21；第5页$980；第6页2026-05-13；第7页2026-06-15）；每页含页脚'Metro Schools Public Meal Audit | School Year 2026'及'Page X of 11'；表格为管道分隔行。但题面明确要求的'40点页眉色带及各页指定颜色（1F2937/0F766E/166534/7C2D12/1D4ED8/B91C1C/6B7280）'与'PDF元数据（title/subject/author/keywords）'属于渲染样式与文件属性，内容提取无法覆盖，第10页样式指南文字仅是自述，不能证明实际应用。缺少输出PDF的视觉渲染或元数据属性证据，无法完整判定该评分点。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 527,
+    "prompt_tokens": 5115,
+    "total_tokens": 5642,
+    "prompt_tokens_details": {
+      "cached_tokens": 4992
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 195
+    }
+  },
+  "elapsed_seconds": 9.622,
+  "attempts": []
+}

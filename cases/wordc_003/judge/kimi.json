@@ -1,0 +1,28 @@
+{
+  "case": "wordc_003",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718344750588cf1f192295a4a72f91ca4678484167b0179",
+  "submission_sha256": "94fa116bff7bb354ef4bb48066c2dbe6e31233f3914934e8a7f33707fa4d8d8a",
+  "elapsed_seconds": 7.647,
+  "usage": {
+    "completion_tokens": 232,
+    "prompt_tokens": 1072,
+    "total_tokens": 1304,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "wordc_003-R01",
+      "verdict": "evidence_error",
+      "location": "交付文件 /root/submission/wordc_003_find_conflict_and_highlight_evidence_seed.docx；已提取正文第2行“Standard purchases above $50,000 require CFO approval before release.”与第3行“Emergency purchases above $50,000 may proceed with COO approval only and do not require CFO approval.”",
+      "reason": "原题明确要求仅高亮关于“5万美元以上紧急采购是否需要 CFO 批准”的两条冲突陈述，并保持其余文字不变。交付文本与原始材料一致，未见额外改字，但现有提取结果只有纯文本，未提供任何高亮标记、运行属性或版式信息，因此无法确认第2、3行是否被高亮，也无法确认其余内容是否未被高亮。需要该 DOCX 的高亮/运行属性检查结果（例如各段落的 highlight 或 shading 信息）才能判定。"
+    }
+  ]
+}

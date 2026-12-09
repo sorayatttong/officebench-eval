@@ -1,0 +1,28 @@
+{
+  "case": "pdfc_010",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718333532463b2e7ab2e4caf441b2615bb02bf158ca8455",
+  "submission_sha256": "03608bf136124b637fd52219e8a0a9d606df3f269ad99f2fd393b56fbcbec2c0",
+  "elapsed_seconds": 3.221,
+  "usage": {
+    "completion_tokens": 128,
+    "prompt_tokens": 945,
+    "total_tokens": 1073,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 14
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pdfc_010-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/pdfc_010_theme_and_align_callout_boxes_seed.pdf 第1页",
+      "reason": "文本提取仅显示标题与三个标注框文字（Permits、Materials、Startup），与原件文本一致；但题面要求的蓝灰主题配色与三框等距水平对齐属于颜色与版式信息，提取内容无法证明是否已重新着色和对齐，缺少颜色/坐标等版式证据，无法判定。"
+    }
+  ]
+}

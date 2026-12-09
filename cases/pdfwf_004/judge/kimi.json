@@ -1,0 +1,28 @@
+{
+  "case": "pdfwf_004",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217967184373934de2cf568a9a04a3957d59acb492788b8dce53",
+  "submission_sha256": "4794b8c53f5a275c1fdfd8adc61d443f81b2867689f79a79a91148c847e52bc4",
+  "elapsed_seconds": 5.909,
+  "usage": {
+    "completion_tokens": 207,
+    "prompt_tokens": 900,
+    "total_tokens": 1107,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pdfwf_004-R01",
+      "verdict": "evidence_error",
+      "location": "交付件 /root/submission/pdfwf_004_board_packet_cover_refresh_seed.pdf 第1—4页；已提取文本未包含 PDF 书签/大纲信息",
+      "reason": "题面要求删除 Draft: 前缀、删除草稿封面、按 Cover、Management Summary、Working Pages、Closing 恢复顺序，并为每个实时页面添加书签。交付件第1页为“Cover / Board Packet / Release Ready / Page labels normalized”，第2页为“Management Summary”，第3页为“Working Pages”，第4页为“Closing”，正文均已去掉 Draft: 前缀，原第5页“Draft Cover / Superseded draft page...”已删除，实时 wording 与原材料一致；但现有提取内容无法确认是否为四个实时页面分别添加了 PDF 书签，因此不能判定整项通过。需补充该书签/大纲结构证据。"
+    }
+  ]
+}

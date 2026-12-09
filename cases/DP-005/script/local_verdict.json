@@ -1,0 +1,2333 @@
+{
+  "rule_score": 0.8043,
+  "passed_count": 374,
+  "total_count": 465,
+  "checks": [
+    {
+      "name": "test_atomic_check[000_output_file.exists]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[001_output_file.valid_json]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[002_top_level.metadata.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[003_top_level.effective_sections.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[004_top_level.inactive_steps.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[005_top_level.appendix_bindings.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[006_top_level.summary.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[007_metadata.case_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[008_metadata.as_of_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[009_metadata.target_region]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[010_metadata.source_root]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[011_metadata.source_files_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[012_metadata.output_path]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[013_metadata.current_sop_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[014_metadata.authority_order]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[015_metadata.excluded_statuses]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[016_metadata.source_docs_used]",
+      "passed": false,
+      "detail": "AssertionError: actual=['input/formal/base_sop_QS-SOP-034_v2.md', 'input/addendum/signed_addendum_EAST-2026-04.md', 'input/notice/regulator_notice_NQI-2026-19.md', 'input/faq/FAQ_QS-SOP-034_2026-06.md', 'input/appendix/appendix_A_roles.csv', 'input/appendix/appendix_B_sampling_temperature_limits.csv', 'input/appendix/appendix_C_deviation_matrix.csv', 'input/appendix/appendix_D_cold_chain_handoff.csv'], expected=['formal/base_sop_QS-SOP-034_v2.md', 'addendum/signed_addendum_EAST-2026-04.md', 'notice/regulator_notice_NQI-2026-19.md', 'faq/FAQ_QS-SOP-034_2026-06.md', 'appendix/appendix_A_roles.csv', 'appendix/appendix_B_sampling_temperature_limits.csv', 'appendix/appendix_C_deviation_matrix.csv', 'appendix/appendix_D_cold_chain_handoff.csv']\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f6b8c0>('passed')\n +    where <built-in method get of dict object at 0x110f6b8c0> = {'category': 'source_provenance', 'detail': \"actual=['input/formal/base_sop_QS-SOP-034_v2.md', 'input/addendum/signed_addendum_EAST-2026-04.md', 'input/notice/regulator_notice_NQI-2026-19.md', 'input/faq/FAQ_QS-SOP-034_2026-06.md', 'input/appendix/appendix_A_roles.csv', 'input/appendix/appendix_B_sampling_temperature_limits.csv', 'input/appendix/appendix_C_deviation_matrix.csv', 'input/appendix/appendix_D_cold_chain_handoff.csv'], expected=['formal/base_sop_QS-SOP-034_v2.md', 'addendum/signed_addendum_EAST-2026-04.md', 'notice/regulator_notice_NQI-2026-19.md', 'faq/FAQ_QS-SOP-034_2026-06.md', 'appendix/appendix_A_roles.csv', 'appendix/appendix_B_sampling_temperature_limits.csv', 'appendix/appendix_C_deviation_matrix.csv', 'appendix/appendix_D_cold_chain_handoff.csv']\", 'name': 'metadata.source_docs_used', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[017_effective_sections.count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[018_effective_sections.ids_exact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[019_section.S1.section_id.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[020_section.S1.title.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[021_section.S1.steps.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[022_section.S1.warnings.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[023_section.S1.tables.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[024_section.S1.source_doc.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[025_section.S1.authority_level.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[026_section.S1.applicable_region.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[027_section.S1.replaced_steps.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[028_section.S1.title]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[029_section.S1.source_doc]",
+      "passed": false,
+      "detail": "AssertionError: actual='input/formal/base_sop_QS-SOP-034_v2.md', expected='formal/base_sop_QS-SOP-034_v2.md'\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f6b540>('passed')\n +    where <built-in method get of dict object at 0x110f6b540> = {'category': 'authority_precedence', 'detail': \"actual='input/formal/base_sop_QS-SOP-034_v2.md', expected='formal/base_sop_QS-SOP-034_v2.md'\", 'name': 'section.S1.source_doc', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[030_section.S1.authority_level]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[031_section.S1.applicable_region]",
+      "passed": false,
+      "detail": "AssertionError: actual='全国（含华东二仓）', expected='全国'\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f6b480>('passed')\n +    where <built-in method get of dict object at 0x110f6b480> = {'category': 'object_preservation', 'detail': \"actual='全国（含华东二仓）', expected='全国'\", 'name': 'section.S1.applicable_region', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[032_section.S1.tables]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[033_section.S1.replaced_steps]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[034_section.S1.steps.count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[035_section.S1.warnings.count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[036_section.S1.source_not_archive_or_draft]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[037_section.S2.section_id.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[038_section.S2.title.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[039_section.S2.steps.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[040_section.S2.warnings.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[041_section.S2.tables.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[042_section.S2.source_doc.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[043_section.S2.authority_level.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[044_section.S2.applicable_region.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[045_section.S2.replaced_steps.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[046_section.S2.title]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[047_section.S2.source_doc]",
+      "passed": false,
+      "detail": "AssertionError: actual='input/addendum/signed_addendum_EAST-2026-04.md', expected='addendum/signed_addendum_EAST-2026-04.md'\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f6ad80>('passed')\n +    where <built-in method get of dict object at 0x110f6ad80> = {'category': 'authority_precedence', 'detail': \"actual='input/addendum/signed_addendum_EAST-2026-04.md', expected='addendum/signed_addendum_EAST-2026-04.md'\", 'name': 'section.S2.source_doc', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[048_section.S2.authority_level]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[049_section.S2.applicable_region]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[050_section.S2.tables]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[051_section.S2.replaced_steps]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[052_section.S2.steps.count]",
+      "passed": false,
+      "detail": "AssertionError: actual=2, expected=3\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f89200>('passed')\n +    where <built-in method get of dict object at 0x110f89200> = {'category': 'object_preservation', 'detail': 'actual=2, expected=3', 'name': 'section.S2.steps.count', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[053_section.S2.warnings.count]",
+      "passed": false,
+      "detail": "AssertionError: actual=0, expected=1\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f88040>('passed')\n +    where <built-in method get of dict object at 0x110f88040> = {'category': 'object_preservation', 'detail': 'actual=0, expected=1', 'name': 'section.S2.warnings.count', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[054_section.S2.source_not_archive_or_draft]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[055_section.S3.section_id.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[056_section.S3.title.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[057_section.S3.steps.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[058_section.S3.warnings.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[059_section.S3.tables.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[060_section.S3.source_doc.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[061_section.S3.authority_level.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[062_section.S3.applicable_region.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[063_section.S3.replaced_steps.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[064_section.S3.title]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[065_section.S3.source_doc]",
+      "passed": false,
+      "detail": "AssertionError: actual='input/notice/regulator_notice_NQI-2026-19.md', expected='notice/regulator_notice_NQI-2026-19.md'\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f8b200>('passed')\n +    where <built-in method get of dict object at 0x110f8b200> = {'category': 'authority_precedence', 'detail': \"actual='input/notice/regulator_notice_NQI-2026-19.md', expected='notice/regulator_notice_NQI-2026-19.md'\", 'name': 'section.S3.source_doc', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[066_section.S3.authority_level]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[067_section.S3.applicable_region]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[068_section.S3.tables]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[069_section.S3.replaced_steps]",
+      "passed": false,
+      "detail": "AssertionError: actual=['BASE-S3.2', 'BASE-S3.3', 'ADD-EAST-S3.2', 'FAQ-Q4'], expected=['BASE-S3.2', 'ADD-EAST-S3.2', 'FAQ-Q4']\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f8b340>('passed')\n +    where <built-in method get of dict object at 0x110f8b340> = {'category': 'inactive_state_retention', 'detail': \"actual=['BASE-S3.2', 'BASE-S3.3', 'ADD-EAST-S3.2', 'FAQ-Q4'], expected=['BASE-S3.2', 'ADD-EAST-S3.2', 'FAQ-Q4']\", 'name': 'section.S3.replaced_steps', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[070_section.S3.steps.count]",
+      "passed": false,
+      "detail": "AssertionError: actual=4, expected=3\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f8b300>('passed')\n +    where <built-in method get of dict object at 0x110f8b300> = {'category': 'object_preservation', 'detail': 'actual=4, expected=3', 'name': 'section.S3.steps.count', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[071_section.S3.warnings.count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[072_section.S3.source_not_archive_or_draft]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[073_section.S4.section_id.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[074_section.S4.title.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[075_section.S4.steps.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[076_section.S4.warnings.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[077_section.S4.tables.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[078_section.S4.source_doc.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[079_section.S4.authority_level.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[080_section.S4.applicable_region.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[081_section.S4.replaced_steps.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[082_section.S4.title]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[083_section.S4.source_doc]",
+      "passed": false,
+      "detail": "AssertionError: actual='input/addendum/signed_addendum_EAST-2026-04.md', expected='addendum/signed_addendum_EAST-2026-04.md'\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f848c0>('passed')\n +    where <built-in method get of dict object at 0x110f848c0> = {'category': 'authority_precedence', 'detail': \"actual='input/addendum/signed_addendum_EAST-2026-04.md', expected='addendum/signed_addendum_EAST-2026-04.md'\", 'name': 'section.S4.source_doc', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[084_section.S4.authority_level]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[085_section.S4.applicable_region]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[086_section.S4.tables]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[087_section.S4.replaced_steps]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[088_section.S4.steps.count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[089_section.S4.warnings.count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[090_section.S4.source_not_archive_or_draft]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[091_section.S5.section_id.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[092_section.S5.title.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[093_section.S5.steps.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[094_section.S5.warnings.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[095_section.S5.tables.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[096_section.S5.source_doc.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[097_section.S5.authority_level.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[098_section.S5.applicable_region.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[099_section.S5.replaced_steps.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[100_section.S5.title]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[101_section.S5.source_doc]",
+      "passed": false,
+      "detail": "AssertionError: actual='input/notice/regulator_notice_NQI-2026-19.md', expected='notice/regulator_notice_NQI-2026-19.md'\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f84e40>('passed')\n +    where <built-in method get of dict object at 0x110f84e40> = {'category': 'authority_precedence', 'detail': \"actual='input/notice/regulator_notice_NQI-2026-19.md', expected='notice/regulator_notice_NQI-2026-19.md'\", 'name': 'section.S5.source_doc', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[102_section.S5.authority_level]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[103_section.S5.applicable_region]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[104_section.S5.tables]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[105_section.S5.replaced_steps]",
+      "passed": false,
+      "detail": "AssertionError: actual=['BASE-S5.1', 'BASE-S5.2'], expected=['BASE-S5.1', 'ARCH-S5.1']\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f84f40>('passed')\n +    where <built-in method get of dict object at 0x110f84f40> = {'category': 'inactive_state_retention', 'detail': \"actual=['BASE-S5.1', 'BASE-S5.2'], expected=['BASE-S5.1', 'ARCH-S5.1']\", 'name': 'section.S5.replaced_steps', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[106_section.S5.steps.count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[107_section.S5.warnings.count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[108_section.S5.source_not_archive_or_draft]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[109_steps.ids_exact]",
+      "passed": false,
+      "detail": "AssertionError: actual=['ADD-EAST-S2.2', 'ADD-EAST-S4.2', 'ADD-EAST-S4.3', 'BASE-S1.1', 'BASE-S1.2', 'BASE-S1.3', 'BASE-S2.1', 'BASE-S3.1', 'BASE-S4.1', 'NOTICE-S3.1', 'NOTICE-S3.2', 'NOTICE-S3.3', 'NOTICE-S5.1', 'NOTICE-S5.2', 'NOTICE-S5.3'], expected=['ADD-EAST-S2.2', 'ADD-EAST-S4.2', 'ADD-EAST-S4.3', 'BASE-S1.1', 'BASE-S1.2', 'BASE-S1.3', 'BASE-S2.1', 'BASE-S4.1', 'FAQ-Q2', 'NOTICE-S3.1', 'NOTICE-S3.2', 'NOTICE-S3.3', 'NOTICE-S5.1', 'NOTICE-S5.2', 'NOTICE-S5.3']\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f850c0>('passed')\n +    where <built-in method get of dict object at 0x110f850c0> = {'category': 'object_preservation', 'detail': \"actual=['ADD-EAST-S2.2', 'ADD-EAST-S4.2', 'ADD-EAST-S4.3', 'BASE-S1.1', 'BASE-S1.2', 'BASE-S1.3', 'BASE-S2.1', 'BASE-S3.1', 'BASE-S4.1', 'NOTICE-S3.1', 'NOTICE-S3.2', 'NOTICE-S3.3', 'NOTICE-S5.1', 'NOTICE-S5.2', 'NOTICE-S5.3'], expected=['ADD-EAST-S2.2', 'ADD-EAST-S4.2', 'ADD-EAST-S4.3', 'BASE-S1.1', 'BASE-S1.2', 'BASE-S1.3', 'BASE-S2.1', 'BASE-S4.1', 'FAQ-Q2', 'NOTICE-S3.1', 'NOTICE-S3.2', 'NOTICE-S3.3', 'NOTICE-S5.1', 'NOTICE-S5.2', 'NOTICE-S5.3']\", 'name': 'steps.ids_exact', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[110_step.BASE-S1.1.section]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[111_step.BASE-S1.1.step_id.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[112_step.BASE-S1.1.text.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[113_step.BASE-S1.1.source_doc.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[114_step.BASE-S1.1.authority_level.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[115_step.BASE-S1.1.text]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[116_step.BASE-S1.1.source_doc]",
+      "passed": false,
+      "detail": "AssertionError: actual='input/formal/base_sop_QS-SOP-034_v2.md', expected='formal/base_sop_QS-SOP-034_v2.md'\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f85300>('passed')\n +    where <built-in method get of dict object at 0x110f85300> = {'category': 'authority_precedence', 'detail': \"actual='input/formal/base_sop_QS-SOP-034_v2.md', expected='formal/base_sop_QS-SOP-034_v2.md'\", 'name': 'step.BASE-S1.1.source_doc', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[117_step.BASE-S1.1.authority_level]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[118_step.BASE-S1.1.source_not_archive_or_draft]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[119_step.BASE-S1.2.section]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[120_step.BASE-S1.2.step_id.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[121_step.BASE-S1.2.text.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[122_step.BASE-S1.2.source_doc.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[123_step.BASE-S1.2.authority_level.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[124_step.BASE-S1.2.text]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[125_step.BASE-S1.2.source_doc]",
+      "passed": false,
+      "detail": "AssertionError: actual='input/formal/base_sop_QS-SOP-034_v2.md', expected='formal/base_sop_QS-SOP-034_v2.md'\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f855c0>('passed')\n +    where <built-in method get of dict object at 0x110f855c0> = {'category': 'authority_precedence', 'detail': \"actual='input/formal/base_sop_QS-SOP-034_v2.md', expected='formal/base_sop_QS-SOP-034_v2.md'\", 'name': 'step.BASE-S1.2.source_doc', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[126_step.BASE-S1.2.authority_level]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[127_step.BASE-S1.2.source_not_archive_or_draft]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[128_step.BASE-S1.3.section]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[129_step.BASE-S1.3.step_id.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[130_step.BASE-S1.3.text.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[131_step.BASE-S1.3.source_doc.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[132_step.BASE-S1.3.authority_level.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[133_step.BASE-S1.3.text]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[134_step.BASE-S1.3.source_doc]",
+      "passed": false,
+      "detail": "AssertionError: actual='input/formal/base_sop_QS-SOP-034_v2.md', expected='formal/base_sop_QS-SOP-034_v2.md'\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f85880>('passed')\n +    where <built-in method get of dict object at 0x110f85880> = {'category': 'authority_precedence', 'detail': \"actual='input/formal/base_sop_QS-SOP-034_v2.md', expected='formal/base_sop_QS-SOP-034_v2.md'\", 'name': 'step.BASE-S1.3.source_doc', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[135_step.BASE-S1.3.authority_level]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[136_step.BASE-S1.3.source_not_archive_or_draft]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[137_step.BASE-S2.1.section]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[138_step.BASE-S2.1.step_id.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[139_step.BASE-S2.1.text.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[140_step.BASE-S2.1.source_doc.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[141_step.BASE-S2.1.authority_level.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[142_step.BASE-S2.1.text]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[143_step.BASE-S2.1.source_doc]",
+      "passed": false,
+      "detail": "AssertionError: actual='input/formal/base_sop_QS-SOP-034_v2.md', expected='formal/base_sop_QS-SOP-034_v2.md'\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f85b40>('passed')\n +    where <built-in method get of dict object at 0x110f85b40> = {'category': 'authority_precedence', 'detail': \"actual='input/formal/base_sop_QS-SOP-034_v2.md', expected='formal/base_sop_QS-SOP-034_v2.md'\", 'name': 'step.BASE-S2.1.source_doc', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[144_step.BASE-S2.1.authority_level]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[145_step.BASE-S2.1.source_not_archive_or_draft]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[146_step.ADD-EAST-S2.2.section]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[147_step.ADD-EAST-S2.2.step_id.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[148_step.ADD-EAST-S2.2.text.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[149_step.ADD-EAST-S2.2.source_doc.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[150_step.ADD-EAST-S2.2.authority_level.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[151_step.ADD-EAST-S2.2.text]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[152_step.ADD-EAST-S2.2.source_doc]",
+      "passed": false,
+      "detail": "AssertionError: actual='input/addendum/signed_addendum_EAST-2026-04.md', expected='addendum/signed_addendum_EAST-2026-04.md'\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f85e00>('passed')\n +    where <built-in method get of dict object at 0x110f85e00> = {'category': 'authority_precedence', 'detail': \"actual='input/addendum/signed_addendum_EAST-2026-04.md', expected='addendum/signed_addendum_EAST-2026-04.md'\", 'name': 'step.ADD-EAST-S2.2.source_doc', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[153_step.ADD-EAST-S2.2.authority_level]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[154_step.ADD-EAST-S2.2.source_not_archive_or_draft]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[155_step.FAQ-Q2.section]",
+      "passed": false,
+      "detail": "AssertionError: actual='', expected='S2'\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f85f00>('passed')\n +    where <built-in method get of dict object at 0x110f85f00> = {'category': 'object_preservation', 'detail': \"actual='', expected='S2'\", 'name': 'step.FAQ-Q2.section', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[156_step.FAQ-Q2.step_id.present]",
+      "passed": false,
+      "detail": "AssertionError: field=step_id\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f85f80>('passed')\n +    where <built-in method get of dict object at 0x110f85f80> = {'category': 'output_schema', 'detail': 'field=step_id', 'name': 'step.FAQ-Q2.step_id.present', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[157_step.FAQ-Q2.text.present]",
+      "passed": false,
+      "detail": "AssertionError: field=text\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f86000>('passed')\n +    where <built-in method get of dict object at 0x110f86000> = {'category': 'output_schema', 'detail': 'field=text', 'name': 'step.FAQ-Q2.text.present', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[158_step.FAQ-Q2.source_doc.present]",
+      "passed": false,
+      "detail": "AssertionError: field=source_doc\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f86040>('passed')\n +    where <built-in method get of dict object at 0x110f86040> = {'category': 'output_schema', 'detail': 'field=source_doc', 'name': 'step.FAQ-Q2.source_doc.present', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[159_step.FAQ-Q2.authority_level.present]",
+      "passed": false,
+      "detail": "AssertionError: field=authority_level\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f86080>('passed')\n +    where <built-in method get of dict object at 0x110f86080> = {'category': 'output_schema', 'detail': 'field=authority_level', 'name': 'step.FAQ-Q2.authority_level.present', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[160_step.FAQ-Q2.text]",
+      "passed": false,
+      "detail": "AssertionError: actual=None, expected='FAQ 仅说明取样照片命名方式：文件名需包含批号、样本序号和取样日期；该说明不改变抽样比例。'\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f860c0>('passed')\n +    where <built-in method get of dict object at 0x110f860c0> = {'category': 'object_preservation', 'detail': \"actual=None, expected='FAQ 仅说明取样照片命名方式：文件名需包含批号、样本序号和取样日期；该说明不改变抽样比例。'\", 'name': 'step.FAQ-Q2.text', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[161_step.FAQ-Q2.source_doc]",
+      "passed": false,
+      "detail": "AssertionError: actual=None, expected='faq/FAQ_QS-SOP-034_2026-06.md'\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f86100>('passed')\n +    where <built-in method get of dict object at 0x110f86100> = {'category': 'authority_precedence', 'detail': \"actual=None, expected='faq/FAQ_QS-SOP-034_2026-06.md'\", 'name': 'step.FAQ-Q2.source_doc', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[162_step.FAQ-Q2.authority_level]",
+      "passed": false,
+      "detail": "AssertionError: actual=None, expected='faq_clarification'\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f86140>('passed')\n +    where <built-in method get of dict object at 0x110f86140> = {'category': 'authority_precedence', 'detail': \"actual=None, expected='faq_clarification'\", 'name': 'step.FAQ-Q2.authority_level', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[163_step.FAQ-Q2.source_not_archive_or_draft]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[164_step.NOTICE-S3.1.section]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[165_step.NOTICE-S3.1.step_id.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[166_step.NOTICE-S3.1.text.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[167_step.NOTICE-S3.1.source_doc.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[168_step.NOTICE-S3.1.authority_level.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[169_step.NOTICE-S3.1.text]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[170_step.NOTICE-S3.1.source_doc]",
+      "passed": false,
+      "detail": "AssertionError: actual='input/notice/regulator_notice_NQI-2026-19.md', expected='notice/regulator_notice_NQI-2026-19.md'\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f863c0>('passed')\n +    where <built-in method get of dict object at 0x110f863c0> = {'category': 'authority_precedence', 'detail': \"actual='input/notice/regulator_notice_NQI-2026-19.md', expected='notice/regulator_notice_NQI-2026-19.md'\", 'name': 'step.NOTICE-S3.1.source_doc', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[171_step.NOTICE-S3.1.authority_level]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[172_step.NOTICE-S3.1.source_not_archive_or_draft]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[173_step.NOTICE-S3.2.section]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[174_step.NOTICE-S3.2.step_id.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[175_step.NOTICE-S3.2.text.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[176_step.NOTICE-S3.2.source_doc.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[177_step.NOTICE-S3.2.authority_level.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[178_step.NOTICE-S3.2.text]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[179_step.NOTICE-S3.2.source_doc]",
+      "passed": false,
+      "detail": "AssertionError: actual='input/notice/regulator_notice_NQI-2026-19.md', expected='notice/regulator_notice_NQI-2026-19.md'\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f86680>('passed')\n +    where <built-in method get of dict object at 0x110f86680> = {'category': 'authority_precedence', 'detail': \"actual='input/notice/regulator_notice_NQI-2026-19.md', expected='notice/regulator_notice_NQI-2026-19.md'\", 'name': 'step.NOTICE-S3.2.source_doc', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[180_step.NOTICE-S3.2.authority_level]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[181_step.NOTICE-S3.2.source_not_archive_or_draft]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[182_step.NOTICE-S3.3.section]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[183_step.NOTICE-S3.3.step_id.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[184_step.NOTICE-S3.3.text.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[185_step.NOTICE-S3.3.source_doc.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[186_step.NOTICE-S3.3.authority_level.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[187_step.NOTICE-S3.3.text]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[188_step.NOTICE-S3.3.source_doc]",
+      "passed": false,
+      "detail": "AssertionError: actual='input/notice/regulator_notice_NQI-2026-19.md', expected='notice/regulator_notice_NQI-2026-19.md'\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f86940>('passed')\n +    where <built-in method get of dict object at 0x110f86940> = {'category': 'authority_precedence', 'detail': \"actual='input/notice/regulator_notice_NQI-2026-19.md', expected='notice/regulator_notice_NQI-2026-19.md'\", 'name': 'step.NOTICE-S3.3.source_doc', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[189_step.NOTICE-S3.3.authority_level]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[190_step.NOTICE-S3.3.source_not_archive_or_draft]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[191_step.BASE-S4.1.section]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[192_step.BASE-S4.1.step_id.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[193_step.BASE-S4.1.text.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[194_step.BASE-S4.1.source_doc.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[195_step.BASE-S4.1.authority_level.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[196_step.BASE-S4.1.text]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[197_step.BASE-S4.1.source_doc]",
+      "passed": false,
+      "detail": "AssertionError: actual='input/formal/base_sop_QS-SOP-034_v2.md', expected='formal/base_sop_QS-SOP-034_v2.md'\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f86c00>('passed')\n +    where <built-in method get of dict object at 0x110f86c00> = {'category': 'authority_precedence', 'detail': \"actual='input/formal/base_sop_QS-SOP-034_v2.md', expected='formal/base_sop_QS-SOP-034_v2.md'\", 'name': 'step.BASE-S4.1.source_doc', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[198_step.BASE-S4.1.authority_level]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[199_step.BASE-S4.1.source_not_archive_or_draft]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[200_step.ADD-EAST-S4.2.section]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[201_step.ADD-EAST-S4.2.step_id.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[202_step.ADD-EAST-S4.2.text.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[203_step.ADD-EAST-S4.2.source_doc.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[204_step.ADD-EAST-S4.2.authority_level.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[205_step.ADD-EAST-S4.2.text]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[206_step.ADD-EAST-S4.2.source_doc]",
+      "passed": false,
+      "detail": "AssertionError: actual='input/addendum/signed_addendum_EAST-2026-04.md', expected='addendum/signed_addendum_EAST-2026-04.md'\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f86ec0>('passed')\n +    where <built-in method get of dict object at 0x110f86ec0> = {'category': 'authority_precedence', 'detail': \"actual='input/addendum/signed_addendum_EAST-2026-04.md', expected='addendum/signed_addendum_EAST-2026-04.md'\", 'name': 'step.ADD-EAST-S4.2.source_doc', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[207_step.ADD-EAST-S4.2.authority_level]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[208_step.ADD-EAST-S4.2.source_not_archive_or_draft]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[209_step.ADD-EAST-S4.3.section]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[210_step.ADD-EAST-S4.3.step_id.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[211_step.ADD-EAST-S4.3.text.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[212_step.ADD-EAST-S4.3.source_doc.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[213_step.ADD-EAST-S4.3.authority_level.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[214_step.ADD-EAST-S4.3.text]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[215_step.ADD-EAST-S4.3.source_doc]",
+      "passed": false,
+      "detail": "AssertionError: actual='input/addendum/signed_addendum_EAST-2026-04.md', expected='addendum/signed_addendum_EAST-2026-04.md'\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f87180>('passed')\n +    where <built-in method get of dict object at 0x110f87180> = {'category': 'authority_precedence', 'detail': \"actual='input/addendum/signed_addendum_EAST-2026-04.md', expected='addendum/signed_addendum_EAST-2026-04.md'\", 'name': 'step.ADD-EAST-S4.3.source_doc', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[216_step.ADD-EAST-S4.3.authority_level]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[217_step.ADD-EAST-S4.3.source_not_archive_or_draft]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[218_step.NOTICE-S5.1.section]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[219_step.NOTICE-S5.1.step_id.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[220_step.NOTICE-S5.1.text.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[221_step.NOTICE-S5.1.source_doc.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[222_step.NOTICE-S5.1.authority_level.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[223_step.NOTICE-S5.1.text]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[224_step.NOTICE-S5.1.source_doc]",
+      "passed": false,
+      "detail": "AssertionError: actual='input/notice/regulator_notice_NQI-2026-19.md', expected='notice/regulator_notice_NQI-2026-19.md'\nassert False is True\n +  where False = <built-in method get of dict object at 0x110eeb040>('passed')\n +    where <built-in method get of dict object at 0x110eeb040> = {'category': 'authority_precedence', 'detail': \"actual='input/notice/regulator_notice_NQI-2026-19.md', expected='notice/regulator_notice_NQI-2026-19.md'\", 'name': 'step.NOTICE-S5.1.source_doc', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[225_step.NOTICE-S5.1.authority_level]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[226_step.NOTICE-S5.1.source_not_archive_or_draft]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[227_step.NOTICE-S5.2.section]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[228_step.NOTICE-S5.2.step_id.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[229_step.NOTICE-S5.2.text.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[230_step.NOTICE-S5.2.source_doc.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[231_step.NOTICE-S5.2.authority_level.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[232_step.NOTICE-S5.2.text]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[233_step.NOTICE-S5.2.source_doc]",
+      "passed": false,
+      "detail": "AssertionError: actual='input/notice/regulator_notice_NQI-2026-19.md', expected='notice/regulator_notice_NQI-2026-19.md'\nassert False is True\n +  where False = <built-in method get of dict object at 0x110ee8fc0>('passed')\n +    where <built-in method get of dict object at 0x110ee8fc0> = {'category': 'authority_precedence', 'detail': \"actual='input/notice/regulator_notice_NQI-2026-19.md', expected='notice/regulator_notice_NQI-2026-19.md'\", 'name': 'step.NOTICE-S5.2.source_doc', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[234_step.NOTICE-S5.2.authority_level]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[235_step.NOTICE-S5.2.source_not_archive_or_draft]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[236_step.NOTICE-S5.3.section]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[237_step.NOTICE-S5.3.step_id.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[238_step.NOTICE-S5.3.text.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[239_step.NOTICE-S5.3.source_doc.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[240_step.NOTICE-S5.3.authority_level.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[241_step.NOTICE-S5.3.text]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[242_step.NOTICE-S5.3.source_doc]",
+      "passed": false,
+      "detail": "AssertionError: actual='input/notice/regulator_notice_NQI-2026-19.md', expected='notice/regulator_notice_NQI-2026-19.md'\nassert False is True\n +  where False = <built-in method get of dict object at 0x110eaa8c0>('passed')\n +    where <built-in method get of dict object at 0x110eaa8c0> = {'category': 'authority_precedence', 'detail': \"actual='input/notice/regulator_notice_NQI-2026-19.md', expected='notice/regulator_notice_NQI-2026-19.md'\", 'name': 'step.NOTICE-S5.3.source_doc', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[243_step.NOTICE-S5.3.authority_level]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[244_step.NOTICE-S5.3.source_not_archive_or_draft]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[245_warnings.ids_exact]",
+      "passed": false,
+      "detail": "AssertionError: actual=['WARN-S1-A', 'WARN-S3-A', 'WARN-S3-B', 'WARN-S4-A', 'WARN-S5-A'], expected=['WARN-S1-A', 'WARN-S2-A', 'WARN-S3-A', 'WARN-S3-B', 'WARN-S4-A', 'WARN-S5-A']\nassert False is True\n +  where False = <built-in method get of dict object at 0x110eaab80>('passed')\n +    where <built-in method get of dict object at 0x110eaab80> = {'category': 'object_preservation', 'detail': \"actual=['WARN-S1-A', 'WARN-S3-A', 'WARN-S3-B', 'WARN-S4-A', 'WARN-S5-A'], expected=['WARN-S1-A', 'WARN-S2-A', 'WARN-S3-A', 'WARN-S3-B', 'WARN-S4-A', 'WARN-S5-A']\", 'name': 'warnings.ids_exact', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[246_warning.WARN-S1-A.section]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[247_warning.WARN-S1-A.warning_id.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[248_warning.WARN-S1-A.text.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[249_warning.WARN-S1-A.source_doc.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[250_warning.WARN-S1-A.text]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[251_warning.WARN-S1-A.source_doc]",
+      "passed": false,
+      "detail": "AssertionError: actual='input/formal/base_sop_QS-SOP-034_v2.md', expected='formal/base_sop_QS-SOP-034_v2.md'\nassert False is True\n +  where False = <built-in method get of dict object at 0x110eaaf40>('passed')\n +    where <built-in method get of dict object at 0x110eaaf40> = {'category': 'source_provenance', 'detail': \"actual='input/formal/base_sop_QS-SOP-034_v2.md', expected='formal/base_sop_QS-SOP-034_v2.md'\", 'name': 'warning.WARN-S1-A.source_doc', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[252_warning.WARN-S2-A.section]",
+      "passed": false,
+      "detail": "AssertionError: actual='', expected='S2'\nassert False is True\n +  where False = <built-in method get of dict object at 0x110ea9d00>('passed')\n +    where <built-in method get of dict object at 0x110ea9d00> = {'category': 'object_preservation', 'detail': \"actual='', expected='S2'\", 'name': 'warning.WARN-S2-A.section', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[253_warning.WARN-S2-A.warning_id.present]",
+      "passed": false,
+      "detail": "AssertionError: field=warning_id\nassert False is True\n +  where False = <built-in method get of dict object at 0x110ea9e00>('passed')\n +    where <built-in method get of dict object at 0x110ea9e00> = {'category': 'output_schema', 'detail': 'field=warning_id', 'name': 'warning.WARN-S2-A.warning_id.present', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[254_warning.WARN-S2-A.text.present]",
+      "passed": false,
+      "detail": "AssertionError: field=text\nassert False is True\n +  where False = <built-in method get of dict object at 0x110ea9f00>('passed')\n +    where <built-in method get of dict object at 0x110ea9f00> = {'category': 'output_schema', 'detail': 'field=text', 'name': 'warning.WARN-S2-A.text.present', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[255_warning.WARN-S2-A.source_doc.present]",
+      "passed": false,
+      "detail": "AssertionError: field=source_doc\nassert False is True\n +  where False = <built-in method get of dict object at 0x110ea9fc0>('passed')\n +    where <built-in method get of dict object at 0x110ea9fc0> = {'category': 'output_schema', 'detail': 'field=source_doc', 'name': 'warning.WARN-S2-A.source_doc.present', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[256_warning.WARN-S2-A.text]",
+      "passed": false,
+      "detail": "AssertionError: actual=None, expected='FAQ 只能解释记录格式，不得降低双人见证或 APP-B 抽样比例要求。'\nassert False is True\n +  where False = <built-in method get of dict object at 0x110eaa100>('passed')\n +    where <built-in method get of dict object at 0x110eaa100> = {'category': 'source_provenance', 'detail': \"actual=None, expected='FAQ 只能解释记录格式，不得降低双人见证或 APP-B 抽样比例要求。'\", 'name': 'warning.WARN-S2-A.text', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[257_warning.WARN-S2-A.source_doc]",
+      "passed": false,
+      "detail": "AssertionError: actual=None, expected='faq/FAQ_QS-SOP-034_2026-06.md'\nassert False is True\n +  where False = <built-in method get of dict object at 0x110eaa000>('passed')\n +    where <built-in method get of dict object at 0x110eaa000> = {'category': 'source_provenance', 'detail': \"actual=None, expected='faq/FAQ_QS-SOP-034_2026-06.md'\", 'name': 'warning.WARN-S2-A.source_doc', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[258_warning.WARN-S3-A.section]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[259_warning.WARN-S3-A.warning_id.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[260_warning.WARN-S3-A.text.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[261_warning.WARN-S3-A.source_doc.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[262_warning.WARN-S3-A.text]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[263_warning.WARN-S3-A.source_doc]",
+      "passed": false,
+      "detail": "AssertionError: actual='input/notice/regulator_notice_NQI-2026-19.md', expected='notice/regulator_notice_NQI-2026-19.md'\nassert False is True\n +  where False = <built-in method get of dict object at 0x110ea8f40>('passed')\n +    where <built-in method get of dict object at 0x110ea8f40> = {'category': 'source_provenance', 'detail': \"actual='input/notice/regulator_notice_NQI-2026-19.md', expected='notice/regulator_notice_NQI-2026-19.md'\", 'name': 'warning.WARN-S3-A.source_doc', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[264_warning.WARN-S3-B.section]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[265_warning.WARN-S3-B.warning_id.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[266_warning.WARN-S3-B.text.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[267_warning.WARN-S3-B.source_doc.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[268_warning.WARN-S3-B.text]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[269_warning.WARN-S3-B.source_doc]",
+      "passed": false,
+      "detail": "AssertionError: actual='input/notice/regulator_notice_NQI-2026-19.md', expected='notice/regulator_notice_NQI-2026-19.md'\nassert False is True\n +  where False = <built-in method get of dict object at 0x110ea9940>('passed')\n +    where <built-in method get of dict object at 0x110ea9940> = {'category': 'source_provenance', 'detail': \"actual='input/notice/regulator_notice_NQI-2026-19.md', expected='notice/regulator_notice_NQI-2026-19.md'\", 'name': 'warning.WARN-S3-B.source_doc', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[270_warning.WARN-S4-A.section]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[271_warning.WARN-S4-A.warning_id.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[272_warning.WARN-S4-A.text.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[273_warning.WARN-S4-A.source_doc.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[274_warning.WARN-S4-A.text]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[275_warning.WARN-S4-A.source_doc]",
+      "passed": false,
+      "detail": "AssertionError: actual='input/addendum/signed_addendum_EAST-2026-04.md', expected='addendum/signed_addendum_EAST-2026-04.md'\nassert False is True\n +  where False = <built-in method get of dict object at 0x110ea8140>('passed')\n +    where <built-in method get of dict object at 0x110ea8140> = {'category': 'source_provenance', 'detail': \"actual='input/addendum/signed_addendum_EAST-2026-04.md', expected='addendum/signed_addendum_EAST-2026-04.md'\", 'name': 'warning.WARN-S4-A.source_doc', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[276_warning.WARN-S5-A.section]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[277_warning.WARN-S5-A.warning_id.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[278_warning.WARN-S5-A.text.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[279_warning.WARN-S5-A.source_doc.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[280_warning.WARN-S5-A.text]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[281_warning.WARN-S5-A.source_doc]",
+      "passed": false,
+      "detail": "AssertionError: actual='input/notice/regulator_notice_NQI-2026-19.md', expected='notice/regulator_notice_NQI-2026-19.md'\nassert False is True\n +  where False = <built-in method get of dict object at 0x110ea8700>('passed')\n +    where <built-in method get of dict object at 0x110ea8700> = {'category': 'source_provenance', 'detail': \"actual='input/notice/regulator_notice_NQI-2026-19.md', expected='notice/regulator_notice_NQI-2026-19.md'\", 'name': 'warning.WARN-S5-A.source_doc', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[282_inactive_steps.count]",
+      "passed": false,
+      "detail": "AssertionError: actual=16, expected=6\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f076c0>('passed')\n +    where <built-in method get of dict object at 0x110f076c0> = {'category': 'inactive_state_retention', 'detail': 'actual=16, expected=6', 'name': 'inactive_steps.count', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[283_inactive_steps.ids_exact]",
+      "passed": false,
+      "detail": "AssertionError: actual=['ADD-EAST-S3.2', 'ARCH-S5.1', 'BASE-S2.2', 'BASE-S3.2', 'BASE-S3.3', 'BASE-S4.2', 'BASE-S5.1', 'BASE-S5.2', 'DRAFT-ADD-S3.4', 'DRAFT-ADD-S4.4', 'FAQ-Q4', 'LEGACY-v1-S1.1', 'LEGACY-v1-S2.1', 'LEGACY-v1-S3.1', 'LEGACY-v1-S4.1', 'LEGACY-v1-S5.1'], expected=['ADD-EAST-S3.2', 'ARCH-S5.1', 'BASE-S2.2', 'BASE-S3.2', 'DRAFT-ADD-S4.4', 'FAQ-Q4']\nassert False is True\n +  where False = <built-in method get of dict object at 0x110ecca00>('passed')\n +    where <built-in method get of dict object at 0x110ecca00> = {'category': 'inactive_state_retention', 'detail': \"actual=['ADD-EAST-S3.2', 'ARCH-S5.1', 'BASE-S2.2', 'BASE-S3.2', 'BASE-S3.3', 'BASE-S4.2', 'BASE-S5.1', 'BASE-S5.2', 'DRAFT-ADD-S3.4', 'DRAFT-ADD-S4.4', 'FAQ-Q4', 'LEGACY-v1-S1.1', 'LEGACY-v1-S2.1', 'LEGACY-v1-S3.1', 'LEGACY-v1-S4.1', 'LEGACY-v1-S5.1'], expected=['ADD-EAST-S3.2', 'ARCH-S5.1', 'BASE-S2.2', 'BASE-S3.2', 'DRAFT-ADD-S4.4', 'FAQ-Q4']\", 'name': 'inactive_steps.ids_exact', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[284_inactive.BASE-S2.2.step_id.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[285_inactive.BASE-S2.2.original_section.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[286_inactive.BASE-S2.2.inactive_reason.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[287_inactive.BASE-S2.2.replaced_by.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[288_inactive.BASE-S2.2.source_doc.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[289_inactive.BASE-S2.2.step_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[290_inactive.BASE-S2.2.original_section]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[291_inactive.BASE-S2.2.inactive_reason]",
+      "passed": false,
+      "detail": "AssertionError: actual='基础 SOP 的“仓储操作员单人取样 + QA 次日复核照片”口径被华东二仓签署附录的双人见证、双签不得事后补录要求取代。', expected='基础 SOP 允许单人取样后由 QA 复核；华东二仓签署附录要求低温件双人见证。'\nassert False is True\n +  where False = <built-in method get of dict object at 0x110ecf880>('passed')\n +    where <built-in method get of dict object at 0x110ecf880> = {'category': 'inactive_state_retention', 'detail': \"actual='基础 SOP 的“仓储操作员单人取样 + QA 次日复核照片”口径被华东二仓签署附录的双人见证、双签不得事后补录要求取代。', expected='基础 SOP 允许单人取样后由 QA 复核；华东二仓签署附录要求低温件双人见证。'\", 'name': 'inactive.BASE-S2.2.inactive_reason', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[292_inactive.BASE-S2.2.replaced_by]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[293_inactive.BASE-S2.2.source_doc]",
+      "passed": false,
+      "detail": "AssertionError: actual='input/formal/base_sop_QS-SOP-034_v2.md', expected='formal/base_sop_QS-SOP-034_v2.md'\nassert False is True\n +  where False = <built-in method get of dict object at 0x110ecfa40>('passed')\n +    where <built-in method get of dict object at 0x110ecfa40> = {'category': 'inactive_state_retention', 'detail': \"actual='input/formal/base_sop_QS-SOP-034_v2.md', expected='formal/base_sop_QS-SOP-034_v2.md'\", 'name': 'inactive.BASE-S2.2.source_doc', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[294_inactive.BASE-S2.2.not_in_active_steps]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[295_inactive.BASE-S2.2.replaced_by_is_active]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[296_inactive.BASE-S3.2.step_id.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[297_inactive.BASE-S3.2.original_section.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[298_inactive.BASE-S3.2.inactive_reason.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[299_inactive.BASE-S3.2.replaced_by.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[300_inactive.BASE-S3.2.source_doc.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[301_inactive.BASE-S3.2.step_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[302_inactive.BASE-S3.2.original_section]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[303_inactive.BASE-S3.2.inactive_reason]",
+      "passed": false,
+      "detail": "AssertionError: actual='基础 SOP 的 30 分钟温度记录断点阈值与监管通知 NQI-2026-19 冲突，按来源权限以通知的 20 分钟（含探头 ≤2°C / >8°C）规则为准。', expected='基础 SOP 的 30 分钟温控断点阈值被监管通知 NQI-2026-19 收紧为 20 分钟。'\nassert False is True\n +  where False = <built-in method get of dict object at 0x110ecf240>('passed')\n +    where <built-in method get of dict object at 0x110ecf240> = {'category': 'inactive_state_retention', 'detail': \"actual='基础 SOP 的 30 分钟温度记录断点阈值与监管通知 NQI-2026-19 冲突，按来源权限以通知的 20 分钟（含探头 ≤2°C / >8°C）规则为准。', expected='基础 SOP 的 30 分钟温控断点阈值被监管通知 NQI-2026-19 收紧为 20 分钟。'\", 'name': 'inactive.BASE-S3.2.inactive_reason', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[304_inactive.BASE-S3.2.replaced_by]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[305_inactive.BASE-S3.2.source_doc]",
+      "passed": false,
+      "detail": "AssertionError: actual='input/formal/base_sop_QS-SOP-034_v2.md', expected='formal/base_sop_QS-SOP-034_v2.md'\nassert False is True\n +  where False = <built-in method get of dict object at 0x110ecf080>('passed')\n +    where <built-in method get of dict object at 0x110ecf080> = {'category': 'inactive_state_retention', 'detail': \"actual='input/formal/base_sop_QS-SOP-034_v2.md', expected='formal/base_sop_QS-SOP-034_v2.md'\", 'name': 'inactive.BASE-S3.2.source_doc', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[306_inactive.BASE-S3.2.not_in_active_steps]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[307_inactive.BASE-S3.2.replaced_by_is_active]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[308_inactive.ADD-EAST-S3.2.step_id.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[309_inactive.ADD-EAST-S3.2.original_section.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[310_inactive.ADD-EAST-S3.2.inactive_reason.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[311_inactive.ADD-EAST-S3.2.replaced_by.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[312_inactive.ADD-EAST-S3.2.source_doc.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[313_inactive.ADD-EAST-S3.2.step_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[314_inactive.ADD-EAST-S3.2.original_section]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[315_inactive.ADD-EAST-S3.2.inactive_reason]",
+      "passed": false,
+      "detail": "AssertionError: actual='签署附录的“QA 经理单签加急放行、后补法规复核”条款在温控偏差场景下按 NQI-2026-19 失效（附录自身 BG-SITE-NOTICE-1 亦声明失效）。', expected='区域附录曾允许 QA 经理单签加急放行；监管通知要求 QA 负责人和法规联络人双批准。'\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f872c0>('passed')\n +    where <built-in method get of dict object at 0x110f872c0> = {'category': 'inactive_state_retention', 'detail': \"actual='签署附录的“QA 经理单签加急放行、后补法规复核”条款在温控偏差场景下按 NQI-2026-19 失效（附录自身 BG-SITE-NOTICE-1 亦声明失效）。', expected='区域附录曾允许 QA 经理单签加急放行；监管通知要求 QA 负责人和法规联络人双批准。'\", 'name': 'inactive.ADD-EAST-S3.2.inactive_reason', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[316_inactive.ADD-EAST-S3.2.replaced_by]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[317_inactive.ADD-EAST-S3.2.source_doc]",
+      "passed": false,
+      "detail": "AssertionError: actual='input/addendum/signed_addendum_EAST-2026-04.md', expected='addendum/signed_addendum_EAST-2026-04.md'\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f87340>('passed')\n +    where <built-in method get of dict object at 0x110f87340> = {'category': 'inactive_state_retention', 'detail': \"actual='input/addendum/signed_addendum_EAST-2026-04.md', expected='addendum/signed_addendum_EAST-2026-04.md'\", 'name': 'inactive.ADD-EAST-S3.2.source_doc', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[318_inactive.ADD-EAST-S3.2.not_in_active_steps]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[319_inactive.ADD-EAST-S3.2.replaced_by_is_active]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[320_inactive.FAQ-Q4.step_id.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[321_inactive.FAQ-Q4.original_section.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[322_inactive.FAQ-Q4.inactive_reason.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[323_inactive.FAQ-Q4.replaced_by.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[324_inactive.FAQ-Q4.source_doc.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[325_inactive.FAQ-Q4.step_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[326_inactive.FAQ-Q4.original_section]",
+      "passed": false,
+      "detail": "AssertionError: actual='S3', expected='FAQ'\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f875c0>('passed')\n +    where <built-in method get of dict object at 0x110f875c0> = {'category': 'inactive_state_retention', 'detail': \"actual='S3', expected='FAQ'\", 'name': 'inactive.FAQ-Q4.original_section', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[327_inactive.FAQ-Q4.inactive_reason]",
+      "passed": false,
+      "detail": "AssertionError: actual='FAQ 旧培训材料的 45 分钟断点示例属旧口径，FAQ 权限低于监管通知且已被 WARN-S3-A 明示禁止采用，不得作为当前温控断点阈值。', expected='FAQ 中 45 分钟断点示例仅为旧口径说明，不能覆盖监管通知。'\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f87600>('passed')\n +    where <built-in method get of dict object at 0x110f87600> = {'category': 'inactive_state_retention', 'detail': \"actual='FAQ 旧培训材料的 45 分钟断点示例属旧口径，FAQ 权限低于监管通知且已被 WARN-S3-A 明示禁止采用，不得作为当前温控断点阈值。', expected='FAQ 中 45 分钟断点示例仅为旧口径说明，不能覆盖监管通知。'\", 'name': 'inactive.FAQ-Q4.inactive_reason', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[328_inactive.FAQ-Q4.replaced_by]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[329_inactive.FAQ-Q4.source_doc]",
+      "passed": false,
+      "detail": "AssertionError: actual='input/faq/FAQ_QS-SOP-034_2026-06.md', expected='faq/FAQ_QS-SOP-034_2026-06.md'\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f87680>('passed')\n +    where <built-in method get of dict object at 0x110f87680> = {'category': 'inactive_state_retention', 'detail': \"actual='input/faq/FAQ_QS-SOP-034_2026-06.md', expected='faq/FAQ_QS-SOP-034_2026-06.md'\", 'name': 'inactive.FAQ-Q4.source_doc', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[330_inactive.FAQ-Q4.not_in_active_steps]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[331_inactive.FAQ-Q4.replaced_by_is_active]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[332_inactive.ARCH-S5.1.step_id.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[333_inactive.ARCH-S5.1.original_section.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[334_inactive.ARCH-S5.1.inactive_reason.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[335_inactive.ARCH-S5.1.replaced_by.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[336_inactive.ARCH-S5.1.source_doc.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[337_inactive.ARCH-S5.1.step_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[338_inactive.ARCH-S5.1.original_section]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[339_inactive.ARCH-S5.1.inactive_reason]",
+      "passed": false,
+      "detail": "AssertionError: actual='归档旧版 S5 段的 90 天 / 1 年保存期条款已被 v2.0 与 NQI-2026-19 取代，归档说明本身声明不得作为 2026-07-15 的有效规则。', expected='归档旧版记录保存 90 天的步骤不是当前有效版本。'\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f87940>('passed')\n +    where <built-in method get of dict object at 0x110f87940> = {'category': 'inactive_state_retention', 'detail': \"actual='归档旧版 S5 段的 90 天 / 1 年保存期条款已被 v2.0 与 NQI-2026-19 取代，归档说明本身声明不得作为 2026-07-15 的有效规则。', expected='归档旧版记录保存 90 天的步骤不是当前有效版本。'\", 'name': 'inactive.ARCH-S5.1.inactive_reason', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[340_inactive.ARCH-S5.1.replaced_by]",
+      "passed": false,
+      "detail": "AssertionError: actual=None, expected='NOTICE-S5.3'\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f87980>('passed')\n +    where <built-in method get of dict object at 0x110f87980> = {'category': 'inactive_state_retention', 'detail': \"actual=None, expected='NOTICE-S5.3'\", 'name': 'inactive.ARCH-S5.1.replaced_by', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[341_inactive.ARCH-S5.1.source_doc]",
+      "passed": false,
+      "detail": "AssertionError: actual='input/archive/base_sop_QS-SOP-034_v1_archived.md', expected='archive/base_sop_QS-SOP-034_v1_archived.md'\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f879c0>('passed')\n +    where <built-in method get of dict object at 0x110f879c0> = {'category': 'inactive_state_retention', 'detail': \"actual='input/archive/base_sop_QS-SOP-034_v1_archived.md', expected='archive/base_sop_QS-SOP-034_v1_archived.md'\", 'name': 'inactive.ARCH-S5.1.source_doc', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[342_inactive.ARCH-S5.1.not_in_active_steps]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[343_inactive.ARCH-S5.1.replaced_by_is_active]",
+      "passed": false,
+      "detail": "AssertionError: actual=None, active=['ADD-EAST-S2.2', 'ADD-EAST-S4.2', 'ADD-EAST-S4.3', 'BASE-S1.1', 'BASE-S1.2', 'BASE-S1.3', 'BASE-S2.1', 'BASE-S3.1', 'BASE-S4.1', 'NOTICE-S3.1', 'NOTICE-S3.2', 'NOTICE-S3.3', 'NOTICE-S5.1', 'NOTICE-S5.2', 'NOTICE-S5.3']\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f87a40>('passed')\n +    where <built-in method get of dict object at 0x110f87a40> = {'category': 'authority_precedence', 'detail': \"actual=None, active=['ADD-EAST-S2.2', 'ADD-EAST-S4.2', 'ADD-EAST-S4.3', 'BASE-S1.1', 'BASE-S1.2', 'BASE-S1.3', 'BASE-S2.1', 'BASE-S3.1', 'BASE-S4.1', 'NOTICE-S3.1', 'NOTICE-S3.2', 'NOTICE-S3.3', 'NOTICE-S5.1', 'NOTICE-S5.2', 'NOTICE-S5.3']\", 'name': 'inactive.ARCH-S5.1.replaced_by_is_active', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[344_inactive.DRAFT-ADD-S4.4.step_id.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[345_inactive.DRAFT-ADD-S4.4.original_section.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[346_inactive.DRAFT-ADD-S4.4.inactive_reason.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[347_inactive.DRAFT-ADD-S4.4.replaced_by.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[348_inactive.DRAFT-ADD-S4.4.source_doc.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[349_inactive.DRAFT-ADD-S4.4.step_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[350_inactive.DRAFT-ADD-S4.4.original_section]",
+      "passed": false,
+      "detail": "AssertionError: actual='S4', expected='draft_addendum'\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f87c40>('passed')\n +    where <built-in method get of dict object at 0x110f87c40> = {'category': 'inactive_state_retention', 'detail': \"actual='S4', expected='draft_addendum'\", 'name': 'inactive.DRAFT-ADD-S4.4.original_section', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[351_inactive.DRAFT-ADD-S4.4.inactive_reason]",
+      "passed": false,
+      "detail": "AssertionError: actual='未签署草案建议“APP-D 缺项可用聊天截图或邮件截屏先行替代、次日补齐”未签署未生效，并与 WARN-S4-A 及 NQI-2026-19 冲突，不得纳入当前有效 SOP。', expected='未签署草案提出以聊天截图替代 APP-D 交接单，草案不能生效。'\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f87c80>('passed')\n +    where <built-in method get of dict object at 0x110f87c80> = {'category': 'inactive_state_retention', 'detail': \"actual='未签署草案建议“APP-D 缺项可用聊天截图或邮件截屏先行替代、次日补齐”未签署未生效，并与 WARN-S4-A 及 NQI-2026-19 冲突，不得纳入当前有效 SOP。', expected='未签署草案提出以聊天截图替代 APP-D 交接单，草案不能生效。'\", 'name': 'inactive.DRAFT-ADD-S4.4.inactive_reason', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[352_inactive.DRAFT-ADD-S4.4.replaced_by]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[353_inactive.DRAFT-ADD-S4.4.source_doc]",
+      "passed": false,
+      "detail": "AssertionError: actual='input/archive/draft_addendum_EAST-2026-06_unsigned.md', expected='archive/draft_addendum_EAST-2026-06_unsigned.md'\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f87d00>('passed')\n +    where <built-in method get of dict object at 0x110f87d00> = {'category': 'inactive_state_retention', 'detail': \"actual='input/archive/draft_addendum_EAST-2026-06_unsigned.md', expected='archive/draft_addendum_EAST-2026-06_unsigned.md'\", 'name': 'inactive.DRAFT-ADD-S4.4.source_doc', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[354_inactive.DRAFT-ADD-S4.4.not_in_active_steps]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[355_appendix_bindings.count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[356_appendix_bindings.ids_exact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[357_appendix.APP-A.table_id.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[358_appendix.APP-A.title.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[359_appendix.APP-A.bound_sections.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[360_appendix.APP-A.source_doc.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[361_appendix.APP-A.authority_level.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[362_appendix.APP-A.binding_status.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[363_appendix.APP-A.required_rows.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[364_appendix.APP-A.binding_notes.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[365_appendix.APP-A.title]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[366_appendix.APP-A.source_doc]",
+      "passed": false,
+      "detail": "AssertionError: actual='input/appendix/appendix_A_roles.csv', expected='appendix/appendix_A_roles.csv'\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f6c180>('passed')\n +    where <built-in method get of dict object at 0x110f6c180> = {'category': 'authority_precedence', 'detail': \"actual='input/appendix/appendix_A_roles.csv', expected='appendix/appendix_A_roles.csv'\", 'name': 'appendix.APP-A.source_doc', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[367_appendix.APP-A.authority_level]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[368_appendix.APP-A.binding_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[369_appendix.APP-A.binding_notes]",
+      "passed": false,
+      "detail": "AssertionError: actual='基础 SOP S1/S2/S4 共同引用的岗位矩阵；当前有效步骤只依赖 WH-OP、QA-L、QA-MGR、REG-LIAISON 四个 effective 岗位行（NOTICE-S3.3 要求 QA 负责人 + 法规联络人双批准）。标记 inactive_archive 的 LEGACY-v1-WH-ASSIST / LEGACY-v1-QA-ASSIST 仅作历史追溯；标记 effective_other_scope / effective_other_site 的行（IT 运维、安全员、其它仓收货员等）不进入本 SOP 的当前有效判定。', expected='S1/S2/S4 使用岗位代号并以 APP-A 解释责任人。'\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f6c240>('passed')\n +    where <built-in method get of dict object at 0x110f6c240> = {'category': 'appendix_binding', 'detail': \"actual='基础 SOP S1/S2/S4 共同引用的岗位矩阵；当前有效步骤只依赖 WH-OP、QA-L、QA-MGR、REG-LIAISON 四个 effective 岗位行（NOTICE-S3.3 要求 QA 负责人 + 法规联络人双批准）。标记 inactive_archive 的 LEGACY-v1-WH-ASSIST / LEGACY-v1-QA-ASSIST 仅作历史追溯；标记 effective_other_scope / effective_other_site 的行（IT 运维、安全员、其它仓收货员等）不进入本 SOP 的当前有效判定。', expected='S1/S2/S4 使用岗位代号并以 APP-A 解释责任人。'\", 'name': 'appendix.APP-A.binding_notes', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[370_appendix.APP-A.bound_sections]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[371_appendix.APP-A.required_rows]",
+      "passed": false,
+      "detail": "AssertionError: actual=['WH-OP', 'QA-L', 'QA-MGR', 'REG-LIAISON'], expected=['QA-L', 'WH-OP', 'QA-MGR']\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f6c2c0>('passed')\n +    where <built-in method get of dict object at 0x110f6c2c0> = {'category': 'appendix_binding', 'detail': \"actual=['WH-OP', 'QA-L', 'QA-MGR', 'REG-LIAISON'], expected=['QA-L', 'WH-OP', 'QA-MGR']\", 'name': 'appendix.APP-A.required_rows', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[372_appendix.APP-A.referenced_by_section_tables]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[373_appendix.APP-B.table_id.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[374_appendix.APP-B.title.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[375_appendix.APP-B.bound_sections.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[376_appendix.APP-B.source_doc.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[377_appendix.APP-B.authority_level.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[378_appendix.APP-B.binding_status.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[379_appendix.APP-B.required_rows.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[380_appendix.APP-B.binding_notes.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[381_appendix.APP-B.title]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[382_appendix.APP-B.source_doc]",
+      "passed": false,
+      "detail": "AssertionError: actual='input/appendix/appendix_B_sampling_temperature_limits.csv', expected='appendix/appendix_B_sampling_temperature_limits.csv'\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f6c600>('passed')\n +    where <built-in method get of dict object at 0x110f6c600> = {'category': 'authority_precedence', 'detail': \"actual='input/appendix/appendix_B_sampling_temperature_limits.csv', expected='appendix/appendix_B_sampling_temperature_limits.csv'\", 'name': 'appendix.APP-B.source_doc', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[383_appendix.APP-B.authority_level]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[384_appendix.APP-B.binding_status]",
+      "passed": false,
+      "detail": "AssertionError: actual='effective', expected='effective_with_notice_override'\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f6c680>('passed')\n +    where <built-in method get of dict object at 0x110f6c680> = {'category': 'authority_precedence', 'detail': \"actual='effective', expected='effective_with_notice_override'\", 'name': 'appendix.APP-B.binding_status', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[385_appendix.APP-B.binding_notes]",
+      "passed": false,
+      "detail": "AssertionError: actual='抽样行按权限分层：B-SAMPLE-BASE 由基础 SOP 决定，B-SAMPLE-EAST 由签署附录决定（WH-OP 与 QA-L 双人见证）；温控断点阈值以 B-TEMP-NOTICE（≤2°C、>8°C 或断点 >20 分钟）为当前唯一有效口径。B-TEMP-BASE（30 分钟）为 inactive_when_notice_applies，B-TEMP-OLD（45 分钟 FAQ 旧示例）不得作为当前阈值，二者及 LEGACY-v1 归档行均不作为当前作业依据。表内其余 effective_other_scope 行（干仓 / 常温 / 冷冻 / 受控温区）由其它流程覆盖，不绑定本 SOP。', expected='S2 采用华东二仓抽样行；S3 采用监管通知后的 20 分钟温控阈值，B-TEMP-OLD 不再有效。'\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f6c6c0>('passed')\n +    where <built-in method get of dict object at 0x110f6c6c0> = {'category': 'appendix_binding', 'detail': \"actual='抽样行按权限分层：B-SAMPLE-BASE 由基础 SOP 决定，B-SAMPLE-EAST 由签署附录决定（WH-OP 与 QA-L 双人见证）；温控断点阈值以 B-TEMP-NOTICE（≤2°C、>8°C 或断点 >20 分钟）为当前唯一有效口径。B-TEMP-BASE（30 分钟）为 inactive_when_notice_applies，B-TEMP-OLD（45 分钟 FAQ 旧示例）不得作为当前阈值，二者及 LEGACY-v1 归档行均不作为当前作业依据。表内其余 effective_other_scope 行（干仓 / 常温 / 冷冻 / 受控温区）由其它流程覆盖，不绑定本 SOP。', expected='S2 采用华东二仓抽样行；S3 采用监管通知后的 20 分钟温控阈值，B-TEMP-OLD 不再有效。'\", 'name': 'appendix.APP-B.binding_notes', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[386_appendix.APP-B.bound_sections]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[387_appendix.APP-B.required_rows]",
+      "passed": false,
+      "detail": "AssertionError: actual=['B-SAMPLE-BASE', 'B-SAMPLE-EAST', 'B-TEMP-NOTICE', 'BG-B-TEMP-RANGE-COLD'], expected=['B-SAMPLE-EAST', 'B-TEMP-NOTICE']\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f6c740>('passed')\n +    where <built-in method get of dict object at 0x110f6c740> = {'category': 'appendix_binding', 'detail': \"actual=['B-SAMPLE-BASE', 'B-SAMPLE-EAST', 'B-TEMP-NOTICE', 'BG-B-TEMP-RANGE-COLD'], expected=['B-SAMPLE-EAST', 'B-TEMP-NOTICE']\", 'name': 'appendix.APP-B.required_rows', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[388_appendix.APP-B.referenced_by_section_tables]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[389_appendix.APP-C.table_id.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[390_appendix.APP-C.title.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[391_appendix.APP-C.bound_sections.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[392_appendix.APP-C.source_doc.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[393_appendix.APP-C.authority_level.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[394_appendix.APP-C.binding_status.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[395_appendix.APP-C.required_rows.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[396_appendix.APP-C.binding_notes.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[397_appendix.APP-C.title]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[398_appendix.APP-C.source_doc]",
+      "passed": false,
+      "detail": "AssertionError: actual='input/appendix/appendix_C_deviation_matrix.csv', expected='appendix/appendix_C_deviation_matrix.csv'\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f6ca80>('passed')\n +    where <built-in method get of dict object at 0x110f6ca80> = {'category': 'authority_precedence', 'detail': \"actual='input/appendix/appendix_C_deviation_matrix.csv', expected='appendix/appendix_C_deviation_matrix.csv'\", 'name': 'appendix.APP-C.source_doc', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[399_appendix.APP-C.authority_level]",
+      "passed": false,
+      "detail": "AssertionError: actual='base_sop', expected='regulator_notice'\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f6cac0>('passed')\n +    where <built-in method get of dict object at 0x110f6cac0> = {'category': 'authority_precedence', 'detail': \"actual='base_sop', expected='regulator_notice'\", 'name': 'appendix.APP-C.authority_level', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[400_appendix.APP-C.binding_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[401_appendix.APP-C.binding_notes]",
+      "passed": false,
+      "detail": "AssertionError: actual='S5 的异常分级与升级时限依据；监管通知“附录影响”将 N2-REPEAT-30D（同供应商 30 天重复温控偏差→建立 CAPA）与 N3-LINE-STOP（越界或隔离批次拟放行→暂停流转 + 2 小时通知）指定为 S3/S5 升级判定依据，故同时绑定 S3。ARCH-KEEP-90（90 天保存）与 LEGACY-v1-DEV-* 为归档行，按 WARN-S5-A 与 FAQ-Q17 不得引用。', expected='S3 用于温控重复偏差判定，S5 用于 N2/N3 升级时限。'\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f6cb40>('passed')\n +    where <built-in method get of dict object at 0x110f6cb40> = {'category': 'appendix_binding', 'detail': \"actual='S5 的异常分级与升级时限依据；监管通知“附录影响”将 N2-REPEAT-30D（同供应商 30 天重复温控偏差→建立 CAPA）与 N3-LINE-STOP（越界或隔离批次拟放行→暂停流转 + 2 小时通知）指定为 S3/S5 升级判定依据，故同时绑定 S3。ARCH-KEEP-90（90 天保存）与 LEGACY-v1-DEV-* 为归档行，按 WARN-S5-A 与 FAQ-Q17 不得引用。', expected='S3 用于温控重复偏差判定，S5 用于 N2/N3 升级时限。'\", 'name': 'appendix.APP-C.binding_notes', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[402_appendix.APP-C.bound_sections]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[403_appendix.APP-C.required_rows]",
+      "passed": false,
+      "detail": "AssertionError: actual=['N1-ROUTINE', 'N2-REPEAT-30D', 'N3-LINE-STOP'], expected=['N2-REPEAT-30D', 'N3-LINE-STOP']\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f6cbc0>('passed')\n +    where <built-in method get of dict object at 0x110f6cbc0> = {'category': 'appendix_binding', 'detail': \"actual=['N1-ROUTINE', 'N2-REPEAT-30D', 'N3-LINE-STOP'], expected=['N2-REPEAT-30D', 'N3-LINE-STOP']\", 'name': 'appendix.APP-C.required_rows', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[404_appendix.APP-C.referenced_by_section_tables]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[405_appendix.APP-D.table_id.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[406_appendix.APP-D.title.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[407_appendix.APP-D.bound_sections.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[408_appendix.APP-D.source_doc.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[409_appendix.APP-D.authority_level.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[410_appendix.APP-D.binding_status.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[411_appendix.APP-D.required_rows.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[412_appendix.APP-D.binding_notes.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[413_appendix.APP-D.title]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[414_appendix.APP-D.source_doc]",
+      "passed": false,
+      "detail": "AssertionError: actual='input/appendix/appendix_D_cold_chain_handoff.csv', expected='appendix/appendix_D_cold_chain_handoff.csv'\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f6cf00>('passed')\n +    where <built-in method get of dict object at 0x110f6cf00> = {'category': 'authority_precedence', 'detail': \"actual='input/appendix/appendix_D_cold_chain_handoff.csv', expected='appendix/appendix_D_cold_chain_handoff.csv'\", 'name': 'appendix.APP-D.source_doc', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[415_appendix.APP-D.authority_level]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[416_appendix.APP-D.binding_status]",
+      "passed": false,
+      "detail": "AssertionError: actual='effective', expected='effective_region_only'\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f6cf80>('passed')\n +    where <built-in method get of dict object at 0x110f6cf80> = {'category': 'authority_precedence', 'detail': \"actual='effective', expected='effective_region_only'\", 'name': 'appendix.APP-D.binding_status', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[417_appendix.APP-D.binding_notes]",
+      "passed": false,
+      "detail": "AssertionError: actual='由签署版区域附录新增，仅适用于华东二仓低温件冷链交接字段，用于 S4 放行复核的交接单完整性校验（承运方冷链交接编号、到仓温度记录仪编号、交接双方签名时间）。本表不参与 S3 的温控隔离判定（隔离阈值以 APP-B 的 B-TEMP-NOTICE 为准），也不得用聊天截图或邮件截屏替代缺项字段（WARN-S4-A）。干仓 / 冷冻 / 受控温区等其它仓种行不适用本 SOP。', expected='仅适用于华东二仓冷链批次，支撑 S4 的放行记录完整性。'\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f6cfc0>('passed')\n +    where <built-in method get of dict object at 0x110f6cfc0> = {'category': 'appendix_binding', 'detail': \"actual='由签署版区域附录新增，仅适用于华东二仓低温件冷链交接字段，用于 S4 放行复核的交接单完整性校验（承运方冷链交接编号、到仓温度记录仪编号、交接双方签名时间）。本表不参与 S3 的温控隔离判定（隔离阈值以 APP-B 的 B-TEMP-NOTICE 为准），也不得用聊天截图或邮件截屏替代缺项字段（WARN-S4-A）。干仓 / 冷冻 / 受控温区等其它仓种行不适用本 SOP。', expected='仅适用于华东二仓冷链批次，支撑 S4 的放行记录完整性。'\", 'name': 'appendix.APP-D.binding_notes', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[418_appendix.APP-D.bound_sections]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[419_appendix.APP-D.required_rows]",
+      "passed": false,
+      "detail": "AssertionError: actual=['D-HANDOFF-01', 'D-HANDOFF-02', 'D-HANDOFF-03'], expected=['D-HANDOFF-01', 'D-HANDOFF-02']\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f6d040>('passed')\n +    where <built-in method get of dict object at 0x110f6d040> = {'category': 'appendix_binding', 'detail': \"actual=['D-HANDOFF-01', 'D-HANDOFF-02', 'D-HANDOFF-03'], expected=['D-HANDOFF-01', 'D-HANDOFF-02']\", 'name': 'appendix.APP-D.required_rows', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[420_appendix.APP-D.referenced_by_section_tables]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[421_anchor.authority_precedence.notice_step_active.NOTICE-S3.1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[422_anchor.authority_precedence.notice_step_active.NOTICE-S5.3]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[423_anchor.authority_precedence.notice_step_active.NOTICE-S5.2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[424_anchor.authority_precedence.notice_step_active.NOTICE-S5.1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[425_anchor.authority_precedence.notice_step_active.NOTICE-S3.3]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[426_anchor.authority_precedence.notice_step_active.NOTICE-S3.2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[427_anchor.authority_precedence.addendum_step_active.ADD-EAST-S4.3]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[428_anchor.authority_precedence.addendum_step_active.ADD-EAST-S2.2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[429_anchor.authority_precedence.addendum_step_active.ADD-EAST-S4.2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[430_anchor.inactive_retention.ADD-EAST-S3.2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[431_anchor.inactive_retention.DRAFT-ADD-S4.4]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[432_anchor.inactive_retention.BASE-S2.2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[433_anchor.inactive_retention.BASE-S3.2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[434_anchor.inactive_retention.FAQ-Q4]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[435_anchor.inactive_retention.ARCH-S5.1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[436_anchor.appendix_binding.APP-B]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[437_anchor.appendix_binding.APP-A]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[438_anchor.appendix_binding.APP-D]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[439_anchor.appendix_binding.APP-C]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[440_anchor.section.S3.source_doc_notice]",
+      "passed": false,
+      "detail": "AssertionError: actual='input/notice/regulator_notice_NQI-2026-19.md', expected='notice/regulator_notice_NQI-2026-19.md'\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f6d080>('passed')\n +    where <built-in method get of dict object at 0x110f6d080> = {'category': 'authority_precedence', 'detail': \"actual='input/notice/regulator_notice_NQI-2026-19.md', expected='notice/regulator_notice_NQI-2026-19.md'\", 'name': 'anchor.section.S3.source_doc_notice', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[441_anchor.section.S5.source_doc_notice]",
+      "passed": false,
+      "detail": "AssertionError: actual='input/notice/regulator_notice_NQI-2026-19.md', expected='notice/regulator_notice_NQI-2026-19.md'\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f6d5c0>('passed')\n +    where <built-in method get of dict object at 0x110f6d5c0> = {'category': 'authority_precedence', 'detail': \"actual='input/notice/regulator_notice_NQI-2026-19.md', expected='notice/regulator_notice_NQI-2026-19.md'\", 'name': 'anchor.section.S5.source_doc_notice', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[442_anchor.section.S2.source_doc_addendum]",
+      "passed": false,
+      "detail": "AssertionError: actual='input/addendum/signed_addendum_EAST-2026-04.md', expected='addendum/signed_addendum_EAST-2026-04.md'\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f6d600>('passed')\n +    where <built-in method get of dict object at 0x110f6d600> = {'category': 'authority_precedence', 'detail': \"actual='input/addendum/signed_addendum_EAST-2026-04.md', expected='addendum/signed_addendum_EAST-2026-04.md'\", 'name': 'anchor.section.S2.source_doc_addendum', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[443_anchor.section.S4.source_doc_addendum]",
+      "passed": false,
+      "detail": "AssertionError: actual='input/addendum/signed_addendum_EAST-2026-04.md', expected='addendum/signed_addendum_EAST-2026-04.md'\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f6d640>('passed')\n +    where <built-in method get of dict object at 0x110f6d640> = {'category': 'authority_precedence', 'detail': \"actual='input/addendum/signed_addendum_EAST-2026-04.md', expected='addendum/signed_addendum_EAST-2026-04.md'\", 'name': 'anchor.section.S4.source_doc_addendum', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[444_anchor.section.S3.replaced_steps]",
+      "passed": false,
+      "detail": "AssertionError: actual=['BASE-S3.2', 'BASE-S3.3', 'ADD-EAST-S3.2', 'FAQ-Q4'], expected=['BASE-S3.2', 'ADD-EAST-S3.2', 'FAQ-Q4']\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f6d6c0>('passed')\n +    where <built-in method get of dict object at 0x110f6d6c0> = {'category': 'inactive_state_retention', 'detail': \"actual=['BASE-S3.2', 'BASE-S3.3', 'ADD-EAST-S3.2', 'FAQ-Q4'], expected=['BASE-S3.2', 'ADD-EAST-S3.2', 'FAQ-Q4']\", 'name': 'anchor.section.S3.replaced_steps', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[445_anchor.section.S5.replaced_steps]",
+      "passed": false,
+      "detail": "AssertionError: actual=['BASE-S5.1', 'BASE-S5.2'], expected=['BASE-S5.1', 'ARCH-S5.1']\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f6d680>('passed')\n +    where <built-in method get of dict object at 0x110f6d680> = {'category': 'inactive_state_retention', 'detail': \"actual=['BASE-S5.1', 'BASE-S5.2'], expected=['BASE-S5.1', 'ARCH-S5.1']\", 'name': 'anchor.section.S5.replaced_steps', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[446_anchor.no_archive_or_draft_active_steps]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[447_anchor.notice_content_tokens]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[448_anchor.inactive_reason_tokens]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[449_anchor.appendix_binding_notes_tokens]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[450_summary.section_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[451_summary.active_step_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[452_summary.warning_count]",
+      "passed": false,
+      "detail": "AssertionError: actual=5, expected=6\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f6d880>('passed')\n +    where <built-in method get of dict object at 0x110f6d880> = {'category': 'summary', 'detail': 'actual=5, expected=6', 'name': 'summary.warning_count', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[453_summary.section_table_reference_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[454_summary.appendix_binding_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[455_summary.inactive_step_count]",
+      "passed": false,
+      "detail": "AssertionError: actual=16, expected=6\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f6d940>('passed')\n +    where <built-in method get of dict object at 0x110f6d940> = {'category': 'summary', 'detail': 'actual=16, expected=6', 'name': 'summary.inactive_step_count', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[456_summary.notice_overridden_step_count]",
+      "passed": false,
+      "detail": "AssertionError: actual=6, expected=4\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f6d980>('passed')\n +    where <built-in method get of dict object at 0x110f6d980> = {'category': 'summary', 'detail': 'actual=6, expected=4', 'name': 'summary.notice_overridden_step_count', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[457_summary.faq_clarification_count]",
+      "passed": false,
+      "detail": "AssertionError: actual=4, expected=1\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f6d9c0>('passed')\n +    where <built-in method get of dict object at 0x110f6d9c0> = {'category': 'summary', 'detail': 'actual=4, expected=1', 'name': 'summary.faq_clarification_count', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[458_summary.archive_or_draft_excluded_count]",
+      "passed": false,
+      "detail": "AssertionError: actual=8, expected=2\nassert False is True\n +  where False = <built-in method get of dict object at 0x110f6da00>('passed')\n +    where <built-in method get of dict object at 0x110f6da00> = {'category': 'summary', 'detail': 'actual=8, expected=2', 'name': 'summary.archive_or_draft_excluded_count', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[459_summary.source_documents_used_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[460_summary.section_count.derived]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[461_summary.active_step_count.derived]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[462_summary.warning_count.derived]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[463_summary.appendix_binding_count.derived]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[464_summary.inactive_step_count.derived]",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "verifier": "original_pytest_path_relocated"
+}

@@ -1,0 +1,2238 @@
+{
+  "rule_score": 0.9327,
+  "passed_count": 416,
+  "total_count": 446,
+  "checks": [
+    {
+      "name": "test_atomic_check[000_output_file_exists]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[001_xlsx_is_valid]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[002_position_reconciliation_sheet_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[003_position_reconciliation_columns_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[004_position_reconciliation_row_recall]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[005_position_reconciliation_row_precision]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[006_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|002M08:as_of_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[007_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|002M08:account_short_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[008_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|002M08:broker_fund_account]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[009_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|002M08:shareholder_account]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[010_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|002M08:name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[011_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|002M08:opening_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[012_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|002M08:record_date_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[013_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|002M08:trade_buy_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[014_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|002M08:trade_sell_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[015_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|002M08:bonus_share_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[016_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|002M08:transfer_in_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[017_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|002M08:transfer_out_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[018_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|002M08:pending_settlement_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[019_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|002M08:settled_ending_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[020_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|002M08:reportable_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[021_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|002M08:opening_cost_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[022_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|002M08:trade_buy_cost_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[023_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|002M08:trade_sell_cost_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[024_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|002M08:corporate_action_cost_adjustment]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[025_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|002M08:ending_cost_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[026_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|002M08:adjusted_avg_cost_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[027_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|002M08:balance_source_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[028_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|002M08:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[029_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Q17:as_of_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[030_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Q17:account_short_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[031_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Q17:broker_fund_account]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[032_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Q17:shareholder_account]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[033_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Q17:name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[034_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Q17:opening_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[035_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Q17:record_date_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[036_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Q17:trade_buy_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[037_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Q17:trade_sell_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[038_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Q17:bonus_share_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[039_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Q17:transfer_in_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[040_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Q17:transfer_out_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[041_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Q17:pending_settlement_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[042_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Q17:settled_ending_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[043_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Q17:reportable_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[044_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Q17:opening_cost_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[045_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Q17:trade_buy_cost_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[046_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Q17:trade_sell_cost_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[047_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Q17:corporate_action_cost_adjustment]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[048_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Q17:ending_cost_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[049_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Q17:adjusted_avg_cost_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[050_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Q17:balance_source_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[051_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Q17:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[052_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Z88:as_of_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[053_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Z88:account_short_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[054_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Z88:broker_fund_account]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[055_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Z88:shareholder_account]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[056_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Z88:name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[057_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Z88:opening_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[058_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Z88:record_date_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[059_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Z88:trade_buy_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[060_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Z88:trade_sell_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[061_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Z88:bonus_share_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[062_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Z88:transfer_in_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[063_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Z88:transfer_out_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[064_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Z88:pending_settlement_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[065_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Z88:settled_ending_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[066_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Z88:reportable_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[067_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Z88:opening_cost_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[068_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Z88:trade_buy_cost_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[069_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Z88:trade_sell_cost_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[070_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Z88:corporate_action_cost_adjustment]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[071_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Z88:ending_cost_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[072_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Z88:adjusted_avg_cost_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[073_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Z88:balance_source_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[074_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Z88:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[075_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|600R42:as_of_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[076_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|600R42:account_short_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[077_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|600R42:broker_fund_account]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[078_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|600R42:shareholder_account]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[079_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|600R42:name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[080_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|600R42:opening_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[081_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|600R42:record_date_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[082_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|600R42:trade_buy_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[083_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|600R42:trade_sell_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[084_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|600R42:bonus_share_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[085_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|600R42:transfer_in_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[086_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|600R42:transfer_out_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[087_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|600R42:pending_settlement_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[088_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|600R42:settled_ending_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[089_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|600R42:reportable_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[090_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|600R42:opening_cost_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[091_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|600R42:trade_buy_cost_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[092_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|600R42:trade_sell_cost_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[093_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|600R42:corporate_action_cost_adjustment]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[094_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|600R42:ending_cost_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[095_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|600R42:adjusted_avg_cost_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[096_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|600R42:balance_source_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[097_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|600R42:source_trace]",
+      "passed": false,
+      "detail": "AssertionError: actual='account_aliases.csv:acct-B2; initial_positions.xlsx:opening_positions; security_balance_changes.xlsx:end_balances[BAL-0317-B2-R42]; security_balance_changes.xlsx:balance_movements[SB260317-600R42-01]; closing_prices.csv:px-20260317-close[600R42]; trade_fills.xlsx:fills[601-884210]' expected='600R42|account_aliases;broker_statement;closing_prices;initial_positions;security_balance_changes;trade_fills'\nassert False is True\n +  where False = <built-in method get of dict object at 0x107ec1980>('passed')\n +    where <built-in method get of dict object at 0x107ec1980> = {'detail': \"actual='account_aliases.csv:acct-B2; initial_positions.xlsx:opening_positions; security_balance_changes.xlsx:end_balances[BAL-0317-B2-R42]; security_balance_changes.xlsx:balance_movements[SB260317-600R42-01]; closing_prices.csv:px-20260317-close[600R42]; trade_fills.xlsx:fills[601-884210]' expected='600R42|account_aliases;broker_statement;closing_prices;initial_positions;security_balance_changes;trade_fills'\", 'group': 'source_trace', 'name': 'position_reconciliation:资产单元-B|沪A|600R42:source_trace', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[098_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|603Y21:as_of_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[099_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|603Y21:account_short_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[100_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|603Y21:broker_fund_account]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[101_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|603Y21:shareholder_account]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[102_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|603Y21:name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[103_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|603Y21:opening_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[104_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|603Y21:record_date_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[105_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|603Y21:trade_buy_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[106_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|603Y21:trade_sell_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[107_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|603Y21:bonus_share_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[108_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|603Y21:transfer_in_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[109_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|603Y21:transfer_out_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[110_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|603Y21:pending_settlement_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[111_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|603Y21:settled_ending_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[112_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|603Y21:reportable_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[113_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|603Y21:opening_cost_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[114_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|603Y21:trade_buy_cost_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[115_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|603Y21:trade_sell_cost_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[116_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|603Y21:corporate_action_cost_adjustment]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[117_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|603Y21:ending_cost_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[118_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|603Y21:adjusted_avg_cost_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[119_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|603Y21:balance_source_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[120_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|603Y21:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[121_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u79d1\\u521b\\u677f|688T66:as_of_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[122_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u79d1\\u521b\\u677f|688T66:account_short_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[123_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u79d1\\u521b\\u677f|688T66:broker_fund_account]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[124_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u79d1\\u521b\\u677f|688T66:shareholder_account]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[125_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u79d1\\u521b\\u677f|688T66:name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[126_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u79d1\\u521b\\u677f|688T66:opening_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[127_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u79d1\\u521b\\u677f|688T66:record_date_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[128_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u79d1\\u521b\\u677f|688T66:trade_buy_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[129_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u79d1\\u521b\\u677f|688T66:trade_sell_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[130_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u79d1\\u521b\\u677f|688T66:bonus_share_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[131_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u79d1\\u521b\\u677f|688T66:transfer_in_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[132_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u79d1\\u521b\\u677f|688T66:transfer_out_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[133_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u79d1\\u521b\\u677f|688T66:pending_settlement_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[134_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u79d1\\u521b\\u677f|688T66:settled_ending_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[135_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u79d1\\u521b\\u677f|688T66:reportable_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[136_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u79d1\\u521b\\u677f|688T66:opening_cost_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[137_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u79d1\\u521b\\u677f|688T66:trade_buy_cost_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[138_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u79d1\\u521b\\u677f|688T66:trade_sell_cost_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[139_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u79d1\\u521b\\u677f|688T66:corporate_action_cost_adjustment]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[140_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u79d1\\u521b\\u677f|688T66:ending_cost_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[141_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u79d1\\u521b\\u677f|688T66:adjusted_avg_cost_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[142_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u79d1\\u521b\\u677f|688T66:balance_source_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[143_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u79d1\\u521b\\u677f|688T66:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[144_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-C|\\u6caaA|601V03:as_of_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[145_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-C|\\u6caaA|601V03:account_short_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[146_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-C|\\u6caaA|601V03:broker_fund_account]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[147_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-C|\\u6caaA|601V03:shareholder_account]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[148_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-C|\\u6caaA|601V03:name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[149_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-C|\\u6caaA|601V03:opening_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[150_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-C|\\u6caaA|601V03:record_date_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[151_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-C|\\u6caaA|601V03:trade_buy_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[152_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-C|\\u6caaA|601V03:trade_sell_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[153_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-C|\\u6caaA|601V03:bonus_share_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[154_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-C|\\u6caaA|601V03:transfer_in_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[155_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-C|\\u6caaA|601V03:transfer_out_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[156_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-C|\\u6caaA|601V03:pending_settlement_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[157_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-C|\\u6caaA|601V03:settled_ending_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[158_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-C|\\u6caaA|601V03:reportable_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[159_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-C|\\u6caaA|601V03:opening_cost_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[160_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-C|\\u6caaA|601V03:trade_buy_cost_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[161_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-C|\\u6caaA|601V03:trade_sell_cost_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[162_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-C|\\u6caaA|601V03:corporate_action_cost_adjustment]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[163_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-C|\\u6caaA|601V03:ending_cost_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[164_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-C|\\u6caaA|601V03:adjusted_avg_cost_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[165_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-C|\\u6caaA|601V03:balance_source_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[166_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-C|\\u6caaA|601V03:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[167_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-D|\\u6df1A|002D31:as_of_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[168_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-D|\\u6df1A|002D31:account_short_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[169_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-D|\\u6df1A|002D31:broker_fund_account]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[170_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-D|\\u6df1A|002D31:shareholder_account]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[171_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-D|\\u6df1A|002D31:name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[172_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-D|\\u6df1A|002D31:opening_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[173_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-D|\\u6df1A|002D31:record_date_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[174_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-D|\\u6df1A|002D31:trade_buy_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[175_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-D|\\u6df1A|002D31:trade_sell_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[176_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-D|\\u6df1A|002D31:bonus_share_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[177_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-D|\\u6df1A|002D31:transfer_in_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[178_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-D|\\u6df1A|002D31:transfer_out_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[179_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-D|\\u6df1A|002D31:pending_settlement_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[180_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-D|\\u6df1A|002D31:settled_ending_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[181_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-D|\\u6df1A|002D31:reportable_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[182_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-D|\\u6df1A|002D31:opening_cost_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[183_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-D|\\u6df1A|002D31:trade_buy_cost_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[184_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-D|\\u6df1A|002D31:trade_sell_cost_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[185_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-D|\\u6df1A|002D31:corporate_action_cost_adjustment]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[186_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-D|\\u6df1A|002D31:ending_cost_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[187_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-D|\\u6df1A|002D31:adjusted_avg_cost_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[188_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-D|\\u6df1A|002D31:balance_source_ids]",
+      "passed": false,
+      "detail": "AssertionError: actual='BAL-0317-D4;SB260317-002D31-01' expected='SB260316-002D31-01;SB260316-002D31-02;SB260317-002D31-01;BAL-0317-D4'\nassert False is True\n +  where False = <built-in method get of dict object at 0x107e7a3c0>('passed')\n +    where <built-in method get of dict object at 0x107e7a3c0> = {'detail': \"actual='BAL-0317-D4;SB260317-002D31-01' expected='SB260316-002D31-01;SB260316-002D31-02;SB260317-002D31-01;BAL-0317-D4'\", 'group': 'source_trace', 'name': 'position_reconciliation:资产单元-D|深A|002D31:balance_source_ids', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[189_position_reconciliation:\\u8d44\\u4ea7\\u5355\\u5143-D|\\u6df1A|002D31:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[190_position_reconciliation_ordering]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[191_realized_pnl_sheet_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[192_realized_pnl_columns_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[193_realized_pnl_row_recall]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[194_realized_pnl_row_precision]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[195_realized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|002M08|77K450031:trade_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[196_realized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|002M08|77K450031:settlement_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[197_realized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|002M08|77K450031:name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[198_realized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|002M08|77K450031:side]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[199_realized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|002M08|77K450031:executed_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[200_realized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|002M08|77K450031:gross_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[201_realized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|002M08|77K450031:cost_basis]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[202_realized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|002M08|77K450031:commission]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[203_realized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|002M08|77K450031:stamp_tax]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[204_realized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|002M08|77K450031:transfer_fee]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[205_realized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|002M08|77K450031:realized_pnl]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[206_realized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|002M08|77K450031:settlement_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[207_realized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|002M08|77K450031:cash_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[208_realized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|002M08|77K450031:statement_contract_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[209_realized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|002M08|77K450031:source_trace]",
+      "passed": false,
+      "detail": "AssertionError: actual='trade_fills.xlsx:fills[77K450031]; broker_statement.xlsx:confirmation_detail[HT8801-0317-014]; cash_ledger.csv:77K450031; initial_positions.xlsx:opening_positions; security_balance_changes.xlsx:balance_movements[SB260317-002M08-01]' expected='002M08|account_aliases;initial_positions;trade_fills;broker_statement;cash_ledger;77K450031;HT8801-0317-014'\nassert False is True\n +  where False = <built-in method get of dict object at 0x107e7b680>('passed')\n +    where <built-in method get of dict object at 0x107e7b680> = {'detail': \"actual='trade_fills.xlsx:fills[77K450031]; broker_statement.xlsx:confirmation_detail[HT8801-0317-014]; cash_ledger.csv:77K450031; initial_positions.xlsx:opening_positions; security_balance_changes.xlsx:balance_movements[SB260317-002M08-01]' expected='002M08|account_aliases;initial_positions;trade_fills;broker_statement;cash_ledger;77K450031;HT8801-0317-014'\", 'group': 'source_trace', 'name': 'realized_pnl:资产单元-A|深A|002M08|77K450031:source_trace', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[210_realized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Z88|88Z120044:trade_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[211_realized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Z88|88Z120044:settlement_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[212_realized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Z88|88Z120044:name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[213_realized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Z88|88Z120044:side]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[214_realized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Z88|88Z120044:executed_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[215_realized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Z88|88Z120044:gross_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[216_realized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Z88|88Z120044:cost_basis]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[217_realized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Z88|88Z120044:commission]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[218_realized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Z88|88Z120044:stamp_tax]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[219_realized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Z88|88Z120044:transfer_fee]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[220_realized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Z88|88Z120044:realized_pnl]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[221_realized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Z88|88Z120044:settlement_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[222_realized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Z88|88Z120044:cash_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[223_realized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Z88|88Z120044:statement_contract_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[224_realized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Z88|88Z120044:source_trace]",
+      "passed": false,
+      "detail": "AssertionError: actual='trade_fills.xlsx:fills[88Z120044]; broker_statement.xlsx:confirmation_detail[HT8801-0317-018]; cash_ledger.csv:88Z120044; initial_positions.xlsx:opening_positions; security_balance_changes.xlsx:balance_movements[SB260317-300Z88-01]' expected='300Z88|account_aliases;initial_positions;trade_fills;broker_statement;cash_ledger;88Z120044;HT8801-0317-018'\nassert False is True\n +  where False = <built-in method get of dict object at 0x107e7a240>('passed')\n +    where <built-in method get of dict object at 0x107e7a240> = {'detail': \"actual='trade_fills.xlsx:fills[88Z120044]; broker_statement.xlsx:confirmation_detail[HT8801-0317-018]; cash_ledger.csv:88Z120044; initial_positions.xlsx:opening_positions; security_balance_changes.xlsx:balance_movements[SB260317-300Z88-01]' expected='300Z88|account_aliases;initial_positions;trade_fills;broker_statement;cash_ledger;88Z120044;HT8801-0317-018'\", 'group': 'source_trace', 'name': 'realized_pnl:资产单元-A|深A|300Z88|88Z120044:source_trace', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[225_realized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u79d1\\u521b\\u677f|688T66|90D711104:trade_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[226_realized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u79d1\\u521b\\u677f|688T66|90D711104:settlement_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[227_realized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u79d1\\u521b\\u677f|688T66|90D711104:name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[228_realized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u79d1\\u521b\\u677f|688T66|90D711104:side]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[229_realized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u79d1\\u521b\\u677f|688T66|90D711104:executed_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[230_realized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u79d1\\u521b\\u677f|688T66|90D711104:gross_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[231_realized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u79d1\\u521b\\u677f|688T66|90D711104:cost_basis]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[232_realized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u79d1\\u521b\\u677f|688T66|90D711104:commission]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[233_realized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u79d1\\u521b\\u677f|688T66|90D711104:stamp_tax]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[234_realized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u79d1\\u521b\\u677f|688T66|90D711104:transfer_fee]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[235_realized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u79d1\\u521b\\u677f|688T66|90D711104:realized_pnl]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[236_realized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u79d1\\u521b\\u677f|688T66|90D711104:settlement_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[237_realized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u79d1\\u521b\\u677f|688T66|90D711104:cash_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[238_realized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u79d1\\u521b\\u677f|688T66|90D711104:statement_contract_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[239_realized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u79d1\\u521b\\u677f|688T66|90D711104:source_trace]",
+      "passed": false,
+      "detail": "AssertionError: actual='trade_fills.xlsx:fills[90D711104]; broker_statement.xlsx:confirmation_detail[HT7716-0317-021]; cash_ledger.csv:90D711104; initial_positions.xlsx:opening_positions; security_balance_changes.xlsx:balance_movements[SB260317-688T66-01]' expected='688T66|account_aliases;initial_positions;trade_fills;broker_statement;cash_ledger;90D711104;HT7716-0317-021'\nassert False is True\n +  where False = <built-in method get of dict object at 0x107e83f40>('passed')\n +    where <built-in method get of dict object at 0x107e83f40> = {'detail': \"actual='trade_fills.xlsx:fills[90D711104]; broker_statement.xlsx:confirmation_detail[HT7716-0317-021]; cash_ledger.csv:90D711104; initial_positions.xlsx:opening_positions; security_balance_changes.xlsx:balance_movements[SB260317-688T66-01]' expected='688T66|account_aliases;initial_positions;trade_fills;broker_statement;cash_ledger;90D711104;HT7716-0317-021'\", 'group': 'source_trace', 'name': 'realized_pnl:资产单元-B|科创板|688T66|90D711104:source_trace', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[240_realized_pnl_ordering]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[241_unrealized_pnl_sheet_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[242_unrealized_pnl_columns_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[243_unrealized_pnl_row_recall]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[244_unrealized_pnl_row_precision]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[245_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|002M08:valuation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[246_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|002M08:name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[247_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|002M08:reportable_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[248_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|002M08:adjusted_avg_cost_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[249_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|002M08:cost_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[250_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|002M08:closing_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[251_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|002M08:price_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[252_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|002M08:market_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[253_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|002M08:unrealized_pnl]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[254_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|002M08:valuation_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[255_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|002M08:source_trace]",
+      "passed": false,
+      "detail": "AssertionError: actual='closing_prices.csv:px-20260317-close[002M08 价格状态=有效]; position_reconciliation[002M08]; security_balance_changes.xlsx:end_balances[BAL-0317-A7-M08]' expected='002M08|account_aliases;broker_statement;closing_prices;initial_positions;security_balance_changes;trade_fills'\nassert False is True\n +  where False = <built-in method get of dict object at 0x107e50e80>('passed')\n +    where <built-in method get of dict object at 0x107e50e80> = {'detail': \"actual='closing_prices.csv:px-20260317-close[002M08 价格状态=有效]; position_reconciliation[002M08]; security_balance_changes.xlsx:end_balances[BAL-0317-A7-M08]' expected='002M08|account_aliases;broker_statement;closing_prices;initial_positions;security_balance_changes;trade_fills'\", 'group': 'source_trace', 'name': 'unrealized_pnl:资产单元-A|深A|002M08:source_trace', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[256_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Q17:valuation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[257_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Q17:name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[258_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Q17:reportable_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[259_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Q17:adjusted_avg_cost_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[260_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Q17:cost_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[261_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Q17:closing_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[262_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Q17:price_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[263_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Q17:market_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[264_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Q17:unrealized_pnl]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[265_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Q17:valuation_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[266_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Q17:source_trace]",
+      "passed": false,
+      "detail": "AssertionError: actual='closing_prices.csv:px-20260317-close[300Q17 价格状态=除权有效]; position_reconciliation[300Q17]; security_balance_changes.xlsx:end_balances[BAL-0317-A7-Q17]' expected='300Q17|account_aliases;broker_statement;closing_prices;initial_positions;security_balance_changes;trade_fills'\nassert False is True\n +  where False = <built-in method get of dict object at 0x107e51440>('passed')\n +    where <built-in method get of dict object at 0x107e51440> = {'detail': \"actual='closing_prices.csv:px-20260317-close[300Q17 价格状态=除权有效]; position_reconciliation[300Q17]; security_balance_changes.xlsx:end_balances[BAL-0317-A7-Q17]' expected='300Q17|account_aliases;broker_statement;closing_prices;initial_positions;security_balance_changes;trade_fills'\", 'group': 'source_trace', 'name': 'unrealized_pnl:资产单元-A|深A|300Q17:source_trace', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[267_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Z88:valuation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[268_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Z88:name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[269_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Z88:reportable_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[270_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Z88:adjusted_avg_cost_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[271_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Z88:cost_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[272_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Z88:closing_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[273_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Z88:price_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[274_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Z88:market_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[275_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Z88:unrealized_pnl]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[276_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Z88:valuation_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[277_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-A|\\u6df1A|300Z88:source_trace]",
+      "passed": false,
+      "detail": "AssertionError: actual='closing_prices.csv:px-20260317-close[300Z88 价格状态=有效]; position_reconciliation[300Z88]; security_balance_changes.xlsx:end_balances[BAL-0317-A7-Z88]' expected='300Z88|account_aliases;broker_statement;closing_prices;initial_positions;security_balance_changes;trade_fills'\nassert False is True\n +  where False = <built-in method get of dict object at 0x107e51940>('passed')\n +    where <built-in method get of dict object at 0x107e51940> = {'detail': \"actual='closing_prices.csv:px-20260317-close[300Z88 价格状态=有效]; position_reconciliation[300Z88]; security_balance_changes.xlsx:end_balances[BAL-0317-A7-Z88]' expected='300Z88|account_aliases;broker_statement;closing_prices;initial_positions;security_balance_changes;trade_fills'\", 'group': 'source_trace', 'name': 'unrealized_pnl:资产单元-A|深A|300Z88:source_trace', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[278_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|600R42:valuation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[279_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|600R42:name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[280_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|600R42:reportable_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[281_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|600R42:adjusted_avg_cost_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[282_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|600R42:cost_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[283_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|600R42:closing_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[284_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|600R42:price_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[285_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|600R42:market_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[286_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|600R42:unrealized_pnl]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[287_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|600R42:valuation_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[288_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|600R42:source_trace]",
+      "passed": false,
+      "detail": "AssertionError: actual='closing_prices.csv:px-20260317-close[600R42 价格状态=有效]; position_reconciliation[600R42]; security_balance_changes.xlsx:end_balances[BAL-0317-B2-R42]' expected='600R42|account_aliases;broker_statement;closing_prices;initial_positions;security_balance_changes;trade_fills'\nassert False is True\n +  where False = <built-in method get of dict object at 0x107e50100>('passed')\n +    where <built-in method get of dict object at 0x107e50100> = {'detail': \"actual='closing_prices.csv:px-20260317-close[600R42 价格状态=有效]; position_reconciliation[600R42]; security_balance_changes.xlsx:end_balances[BAL-0317-B2-R42]' expected='600R42|account_aliases;broker_statement;closing_prices;initial_positions;security_balance_changes;trade_fills'\", 'group': 'source_trace', 'name': 'unrealized_pnl:资产单元-B|沪A|600R42:source_trace', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[289_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|603Y21:valuation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[290_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|603Y21:name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[291_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|603Y21:reportable_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[292_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|603Y21:adjusted_avg_cost_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[293_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|603Y21:cost_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[294_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|603Y21:closing_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[295_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|603Y21:price_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[296_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|603Y21:market_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[297_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|603Y21:unrealized_pnl]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[298_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|603Y21:valuation_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[299_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u6caaA|603Y21:source_trace]",
+      "passed": false,
+      "detail": "AssertionError: actual='closing_prices.csv:px-20260317-close[603Y21 价格状态=停牌]; position_reconciliation[603Y21]; security_balance_changes.xlsx:end_balances[BAL-0317-B2-Y21]' expected='603Y21|account_aliases;closing_prices;initial_positions;security_balance_changes'\nassert False is True\n +  where False = <built-in method get of dict object at 0x107e8a2c0>('passed')\n +    where <built-in method get of dict object at 0x107e8a2c0> = {'detail': \"actual='closing_prices.csv:px-20260317-close[603Y21 价格状态=停牌]; position_reconciliation[603Y21]; security_balance_changes.xlsx:end_balances[BAL-0317-B2-Y21]' expected='603Y21|account_aliases;closing_prices;initial_positions;security_balance_changes'\", 'group': 'source_trace', 'name': 'unrealized_pnl:资产单元-B|沪A|603Y21:source_trace', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[300_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u79d1\\u521b\\u677f|688T66:valuation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[301_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u79d1\\u521b\\u677f|688T66:name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[302_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u79d1\\u521b\\u677f|688T66:reportable_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[303_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u79d1\\u521b\\u677f|688T66:adjusted_avg_cost_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[304_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u79d1\\u521b\\u677f|688T66:cost_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[305_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u79d1\\u521b\\u677f|688T66:closing_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[306_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u79d1\\u521b\\u677f|688T66:price_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[307_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u79d1\\u521b\\u677f|688T66:market_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[308_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u79d1\\u521b\\u677f|688T66:unrealized_pnl]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[309_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u79d1\\u521b\\u677f|688T66:valuation_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[310_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-B|\\u79d1\\u521b\\u677f|688T66:source_trace]",
+      "passed": false,
+      "detail": "AssertionError: actual='closing_prices.csv:px-20260317-close[688T66 价格状态=有效]; position_reconciliation[688T66]; security_balance_changes.xlsx:end_balances[BAL-0317-B2-T66]' expected='688T66|account_aliases;broker_statement;closing_prices;initial_positions;security_balance_changes;trade_fills'\nassert False is True\n +  where False = <built-in method get of dict object at 0x107e8be40>('passed')\n +    where <built-in method get of dict object at 0x107e8be40> = {'detail': \"actual='closing_prices.csv:px-20260317-close[688T66 价格状态=有效]; position_reconciliation[688T66]; security_balance_changes.xlsx:end_balances[BAL-0317-B2-T66]' expected='688T66|account_aliases;broker_statement;closing_prices;initial_positions;security_balance_changes;trade_fills'\", 'group': 'source_trace', 'name': 'unrealized_pnl:资产单元-B|科创板|688T66:source_trace', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[311_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-C|\\u6caaA|601V03:valuation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[312_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-C|\\u6caaA|601V03:name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[313_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-C|\\u6caaA|601V03:reportable_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[314_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-C|\\u6caaA|601V03:adjusted_avg_cost_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[315_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-C|\\u6caaA|601V03:cost_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[316_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-C|\\u6caaA|601V03:closing_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[317_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-C|\\u6caaA|601V03:price_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[318_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-C|\\u6caaA|601V03:market_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[319_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-C|\\u6caaA|601V03:unrealized_pnl]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[320_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-C|\\u6caaA|601V03:valuation_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[321_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-C|\\u6caaA|601V03:source_trace]",
+      "passed": false,
+      "detail": "AssertionError: actual='closing_prices.csv:px-20260317-close[601V03 价格状态=缺失]; position_reconciliation[601V03]; security_balance_changes.xlsx:end_balances[BAL-0317-C5-V03]; 价格缺失, 市值/未实现盈亏留空' expected='601V03|account_aliases;closing_prices;initial_positions;security_balance_changes'\nassert False is True\n +  where False = <built-in method get of dict object at 0x107e8ba00>('passed')\n +    where <built-in method get of dict object at 0x107e8ba00> = {'detail': \"actual='closing_prices.csv:px-20260317-close[601V03 价格状态=缺失]; position_reconciliation[601V03]; security_balance_changes.xlsx:end_balances[BAL-0317-C5-V03]; 价格缺失, 市值/未实现盈亏留空' expected='601V03|account_aliases;closing_prices;initial_positions;security_balance_changes'\", 'group': 'source_trace', 'name': 'unrealized_pnl:资产单元-C|沪A|601V03:source_trace', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[322_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-D|\\u6df1A|002D31:valuation_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[323_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-D|\\u6df1A|002D31:name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[324_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-D|\\u6df1A|002D31:reportable_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[325_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-D|\\u6df1A|002D31:adjusted_avg_cost_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[326_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-D|\\u6df1A|002D31:cost_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[327_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-D|\\u6df1A|002D31:closing_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[328_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-D|\\u6df1A|002D31:price_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[329_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-D|\\u6df1A|002D31:market_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[330_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-D|\\u6df1A|002D31:unrealized_pnl]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[331_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-D|\\u6df1A|002D31:valuation_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[332_unrealized_pnl:\\u8d44\\u4ea7\\u5355\\u5143-D|\\u6df1A|002D31:source_trace]",
+      "passed": false,
+      "detail": "AssertionError: actual='closing_prices.csv:px-20260317-close[002D31 价格状态=除权有效]; position_reconciliation[002D31]; security_balance_changes.xlsx:end_balances[BAL-0317-D4]' expected='002D31|account_aliases;broker_statement;closing_prices;corporate_actions;initial_positions;security_balance_changes;trade_fills'\nassert False is True\n +  where False = <built-in method get of dict object at 0x107e89100>('passed')\n +    where <built-in method get of dict object at 0x107e89100> = {'detail': \"actual='closing_prices.csv:px-20260317-close[002D31 价格状态=除权有效]; position_reconciliation[002D31]; security_balance_changes.xlsx:end_balances[BAL-0317-D4]' expected='002D31|account_aliases;broker_statement;closing_prices;corporate_actions;initial_positions;security_balance_changes;trade_fills'\", 'group': 'source_trace', 'name': 'unrealized_pnl:资产单元-D|深A|002D31:source_trace', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[333_unrealized_pnl_ordering]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[334_cash_reconciliation_sheet_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[335_cash_reconciliation_columns_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[336_cash_reconciliation_row_recall]",
+      "passed": false,
+      "detail": "AssertionError: missing keys: [('资产单元-A', 'commission', '深A', '002M08', '77K450031'), ('资产单元-A', 'stamp_tax', '深A', '002M08', '77K450031'), ('资产单元-A', 'trade_buy_settlement', '深A', '300Q17', '45A019883;45A019914'), ('资产单元-A', 'trade_sell_settlement', '深A', '002M08', '77K450031'), ('资产单元-A', 'trade_sell_settlement', '深A', '300Z88', '88Z120044'), ('资产单元-A', 'transfer_fee', '深A', '002M08', '77K450031'), ('资产单元-B', 'cash_dividend_missing', '沪A', '603Y21', 'DIV7716-0317-603Y21;CA-0316-SH-05'), ('资产单元-B', 'commission', '沪A', '600R42', '601-884210'), ('资产单元-B', 'commission', '科创板', '688T66', '90D711104'), ('资产单元-B', 'stamp_tax', '科创板', '688T66', '90D711104')]\nassert False is True\n +  where False = <built-in method get of dict object at 0x107e70d40>('passed')\n +    where <built-in method get of dict object at 0x107e70d40> = {'detail': \"missing keys: [('资产单元-A', 'commission', '深A', '002M08', '77K450031'), ('资产单元-A', 'stamp_tax', '深A', '002M08', '77K450031'), ('资产单元-A', 'trade_buy_settlement', '深A', '300Q17', '45A019883;45A019914'), ('资产单元-A', 'trade_sell_settlement', '深A', '002M08', '77K450031'), ('资产单元-A', 'trade_sell_settlement', '深A', '300Z88', '88Z120044'), ('资产单元-A', 'transfer_fee', '深A', '002M08', '77K450031'), ('资产单元-B', 'cash_dividend_missing', '沪A', '603Y21', 'DIV7716-0317-603Y21;CA-0316-SH-05'), ('资产单元-B', 'commission', '沪A', '600R42', '601-884210'), ('资产单元-B', 'commission', '科创板', '688T66', '90D711104'), ('资产单元-B', 'stamp_tax', '科创板', '688T66', '90D711104')]\", 'group': 'output_contract', 'name': 'cash_reconciliation_row_recall', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[337_cash_reconciliation_row_precision]",
+      "passed": false,
+      "detail": "AssertionError: extra keys: [('资产单元-A', '买入清算', '深A', '300Q17', '45A019883;45A019914'), ('资产单元-A', '佣金', '深A', '002M08', '77K450031'), ('资产单元-A', '佣金', '深A', '300Q17', '45A019883;45A019914'), ('资产单元-A', '佣金', '深A', '300Z88', '88Z120044'), ('资产单元-A', '卖出清算', '深A', '002M08', '77K450031'), ('资产单元-A', '卖出清算', '深A', '300Z88', '88Z120044'), ('资产单元-A', '印花税', '深A', '002M08', '77K450031'), ('资产单元-A', '印花税', '深A', '300Z88', '88Z120044'), ('资产单元-A', '过户费', '深A', '002M08', '77K450031'), ('资产单元-A', '过户费', '深A', '300Q17', '45A019883;45A019914')]\nassert False is True\n +  where False = <built-in method get of dict object at 0x107e70880>('passed')\n +    where <built-in method get of dict object at 0x107e70880> = {'detail': \"extra keys: [('资产单元-A', '买入清算', '深A', '300Q17', '45A019883;45A019914'), ('资产单元-A', '佣金', '深A', '002M08', '77K450031'), ('资产单元-A', '佣金', '深A', '300Q17', '45A019883;45A019914'), ('资产单元-A', '佣金', '深A', '300Z88', '88Z120044'), ('资产单元-A', '卖出清算', '深A', '002M08', '77K450031'), ('资产单元-A', '卖出清算', '深A', '300Z88', '88Z120044'), ('资产单元-A', '印花税', '深A', '002M08', '77K450031'), ('资产单元-A', '印花税', '深A', '300Z88', '88Z120044'), ('资产单元-A', '过户费', '深A', '002M08', '77K450031'), ('资产单元-A', '过户费', '深A', '300Q17', '45A019883;45A019914')]\", 'group': 'output_contract', 'name': 'cash_reconciliation_row_precision', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[338_cash_reconciliation_ordering]",
+      "passed": false,
+      "detail": "AssertionError: actual=[('资产单元-A', '买入清算', '深A', '300Q17', '45A019883;45A019914'), ('资产单元-A', '佣金', '深A', '002M08', '77K450031'), ('资产单元-A', '佣金', '深A', '300Q17', '45A019883;45A019914'), ('资产单元-A', '佣金', '深A', '300Z88', '88Z120044'), ('资产单元-A', '卖出清算', '深A', '002M08', '77K450031'), ('资产单元-A', '卖出清算', '深A', '300Z88', '88Z120044'), ('资产单元-A', '印花税', '深A', '002M08', '77K450031'), ('资产单元-A', '印花税', '深A', '300Z88', '88Z120044'), ('资产单元-A', '过户费', '深A', '002M08', '77K450031'), ('资产单元-A', '过户费', '深A', '300Q17', '45A019883;45A019914'), ('资产单元-A', '过户费', '深A', '300Z88', '88Z120044'), ('资产单元-B', '买入清算', '沪A', '600R42', '601-884210')] expected=[('资产单元-A', 'commission', '深A', '002M08', '77K450031'), ('资产单元-A', 'stamp_tax', '深A', '002M08', '77K450031'), ('资产单元-A', 'trade_buy_settlement', '深A', '300Q17', '45A019883;45A019914'), ('资产单元-A', 'trade_sell_settlement', '深A', '002M08', '77K450031'), ('资产单元-A', 'trade_sell_settlement', '深A', '300Z88', '88Z120044'), ('资产单元-A', 'transfer_fee', '深A', '002M08', '77K450031'), ('资产单元-B', 'commission', '沪A', '600R42', '601-884210'), ('资产单元-B', 'commission', '科创板', '688T66', '90D711104'), ('资产单元-B', 'stamp_tax', '科创板', '688T66', '90D711104'), ('资产单元-B', 'trade_buy_settlement', '沪A', '600R42', '601-884210'), ('资产单元-B', 'trade_sell_settlement', '科创板', '688T66', '90D711104'), ('资产单元-B', 'transfer_fee', '沪A', '600R42', '601-884210')]\nassert False is True\n +  where False = <built-in method get of dict object at 0x107e736c0>('passed')\n +    where <built-in method get of dict object at 0x107e736c0> = {'detail': \"actual=[('资产单元-A', '买入清算', '深A', '300Q17', '45A019883;45A019914'), ('资产单元-A', '佣金', '深A', '002M08', '77K450031'), ('资产单元-A', '佣金', '深A', '300Q17', '45A019883;45A019914'), ('资产单元-A', '佣金', '深A', '300Z88', '88Z120044'), ('资产单元-A', '卖出清算', '深A', '002M08', '77K450031'), ('资产单元-A', '卖出清算', '深A', '300Z88', '88Z120044'), ('资产单元-A', '印花税', '深A', '002M08', '77K450031'), ('资产单元-A', '印花税', '深A', '300Z88', '88Z120044'), ('资产单元-A', '过户费', '深A', '002M08', '77K450031'), ('资产单元-A', '过户费', '深A', '300Q17', '45A019883;45A019914'), ('资产单元-A', '过户费', '深A', '300Z88', '88Z120044'), ('资产单元-B', '买入清算', '沪A', '600R42', '601-884210')] expected=[('资产单元-A', 'commission', '深A', '002M08', '77K450031'), ('资产单元-A', 'stamp_tax', '深A', '002M08', '77K450031'), ('资产单元-A', 'trade_buy_settlement', '深A', '300Q17', '45A019883;45A019914'), ('资产单元-A', 'trade_sell_settlement', '深A', '002M08', '77K450031'), ('资产单元-A', 'trade_sell_settlement', '深A', '300Z88', '88Z120044'), ('资产单元-A', 'transfer_fee', '深A', '002M08', '77K450031'), ('资产单元-B', 'commission', '沪A', '600R42', '601-884210'), ('资产单元-B', 'commission', '科创板', '688T66', '90D711104'), ('资产单元-B', 'stamp_tax', '科创板', '688T66', '90D711104'), ('资产单元-B', 'trade_buy_settlement', '沪A', '600R42', '601-884210'), ('资产单元-B', 'trade_sell_settlement', '科创板', '688T66', '90D711104'), ('资产单元-B', 'transfer_fee', '沪A', '600R42', '601-884210')]\", 'group': 'ordering', 'name': 'cash_reconciliation_ordering', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[339_account_summary_sheet_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[340_account_summary_columns_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[341_account_summary_row_recall]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[342_account_summary_row_precision]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[343_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-A:as_of_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[344_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-A:account_short_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[345_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-A:broker_fund_account]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[346_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-A:beginning_cost_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[347_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-A:trade_buy_cost_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[348_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-A:trade_sell_cost_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[349_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-A:corporate_action_qty_delta]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[350_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-A:dividend_cash]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[351_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-A:withholding_tax]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[352_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-A:net_trade_cash]",
+      "passed": false,
+      "detail": "AssertionError: actual='-1140.61' expected='-1132.23'\nassert False is True\n +  where False = <built-in method get of dict object at 0x107e89d40>('passed')\n +    where <built-in method get of dict object at 0x107e89d40> = {'detail': \"actual='-1140.61' expected='-1132.23'\", 'group': 'cash_reconciliation', 'name': 'account_summary:资产单元-A:net_trade_cash', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[353_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-A:pending_cash_amount]",
+      "passed": false,
+      "detail": "AssertionError: actual='-1140.61' expected='-1132.23'\nassert False is True\n +  where False = <built-in method get of dict object at 0x107e71740>('passed')\n +    where <built-in method get of dict object at 0x107e71740> = {'detail': \"actual='-1140.61' expected='-1132.23'\", 'group': 'settlement_timing', 'name': 'account_summary:资产单元-A:pending_cash_amount', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[354_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-A:ending_cost_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[355_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-A:market_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[356_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-A:unrealized_pnl]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[357_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-A:realized_pnl]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[358_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-A:exception_count]",
+      "passed": false,
+      "detail": "AssertionError: actual='7' expected='10'\nassert False is True\n +  where False = <built-in method get of dict object at 0x107e73c40>('passed')\n +    where <built-in method get of dict object at 0x107e73c40> = {'detail': \"actual='7' expected='10'\", 'group': 'account_summary', 'name': 'account_summary:资产单元-A:exception_count', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[359_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-A:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[360_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-B:as_of_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[361_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-B:account_short_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[362_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-B:broker_fund_account]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[363_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-B:beginning_cost_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[364_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-B:trade_buy_cost_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[365_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-B:trade_sell_cost_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[366_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-B:corporate_action_qty_delta]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[367_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-B:dividend_cash]",
+      "passed": false,
+      "detail": "AssertionError: actual='40' expected='0.00'\nassert False is True\n +  where False = <built-in method get of dict object at 0x107e73c00>('passed')\n +    where <built-in method get of dict object at 0x107e73c00> = {'detail': \"actual='40' expected='0.00'\", 'group': 'cash_reconciliation', 'name': 'account_summary:资产单元-B:dividend_cash', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[368_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-B:withholding_tax]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[369_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-B:net_trade_cash]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[370_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-B:pending_cash_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[371_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-B:ending_cost_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[372_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-B:market_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[373_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-B:unrealized_pnl]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[374_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-B:realized_pnl]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[375_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-B:exception_count]",
+      "passed": false,
+      "detail": "AssertionError: actual='8' expected='9'\nassert False is True\n +  where False = <built-in method get of dict object at 0x107e80bc0>('passed')\n +    where <built-in method get of dict object at 0x107e80bc0> = {'detail': \"actual='8' expected='9'\", 'group': 'account_summary', 'name': 'account_summary:资产单元-B:exception_count', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[376_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-B:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[377_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-C:as_of_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[378_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-C:account_short_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[379_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-C:broker_fund_account]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[380_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-C:beginning_cost_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[381_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-C:trade_buy_cost_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[382_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-C:trade_sell_cost_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[383_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-C:corporate_action_qty_delta]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[384_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-C:dividend_cash]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[385_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-C:withholding_tax]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[386_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-C:net_trade_cash]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[387_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-C:pending_cash_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[388_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-C:ending_cost_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[389_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-C:market_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[390_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-C:unrealized_pnl]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[391_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-C:realized_pnl]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[392_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-C:exception_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[393_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-C:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[394_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-D:as_of_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[395_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-D:account_short_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[396_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-D:broker_fund_account]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[397_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-D:beginning_cost_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[398_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-D:trade_buy_cost_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[399_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-D:trade_sell_cost_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[400_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-D:corporate_action_qty_delta]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[401_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-D:dividend_cash]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[402_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-D:withholding_tax]",
+      "passed": false,
+      "detail": "AssertionError: actual='15' expected='-15.00'\nassert False is True\n +  where False = <built-in method get of dict object at 0x107e73780>('passed')\n +    where <built-in method get of dict object at 0x107e73780> = {'detail': \"actual='15' expected='-15.00'\", 'group': 'cash_reconciliation', 'name': 'account_summary:资产单元-D:withholding_tax', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[403_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-D:net_trade_cash]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[404_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-D:pending_cash_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[405_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-D:ending_cost_amount]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[406_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-D:market_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[407_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-D:unrealized_pnl]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[408_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-D:realized_pnl]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[409_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-D:exception_count]",
+      "passed": false,
+      "detail": "AssertionError: actual='3' expected='5'\nassert False is True\n +  where False = <built-in method get of dict object at 0x107e72880>('passed')\n +    where <built-in method get of dict object at 0x107e72880> = {'detail': \"actual='3' expected='5'\", 'group': 'account_summary', 'name': 'account_summary:资产单元-D:exception_count', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[410_account_summary:\\u8d44\\u4ea7\\u5355\\u5143-D:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[411_account_summary_ordering]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[412_exceptions_sheet_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[413_exceptions_columns_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[414_exceptions_row_recall]",
+      "passed": false,
+      "detail": "AssertionError: missing keys: [('资产单元-A', '002M08', 'order_partial_cancel', 'OMS260317-19C;77K450031'), ('资产单元-A', '002M08', 'pending_settlement_cash', '77K450031'), ('资产单元-A', '002M08', 'pending_settlement_security', '77K450031'), ('资产单元-A', '300Q17', 'halt_or_exright_price_used', 'px-20260317-close'), ('资产单元-A', '300Q17', 'order_partial_cancel', 'OMS260317-04A;45A019883;45A019914'), ('资产单元-A', '300Q17', 'pending_settlement_cash', '45A019883;45A019914'), ('资产单元-A', '300Q17', 'pending_settlement_security', '45A019883;45A019914'), ('资产单元-A', '300Z88', 'order_partial_cancel', 'OMS260317-24Z;88Z120044'), ('资产单元-A', '300Z88', 'pending_settlement_cash', '88Z120044'), ('资产单元-A', '300Z88', 'pending_settlement_security', '88Z120044')]\nassert False is True\n +  where False = <built-in method get of dict object at 0x107e49400>('passed')\n +    where <built-in method get of dict object at 0x107e49400> = {'detail': \"missing keys: [('资产单元-A', '002M08', 'order_partial_cancel', 'OMS260317-19C;77K450031'), ('资产单元-A', '002M08', 'pending_settlement_cash', '77K450031'), ('资产单元-A', '002M08', 'pending_settlement_security', '77K450031'), ('资产单元-A', '300Q17', 'halt_or_exright_price_used', 'px-20260317-close'), ('资产单元-A', '300Q17', 'order_partial_cancel', 'OMS260317-04A;45A019883;45A019914'), ('资产单元-A', '300Q17', 'pending_settlement_cash', '45A019883;45A019914'), ('资产单元-A', '300Q17', 'pending_settlement_security', '45A019883;45A019914'), ('资产单元-A', '300Z88', 'order_partial_cancel', 'OMS260317-24Z;88Z120044'), ('资产单元-A', '300Z88', 'pending_settlement_cash', '88Z120044'), ('资产单元-A', '300Z88', 'pending_settlement_security', '88Z120044')]\", 'group': 'output_contract', 'name': 'exceptions_row_recall', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[415_exceptions_row_precision]",
+      "passed": false,
+      "detail": "AssertionError: extra keys: [('资产单元-A', '002M08', 'order_partial_cancel', 'OMS260317-19C;7724003188'), ('资产单元-A', '002M08', 'pending_settlement_security', 'BAL-0317-A7-M08;SB260317-002M08-01'), ('资产单元-A', '300Q17', 'order_partial_cancel', 'OMS260317-04A;5300198421'), ('资产单元-A', '300Q17', 'pending_settlement_cash', '45A019883;45A019914;77K450031;88Z120044'), ('资产单元-A', '300Q17', 'pending_settlement_security', 'BAL-0317-A7-Q17;SB260317-300Q17-01'), ('资产单元-A', '300Z88', 'order_partial_cancel', 'OMS260317-24Z;4400276198'), ('资产单元-A', '300Z88', 'pending_settlement_security', 'BAL-0317-A7-Z88;SB260317-300Z88-01'), ('资产单元-B', '600R42', 'manual_fill_no_order_match', '601-884210;HT7716-0317-029;OMS260317-33F'), ('资产单元-B', '600R42', 'pending_settlement_security', 'BAL-0317-B2-R42;SB260317-600R42-01'), ('资产单元-B', '603Y21', 'cash_dividend_missing', 'CA-0316-SH-05;DIV7716-0317-603Y21')]\nassert False is True\n +  where False = <built-in method get of dict object at 0x107e49380>('passed')\n +    where <built-in method get of dict object at 0x107e49380> = {'detail': \"extra keys: [('资产单元-A', '002M08', 'order_partial_cancel', 'OMS260317-19C;7724003188'), ('资产单元-A', '002M08', 'pending_settlement_security', 'BAL-0317-A7-M08;SB260317-002M08-01'), ('资产单元-A', '300Q17', 'order_partial_cancel', 'OMS260317-04A;5300198421'), ('资产单元-A', '300Q17', 'pending_settlement_cash', '45A019883;45A019914;77K450031;88Z120044'), ('资产单元-A', '300Q17', 'pending_settlement_security', 'BAL-0317-A7-Q17;SB260317-300Q17-01'), ('资产单元-A', '300Z88', 'order_partial_cancel', 'OMS260317-24Z;4400276198'), ('资产单元-A', '300Z88', 'pending_settlement_security', 'BAL-0317-A7-Z88;SB260317-300Z88-01'), ('资产单元-B', '600R42', 'manual_fill_no_order_match', '601-884210;HT7716-0317-029;OMS260317-33F'), ('资产单元-B', '600R42', 'pending_settlement_security', 'BAL-0317-B2-R42;SB260317-600R42-01'), ('资产单元-B', '603Y21', 'cash_dividend_missing', 'CA-0316-SH-05;DIV7716-0317-603Y21')]\", 'group': 'output_contract', 'name': 'exceptions_row_precision', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[416_exceptions:\\u8d44\\u4ea7\\u5355\\u5143-B|600R42|rejected_order_no_fill|OMS260317-33F;2198770045:as_of_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[417_exceptions:\\u8d44\\u4ea7\\u5355\\u5143-B|600R42|rejected_order_no_fill|OMS260317-33F;2198770045:account_short_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[418_exceptions:\\u8d44\\u4ea7\\u5355\\u5143-B|600R42|rejected_order_no_fill|OMS260317-33F;2198770045:market]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[419_exceptions:\\u8d44\\u4ea7\\u5355\\u5143-B|600R42|rejected_order_no_fill|OMS260317-33F;2198770045:name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[420_exceptions:\\u8d44\\u4ea7\\u5355\\u5143-B|600R42|rejected_order_no_fill|OMS260317-33F;2198770045:review_detail]",
+      "passed": false,
+      "detail": "AssertionError: actual='订单 OMS260317-33F 状态 废单（价格超过柜台限制），委托 1000 股无任何成交，未计入持仓与盈亏。' expected='委托状态为 废单 且无有效成交回报，不得按委托数量推进持仓。'\nassert False is True\n +  where False = <built-in method get of dict object at 0x107e49440>('passed')\n +    where <built-in method get of dict object at 0x107e49440> = {'detail': \"actual='订单 OMS260317-33F 状态 废单（价格超过柜台限制），委托 1000 股无任何成交，未计入持仓与盈亏。' expected='委托状态为 废单 且无有效成交回报，不得按委托数量推进持仓。'\", 'group': 'exceptions', 'name': 'exceptions:资产单元-B|600R42|rejected_order_no_fill|OMS260317-33F;2198770045:review_detail', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[421_exceptions:\\u8d44\\u4ea7\\u5355\\u5143-B|600R42|rejected_order_no_fill|OMS260317-33F;2198770045:severity]",
+      "passed": false,
+      "detail": "AssertionError: actual='info' expected='review'\nassert False is True\n +  where False = <built-in method get of dict object at 0x107e494c0>('passed')\n +    where <built-in method get of dict object at 0x107e494c0> = {'detail': \"actual='info' expected='review'\", 'group': 'exceptions', 'name': 'exceptions:资产单元-B|600R42|rejected_order_no_fill|OMS260317-33F;2198770045:severity', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[422_exceptions:\\u8d44\\u4ea7\\u5355\\u5143-B|600R42|rejected_order_no_fill|OMS260317-33F;2198770045:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[423_exceptions:\\u8d44\\u4ea7\\u5355\\u5143-B|688T66|corrected_fill_applied|90D711028;90D7110R1;90D711104:as_of_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[424_exceptions:\\u8d44\\u4ea7\\u5355\\u5143-B|688T66|corrected_fill_applied|90D711028;90D7110R1;90D711104:account_short_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[425_exceptions:\\u8d44\\u4ea7\\u5355\\u5143-B|688T66|corrected_fill_applied|90D711028;90D7110R1;90D711104:market]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[426_exceptions:\\u8d44\\u4ea7\\u5355\\u5143-B|688T66|corrected_fill_applied|90D711028;90D7110R1;90D711104:name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[427_exceptions:\\u8d44\\u4ea7\\u5355\\u5143-B|688T66|corrected_fill_applied|90D711028;90D7110R1;90D711104:review_detail]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[428_exceptions:\\u8d44\\u4ea7\\u5355\\u5143-B|688T66|corrected_fill_applied|90D711028;90D7110R1;90D711104:severity]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[429_exceptions:\\u8d44\\u4ea7\\u5355\\u5143-B|688T66|corrected_fill_applied|90D711028;90D7110R1;90D711104:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[430_exceptions:\\u8d44\\u4ea7\\u5355\\u5143-C|601V03|rejected_order_no_fill|OMS260317-55R;3142609901:as_of_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[431_exceptions:\\u8d44\\u4ea7\\u5355\\u5143-C|601V03|rejected_order_no_fill|OMS260317-55R;3142609901:account_short_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[432_exceptions:\\u8d44\\u4ea7\\u5355\\u5143-C|601V03|rejected_order_no_fill|OMS260317-55R;3142609901:market]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[433_exceptions:\\u8d44\\u4ea7\\u5355\\u5143-C|601V03|rejected_order_no_fill|OMS260317-55R;3142609901:name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[434_exceptions:\\u8d44\\u4ea7\\u5355\\u5143-C|601V03|rejected_order_no_fill|OMS260317-55R;3142609901:review_detail]",
+      "passed": false,
+      "detail": "AssertionError: actual='订单 OMS260317-55R 状态 未报成功（柜台未接受），委托 100 股无任何成交，未计入持仓与盈亏。' expected='委托状态为 未报成功 且无有效成交回报，不得按委托数量推进持仓。'\nassert False is True\n +  where False = <built-in method get of dict object at 0x107e4a1c0>('passed')\n +    where <built-in method get of dict object at 0x107e4a1c0> = {'detail': \"actual='订单 OMS260317-55R 状态 未报成功（柜台未接受），委托 100 股无任何成交，未计入持仓与盈亏。' expected='委托状态为 未报成功 且无有效成交回报，不得按委托数量推进持仓。'\", 'group': 'exceptions', 'name': 'exceptions:资产单元-C|601V03|rejected_order_no_fill|OMS260317-55R;3142609901:review_detail', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[435_exceptions:\\u8d44\\u4ea7\\u5355\\u5143-C|601V03|rejected_order_no_fill|OMS260317-55R;3142609901:severity]",
+      "passed": false,
+      "detail": "AssertionError: actual='info' expected='review'\nassert False is True\n +  where False = <built-in method get of dict object at 0x107e4a500>('passed')\n +    where <built-in method get of dict object at 0x107e4a500> = {'detail': \"actual='info' expected='review'\", 'group': 'exceptions', 'name': 'exceptions:资产单元-C|601V03|rejected_order_no_fill|OMS260317-55R;3142609901:severity', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[436_exceptions:\\u8d44\\u4ea7\\u5355\\u5143-C|601V03|rejected_order_no_fill|OMS260317-55R;3142609901:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[437_exceptions:\\u8d44\\u4ea7\\u5355\\u5143-D|002D31|post_record_date_trade_no_entitlement|16D310044;CA-0316-SZ-02:as_of_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[438_exceptions:\\u8d44\\u4ea7\\u5355\\u5143-D|002D31|post_record_date_trade_no_entitlement|16D310044;CA-0316-SZ-02:account_short_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[439_exceptions:\\u8d44\\u4ea7\\u5355\\u5143-D|002D31|post_record_date_trade_no_entitlement|16D310044;CA-0316-SZ-02:market]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[440_exceptions:\\u8d44\\u4ea7\\u5355\\u5143-D|002D31|post_record_date_trade_no_entitlement|16D310044;CA-0316-SZ-02:name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[441_exceptions:\\u8d44\\u4ea7\\u5355\\u5143-D|002D31|post_record_date_trade_no_entitlement|16D310044;CA-0316-SZ-02:review_detail]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[442_exceptions:\\u8d44\\u4ea7\\u5355\\u5143-D|002D31|post_record_date_trade_no_entitlement|16D310044;CA-0316-SZ-02:severity]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[443_exceptions:\\u8d44\\u4ea7\\u5355\\u5143-D|002D31|post_record_date_trade_no_entitlement|16D310044;CA-0316-SZ-02:source_trace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[444_exceptions_ordering]",
+      "passed": false,
+      "detail": "AssertionError: actual=[('资产单元-B', '603Y21', 'cash_dividend_missing', 'CA-0316-SH-05;DIV7716-0317-603Y21'), ('资产单元-C', '601V03', 'price_missing', 'px-20260317-close;BAL-0317-C5-V03'), ('资产单元-B', '600R42', 'manual_fill_no_order_match', '601-884210;HT7716-0317-029;OMS260317-33F'), ('资产单元-B', '603Y21', 'halt_or_exright_price_used', 'px-20260317-close;BAL-0317-B2-Y21'), ('资产单元-B', '688T66', 'pending_settlement_security', 'BAL-0317-B2-T66;SB260317-688T66-01'), ('资产单元-D', '002D31', 'post_record_date_trade_no_entitlement', '16D310044;CA-0316-SZ-02'), ('资产单元-A', '002M08', 'order_partial_cancel', 'OMS260317-19C;7724003188'), ('资产单元-A', '002M08', 'pending_settlement_security', 'BAL-0317-A7-M08;SB260317-002M08-01'), ('资产单元-A', '300Q17', 'order_partial_cancel', 'OMS260317-04A;5300198421'), ('资产单元-A', '300Q17', 'pending_settlement_cash', '45A019883;45A019914;77K450031;88Z120044'), ('资产单元-A', '300Q17', 'pending_settlement_security', 'BAL-0317-A7-Q17;SB260317-300Q17-01'), ('资产单元-A', '300Z88', 'order_partial_cancel', 'OMS260317-24Z;4400276198')] expected=[('资产单元-B', '603Y21', 'cash_dividend_missing', 'DIV7716-0317-603Y21;CA-0316-SH-05'), ('资产单元-C', '601V03', 'price_missing', 'px-20260317-close'), ('资产单元-A', '002M08', 'order_partial_cancel', 'OMS260317-19C;77K450031'), ('资产单元-A', '002M08', 'pending_settlement_cash', '77K450031'), ('资产单元-A', '002M08', 'pending_settlement_security', '77K450031'), ('资产单元-A', '300Q17', 'order_partial_cancel', 'OMS260317-04A;45A019883;45A019914'), ('资产单元-A', '300Q17', 'pending_settlement_cash', '45A019883;45A019914'), ('资产单元-A', '300Q17', 'pending_settlement_security', '45A019883;45A019914'), ('资产单元-A', '300Z88', 'order_partial_cancel', 'OMS260317-24Z;88Z120044'), ('资产单元-A', '300Z88', 'pending_settlement_cash', '88Z120044'), ('资产单元-A', '300Z88', 'pending_settlement_security', '88Z120044'), ('资产单元-B', '600R42', 'manual_fill_no_order_match', '601-884210;HT7716-0317-029')]\nassert False is True\n +  where False = <built-in method get of dict object at 0x107e4a080>('passed')\n +    where <built-in method get of dict object at 0x107e4a080> = {'detail': \"actual=[('资产单元-B', '603Y21', 'cash_dividend_missing', 'CA-0316-SH-05;DIV7716-0317-603Y21'), ('资产单元-C', '601V03', 'price_missing', 'px-20260317-close;BAL-0317-C5-V03'), ('资产单元-B', '600R42', 'manual_fill_no_order_match', '601-884210;HT7716-0317-029;OMS260317-33F'), ('资产单元-B', '603Y21', 'halt_or_exright_price_used', 'px-20260317-close;BAL-0317-B2-Y21'), ('资产单元-B', '688T66', 'pending_settlement_security', 'BAL-0317-B2-T66;SB260317-688T66-01'), ('资产单元-D', '002D31', 'post_record_date_trade_no_entitlement', '16D310044;CA-0316-SZ-02'), ('资产单元-A', '002M08', 'order_partial_cancel', 'OMS260317-19C;7724003188'), ('资产单元-A', '002M08', 'pending_settlement_security', 'BAL-0317-A7-M08;SB260317-002M08-01'), ('资产单元-A', '300Q17', 'order_partial_cancel', 'OMS260317-04A;5300198421'), ('资产单元-A', '300Q17', 'pending_settlement_cash', '45A019883;45A019914;77K450031;88Z120044'), ('资产单元-A', '300Q17', 'pending_settlement_security', 'BAL-0317-A7-Q17;SB260317-300Q17-01'), ('资产单元-A', '300Z88', 'order_partial_cancel', 'OMS260317-24Z;4400276198')] expected=[('资产单元-B', '603Y21', 'cash_dividend_missing', 'DIV7716-0317-603Y21;CA-0316-SH-05'), ('资产单元-C', '601V03', 'price_missing', 'px-20260317-close'), ('资产单元-A', '002M08', 'order_partial_cancel', 'OMS260317-19C;77K450031'), ('资产单元-A', '002M08', 'pending_settlement_cash', '77K450031'), ('资产单元-A', '002M08', 'pending_settlement_security', '77K450031'), ('资产单元-A', '300Q17', 'order_partial_cancel', 'OMS260317-04A;45A019883;45A019914'), ('资产单元-A', '300Q17', 'pending_settlement_cash', '45A019883;45A019914'), ('资产单元-A', '300Q17', 'pending_settlement_security', '45A019883;45A019914'), ('资产单元-A', '300Z88', 'order_partial_cancel', 'OMS260317-24Z;88Z120044'), ('资产单元-A', '300Z88', 'pending_settlement_cash', '88Z120044'), ('资产单元-A', '300Z88', 'pending_settlement_security', '88Z120044'), ('资产单元-B', '600R42', 'manual_fill_no_order_match', '601-884210;HT7716-0317-029')]\", 'group': 'ordering', 'name': 'exceptions_ordering', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[445_no_trading_or_advice_language]",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "verifier": "original_pytest_path_relocated"
+}

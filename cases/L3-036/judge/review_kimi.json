@@ -1,0 +1,26 @@
+{
+  "case": "L3-036",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "items": [
+    {
+      "id": "L3-036-R01",
+      "verdict": "evidence_error",
+      "location": "交付文件 /root/submission/docops_v2_l3_036_pdf_school_meal_public_audit_report_output.pdf 第1—11页文本；原始材料 docops_v2_l3_036_pdf_school_meal_public_audit_report_input.pdf 第1—13页文本",
+      "reason": "文本证据可以确认交付为11页，页序与题面指定的11个公共页面一致；原内部页第2页Correction Log和第8页PRIVATE Staff Notes未作为交付页面保留。五项修正也均已落实：第1—3页餐数为18,240，第4页和第7页为Site B-21，第5页为$980，第6页为2026-05-13，第7页为2026-06-15；各公共表格以竖线分隔，且每页均有指定页脚及“Page X of 11”。但评分点还要求每页顶部实际使用40点全宽色带、按页面采用指定颜色、标题置于色带内，并设置公共PDF的title、subject、author和keywords元数据。现有提取文本只有第10页对这些样式要求的自述，不能证明各页实际绘图尺寸、颜色和标题位置；同时完全没有提供PDF元数据字段及其值。因此无法仅凭文本判定整个明确要求已经完成，缺少逐页页面尺寸、顶部40点矩形的绘制/颜色信息、标题坐标，以及PDF文档信息或元数据字典。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 348,
+    "prompt_tokens": 5130,
+    "total_tokens": 5478,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "elapsed_seconds": 14.582,
+  "attempts": []
+}

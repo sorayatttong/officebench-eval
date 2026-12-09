@@ -1,0 +1,28 @@
+{
+  "case": "wordwf_005",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967184519813742719bd01cfbc48abbca79a5da3a1d4ecab3",
+  "submission_sha256": "cb987af52e10b5149661f4a1a2c9c28d571e1e1e81e57b99fe9319fa9e25b22b",
+  "elapsed_seconds": 4.736,
+  "usage": {
+    "completion_tokens": 280,
+    "prompt_tokens": 1592,
+    "total_tokens": 1872,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 73
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "wordwf_005-R01",
+      "verdict": "pass",
+      "location": "/root/submission/wordwf_005_comprehensive_handbook_publication_seed.docx 全文（行1-35）",
+      "reason": "交付件已移除全部 Draft: 前缀（行1标题、行11-26正文、行33-35表格单元格均无前缀）；章节标题按原顺序恢复（Introduction、Typography & Styling、Tables & Data、Multi-Language Content、Headers, Footers & Page Numbers、Conclusion、Appendix A）；目录已由占位符替换为带页码的条目列表（行2-8）；英文与中文段落原样保留（行11-12、20-21）；表格数值未变（45000/52000/97000 等）；Obsolete Draft Notes 草稿节已删除；附录位于行27空行之后的新页（行28）。文本证据与题面要求一致。"
+    }
+  ]
+}

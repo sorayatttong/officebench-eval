@@ -1,0 +1,22 @@
+{
+ "role": "candidate",
+ "rubrics": [
+  {
+   "id": "pdfc_006-J01",
+   "dimension": "准确性",
+   "use": "语义补评候选｜试跑用，暂不纳入总分",
+   "artifact_refs": "被重写的状态段落；源 PDF 对应段落；需定位原件与交付证据",
+   "question": "是否满足以下可核实的内容要求：改变语气但保留原段所指事件、状态和限制？",
+   "pass_criteria": [
+    "改变语气但保留原段所指事件、状态和限制。"
+   ],
+   "fail_criteria": [
+    "把未解决问题描述为已解决、加入新承诺，或让原有因果含义改变。"
+   ],
+   "basis": [
+    "https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/composite_same_type__pdfc_006_rewrite_paragraph_and_match_body_style_seed/instruction.md"
+   ]
+  }
+ ],
+ "clipped": []
+}

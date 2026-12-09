@@ -1,0 +1,28 @@
+{
+  "case": "pptc_008",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718339550db75dded7c19a7df720a76be3f48b5595898e0",
+  "submission_sha256": "28745bd55f1f80c26c8af49ef6bf9014e3f96f6e9de7aaec743d1ef300af1520",
+  "elapsed_seconds": 6.996,
+  "usage": {
+    "completion_tokens": 169,
+    "prompt_tokens": 1215,
+    "total_tokens": 1384,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pptc_008-R01",
+      "verdict": "evidence_error",
+      "location": "第1页 对象1-5（Workstreams、Permits、Materials、Startup）",
+      "reason": "题面要求修正项目符号层级，使任务级行嵌套在正确的工作流下，并将三个工作流卡片对齐为均匀一行。交付件与原始材料的对象文字内容完全一致，但提取内容未包含项目符号层级、段落缩进级别或卡片位置坐标等版式信息，无法判断层级是否已修正、卡片是否已对齐。需要交付件第1页的段落层级/缩进信息及三个卡片对象的位置和尺寸数据。"
+    }
+  ]
+}

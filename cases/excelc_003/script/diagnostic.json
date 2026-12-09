@@ -1,0 +1,18 @@
+{
+  "id": "excelc_003",
+  "group": "docops",
+  "scene": "智能写作",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/excelc_003_workbook_reorder_then_exec_summary_seed.xlsx": "af7a3ea75f3e170208bf5c9278036640914a116574816e72e6c7959c05a37164"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 0,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 5.315
+}

@@ -1,0 +1,28 @@
+{
+  "case": "pdf_012",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967182710326bb921e917cca4cc83d13d8a67f06f41b9c612",
+  "submission_sha256": "d75ac2555d1458f3fafa6dc056c30400d16f1f6aaf1e8078178c337762d52a5b",
+  "elapsed_seconds": 4.218,
+  "usage": {
+    "completion_tokens": 118,
+    "prompt_tokens": 1341,
+    "total_tokens": 1459,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pdf_012-R01",
+      "verdict": "pass",
+      "location": "/root/submission/pdf_012_table_structure_seed.pdf 第1页表格",
+      "reason": "交付表格表头已将原“Owner / Team”拆分为“Owner”和“Team”两列，各行内容（R. Shah/Finance、J. Lim/Operations、M. Cole/PMO、A. Diaz/Client Ops）完整保留，其余列（Workstream、Status、Next Date）未改动，符合仅做表结构编辑的要求。"
+    }
+  ]
+}

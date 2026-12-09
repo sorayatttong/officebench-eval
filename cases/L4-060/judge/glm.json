@@ -1,0 +1,28 @@
+{
+  "case": "L4-060",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967184221685c037dcb8e3ed606fc7cba25b86789db897c0d",
+  "submission_sha256": "47aeb3da93bb9560417cbb28c093e72060db0178eddb3b4e3b3b7cc07c465dd2",
+  "elapsed_seconds": 6.458,
+  "usage": {
+    "completion_tokens": 388,
+    "prompt_tokens": 4696,
+    "total_tokens": 5084,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 112
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L4-060-R01",
+      "verdict": "fail",
+      "location": "/root/submission/ 交付文件名",
+      "reason": "题面明确要求输出文件名为 docops_v2_l4_060_ppt_xlsx_conference_digital_signage_runofshow_input.pptx 和 digital_signage_run_of_show.xlsx，但交付件为 docops_v2_l4_060_ppt_xlsx_conference_digital_signage_runofshow_deck.pptx 与 docops_v2_l4_060_ppt_xlsx_conference_digital_signage_runofshow_workbook.xlsx，未按指定文件名写入。内容层面基本符合：PPTX 共5页（封面、SIG-01/02/03 三个公共屏、第5页 Locked Screen-Safe Reference），无 OPS-99/VIP/绿房/电台内容；工作簿 Run of Show 表 A6 保留 OPS-99 且 H6=Do Not Publish，含公式（E3、I3、C15、C16）、条件格式（A3:H6、I3:I6）、隐藏 Rules 表及 PublicSlots/PublicSlotCount 定义名称引用，Screen Checks 校验与 PPTX 一致。但文件名不符属于未按题面指定范围交付，故判 fail。"
+    }
+  ]
+}

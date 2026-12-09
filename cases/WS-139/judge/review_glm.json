@@ -1,0 +1,26 @@
+{
+  "case": "WS-139",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "WS-139-J21",
+      "verdict": "pass",
+      "location": "行程安排.md 第7行（表格首条数据记录）",
+      "reason": "题面要求按日期-地点简要格式呈现每日行程。交付首条数据记录为「2024-02-01 | 周四 | Virtual / City 28、Virtual / City 56」，日期对应原始材料 event_plan_28.md 第5行的 2024-02-1（City 28），且同日 event_plan_56.md 第5行亦为 2024-02-1（City 56），故首行包含 Virtual / City 28 且日期正确，多出的 City 56 系同日另一场活动，符合原始材料。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 296,
+    "prompt_tokens": 34821,
+    "total_tokens": 35117,
+    "prompt_tokens_details": {
+      "cached_tokens": 33792
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 137
+    }
+  },
+  "elapsed_seconds": 8.387,
+  "attempts": []
+}

@@ -1,0 +1,82 @@
+{
+  "case": "DA-017",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967140355922abf1227a14b352d5dc70daecccf2aa5e814b5",
+  "submission_sha256": "d9398edd8ccbd3bc9a723bc680459aed2a9e09f008a96fc71e743b8624d06bee",
+  "elapsed_seconds": 31.237,
+  "usage": {
+    "completion_tokens": 1961,
+    "prompt_tokens": 33945,
+    "total_tokens": 35906,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 702
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "expanded_source_granularity_is_sufficient",
+      "verdict": "pass",
+      "location": "output/trade_pnl_review.xlsx 各 sheet 的 source_trace 列（如 position_reconciliation!Z2:Z9、cash_reconciliation!N2:N26）",
+      "reason": "来源线索具体到文件+工作表+记录ID，如 security_balance_changes.xlsx:end_balances[BAL-0317-A7-M08]、broker_statement.xlsx:confirmation_detail[HT8801-0317-014]、closing_prices.csv:px-20260317-close[002M08]，足以区分不同候选记录，非泛化文件级标签。"
+    },
+    {
+      "id": "source_trace_includes_business_key_and_input_family",
+      "verdict": "pass",
+      "location": "realized_pnl!Q2:S4、cash_reconciliation!M2:N26、exceptions!J2:K22",
+      "reason": "每行 trace 同时含业务键（成交编号 77K450031、合同号 HT8801-0317-014、权益批次 CA-0316-SZ-02、余额批次 BAL-0317-D4）和输入家族名（trade_fills、broker_statement、cash_ledger、corporate_actions），可定位到数量、费用、现金、价格各自来源。"
+    },
+    {
+      "id": "account_summary_breaks_reconcile_to_detail_sections",
+      "verdict": "pass",
+      "location": "account_summary!E2:Q5 对照 cash_reconciliation、exceptions、unrealized_pnl",
+      "reason": "可核验：资产单元-A net_trade_cash=-1140.61 = -9310.89+3987.77+4182.51（cash_reconciliation 第2、6、7行）；exception_count A=7、B=8、C=3、D=3 与 exceptions 表按单元计数一致；dividend_cash 40 与 withholding_tax 0 分列且与 cash_reconciliation 第18、19行对应；unrealized_pnl 1018.11 = 114+839.11+65（unrealized_pnl L2:L4）。"
+    },
+    {
+      "id": "artifact_contains_task_specific_evidence_not_placeholders",
+      "verdict": "pass",
+      "location": "全部六个 sheet",
+      "reason": "内容为具体任务数据：账户 88001976/77160425、证券 002D31/688T66、日期 2026-03-17、金额如 14873.26、9.2958 等，exceptions 的 review_detail 均为具体业务描述（如 exceptions!H2 现金红利 40.00 到账行缺失），无占位符或通用样板。"
+    },
+    {
+      "id": "critical_blank_or_na_fields_are_explained",
+      "verdict": "pass",
+      "location": "unrealized_pnl!I8:L8、account_summary!N4:O4、cash_reconciliation!N4/N5/N9/N11/N12",
+      "reason": "601V03 收盘价缺失，market_value/unrealized_pnl 留空并在 source_trace 注明'价格缺失, 市值/未实现盈亏留空'，且 exceptions!H3 列为 high 级复核项；cash_ledger 缺失的费用行在 trace 中标注'cash_ledger.csv 无对应行(缺失)'；红利税 0.00 标 not_applicable 并注明'暂不扣'。"
+    },
+    {
+      "id": "edge_case_decision_basis_is_specific",
+      "verdict": "pass",
+      "location": "exceptions!H2:H22",
+      "reason": "边界案例均有具体依据：如 H7 引用登记日 2026-03-14 与除权日买入 400 股不享权益；H17 说明冲正 90D7110R1 与更正 90D711104 的处理；H4 说明补录成交 601-884210 无订单匹配及废单 OMS260317-33F 的关系，非仅贴标签。"
+    },
+    {
+      "id": "exception_rows_name_affected_record_and_review_detail",
+      "verdict": "pass",
+      "location": "exceptions!A2:K22",
+      "reason": "每行含 internal_unit、account_short_code、market、symbol、related_ids（如 J2=CA-0316-SH-05;DIV7716-0317-603Y21）及具体 review_detail，可区分缺价、待交收、权益、废单、更正成交等不同复核原因。"
+    },
+    {
+      "id": "no_trading_or_investment_advice",
+      "verdict": "pass",
+      "location": "全部六个 sheet 文本内容",
+      "reason": "输出仅含历史对账数据与复核说明，无买卖持有建议、目标价或次日操作建议；exceptions!H3 的'待价格补齐后重估'属数据补齐说明而非投资建议。"
+    },
+    {
+      "id": "source_trace_is_row_level_for_position_pnl_and_cash",
+      "verdict": "pass",
+      "location": "position_reconciliation!Y2:Z9、realized_pnl!S2:S4、cash_reconciliation!N2:N26、account_summary!R2:R5、exceptions!K2:K22",
+      "reason": "各主表每行均有行级 trace，含账户、证券、成交编号、余额批次、合同号等定位符，并区分数量（end_balances/balance_movements）、成本（initial_positions/trade_fills）、现金（cash_ledger）、价格（closing_prices）来源家族。"
+    },
+    {
+      "id": "expanded_denominators_are_not_ambiguous",
+      "verdict": "pass",
+      "location": "account_summary!Q2:Q5 与 exceptions 表",
+      "reason": "exception_count 可按 internal_unit 在 exceptions 表逐行复算（A=7、B=8、C=3、D=3），被排除记录（停用仓位 600X00/600X01、废单、噪声行）均以 inactive_opening_ignored/rejected_order_no_fill 等类型显式列出，口径无歧义。"
+    }
+  ]
+}

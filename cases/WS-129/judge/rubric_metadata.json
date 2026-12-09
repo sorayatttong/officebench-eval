@@ -1,0 +1,96 @@
+{
+ "role": "native_artifact_only",
+ "rubrics": [
+  {
+   "id": "WS-129-J01",
+   "check": "输出文件bibtex.txt是否存在且大小大于2000字节？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-129-J02",
+   "check": "输出文件bibtex.txt是否包含来自bibtex(1).txt的bae2023earlyexit记录？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-129-J03",
+   "check": "输出文件bibtex.txt是否包含来自bibtex(2).txt的hsieh2023distillstepbystep记录？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-129-J04",
+   "check": "输出文件bibtex.txt是否包含来自bibtex(3).txt的wang2022selfconsistency记录？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-129-J05",
+   "check": "输出文件bibtex.txt是否包含来自bibtex(4).txt的zeng2025asap记录？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-129-J06",
+   "check": "输出文件bibtex.txt是否包含来自bibtex(4).txt的shen2025codi记录？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-129-J07",
+   "check": "输出文件bibtex.txt是否包含来自bibtex(5).txt的FaithfulnessofCOT记录？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-129-J08",
+   "check": "输出文件bibtex.txt总共是否包含恰好6条bibtex引用记录？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-129-J09",
+   "check": "输出文件中是否保留了每个bibtex条目的完整信息包括title、author、year字段？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-129-J10",
+   "check": "输出文件中是否正确保留了bae2023earlyentryear字段的值为2023？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-129-J11",
+   "check": "输出文件中是否正确保留了wang2022selfconsistency的booktitle为International Conference on Learning Representations (ICLR)？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-129-J12",
+   "check": "输出文件中zeng2025asap的eprint是否为2508.05988？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-129-J13",
+   "check": "输出文件中shen2025codi的primaryClass是否为cs.CL？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-129-J14",
+   "check": "输出文件中FaithfulnessofCOT的volume是否为36？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-129-J15",
+   "check": "输出文件中FaithfulnessofCOT的year是否为2023？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-129-J16",
+   "check": "输出文件中每条bibtex记录是否都以@开头并以}结尾，格式正确？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-129-J17",
+   "check": "输出文件中是否不存在重复的bibtex条目？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-129-J18",
+   "check": "输出文件中是否保留了原始的所有字段信息没有遗漏？",
+   "category": "结果评估"
+  }
+ ],
+ "clipped": []
+}

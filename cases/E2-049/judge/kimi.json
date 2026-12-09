@@ -1,0 +1,28 @@
+{
+  "case": "E2-049",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217967183268284f460b4bf651d7f47e0086eafd8c8f0e1f993f",
+  "submission_sha256": "1254023b0f4489d0cbc7dd2c166b6c086898edc17b93f3f7fc424de76a1c6054",
+  "elapsed_seconds": 4.17,
+  "usage": {
+    "completion_tokens": 126,
+    "prompt_tokens": 795,
+    "total_tokens": 921,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-049-R01",
+      "verdict": "pass",
+      "location": "edited.docx 正文第 8 段（Action 段）",
+      "reason": "题面要求在 Action 段落将 'approved schedule' 改为 'signed schedule' 且不改变付款条款；交付件第 8 段已为 'Owner: Contracts manager. Next step: attach the signed schedule to the execution copy.'，与 input.docx 第 8 段相比仅完成该替换，第 9-12 行付款条款表及其余正文保持一致。"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+ "role": "candidate_overlap",
+ "rubrics": [
+  {
+   "id": "excelwf_004-R01",
+   "dimension": "准确性",
+   "use": "原要求复核｜与脚本重合诊断",
+   "question": "交付物是否落实原题明确要求：Insert the missing owner and status columns, compute the late-day formulas, convert the register into a formal table named CapexRegister, add status dropdowns to the live rows, and sort the register by risk so the workbook is publication ready.；Only the bounded document-wide edits and structural changes explicitly requested.；A revised .xlsx workbook that completes the requested single-document workflow.",
+   "pass_criteria": [
+    "在原题指定的对象和范围内完成明确要求的操作，结果与题面、原始材料一致。"
+   ],
+   "fail_criteria": [
+    "遗漏明确要求、改错对象或范围，或交付内容与原始材料冲突。"
+   ],
+   "basis": [
+    "Insert the missing owner and status columns, compute the late-day formulas, convert the register into a formal table named CapexRegister, add status dropdowns to the live rows, and sort the register by risk so the workbook is publication ready.；Only the bounded document-wide edits and structural changes explicitly requested.；A revised .xlsx workbook that completes the requested single-document workflow."
+   ]
+  }
+ ],
+ "clipped": [],
+ "missing": []
+}

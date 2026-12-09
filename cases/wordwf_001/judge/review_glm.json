@@ -1,0 +1,26 @@
+{
+  "case": "wordwf_001",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "wordwf_001-R01",
+      "verdict": "pass",
+      "location": "/root/submission/wordwf_001_board_memo_publish_pipeline_seed.docx 全文（行1-20）",
+      "reason": "交付件已移除全部可见 Draft: 前缀（如行7-8、11-12、14-15、16-17），章节按 Executive Summary、Program Snapshot、Board Actions、Appendix A - Metrics 顺序恢复（行6、9、12、15），目录已刷新为带页码的真实条目（行2-5），表格单元格值保持不变（行19-20，状态列的 Draft 为原始值而非前缀，正确保留），Obsolete Draft Notes 草稿节及占位导航文本已删除，正文措辞未改写。页眉页脚在文本提取中不可见，但无任何与题面冲突的证据，可验证的明确要求均已落实。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 377,
+    "prompt_tokens": 1277,
+    "total_tokens": 1654,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 176
+    }
+  },
+  "elapsed_seconds": 7.812,
+  "attempts": []
+}

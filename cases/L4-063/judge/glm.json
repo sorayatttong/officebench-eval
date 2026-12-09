@@ -1,0 +1,28 @@
+{
+  "case": "L4-063",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967184263414ab1b857f955f8c19d0609a2b480a31e9d0b18",
+  "submission_sha256": "8e6eaddbc4cb0beef6f3d5ce93c2a5866a2b67b91ef05c01b29b97c6ac8a3158",
+  "elapsed_seconds": 5.612,
+  "usage": {
+    "completion_tokens": 308,
+    "prompt_tokens": 2550,
+    "total_tokens": 2858,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 66
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L4-063-R01",
+      "verdict": "fail",
+      "location": "/root/submission/docops_v2_l4_063_word_pdf_contract_exhibit_style_repair_document.docx 第3-9行；/root/submission/docops_v2_l4_063_word_pdf_contract_exhibit_style_repair_packet.pdf 全文",
+      "reason": "题面明确要求输出文件名为 docops_v2_l4_063_word_pdf_contract_exhibit_style_repair_input.docx 和 contract_exhibit_packet.pdf，但交付文件名为 …_repair_document.docx 和 …_repair_packet.pdf，未按指定文件名保存。此外，DOCX 第3-9行的目录为带页码的静态文本列表，无证据表明是真实 Word TOC 域；PDF 提取内容中也无书签/大纲重建的证据。虽然 Exhibit A/B 提升、Exhibit C 与内部定价底线语言移除、页眉 'MSA Style Final | Exhibits: A-B' 等已落实，但文件名错误与 TOC 域/书签要求未满足，构成对明确要求的遗漏。"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "pdfxr_004",
+  "group": "docops",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/pdfxr_004_security_response_packet_fill_cover_and_insert_evidence_seed.pdf": "264f6ec26537544707e4b1788c74f7f8a451816fd25cf11b6522a03a394e579d"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 1,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 3.441
+}

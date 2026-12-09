@@ -1,0 +1,28 @@
+{
+  "case": "L3-013",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718466706653b4bec92add899389117fe46b333d82f281a",
+  "submission_sha256": "57e3c40fb9a4e6aa5119d3157c82ffb89c440816186822126c8daaccbb3eb25b",
+  "elapsed_seconds": 4.858,
+  "usage": {
+    "completion_tokens": 530,
+    "prompt_tokens": 11628,
+    "total_tokens": 12158,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L3-013-R01",
+      "verdict": "pass",
+      "location": "交付文件 /root/submission/docops_v2_l3_013_xlsx_procurement_bid_evaluation_release_output.xlsx 的全部工作表；关键列：Vendor Register!A2:A6、Requirements Scoring!B2:B16 与 E 列、Price Normalization!C2:C6 与 D-G 列、Conflict-of-Interest Log!B2:B6 与 D 列、Award Recommendation!A2:H6、Debrief Register!D2:D6；Data Validation Guide!E2:E3；Publication Style Guide!A2:E21",
+      "reason": "1）机密清理：交付中仅有 10 张公开工作表（Evaluation Summary、Vendor Register、Requirements Scoring、Price Normalization、Conflict-of-Interest Log、Award Recommendation、Debrief Register、Data Validation Guide、Publication Style Guide、Appendix Index），无 DRAFT/PRIVATE/INTERNAL/scratch/legal hold 等内部表，内容中也未见评估员分歧、个人电话、抗议策略、法律保留等受限材料。2）修正落实：Vendor Register!A4 为 VND-003、B4 为 Northstar Analytics、F4 为 Responsive，Price Normalization!C4 为 1,204,000，Conflict-of-Interest Log!D2/D6 为 Leah Moore，与原修正日志一致。3）Vendor Register 已重建并作为后续引用源；Award Recommendation 的 D/E/F/G 列及 Price Normalization 的 D/E/G 列均仍为公式，且引用 'Requirements Scoring'、'Price Normalization'、'Vendor Register'，公式已重建。4）命名范围与数据验证：Data Validation Guide!E2:E3 记为 =VendorIDs，覆盖 Requirements Scoring B2:B16 与 Conflict-of-Interest Log B2:B6。5）Debrief Register!D2:D6 为各供应商邮箱地址，符合 mailto 超链接载体要求。6）样式：各表第 1 行均为 rgb:004F2D7F 表头填充，Requirements Scoring!E 列与 Price Normalization!F 列为 0% 百分比格式，Price Normalization!C 列为 $#,##0 货币格式，日期列为 yyyy-mm-dd，与要求一致。工作表顺序与题面完全相同。未发现修改源工作簿的迹象。"
+    }
+  ]
+}

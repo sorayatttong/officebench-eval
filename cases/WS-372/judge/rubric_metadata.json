@@ -1,0 +1,101 @@
+{
+ "role": "native_artifact_only",
+ "rubrics": [
+  {
+   "id": "WS-372-J01",
+   "check": "是否在 temp_pending 文件夹中成功创建了 25 个重命名后的单据文件？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-372-J02",
+   "check": "Renaming_Log.txt 文件中是否记录了总计处理 25 个文件，且成功处理数量为 25，失败为 0？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-372-J03",
+   "check": "所有重命名后的文件是否都严格遵循 '[状态]_[编号].txt' 的格式命名？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-372-J04",
+   "check": "Renaming_Log.txt 是否包含操作开始时间、处理总数、成功数、失败数的统计信息？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-372-J05",
+   "check": "temp_pending 目录中是否存在 '待审批_TEMP-202602-01.txt' 文件？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-372-J06",
+   "check": "temp_pending 目录中是否存在 '待处理_TEMP-202602-02.txt' 文件？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-372-J07",
+   "check": "待审批_TEMP-202602-01.txt 文件内容中状态是否为 '待审批'，编号是否为 'TEMP-202602-01'？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-372-J08",
+   "check": "待处理_TEMP-202602-02.txt 文件内容中状态是否为 '待处理'，编号是否为 'TEMP-202602-02'？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-372-J09",
+   "check": "temp_pending 目录中共有多少个文件，是否正好等于 25？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-372-J11",
+   "check": "是否包含了 '处理中' 状态的文件，数量是否正好是 6 个？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-372-J12",
+   "check": "是否包含了 '待处理' 状态的文件，数量是否正好是 9 个？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-372-J13",
+   "check": "是否包含了 '待审批' 状态的文件，数量是否正好是 10 个？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-372-J14",
+   "check": "Renaming_Log.txt 的末尾是否清晰显示了处理完成的统计摘要？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-372-J15",
+   "check": "所有重命名文件中编号部分是否都保留了原始的 TEMP-202602-XX 格式？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-372-J16",
+   "check": "temp_pending 中是否存在 '处理中_TEMP-202602-24.txt' 文件？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-372-J17",
+   "check": "temp_pending 中是否存在 '待审批_TEMP-202602-25.txt' 文件？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-372-J18",
+   "check": "所有新文件名中是否都不包含原来的哈希前缀（如 82b065e0f556ea31_）？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-372-J19",
+   "check": "所有新文件名中是否都不包含 '临时单据' 字样？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-372-J20",
+   "check": "Renaming_Log.txt 文件是否可正常读取，编码是否为 UTF-8 格式？",
+   "category": "基础评估"
+  }
+ ],
+ "clipped": []
+}

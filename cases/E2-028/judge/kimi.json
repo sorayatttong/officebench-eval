@@ -1,0 +1,28 @@
+{
+  "case": "E2-028",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "02179671828528866701df21cea91c839fa89f5ad11c1c2d0d34c",
+  "submission_sha256": "7a4b933688941d15a3e5f5b2bab1f650722c98cbbb7736c2ac07ccc82f6edfb6",
+  "elapsed_seconds": 5.152,
+  "usage": {
+    "completion_tokens": 142,
+    "prompt_tokens": 6785,
+    "total_tokens": 6927,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-028-R01",
+      "verdict": "pass",
+      "location": "edited.pptx 第1页对象4；对照 input.pptx 第1页对象4及第1—12页全部对象",
+      "reason": "题面要求将封面标题“社区设施经费申报”改为“社区设施无障碍经费申报”，其他内容不动。交付件 edited.pptx 第1页对象4已准确显示“社区设施无障碍经费申报”，未见旧措辞残留；第1页其余对象及第2—12页文本与原件一致，各页显式RGB统计也一致，未发现保留内容被改变。"
+    }
+  ]
+}

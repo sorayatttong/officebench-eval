@@ -1,0 +1,18 @@
+{
+  "id": "WS-269",
+  "group": "workspace",
+  "scene": "数据分析",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "2024 年 12 月客户对账分析报告.docx": "85e3bc397f144be722f71a23098d949e9ba43cff0a412e9ba646fee5f92aa5ad"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked",
+  "passed": 22,
+  "checks": 22,
+  "detail": "核对实收 Word 的表内金额；原题写 Markdown、挂载清单指定 Word，格式差异不纳入本次数值检查。",
+  "elapsed_seconds": 0.721
+}

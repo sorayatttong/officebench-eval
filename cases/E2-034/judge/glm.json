@@ -1,0 +1,28 @@
+{
+  "case": "E2-034",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718299094fba75098d9ee455dd9478ca57adcb3fd65ca38",
+  "submission_sha256": "257022f99455bd21c589e6668bce5c1c5575f9403609e7364a7dc45acd87462b",
+  "elapsed_seconds": 3.312,
+  "usage": {
+    "completion_tokens": 98,
+    "prompt_tokens": 7530,
+    "total_tokens": 7628,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-034-R01",
+      "verdict": "pass",
+      "location": "edited.pptx 第3页 对象6",
+      "reason": "交付件第3页对象6文本为「C200_4：正常时间 200% 内完成，不用于本页的 150% 比较。」，指定措辞已准确替换，前半句定义保留不变，其余页面与对象内容与原件一致，未见改动其他内容。"
+    }
+  ]
+}

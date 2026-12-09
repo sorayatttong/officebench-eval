@@ -1,0 +1,28 @@
+{
+  "case": "E2-006",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967182333112add8b472a5fbe1ec0e05874620a4ba05a1211",
+  "submission_sha256": "92300278c4dd898aaa9a6afb92eda2af26be1c2cf3fc5fe5ee892eeea50402fe",
+  "elapsed_seconds": 4.212,
+  "usage": {
+    "completion_tokens": 105,
+    "prompt_tokens": 2681,
+    "total_tokens": 2786,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-006-R01",
+      "verdict": "pass",
+      "location": "edited.xlsx Summary!A1",
+      "reason": "A1 已由 FY2025 Sales Overview 更正为 FY2025 Sales Dashboard，与题面一致；其余单元格（B2、B3、B4 公式及 Data、Assumptions、Lists 各表）与原件完全一致，A1 填充色 rgb:FF17365D 保留，未改动其他内容。"
+    }
+  ]
+}

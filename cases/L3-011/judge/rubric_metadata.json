@@ -1,0 +1,22 @@
+{
+ "role": "candidate_overlap",
+ "rubrics": [
+  {
+   "id": "L3-011-R01",
+   "dimension": "准确性",
+   "use": "原要求复核｜与脚本重合诊断",
+   "question": "交付物是否落实原题明确要求：Replace the stale dashboard; create Release Queue, Exception Review, and Customer Notices; preserve source lookup sheets; populate the release queue from Raw Intake; infer priority; map owners and SLA hours; compute age hours and breach flags using Dashboard!B2; map part costs; generate escalation reasons and customer notices; suppress internal notes; create exception and notice tables; repair dashboard formulas; add native tables, validation, freeze panes, highlights, release ordering, and hidden raw/scratch/archive sheets.；Single-document long-flow workflow with ordered dependent operations; preserve source data while creating publishable derived sheets.；A revised .xlsx artifact saved to the required output path.",
+   "pass_criteria": [
+    "在原题指定的对象和范围内完成明确要求的操作，结果与题面、原始材料一致。"
+   ],
+   "fail_criteria": [
+    "遗漏明确要求、改错对象或范围，或交付内容与原始材料冲突。"
+   ],
+   "basis": [
+    "Replace the stale dashboard; create Release Queue, Exception Review, and Customer Notices; preserve source lookup sheets; populate the release queue from Raw Intake; infer priority; map owners and SLA hours; compute age hours and breach flags using Dashboard!B2; map part costs; generate escalation reasons and customer notices; suppress internal notes; create exception and notice tables; repair dashboard formulas; add native tables, validation, freeze panes, highlights, release ordering, and hidden raw/scratch/archive sheets.；Single-document long-flow workflow with ordered dependent operations; preserve source data while creating publishable derived sheets.；A revised .xlsx artifact saved to the required output path."
+   ]
+  }
+ ],
+ "clipped": [],
+ "missing": []
+}

@@ -1,0 +1,38 @@
+{
+  "status": "fail",
+  "log": "...F..                                                                   [100%]\n=================================== FAILURES ===================================\n______________________ test_structure_styles_and_formats _______________________\n<replay>/tests/test_outputs.py:178: in test_structure_styles_and_formats\n    assert_column_formats(ws)\n<replay>/tests/test_outputs.py:134: in assert_column_formats\n    assert cell.number_format == EXPECT[\"percent_format\"], f\"{ws.title}!{cell.coordinate}: wrong percent format\"\nE   AssertionError: RMF Function Matrix!G2: wrong percent format\nE   assert 'General' == '0%'\nE     \nE     - 0%\nE     + General\n- generated xml file: <replay>/result.xml -\n=========================== short test summary info ============================\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_structure_styles_and_formats\n1 failed, 5 passed in 1.86s\n",
+  "checks": [
+    {
+      "name": "test_output_exists_and_is_xlsx",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_sheets_tab_colors_and_private_material_removed",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_public_tables_and_summary_formulas",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_structure_styles_and_formats",
+      "verdict": "fail",
+      "detail": "AssertionError: RMF Function Matrix!G2: wrong percent format\nassert 'General' == '0%'\n  \n  - 0%\n  + General\n<replay>/tests/test_outputs.py:178: in test_structure_styles_and_formats\n    assert_column_formats(ws)\n<replay>/tests/test_outputs.py:134: in assert_column_formats\n    assert cell.number_format == EXPECT[\"percent_format\"], f\"{ws.title}!{cell.coordinate}: wrong percent format\"\nE   AssertionError: RMF Function Matrix!G2: wrong percent format\nE   assert 'General' == '0%'\nE     \nE     - 0%\nE     + General"
+    },
+    {
+      "name": "test_risk_heatmap_applied",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_source_artifact_was_not_modified",
+      "verdict": "pass",
+      "detail": ""
+    }
+  ],
+  "native_assertion_bundle": true,
+  "detail": "原版验证器 6 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+}

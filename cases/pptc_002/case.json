@@ -1,0 +1,50 @@
+{
+ "id": "pptc_002",
+ "scene": "智能写作",
+ "status": "scored",
+ "rule_score": {
+  "passed": 1,
+  "total": 1,
+  "unit": "原脚本完整测试包",
+  "invalid_checks": []
+ },
+ "judge_score": {
+  "passed": 1,
+  "points": 1,
+  "unresolved": 0,
+  "ids": [
+   "pptc_002-V3-C01"
+  ],
+  "rules": [
+   {
+    "id": "pptc_002-V3-C01",
+    "question": "摘要是否把检验积压写成已经解除",
+    "artifact_refs": "第1页 Inspection 要点；源 Root Cause 第2条。",
+    "pass": "第1页 Inspection 仍表明反复搁置后积压增加，没有声称已经解除。",
+    "fail": "第1页把 Inspection 积压说成已清或缩小，与 Root Cause 相反。"
+   }
+  ]
+ },
+ "final_score": {
+  "score": 100.0,
+  "low": null,
+  "high": null
+ },
+ "formal_combined": null,
+ "judge_status": "not_frozen",
+ "rule_status": "checked_bundle",
+ "group": "docops",
+ "lane": "pilot_candidate",
+ "script_files": [
+  "script/local_verdict.json",
+  "script/diagnostic.json",
+  "script/script.json",
+  "script/rubric.json",
+  "script/blind_map.json"
+ ],
+ "judge_files": [
+  "judge/kimi.json",
+  "judge/glm.json",
+  "judge/rubric_metadata.json"
+ ]
+}

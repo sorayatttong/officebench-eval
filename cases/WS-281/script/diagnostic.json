@@ -1,0 +1,18 @@
+{
+  "id": "WS-281",
+  "group": "workspace",
+  "scene": "数据分析",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "凯马B2021年度经营深度分析报告.md.md": "bc95ca1492c9f9e3ff50f8620c7eb3b95a23d16c4028d6c90b9932917c688c49"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked",
+  "passed": 16,
+  "checks": 16,
+  "detail": "",
+  "elapsed_seconds": 0.171
+}

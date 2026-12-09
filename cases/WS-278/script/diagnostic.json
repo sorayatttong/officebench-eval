@@ -1,0 +1,18 @@
+{
+  "id": "WS-278",
+  "group": "workspace",
+  "scene": "数据分析",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "进销存数据分析报告.md": "29442762c3e27335bd85b74c1abe5e4d7722207b19ab704a42dd23bf39b04ff2"
+  },
+  "capture_status": "verified",
+  "rule_status": "no_supported_script",
+  "passed": null,
+  "checks": null,
+  "detail": "已校验原卷，暂无适用于实际挂载版本的可运行脚本",
+  "elapsed_seconds": 0.017
+}

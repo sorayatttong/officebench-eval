@@ -1,0 +1,22 @@
+{
+ "role": "candidate",
+ "rubrics": [
+  {
+   "id": "pptc_007-J01",
+   "dimension": "逻辑性",
+   "use": "语义补评候选｜试跑用，暂不纳入总分",
+   "artifact_refs": "新增执行摘要页；源正文各页；需定位原件与交付证据",
+   "question": "是否满足以下可核实的内容要求：摘要实质性概括原 deck 中可定位的主要信息，摘要要点支持后文叙事？",
+   "pass_criteria": [
+    "摘要实质性概括原 deck 中可定位的主要信息，摘要要点支持后文叙事。"
+   ],
+   "fail_criteria": [
+    "堆关键词而无结论，或凭空加上原因、量化结果或决策。"
+   ],
+   "basis": [
+    "https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/composite_same_type__pptc_007_insert_summary_slide_and_generate_bullets_seed/instruction.md"
+   ]
+  }
+ ],
+ "clipped": []
+}

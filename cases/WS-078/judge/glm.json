@@ -1,0 +1,118 @@
+{
+ "case": "WS-078",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "021796715959783d3c2e618d7484aa1e725a14aca115cd7df4dd6",
+ "submission_sha256": "b0a4699ef8774647c0cd7d07a75d3c60f6a76614e523a329faa9bcaee9c64f30",
+ "elapsed_seconds": 8.027,
+ "usage": {
+  "completion_tokens": 767,
+  "prompt_tokens": 1701,
+  "total_tokens": 2468,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-078-J01",
+   "verdict": "evidence_error",
+   "location": "公司节水节电管理规范手册.doc（全文）",
+   "reason": "交付文件文本提取失败（ValueError），无法核实第一章总则及第一、二条内容"
+  },
+  {
+   "id": "WS-078-J02",
+   "verdict": "evidence_error",
+   "location": "公司节水节电管理规范手册.doc（全文）",
+   "reason": "交付文件文本提取失败，无法核实第一条制定目的表述"
+  },
+  {
+   "id": "WS-078-J03",
+   "verdict": "evidence_error",
+   "location": "公司节水节电管理规范手册.doc（全文）",
+   "reason": "交付文件文本提取失败，无法核实第二条适用范围表述"
+  },
+  {
+   "id": "WS-078-J04",
+   "verdict": "evidence_error",
+   "location": "公司节水节电管理规范手册.doc（全文）",
+   "reason": "交付文件文本提取失败，无法核实第二章第三至第八条是否完整"
+  },
+  {
+   "id": "WS-078-J05",
+   "verdict": "evidence_error",
+   "location": "公司节水节电管理规范手册.doc（全文）",
+   "reason": "交付文件文本提取失败，无法核实第六条禁止冲洗私人用品的规定"
+  },
+  {
+   "id": "WS-078-J06",
+   "verdict": "evidence_error",
+   "location": "公司节水节电管理规范手册.doc（全文）",
+   "reason": "交付文件文本提取失败，无法核实第三章第九至第十五条是否完整"
+  },
+  {
+   "id": "WS-078-J07",
+   "verdict": "evidence_error",
+   "location": "公司节水节电管理规范手册.doc（全文）",
+   "reason": "交付文件文本提取失败，无法核实第十一条空调温度规定"
+  },
+  {
+   "id": "WS-078-J08",
+   "verdict": "evidence_error",
+   "location": "公司节水节电管理规范手册.doc（全文）",
+   "reason": "交付文件文本提取失败，无法核实第四章、第五章第十六至第二十条内容"
+  },
+  {
+   "id": "WS-078-J09",
+   "verdict": "evidence_error",
+   "location": "公司节水节电管理规范手册.doc（全文）",
+   "reason": "交付文件文本提取失败，无法核实五章结构是否完整"
+  },
+  {
+   "id": "WS-078-J10",
+   "verdict": "evidence_error",
+   "location": "公司节水节电管理规范手册.doc（全文）",
+   "reason": "交付文件文本提取失败，无法核实是否包含宣传指引及其两部分结构"
+  },
+  {
+   "id": "WS-078-J11",
+   "verdict": "evidence_error",
+   "location": "公司节水节电管理规范手册.doc（全文）",
+   "reason": "交付文件文本提取失败，无法核实节水五条、节电六条要求"
+  },
+  {
+   "id": "WS-078-J12",
+   "verdict": "evidence_error",
+   "location": "公司节水节电管理规范手册.doc（全文）",
+   "reason": "交付文件文本提取失败，无法核实奖励、处罚条款各三项"
+  },
+  {
+   "id": "WS-078-J16",
+   "verdict": "evidence_error",
+   "location": "公司节水节电管理规范手册.doc（全文）",
+   "reason": "交付文件文本提取失败，无法核实行政部监督定期检查条款"
+  },
+  {
+   "id": "WS-078-J18",
+   "verdict": "evidence_error",
+   "location": "公司节水节电管理规范手册.doc（全文）",
+   "reason": "交付文件文本提取失败，无法核实附则实施日期与解释权条款"
+  },
+  {
+   "id": "WS-078-J19",
+   "verdict": "evidence_error",
+   "location": "公司节水节电管理规范手册.doc（全文）",
+   "reason": "交付文件文本提取失败，无法核实各章条款编号连续性"
+  },
+  {
+   "id": "WS-078-J20",
+   "verdict": "evidence_error",
+   "location": "公司节水节电管理规范手册.doc（全文）",
+   "reason": "交付文件文本提取失败，无法评估宣传要点语言是否通俗易懂"
+  }
+ ]
+}

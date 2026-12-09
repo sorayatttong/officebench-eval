@@ -1,0 +1,26 @@
+{
+  "case": "WS-281",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "WS-281-J01",
+      "verdict": "pass",
+      "location": "凯马B2021年度经营深度分析报告.md.md 第1、9、22、56、81、106、136、172、204、223、284、304行",
+      "reason": "交付为Markdown文件，含#一级标题（第1行）及十余个##章节标题（摘要、一至十节）和###子节标题，多级标题结构清晰，章节数远超5个，满足评分点对格式与结构的要求。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 220,
+    "prompt_tokens": 13151,
+    "total_tokens": 13371,
+    "prompt_tokens_details": {
+      "cached_tokens": 12288
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 100
+    }
+  },
+  "elapsed_seconds": 7.85,
+  "attempts": []
+}

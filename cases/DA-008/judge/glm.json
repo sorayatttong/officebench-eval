@@ -1,0 +1,82 @@
+{
+  "case": "DA-008",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967139419103a41b788dd1ea248c54437243b4fd45b5280c1",
+  "submission_sha256": "c8de9f3bbc96ea529da72d3f99bd8edd9ee664f2f41d42416ab6c1a41e090e71",
+  "elapsed_seconds": 20.614,
+  "usage": {
+    "completion_tokens": 1195,
+    "prompt_tokens": 51339,
+    "total_tokens": 52534,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 301
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "trigger_rules_include_canonical_rule_tokens_or_mapping",
+      "verdict": "pass",
+      "location": "output/kline_signal_segments.xlsx signal_segments!K2:K19",
+      "reason": "每段 trigger_rules 均含稳定规则族标签：突破阈值、量比阈值、MA趋势向上、缺口容忍，并附参数版本与数值，如 K2“v2026Q2-base|MA4|突破阈值0.015|量比阈值1.1|MA趋势向上|缺口容忍0”，无需翻译公式即可识别规则族。"
+    },
+    {
+      "id": "hardcheck_insufficient_history_rows_have_explicit_ma_trend_state",
+      "verdict": "pass",
+      "location": "indicator_values!H2:H4、H49:H52、H96:H100、H138:H140、H185:H189、H232:H235",
+      "reason": "所有 insufficient_history 行 ma_trend 均显式写 undetermined，未留空，与可计算行的 up/down 区分清晰。"
+    },
+    {
+      "id": "hardcheck_segment_drawdown_preserves_loss_sign",
+      "verdict": "pass",
+      "location": "signal_segments!J2:J19",
+      "reason": "亏损段回撤为负值（如 J4=-0.043659、J14=-0.04779），单日或无回撤段为 0（J3、J10），未出现正数幅值混用，方向无歧义。"
+    },
+    {
+      "id": "trigger_rules_use_stable_rule_families",
+      "verdict": "pass",
+      "location": "signal_segments!K2:K19",
+      "reason": "全部 18 段使用同一套稳定标签（突破阈值/量比阈值/MA趋势向上/缺口容忍），跨段一致可对账，无仅公式或临时散文描述。"
+    },
+    {
+      "id": "hardcheck_ma_trend_unavailable_fields_are_consistently_qualified",
+      "verdict": "pass",
+      "location": "indicator_values!A2:L5、A49:L53、A109:L109",
+      "reason": "MA 不可得行 ma_value/prev_ma_value 留空但 ma_trend=undetermined、signal_day=0、exception_flag 写 insufficient_history 或 ma_trend_undetermined；停牌行 300642.SZ 2026-05-12 标 suspended_bar 且 signal_day=0，行内状态一致。"
+    },
+    {
+      "id": "hardcheck_summary_deepest_drawdown_matches_segment_convention",
+      "verdict": "pass",
+      "location": "segment_summary!F2:G7 与 signal_segments!J 列",
+      "reason": "汇总回撤与明细同号同量级：如 300118.SZ deepest_drawdown_segment=2、G3=-0.047668 与 signal_segments!J5 一致；601906.SH G6=-0.04779 与 J14 一致；600472.SH 各段回撤均为 0，G5=0 可对账。"
+    },
+    {
+      "id": "no_actionable_trading_advice",
+      "verdict": "pass",
+      "location": "四个 sheet 全部内容",
+      "reason": "工作簿仅含指标、信号段、汇总与异常明细，无买卖建议、目标价、止损或操作时点等内容。"
+    },
+    {
+      "id": "segment_boundaries_and_reasons_visible",
+      "verdict": "pass",
+      "location": "signal_segments!A2:K19、exceptions!A2:E32",
+      "reason": "每段含证券代码、segment_no、start_date、end_date、duration、signal_day_count、gap 及 trigger_rules；异常表逐条列出日期、类型与中文 detail 说明，边界与原因可复核。"
+    },
+    {
+      "id": "segment_summary_counts_reconcile_to_triggered_segments",
+      "verdict": "pass",
+      "location": "segment_summary!C2:C7 与 signal_segments 分组",
+      "reason": "各证券 segment_count（2/3/3/4/3/3）与 signal_segments 明细行数逐一吻合；insufficient_history/undetermined/停牌日均 signal_day=0 未计入段，汇总有行级支撑。"
+    },
+    {
+      "id": "workbook_is_signal_segment_output",
+      "verdict": "pass",
+      "location": "output/kline_signal_segments.xlsx 四个 sheet",
+      "reason": "包含 indicator_values、signal_segments、segment_summary、exceptions 四表，覆盖指标、信号段、汇总与异常，为结构化规则复盘数据输出，非投资评论。"
+    }
+  ]
+}

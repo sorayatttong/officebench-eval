@@ -1,0 +1,20 @@
+{
+  "id": "WS-300",
+  "group": "workspace",
+  "scene": "智能写作",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "权限配置表.csv": "2a3b9151a37629248f7f074ef1d3f4644749e5723afa76f03dd4b41ed3b19f2a",
+    "权限配置说明书.md": "144b9b5fdc038201d58177ee845752621df87b4a88060147d0a426d6b9b301c7",
+    "权限校验规则.json": "114124c7bb6bcce3cb10d2710ad96a52e014c3c1f59742cb37edefc566699d36"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked",
+  "passed": 4,
+  "checks": 4,
+  "detail": "",
+  "elapsed_seconds": 0.126
+}

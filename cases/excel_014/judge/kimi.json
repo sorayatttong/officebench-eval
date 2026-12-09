@@ -1,0 +1,28 @@
+{
+  "case": "excel_014",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217967182432348df7a849f41ce9ab0b158347df2accb171ea45",
+  "submission_sha256": "31fd7cbd697b5900b013133ad5c0fab91dbf51b1ff3c7ef0b4c075dbfa3cf946",
+  "elapsed_seconds": 7.753,
+  "usage": {
+    "completion_tokens": 195,
+    "prompt_tokens": 1773,
+    "total_tokens": 1968,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "excel_014-R01",
+      "verdict": "evidence_error",
+      "location": "交付文件 /root/submission/excel_014_outline_hierarchy_seed.xlsx 的 Program Outline 工作表；已提供内容覆盖第1、3—12、15行及填充信息，但未提供行大纲属性",
+      "reason": "题面明确要求将第4、7、10行作为顶级节行，并分别用 Excel 行大纲分组其后的明细行（第5—6、8—9、11—12行），且不得改变行序。交付文本中的单元格内容和行序与原始材料一致，但没有任何 outlineLevel、分组范围或折叠状态等结构信息，无法确认是否真正应用了行分组；仅凭可见内容相同不能判定该核心操作已完成。需补充交付工作表第4—12行的行大纲级别/父子分组结构及行序核验结果。"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "case": "ppt_012",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967182904063df9cb2113c39e36864453bb6f372e35ee9605",
+  "submission_sha256": "2a2c389e69cd2726c9c6f10c50e4a51272e946d614e2b440399ff0c49636930d",
+  "elapsed_seconds": 9.082,
+  "usage": {
+    "completion_tokens": 197,
+    "prompt_tokens": 1104,
+    "total_tokens": 1301,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 40
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "ppt_012-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/ppt_012_outline_hierarchy_seed.pptx 第1页 对象2 文本框",
+      "reason": "题面要求将任务级条目（confirm vendor contact list、Drain reroute、panel cleanup）正确降级嵌套到对应工作流（Site Readiness、Mechanical Tasks、Electrical Tasks）之下。交付件提取内容与原件文本一致，但提取信息未包含各段落的缩进级别（paragraph level/indent）等层级结构信息，无法判定交付件是否实际完成了层级修改，需补充段落层级（如 XML 中 a:pPr lvl 属性或缩进值）证据。"
+    }
+  ]
+}

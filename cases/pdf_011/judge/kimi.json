@@ -1,0 +1,28 @@
+{
+  "case": "pdf_011",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217967182669266a861da7d15ce34477456226ae15cbbaba2396",
+  "submission_sha256": "85bbe8a055ab4b127b80fa3d38b9650c011fd8f46264d4027c00370cfa24b481",
+  "elapsed_seconds": 13.112,
+  "usage": {
+    "completion_tokens": 129,
+    "prompt_tokens": 1396,
+    "total_tokens": 1525,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pdf_011-R01",
+      "verdict": "evidence_error",
+      "location": "交付文件 /root/submission/pdf_011_outline_hierarchy_seed.pdf；已提供第1—3页文本，但未提供PDF书签/Outline树",
+      "reason": "题面要求将 Findings、Recommendations 设为顶层书签，并将 Site A、Site B 嵌套在 Findings 下；交付文本仅证明页面正文存在这些标题，不能证明书签层级已修改。缺少交付PDF的Outline/书签树（含各项父子层级），无法判定核心操作是否完成。"
+    }
+  ]
+}

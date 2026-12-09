@@ -1,0 +1,70 @@
+{
+  "case": "DA-011",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796713956572653b4bec92add899389117fe46b333d86f194b",
+  "submission_sha256": "cf5acc08bb001e255521afee4b96d876957ef06019187ce98c8190a3ebd4b2db",
+  "elapsed_seconds": 48.74,
+  "usage": {
+    "completion_tokens": 1569,
+    "prompt_tokens": 29832,
+    "total_tokens": 31401,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "expanded_overrides_preserve_pre_override_state",
+      "verdict": "evidence_error",
+      "location": "output/rank_ic_topn_report.xlsx 全四表；查找 override、覆盖、人工调整、原值/基态、终态等记录",
+      "reason": "交付中没有可识别的 override 记录或覆盖状态字段，现有 exclusion_reasons 的 score/return/universe 状态是规则剔除证据，不是人工覆盖前后状态；题面也未要求设置 override。因而无法核验“覆盖行是否同时保留原状态、最终状态及原因”，不能据普通剔除行推定通过或失败。"
+    },
+    {
+      "id": "every_topn_rank_has_auditable_ordering_note",
+      "verdict": "pass",
+      "location": "output/rank_ic_topn_report.xlsx / topn_selection!K2:K21，配合 B、C、G、J 列",
+      "reason": "20 条入选记录的 tie_break_note 均非空，并逐行说明排序依据：无并列行写明“model_score 唯一，无需 tie-break”；2025-06-30 的 SY6999/SY6088 写明同分后按 liquidity_rank；2025-07-31 的 SY6880/SY6207/SY6420 写明同分及各自流动性名次，SY6088 还写明与 SY6123 同分同流动性后按 symbol；2025-09-30 的 SY6331/SY6018 也列出同分组成员和流动性顺序。结合各行分数、liquidity_rank 和 selection_rank，可逐行复核最终次序。"
+    },
+    {
+      "id": "rank_topn_tie_break_notes_use_required_precedence",
+      "verdict": "pass",
+      "location": "output/rank_ic_topn_report.xlsx / topn_selection!K2:K21；重点为 K3:K4、K8:K11、K17:K18",
+      "reason": "所有入选行都有明确排序说明，且区分唯一 model_score 排序与同分回退。K3:K4 对 0.706 同分明确按 liquidity_rank 升序；K8:K10 对 0.681 同分列出 liq9、liq12、liq26 的先后；K11 明确 model_score 与 liquidity_rank 均相同后按 symbol 升序，并指出 SY6123 落在 TopN 外；K17:K18 对 0.742 同分按 liq5、liq18 排序。说明与 rules.md 第19行及 params_codebook!B6、B11 的优先级一致。"
+    },
+    {
+      "id": "score_availability_flags_match_exclusion_story",
+      "verdict": "fail",
+      "location": "output/rank_ic_topn_report.xlsx / exclusion_reasons!A3:G3、A13:G13、A21:G21；对照 input/model_scores.json 的 2025/06/30 SY6123、2025/08/29 SY6112、2025-09-30 SY6420",
+      "reason": "这三行的 primary_reason 和 triggered_rule_codes 均明确为缺少 model_score（R_MISSING_MODEL_SCORE），但 score_available 却统一填为 Y，且没有单元格解释该 Y 仅指 baseline_score。原始快照中这三条记录的 model_score 均为 null、score_quality 均为 snapshot_gap，因此交付的可用性标志与“缺 model_score”的剔除理由直接冲突，正是评分点所列失败情形。"
+    },
+    {
+      "id": "artifact_contains_task_specific_evidence_not_placeholders",
+      "verdict": "pass",
+      "location": "output/rank_ic_topn_report.xlsx / rank_ic_by_period!A2:I5、topn_selection!A2:L21、exclusion_reasons!A2:L24、summary!A2:E40",
+      "reason": "工作簿不是空表或模板：四个测试期均有 IC、分母和差值；TopN 有20条具体股票、分数、收益、流动性及排序说明；剔除表有23条具体规则、状态和来源；summary 有测试期、IC统计、TopN及剔除分布。source_trace 还具体到 SCORE_SNAPSHOT_2025Q3_REPLAY、各期 score_version、T+1_to_T+20、stock_pool 和 params_codebook，未见 TODO 或通用占位内容。"
+    },
+    {
+      "id": "critical_blank_or_na_fields_are_explained",
+      "verdict": "pass",
+      "location": "output/rank_ic_topn_report.xlsx / topn_selection!I2、I8、I12、I19；exclusion_reasons!E2、E12、E18、E19 及 H2、H12、H18、H19；summary!A25:E25",
+      "reason": "TopN 中四处 fwd_20_return 空白分别对应 2025-06-30 SY6112、2025-07-31 SY6880、2025-08-29 SY6999、2025-09-30 SY6088。剔除表逐条标明缺少未来收益、return_available=N，并引用 forward_returns.csv 的缺标签原因；summary 第25行又汇总为4条，且说明 TopN 入选不要求收益、缺失只影响 IC 分母。因此这些关键空白均有规则依据和逐记录解释，并非无说明的干净最终结果。"
+    },
+    {
+      "id": "detail_summary_semantic_consistency",
+      "verdict": "fail",
+      "location": "output/rank_ic_topn_report.xlsx / summary!A38:E38 对照 exclusion_reasons!A3、A13、A21；summary!A32:E34 对照 exclusion_reasons!D2:D24",
+      "reason": "summary 第38行称 model_score 缺失（snapshot_gap）记录数为4，但测试期快照及剔除明细只有3条：2025-06-30 SY6123、2025-08-29 SY6112、2025-09-30 SY6420；2025-05-30 SY6501 属于训练期，不能计入。该数也与 summary 第31行同类剔除数3矛盾。此外 summary 第32行把 ic_denominator+topn_pool 写成16，而明细中该范围实际为15行（停牌4、watch4、inactive/不可交易4、行业禁入3），其16/23及0.6957均不成立；第32行文字还笼统称这些记录不进入 baseline/model IC 分母，未体现 model-only 范围与 baseline 的区别。存在可直接核验的汇总—明细冲突。"
+    },
+    {
+      "id": "exclusion_scope_distinguishes_ic_and_topn",
+      "verdict": "fail",
+      "location": "output/rank_ic_topn_report.xlsx / exclusion_reasons!D2:F24；summary!A31:E34",
+      "reason": "明细层面基本能区分范围：缺收益的4行标为 ic_denominator，缺 model_score 的3行标为 model_ic_denominator+topn_pool，其余 universe 不eligible行标为 ic_denominator+topn_pool，主原因和规则码也能对应。但评分点同时要求 summary 的 scope 分布可对账，而 summary 第32行将 ic_denominator+topn_pool 填为16，明细实际为15；第33行4和第34行3才与明细一致。故整体分布16+4+3虽凑成23，却把一类多算1，无法与详细行 reconciliation，不能判通过。"
+    }
+  ]
+}

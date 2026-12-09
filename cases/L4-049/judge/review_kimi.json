@@ -1,0 +1,26 @@
+{
+  "case": "L4-049",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "items": [
+    {
+      "id": "L4-049-R01",
+      "verdict": "fail",
+      "location": "交付目录 /root/submission：实际文件为 docops_v2_l4_049_pdf_xlsx_docx_device_field_safety_recall_packet_notice_pdf.pdf、docops_v2_l4_049_pdf_xlsx_docx_device_field_safety_recall_packet_reconciliation_workbook.xlsx、docops_v2_l4_049_pdf_xlsx_docx_device_field_safety_recall_packet_cover_memo.docx；PDF 第1—4页；XLSX 的 Notice Reconciliation!A6:J13、Publication Summary!A25:C27；DOCX 第5—13段及第41—44段",
+      "reason": "题面明确要求将 customer_field_safety_notice.pdf、field_action_reconciliation.xlsx、regulatory_cover_memo.docx 三个指定文件名写入 /root/submission，但交付清单中的三个文件均使用其他名称，且未出现上述指定文件名，属于遗漏明确的文件命名要求。内容方面，PDF 第2页产品表仅列 FA-01 至 FA-06，第4页回执也仅列这六项；XLSX 的 Notice Reconciliation!A12:A13 保留 FA-INT-07、FA-LEGAL-08，且 F12:F13 为 No；DOCX 第25段声明三者仅以 FA-01 至 FA-06 为公开行。不过，文本提取未覆盖 PDF 书签、DOCX 的真实 TOC 域及高亮，也未提供 XLSX 的原生表、数据验证、打印区域、定义名称和工作表隐藏状态等结构证据，故这些控制项不能据此确认；已确定的文件名不符足以使本综合评分点不通过。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 380,
+    "prompt_tokens": 11027,
+    "total_tokens": 11407,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "elapsed_seconds": 12.036,
+  "attempts": []
+}

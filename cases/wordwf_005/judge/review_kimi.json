@@ -1,0 +1,26 @@
+{
+  "case": "wordwf_005",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "items": [
+    {
+      "id": "wordwf_005-R01",
+      "verdict": "evidence_error",
+      "location": "交付件 /root/submission/wordwf_005_comprehensive_handbook_publication_seed.docx 全文：标题与目录为第1—8行，正文为第10—26行，附录为第28—31行，表格为第32—35行；原始材料同名文件第1—32行。",
+      "reason": "现有文本可确认 Draft: 前缀及废弃草稿段已移除，章节标题和顺序已恢复，中英文正文保留，表格数值未改，目录也已替换为带页码的条目。但题面还要求“refresh the table of contents”且明确“Replace the placeholder table of contents with a real Word table-of-contents field”，并要求“normalize body style”以及将“Appendix A - Release Checklist”置于新页、配置文档页眉页脚；纯文本提取无法确认第2—8行是否由真实 Word TOC 域生成、正文样式是否统一、第28行附录前是否存在分页或分节，以及页眉页脚是否实际设置。因此缺少 DOCX 的域代码、段落样式、分页/分节及页眉页脚结构证据，不能据现有材料判定这些明确要求全部完成。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 275,
+    "prompt_tokens": 1691,
+    "total_tokens": 1966,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "elapsed_seconds": 7.795,
+  "attempts": []
+}

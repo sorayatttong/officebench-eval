@@ -1,0 +1,18 @@
+{
+  "id": "WS-095",
+  "group": "workspace",
+  "scene": "智能写作",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "系统版本全周期迭代报告.doc": "526de7731f6b02dbca19204b56c0249867f8c09de4d6af51a6e6870c78b3542e"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked",
+  "passed": 13,
+  "checks": 13,
+  "detail": "",
+  "elapsed_seconds": 0.282
+}

@@ -1,0 +1,28 @@
+{
+  "status": "fail",
+  "log": "..FF                                                                     [100%]\n=================================== FAILURES ===================================\n____________________________ test_xlsx_qa_controls _____________________________\n<replay>/tests/test_outputs.py:332: in test_xlsx_qa_controls\n    _assert_workbook_sku_records(ws)\n<replay>/tests/test_outputs.py:266: in _assert_workbook_sku_records\n    assert all(term in all_rows for term in terms), f'Missing QA checklist record for {label}'\nE   AssertionError: Missing QA checklist record for SKU-X99 Legacy French Panel\nE   assert False\nE    +  where False = all(<generator object _assert_workbook_sku_records.<locals>.<genexpr> at 0x105ce7140>)\n______________________ test_cross_output_sku_consistency _______________________\n<replay>/tests/test_outputs.py:356: in test_cross_output_sku_consistency\n    assert sku.lower() in sheet_text, f'{sku} missing from QA checklist retired/disposition record'\nE   AssertionError: SKU-X99 missing from QA checklist retired/disposition record\nE   assert 'sku-x99' in 'carton artwork qa checklist - docops-v2-l4-051\\nlocale proof packet, revision a | palette: indigo / cyan qa marks | m...sion\\n=if($c$25>0,\"hold - rework required\",if($c$24>0,\"conditional approval - spanish warning open\",\"ready to issue\"))'\nE    +  where 'sku-x99' = <built-in method lower of str object at 0x105d081b0>()\nE    +    where <built-in method lower of str object at 0x105d081b0> = 'SKU-X99'.lower\n- generated xml file: <replay>/result.xml -\n=========================== short test summary info ============================\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_xlsx_qa_controls\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_cross_output_sku_consistency\n2 failed, 2 passed in 2.62s\n",
+  "checks": [
+    {
+      "name": "test_outputs_exist",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_pdf_artwork_proof_pages_bookmarks_and_boundary",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_xlsx_qa_controls",
+      "verdict": "fail",
+      "detail": "AssertionError: Missing QA checklist record for SKU-X99 Legacy French Panel\nassert False\n +  where False = all(<generator object _assert_workbook_sku_records.<locals>.<genexpr> at 0x105ce7140>)\n<replay>/tests/test_outputs.py:332: in test_xlsx_qa_controls\n    _assert_workbook_sku_records(ws)\n<replay>/tests/test_outputs.py:266: in _assert_workbook_sku_records\n    assert all(term in all_rows for term in terms), f'Missing QA checklist record for {label}'\nE   AssertionError: Missing QA checklist record for SKU-X99 Legacy French Panel\nE   assert False\nE    +  where False = all(<generator object _assert_workbook_sku_records.<locals>.<genexpr> at 0x105ce7140>)"
+    },
+    {
+      "name": "test_cross_output_sku_consistency",
+      "verdict": "fail",
+      "detail": "AssertionError: SKU-X99 missing from QA checklist retired/disposition record\nassert 'sku-x99' in 'carton artwork qa checklist - docops-v2-l4-051\\nlocale proof packet, revision a | palette: indigo / cyan qa marks | m...sion\\n=if($c$25>0,\"hold - rework required\",if($c$24>0,\"conditional approval - spanish warning open\",\"ready to issue\"))'\n +  where 'sku-x99' = <built-in method lower of str object at 0x105d081b0>()\n +    where <built-in method lower of str object at 0x105d081b0> = 'SKU-X99'.lower\n<replay>/tests/test_outputs.py:356: in test_cross_output_sku_consistency\n    assert sku.lower() in sheet_text, f'{sku} missing from QA checklist retired/disposition record'\nE   AssertionError: SKU-X99 missing from QA checklist retired/disposition record\nE   assert 'sku-x99' in 'carton artwork qa checklist - docops-v2-l4-051\\nlocale proof packet, revision a | palette: indigo / cyan qa marks | m...sion\\n=if($c$25>0,\"hold - rework required\",if($c$24>0,\"conditional approval - spanish warning open\",\"ready to issue\"))'\nE    +  where 'sku-x99' = <built-in method lower of str object at 0x105d081b0>()\nE    +    where <built-in method lower of str object at 0x105d081b0> = 'SKU-X99'.lower"
+    }
+  ],
+  "native_assertion_bundle": true,
+  "detail": "原版验证器 4 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+}

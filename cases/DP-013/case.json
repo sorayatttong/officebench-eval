@@ -1,0 +1,56 @@
+{
+ "id": "DP-013",
+ "scene": "文档处理",
+ "status": "scored",
+ "rule_score": {
+  "passed": 251,
+  "total": 259,
+  "pct": 96.9,
+  "invalid_checks": []
+ },
+ "judge_score": {
+  "points": 16,
+  "passed": 16,
+  "unresolved": 0,
+  "score": 20.0,
+  "low": 20.0,
+  "high": 20.0,
+  "ids": [
+   "discriminator_hard_rule_counts_are_explainable",
+   "expanded_reader_can_locate_high_risk_or_important_items",
+   "expanded_scope_boundary_for_excluded_records_visible",
+   "expanded_scope_exclusions_are_justified",
+   "critical_blank_or_na_fields_are_explained",
+   "artifact_contains_task_specific_evidence_not_placeholders",
+   "artifacts_are_factor_extraction_deliverables",
+   "detail_summary_semantic_consistency",
+   "discriminator_opus_style_row_level_trace",
+   "discriminator_record_identity_survives_transformation",
+   "discriminator_stronger_output_preserves_intermediate_state",
+   "edge_case_decision_basis_is_specific",
+   "research_factor_mentions_have_direction_horizon_evidence_triplet",
+   "research_superseded_source_keeps_prior_table_anchor",
+   "discriminator_no_silent_default_for_failed_fields",
+   "expanded_json_metadata_matches_records"
+  ]
+ },
+ "final_score": {
+  "score": 97.5,
+  "low": null,
+  "high": null
+ },
+ "formal_combined": null,
+ "judge_status": "not_frozen",
+ "rule_status": "checked",
+ "group": "workbuddy",
+ "lane": "pilot_candidate",
+ "script_files": [
+  "script/local_verdict.json",
+  "script/diagnostic.json"
+ ],
+ "judge_files": [
+  "judge/kimi.json",
+  "judge/glm.json",
+  "judge/coverage.json"
+ ]
+}

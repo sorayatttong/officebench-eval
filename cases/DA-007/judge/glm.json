@@ -1,0 +1,130 @@
+{
+  "case": "DA-007",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796713921868d3a5eaea6011fe6a16a81478091c729363e846",
+  "submission_sha256": "ac148dfbf2ae59a2046ad1e29e162d29b20da03f35ecce0f7188fac37aad83a4",
+  "elapsed_seconds": 31.732,
+  "usage": {
+    "completion_tokens": 2318,
+    "prompt_tokens": 22437,
+    "total_tokens": 24755,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 640
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "selected_reasons_preserve_master_taxonomy_override_basis",
+      "verdict": "pass",
+      "location": "output/normalized_candidates.json candidates[000731/839215/300808/301777].primary_reason；screener_summary.xlsx screened_universe!H2/H3/H6/H7",
+      "reason": "入选原因明确写出供应商行业名与主数据行业名不一致并声明以 stock_master 为准，如 000731 的“供应商行业名 材料设备 与主数据 专用设备 不一致，以 stock_master 为准”，覆盖依据可见。"
+    },
+    {
+      "id": "expanded_conflicts_have_winner_and_loser_context",
+      "verdict": "pass",
+      "location": "normalized_candidates.json candidates[300808]；screened_universe!H6",
+      "reason": "冲突记录同时给出落选方（供应商行业名/行情 IS_ST=Y）与胜出方（主数据 risk_warning_flag=N、主数据行业），并说明解决依据“以 stock_master 为准”。"
+    },
+    {
+      "id": "expanded_unit_or_period_context_visible",
+      "verdict": "pass",
+      "location": "selection_summary!A2/B2、review_or_excluded!D3；normalized_candidates.json summary.as_of_trade_date",
+      "reason": "交易日 2026-06-18 在 summary 与原因文本中可见，002222 剔除原因明确写出 MAX_TRADE_DATE=2026-06-17 与 as_of_trade_date 的日期对比；数值原因带区间与单位语境（涨跌幅∈[3.0,7.0]、量比≥1.5、PE∈(0,200)）。"
+    },
+    {
+      "id": "expanded_zero_values_are_disambiguated",
+      "verdict": "pass",
+      "location": "factor_detail!A13/E13、A31/E31；normalized_candidates.json candidates[839215].primary_reason",
+      "reason": "概念未命中的 0 分伴随“概念标签为空，主题加成分项按 0 分计”的说明；缺失量比（600418）在 factor_detail 第9行留空且在 review_or_excluded!D5 标注“缺失必需指标 VOLUME_RATIO”，未把缺失静默编码为 0。"
+    },
+    {
+      "id": "hardcheck_source_trace_granularity",
+      "verdict": "pass",
+      "location": "normalized_candidates.json candidates[].source_files/source_pages；factor_detail!F 列",
+      "reason": "每条候选记录带 stock_code、source_files（具体到 page_001/page_002）与 source_pages 页码，factor_detail 每行带 stock_code+field_name+source_artifact，可定位到具体行情行进行核对。"
+    },
+    {
+      "id": "leaf_industry_and_concept_fields_keep_label_and_code_context",
+      "verdict": "pass",
+      "location": "normalized_candidates.json candidates[].leaf_industry{code,name}；screened_universe!D 列与 H 列",
+      "reason": "JSON 中 leaf_industry 同时给出 code（如 CNIND_3303）与 name（专用设备）；workbook D 列为可读标签，H 列原因引用同一 taxonomy code，二者可互查。"
+    },
+    {
+      "id": "screening_boolean_flags_are_explicit_not_placeholder_dash",
+      "verdict": "pass",
+      "location": "screened_universe!E 列；factor_detail!C6/C13 等",
+      "reason": "概念命中字段使用“低空经济”或“未命中”等显式值，factor_detail 布尔分项使用 Y/N，无空白或占位横线。"
+    },
+    {
+      "id": "artifact_contains_task_specific_evidence_not_placeholders",
+      "verdict": "pass",
+      "location": "screener_summary.xlsx 四个 sheet；normalized_candidates.json 全文",
+      "reason": "内容包含具体股票代码、分数、规则编号（E01-E06）、日期、行业代码与逐行原因，无 TODO 或通用样板文本。"
+    },
+    {
+      "id": "artifacts_are_screening_deliverables",
+      "verdict": "pass",
+      "location": "normalized_candidates.json candidates 数组；screener_summary.xlsx",
+      "reason": "JSON 为结构化候选记录（含 status/score/rank），workbook 为四 sheet 表格化筛选结果，符合筛选交付物形态。"
+    },
+    {
+      "id": "critical_blank_or_na_fields_are_explained",
+      "verdict": "pass",
+      "location": "review_or_excluded!D5/D6；factor_detail!A9、A47",
+      "reason": "600418 缺失量比与 688909 PE=-4 均在 review_or_excluded 中给出具体原因并转待复核，未作为干净结果呈现。"
+    },
+    {
+      "id": "detail_summary_semantic_consistency",
+      "verdict": "pass",
+      "location": "selection_summary!B4/B8/B9/B10/B25；screened_universe!F 列",
+      "reason": "selected 7+review 4+excluded 3=14 与明细一致；selected_score_sum 601.6583 与 screened_universe 七行分数相加（98.2583+95.0083+91.3117+88.1+85.925+76.8+66.255）吻合；vendor_industry_conflict 5 只（000731/430215/301777/839215/300808）与行情供应商行业名和主数据逐一核对一致。"
+    },
+    {
+      "id": "edge_case_decision_basis_is_specific",
+      "verdict": "pass",
+      "location": "review_or_excluded!C2:E8",
+      "reason": "每个剔除/复核项均带具体原因与规则编号，如 002804“行情 EXCHANGE=SZ 与 stock_master.exchange_marker=SH 冲突”（E06）、430215 非叶子节点 CNIND_3300（E03），无泛化标签。"
+    },
+    {
+      "id": "factor_detail_keeps_raw_value_and_source_artifact",
+      "verdict": "pass",
+      "location": "factor_detail!C 列与 F 列",
+      "reason": "每行保留 raw_value（如 000731 CHANGE_RATE 5.18）与 source_artifact（market_snapshot_pages/page_001.json 或 stock_master.csv + sector_taxonomy.json），缺失值行（A9、A47）对应股票已在 review 表标注原因。"
+    },
+    {
+      "id": "hardcheck_canonical_tokens_or_mapping",
+      "verdict": "pass",
+      "location": "normalized_candidates.json status 字段；review_or_excluded!C 列；scoring_profile.classification_priority",
+      "reason": "状态使用稳定 token（selected、excluded_risk_warning、review_missing_required_metric 等），与 scoring_profile 的 classification_priority 完全对应。"
+    },
+    {
+      "id": "hardcheck_denominator_matches_visible_populations",
+      "verdict": "pass",
+      "location": "selection_summary!B4、B18；normalized_candidates.json summary.status_counts",
+      "reason": "processed_rows=14 明确为 page_001+page_002 去重后行数，status_count_check 7+4+3=14 可与三个明细 sheet 逐行核对，被忽略页 2 行单独计数不混入总数。"
+    },
+    {
+      "id": "hardcheck_intermediate_state_preserved",
+      "verdict": "pass",
+      "location": "factor_detail 全表；normalized_candidates.json reasons 数组",
+      "reason": "分项归一化值与分项得分（中间状态）在 factor_detail 逐因子保留，供应商行业名、IS_ST 噪声等原始状态在 reasons 中保留，最终标签未抹除转换历史。"
+    },
+    {
+      "id": "no_investment_recommendation_language",
+      "verdict": "pass",
+      "location": "normalized_candidates.json 全文；screener_summary.xlsx 全文",
+      "reason": "全部内容为静态筛选事实与规则结果，无买入/卖出/目标价等投资建议语言，generated_by 声明 offline、no network。"
+    },
+    {
+      "id": "screening_summary_separates_selected_excluded_and_incomplete_denominators",
+      "verdict": "pass",
+      "location": "selection_summary!B8:B17",
+      "reason": "summary 分别列出 selected_count=7、review_count=4（并细分为 missing_metric 2、exchange_mismatch 1、non_leaf 1）、excluded_count=3（细分为三类原因），分母 processed_rows=14 明确，未合并为笼统的未入选桶。"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "case": "WS-152",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "WS-152-J07",
+      "verdict": "evidence_error",
+      "location": "原始材料5个png与交付5个png（问号-气泡.png、问号-人.png、表格-绿色.png、表格-蓝色.png、问号-灯泡.png）",
+      "reason": "题面要求重命名能清楚识别图标内容，但原始图标与交付图标均为图片且文本提取失败，无法核对文件名（如“问号-气泡”“表格-绿色”）是否与图标实际内容一致，缺少图像内容证据。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 131,
+    "prompt_tokens": 525,
+    "total_tokens": 656,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 14
+    }
+  },
+  "elapsed_seconds": 3.042,
+  "attempts": []
+}

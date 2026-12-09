@@ -1,0 +1,28 @@
+{
+  "case": "E2-010",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967182437533feeeacbd564a1ad594c91d25f4e3e10cab56c",
+  "submission_sha256": "5a51bf77da15c2bf73e047b33a2f36f50bbaebd42215ca59bf614f7193e64dcc",
+  "elapsed_seconds": 2.385,
+  "usage": {
+    "completion_tokens": 84,
+    "prompt_tokens": 2686,
+    "total_tokens": 2770,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-010-R01",
+      "verdict": "pass",
+      "location": "edited.xlsx Data!H5",
+      "reason": "SO-104（Data第5行）状态由 On Track 更新为 At Risk；其余状态（H6、H9 的 At Risk 及其他 On Track）与公式、数据均保持不变，符合题面仅更新该订单状态的要求。"
+    }
+  ]
+}

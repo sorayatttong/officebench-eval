@@ -1,0 +1,28 @@
+{
+  "case": "pptc_005",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718337506550bfab5f71280c58de086216775be5d3ea57b",
+  "submission_sha256": "5eb496b28fd67a00b6fad486aa9397788a78d6ad9811aaee9b88fe71f2c0eb2c",
+  "elapsed_seconds": 8.073,
+  "usage": {
+    "completion_tokens": 251,
+    "prompt_tokens": 1244,
+    "total_tokens": 1495,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pptc_005-R01",
+      "verdict": "pass",
+      "location": "/root/submission/pptc_005_extract_launch_fields_and_emphasize_source_seed.pptx：第1页对象2、对象3；第2页对象2及其显式RGB统计",
+      "reason": "题面要求在第1页两个摘要标注中填入甲板内的最终发布日期和最终行动负责人，并突出第2页详细状态页的来源行。交付件第1页对象2已由“Launch date: TBD”填为“Launch date: 25 July”，对象3已由“Owner: TBD”填为“Owner: Elena Park”，与原始材料第2页对象2中的“Final launch date confirmed as 25 July.”和“Final action owner: Elena Park.”一致。第2页正文内容保持完整，显式RGB由原材料的{'333333': 3}变为{'333333': 2, '000000': 1, 'FFFF00': 1}，其中FFFF00为黄色高亮证据，且仅一处来源行发生颜色变化，符合“one emphasized evidence line”的范围要求；未见额外正文改动。"
+    }
+  ]
+}

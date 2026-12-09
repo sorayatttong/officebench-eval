@@ -1,0 +1,5 @@
+{
+  "status": "fail",
+  "log": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/var/folders/3y/8chyvg8x3jb80qq5nmc2tgwh0000gn/T/officebench-docops-_z7mf8c3/test_outputs.py\", line 36, in test_semantic_verifier\n    verify_task()\n  File \"/var/folders/3y/8chyvg8x3jb80qq5nmc2tgwh0000gn/T/officebench-docops-_z7mf8c3/test_outputs.py\", line 27, in verify_task\n    assert fill is not None, 'Each content card should have a fill color.'\n           ^^^^^^^^^^^^^^^^\nAssertionError: Each content card should have a fill color.\n",
+  "native_assertion_bundle": true
+}

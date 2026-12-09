@@ -1,0 +1,28 @@
+{
+  "case": "pptwf_003",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718441920ed95513e461b85a83ff8b942ff8c8617317ed7",
+  "submission_sha256": "127ddf1be7f5395a206e22e97c6f9090df22aa3b706daf5a40864428baeffdbf",
+  "elapsed_seconds": 2.957,
+  "usage": {
+    "completion_tokens": 133,
+    "prompt_tokens": 1538,
+    "total_tokens": 1671,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pptwf_003-R01",
+      "verdict": "pass",
+      "location": "交付件第1-5页（对象文本与第4页表4）",
+      "reason": "交付件已移除全部可见 Draft: 前缀（如第2页标题变为 Training Deck、第4页表4单元格为 Policy|Editor、Appendix|PMO，表格值未改）；第6页 Old Appendix Divider 已删除，仅剩5页且顺序保持；第1页锁定参考页文本与颜色（1F4E79、444444）与原件一致，未被修改。"
+    }
+  ]
+}

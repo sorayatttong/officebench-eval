@@ -1,0 +1,18 @@
+{
+  "id": "word_003",
+  "group": "docops",
+  "scene": "智能写作",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/word_003_client_letter_editing_seed.docx": "6bd61dd360b600c2389b9837cf33e905fca681f5a9bba521684dea03c528046f"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 1,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 5.214
+}

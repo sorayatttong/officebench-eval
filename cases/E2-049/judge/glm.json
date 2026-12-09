@@ -1,0 +1,28 @@
+{
+  "case": "E2-049",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718327012d770b619011fe0dd57e1a5118ee295ce56ffab",
+  "submission_sha256": "1254023b0f4489d0cbc7dd2c166b6c086898edc17b93f3f7fc424de76a1c6054",
+  "elapsed_seconds": 4.203,
+  "usage": {
+    "completion_tokens": 101,
+    "prompt_tokens": 780,
+    "total_tokens": 881,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-049-R01",
+      "verdict": "pass",
+      "location": "edited.docx 第 8 行（Action 段落）",
+      "reason": "第 8 段已将 'approved schedule' 改为 'signed schedule'，其余措辞（Owner: Contracts manager. Next step: attach the … to the execution copy.）保持不变；第 9–12 行付款条款表未改动，符合题面要求。"
+    }
+  ]
+}

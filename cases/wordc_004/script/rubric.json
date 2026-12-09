@@ -1,0 +1,31 @@
+{
+ "rule": {
+  "id": "wordc_004-V3-C01",
+  "question": "是否保留等供应商确认安装日后才通知客户的前提",
+  "artifact_refs": "源 Draft note 2；交付 Client update 段。",
+  "pass": "Client update 把供应商确认修订安装日期作为发出客户更新的前提。",
+  "fail": "Client update 表示确认前就通知，或说尚未确认时更新已经发出。"
+ },
+ "script_boundary": "脚本查表格、前缀和 vendor、revised install date 等关键词。",
+ "git_revision": "ccf7a751bc5c8a69c1cdd0400125d53455b33be3",
+ "scope_quote": "Insert a new `Status` column between `Owner` and `Due Date` in the action table, then rewrite only the two draft note paragraphs into a labeled pair where the first starts `Schedule risk:` and the second starts `Client update:`.",
+ "expected_script": {
+  "correct": "pass",
+  "semantic_mutant": "pass"
+ },
+ "expected_judge": {
+  "correct": "pass",
+  "semantic_mutant": "fail"
+ },
+ "actor": "deepseek-v4-1-flash-261017",
+ "provenance": {
+  "officebench_formal_v3_controls.py": "dacfd9ca597de85382c985479b3690eb313eb4d26569b4f88a9531ea5ca26cf7",
+  "workbuddy_ark_runs/remaining376-dec06/wordc_004/run.json": "2f13263999ebcc71f2fc5427b786a7180d6d782d471d16109bdb856bf3c26cd9",
+  "workbuddy_ark_runs/remaining376-dec06/wordc_004/mount.json": "14980e81a9ecd21008ff5d756ab9ba19d0efc2148ed038577be18b3272a9136b",
+  "workbuddy_ark_runs/remaining376-dec06/wordc_004/submitted_prompt.txt": "67827b334209c9c1dc27eddad8dbca2e643cff172a9ca4cce629ccbe144ccfd4",
+  "workbuddy_ark_runs/remaining376-dec06/wordc_004/delta/submission/wordc_004_insert_status_column_and_formalize_notes_seed.docx": "e76c06b6a6ed00b59f10a6820e18f5fc930c320e6cb3dce5c4aff0fff3d52c09",
+  "workbuddy_ark_runs/scoring-adjudication-v2/formal-v3-replay/wordc_004/fixtures/correct/wordc_004_insert_status_column_and_formalize_notes_seed.docx": "5d6397b2d907e20223a3885aef3207ced622df0eba0abcb6489d99f8d4d4caab",
+  "workbuddy_ark_runs/scoring-adjudication-v2/formal-v3-replay/wordc_004/fixtures/semantic_mutant/wordc_004_insert_status_column_and_formalize_notes_seed.docx": "b853a1da4768e27ad829861aca638932734fe32275e8d283006b806997a9e52b"
+ },
+ "freeze_sha256": "724aa557652cf7e66b807ec7df8cf47dd0ddec0625b84d2c9dc22b320f2c1af6"
+}

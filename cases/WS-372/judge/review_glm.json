@@ -1,0 +1,32 @@
+{
+  "case": "WS-372",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "WS-372-J17",
+      "verdict": "fail",
+      "location": "Renaming_Log.txt 第39行",
+      "reason": "题面要求按 '[状态]_[编号].txt' 重命名。原始材料中 临时单据_25.txt 的状态为'待处理'、编号为 TEMP-202602-25，交付日志第39行记录的新文件名为'待处理_TEMP-202602-25.txt'，与材料一致；交付中不存在'待审批_TEMP-202602-25.txt'文件，故该检查点所述文件不存在，判 fail。"
+    },
+    {
+      "id": "WS-372-J20",
+      "verdict": "pass",
+      "location": "Renaming_Log.txt 全文（第1-49行）",
+      "reason": "题面要求生成 Renaming_Log.txt 记录操作结果。交付的日志内容完整可读，中文（如'临时单据整理日志'、'重命名明细'）均正常显示无乱码，可判定为 UTF-8 编码且可正常读取。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 432,
+    "prompt_tokens": 3276,
+    "total_tokens": 3708,
+    "prompt_tokens_details": {
+      "cached_tokens": 3072
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 212
+    }
+  },
+  "elapsed_seconds": 7.551,
+  "attempts": []
+}

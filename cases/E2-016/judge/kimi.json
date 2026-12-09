@@ -1,0 +1,28 @@
+{
+  "case": "E2-016",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "02179671825651314cea4691e83c1d7ab80acdae8752cedc3fa02",
+  "submission_sha256": "85d24e039a9a729717638f28c605cffdc22ad5000bdfd303c0562e09380b1512",
+  "elapsed_seconds": 8.764,
+  "usage": {
+    "completion_tokens": 195,
+    "prompt_tokens": 26026,
+    "total_tokens": 26221,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-016-R01",
+      "verdict": "evidence_error",
+      "location": "edited.xlsx 的 Comparison!F6；当前可见提取仅覆盖 Overview、Quotes 前部及 Comparison!A4:F4 的填充信息，未提供 Comparison 数据区内容或公式",
+      "reason": "题面要求 Q-0002 所在 Comparison 行的 Comparable? 按两列品类自动判断，相同返回 Comparable、不同返回 Not comparable；评分点指定核查 Comparison!F6 公式及其前置引用。交付提取未覆盖该单元格，无法确认是否存在公式、引用是否正确以及结果是否为 Not comparable，也无法核对非目标单元格是否保持原样。需补充 edited.xlsx 的 Comparison 表第4行表头、Q-0002 对应整行（尤其 F6 的公式与计算值）及 input.xlsx 对应区域。"
+    }
+  ]
+}

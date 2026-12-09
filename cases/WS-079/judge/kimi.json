@@ -1,0 +1,82 @@
+{
+ "case": "WS-079",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "021796715960087c929fb24726b230d1858d8337483a3c03bebdb",
+ "submission_sha256": "b4fcc5fb3e6077a8545d563fe28b17224a8afb3a130b791963dfd48d5653f837",
+ "elapsed_seconds": 17.247,
+ "usage": {
+  "completion_tokens": 882,
+  "prompt_tokens": 1256,
+  "total_tokens": 2138,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-079-J01",
+   "verdict": "evidence_error",
+   "location": "《空调使用规范专项巡检工作手册.doc》全文（文本提取失败：ValueError）",
+   "reason": "题面要求手册开篇包含目的说明，并明确以正确使用、安全管理、节能降耗为核心原则；但交付文件无法提取文本，无法核验其开篇目的及原则表述。"
+  },
+  {
+   "id": "WS-079-J02",
+   "verdict": "evidence_error",
+   "location": "《空调使用规范专项巡检工作手册.doc》全文（文本提取失败：ValueError）",
+   "reason": "题面要求手册明确夏季室内温度高于30℃以上方可开启空调制冷；交付文件无可用文本，无法确认该巡检标准是否写入。"
+  },
+  {
+   "id": "WS-079-J03",
+   "verdict": "evidence_error",
+   "location": "《空调使用规范专项巡检工作手册.doc》全文（文本提取失败：ValueError）",
+   "reason": "题面要求手册明确制冷温度设定不应低于24℃；交付文件无可用文本，无法核验该温度标准。"
+  },
+  {
+   "id": "WS-079-J04",
+   "verdict": "evidence_error",
+   "location": "《空调使用规范专项巡检工作手册.doc》全文（文本提取失败：ValueError）",
+   "reason": "题面要求手册规定空调使用前先关闭门窗；交付文件无法提取文本，不能确认该项要求是否存在。"
+  },
+  {
+   "id": "WS-079-J05",
+   "verdict": "evidence_error",
+   "location": "《空调使用规范专项巡检工作手册.doc》全文（文本提取失败：ValueError）",
+   "reason": "题面要求手册明确控制室、电子间等区域中央空调由当班值长负责管理；交付文件无可用文本，无法核验责任对接人规定。"
+  },
+  {
+   "id": "WS-079-J07",
+   "verdict": "evidence_error",
+   "location": "《空调使用规范专项巡检工作手册.doc》全文（文本提取失败：ValueError）",
+   "reason": "题面要求手册明确空调仅限办公期间使用、禁止非办公时间使用；交付文件无法提取文本，无法判定是否包含该规定。"
+  },
+  {
+   "id": "WS-079-J08",
+   "verdict": "evidence_error",
+   "location": "《空调使用规范专项巡检工作手册.doc》全文（文本提取失败：ValueError）",
+   "reason": "题面要求手册明确人为因素造成设备损坏时维修费用由损坏人承担；交付文件无可用文本，无法核验该处置及费用承担规定。"
+  },
+  {
+   "id": "WS-079-J10",
+   "verdict": "evidence_error",
+   "location": "《空调使用规范专项巡检工作手册.doc》全文（文本提取失败：ValueError）",
+   "reason": "题面要求手册明确未按规定启停空调考核责任人50元/次；交付文件无法提取文本，无法确认违规判定及考核金额。"
+  },
+  {
+   "id": "WS-079-J11",
+   "verdict": "evidence_error",
+   "location": "《空调使用规范专项巡检工作手册.doc》全文（文本提取失败：ValueError）",
+   "reason": "题面要求手册明确使用不当或故意损坏需负责维修或承担赔偿责任；交付文件无可用文本，无法核验相关责任规定。"
+  },
+  {
+   "id": "WS-079-J13",
+   "verdict": "evidence_error",
+   "location": "《空调使用规范专项巡检工作手册.doc》全文，重点为各区域责任划分及责任对接人部分（文本提取失败：ValueError）",
+   "reason": "题面要求所有区域责任划分清晰且无责任归属模糊区域；交付文件无法提取文本，不能检查各区域是否均有明确责任主体及是否存在归属空缺或模糊。"
+  }
+ ]
+}

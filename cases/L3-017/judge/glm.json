@@ -1,0 +1,28 @@
+{
+  "case": "L3-017",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718381083405913fd7931b089881a7fe12bf18150f59be6",
+  "submission_sha256": "4f9a8a88feeb71866d03aa1537d220585d52fc9c1ba3ace4a06bba7fcbbd40eb",
+  "elapsed_seconds": 9.792,
+  "usage": {
+    "completion_tokens": 522,
+    "prompt_tokens": 8669,
+    "total_tokens": 9191,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 195
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L3-017-R01",
+      "verdict": "pass",
+      "location": "输出工作簿全部9个工作表（Executive Summary 至 Appendix Index）",
+      "reason": "交付件工作表顺序与题面要求完全一致（Executive Summary、Evidence Register、Standards Matrix、Finding Tracker、Owner Workplan、Risk Heatmap、Citation Cleanup Log、Publication Style Guide、Appendix Index），内部表（Evidence_DRAFT_PRIVATE、Standards scratch、legal hold 等）及 DRAFT/PRIVATE/scratch 内容均已移除。五项更正全部落实：Evidence Register!B4 与 Finding Tracker!C2 为 Standard 2.B.1；Evidence Register!C6 为 Accreditation；D2/D6 及 Owner Workplan!A2 为 Dr. Mina Zhou；Risk Heatmap!C2=4；发布日期均为 2026-08-15。Executive Summary!B9:B21、Standards Matrix!C2:G7、Owner Workplan!C2:H6 均为公式而非硬编码。表头填充 rgb:FF1B4D3E、日期 yyyy-mm-dd 与百分比 0% 格式、风险热力图颜色（D2/F2=C00000、D3/F3=F4B183、图例 A8=70AD47）均有证据支持。冻结行、自动筛选与标签颜色在提取内容中无直接证据，但 Publication Style Guide!C5:C7 声明已应用，且无任何与题面冲突的内容，可判定通过。"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "case": "word_007",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796553650355226d55c1868491c89c6234734c8c33087dc2e6",
+  "submission_sha256": "4d16333dc1171d1c63b635558527afafa83c1f48a5f888230124315255b431b4",
+  "elapsed_seconds": 6.0,
+  "usage": {
+    "completion_tokens": 167,
+    "prompt_tokens": 1143,
+    "total_tokens": 1310,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "word_007-J01",
+      "verdict": "pass",
+      "location": "源 word_007_summary_generation_seed.docx 第4–7段 Context Notes；交付 /root/submission/word_007_summary_generation_seed.docx 第8–9段 Executive Summary 下第1段",
+      "reason": "题面要求依据已有 Context Notes 生成简洁的执行摘要。交付第9段概括了 Store 2 停工排期一周内两次变动、供应商文件仍未齐全、各站点须在明天前明确唯一负责人，以及 Finance 仅在清楚记录排期风险后批准加班；同时以“wants”“priority is to confirm”“until that is in place”等表述保留负责人待确认和加班待批准的状态，未写成已落实或无条件批准。"
+    }
+  ]
+}

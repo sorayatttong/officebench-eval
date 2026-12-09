@@ -1,0 +1,5 @@
+{
+  "status": "fail",
+  "log": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/var/folders/3y/8chyvg8x3jb80qq5nmc2tgwh0000gn/T/officebench-docops-i_4m27m6/test_outputs.py\", line 489, in test_semantic_verifier\n    verify_ppt()\n  File \"/var/folders/3y/8chyvg8x3jb80qq5nmc2tgwh0000gn/T/officebench-docops-i_4m27m6/test_outputs.py\", line 410, in verify_ppt\n    assert line in actual_lines, f\"Missing line on {spec['slide_title']}: {line}\"\n           ^^^^^^^^^^^^^^^^^^^^\nAssertionError: Missing line on Roadmap: Caption A\n",
+  "native_assertion_bundle": true
+}

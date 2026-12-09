@@ -1,0 +1,57 @@
+{
+  "status": "pass",
+  "checks": [
+    {
+      "rule": "S01",
+      "source": "员工档案.xlsx!Sheet1 A2:S31",
+      "evidence": "员工档案_包括可视图版_.xlsx!Sheet1",
+      "expected": {
+        "rows": 30
+      },
+      "actual": {
+        "rows": 30,
+        "missing_or_changed_ids": [],
+        "extra_or_changed_ids": []
+      },
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "题面要求原表下方",
+      "evidence": "员工档案_包括可视图版_.xlsx!Sheet1 图表锚点",
+      "expected": true,
+      "actual": true,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S03",
+      "source": "员工档案.xlsx!B列及J列",
+      "evidence": "员工档案_包括可视图版_.xlsx 工资等级",
+      "expected": "按员工对应",
+      "actual": [
+        [
+          1,
+          "'Sheet1'!$J$2:$J$31",
+          true
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S03",
+      "source": "员工档案.xlsx!B列及N列",
+      "evidence": "员工档案_包括可视图版_.xlsx 年假天数",
+      "expected": "按员工对应",
+      "actual": [
+        [
+          2,
+          "'Sheet1'!$N$2:$N$31",
+          true
+        ]
+      ],
+      "verdict": "pass"
+    }
+  ],
+  "unevaluated": [],
+  "detail": ""
+}

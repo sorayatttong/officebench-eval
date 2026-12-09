@@ -1,0 +1,22 @@
+{
+ "role": "candidate",
+ "rubrics": [
+  {
+   "id": "L4-047-J01",
+   "dimension": "逻辑性",
+   "use": "语义补评候选｜试跑用，暂不纳入总分",
+   "artifact_refs": "申诉信、证据 tracker、payer policy excerpt 和临床/理赔材料；需定位原件与交付证据",
+   "question": "是否满足以下可核实的内容要求：将保险方的拒绝理由与相应政策条件及事实逐一对应；不把用药史、此前授权与当前请求混为一项？",
+   "pass_criteria": [
+    "将保险方的拒绝理由与相应政策条件及事实逐一对应；不把用药史、此前授权与当前请求混为一项。"
+   ],
+   "fail_criteria": [
+    "只罗列证据文件而没说明它支持哪条条件，或把现用药、所请求方案和政策条件混淆。"
+   ],
+   "basis": [
+    "https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/docops_v2_l4_047_pdf_docx_xlsx_prior_auth_denial_appeal_packet/instruction.md"
+   ]
+  }
+ ],
+ "clipped": []
+}

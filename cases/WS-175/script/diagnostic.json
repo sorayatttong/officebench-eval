@@ -1,0 +1,18 @@
+{
+  "id": "WS-175",
+  "group": "workspace",
+  "scene": "数据分析",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "固定资产折旧台账.xlsx": "20809669c16f2aece0b317327f7393d9d60fa025f55827ac2cc571a581d4f317"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked",
+  "passed": 11,
+  "checks": 11,
+  "detail": "5 个源净值与原值减累计折旧不一致；分别核原值、重算、差额及主台账净值，不强行指定源净值或重算值其一。",
+  "elapsed_seconds": 0.069
+}

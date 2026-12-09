@@ -1,0 +1,26 @@
+{
+  "case": "excel_006",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "items": [
+    {
+      "id": "excel_006-J01",
+      "verdict": "fail",
+      "location": "交付件 /root/submission/excel_006_summary_generation_seed.xlsx：Executive Summary!A5:A7；对照 Incident Log!A2:E7",
+      "reason": "题面要求三条摘要分别概括可由多条记录支撑的主要运营主题，且不得把一次事件扩写成普遍结论。A5 将 Paperwork 两条与 Comms 一条合并为文档控制主题，A6 以两条 Scheduling 记录概括排期变更，均有对应依据；但 A7 的“Vendor and site hand-offs”主题仅由 Incident Log 第4行一条 Vendor 记录支撑，其余两条 High 事件分别是第2行 Paperwork 和第6行 Scheduling，并非供应商或站点交接事件。该条还把全部 High 事件归因于供应商确认与升级，并把 Stores 1、3 概括为应集中治理的对象，属于由单次事件及严重度巧合扩写出的普遍结论，不符合评分点。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 218,
+    "prompt_tokens": 2075,
+    "total_tokens": 2293,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "elapsed_seconds": 8.137,
+  "attempts": []
+}

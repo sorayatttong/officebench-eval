@@ -1,0 +1,19 @@
+{
+  "id": "WS-314",
+  "group": "workspace",
+  "scene": "数据分析",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "后勤工作核心数据统计.xlsx": "1565d6ce1cac2a24082d52e8d4c0dd8c237cb6140914b61f20ab161818e2228a",
+    "2024 年 1-5 月后勤工作复盘报告.pdf": "644ba5d0c8855181334207012a2be9ec879ea2665ec65d980abe7845340b0e50"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked",
+  "passed": 16,
+  "checks": 16,
+  "detail": "",
+  "elapsed_seconds": 0.078
+}

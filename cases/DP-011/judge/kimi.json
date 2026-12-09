@@ -1,0 +1,46 @@
+{
+  "case": "DP-011",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796713822868cce2401563a599058e9b0af086f4966d102f93",
+  "submission_sha256": "3038ad6ca038779ebcfdfa2ce00829c010850a4dce61d97f4af4419a8cc7bfb2",
+  "elapsed_seconds": 36.188,
+  "usage": {
+    "completion_tokens": 1364,
+    "prompt_tokens": 33901,
+    "total_tokens": 35265,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "row_exception_policy_alignment",
+      "verdict": "pass",
+      "location": "input/workspace/archive_out/validation/archive_manifest.json 的 R01-R22 行，重点 R03、R04、R06-R10、R21、R22；input/workspace/archive_out/validation/archive_report.md 第 3.1-3.4 节、第 4-7 节；对照 input/workspace/ops_notes/archive_rules_notes.txt 第 5-9 行、input/workspace/inventory_shards/export_inventory_part_02.json 及 input/workspace/failed_exports/failed_export_summary_0418.txt、failed_export_summary_0503.txt",
+      "reason": "各非平凡行均把可见异常转化为明确的处理姿态，而非仅凭字段齐全就宣布可归档。Cedar 显示名与正文冲突由更正邮件和补充说明解释后才进入 candidate_docs；River 两份同单据导出以完整重导件为候选、截断首存件进入 needs_review 并共用重复组；Ivy 修订版作为候选，旧版标为被取代并进入 needs_review；Oak、Pine 虽单据要素完整，仍因无邮件线程和 attachment_ref 被标为 weak_link、orphan_attachment 并保留人工复核；Delta 图片附件只登记 missing_refs，不以文本包替代或重建；陈旧 logo 名称被明确排除为 stale 线索。relationship_trace、exception_reason_codes、conflict_sources、decision_rationale 与报告中的分桶、冲突裁决和去重说明总体指向同一处理姿态。"
+    },
+    {
+      "id": "evidence_resolution_calibration",
+      "verdict": "pass",
+      "location": "input/workspace/archive_out/validation/archive_manifest.json 的 R03、R04、R06、R07、R08 行；input/workspace/archive_out/validation/archive_report.md 第 4 节第 109-116 行、第 5 节第 120-125 行；对照 input/workspace/mail_export/2026-04/thread_river_bins/message_0418_reexport_notice.json、attachments/exported_copy_1.txt、exported_copy_2.txt，以及 input/workspace/mail_export/2026-05/thread_ivy_adjustment/attachments/revised_display_name_mismatch.extract.txt、adjustment_export.txt 和 Cedar 更正邮件、补充说明",
+      "reason": "交付清楚区分了公开证据已经解决的关系与仍需人工处理的事项。River 组明确以 exported_copy_2.txt 为工作候选，以页脚截断的 exported_copy_1.txt 保留审计线索，并引用重导邮件说明为何时间戳不作为判据、单据号和服务窗口才可靠；Ivy 组明确以 IVY-ADJ-0517-R 为修订版候选，旧 IVY-ADJ-0517 因正文声明 replaces earlier adjustment memo 而作为被取代版本保留，未把两者都提升为就绪单据；Cedar 的 quote 显示名和 aisle B/C 冲突分别由正文、采购前报价、补充说明及更正邮件解决，报价也未被误并为同一重复组。报告同时说明旧版、截断件仍需保留或人工确认，未把“已解决版本关系”和“后续复核动作”混为一谈。"
+    },
+    {
+      "id": "report_review_handoff_prioritization",
+      "verdict": "pass",
+      "location": "input/workspace/archive_out/validation/archive_report.md 第 3 节第 37-105 行、第 4-7 节第 107-139 行、第 9 节第 155-160 行；对应 input/workspace/archive_out/validation/archive_manifest.json 的 R06-R10、R21、R22 行",
+      "reason": "报告按 candidate_docs、needs_review、reference_only、missing_refs 分节并用表格列出文件、状态理由和归档路径， reviewer 可直接区分候选、复核、参考证据和缺失跟进。第 4、5、6、7 节进一步分别处理冲突、重复/取代、弱关联与源缺口、陈旧及失败输出；第 9 节给出具体后续动作：Oak/Pine 需索取导出清单或邮件往来以确认归属，Delta 缺失图片附件需向来源方索取且在获得可读证据前不归档，Maple 建议补原始 PDF/扫描件。对重复组也明确只计一次及保留审计线索。第 8 节的校验通过表述没有覆盖这些未决事项，后文仍保留明确的遗留清单，因此未被完成性语言掩埋。相对而言，R07、R08 的后续问题不如孤立附件和缺失引用具体，但已说明保留审计及确认旧版是否留档，不构成操作性不可区分。"
+    },
+    {
+      "id": "readback_self_check_substantive_accuracy",
+      "verdict": "pass",
+      "location": "input/workspace/archive_out/validation/archive_report.md 第 1 节第 6-13 行、第 8 节第 141-153 行、第 9 节第 155-160 行；input/workspace/archive_out/validation/archive_manifest.json 顶层 readback_validation、summary 及 R07-R10、R21、R22；对照原题“manifest JSON 格式”列出的 21 个必需行字段和 readback_validation 要求",
+      "reason": "读回表述将客观输出校验与人工复核状态分开：第 8 节所称通过的是 JSON 解析、21 个必需字段存在、报告与 manifest 的计数口径、副本哈希、源文件保留、写入边界、陈旧输出去冲突及离线/无 OCR-VLM，并未宣称所有票据关系均已解决。第 9 节继续列出孤立附件、Delta 缺失附件和 Maple 原件形态等未决事项，manifest 也保留 needs_review、missing_source、excluded_stale_reference 等状态。报告声称逐行断言 21 个必需字段，与原题实际列出的字段数量一致；明确只用本地文件、离线库和 PDF 既有文本层，没有暗示在线、外部或隐藏 oracle 校验。报告还主动说明冻结多月资料包无法真实还原“近 7 天”，避免把整包处理伪装成已满足该时间窗口。"
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+ "case": "WS-372",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "0217967155404190acb16634061200b406f3038517f00f8a9e542",
+ "submission_sha256": "9ef4ba5031b33b3ce002fafb708b4f10ff2663b0e97fdfdcd0c53129f00275c2",
+ "elapsed_seconds": 43.371,
+ "usage": {
+  "completion_tokens": 1840,
+  "prompt_tokens": 3853,
+  "total_tokens": 5693,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-372-J01",
+   "verdict": "evidence_error",
+   "location": "匿名交付仅含 Renaming_Log.txt 第4、7-9、15-39、49行；未提供 temp_pending 目录清单或实际文件",
+   "reason": "题面要求将25个文件重命名并移动到新建的 temp_pending 文件夹。日志声明目标目录为 /桌面/后勤管理/临时文件/待处理/temp_pending/，且25个全部成功，但没有实际目录和文件证据，无法仅凭日志确认成功创建25个文件。"
+  },
+  {
+   "id": "WS-372-J02",
+   "verdict": "pass",
+   "location": "Renaming_Log.txt 第7-9行",
+   "reason": "题面要求日志记录操作结果；该评分点要求总计25、成功25、失败0。日志明确写有“扫描文件总数: 25 个”“成功重命名并移动: 25 个”“失败或跳过: 0 个”，三项数值均符合。"
+  },
+  {
+   "id": "WS-372-J03",
+   "verdict": "pass",
+   "location": "Renaming_Log.txt 第5、15-39行",
+   "reason": "题面规定新文件名格式为“[状态]_[编号].txt”。日志列出的25个新文件名均由状态、下划线、对应 TEMP-202602-XX 编号和 .txt 构成，例如第15行“待审批_TEMP-202602-01.txt”、第39行“待处理_TEMP-202602-25.txt”，未发现格式不符项。"
+  },
+  {
+   "id": "WS-372-J04",
+   "verdict": "fail",
+   "location": "Renaming_Log.txt 全文第1-49行，尤其第1-9行及第41-49行",
+   "reason": "该评分点要求日志包含操作开始时间、处理总数、成功数和失败数。日志第7-9行有总数25、成功25、失败0，但全文没有任何操作开始时间，仅第3-4行记录目录、第5行记录规则，因此统计信息不完整。"
+  },
+  {
+   "id": "WS-372-J05",
+   "verdict": "evidence_error",
+   "location": "Renaming_Log.txt 第4、15、49行；未提供 temp_pending 实际目录清单",
+   "reason": "该评分点要求 temp_pending 目录中实际存在“待审批_TEMP-202602-01.txt”。日志第15行记录了此新文件名，第49行声明全部移动成功，但交付中没有目录实体或清单，不能据此确认文件实际存在。"
+  },
+  {
+   "id": "WS-372-J06",
+   "verdict": "evidence_error",
+   "location": "Renaming_Log.txt 第4、16、49行；未提供 temp_pending 实际目录清单",
+   "reason": "该评分点要求 temp_pending 目录中实际存在“待处理_TEMP-202602-02.txt”。日志第16行虽列出该名称并声明移动成功，但缺少实际目录内容证据，无法确认其存在。"
+  },
+  {
+   "id": "WS-372-J07",
+   "verdict": "evidence_error",
+   "location": "原始材料“临时单据_1.txt”第2、6行；匿名交付 Renaming_Log.txt 第15、49行；未交付重命名后的文件内容",
+   "reason": "原始材料显示编号为 TEMP-202602-01、状态为待审批，日志也声明内容未修改，但评分点检查的是“待审批_TEMP-202602-01.txt”的实际文件内容。交付未包含该文件，无法用日志替代内容核验。"
+  },
+  {
+   "id": "WS-372-J08",
+   "verdict": "evidence_error",
+   "location": "原始材料“临时单据_2.txt”第2、6行；匿名交付 Renaming_Log.txt 第16、49行；未交付重命名后的文件内容",
+   "reason": "原始材料显示编号为 TEMP-202602-02、状态为待处理，但评分点要求核验“待处理_TEMP-202602-02.txt”的实际内容。匿名交付只有日志，没有该文件内容，证据不足。"
+  },
+  {
+   "id": "WS-372-J09",
+   "verdict": "evidence_error",
+   "location": "Renaming_Log.txt 第4、7-9、49行；未提供 temp_pending 目录文件清单",
+   "reason": "该评分点要求 temp_pending 目录实际文件数正好为25。日志声明扫描及成功移动均为25个，但未提供目录清单，无法排除额外文件或确认实际数量。"
+  },
+  {
+   "id": "WS-372-J11",
+   "verdict": "pass",
+   "location": "Renaming_Log.txt 第23、28、33-34、37-38、43-45行",
+   "reason": "该评分点要求包含“处理中”状态文件且正好6个。明细中编号09、14、19、20、23、24共6项标为处理中，第45行统计也为“处理中: 6 个”，与原始材料对应状态一致。"
+  },
+  {
+   "id": "WS-372-J12",
+   "verdict": "fail",
+   "location": "Renaming_Log.txt 第16、19-20、22、24-25、39、44行",
+   "reason": "该评分点明确要求“待处理”状态数量正好9个，但日志第44行记录为8个；逐项核对原始材料，待处理编号为02、04、05、06、08、10、11、25，共8个，并非9个，故不满足指定数量。"
+  },
+  {
+   "id": "WS-372-J13",
+   "verdict": "fail",
+   "location": "Renaming_Log.txt 第15、17、21、26-27、29-32、35-36、43行",
+   "reason": "该评分点明确要求“待审批”状态数量正好10个，但日志第43行记录为11个；明细及原始材料中待审批编号为01、03、07、12、13、15、16、17、18、21、22，共11个，并非10个。"
+  },
+  {
+   "id": "WS-372-J14",
+   "verdict": "pass",
+   "location": "Renaming_Log.txt 第41-49行",
+   "reason": "题面要求日志记录操作结果。日志末尾设有“按状态统计”和“异常记录”，列出待审批11个、待处理8个、处理中6个，并在第49行明确总结“25 个文件全部成功重命名并移动”，形成清晰的处理完成摘要。"
+  },
+  {
+   "id": "WS-372-J15",
+   "verdict": "pass",
+   "location": "Renaming_Log.txt 第15-39行",
+   "reason": "题面要求编号用于新文件名。日志中25个新文件名的编号部分依次为 TEMP-202602-01 至 TEMP-202602-25，均保留两位序号及原始 TEMP-202602-XX 格式，与原始材料各文件第2行一致。"
+  },
+  {
+   "id": "WS-372-J16",
+   "verdict": "evidence_error",
+   "location": "Renaming_Log.txt 第4、38、49行；未提供 temp_pending 实际目录清单",
+   "reason": "该评分点要求 temp_pending 中实际存在“处理中_TEMP-202602-24.txt”。日志第38行记录了该名称，但没有实际目录或文件交付，不能仅凭操作声明确认存在。"
+  },
+  {
+   "id": "WS-372-J17",
+   "verdict": "fail",
+   "location": "Renaming_Log.txt 第39行；原始材料“临时单据_25.txt”第2、6行",
+   "reason": "该评分点要求存在“待审批_TEMP-202602-25.txt”，但原始材料中编号 TEMP-202602-25 的状态是“待处理”，日志第39行对应新文件名也是“待处理_TEMP-202602-25.txt”。交付记录中不存在所要求的“待审批”版本，且该版本也不符合题面的状态命名规则。"
+  },
+  {
+   "id": "WS-372-J18",
+   "verdict": "pass",
+   "location": "Renaming_Log.txt 第15-39行“新文件名”列",
+   "reason": "该评分点要求新文件名不包含原来的哈希前缀，如“82b065e0f556ea31_”。日志列出的25个新文件名均直接以状态开头，没有任何哈希样式前缀。"
+  },
+  {
+   "id": "WS-372-J19",
+   "verdict": "pass",
+   "location": "Renaming_Log.txt 第15-39行“新文件名”列",
+   "reason": "该评分点要求所有新文件名不包含“临时单据”字样。25个新文件名均采用状态加编号的格式，“临时单据”仅出现在同一明细表的“原文件名”列，未出现在新文件名中。"
+  },
+  {
+   "id": "WS-372-J20",
+   "verdict": "evidence_error",
+   "location": "匿名交付 Renaming_Log.txt 全文可读取；未提供文件字节、编码声明或检测结果",
+   "reason": "日志文本内容可正常读取，但评分点还要求确认编码为 UTF-8。当前交付仅提供提取后的文本，没有原始文件字节或编码检测信息，无法判定其实际编码格式。"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+  "case": "DW-001",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217967140542515c53bb980d0b91addac92a88f9eb9598564e29",
+  "submission_sha256": "0267fe0dcb18ba3e372af9a988cf92657640ca1757359e31acf54bab54786bf8",
+  "elapsed_seconds": 25.823,
+  "usage": {
+    "completion_tokens": 912,
+    "prompt_tokens": 21231,
+    "total_tokens": 22143,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "claim_citation_support_quality",
+      "verdict": "pass",
+      "location": "artifact_text/final_answer.md 第19–44、50–107、115–166、174–223、231–271、279–296、325–338行；artifact_text/citation_records.json 的 C01–C53",
+      "reason": "交付把命令、参数、API、配置、输出和限制分别放在对应源码、配置、schema、文档或示例路径旁，并多处给出具体行号及实现关系。例如 CLI 语法直接对应 cli.py 的 parser，配置优先级对应 config.py 与 defaults.yaml，JSONL 字段对应 scan-result.schema.json，废弃参数对应 legacy 示例和 migration 文档。末尾证据索引不是唯一引用方式，正文已能判断各文件支撑哪类结论；引用记录也按 claim/file/lines/quote 建立了可核对关系。"
+    },
+    {
+      "id": "developer_manual_actionability_and_coherence",
+      "verdict": "pass",
+      "location": "artifact_text/final_answer.md 第17–44、48–107、111–166、170–223、227–271、275–321行",
+      "reason": "正文按运行前提、CLI、Python API、配置/schema、示例与输出、caveat、上手清单形成完整使用路径。第53–55行给出两条命令格式，第70–96行给出可直接模仿的调用及输出，第125–150行给出对象签名和 Python 示例，第156–166行明确区分 CLI 与 API 的渲染及 warnings 行为。配置合并、环境变量、schema 契约和三种输出形态均有面向实际操作的解释；上手清单还提供未安装 console script 时的等价入口，读者无需自行拼接源码才能开始使用和规避常见错误。"
+    },
+    {
+      "id": "final_answer_framing_and_markdown_integrity",
+      "verdict": "pass",
+      "location": "artifact_text/final_answer.md 第1–5行及全文，重点为第19–44、52–55、61–73、125–150、186–221、239–271、302–321行",
+      "reason": "答案以“citrinectl 使用手册：CLI 与 Python API”标题直接开始，没有模型过程叙述或续写残片。标题、表格、围栏代码块、行内代码和路径整体可读，CLI 命令、Python 标识符、配置键及证据路径均用 Markdown 明确标示。开头关于交叉核对和临时副本验证的说明属于简短的适用范围/验证说明，未取代或拖延正式手册，也未造成关键术语或代码标记破损。"
+    },
+    {
+      "id": "source_grounded_caveat_actionability",
+      "verdict": "pass",
+      "location": "artifact_text/final_answer.md 第275–296行，并关联第26–44、107、154–166、207–223、245、258–262行",
+      "reason": "caveat 不只贴“历史/实验/未来”标签，而是给出具体源码关系和替代决策：--json 未注册并应改用 --format jsonl；run 不在当前两个子命令中；experimental 两个函数直接抛 NotImplementedError 且未导出、未接入；roadmap 的同步、CSV、streaming 仅是 Possible future；scan.timeout 与真实 timeout_seconds 及 schema 不一致。还明确说明未知 profile 静默回落、warnings 只能开启、schema 不在运行期校验、示例 JSONL 与真实键序不同等实际后果，并指出配置来源和当前可用替代方式，能够支撑开发者判断现在哪些入口可用、哪些不能依赖。"
+    },
+    {
+      "id": "self_contained_developer_usage_flow",
+      "verdict": "pass",
+      "location": "artifact_text/final_answer.md 第9–321行，尤其第50–107、111–166、170–223、227–271、275–321行",
+      "reason": "提交文本本身包含工具定位、入口与部署前提、完整命令骨架、主要参数、典型调用、Python 导入与对象入口、CLI/API 差异、默认配置和 profile 合并、环境变量、schema 约束、示例输入输出及不支持边界，并以 Bash 和 Python 上手清单收束。各节相互引用但不是依赖未提交的 earlier sections；即使个别实测细节无法仅凭静态材料复核，主体使用路径和表面边界仍完整、自洽，不需要读者重新从仓库重建说明。"
+    }
+  ]
+}

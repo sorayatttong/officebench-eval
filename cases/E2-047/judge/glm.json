@@ -1,0 +1,28 @@
+{
+  "case": "E2-047",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718323223e17ae498a5425eec402948758cfa50d45f968f",
+  "submission_sha256": "ab17de8419c75e2549293ba05bd14c442f8cfdd1a452f218f57a552aba12ba19",
+  "elapsed_seconds": 3.842,
+  "usage": {
+    "completion_tokens": 75,
+    "prompt_tokens": 793,
+    "total_tokens": 868,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-047-R01",
+      "verdict": "pass",
+      "location": "edited.docx 第1行（正文第1个段落）",
+      "reason": "标题已由 'Quarterly Finance Review' 改为 'Quarterly Finance Review Draft'，第2-12行内容与原件逐行一致，无其他改动。"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "case": "excelwf_002",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718493800152c08225118e3e35cb95e4b33922c1c51a2ae",
+  "submission_sha256": "1063377623e11c4cec02aa7cefd36890515048dd09cc51da5a9fe118989358db",
+  "elapsed_seconds": 8.535,
+  "usage": {
+    "completion_tokens": 210,
+    "prompt_tokens": 1348,
+    "total_tokens": 1558,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "excelwf_002-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/excelwf_002_audit_tracker_publication_seed.xlsx；已提供 Audit Tracker、Exception Watch、Archive 的单元格文本及填充信息，但未提供表对象、数据验证、工作表可见性、冻结窗格、批注及草稿残留检查结果",
+      "reason": "题面明确要求将跟踪表转换为正式表 AuditTable、仅在实时跟踪行添加状态下拉验证并隐藏归档内容；交付文本显示三张工作表及清理后的单元格内容，但无法据此确认 AuditTable 是否真实存在、状态下拉验证是否仅覆盖 Audit Tracker!C2:C3、Archive 是否隐藏，也无法确认冻结标题行和发布说明单元格批注等结构要求。缺少这些工作簿内部结构证据，不能判定通过或失败。"
+    }
+  ]
+}

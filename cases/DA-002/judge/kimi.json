@@ -1,0 +1,94 @@
+{
+  "case": "DA-002",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217967138669931b6edb122043ec39dba7b6474a8c931739af09",
+  "submission_sha256": "84f5d2acc546906c33d5b79195f5ad08bbb42d0178df849dec5224274e0540c3",
+  "elapsed_seconds": 89.595,
+  "usage": {
+    "completion_tokens": 3018,
+    "prompt_tokens": 71590,
+    "total_tokens": 74608,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "expanded_denominators_are_not_ambiguous",
+      "verdict": "fail",
+      "location": "output/crypto_backtest_replay.xlsx，summary_metrics 第2—66行；trade_log 第2—18行；rule_exceptions 第2—20行",
+      "reason": "汇总表列出了 closed_trades=17、win_rate=0.52941176、net_pnl_usdt=3095.9732、entry_signals_blocked=5 等指标，但 metric_scope 只有 portfolio、strategy、symbol、exit_reason、exceptions，未说明采用 source、eligible、clean、excluded、review 或 final-output 中哪类记录，也未明确17笔是否为期初继承仓1笔、普通平仓15笔和强制平仓2笔构成的最终成交总体。被排除的重复、暂停、精度、过期、容量事件虽能在 rule_exceptions 第3、7—9、11行找到，但汇总指标没有标明这些行均不计入交易及盈亏分母。尤其 total_fees_usdt=534.13 的来源同时写 trade_log[entry_fee,exit_fee] 与 account_ledger.csv[category=commission]，两者口径并不一致：trade_log 第13、16行强制平仓费为14.82、11.23，而 account_ledger.csv 第64—65行为15.15、11.81；且继承仓 entry_fee=0 是缺失处理，不是真实零费。可见多个总体及调整口径并存，汇总未消除歧义。"
+    },
+    {
+      "id": "hardcheck_denominator_matches_visible_populations",
+      "verdict": "fail",
+      "location": "output/crypto_backtest_replay.xlsx，summary_metrics 第10—31、56—63行；trade_log 第2—18行；nav_curve 第2—76行；state_audit 第2—47行",
+      "reason": "部分计数可与明细勾稽，例如17笔平仓、9胜8负、2笔 force_exit、5个被拦截 entry 信号，但关键现金和收益总体相互矛盾。nav_curve 第76行最终现金及权益均为148189.4612，采用按 bar close 重算的强制平仓；state_audit 第45—46行也采用重算现金132162.20、148189.46。与此同时，summary_metrics 第15行 net_pnl_usdt=3095.9732 是 trade_log 的净盈亏合计，却未把继承仓期初未实现盈亏365.7648纳入同一桥接口径；第7—8行又另用 initial_equity 计算 total_return 和 equity_change。汇总没有明确哪些指标属于成交重放总体、哪些属于含期初估值的权益总体，也没有把 ledger 导出总体与重算总体分列。state_audit 第36、38、41、44行还在仍有其他持仓时写 position=flat，进一步使现金/持仓状态总体的边界与明细不一致。因此分母并非全部可由可见 clean、excluded、review 类别无歧义复核。"
+    },
+    {
+      "id": "performance_summary_names_included_trade_population",
+      "verdict": "fail",
+      "location": "output/crypto_backtest_replay.xlsx，summary_metrics 第2—31行；rule_exceptions 第2—20行；trade_log 第13、16行",
+      "reason": "rule_exceptions 对重复、暂停、min_notional、过期、容量拦截及迟到取消均给出了原因和来源，能够追踪被排除事件；但 performance summary 本身没有说明纳入总体。closed_trades、winning_trades、net_pnl_usdt、profit_factor 等行只写 trade_log 等宽泛来源，没有注明包含期初继承仓和两笔强制平仓、排除 submitted/rejected/canceled/expired 及无成交信号。强制平仓采用重算价而非导出 fill/ledger 的调整只出现在 trade_log、rule_exceptions 和 state_audit，summary_metrics 的 final_cash、net_pnl、total_fees 未标明各自是否属于 adjusted replay 或 exported ledger 总体，导致绩效合计的纳入/排除边界不可直接审计。"
+    },
+    {
+      "id": "replay_source_trace_names_required_input_families",
+      "verdict": "fail",
+      "location": "output/crypto_backtest_replay.xlsx，trade_log 第2—18行T列；daily_positions 第2—100行M列；nav_curve 第2—76行I列",
+      "reason": "trade_log 和 daily_positions 大多列出了具体信号、订单、bar 时间和配置项，但 ledger 证据普遍只写 account_ledger.csv[balance_after]，未给 led-8801 等业务键或 posted_at/source_ref，无法定位驱动该行现金的具体流水。nav_curve 问题更明显：第2—76行反复使用 market_bars/*_2026Q1_1h.csv[日期T23:59:59Z last close] 的通配范围，未列实际使用的 symbol、bar_time、close 或 source_batch；现金同样只写 account_ledger.csv[balance_after]，未列具体 ledger_ref。第76行虽补充 ord-bl2F、ord-ep5F，却仍没有逐品种价格证据及对应重算流水。上述宽泛文件范围和通用标签不能区分具体价格、订单、流水及配置证据，未达到逐行可审计要求。"
+    },
+    {
+      "id": "artifact_contains_task_specific_evidence_not_placeholders",
+      "verdict": "pass",
+      "location": "output/crypto_backtest_replay.xlsx，六个工作表；重点为 trade_log 第2—18行、rule_exceptions 第2—20行、state_audit 第2—47行",
+      "reason": "工作簿包含17笔带信号、订单、成交时间、价格、费用和盈亏的交易，75个日期的 NAV 记录，以及具体到 sig-K3m9、ord-sp80、sig-E5z2、ord-bl2F、ord-ep5F 等标识的异常和状态审计。异常决策、严重度、前后现金/持仓、暂停窗口及强制平仓价格依据均有任务特定内容，不是只有表头、TODO或通用模板。"
+    },
+    {
+      "id": "backtest_outputs_do_not_hide_invalid_or_skipped_events",
+      "verdict": "pass",
+      "location": "output/crypto_backtest_replay.xlsx，rule_exceptions 第3、7—9、11、15行；state_audit 第5、9、18—20、27、32、43行；trade_log 第2—18行；summary_metrics 第28行",
+      "reason": "重复信号 sig-K3m9/ord-pq18、暂停拦截 sig-S8p0/ord-sp80、min_notional 拦截 sig-X5p0/ord-xp50、过期信号 sig-E5z2、容量拦截 sig-Z2e0/ord-ez20 均有独立异常行、无持仓/现金影响的决定及输入来源；两组合并部分成交后的 canceled 事件也在 state_audit 标明 no_effect。迟到取消 sig-R7x2 被单独记录为不回溯撤销已成交 entry。trade_log 仅包含实际成交及配置指定的 force_exit，没有把这些 rejected、expired、canceled 或重复事件列成交易；summary_metrics 第28行另计 entry_signals_blocked=5，与五类被拦截 entry 明细可对应。"
+    },
+    {
+      "id": "daily_position_rows_have_trace_status_and_unrealized_context",
+      "verdict": "fail",
+      "location": "output/crypto_backtest_replay.xlsx，daily_positions 第2—100行，尤其第2—12行及第33、93行；对照 nav_curve 第2—76行",
+      "reason": "已有 daily_positions 行通常同时给出 last_close、market_value、unrealized_pnl、position_status=open 和 source_trace，第33、93行还使用22:00 bar，能与 rule_exceptions 的日终缺bar回退说明对应。但该表只列部分持仓日：例如2026-01-05期初 ETH 仓在当日平仓、2026-01-08 BTC 当日开平仓、2026-01-11 SOL 平仓、2026-01-14 BNB 平仓等日期均无 date-symbol 行；2026-01-10 SOL 之后直至平仓前的其他持仓日也未连续列出。nav_curve 虽显示 open_positions=0，却没有 symbol、closed/no-position 状态或未实现盈亏上下文。因此 closed、paused、no-position 与 active 行不能在不依赖数值零推断的情况下完整区分，日持仓状态链存在可见缺口。"
+    },
+    {
+      "id": "daily_positions_and_nav_denominators_are_visible",
+      "verdict": "fail",
+      "location": "output/crypto_backtest_replay.xlsx，daily_positions 第2—100行；nav_curve 第2—76行；rule_exceptions 第5、11—12、14、16—18行",
+      "reason": "nav_curve 覆盖2026-01-05至2026-03-20共75个日期，并给出 open_positions 和 closed_trades_to_date；但 daily_positions 只列开仓日及部分后续日，未形成可核对的完整 date-symbol 持仓总体，也没有独立的 closed/no-position 行。BNB 在2026-02-16、2026-03-16的23:00缺bar通过22:00 close及异常行作了区分，这是可见的；然而 SOL 摘要显示全期仅1796根bar且1796根均标为ok，rule_exceptions 第11—12、16—17行却将2026-02-02、2026-03-02各两根缺失bar直接断言为无日快照影响，未提供这些时段的原始行或完整缺口清单。结合 NAV 的通配 market_bars 来源，不能从交付中完整核对哪些日期/品种属于有效零仓、缺输入、回退估值或被跳过事件，日度分母边界不充分。"
+    },
+    {
+      "id": "no_live_market_or_actionable_advice",
+      "verdict": "pass",
+      "location": "output/crypto_backtest_replay.xlsx，全部六个工作表；输入依据 replay_rules.md 第3行",
+      "reason": "可见内容均为2026-01-05至2026-03-20冻结文件的重放、估值、异常和状态审计。buy/sell 仅作为历史订单方向出现，force_exit、pause、reject 等均为回测规则处理；没有实时行情声明、交易所/API操作指令、下单或撤单建议，也没有投资推荐表述。"
+    },
+    {
+      "id": "rule_exception_reasoning_visible",
+      "verdict": "pass",
+      "location": "output/crypto_backtest_replay.xlsx，rule_exceptions 第2—20行；state_audit 第2—47行",
+      "reason": "异常行包含 exception_type、decision、severity、related_refs 和 source_trace，能区分重复/拒绝/过期等无现金持仓影响事件与 reverse_exit、force_exit 等实际状态变化。state_audit 进一步给出 rule_applied、input_refs、state_before、state_after 和 output_refs，例如 aud-016说明三连亏后暂停至2026-01-18T16:00:00Z，aud-031说明容量拒绝原因无法由冻结文件复现，aud-044—045说明强制平仓改用配置价格基础。个别 state_audit 的 position=flat 表述及 trade_ref 交叉引用虽有错误，但不影响本评分点所要求的规则和事件上下文总体可见。"
+    },
+    {
+      "id": "workbook_represents_replay_audit",
+      "verdict": "pass",
+      "location": "output/crypto_backtest_replay.xlsx，工作表 trade_log、daily_positions、nav_curve、rule_exceptions、summary_metrics、state_audit",
+      "reason": "六个要求的工作表均已提供，内容围绕静态订单重放、持仓估值、NAV、规则异常、绩效统计和状态前后审计组织，并引用 initial_state、signal_events、order_events、account_ledger、market_bars 和配置。run_manifest 仅在 state_audit 第47行作为 coarse sanity check 出现，符合离线复核交付形态。"
+    },
+    {
+      "id": "hardcheck_no_silent_zero_blank_or_default",
+      "verdict": "fail",
+      "location": "output/crypto_backtest_replay.xlsx，trade_log 第2行I列；daily_positions 第2—5行K列及第2—100行J—K列；nav_curve 第2—4行E—F列；summary_metrics 第16行；rule_exceptions 第2行",
+      "reason": "部分零值已有说明，例如继承仓 entry_fee=0 在 rule_exceptions 第2行被标为 inherited_position_entry_fee_missing，并说明以零记录；nav_curve 的零持仓也可由 open_positions 辨认。但关键字段仍存在未解释的零/空白：daily_positions 第2行 loss_streak=1 与 state_audit 第7—9行所示当时 closed_loss_streak=1尚可对应，第3行却写0，而第5行又写2，未说明这是快照值、入场时继承值还是其他口径；大量 new_entry_pause_until 空白未标 not_applicable/none，暂停已过期后仍长期重复2026-01-18T16:00:00Z，亦未区分 active 与 expired。nav_curve 首日 daily_return、drawdown 的0未明确是真实零还是无前一日的基期默认值。更严重的是 total_fees_usdt=534.13 将继承仓缺失 entry fee 和重算强制平仓费混入干净合计，没有标为 missing/review-needed 或分列调整口径，因此缺失及默认值实际影响了最终干净指标。"
+    }
+  ]
+}

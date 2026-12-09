@@ -1,0 +1,28 @@
+{
+  "status": "fail",
+  "log": ".FF.                                                                     [100%]\n=================================== FAILURES ===================================\n___________________ test_docx_heading_toc_and_style_content ____________________\n<replay>/tests/test_outputs.py:302: in test_docx_heading_toc_and_style_content\n    _assert_heading_sequence(doc)\n<replay>/tests/test_outputs.py:223: in _assert_heading_sequence\n    assert pos == len(expected), f\"Missing or out-of-order required headings: {_headings(doc)!r}\"\nE   AssertionError: Missing or out-of-order required headings: ['Master Services Agreement', '1. Scope', '1.1 Service Catalog', 'Exhibit A — Data Processing Addendum', '2.1 Data Processing Addendum', 'Exhibit B — Service Level Credits', '3.1 Service Level Credits', 'Clause Formatting Matrix']\nE   assert 0 == 7\nE    +  where 7 = len(['masterservicesagreementstylerepair', '1scopeandordering', '11servicecatalog', '2dataprocessingaddendum', '3servicelevelcredits', 'signatureroutingnotes', ...])\n_________________ test_pdf_packet_pages_bookmarks_and_boundary _________________\n<replay>/tests/test_outputs.py:317: in test_pdf_packet_pages_bookmarks_and_boundary\n    assert len(reader.pages) == EXPECT['pdf_page_count']\nE   assert 3 == 4\nE    +  where 3 = len(<pypdf._page._VirtualList object at 0x107510310>)\nE    +    where <pypdf._page._VirtualList object at 0x107510310> = <pypdf._reader.PdfReader object at 0x107512790>.pages\n- generated xml file: <replay>/result.xml -\n=========================== short test summary info ============================\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_docx_heading_toc_and_style_content\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_pdf_packet_pages_bookmarks_and_boundary\n2 failed, 2 passed in 2.33s\n",
+  "checks": [
+    {
+      "name": "test_outputs_exist",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_docx_heading_toc_and_style_content",
+      "verdict": "fail",
+      "detail": "AssertionError: Missing or out-of-order required headings: ['Master Services Agreement', '1. Scope', '1.1 Service Catalog', 'Exhibit A — Data Processing Addendum', '2.1 Data Processing Addendum', 'Exhibit B — Service Level Credits', '3.1 Service Level Credits', 'Clause Formatting Matrix']\nassert 0 == 7\n +  where 7 = len(['masterservicesagreementstylerepair', '1scopeandordering', '11servicecatalog', '2dataprocessingaddendum', '3servicelevelcredits', 'signatureroutingnotes', ...])\n<replay>/tests/test_outputs.py:302: in test_docx_heading_toc_and_style_content\n    _assert_heading_sequence(doc)\n<replay>/tests/test_outputs.py:223: in _assert_heading_sequence\n    assert pos == len(expected), f\"Missing or out-of-order required headings: {_headings(doc)!r}\"\nE   AssertionError: Missing or out-of-order required headings: ['Master Services Agreement', '1. Scope', '1.1 Service Catalog', 'Exhibit A — Data Processing Addendum', '2.1 Data Processing Addendum', 'Exhibit B — Service Level Credits', '3.1 Service Level Credits', 'Clause Formatting Matrix']\nE   assert 0 == 7\nE    +  where 7 = len(['masterservicesagreementstylerepair', '1scopeandordering', '11servicecatalog', '2dataprocessingaddendum', '3servicelevelcredits', 'signatureroutingnotes', ...])"
+    },
+    {
+      "name": "test_pdf_packet_pages_bookmarks_and_boundary",
+      "verdict": "fail",
+      "detail": "assert 3 == 4\n +  where 3 = len(<pypdf._page._VirtualList object at 0x107510310>)\n +    where <pypdf._page._VirtualList object at 0x107510310> = <pypdf._reader.PdfReader object at 0x107512790>.pages\n<replay>/tests/test_outputs.py:317: in test_pdf_packet_pages_bookmarks_and_boundary\n    assert len(reader.pages) == EXPECT['pdf_page_count']\nE   assert 3 == 4\nE    +  where 3 = len(<pypdf._page._VirtualList object at 0x107510310>)\nE    +    where <pypdf._page._VirtualList object at 0x107510310> = <pypdf._reader.PdfReader object at 0x107512790>.pages"
+    },
+    {
+      "name": "test_cross_output_exhibit_consistency",
+      "verdict": "pass",
+      "detail": ""
+    }
+  ],
+  "native_assertion_bundle": true,
+  "detail": "原版验证器 4 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+}

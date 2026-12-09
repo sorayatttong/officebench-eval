@@ -1,0 +1,26 @@
+{
+  "case": "L4-045",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "L4-045-R01",
+      "verdict": "fail",
+      "location": "/root/submission/docops_v2_l4_045_pdf_word_cafe_allergen_menu_board_style_packet.pdf；/root/submission/docops_v2_l4_045_pdf_word_cafe_allergen_menu_board_style_document.docx",
+      "reason": "题面明确要求输出文件名为 docops_v2_l4_045_pdf_word_cafe_allergen_menu_board_style_input.pdf 和 kitchen_allergen_print_sheet.docx，但交付件文件名分别为 ..._style_packet.pdf 和 ..._style_document.docx，两个文件名均与要求不符，属于改错交付对象。内容层面基本符合：PDF 仅含 M-101/M-118/M-126 且无 M-140 或内部管控；DOCX 保留 M-140（第30、34、39行）并声明横向与高亮（第15、25行），但文件名错误已构成明确要求未落实。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 309,
+    "prompt_tokens": 3054,
+    "total_tokens": 3363,
+    "prompt_tokens_details": {
+      "cached_tokens": 2944
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 96
+    }
+  },
+  "elapsed_seconds": 6.045,
+  "attempts": []
+}

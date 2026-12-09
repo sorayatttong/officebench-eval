@@ -1,0 +1,136 @@
+{
+ "case": "WS-152",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "0217967155313711b663178cfd0a7f7d426544ba1e44de35fbfc9",
+ "submission_sha256": "e0db6926918038a19eb65fa8a506e9885cfc35648e0348caa00ae86c88261618",
+ "elapsed_seconds": 11.03,
+ "usage": {
+  "completion_tokens": 915,
+  "prompt_tokens": 1238,
+  "total_tokens": 2153,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 62
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-152-J01",
+   "verdict": "evidence_error",
+   "location": "问号-气泡.png",
+   "reason": "图片内容无法提取（ValueError），无法验证是否为对话气泡内含黑色问号"
+  },
+  {
+   "id": "WS-152-J02",
+   "verdict": "evidence_error",
+   "location": "问号-人.png",
+   "reason": "图片内容无法提取，无法验证是否为两个人物轮廓旁带黑色问号"
+  },
+  {
+   "id": "WS-152-J03",
+   "verdict": "evidence_error",
+   "location": "问号-灯泡.png",
+   "reason": "图片内容无法提取，无法验证是否为灯泡轮廓内含黑色问号"
+  },
+  {
+   "id": "WS-152-J04",
+   "verdict": "evidence_error",
+   "location": "表格-绿色.png",
+   "reason": "图片内容无法提取，无法验证是否为绿色系配色带黄色顶栏的表格图标"
+  },
+  {
+   "id": "WS-152-J05",
+   "verdict": "evidence_error",
+   "location": "表格-蓝色.png",
+   "reason": "图片内容无法提取，无法验证是否为蓝色系配色带深浅蓝色方块的表格图标"
+  },
+  {
+   "id": "WS-152-J06",
+   "verdict": "pass",
+   "location": "交付文件列表",
+   "reason": "交付包含5个文件（问号-气泡.png、问号-人.png、表格-绿色.png、表格-蓝色.png、问号-灯泡.png），与原始5个输入文件数量一致，无遗漏"
+  },
+  {
+   "id": "WS-152-J07",
+   "verdict": "pass",
+   "location": "各输出文件名",
+   "reason": "文件名均采用「内容-形状/颜色」结构（如问号-气泡、表格-绿色），可从名称直接判断图标主要构成元素"
+  },
+  {
+   "id": "WS-152-J08",
+   "verdict": "evidence_error",
+   "location": "问号-气泡.png",
+   "reason": "无文件大小信息，无法验证是否约为503KB"
+  },
+  {
+   "id": "WS-152-J09",
+   "verdict": "evidence_error",
+   "location": "问号-人.png",
+   "reason": "无文件大小信息，无法验证是否约为920KB"
+  },
+  {
+   "id": "WS-152-J10",
+   "verdict": "evidence_error",
+   "location": "问号-灯泡.png",
+   "reason": "无文件大小信息，无法验证是否约为1669KB"
+  },
+  {
+   "id": "WS-152-J11",
+   "verdict": "evidence_error",
+   "location": "表格-绿色.png",
+   "reason": "无文件大小信息，无法验证是否约为3620KB"
+  },
+  {
+   "id": "WS-152-J12",
+   "verdict": "evidence_error",
+   "location": "表格-蓝色.png",
+   "reason": "无文件大小信息，无法验证是否约为1787KB"
+  },
+  {
+   "id": "WS-152-J13",
+   "verdict": "evidence_error",
+   "location": "表格-绿色.png",
+   "reason": "图片内容无法提取，无法验证绿色主色调、深绿边框、浅绿单元格"
+  },
+  {
+   "id": "WS-152-J14",
+   "verdict": "evidence_error",
+   "location": "表格-蓝色.png",
+   "reason": "图片内容无法提取，无法验证蓝色主色调、深蓝边框、浅蓝单元格"
+  },
+  {
+   "id": "WS-152-J15",
+   "verdict": "evidence_error",
+   "location": "问号-气泡.png",
+   "reason": "图片内容无法提取，无法验证是否为椭圆形气泡带左下尖角"
+  },
+  {
+   "id": "WS-152-J16",
+   "verdict": "evidence_error",
+   "location": "问号-人.png",
+   "reason": "图片内容无法提取，无法验证是否为两个半身人物轮廓"
+  },
+  {
+   "id": "WS-152-J17",
+   "verdict": "evidence_error",
+   "location": "问号-灯泡.png",
+   "reason": "图片内容无法提取，无法验证灯泡轮廓及内部问号"
+  },
+  {
+   "id": "WS-152-J18",
+   "verdict": "evidence_error",
+   "location": "全部5个输出文件",
+   "reason": "文件扩展名均为.png，但内容提取失败，无法确认能否正常打开查看"
+  },
+  {
+   "id": "WS-152-J19",
+   "verdict": "pass",
+   "location": "各输出文件名",
+   "reason": "命名统一为「类型-形状/颜色」格式：问号-气泡、问号-人、问号-灯泡、表格-绿色、表格-蓝色，规则一致"
+  }
+ ]
+}

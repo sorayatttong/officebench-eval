@@ -1,0 +1,14 @@
+{
+ "original": {
+  "blind_dir": "workbuddy_ark_runs/scoring-adjudication-v2/formal-v3-replay/wordc_010/blind/b1bc0f7aaeef10c9",
+  "digest": "74e1f48aeeb380eaddc046f32fda79e6360383a4dce93fb5d49f54ac0533da3d"
+ },
+ "correct": {
+  "blind_dir": "workbuddy_ark_runs/scoring-adjudication-v2/formal-v3-replay/wordc_010/blind/ac76449fb93c8ea9",
+  "digest": "8fd8abe95654f49b418649ab54cf473177f03c22f15c7f1dcc787cd03ab50e31"
+ },
+ "semantic_mutant": {
+  "blind_dir": "workbuddy_ark_runs/scoring-adjudication-v2/formal-v3-replay/wordc_010/blind/ca03dd73e9e2307c",
+  "digest": "51a7a74598ca92b241dcef6219018432adf5d68259bfd6ee44b14541582c26ae"
+ }
+}

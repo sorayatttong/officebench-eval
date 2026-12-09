@@ -1,0 +1,22 @@
+{
+ "role": "candidate",
+ "rubrics": [
+  {
+   "id": "L4-079-J01",
+   "dimension": "逻辑性",
+   "use": "语义补评候选｜试跑用，暂不纳入总分",
+   "artifact_refs": "董事会纪要的 Motions、Attendance、Action Register，及 Excel 对应登记和主席核对说明；需定位原件与交付证据",
+   "question": "是否满足以下可核实的内容要求：两份交付使用最终的动议和行动状态，纪要区分远程出席与缺席，且对延期、经修订通过和观察状态不作错误推断？",
+   "pass_criteria": [
+    "两份交付使用最终的动议和行动状态，纪要区分远程出席与缺席，且对延期、经修订通过和观察状态不作错误推断。"
+   ],
+   "fail_criteria": [
+    "继续沿用已被主席说明否定的状态，行动登记和纪要不一致，或把延期说成通过。"
+   ],
+   "basis": [
+    "https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/docops_v2_l4_079_word_xlsx_board_minutes_and_action_register/instruction.md"
+   ]
+  }
+ ],
+ "clipped": []
+}

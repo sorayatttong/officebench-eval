@@ -1,0 +1,112 @@
+{
+ "case": "WS-054",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "02179671593689276f8256debb8f03d2da9dea6cc2a650d88af41",
+ "submission_sha256": "8b49064a2cdb0df0b76efb9d74aa2e2933c4d8935aefddc6c2cb7727c475d0df",
+ "elapsed_seconds": 8.329,
+ "usage": {
+  "completion_tokens": 820,
+  "prompt_tokens": 2869,
+  "total_tokens": 3689,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-054-J01",
+   "verdict": "evidence_error",
+   "location": "成本质量季度汇总分析报告.doc（全文）",
+   "reason": "交付文件文本无法提取（ValueError），无法核对报告期2024年04月及采购总额¥1012620"
+  },
+  {
+   "id": "WS-054-J02",
+   "verdict": "evidence_error",
+   "location": "成本质量季度汇总分析报告.doc（全文）",
+   "reason": "交付文件文本无法提取，无法核对库存周转率2次/月及产品合格率98%"
+  },
+  {
+   "id": "WS-054-J03",
+   "verdict": "evidence_error",
+   "location": "成本质量季度汇总分析报告.doc（全文）",
+   "reason": "交付文件文本无法提取，无法核对报告期2024年01月及采购周期平均31天"
+  },
+  {
+   "id": "WS-054-J04",
+   "verdict": "evidence_error",
+   "location": "成本质量季度汇总分析报告.doc（全文）",
+   "reason": "交付文件文本无法提取，无法核对库存周转率10次/月及供应商质量评分93/100"
+  },
+  {
+   "id": "WS-054-J05",
+   "verdict": "evidence_error",
+   "location": "成本质量季度汇总分析报告.doc（全文）",
+   "reason": "交付文件文本无法提取，无法核对报告期2024年03月及供应商数量38家"
+  },
+  {
+   "id": "WS-054-J06",
+   "verdict": "evidence_error",
+   "location": "成本质量季度汇总分析报告.doc（全文）",
+   "reason": "交付文件文本无法提取，无法核对返修率0%及成本同比-14%"
+  },
+  {
+   "id": "WS-054-J07",
+   "verdict": "evidence_error",
+   "location": "成本质量季度汇总分析报告.doc（全文）",
+   "reason": "交付文件文本无法提取，无法核对报告期2024年02月及采购总额¥1024928"
+  },
+  {
+   "id": "WS-054-J08",
+   "verdict": "evidence_error",
+   "location": "成本质量季度汇总分析报告.doc（全文）",
+   "reason": "交付文件文本无法提取，无法核对库存准确率95%及缺货率1%"
+  },
+  {
+   "id": "WS-054-J09",
+   "verdict": "evidence_error",
+   "location": "成本质量季度汇总分析报告.doc（全文）",
+   "reason": "交付文件文本无法提取，无法核对季度采购合计¥3,059,346及平均采购周期22.67天"
+  },
+  {
+   "id": "WS-054-J10",
+   "verdict": "evidence_error",
+   "location": "成本质量季度汇总分析报告.doc（全文）",
+   "reason": "交付文件文本无法提取，无法核对季度平均库存周转率6次/月及库存总值季度平均¥2,011,390"
+  },
+  {
+   "id": "WS-054-J11",
+   "verdict": "evidence_error",
+   "location": "成本质量季度汇总分析报告.doc（全文）",
+   "reason": "交付文件文本无法提取，无法核对季度月度成本平均¥525,345及人均成本平均¥33,505"
+  },
+  {
+   "id": "WS-054-J12",
+   "verdict": "evidence_error",
+   "location": "成本质量季度汇总分析报告.doc（全文）",
+   "reason": "交付文件文本无法提取，无法核对产品合格率季度平均98%及供应商质量评分平均90.67/100"
+  },
+  {
+   "id": "WS-054-J16",
+   "verdict": "evidence_error",
+   "location": "成本质量季度汇总分析报告.doc（全文）",
+   "reason": "交付文件文本无法提取，无法核对是否提出四条落地执行要求及月度例会、季度复盘制度"
+  },
+  {
+   "id": "WS-054-J17",
+   "verdict": "evidence_error",
+   "location": "成本质量季度汇总分析报告.doc（全文）",
+   "reason": "交付文件文本无法提取，无法核对章节结构完整性及可落地执行性"
+  },
+  {
+   "id": "WS-054-J18",
+   "verdict": "evidence_error",
+   "location": "成本质量季度汇总分析报告.doc（全文）",
+   "reason": "交付文件文本无法提取，无法核对是否保留原报告六个章节"
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "id": "DP-008",
+ "scene": "文档处理",
+ "status": "interval",
+ "rule_score": {
+  "passed": 68,
+  "total": 77,
+  "pct": 88.3,
+  "invalid_checks": []
+ },
+ "judge_score": {
+  "points": 10,
+  "passed": 7,
+  "unresolved": 2,
+  "score": 14.0,
+  "low": 14.0,
+  "high": 18.0,
+  "ids": [
+   "expanded_duplicate_handling_is_visible",
+   "expanded_exception_examples_are_covered",
+   "expanded_status_reason_source_triplet_present",
+   "unchanged_and_excluded_sections_have_reasons",
+   "artifact_contains_task_specific_evidence_not_placeholders",
+   "detail_summary_semantic_consistency",
+   "inserted_and_unchanged_sections_are_distinguished",
+   "update_records_are_source_bound",
+   "expanded_json_reason_fields_are_record_specific",
+   "expanded_row_level_evidence_keys_present"
+  ]
+ },
+ "final_score": {
+  "score": null,
+  "low": 84.6,
+  "high": 88.6
+ },
+ "formal_combined": null,
+ "judge_status": "not_frozen",
+ "rule_status": "checked",
+ "group": "workbuddy",
+ "lane": "pilot_candidate",
+ "script_files": [
+  "script/local_verdict.json",
+  "script/diagnostic.json"
+ ],
+ "judge_files": [
+  "judge/kimi.json",
+  "judge/glm.json",
+  "judge/coverage.json"
+ ]
+}

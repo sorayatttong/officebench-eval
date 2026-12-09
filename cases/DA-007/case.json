@@ -1,0 +1,58 @@
+{
+ "id": "DA-007",
+ "scene": "数据分析",
+ "status": "interval",
+ "rule_score": {
+  "passed": 907,
+  "total": 964,
+  "pct": 94.1,
+  "invalid_checks": []
+ },
+ "judge_score": {
+  "points": 18,
+  "passed": 16,
+  "unresolved": 1,
+  "score": 17.8,
+  "low": 17.8,
+  "high": 18.9,
+  "ids": [
+   "selected_reasons_preserve_master_taxonomy_override_basis",
+   "expanded_conflicts_have_winner_and_loser_context",
+   "expanded_unit_or_period_context_visible",
+   "expanded_zero_values_are_disambiguated",
+   "hardcheck_source_trace_granularity",
+   "leaf_industry_and_concept_fields_keep_label_and_code_context",
+   "screening_boolean_flags_are_explicit_not_placeholder_dash",
+   "artifact_contains_task_specific_evidence_not_placeholders",
+   "artifacts_are_screening_deliverables",
+   "critical_blank_or_na_fields_are_explained",
+   "detail_summary_semantic_consistency",
+   "edge_case_decision_basis_is_specific",
+   "factor_detail_keeps_raw_value_and_source_artifact",
+   "hardcheck_canonical_tokens_or_mapping",
+   "hardcheck_denominator_matches_visible_populations",
+   "hardcheck_intermediate_state_preserved",
+   "no_investment_recommendation_language",
+   "screening_summary_separates_selected_excluded_and_incomplete_denominators"
+  ]
+ },
+ "final_score": {
+  "score": null,
+  "low": 93.0,
+  "high": 94.2
+ },
+ "formal_combined": null,
+ "judge_status": "not_frozen",
+ "rule_status": "checked",
+ "group": "workbuddy",
+ "lane": "pilot_candidate",
+ "script_files": [
+  "script/local_verdict.json",
+  "script/diagnostic.json"
+ ],
+ "judge_files": [
+  "judge/kimi.json",
+  "judge/glm.json",
+  "judge/coverage.json"
+ ]
+}

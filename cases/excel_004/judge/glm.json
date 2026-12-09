@@ -1,0 +1,28 @@
+{
+  "case": "excel_004",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967182274099436a70d8fd44afb73ab39bbb6df35bac7a957",
+  "submission_sha256": "f172f2b914ca06dedae0712396609174b0fee972e036ddf0209973a94fd0cb30",
+  "elapsed_seconds": 5.884,
+  "usage": {
+    "completion_tokens": 131,
+    "prompt_tokens": 1921,
+    "total_tokens": 2052,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "excel_004-R01",
+      "verdict": "pass",
+      "location": "/root/submission/excel_004_project_sheet_structure_seed.xlsx，Project_A 与 Project_B 的第3行表头及第4-6行数据",
+      "reason": "两个工作表均在 Task 与 Owner 之间插入了 Priority 列（B3=Priority，C3=Owner，D3=Due Date，E3=Status），原有行数据（Nina/Karl/Ava、日期、状态）完整保留且行序未变，Master View 未被改动，符合题面仅做结构变更的要求。"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+ "case": "wordc_004",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "0217967162112188de7d2c0a15fc806db676875154b2f80cbc027",
+ "submission_sha256": "ade04b32c19dc4b9428b0aba7ced743ca96636c71f42732c1e6019c1a789ba2a",
+ "elapsed_seconds": 5.735,
+ "usage": {
+  "completion_tokens": 143,
+  "prompt_tokens": 1231,
+  "total_tokens": 1374,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 18
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "wordc_004-J01",
+   "verdict": "pass",
+   "location": "/root/submission/wordc_004_insert_status_column_and_formalize_notes_seed.docx 第2-3行备注、第4-7行表格",
+   "reason": "两条备注改写为以“Schedule risk:”和“Client update:”开头，语义与原件一致（供应商延期风险、客户更新待锁定日期），未错配行动项；表格新增Status列留空，未补造负责人、期限或状态，原有Owner/Due Date/Action内容完整保留。"
+  }
+ ]
+}

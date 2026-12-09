@@ -1,0 +1,44 @@
+{
+ "id": "DP-011",
+ "scene": "文档处理",
+ "status": "scored",
+ "rule_score": {
+  "passed": 142,
+  "total": 197,
+  "pct": 72.1,
+  "invalid_checks": []
+ },
+ "judge_score": {
+  "points": 4,
+  "passed": 4,
+  "unresolved": 0,
+  "score": 20.0,
+  "low": 20.0,
+  "high": 20.0,
+  "ids": [
+   "row_exception_policy_alignment",
+   "evidence_resolution_calibration",
+   "report_review_handoff_prioritization",
+   "readback_self_check_substantive_accuracy"
+  ]
+ },
+ "final_score": {
+  "score": 77.7,
+  "low": null,
+  "high": null
+ },
+ "formal_combined": null,
+ "judge_status": "not_frozen",
+ "rule_status": "checked",
+ "group": "workbuddy",
+ "lane": "pilot_candidate",
+ "script_files": [
+  "script/local_verdict.json",
+  "script/diagnostic.json"
+ ],
+ "judge_files": [
+  "judge/kimi.json",
+  "judge/glm.json",
+  "judge/coverage.json"
+ ]
+}

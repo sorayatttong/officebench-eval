@@ -1,0 +1,393 @@
+{
+  "rule_score": 0.8831,
+  "passed_count": 68,
+  "total_count": 77,
+  "checks": [
+    {
+      "name": "test_atomic_check[000_output_file.exists]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[001_output_file.valid_json]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[002_top_level.metadata.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[003_top_level.inserted_updates.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[004_top_level.unchanged_sections.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[005_top_level.excluded_notice_text.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[006_top_level.summary.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[007_metadata.case_id]",
+      "passed": false,
+      "detail": "AssertionError: actual='handbook_change_notice_030', expected='case_handbook_notice_insert_boundary_030'\nassert False is True\n +  where False = <built-in method get of dict object at 0x102299c00>('passed')\n +    where <built-in method get of dict object at 0x102299c00> = {'category': 'metadata', 'detail': \"actual='handbook_change_notice_030', expected='case_handbook_notice_insert_boundary_030'\", 'name': 'metadata.case_id', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[008_metadata.handbook_title]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[009_metadata.handbook_version]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[010_metadata.handbook_doc_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[011_metadata.notice_doc_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[012_metadata.notice_effective_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[013_metadata.output_path]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[014_metadata.source_files.count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[015_metadata.source_files.contains.employee_handbook.docx]",
+      "passed": false,
+      "detail": "AssertionError: actual=['input/employee_handbook.docx', 'input/handbook_change_notice_030.pdf']\nassert False is True\n +  where False = <built-in method get of dict object at 0x10229be80>('passed')\n +    where <built-in method get of dict object at 0x10229be80> = {'category': 'metadata', 'detail': \"actual=['input/employee_handbook.docx', 'input/handbook_change_notice_030.pdf']\", 'name': 'metadata.source_files.contains.employee_handbook.docx', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[016_metadata.source_files.contains.handbook_change_notice_030.pdf]",
+      "passed": false,
+      "detail": "AssertionError: actual=['input/employee_handbook.docx', 'input/handbook_change_notice_030.pdf']\nassert False is True\n +  where False = <built-in method get of dict object at 0x102299c40>('passed')\n +    where <built-in method get of dict object at 0x102299c40> = {'category': 'metadata', 'detail': \"actual=['input/employee_handbook.docx', 'input/handbook_change_notice_030.pdf']\", 'name': 'metadata.source_files.contains.handbook_change_notice_030.pdf', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[017_inserted_updates.count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[018_inserted_updates.ids_exact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[019_update.HN-030-01.target_section]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[020_update.HN-030-01.insert_after_heading]",
+      "passed": false,
+      "detail": "AssertionError: actual='2.3 弹性工作申请（该小节现有正文段落之后，作为 2.3 下的新小段）', expected='2.3 弹性工作申请'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1022a0240>('passed')\n +    where <built-in method get of dict object at 0x1022a0240> = {'category': 'target_section_localization', 'detail': \"actual='2.3 弹性工作申请（该小节现有正文段落之后，作为 2.3 下的新小段）', expected='2.3 弹性工作申请'\", 'name': 'update.HN-030-01.insert_after_heading', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[021_update.HN-030-01.object_type]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[022_update.HN-030-01.preserved_numbering]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[023_update.HN-030-01.source_doc]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[024_update.HN-030-01.normalized_text.contains.2.3.1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[025_update.HN-030-01.normalized_text.contains.\\u8de8\\u65f6\\u533a\\u534f\\u4f5c\\u767b\\u8bb0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[026_update.HN-030-01.normalized_text.contains.20:00]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[027_update.HN-030-01.normalized_text.contains.HRIS]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[028_update.HN-030-01.normalized_text.contains.\\u8865\\u4f11]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[029_update.HN-030-02.target_section]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[030_update.HN-030-02.insert_after_heading]",
+      "passed": false,
+      "detail": "AssertionError: actual='4.2 加班餐补（该小节现有连续编号项“4.2 原有说明 B”之后，列表编号继续向下排列）', expected='4.2 加班餐补'\nassert False is True\n +  where False = <built-in method get of dict object at 0x102299280>('passed')\n +    where <built-in method get of dict object at 0x102299280> = {'category': 'target_section_localization', 'detail': \"actual='4.2 加班餐补（该小节现有连续编号项“4.2 原有说明 B”之后，列表编号继续向下排列）', expected='4.2 加班餐补'\", 'name': 'update.HN-030-02.insert_after_heading', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[031_update.HN-030-02.object_type]",
+      "passed": false,
+      "detail": "AssertionError: actual='numbered_list_item', expected='numbered_list'\nassert False is True\n +  where False = <built-in method get of dict object at 0x10228c080>('passed')\n +    where <built-in method get of dict object at 0x10228c080> = {'category': 'object_preservation', 'detail': \"actual='numbered_list_item', expected='numbered_list'\", 'name': 'update.HN-030-02.object_type', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[032_update.HN-030-02.preserved_numbering]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[033_update.HN-030-02.source_doc]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[034_update.HN-030-02.normalized_text.contains.4.2.1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[035_update.HN-030-02.normalized_text.contains.\\u591c\\u95f4\\u4ea4\\u901a\\u8865\\u8d34]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[036_update.HN-030-02.normalized_text.contains.80 \\u5143]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[037_update.HN-030-02.normalized_text.contains.4.2.2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[038_update.HN-030-02.normalized_text.contains.\\u5468\\u672b\\u503c\\u5b88\\u9910\\u8865]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[039_update.HN-030-02.normalized_text.contains.45 \\u5143/\\u5929]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[040_update.HN-030-03.target_section]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[041_update.HN-030-03.insert_after_heading]",
+      "passed": false,
+      "detail": "AssertionError: actual='6.1 办公设备领用（“设备借用期限表”中“备用手机”行之后新增一行，不改写相邻段落）', expected='6.1 办公设备领用 > 设备借用期限表'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1022a0740>('passed')\n +    where <built-in method get of dict object at 0x1022a0740> = {'category': 'target_section_localization', 'detail': \"actual='6.1 办公设备领用（“设备借用期限表”中“备用手机”行之后新增一行，不改写相邻段落）', expected='6.1 办公设备领用 > 设备借用期限表'\", 'name': 'update.HN-030-03.insert_after_heading', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[042_update.HN-030-03.object_type]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[043_update.HN-030-03.preserved_numbering]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[044_update.HN-030-03.source_doc]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[045_update.HN-030-03.normalized_text.contains.\\u8bbe\\u5907\\u7c7b\\u522b=\\u4e34\\u65f6\\u5b89\\u5168\\u4ee4\\u724c]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[046_update.HN-030-03.normalized_text.contains.\\u6700\\u957f\\u501f\\u7528\\u671f\\u9650=14\\u65e5]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[047_update.HN-030-03.normalized_text.contains.\\u5ba1\\u6279\\u4eba=\\u4fe1\\u606f\\u5b89\\u5168\\u8d1f\\u8d23\\u4eba]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[048_update.HN-030-03.normalized_text.contains.\\u5f52\\u8fd8\\u8981\\u6c42=\\u5230\\u671f\\u524d1\\u4e2a\\u5de5\\u4f5c\\u65e5\\u5f52\\u8fd8\\u6216\\u5b8c\\u6210\\u7eed\\u501f]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[049_unchanged_sections.count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[050_unchanged_sections.contains.\\u7b2c\\u4e00\\u7ae0 \\u603b\\u5219]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[051_unchanged_sections.contains.\\u7b2c\\u4e09\\u7ae0 \\u4f11\\u5047\\u4e0e\\u8bf7\\u5047]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[052_unchanged_sections.contains.\\u7b2c\\u4e94\\u7ae0 \\u8d39\\u7528\\u62a5\\u9500]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[053_unchanged_sections.contains.\\u7b2c\\u4e03\\u7ae0 \\u884c\\u4e3a\\u51c6\\u5219\\u4e0e\\u7eaa\\u5f8b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[054_unchanged_sections.contains.\\u7b2c\\u516b\\u7ae0 \\u9644\\u5219]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[055_excluded_notice_text.count]",
+      "passed": false,
+      "detail": "AssertionError: actual=16, expected=7\nassert False is True\n +  where False = <built-in method get of dict object at 0x10229b100>('passed')\n +    where <built-in method get of dict object at 0x10229b100> = {'category': 'notice_text_exclusion', 'detail': 'actual=16, expected=7', 'name': 'excluded_notice_text.count', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[056_excluded_notice_text.contains.\\u4e3b\\u9001\\uff1a\\u5404\\u4e2d\\u5fc3\\u3001\\u5404\\u533a\\u57df]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[057_excluded_notice_text.contains.\\u6284\\u9001\\uff1a\\u603b\\u7ecf\\u7406\\u529e\\u516c\\u5ba4\\u3001]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[058_excluded_notice_text.contains.\\u6267\\u884c\\u8bf4\\u660e\\uff1a\\u5404\\u90e8\\u95e8\\u53ea\\u9700]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[059_excluded_notice_text.contains.\\u4f1a\\u8bae\\u7eaa\\u8981\\u8282\\u9009\\uff1a\\u590f\\u5b63\\u6c34]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[060_excluded_notice_text.contains.\\u8054\\u7cfb\\u4eba\\uff1a\\u4eba\\u529b\\u8fd0\\u8425\\u7ec4 ]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[061_excluded_notice_text.contains.\\u9644\\u4ef6\\u6e05\\u5355\\uff1a\\u5458\\u5de5\\u624b\\u518c\\u66f4]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[062_excluded_notice_text.contains.\\u9875\\u811a\\uff1a\\u6f84\\u5cad\\u79d1\\u6280\\u4eba\\u529b\\u8fd0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[063_inserted_updates.forbidden_absent.\\u4e3b\\u9001\\uff1a]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[064_inserted_updates.forbidden_absent.\\u6284\\u9001\\uff1a]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[065_inserted_updates.forbidden_absent.\\u8054\\u7cfb\\u4eba\\uff1a]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[066_inserted_updates.forbidden_absent.\\u9644\\u4ef6\\u6e05\\u5355\\uff1a]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[067_inserted_updates.forbidden_absent.\\u9875\\u811a\\uff1a]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[068_inserted_updates.forbidden_absent.\\u4f1a\\u8bae\\u7eaa\\u8981\\u8282\\u9009]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[069_inserted_updates.forbidden_absent.\\u6267\\u884c\\u8bf4\\u660e]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[070_summary.total_formal_updates]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[071_summary.paragraph_updates]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[072_summary.numbered_list_updates]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[073_summary.table_row_updates]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[074_summary.unchanged_section_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[075_summary.excluded_notice_text_count]",
+      "passed": false,
+      "detail": "AssertionError: actual=16, expected=7\nassert False is True\n +  where False = <built-in method get of dict object at 0x10228c380>('passed')\n +    where <built-in method get of dict object at 0x10228c380> = {'category': 'summary', 'detail': 'actual=16, expected=7', 'name': 'summary.excluded_notice_text_count', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[076_summary.requires_docx_overwrite]",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "verifier": "original_pytest_path_relocated"
+}

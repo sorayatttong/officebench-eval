@@ -1,0 +1,18 @@
+{
+  "id": "pdfc_005",
+  "group": "docops",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/pdfc_005_extract_vendor_fields_into_summary_panel_seed.pdf": "c42ffecdba0d55c32a303440102e33f001b478bdf928cbefa426f4ccd21f174e"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 1,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 4.122
+}

@@ -1,0 +1,28 @@
+{
+  "case": "pdfwf_001",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967184341808d8fc0c535c1bf5e3607ba4e5c384e8a942e32",
+  "submission_sha256": "53ee1dc920ee4497c16c2a7cb1ca8fb1671d8b2b48a37731d59b39ea77ecceae",
+  "elapsed_seconds": 6.639,
+  "usage": {
+    "completion_tokens": 243,
+    "prompt_tokens": 1031,
+    "total_tokens": 1274,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 80
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pdfwf_001-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/pdfwf_001_closeout_packet_single_file_refresh_seed.pdf 全文6页",
+      "reason": "文本证据显示：Draft: 前缀已全部移除（第1-6页标题及正文均无 Draft:），Superseded Sheet B 与 Old Divider 两页已删除，页序为 Cover→Status Summary→Approved Sheet A→Updated Sheet B→Appendix→Reference Notes，符合要求。但题面还要求'add bookmarks for each live page'，提供的文本提取不包含书签/大纲信息，无法验证是否为6个活页添加了书签，需补充 PDF 大纲（书签）结构证据方可判定。"
+    }
+  ]
+}

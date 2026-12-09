@@ -1,0 +1,22 @@
+{
+ "role": "candidate",
+ "rubrics": [
+  {
+   "id": "L4-066-J01",
+   "dimension": "逻辑性",
+   "use": "语义补评候选｜试跑用，暂不纳入总分",
+   "artifact_refs": "基金会申请叙述、预算工作簿及对应来源；需定位原件与交付证据",
+   "question": "是否满足以下可核实的内容要求：申请叙述中的预算承诺和资助范围与工作簿相应类别一致，能区分预算和已落实资金？",
+   "pass_criteria": [
+    "申请叙述中的预算承诺和资助范围与工作簿相应类别一致，能区分预算和已落实资金。"
+   ],
+   "fail_criteria": [
+    "叙述金额或用途与预算不符，或把申请中的金额说成已获批。"
+   ],
+   "basis": [
+    "https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/docops_v2_l4_066_word_xlsx_grant_narrative_budget_format/instruction.md"
+   ]
+  }
+ ],
+ "clipped": []
+}

@@ -1,0 +1,826 @@
+{
+  "status": "pass",
+  "checks": [
+    {
+      "rule": "S01",
+      "source": "年度应发工资汇总!Q2",
+      "evidence": "2019_Annual_Salary_Analysis_Report.docx 张三 / 年度合计",
+      "expected": 179078,
+      "actual": [
+        [
+          3,
+          "179,078"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": [
+        "一月!V2",
+        "二月!V2",
+        "三月!V2",
+        "四月!V2",
+        "五月!V2",
+        "六月!V2",
+        "七月!V2",
+        "八月!V2",
+        "九月!V2",
+        "十月!V2",
+        "十一月!V2",
+        "十二月!V2"
+      ],
+      "evidence": "2019_Annual_Salary_Analysis_Report.docx 张三 / 月度汇总",
+      "expected": 179078,
+      "actual": [
+        [
+          3,
+          "179,078"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": [
+        "年度应发工资汇总!Q2",
+        "一月!V2",
+        "二月!V2",
+        "三月!V2",
+        "四月!V2",
+        "五月!V2",
+        "六月!V2",
+        "七月!V2",
+        "八月!V2",
+        "九月!V2",
+        "十月!V2",
+        "十一月!V2",
+        "十二月!V2"
+      ],
+      "evidence": "2019_Annual_Salary_Analysis_Report.docx 张三 / 差额",
+      "expected": 0,
+      "actual": [
+        [
+          3,
+          "0"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "年度应发工资汇总!Q3",
+      "evidence": "2019_Annual_Salary_Analysis_Report.docx 李四 / 年度合计",
+      "expected": 151205,
+      "actual": [
+        [
+          6,
+          "151,205"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": [
+        "一月!V3",
+        "二月!V3",
+        "三月!V3",
+        "四月!V3",
+        "五月!V3",
+        "六月!V3",
+        "七月!V3",
+        "八月!V3",
+        "九月!V3",
+        "十月!V3",
+        "十一月!V3",
+        "十二月!V3"
+      ],
+      "evidence": "2019_Annual_Salary_Analysis_Report.docx 李四 / 月度汇总",
+      "expected": 151205,
+      "actual": [
+        [
+          6,
+          "151,205"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": [
+        "年度应发工资汇总!Q3",
+        "一月!V3",
+        "二月!V3",
+        "三月!V3",
+        "四月!V3",
+        "五月!V3",
+        "六月!V3",
+        "七月!V3",
+        "八月!V3",
+        "九月!V3",
+        "十月!V3",
+        "十一月!V3",
+        "十二月!V3"
+      ],
+      "evidence": "2019_Annual_Salary_Analysis_Report.docx 李四 / 差额",
+      "expected": 0,
+      "actual": [
+        [
+          6,
+          "0"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "年度应发工资汇总!Q4",
+      "evidence": "2019_Annual_Salary_Analysis_Report.docx 王五 / 年度合计",
+      "expected": 190792,
+      "actual": [
+        [
+          2,
+          "190,792"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": [
+        "一月!V4",
+        "二月!V4",
+        "三月!V4",
+        "四月!V4",
+        "五月!V4",
+        "六月!V4",
+        "七月!V4",
+        "八月!V4",
+        "九月!V4",
+        "十月!V4",
+        "十一月!V4",
+        "十二月!V4"
+      ],
+      "evidence": "2019_Annual_Salary_Analysis_Report.docx 王五 / 月度汇总",
+      "expected": 190792,
+      "actual": [
+        [
+          2,
+          "190,792"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": [
+        "年度应发工资汇总!Q4",
+        "一月!V4",
+        "二月!V4",
+        "三月!V4",
+        "四月!V4",
+        "五月!V4",
+        "六月!V4",
+        "七月!V4",
+        "八月!V4",
+        "九月!V4",
+        "十月!V4",
+        "十一月!V4",
+        "十二月!V4"
+      ],
+      "evidence": "2019_Annual_Salary_Analysis_Report.docx 王五 / 差额",
+      "expected": 0,
+      "actual": [
+        [
+          2,
+          "0"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "年度应发工资汇总!Q5",
+      "evidence": "2019_Annual_Salary_Analysis_Report.docx 赵六 / 年度合计",
+      "expected": 140519,
+      "actual": [
+        [
+          7,
+          "140,519"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": [
+        "一月!V5",
+        "二月!V5",
+        "三月!V5",
+        "四月!V5",
+        "五月!V5",
+        "六月!V5",
+        "七月!V5",
+        "八月!V5",
+        "九月!V5",
+        "十月!V5",
+        "十一月!V5",
+        "十二月!V5"
+      ],
+      "evidence": "2019_Annual_Salary_Analysis_Report.docx 赵六 / 月度汇总",
+      "expected": 140519,
+      "actual": [
+        [
+          7,
+          "140,519"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": [
+        "年度应发工资汇总!Q5",
+        "一月!V5",
+        "二月!V5",
+        "三月!V5",
+        "四月!V5",
+        "五月!V5",
+        "六月!V5",
+        "七月!V5",
+        "八月!V5",
+        "九月!V5",
+        "十月!V5",
+        "十一月!V5",
+        "十二月!V5"
+      ],
+      "evidence": "2019_Annual_Salary_Analysis_Report.docx 赵六 / 差额",
+      "expected": 0,
+      "actual": [
+        [
+          7,
+          "0"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "年度应发工资汇总!Q6",
+      "evidence": "2019_Annual_Salary_Analysis_Report.docx 孙七 / 年度合计",
+      "expected": 117875,
+      "actual": [
+        [
+          9,
+          "117,875"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": [
+        "一月!V6",
+        "二月!V6",
+        "三月!V6",
+        "四月!V6",
+        "五月!V6",
+        "六月!V6",
+        "七月!V6",
+        "八月!V6",
+        "九月!V6",
+        "十月!V6",
+        "十一月!V6",
+        "十二月!V6"
+      ],
+      "evidence": "2019_Annual_Salary_Analysis_Report.docx 孙七 / 月度汇总",
+      "expected": 117875,
+      "actual": [
+        [
+          9,
+          "117,875"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": [
+        "年度应发工资汇总!Q6",
+        "一月!V6",
+        "二月!V6",
+        "三月!V6",
+        "四月!V6",
+        "五月!V6",
+        "六月!V6",
+        "七月!V6",
+        "八月!V6",
+        "九月!V6",
+        "十月!V6",
+        "十一月!V6",
+        "十二月!V6"
+      ],
+      "evidence": "2019_Annual_Salary_Analysis_Report.docx 孙七 / 差额",
+      "expected": 0,
+      "actual": [
+        [
+          9,
+          "0"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "年度应发工资汇总!Q7",
+      "evidence": "2019_Annual_Salary_Analysis_Report.docx 周八 / 年度合计",
+      "expected": 153656,
+      "actual": [
+        [
+          5,
+          "153,656"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": [
+        "一月!V7",
+        "二月!V7",
+        "三月!V7",
+        "四月!V7",
+        "五月!V7",
+        "六月!V7",
+        "七月!V7",
+        "八月!V7",
+        "九月!V7",
+        "十月!V7",
+        "十一月!V7",
+        "十二月!V7"
+      ],
+      "evidence": "2019_Annual_Salary_Analysis_Report.docx 周八 / 月度汇总",
+      "expected": 153656,
+      "actual": [
+        [
+          5,
+          "153,656"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": [
+        "年度应发工资汇总!Q7",
+        "一月!V7",
+        "二月!V7",
+        "三月!V7",
+        "四月!V7",
+        "五月!V7",
+        "六月!V7",
+        "七月!V7",
+        "八月!V7",
+        "九月!V7",
+        "十月!V7",
+        "十一月!V7",
+        "十二月!V7"
+      ],
+      "evidence": "2019_Annual_Salary_Analysis_Report.docx 周八 / 差额",
+      "expected": 0,
+      "actual": [
+        [
+          5,
+          "0"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "年度应发工资汇总!Q8",
+      "evidence": "2019_Annual_Salary_Analysis_Report.docx 吴九 / 年度合计",
+      "expected": 131247,
+      "actual": [
+        [
+          8,
+          "131,247"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": [
+        "一月!V8",
+        "二月!V8",
+        "三月!V8",
+        "四月!V8",
+        "五月!V8",
+        "六月!V8",
+        "七月!V8",
+        "八月!V8",
+        "九月!V8",
+        "十月!V8",
+        "十一月!V8",
+        "十二月!V8"
+      ],
+      "evidence": "2019_Annual_Salary_Analysis_Report.docx 吴九 / 月度汇总",
+      "expected": 131247,
+      "actual": [
+        [
+          8,
+          "131,247"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": [
+        "年度应发工资汇总!Q8",
+        "一月!V8",
+        "二月!V8",
+        "三月!V8",
+        "四月!V8",
+        "五月!V8",
+        "六月!V8",
+        "七月!V8",
+        "八月!V8",
+        "九月!V8",
+        "十月!V8",
+        "十一月!V8",
+        "十二月!V8"
+      ],
+      "evidence": "2019_Annual_Salary_Analysis_Report.docx 吴九 / 差额",
+      "expected": 0,
+      "actual": [
+        [
+          8,
+          "0"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "年度应发工资汇总!Q9",
+      "evidence": "2019_Annual_Salary_Analysis_Report.docx 郑十 / 年度合计",
+      "expected": 166855,
+      "actual": [
+        [
+          4,
+          "166,855"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": [
+        "一月!V9",
+        "二月!V9",
+        "三月!V9",
+        "四月!V9",
+        "五月!V9",
+        "六月!V9",
+        "七月!V9",
+        "八月!V9",
+        "九月!V9",
+        "十月!V9",
+        "十一月!V9",
+        "十二月!V9"
+      ],
+      "evidence": "2019_Annual_Salary_Analysis_Report.docx 郑十 / 月度汇总",
+      "expected": 166855,
+      "actual": [
+        [
+          4,
+          "166,855"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": [
+        "年度应发工资汇总!Q9",
+        "一月!V9",
+        "二月!V9",
+        "三月!V9",
+        "四月!V9",
+        "五月!V9",
+        "六月!V9",
+        "七月!V9",
+        "八月!V9",
+        "九月!V9",
+        "十月!V9",
+        "十一月!V9",
+        "十二月!V9"
+      ],
+      "evidence": "2019_Annual_Salary_Analysis_Report.docx 郑十 / 差额",
+      "expected": 0,
+      "actual": [
+        [
+          4,
+          "0"
+        ]
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": [
+        "人事部",
+        "技术部",
+        "行政部",
+        "财务部",
+        "销售部"
+      ],
+      "evidence": "2019_Annual_Salary_Analysis_Report.docx 部门汇总",
+      "expected": {
+        "技术部": 1,
+        "财务部": 1,
+        "销售部": 1,
+        "人事部": 1,
+        "行政部": 1
+      },
+      "actual": {
+        "销售部": 1,
+        "技术部": 1,
+        "财务部": 1,
+        "人事部": 1,
+        "行政部": 1
+      },
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": [
+        "年度应发工资汇总!C4/Q4",
+        "年度应发工资汇总!C9/Q9"
+      ],
+      "evidence": "2019_Annual_Salary_Analysis_Report.docx 部门汇总 第2行 部门",
+      "expected": "销售部",
+      "actual": "销售部",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": [
+        "年度应发工资汇总!C4/Q4",
+        "年度应发工资汇总!C9/Q9"
+      ],
+      "evidence": "2019_Annual_Salary_Analysis_Report.docx 部门汇总 第2行 年度薪酬总额",
+      "expected": 357647,
+      "actual": 357647,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": [
+        "年度应发工资汇总!C4/Q4",
+        "年度应发工资汇总!C9/Q9"
+      ],
+      "evidence": "2019_Annual_Salary_Analysis_Report.docx 部门汇总 第2行 人均年度薪酬",
+      "expected": 178823.5,
+      "actual": 178823.5,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": [
+        "年度应发工资汇总!C4/Q4",
+        "年度应发工资汇总!C9/Q9"
+      ],
+      "evidence": "2019_Annual_Salary_Analysis_Report.docx 部门汇总 第2行 月均薪酬",
+      "expected": 14901.96,
+      "actual": 14901.96,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": [
+        "年度应发工资汇总!C4/Q4",
+        "年度应发工资汇总!C9/Q9"
+      ],
+      "evidence": "2019_Annual_Salary_Analysis_Report.docx 部门汇总 第2行 薪酬中位数",
+      "expected": 178823.5,
+      "actual": 178823.5,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": [
+        "年度应发工资汇总!C2/Q2",
+        "年度应发工资汇总!C7/Q7"
+      ],
+      "evidence": "2019_Annual_Salary_Analysis_Report.docx 部门汇总 第3行 部门",
+      "expected": "技术部",
+      "actual": "技术部",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": [
+        "年度应发工资汇总!C2/Q2",
+        "年度应发工资汇总!C7/Q7"
+      ],
+      "evidence": "2019_Annual_Salary_Analysis_Report.docx 部门汇总 第3行 年度薪酬总额",
+      "expected": 332734,
+      "actual": 332734,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": [
+        "年度应发工资汇总!C2/Q2",
+        "年度应发工资汇总!C7/Q7"
+      ],
+      "evidence": "2019_Annual_Salary_Analysis_Report.docx 部门汇总 第3行 人均年度薪酬",
+      "expected": 166367.0,
+      "actual": 166367.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": [
+        "年度应发工资汇总!C2/Q2",
+        "年度应发工资汇总!C7/Q7"
+      ],
+      "evidence": "2019_Annual_Salary_Analysis_Report.docx 部门汇总 第3行 月均薪酬",
+      "expected": 13863.92,
+      "actual": 13863.92,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": [
+        "年度应发工资汇总!C2/Q2",
+        "年度应发工资汇总!C7/Q7"
+      ],
+      "evidence": "2019_Annual_Salary_Analysis_Report.docx 部门汇总 第3行 薪酬中位数",
+      "expected": 166367.0,
+      "actual": 166367.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": [
+        "年度应发工资汇总!C3/Q3",
+        "年度应发工资汇总!C8/Q8"
+      ],
+      "evidence": "2019_Annual_Salary_Analysis_Report.docx 部门汇总 第4行 部门",
+      "expected": "财务部",
+      "actual": "财务部",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": [
+        "年度应发工资汇总!C3/Q3",
+        "年度应发工资汇总!C8/Q8"
+      ],
+      "evidence": "2019_Annual_Salary_Analysis_Report.docx 部门汇总 第4行 年度薪酬总额",
+      "expected": 282452,
+      "actual": 282452,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": [
+        "年度应发工资汇总!C3/Q3",
+        "年度应发工资汇总!C8/Q8"
+      ],
+      "evidence": "2019_Annual_Salary_Analysis_Report.docx 部门汇总 第4行 人均年度薪酬",
+      "expected": 141226.0,
+      "actual": 141226.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": [
+        "年度应发工资汇总!C3/Q3",
+        "年度应发工资汇总!C8/Q8"
+      ],
+      "evidence": "2019_Annual_Salary_Analysis_Report.docx 部门汇总 第4行 月均薪酬",
+      "expected": 11768.83,
+      "actual": 11768.83,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": [
+        "年度应发工资汇总!C3/Q3",
+        "年度应发工资汇总!C8/Q8"
+      ],
+      "evidence": "2019_Annual_Salary_Analysis_Report.docx 部门汇总 第4行 薪酬中位数",
+      "expected": 141226.0,
+      "actual": 141226.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": [
+        "年度应发工资汇总!C5/Q5"
+      ],
+      "evidence": "2019_Annual_Salary_Analysis_Report.docx 部门汇总 第5行 部门",
+      "expected": "人事部",
+      "actual": "人事部",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": [
+        "年度应发工资汇总!C5/Q5"
+      ],
+      "evidence": "2019_Annual_Salary_Analysis_Report.docx 部门汇总 第5行 年度薪酬总额",
+      "expected": 140519,
+      "actual": 140519,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": [
+        "年度应发工资汇总!C5/Q5"
+      ],
+      "evidence": "2019_Annual_Salary_Analysis_Report.docx 部门汇总 第5行 人均年度薪酬",
+      "expected": 140519.0,
+      "actual": 140519.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": [
+        "年度应发工资汇总!C5/Q5"
+      ],
+      "evidence": "2019_Annual_Salary_Analysis_Report.docx 部门汇总 第5行 月均薪酬",
+      "expected": 11709.92,
+      "actual": 11709.92,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": [
+        "年度应发工资汇总!C5/Q5"
+      ],
+      "evidence": "2019_Annual_Salary_Analysis_Report.docx 部门汇总 第5行 薪酬中位数",
+      "expected": 140519,
+      "actual": 140519.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": [
+        "年度应发工资汇总!C6/Q6"
+      ],
+      "evidence": "2019_Annual_Salary_Analysis_Report.docx 部门汇总 第6行 部门",
+      "expected": "行政部",
+      "actual": "行政部",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": [
+        "年度应发工资汇总!C6/Q6"
+      ],
+      "evidence": "2019_Annual_Salary_Analysis_Report.docx 部门汇总 第6行 年度薪酬总额",
+      "expected": 117875,
+      "actual": 117875,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": [
+        "年度应发工资汇总!C6/Q6"
+      ],
+      "evidence": "2019_Annual_Salary_Analysis_Report.docx 部门汇总 第6行 人均年度薪酬",
+      "expected": 117875.0,
+      "actual": 117875.0,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": [
+        "年度应发工资汇总!C6/Q6"
+      ],
+      "evidence": "2019_Annual_Salary_Analysis_Report.docx 部门汇总 第6行 月均薪酬",
+      "expected": 9822.92,
+      "actual": 9822.92,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": [
+        "年度应发工资汇总!C6/Q6"
+      ],
+      "evidence": "2019_Annual_Salary_Analysis_Report.docx 部门汇总 第6行 薪酬中位数",
+      "expected": 117875,
+      "actual": 117875.0,
+      "verdict": "pass"
+    }
+  ],
+  "unevaluated": [],
+  "detail": ""
+}

@@ -1,0 +1,18 @@
+{
+  "id": "WS-128",
+  "group": "workspace",
+  "scene": "智能写作",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "ST-Raptor运行指令与参数说明.md": "70f850cf8c0f11f0a1b9470cad676276a355695423fbed454c1dcc2284287310"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked",
+  "passed": 5,
+  "checks": 5,
+  "detail": null,
+  "elapsed_seconds": 0.168
+}

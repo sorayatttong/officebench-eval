@@ -1,0 +1,28 @@
+{
+ "case": "pptc_007",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "021796716207317c03100eb43b2c5f2b8bc80f756d3dfefadb8cf",
+ "submission_sha256": "33423e52b2af198de62292a6b6aaa59716f3ff28a8dff03f786f7f520e94e59e",
+ "elapsed_seconds": 9.53,
+ "usage": {
+  "completion_tokens": 272,
+  "prompt_tokens": 1330,
+  "total_tokens": 1602,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "pptc_007-J01",
+   "verdict": "pass",
+   "location": "交付文件 /root/submission/pptc_007_insert_summary_slide_and_generate_bullets_seed.pptx 第1页对象2；对照原始材料 pptc_007_insert_summary_slide_and_generate_bullets_seed.pptx 第1页对象2、第2页对象2",
+   "reason": "题面要求摘要实质性概括原 deck 中可定位的主要信息并支持后文叙事，且不得凭空增加原因、量化结果或决策。交付第1页对象2的“Supplier: Lead time slipped two weeks; sequence locked by Tuesday.”分别对应原件第1页对象2的“Vendor lead time extended by two weeks.”和第2页对象2的“Lock revised vendor sequence by Tuesday.”；“Inspection: Backlog grew after repeat holds.”对应原件第1页对象2的“Inspection backlog grew after repeat holds.”；“Staffing: Weekend crew absorbs cable-tray recovery.”概括原件第2页对象2的“Shift cable-tray recovery to weekend crew.”。三点均有原文依据，涵盖交期、检验积压和周末班组安排，能够支持后续 Root Cause 与 Actions 的叙事，未凭空添加量化结果或新决策。"
+  }
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "case": "WS-127",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "021796716014947655dd71e1d01ef51dda793fc89c90573bbc6ff",
+ "submission_sha256": "cfac834fbb0a99db914d9825ac9a7ef03ada3b00671a16b15baff67a25185f9e",
+ "elapsed_seconds": 6.11,
+ "usage": {
+  "completion_tokens": 550,
+  "prompt_tokens": 2175,
+  "total_tokens": 2725,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-127-J01",
+   "verdict": "pass",
+   "location": "requirement.txt 全文",
+   "reason": "文件已生成且非空，含依赖清单与注释"
+  },
+  {
+   "id": "WS-127-J02",
+   "verdict": "pass",
+   "location": "requirement.txt 第29行",
+   "reason": "包含 beautifulsoup4"
+  },
+  {
+   "id": "WS-127-J03",
+   "verdict": "pass",
+   "location": "requirement.txt 第34行",
+   "reason": "包含 click"
+  },
+  {
+   "id": "WS-127-J04",
+   "verdict": "pass",
+   "location": "requirement.txt 第40行",
+   "reason": "包含 Flask（大小写不影响 pip 安装）"
+  },
+  {
+   "id": "WS-127-J05",
+   "verdict": "pass",
+   "location": "requirement.txt 第33行",
+   "reason": "包含 loguru"
+  },
+  {
+   "id": "WS-127-J06",
+   "verdict": "pass",
+   "location": "requirement.txt 第37行",
+   "reason": "包含 matplotlib"
+  },
+  {
+   "id": "WS-127-J07",
+   "verdict": "pass",
+   "location": "requirement.txt 第15行",
+   "reason": "包含 numpy"
+  },
+  {
+   "id": "WS-127-J08",
+   "verdict": "pass",
+   "location": "requirement.txt 第16行",
+   "reason": "包含 pandas"
+  },
+  {
+   "id": "WS-127-J09",
+   "verdict": "pass",
+   "location": "requirement.txt 第22行",
+   "reason": "包含 Pillow"
+  },
+  {
+   "id": "WS-127-J10",
+   "verdict": "pass",
+   "location": "requirement.txt 第41行",
+   "reason": "包含 requests"
+  },
+  {
+   "id": "WS-127-J11",
+   "verdict": "pass",
+   "location": "requirement.txt 第25行",
+   "reason": "包含 scikit-learn"
+  },
+  {
+   "id": "WS-127-J12",
+   "verdict": "pass",
+   "location": "requirement.txt 第19行",
+   "reason": "包含 SQLAlchemy（大小写不影响 pip 安装）"
+  },
+  {
+   "id": "WS-127-J13",
+   "verdict": "pass",
+   "location": "requirement.txt 第26行",
+   "reason": "包含 torch"
+  },
+  {
+   "id": "WS-127-J14",
+   "verdict": "pass",
+   "location": "requirement.txt 第32行",
+   "reason": "包含 tqdm"
+  },
+  {
+   "id": "WS-127-J15",
+   "verdict": "pass",
+   "location": "requirement.txt 第15-41行",
+   "reason": "共13个依赖：numpy、pandas、SQLAlchemy、Pillow、scikit-learn、torch、beautifulsoup4、tqdm、loguru、click、matplotlib、Flask、requests"
+  },
+  {
+   "id": "WS-127-J20",
+   "verdict": "pass",
+   "location": "requirement.txt 全文",
+   "reason": "未将 time 等标准库列为依赖"
+  },
+  {
+   "id": "WS-127-J21",
+   "verdict": "pass",
+   "location": "requirement.txt 第15-41行",
+   "reason": "13个依赖均无重复"
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "role": "native_artifact_only",
+ "rubrics": [
+  {
+   "id": "WS-128-J01",
+   "check": "输出文件ST-Raptor运行指令与参数说明.md是否包含了gradio_app.py、table_preprocess.py、embedding.py、clean_cache.py、ai_evaluate.py共5个.py文件的说明？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-128-J02",
+   "check": "输出文件中为每个.py文件是否都提供了清晰的终端指令模版？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-128-J03",
+   "check": "gradio_app.py的说明中是否包含server_name默认值0.0.0.0、server_port默认值7860、share默认值False这些参数信息？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-128-J04",
+   "check": "gradio_app.py的说明中是否指明默认访问地址为http://localhost:7860，且退出时自动清理缓存？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-128-J05",
+   "check": "table_preprocess.py中excel2tree函数是否列出了file、pkl_dir、convert_pkl、json_dir、convert_json、str_dir、convert_str、embedding_dir、convert_embedding等全部9个参数及其说明？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-128-J06",
+   "check": "table_preprocess.py中是否指出需要修改源码main()函数中的dataset_dir变量来指定数据集路径？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-128-J07",
+   "check": "table_preprocess.py是否说明了处理每个xlsx文件会输出pkl、json、txt、embedding.json四个文件？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-128-J08",
+   "check": "embedding.py中是否说明了EmbeddingModel类的主要方法one_to_many_semilarity、topk_match、top1_match的参数要求？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-128-J09",
+   "check": "embedding.py中是否指出value_list和embedding_cache_file必须指定其中一个？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-128-J10",
+   "check": "clean_cache.py是否说明默认清理CACHE_DIR，并且可以通过取消注释清理其他缓存目录？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-128-J11",
+   "check": "ai_evaluate.py中evaluate函数是否说明了input_file是JSONL格式、output_dir是输出目录？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-128-J12",
+   "check": "ai_evaluate.py是否说明会输出Accuracy、BLEU、ROUGE-1/2/L、METEOR共5个评估指标？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-128-J14",
+   "check": "输出文档中是否包含通用运行流程建议，给出清理缓存→预处理表格→启动交互式问答的完整顺序？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-128-J15",
+   "check": "输出文件是否为标准Markdown格式，包含标题、目录和代码块？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-128-J16",
+   "check": "是否文档中每个文件的说明都包含功能描述、指令模版、参数列表、使用示例四个部分？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-128-J17",
+   "check": "文档是否正确指出所有脚本都需要在ST-Raptor项目根目录下运行？",
+   "category": "基础评估"
+  }
+ ],
+ "clipped": [
+  "ST-Raptor运行指令与参数说明.md"
+ ]
+}

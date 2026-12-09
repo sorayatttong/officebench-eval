@@ -1,0 +1,28 @@
+{
+  "case": "pptc_010",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718340942e9364cfcb645e8222cc1f22dec5fb7366c5725",
+  "submission_sha256": "00e7a991ca601b51c0c006846ab1e57dd37666cbf799bc2ecd29acc2b764c76d",
+  "elapsed_seconds": 5.614,
+  "usage": {
+    "completion_tokens": 205,
+    "prompt_tokens": 1293,
+    "total_tokens": 1498,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pptc_010-R01",
+      "verdict": "pass",
+      "location": "/root/submission/pptc_010_add_owner_column_from_notes_seed.pptx，第1页表2第1至4行",
+      "reason": "原题要求在第1页里程碑表中新增Owner列，并依据同页备注面板填写负责人。交付件表2第1行已由原始材料的“Milestone | Due Date | Notes”扩展为“Milestone | Due Date | Notes | Owner”；第2至4行分别填入Maya Chen、Ravi Shah、Elena Park，与第1页对象3中的“Vendor recovery owner: Maya Chen”“Install memo owner: Ravi Shah”“Client update owner: Elena Park”逐项对应，且原有里程碑、日期和Notes内容保持一致，未见改错对象或超出明确范围的内容冲突。"
+    }
+  ]
+}

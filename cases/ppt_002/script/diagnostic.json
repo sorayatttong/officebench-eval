@@ -1,0 +1,18 @@
+{
+  "id": "ppt_002",
+  "group": "docops",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/ppt_002_alignment_layout_seed.pptx": "e29f73b3bbfa8649f51c7c7a0a9ae2c343e2900ae68e37ee110998a8caf31160"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 1,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 3.315
+}

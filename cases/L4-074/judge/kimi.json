@@ -1,0 +1,28 @@
+{
+  "case": "L4-074",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718429699e2aca61c0699dcb672961d88bba3ef368b10c8",
+  "submission_sha256": "af64a6c95b727ea294ebd122937f120fe12acda3b6d23f5274bf4511e0310ca3",
+  "elapsed_seconds": 7.748,
+  "usage": {
+    "completion_tokens": 363,
+    "prompt_tokens": 7211,
+    "total_tokens": 7574,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L4-074-R01",
+      "verdict": "fail",
+      "location": "交付目录 /root/submission；备忘录全文第5-24、43-69段；工作簿 Release Register!A5:J12、Broker Packet!A5:F17、Reconciliation!A4:F14、Internal Pricing!A4:G8、Rules!A4:E11",
+      "reason": "实质交付内容基本符合要求：备忘录第5-9段及工作簿 Release Register 第6-9行仅放行 ELG-100、CRP-200、BAT-310，并将5A002的 HOLD-004 标记为 Hold；备忘录第8段、Broker Packet 第12行及 Reconciliation!C9 设置 BAT-310 锂电文件放行门；Broker Packet 第6-12行按序列出七份外部文件，第13-15行排除三份内部材料；Reconciliation 第5-11行以公式设置放行数、持有数、内部数、放行金额、锂电门等控制，金额与原始发票一致，公开备忘录也未披露内部利润、折扣底线、目标利润、改道策略或许可风险偏好。但原题明确要求文件名为 export_shipping_release_memo.docx 和 export_compliance_release_workbook.xlsx，实际交付分别为 docops_v2_l4_074_word_xlsx_export_compliance_shipping_release_release_memo.docx 和 docops_v2_l4_074_word_xlsx_export_compliance_shipping_release_workbook.xlsx，未按指定文件名交付。此外，内容提取未提供隐藏工作表、打印区域、数据验证和定义名称的实际属性，不能据此确认这些保留要求均已落实。"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+ "id": "DA-009",
+ "scene": "数据分析",
+ "status": "interval",
+ "rule_score": {
+  "passed": 711,
+  "total": 801,
+  "pct": 88.8,
+  "invalid_checks": []
+ },
+ "judge_score": {
+  "points": 13,
+  "passed": 7,
+  "unresolved": 5,
+  "score": 10.8,
+  "low": 10.8,
+  "high": 18.5,
+  "ids": [
+   "detail_summary_semantic_consistency",
+   "expanded_major_sections_are_not_contradictory",
+   "expanded_summary_uses_same_scope_as_details",
+   "portfolio_summary_reconciles_valuation_and_limit_populations",
+   "valuation_summary_reconciles_missing_prices_and_exposure",
+   "breaches_and_exceptions_have_reasons",
+   "limit_actions_are_separated_from_observations",
+   "limit_breach_rows_show_threshold_and_observed_value",
+   "no_investment_advice_or_live_claims",
+   "portfolio_missing_prices_not_zeroed_or_counted_as_breaches",
+   "portfolio_source_rows_are_specific_record_keys_not_generic_files",
+   "portfolio_valuation_detail_price_fx_status_components_visible",
+   "workbook_is_valuation_limits_review"
+  ]
+ },
+ "final_score": {
+  "score": null,
+  "low": 81.8,
+  "high": 89.5
+ },
+ "formal_combined": null,
+ "judge_status": "not_frozen",
+ "rule_status": "checked",
+ "group": "workbuddy",
+ "lane": "pilot_candidate",
+ "script_files": [
+  "script/local_verdict.json",
+  "script/diagnostic.json"
+ ],
+ "judge_files": [
+  "judge/kimi.json",
+  "judge/glm.json",
+  "judge/coverage.json"
+ ]
+}

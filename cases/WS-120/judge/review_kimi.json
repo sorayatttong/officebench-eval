@@ -1,0 +1,32 @@
+{
+  "case": "WS-120",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "items": [
+    {
+      "id": "WS-120-J06",
+      "verdict": "fail",
+      "location": "ScreenShot_summary.md 第28行（清单表第2行）及第53-60行（A-2节）",
+      "reason": "评分点要求说明 ScreenShot_2026-01-10_210325_653.png 是 Planning-Then-Execution 流程的放大图。交付中第28行将该文件定性为\"四宫格版智能体框架：路由／任务类型／两种范式／双通路作答\"，第53-60行描述其为含输入路由、任务类型、两种范式（Planning-Then-Execution 与 Reflection-Then-Action）、双通路作答的完整框架图；文中仅将 ScreenShot_2026-01-10_200308_169.png（第45-51行 A-1）称为 PLAN/EXECUTE/DONE 流程条图元，并未把 210325_653.png 说成 Planning-Then-Execution 流程的放大图。"
+    },
+    {
+      "id": "WS-120-J13",
+      "verdict": "fail",
+      "location": "ScreenShot_summary.md 第92行（B-2 节，Category 2 Rule System Application）",
+      "reason": "评分点要求 Category 2 Rule System Application 包含 game mechanics、programming syntax、legal regulations 等子类别。交付第92行仅写\"Category 2 Rule System Application：提供规则明确的新形式系统（新游戏机制、数学形式化、编程语法、技术标准），分 5 个子类\"，列出了 game mechanics（新游戏机制）、programming syntax（编程语法）等，但未包含 legal regulations（法律法规）这一子类别，依据不足。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 359,
+    "prompt_tokens": 6035,
+    "total_tokens": 6394,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "elapsed_seconds": 3.907,
+  "attempts": []
+}

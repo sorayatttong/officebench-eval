@@ -1,0 +1,18 @@
+{
+  "id": "pdf_009",
+  "group": "docops",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/pdf_009_theme_transfer_seed.pdf": "76349dd0427f034b9716f9cc820c60e631a0b8288b27201d667a025c82116806"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 0,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 3.315
+}

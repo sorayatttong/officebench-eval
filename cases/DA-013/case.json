@@ -1,0 +1,53 @@
+{
+ "id": "DA-013",
+ "scene": "数据分析",
+ "status": "interval",
+ "rule_score": {
+  "passed": 246,
+  "total": 268,
+  "pct": 91.8,
+  "invalid_checks": []
+ },
+ "judge_score": {
+  "points": 13,
+  "passed": 11,
+  "unresolved": 1,
+  "score": 16.9,
+  "low": 16.9,
+  "high": 18.5,
+  "ids": [
+   "forbidden_action_terms_are_absent_even_in_disclaimer",
+   "hardcheck_flag_reasons_are_reader_facing_for_priority_and_exceptions",
+   "hardcheck_markdown_preserves_canonical_scope_metric_keys",
+   "hardcheck_stale_basic_uses_canonical_late_prior_day_status",
+   "hardcheck_summary_data_quality_counts_preserve_all_exception_types",
+   "signal_flag_reasons_keep_reader_facing_rule_phrases",
+   "artifacts_match_static_signal_report",
+   "hardcheck_adjustment_preview_rows_are_excluded_with_basis",
+   "hardcheck_high_risk_reasons_include_field_and_reference_date",
+   "hardcheck_inactive_watchlist_population_is_counted_and_named",
+   "markdown_covers_required_reader_sections",
+   "no_trading_or_investment_advice",
+   "hardcheck_missing_quote_rows_preserve_available_basic_metrics"
+  ]
+ },
+ "final_score": {
+  "score": null,
+  "low": 90.4,
+  "high": 91.9
+ },
+ "formal_combined": null,
+ "judge_status": "not_frozen",
+ "rule_status": "checked",
+ "group": "workbuddy",
+ "lane": "pilot_candidate",
+ "script_files": [
+  "script/local_verdict.json",
+  "script/diagnostic.json"
+ ],
+ "judge_files": [
+  "judge/kimi.json",
+  "judge/glm.json",
+  "judge/coverage.json"
+ ]
+}

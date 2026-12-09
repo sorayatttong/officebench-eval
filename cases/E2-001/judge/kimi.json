@@ -1,0 +1,28 @@
+{
+  "case": "E2-001",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718518044e2aca61c0699dcb672961d88bba3ef36f8fb26",
+  "submission_sha256": "dcb3e8b51ae1da63cce0916ddd037cdf6712a44bb08f680d04c43419f2bd5ea2",
+  "elapsed_seconds": 4.921,
+  "usage": {
+    "completion_tokens": 134,
+    "prompt_tokens": 2725,
+    "total_tokens": 2859,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-001-R01",
+      "verdict": "pass",
+      "location": "edited.xlsx 工作表 Data!B2（SO-101 行日期单元格）",
+      "reason": "题面要求将 SO-101 的日期由文本转换为真实 Excel 日期 2025-01-03 并以 yyyy-mm-dd 显示，其他订单不变。交付件 Data!B2 值为 2025-01-03 00:00:00（真实日期值而非文本），数字格式为 yyyy-mm-dd；Data!B3:B11 的其他订单文本保持原样未改动，满足 pass 标准。"
+    }
+  ]
+}

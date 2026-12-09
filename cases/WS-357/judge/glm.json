@@ -1,0 +1,70 @@
+{
+ "case": "WS-357",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "0217967158229157b272f05fec63a1b998c28a708c987f2537e9b",
+ "submission_sha256": "4a4267776936c6530e9ab28308a72af7cc410a2181322174b694ecf8f90122d0",
+ "elapsed_seconds": 7.954,
+ "usage": {
+  "completion_tokens": 498,
+  "prompt_tokens": 2288,
+  "total_tokens": 2786,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 29
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-357-J01",
+   "verdict": "pass",
+   "location": "管理系统优化项目进度汇总表.csv 第5行",
+   "reason": "PROJ-004行：后勤管理系统优化4期、员工5、222140、进度91、总工期134，与原始材料一致"
+  },
+  {
+   "id": "WS-357-J02",
+   "verdict": "pass",
+   "location": "管理系统优化项目进度汇总表.csv 第6行",
+   "reason": "PROJ-005行：后勤管理系统优化5期、员工6、202203、进度20、总工期125，与原始材料一致"
+  },
+  {
+   "id": "WS-357-J03",
+   "verdict": "pass",
+   "location": "管理系统优化项目进度汇总表.csv 第2行",
+   "reason": "PROJ-001行含启动会2024-02-04、方案评审2024-03-17、上线部署2024-04-17三个节点"
+  },
+  {
+   "id": "WS-357-J04",
+   "verdict": "pass",
+   "location": "管理系统优化项目进度汇总表.csv 第3行",
+   "reason": "PROJ-002行含启动会2024-02-10、方案评审2024-03-13、上线部署2024-04-15三个节点"
+  },
+  {
+   "id": "WS-357-J05",
+   "verdict": "pass",
+   "location": "管理系统优化项目进度汇总表.csv 第2-6行",
+   "reason": "五个项目按PROJ-001至PROJ-005顺序排列"
+  },
+  {
+   "id": "WS-357-J08",
+   "verdict": "fail",
+   "location": "管理系统优化项目进度汇总表.csv 全文",
+   "reason": "表格仅含表头和5行项目数据，无总计行，也无总预算1059130元"
+  },
+  {
+   "id": "WS-357-J09",
+   "verdict": "pass",
+   "location": "管理系统优化项目进度汇总表.csv 第1行表头",
+   "reason": "包含项目编号、项目名称、项目负责人、项目预算（元）、当前进度（%）、总工期（天）及三个里程碑日期列，覆盖要求的7类信息"
+  },
+  {
+   "id": "WS-357-J11",
+   "verdict": "pass",
+   "location": "管理系统优化项目进度汇总表.csv 第2-6行预算列",
+   "reason": "预算列为203819、214993等纯数字，已去除¥符号"
+  }
+ ]
+}

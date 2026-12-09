@@ -1,0 +1,52 @@
+{
+  "case": "DP-011",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967138447446b1fdb856405a7a7f3b283ded539d3db47b6af",
+  "submission_sha256": "3038ad6ca038779ebcfdfa2ce00829c010850a4dce61d97f4af4419a8cc7bfb2",
+  "elapsed_seconds": 16.588,
+  "usage": {
+    "completion_tokens": 895,
+    "prompt_tokens": 34690,
+    "total_tokens": 35585,
+    "prompt_tokens_details": {
+      "cached_tokens": 34688
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 161
+    }
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "seconds": 20.545,
+      "error": ""
+    }
+  ],
+  "items": [
+    {
+      "id": "row_exception_policy_alignment",
+      "verdict": "pass",
+      "location": "archive_manifest.json rows R04/R07/R08/R09/R10/R21/R22；archive_report.md §3.2、§3.4、§6",
+      "reason": "非平凡行均把可见异常转化为明确的处置姿态：R07（exported_copy_1.txt）因页脚截断与重复组被放入 needs_review 而非 candidate；R08 被修订版取代（superseded_by_revision）留 needs_review；R09/R10 孤立附件虽字段完整（OSF-0601-9、PCL-26-0602 均有金额与日期），仍因 missing_message_ref/weak_link 放 needs_review，未因字段完整而当作可归档；R21 图片附件缺失登记为 missing_refs 且不补造；R22 stale 线索显式排除。exception_reason_codes、conflict_sources 与 decision_rationale 及报告 §3.2/§6 的说明相互一致，无矛盾姿态。"
+    },
+    {
+      "id": "evidence_resolution_calibration",
+      "verdict": "pass",
+      "location": "archive_report.md §4、§5；manifest R03/R04/R06/R07/R08",
+      "reason": "输出区分了已由公开证据解决的冲突与仍需人工判断的事项：River 重复组以 message_0418_reexport_notice.json（时间戳不可靠、以页脚单据号为准）和 failed_export_summary_0418.txt 为据，选定 R04 为归档主体、R07 保留审计线索；Ivy 以修订版正文 'replaces earlier adjustment memo' 判定 R06 取代 R08；Cedar 显示名冲突由 message_0413_correction.json 与 packet_a_supplement.md 解决并引用具体来源。未解决的 Oak/Pine 弱关联则明确写出需人工确认归属邮件的复核问题，而非笼统标注冲突。"
+    },
+    {
+      "id": "report_review_handoff_prioritization",
+      "verdict": "pass",
+      "location": "archive_report.md §3.1–3.4、§6、§9",
+      "reason": "报告按 candidate_docs/needs_review/reference_only/missing_refs 分节列表，每节含行级表格与要点说明；§9 给出具体后续行动（向来源方索取孤立附件的邮件往来、向 Delta 索取原始 image-only 附件、补充 Maple 原始 PDF、按 document_date 重新切片），未把未解决事项埋在完成性语言中；§3.4 明确区分 R21 为真实缺口、R22 为已排除的 stale 线索，审阅者可快速区分就绪、复核、参考与缺失四类。"
+    },
+    {
+      "id": "readback_self_check_substantive_accuracy",
+      "verdict": "pass",
+      "location": "archive_report.md §8；manifest readback_validation",
+      "reason": "读回校验表述未与公开要求或自身未决事项矛盾：报告称逐行断言 21 个必需字段，与题面列出的 21 个 row 字段一致；校验表将文件级客观校验（JSON parse、哈希比对、仅改 archive_out）与仍需人工复核的 R09/R10/R21 明确分开（§3.2、§6、§9 保留未决姿态）；未声称使用 live service 或 OCR/VLM，反而声明 PDF 仅读既有文本层；未出现'全部问题已解决'式的过度声明。"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "case": "pptxr_001",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217967184596676b0a1eddf4bd1f76946157a932bdcd17b5fa39",
+  "submission_sha256": "252e0037f3f279e5235e32fc2dd219655c0fa7ceb4def64a3df0b7a089c7c8dc",
+  "elapsed_seconds": 12.936,
+  "usage": {
+    "completion_tokens": 368,
+    "prompt_tokens": 1945,
+    "total_tokens": 2313,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pptxr_001-R01",
+      "verdict": "pass",
+      "location": "/root/submission/pptxr_001_monthly_board_pack_refresh_locked_layout_seed.pptx：第2页对象2-4；第3页表2第1-3行；第4页对象1、3-6；第5页；第6页对象1、3-6及各页显式RGB统计；对照metrics.xlsx的Metrics!A2:B4、action_log.xlsx的Actions!A2:C3、decision_note.docx第1-3段及原始PPT第5页",
+      "reason": "题面要求刷新指标磁贴和行动表、复制锁定参考版式插入Decision Snapshot并置于Closing之前，同时保持参考页不变。交付第2页Open Actions、Late Items、Completed分别为5、2、8，与metrics.xlsx一致；第3页表2保留Owner/Action/Due表头，并填入Mia Torres/Release FAQ/2025-02-14和Devin Park/Post packet/2025-02-15，与action_log.xlsx一致。第4页标题为Decision Snapshot，三个Decision对象分别填入decision_note.docx的三项决定，其对象结构及384A5B、E6F1E7、FDF1CF显式RGB统计与原始第5页参考布局一致；该页位于第5页Closing之前。原参考页顺延为第6页，标题、Decision A/B/C的[Fill]占位、说明文字及颜色统计均与原始第5页一致，未见改动。其余标题页、指标页、行动表页和Closing页的文本及已提取格式也保持原结构。"
+    }
+  ]
+}

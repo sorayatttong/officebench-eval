@@ -1,0 +1,28 @@
+{
+  "case": "ppt_010",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718285790265c448ee6909a398288d07ae906a66be9e167",
+  "submission_sha256": "7aac7f77f2f8fed4fef0a39e9796bcc81aca699d7c99cfbc939d47287cac5377",
+  "elapsed_seconds": 8.604,
+  "usage": {
+    "completion_tokens": 204,
+    "prompt_tokens": 1385,
+    "total_tokens": 1589,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "ppt_010-R01",
+      "verdict": "evidence_error",
+      "location": "交付文件 /root/submission/ppt_010_style_consistency_seed.pptx 第1—3页对象1—2及各页显式RGB统计；原始文件同名PPTX第1—3页",
+      "reason": "题面要求统一全稿的标题、正文和卡片外观。交付件三页的显式RGB已统一为{'B4B4B4': 2, '141414': 2, 'FFFFFF': 1, 'FAF0D2': 1}，可支持颜色趋于一致；但现有提取仅有各页两个对象的文本和颜色计数，没有标题、正文的字体、字号、对齐方式，也没有卡片填充、边框等完整外观属性，无法确认题面要求的整体样式一致性是否落实。需补充交付件三页各对象的字体、字号、对齐及卡片样式信息。"
+    }
+  ]
+}

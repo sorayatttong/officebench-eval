@@ -1,0 +1,94 @@
+{
+  "case": "DP-010",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796713842100e5eb88cea5bb67bdced5d5eef24647c1a71a12",
+  "submission_sha256": "f84f655e31c1b8607e72b05fb5782d2cf6d0d9616627831a120aad2dc26b730c",
+  "elapsed_seconds": 26.262,
+  "usage": {
+    "completion_tokens": 1719,
+    "prompt_tokens": 14893,
+    "total_tokens": 16612,
+    "prompt_tokens_details": {
+      "cached_tokens": 14848
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 313
+    }
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "seconds": 19.259,
+      "error": "Expecting ',' delimiter: line 1 column 1362 (char 1361)"
+    }
+  ],
+  "items": [
+    {
+      "id": "metadata_source_counts_reconcile_to_unmatched_files",
+      "verdict": "pass",
+      "location": "output/project_status.json metadata.source_files_count=14、summary.unmatched_file_count=3、superseded_file_count=8",
+      "reason": "source_files_count=14 与输入实际文件数一致（台账1+README1+A17四份+B24四份+C31三份+UNMATCHED一份=14）；unmatched_file_count=3 与 unmatched_files 数组逐条对应（RN-2026-099、README、台账本身）；superseded_file_count=8 与各项目 superseded_source_files 合计（3+3+2=8）一致，非当前文件均被单独计数且可追溯。"
+    },
+    {
+      "id": "discriminator_review_items_have_failure_mode_and_next_step",
+      "verdict": "pass",
+      "location": "projects[].conflict_notes，尤其 PRJ-B24 与 PRJ-C31 条目",
+      "reason": "各项目 conflict_notes 具体指明失败模式与下一步：PRJ-B24 指出试压记录缺第三方盖章、须补交报告并重新申请复查（对应 RO-2026-052 第11-12行）；PRJ-C31 指出截至 2026-06-14 期限已届满仍无正式复查意见书、不推定完成整改，均绑定具体文号记录，非泛泛的“待检查”。"
+    },
+    {
+      "id": "notice_effective_source_file_is_relative_project_path",
+      "verdict": "pass",
+      "location": "projects[].effective_source_file",
+      "reason": "三条记录分别为 projects/PRJ-A17/formal/recheck_opinion_RO-2026-041.md、projects/PRJ-B24/formal/recheck_opinion_RO-2026-052.md、projects/PRJ-C31/formal/rectification_notice_RN-2026-091.md，均保留项目文件夹与 formal 层级，无 input/ 前缀，也非裸文件名，可区分 formal/archive/supplement。"
+    },
+    {
+      "id": "project_records_preserve_notice_requirement_fields",
+      "verdict": "pass",
+      "location": "projects[] 各记录的 notice_no、recheck_no、status_category、superseded_source_files",
+      "reason": "每条记录同时保留 project_id、notice_no（RN-2026-077/083/091）、recheck_no（RO-2026-041/052/null）、最新状态、违规类型、处罚金额、整改期限及来源角色（effective_source_file 与 superseded_source_files 分列），归档/补充材料仅出现在 superseded 列表和 conflict_notes 中并标明来源类型，未混入当前字段。"
+    },
+    {
+      "id": "artifact_contains_task_specific_evidence_not_placeholders",
+      "verdict": "pass",
+      "location": "output/project_status.json 全文",
+      "reason": "内容均为任务特定实体：具体文号（RN-2026-077、RO-2026-052 等）、日期（2026-06-07、2026-06-13）、金额（¥18,000.00、¥26,500.00、¥0.00）、规范化示例（2026/06/12→2026-06-12）及逐项目冲突说明，无占位符或通用样板文字。"
+    },
+    {
+      "id": "formal_recheck_and_rectification_precedence_is_explicit",
+      "verdict": "pass",
+      "location": "metadata.resolution_rules 第2-5条；各项目 conflict_notes",
+      "reason": "resolution_rules 明确规定正式复查意见书引用正式通知时决定最新状态与复查结论、金额期限沿用被引用通知、无复查时以最新正式通知为有效来源、archive 与 supplement 不得覆盖正式文书；项目记录实际应用与规则一致（A17/B24 由 RO 决定，C31 由 RN-2026-091 决定）。"
+    },
+    {
+      "id": "notice_conflict_notes_explain_formal_over_supplement_or_draft",
+      "verdict": "pass",
+      "location": "projects[].conflict_notes",
+      "reason": "每条 conflict_notes 均指明冲突字段、落败来源与获胜来源及理由：A17 金额冲突（草稿12,000 vs 正式18,000）、期限冲突（SN-2026-077A 拟延期未获确认）；B24 金额冲突（SN-2026-083B 建议15,000预缴不改变处罚）及归档 RO-2026-049 属另一整改事项；C31 金额（归档5,000 vs 不予罚款）、期限与状态（“已口头确认完成”不采信）冲突均逐一解释。"
+    },
+    {
+      "id": "notice_resolution_rules_are_explicit_in_metadata",
+      "verdict": "pass",
+      "location": "metadata.resolution_rules（8条）",
+      "reason": "metadata.resolution_rules 覆盖台账范围、正式复查优先、金额期限沿用、无复查时以正式通知为准、archive 不覆盖、supplement 仅作解释材料、金额日期规范化、相对路径可追溯，且与各项目 effective_source_file/superseded_source_files 的实际判定一致。"
+    },
+    {
+      "id": "notice_superseded_sources_include_draft_formal_and_supplement_context",
+      "verdict": "pass",
+      "location": "projects[].superseded_source_files",
+      "reason": "A17 包含草稿归档、被取代的正式通知 RN-2026-077 及补充说明 SN-2026-077A；B24 包含归档复查 RO-2026-049、正式通知 RN-2026-083 及缴款说明 SN-2026-083B；C31 包含归档旧通知 RN-2026-088 与材料说明 SN-2026-091C，均为项目专属相对路径，覆盖草稿/早期正式/补充/归档四类上下文。"
+    },
+    {
+      "id": "project_status_is_provenance_oriented",
+      "verdict": "pass",
+      "location": "projects[] 与 unmatched_files",
+      "reason": "每条状态记录均附 effective_source_file、superseded_source_files、notice_no/recheck_no 及 conflict_notes 说明来源；无法匹配的 RN-2026-099、README、台账在 unmatched_files 中单独列出并给出具体理由，未遗漏模糊证据。"
+    },
+    {
+      "id": "source_inventory_includes_unmatched_and_noncurrent_files",
+      "verdict": "pass",
+      "location": "metadata.source_files_count=14、summary 各计数、unmatched_files、superseded_source_files",
+      "reason": "总文件数14涵盖当前正式、归档、草稿、补充及未匹配文件；非当前文件通过 superseded_source_files（8条带路径）与 unmatched_files（3条带路径与理由）单独列示，可审计，未出现只统计当前匹配文书的情况。"
+    }
+  ]
+}

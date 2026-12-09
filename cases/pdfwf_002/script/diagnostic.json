@@ -1,0 +1,18 @@
+{
+  "id": "pdfwf_002",
+  "group": "docops",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/pdfwf_002_audit_brief_theme_and_summary_seed.pdf": "a9d5a91e1862ada83bcc1ddeb7f734b24f726872ebf7292a39d829f2333a3b7c"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 0,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 3.306
+}

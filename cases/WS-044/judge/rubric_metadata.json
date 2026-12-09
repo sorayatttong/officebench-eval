@@ -1,0 +1,44 @@
+{
+ "role": "native_artifact_only",
+ "rubrics": [
+  {
+   "id": "WS-044-J01",
+   "check": "输出目录中是否存在名为DevTask_Dashboard.html的HTML文件？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-044-J11",
+   "check": "HTML看板是否包含标题为“📋 任务概览 - 优先级分布”的模块并使用环形图展示？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-044-J12",
+   "check": "HTML看板是否包含标题为“👥 人员分配统计”的模块并使用柱状图展示？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-044-J13",
+   "check": "HTML看板是否包含标题为“💻 技术栈分布”的模块并使用横向柱状图展示？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-044-J14",
+   "check": "HTML看板是否使用Chart.js 4.4.0库实现数据可视化？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-044-J15",
+   "check": "HTML看板是否同时包含优先级、人员、技术栈、风险、复杂度这5个图表？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-044-J16",
+   "check": "HTML看板时间轴中的任务是否按开发开始日期升序排列？",
+   "category": "结果评估"
+  }
+ ],
+ "clipped": [
+  "DevTask_Dashboard.html",
+  "combined_tasks.json"
+ ]
+}

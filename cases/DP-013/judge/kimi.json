@@ -1,0 +1,118 @@
+{
+  "case": "DP-013",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796713826470d20024ba460e1490da41fba16304e610985085",
+  "submission_sha256": "b915e614d80043f20193cf8a847c7a1197ef711a034c1374ed18b7c72fd97471",
+  "elapsed_seconds": 79.099,
+  "usage": {
+    "completion_tokens": 2524,
+    "prompt_tokens": 16435,
+    "total_tokens": 18959,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "discriminator_hard_rule_counts_are_explainable",
+      "verdict": "evidence_error",
+      "location": "output/research_factor_extract.xlsx 三个工作表；output/research_factor_extract.json 的 citation_map、supersession_log、extraction_scope",
+      "reason": "交付中可见5条因子、6条研究观点和4条风险披露，但没有总数、分子、分母、比率或待复核数量等汇总计数。现有 supersession_log 能解释部分修订范围，不能证明缺失字段可见性、未解决观察项等全部硬规则计数逻辑；由于交付未提供计数汇总，无法按可见计数证据判定通过或直接判错。"
+    },
+    {
+      "id": "expanded_reader_can_locate_high_risk_or_important_items",
+      "verdict": "pass",
+      "location": "output/research_factor_extract.xlsx 的 factor_mentions!K3、K6 与 risk_disclosures!A2:F5；output/research_factor_extract.json 的 supersession_log",
+      "reason": "风险记录集中在独立 risk_disclosures 表，可按 risk_id、主体和 risk_type 定位；两项晚间因子修订在 superseded_source 中有明确标记，JSON 另以 supersession_log 按主体和 factor/risk scope 汇总三项覆盖关系。重要或需关注记录不仅靠文字强调，还关联了来源文件、表/章节及 M-T1-R1、M-T1-R4、R2 等证据锚点。"
+    },
+    {
+      "id": "expanded_scope_boundary_for_excluded_records_visible",
+      "verdict": "pass",
+      "location": "output/research_factor_extract.json 的 extraction_scope.excluded_sections；对照 input/research_report_morning.pdf 第4页及 input/research_report_evening.html 的 aside、related-news、footer",
+      "reason": "excluded_sections 明确列出早间附录页、晚间 footer、相关阅读和 aside「早间摘要摘录」，分别说明其属于说明/免责、平台页脚、泛化提示或历史口径引述，并注明未抽取或未作为独立证据。排除类别、来源和理由均可见，且这些记录没有混入最终风险或因子行。"
+    },
+    {
+      "id": "expanded_scope_exclusions_are_justified",
+      "verdict": "pass",
+      "location": "output/research_factor_extract.json 的 extraction_scope.excluded_sections；input/methodology_note.md 第14-16行",
+      "reason": "排除理由按来源类别具体给出：早间附录为说明性与免责类内容，晚间 footer 为平台页脚与免责内容，相关阅读为泛化提示，aside 为历史口径引述。该分类与口径说明要求不抽评级说明、免责声明、footer、相关阅读泛化提示一致，不是仅靠省略来暗示排除。"
+    },
+    {
+      "id": "critical_blank_or_na_fields_are_explained",
+      "verdict": "pass",
+      "location": "output/research_factor_extract.xlsx 的 research_points!A1:J7、factor_mentions!A1:K6、risk_disclosures!A1:F5",
+      "reason": "可见因子行的 factor_id、factor_name、direction、horizon、evidence_text、effective_source_time、source_document、section_or_table 均已填写；仅未发生修订的行留空 superseded_source，包括 research_points 第4-5行及 factor_mentions 第2、4-5行。结合已填写修订行的覆盖链，这些空白表示无被替换来源，不构成未解释的关键抽取字段缺失，也没有空白因子行被作为异常或干净结果混列。"
+    },
+    {
+      "id": "artifact_contains_task_specific_evidence_not_placeholders",
+      "verdict": "pass",
+      "location": "output/research_factor_extract.xlsx 的 research_points!A2:J7、factor_mentions!A2:K6、risk_disclosures!A2:F5；output/research_factor_extract.json 的 supersession_log",
+      "reason": "交付包含星河电子、云澜设备、海柏材料等具体主体，F_INVENTORY、F_ORDER_VIS 等因子，2026-04-18 08:35/19:45 时间，以及 M-T1-R1 至 M-T1-R4、表1、表A 等来源标识。证据文本、修订说明和排除原因均为本资料包的具体内容，不是表头、占位符或通用套话。"
+    },
+    {
+      "id": "artifacts_are_factor_extraction_deliverables",
+      "verdict": "pass",
+      "location": "output/research_factor_extract.xlsx 全部三个工作表；output/research_factor_extract.json 的 citation_map、supersession_log、extraction_scope",
+      "reason": "工作簿按 research_points、factor_mentions、risk_disclosures 组织结构化抽取记录，并含来源文件、章节/表格、方向、期限和覆盖来源字段。JSON 提供与行 ID、字段对应的 citation_map，以及修订日志和抽取范围元数据，二者均属于研究因子表抽取交付，而非单纯叙述文本。"
+    },
+    {
+      "id": "detail_summary_semantic_consistency",
+      "verdict": "pass",
+      "location": "output/research_factor_extract.json 的 supersession_log、extraction_scope；output/research_factor_extract.xlsx 的 factor_mentions!A2:K6、research_points!A2:J7、risk_disclosures!A2:F5",
+      "reason": "supersession_log 的三项范围与明细一致：C001 的 F_ORDER_VIS 期限由1-2Q改为2Q，C003 的 F_RAW_MATERIAL 方向由负向改为neutral，C002 的 capex 风险采用晚间表述；最终风险表也只保留晚间 RK-03。extraction_scope 列出的四份来源和早晚纳入章节均能在明细来源字段中找到对应，未见相互矛盾的范围或状态结论。"
+    },
+    {
+      "id": "discriminator_opus_style_row_level_trace",
+      "verdict": "pass",
+      "location": "output/research_factor_extract.xlsx 的 factor_mentions!G2:K6、research_points!G2:J7、risk_disclosures!D2:F5；output/research_factor_extract.json 的 citation_map",
+      "reason": "每条因子行有 factor_row_id、证据文本、来源文件和表1/表A位置，修订行另列早间证据编号；研究观点以 RP-AM/RP-PM 区分早晚并保留 P3、M-T1-R4 等锚点，风险行保留来源和“三、风险提示”。JSON citation_map 进一步按 sheet、row_id、field_name 提供字段级 source_document、section_or_table、snippet_anchor，可定位单个材料行而非只有全局来源。"
+    },
+    {
+      "id": "discriminator_record_identity_survives_transformation",
+      "verdict": "pass",
+      "location": "output/research_factor_extract.xlsx 的 factor_mentions!A2:K6；output/research_factor_extract.json 的 citation_map 与 supersession_log；input/company_industry_dictionary.xlsx 的 companies 表",
+      "reason": "原始主体别名和代码被归一为 C001-C003 后，证据文本仍保留 SYN-014、云澜设备、海柏材料集团及 M-T1-R1/R4 等原始标识；输出 FM-01至FM-05、RP-AM/RP-PM、RK-01至RK-04 又通过 citation_map 与字典、schema、早晚来源相连。因而可抽查归一、早晚替换和风险改写前后的记录身份，未出现最终行无法连接来源的情况。"
+    },
+    {
+      "id": "discriminator_stronger_output_preserves_intermediate_state",
+      "verdict": "pass",
+      "location": "output/research_factor_extract.xlsx 的 research_points!A2:J7、factor_mentions!A2:K6；output/research_factor_extract.json 的 supersession_log 和 extraction_scope.excluded_sections",
+      "reason": "交付同时保留早间 RP-AM 行与晚间 RP-PM 行，并在修订观点中写明原期限/方向及新值；factor_mentions 的最终晚间行通过 superseded_source 保存早间表1和证据编号。supersession_log 再明确“1-2Q -> 2Q”“negative -> neutral”及风险文本替换，excluded_sections 保存未纳入内容的中间处理状态，因此不是只给最终标签。"
+    },
+    {
+      "id": "edge_case_decision_basis_is_specific",
+      "verdict": "pass",
+      "location": "output/research_factor_extract.xlsx 的 research_points!G5、factor_mentions!K3、K6；output/research_factor_extract.json 的 supersession_log、extraction_scope.excluded_sections",
+      "reason": "云澜设备早间盈利质量被保留为背景而非费用率替代字段，研究观点第5行和 FM-04 证据文本均给出具体边界说明；两项因子覆盖列明早间表1、证据编号及被改字段。附录、footer、相关阅读、历史摘录的排除也分别给出内容性质和处理方式，没有仅用“其他/待复核”等泛化标签，亦未见把有歧义记录当作无保留干净结果。"
+    },
+    {
+      "id": "research_factor_mentions_have_direction_horizon_evidence_triplet",
+      "verdict": "pass",
+      "location": "output/research_factor_extract.xlsx 的 factor_mentions!A2:K6；input/factor_schema.json 的 factor_codebook",
+      "reason": "FM-01至FM-05 每行均同时填写 factor_id、规范 factor_name、direction、horizon、evidence_text、effective_source_time、source_document 和 section_or_table。方向均显式为 negative、positive 或 neutral；期限1Q、2Q、FY2026H2、FY2026均属于相应 schema 枚举，证据文本还保留表1/表A、主体、因子短语及证据编号，不需只从叙述反推。"
+    },
+    {
+      "id": "research_superseded_source_keeps_prior_table_anchor",
+      "verdict": "pass",
+      "location": "output/research_factor_extract.xlsx 的 factor_mentions!K3、K6 与 research_points!J2:J3、J6:J7；output/research_factor_extract.json 的 supersession_log",
+      "reason": "FM-02 的 superseded_source 指向 research_report_morning.pdf 表1：因子暴露摘要 M-T1-R1，并注明原期限1-2Q；FM-05 指向同一表1的 M-T1-R4 及原负向口径。相关早晚研究观点也保留晚间/早间文件、表A或核心观点 P3 等位置。未修订因子行 FM-01、FM-03、FM-04 的该字段为空，没有虚构修订关系。"
+    },
+    {
+      "id": "discriminator_no_silent_default_for_failed_fields",
+      "verdict": "pass",
+      "location": "output/research_factor_extract.xlsx 的 research_points!J2:J7、factor_mentions!K2:K6；output/research_factor_extract.json 的 supersession_log",
+      "reason": "可见决策字段没有以0、默认方向或默认期限掩盖缺失：五条因子均明确填写方向和期限，来源及表位置完整。superseded_source 只在有实际晚间覆盖的 RP-AM-01、RP-PM-01、RP-AM-03、RP-PM-03、FM-02、FM-05 中填写，并说明替换证据；其余可见行留空且没有对应修订证据，符合未发生覆盖的语义，不属于影响决策的静默默认值。"
+    },
+    {
+      "id": "expanded_json_metadata_matches_records",
+      "verdict": "pass",
+      "location": "output/research_factor_extract.json 的 extraction_scope.source_documents、included_sections、excluded_sections、supersession_log；output/research_factor_extract.xlsx 三个工作表",
+      "reason": "source_documents 列出早间PDF、晚间HTML、字典和schema，与明细引用及 methodology_note.md 作为口径依据的角色不冲突；included_sections 与各行 source_document、section_or_table 相符，excluded_sections 中的附录、footer、相关阅读、aside 均未混入最终记录。supersession_log 的三项主体、scope 和替换关系也能与 FM-02、FM-05、RK-03 等明细核对，未提供无法对账的虚假计数或额外来源范围。"
+    }
+  ]
+}

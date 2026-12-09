@@ -1,0 +1,28 @@
+{
+  "case": "pdf_001",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718244747d2dce40f454d7265773595afb8337763ad6f39",
+  "submission_sha256": "5421871d44949fc9e4534a15b64859455c5df7752c16e1b7dc3f849277e3932b",
+  "elapsed_seconds": 5.913,
+  "usage": {
+    "completion_tokens": 209,
+    "prompt_tokens": 1531,
+    "total_tokens": 1740,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pdf_001-R01",
+      "verdict": "pass",
+      "location": "/root/submission/final_answer.txt 第1-6行；对照 pdf_001_vendor_quote_extraction_seed.pdf 第1页 Field/Value 表及 Package/Amount 表",
+      "reason": "交付物严格使用题面要求的6行模板且仅含提取结果：第1行 Vendor 为 Polar Mechanical Services Ltd.，第2行 Quote Ref 为 Q-7741-R2，第3行 Quoted Total Including Options 为 $54,400，第4行 Delivery Window 为 First batch ships no later than 28 May 2026，第5行 Warranty Term 为 18 months from site acceptance，第6行 Project Contact Email 为 elena.brooks@polar-ms.example；各项均与PDF第1页对应字段一致，含选项总价未受侧注干扰，未遗漏或增添要求外内容。"
+    }
+  ]
+}

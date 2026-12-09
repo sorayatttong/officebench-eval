@@ -1,0 +1,58 @@
+{
+  "case": "DP-002",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967137133125fbc2824c96fe07bca989dad8a4db3a0e139bf",
+  "submission_sha256": "1cb2098ce074d115b05007cf2c6ca74cb0e2d37f36c3a37cce338fdc5b59a2e6",
+  "elapsed_seconds": 16.465,
+  "usage": {
+    "completion_tokens": 1039,
+    "prompt_tokens": 23236,
+    "total_tokens": 24275,
+    "prompt_tokens_details": {
+      "cached_tokens": 23232
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 155
+    }
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "seconds": 17.044,
+      "error": ""
+    }
+  ],
+  "items": [
+    {
+      "id": "triangulation_clarity_across_visible_artifacts",
+      "verdict": "pass",
+      "location": "validation_report.md 第3节 Claim-to-evidence matrix（C-01~C-24）、第4节 F-01~F-09",
+      "reason": "报告将关键结论明确连接到多个可见工件族：如 C-10/F-01 同时引用 openapi.yaml 的 getRunnerHealth security、behavior_matrix.json 的 requiredScopes 与 caseId runner-health-missing-scope、runner_403_missing_scope.json、CHANGELOG.md:7 与 auth_and_permissions.md:28；F-02/F-03 交叉 schema、response 样例、config、test log 与 smoke transcript，并说明 test log 只归因 job_id 而漏掉 timeout 的关系逻辑。第5节明确区分 setup blocker 与产品问题，第2.3节说明方法与次要来源（test report 为 secondary），满足三角验证清晰度要求。"
+    },
+    {
+      "id": "recommendation_actionability_grounded_in_visible_evidence",
+      "verdict": "pass",
+      "location": "validation_report.md 第7节 R-01~R-10",
+      "reason": "每条建议均指明受影响工件（如 docs/runners_api.md#runner-health、examples/quickstart.ts、mock_api/schemas/runner.schema.json）、具体改动（job_id→jobId、960→120、移除 anchor 键）及验证角度（R-06 要求对 CreateJobRequest 与 bodyRef 做 schema 校验）。R-07/R-09 对证据不足项（tests/ 缺失、0.9 版本归属）保留为需补证据的后续动作，未引入报告证据之外的修复目标。"
+    },
+    {
+      "id": "triage_consistency_and_handoff_clarity",
+      "verdict": "pass",
+      "location": "validation_report.md 第1节 tally、第4节 F-01~F-09、第5节 SB-01~SB-05、第7节、第8节 Q-01~Q-08",
+      "reason": "分类标签（product/documentation issue、example issue、security/auth boundary note、setup/environment blocker、non-issue、unresolved question）在各节保持稳定：F-01 在摘要、findings、security notes、R-01 中均为同一 auth 文档缺陷；SB-01~SB-05 明确标注为 setup 或 non-issue 且声明不影响产品结论；建议通过 F-ID/Q-ID 显式交叉引用，R-07 明确 test_runner_health_docs_claim 未执行需重跑，F-08 明确转入 Q-04 而非断言为缺陷，分类交接清晰。"
+    },
+    {
+      "id": "unsupported_speculation_avoidance",
+      "verdict": "pass",
+      "location": "validation_report.md 第8节 Q-01~Q-08、F-08、第5节 SB 表、第6节第5-6条",
+      "reason": "报告对证据不足处均标注不确定：0.9 迁移版本因 CHANGELOG 无记录列为 Q-04；token vs tokenProfile 因无 SDK 源码列为 Q-01；EADDRINUSE 导致的 ERROR 明确不作为 runner-health 文档主张的通过或失败证据（第5节末段）；未声称任何 live 服务、真实凭证或外部行为，所有 URL 均声明按静态文本处理。非议题判定（如 SB-03 skipped transient test）均引用 setup_local_mock.md 与 config 的显式证据支持。"
+    },
+    {
+      "id": "unresolved_blocker_clarity",
+      "verdict": "pass",
+      "location": "validation_report.md 第8节 Q-01~Q-08、第5节 SB-01/SB-02",
+      "reason": "每个未决项说明受影响区域、证据为何不足及何种证据可解决：Q-01 指出需 SDK 类型定义或 API reference 才能确定构造参数名；Q-04 指出需覆盖 0.9–0.11 的 changelog；Q-05 指出需在端口空闲时重跑 test_runner_health_docs_claim；SB-02 说明 tests/ 缺失使 test report 不可复现并建议随包提供源码。未决项与确认缺陷（F 系列）及建议分列，不混淆。"
+    }
+  ]
+}

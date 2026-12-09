@@ -1,0 +1,28 @@
+{
+  "case": "E2-019",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718266183fba75098d9ee455dd9478ca57adcb3fde8b111",
+  "submission_sha256": "975a77dc4e8c9d8c7a3c3d3fa542e96b171c2457a3ebdcd49debccbc0b47e4e1",
+  "elapsed_seconds": 11.473,
+  "usage": {
+    "completion_tokens": 160,
+    "prompt_tokens": 25847,
+    "total_tokens": 26007,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 35
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-019-R01",
+      "verdict": "evidence_error",
+      "location": "edited.xlsx → Financial_Summary!B5",
+      "reason": "题面要求在原公式基础上除以1,000并保留对XBRL的引用；但提供的提取内容仅含单元格显示值，且材料被截断，未包含 Financial_Summary 工作表的公式文本（B5 的公式内容），无法核实是否为 =原公式/1000 且仍引用 XBRL 表。缺少交付件中 Financial_Summary!B5 的公式字符串证据。"
+    }
+  ]
+}

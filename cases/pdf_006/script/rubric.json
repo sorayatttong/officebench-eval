@@ -1,0 +1,35 @@
+{
+ "rule": {
+  "id": "pdf_006-V3-C01",
+  "question": "摘要是否写对签批延误的原因",
+  "artifact_refs": "源 PDF 第2页 Controllers at two regions；交付第1页 Management Summary 的审批段。",
+  "pass": "管理摘要将滞后的签批归因于送到了过期的审批人名单，而非两地财务控制人员检查拖延。",
+  "fail": "管理摘要颠倒原因、说签批按时或明确说未因过期名单而延迟。"
+ },
+ "script_boundary": "脚本查两页、占位和三类主题关键词；本点只查签批卡在哪个环节。",
+ "git_revision": "ccf7a751bc5c8a69c1cdd0400125d53455b33be3",
+ "scope_quote": "Replace the placeholder inside the blank `Management Summary` box on page 1 with a concise executive summary.",
+ "expected_script": {
+  "correct": "pass",
+  "semantic_mutant": "pass",
+  "equivalent": "pass",
+  "no_tagging": "fail"
+ },
+ "expected_judge": {
+  "correct": "pass",
+  "semantic_mutant": "fail"
+ },
+ "actor": "deepseek-v4-1-flash-261017",
+ "provenance": {
+  "officebench_formal_v3_controls.py": "dacfd9ca597de85382c985479b3690eb313eb4d26569b4f88a9531ea5ca26cf7",
+  "workbuddy_ark_runs/remaining376-dec06/pdf_006/run.json": "065633f53c01dd3bc2b38b3822447f29fc5e87234d183adc46ac76700c8a4e4e",
+  "workbuddy_ark_runs/remaining376-dec06/pdf_006/mount.json": "1000393ad3384358762e79a10a62d057295105fba9730da2519ac23306eb71bd",
+  "workbuddy_ark_runs/remaining376-dec06/pdf_006/submitted_prompt.txt": "40a4ce64de9e479cb662baa08488881620c655cf71b9bfdb630d8949322c76ea",
+  "workbuddy_ark_runs/remaining376-dec06/pdf_006/delta/submission/pdf_006_management_summary_generation_seed.pdf": "c2a44ade6183cd8b2249fe8f3c30c42f08a0f7d61c72f7613644e002b219b8b3",
+  "workbuddy_ark_runs/scoring-adjudication-v2/formal-v3-replay/pdf_006/fixtures/correct/pdf_006_management_summary_generation_seed.pdf": "ae570bfe64a2ddd5f501dfd9be948d5fbc13ab75e76dedf1e79a990d4be6c743",
+  "workbuddy_ark_runs/scoring-adjudication-v2/formal-v3-replay/pdf_006/fixtures/semantic_mutant/pdf_006_management_summary_generation_seed.pdf": "73d3ce5c21629971bbff677870362620d140510b4003203622455654bdc25f88",
+  "workbuddy_ark_runs/scoring-adjudication-v2/formal-v3-replay/pdf_006/fixtures/equivalent/pdf_006_management_summary_generation_seed.pdf": "32aca72a1765ad2b0d903daa2f0919e14cf6931bf6b49e359a51ff6e4e81a4f8",
+  "workbuddy_ark_runs/scoring-adjudication-v2/formal-v3-replay/pdf_006/fixtures/no_tagging/pdf_006_management_summary_generation_seed.pdf": "71ee084567af6a8fa2a149a1e6d5420fb404d97ce8a26e2d8124f412e5959d5e"
+ },
+ "freeze_sha256": "89c1121cda536ba28317b29cde6e2b2742fcc8015bb235af30312abb9575fe46"
+}

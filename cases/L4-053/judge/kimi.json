@@ -1,0 +1,28 @@
+{
+  "case": "L4-053",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718414549d5d07458a5ab4d80457611556e9a6a10d30313",
+  "submission_sha256": "4943d1cf36b9b50c4f4e8fbd7cbcc8061f65014bd7376f102be84becaf111f6b",
+  "elapsed_seconds": 12.496,
+  "usage": {
+    "completion_tokens": 309,
+    "prompt_tokens": 8360,
+    "total_tokens": 8669,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L4-053-R01",
+      "verdict": "fail",
+      "location": "交付文件 /root/submission/docops_v2_l4_053_pdf_xlsx_film_festival_screening_schedule_public_program.pdf 第1—2页；/root/submission/docops_v2_l4_053_pdf_xlsx_film_festival_screening_schedule_schedule_control.xlsx 的 Program、Control、Films、Venues、Accessibility、Summary、Private Notes 工作表",
+      "reason": "题面明确要求写入 /root/submission/public_screening_program.pdf 与 /root/submission/festival_schedule_control.xlsx，实际交付却是带长前缀的另外两个文件名，未按指定对象命名。排期本身基本符合材料：PDF第1页六场放映与Control!F5:F10一致，Glass Orchard在Mira Chen 13:00到场后安排，Harbor One的Q&A后间隔及Studio B间隔满足规则；PDF第2页有无障碍服务和Salt Room感官提示，公开内容未出现赞助商晚宴、酒店、评委冲突或绿room密码等私密细节。工作簿也保留了大量公式、Control条件格式及Private Notes隐藏私密页设计。但现有提取证据只显示单元格填充和条件格式，未显示任何原生Excel表、数据验证、打印区域、定义名称或工作表实际隐藏状态，无法确认这些明确要求已落实；结合确定的文件名错误，本项判为不通过。"
+    }
+  ]
+}

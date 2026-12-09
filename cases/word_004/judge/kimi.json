@@ -1,0 +1,28 @@
+{
+  "case": "word_004",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718297643fe72bfc0272752ca5305ae414c6616a32c0c70",
+  "submission_sha256": "e5ad8ee514c1edae14e3863410e89fb4c222801e4aef3fd1a228144b2b48f6b6",
+  "elapsed_seconds": 6.998,
+  "usage": {
+    "completion_tokens": 237,
+    "prompt_tokens": 1395,
+    "total_tokens": 1632,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "word_004-R01",
+      "verdict": "evidence_error",
+      "location": "交付文件 /root/submission/word_004_transcript_style_consistency_seed.docx 第1—12段（与原始材料同名源文件第1—12段对照）；现有提取仅覆盖文本内容",
+      "reason": "题面明确要求“standardizing heading appearance and body-text formatting across all transcript sections, including paragraph-level indentation/spacing for the transcript body”，并期望“consistent run-level and paragraph-level styling”。交付文本已将第4段改为“Session 2”、第6段改为“Session 3”、第8段改为“Session 4”，其余可见文字与原材料一致，但这只能证明部分标题文字被统一，不能证明标题外观、正文字体等 run-level 样式以及正文缩进、段前段后间距和行距等 paragraph-level 样式已在所有 transcript sections 中统一。当前没有各段的样式名、字体/字号/加粗等运行属性及缩进/间距属性，无法按指定评分点判定这些核心要求是否落实，故证据不足。"
+    }
+  ]
+}

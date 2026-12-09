@@ -1,0 +1,28 @@
+{
+  "case": "pdfwf_005",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "02179671843873529a69b00e37f9b7feeeb938de1ddf732e939f9",
+  "submission_sha256": "cb7479cfdd7738072a03ab1f8a07084f297798e8b7108b319fe19e635c31281f",
+  "elapsed_seconds": 5.318,
+  "usage": {
+    "completion_tokens": 190,
+    "prompt_tokens": 1000,
+    "total_tokens": 1190,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pdfwf_005-R01",
+      "verdict": "evidence_error",
+      "location": "交付文件 /root/submission/pdfwf_005_closeout_binder_page_labels_and_bookmarks_seed.pdf 第1—6页；书签核查范围为该 PDF 的书签/大纲结构，当前提取材料未覆盖",
+      "reason": "题面要求删除可见的“Draft:”前缀、删除 Obsolete Divider 页、按 Cover、Meeting Log、Binder Index、Approved Exhibit、Appendix A、Appendix B 排序，并为每个现存页面添加书签。交付文本显示第1—6页标题及顺序正确，正文保留，未见“Draft:”前缀或 Obsolete Divider 页；但当前证据仅为页面文本，未提供 PDF 书签/大纲信息，无法确认六个页面是否均已添加书签，因此不能判定全部明确要求已落实。"
+    }
+  ]
+}

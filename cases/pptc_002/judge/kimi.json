@@ -1,0 +1,28 @@
+{
+ "case": "pptc_002",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "021796716203372cd2cfaf2275915feb63370f28ffb18cb1f866c",
+ "submission_sha256": "1b57d56a340c33d470f1a0d5b9676e45fa1b9f35d82af59ea0971f278b178da6",
+ "elapsed_seconds": 4.932,
+ "usage": {
+  "completion_tokens": 209,
+  "prompt_tokens": 1411,
+  "total_tokens": 1620,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "pptc_002-J01",
+   "verdict": "pass",
+   "location": "交付件 /root/submission/pptc_002_reorder_storyline_and_add_exec_summary_seed.pptx 第1页对象2（Executive Summary），对照第2页对象2（Root Cause）与第3页对象2（Implementation Plan）",
+   "reason": "题面要求执行摘要为 grounded summary，且评分点要求概括后文确有的重点、相同口径下无冲突。第1页三条摘要分别为“Vendor: Lead time extended by two weeks.”、“Inspection: Backlog grew after repeat holds.”、“Staffing: Recovery shifted to weekend crew.”；前两条分别对应第2页“Vendor lead time extended by two weeks.”和“Inspection backlog grew after repeat holds.”，第三条对应第3页“Shift cable-tray recovery to weekend crew.”。摘要并非只重述标题，未提前承诺后文未支持的结论，也未发现口径冲突。"
+  }
+ ]
+}

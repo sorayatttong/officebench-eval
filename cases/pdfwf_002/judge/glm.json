@@ -1,0 +1,28 @@
+{
+  "case": "pdfwf_002",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "02179671851793364679ac7d60129ae9e4930c44bc9a1c488a958",
+  "submission_sha256": "7b3c98331e0f3a2adf7160f9bfc2870d7fdfb8a648de713a5bc63e6e449f7fad",
+  "elapsed_seconds": 5.787,
+  "usage": {
+    "completion_tokens": 197,
+    "prompt_tokens": 967,
+    "total_tokens": 1164,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 45
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pdfwf_002-R01",
+      "verdict": "fail",
+      "location": "/root/submission/pdfwf_002_audit_brief_theme_and_summary_seed.pdf 第1页（Reference）至第5页（Appendix）",
+      "reason": "题面要求将活页恢复为 Cover、Audit Brief、Callouts、Appendix、Reference 的顺序，但交付件第1页仍为 Reference，Appendix 位于第5页末尾，页面顺序未按要求恢复（Reference 应移至最后）。Draft: 前缀已移除、第6页废弃摘要页已删除，但结构修复未完成；此外提取内容中无书签信息，无法确认已为每个活页添加书签。"
+    }
+  ]
+}

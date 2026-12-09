@@ -1,0 +1,50 @@
+{
+ "id": "excelc_003",
+ "scene": "智能写作",
+ "status": "scored",
+ "rule_score": {
+  "passed": 1,
+  "total": 1,
+  "unit": "原脚本完整测试包（1 个测试入口）",
+  "invalid_checks": []
+ },
+ "judge_score": {
+  "passed": 1,
+  "points": 1,
+  "unresolved": 0,
+  "ids": [
+   "excelc_003-V3-C01"
+  ],
+  "rules": [
+   {
+    "id": "excelc_003-V3-C01",
+    "question": "Executive Summary 三条要点是否与工作簿各表事实一致？",
+    "artifact_refs": "Detail_Q1、Detail_Q2、Risks 与 Overview 表；Executive Summary!A2:A4。",
+    "pass": "供应商延误、检验扣留与积压、人员缺口三项均能在工作簿表中找到依据，接受等义改写。",
+    "fail": "任一要点与工作簿相反或无依据，例如称供应商无延误、检验全部通过、人员缺口已填补，同时保留主题词。"
+   }
+  ]
+ },
+ "final_score": {
+  "score": 100.0,
+  "low": null,
+  "high": null
+ },
+ "formal_combined": null,
+ "judge_status": "not_frozen",
+ "rule_status": "checked_bundle",
+ "group": "docops",
+ "lane": "pilot_candidate",
+ "script_files": [
+  "script/local_verdict.json",
+  "script/diagnostic.json",
+  "script/script.json",
+  "script/rubric.json",
+  "script/blind_map.json"
+ ],
+ "judge_files": [
+  "judge/kimi.json",
+  "judge/glm.json",
+  "judge/rubric_metadata.json"
+ ]
+}

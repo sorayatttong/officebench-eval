@@ -1,0 +1,28 @@
+{
+  "case": "wordwf_001",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718446021ca1998c53fd4b023b15de25487e65f32640947",
+  "submission_sha256": "e0e220af15087a00e9d911fbea2a2122431687253a9231993178b1f424d8d51f",
+  "elapsed_seconds": 6.897,
+  "usage": {
+    "completion_tokens": 243,
+    "prompt_tokens": 1198,
+    "total_tokens": 1441,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 40
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "wordwf_001-R01",
+      "verdict": "pass",
+      "location": "/root/submission/wordwf_001_board_memo_publish_pipeline_seed.docx 全文（第1-20行）",
+      "reason": "交付件已移除全部可见 Draft: 前缀（如第7行\"This memo is ready for board circulation.\"），章节顺序恢复为 Executive Summary、Program Snapshot、Board Actions、Appendix A - Metrics（第6、9、12、15行），目录已刷新为带页码的真实条目（第2-5行），Obsolete Draft Notes 草稿节及审阅备注已删除，表格单元格值保持不变（第18-20行，状态列\"Draft\"为原始单元格值应保留），标题\"Board Memo\"保留且未加数字前缀，正文措辞未改动。页眉页脚规范化在文本提取中不可见，但其余证据足以判定主要要求均已落实。"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "case": "excel_010",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718232806f1037d74890b775cc53d3d2459e14d1960a8a5",
+  "submission_sha256": "3747cf0c78be237fec6f6363068829bdf7cd4f76f25e27f235a8c97ec272d29f",
+  "elapsed_seconds": 6.162,
+  "usage": {
+    "completion_tokens": 142,
+    "prompt_tokens": 2047,
+    "total_tokens": 2189,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "excel_010-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/excel_010_print_layout_control_seed.xlsx 的 Weekly Plan 工作表页面设置（打印方向、打印标题行、行高/列宽）",
+      "reason": "评分证据只包含单元格文本值与填充颜色信息，未提供 Weekly Plan 工作表的页面设置（横向 landscape、打印标题行 repeat rows）、行高/列宽及换行文本是否被裁剪的信息，无法判定打印布局设置是否落实。缺少 xl/workbook.xml 及 sheet 页面设置（pageSetup、printTitles）或行高列宽的提取内容。"
+    }
+  ]
+}

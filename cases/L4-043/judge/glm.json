@@ -1,0 +1,28 @@
+{
+ "case": "L4-043",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "0217967161612602cb8822a4864991e162f30172d7ae7b6e254e4",
+ "submission_sha256": "28ac98c86c465784aa4ed7ddd4dfe62e214321e0aba7bf21b8532dab6aa24d0b",
+ "elapsed_seconds": 7.2,
+ "usage": {
+  "completion_tokens": 278,
+  "prompt_tokens": 5441,
+  "total_tokens": 5719,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 68
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "L4-043-J01",
+   "verdict": "pass",
+   "location": "deck.pptx 第2页表3（公开CAPA矩阵）与 tracker.xlsx CAPA Tracker!A2:K5",
+   "reason": "公开条目状态与责任归属一致：CAPA-17=At Risk/Priya Shah、CAPA-18=Ready/Mateo Cruz、CAPA-24=Blocked/Lena Ortiz，deck 第2页表3与 CAPA Tracker!G2/E2、G3/E3、G5/E5 完全对应；内部条目 CAPA-21（Closed/Noah Patel）仅保留在 CAPA Tracker!A4:K4 与 Evidence Readiness!A5:F5（E-21A 标记 Internal only），deck 全部5页均未出现 CAPA-21、D-226 或内部根因内容，内部根因页已删除，未通过公开叙述带出内部条目。"
+  }
+ ]
+}

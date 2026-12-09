@@ -1,0 +1,28 @@
+{
+  "case": "pdf_012",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217967182689114bf1de078d3c9f56d53aa0b4387efdeba8899f",
+  "submission_sha256": "d75ac2555d1458f3fafa6dc056c30400d16f1f6aaf1e8078178c337762d52a5b",
+  "elapsed_seconds": 6.676,
+  "usage": {
+    "completion_tokens": 225,
+    "prompt_tokens": 1346,
+    "total_tokens": 1571,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pdf_012-R01",
+      "verdict": "pass",
+      "location": "/root/submission/pdf_012_table_structure_seed.pdf 第1页，Roster Table Draft 表格的表头及 Close、Cutover、QA、Comms 四行",
+      "reason": "题面要求将 `Owner / Team` 拆为 `Owner` 和 `Team` 两列并保留原有行内容。交付件第1页表头已由原材料的 `Workstream / Owner / Team / Status / Next Date` 结构变为独立的 `Workstream`、`Owner`、`Team`、`Status`、`Next Date`；四行分别保留为 Close—R. Shah—Finance—At risk—Apr 24，Cutover—J. Lim—Operations—On track—Apr 26，QA—M. Cole—PMO—Blocked—Apr 22，Comms—A. Diaz—Client Ops—Drafting—Apr 25，未见单元格内容丢失或改错对象。交付路径及 PDF 格式符合指定输出要求。"
+    }
+  ]
+}

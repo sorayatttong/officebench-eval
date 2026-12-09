@@ -1,0 +1,154 @@
+{
+ "case": "WS-159",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "021796715640822ba9f922dd9222ae26d697747c3d02688fef145",
+ "submission_sha256": "cbb7f6a98c06a02be35bd6920c5ad8c20ba767cd1db26a0a4460877d87c2e5d7",
+ "elapsed_seconds": 19.435,
+ "usage": {
+  "completion_tokens": 1391,
+  "prompt_tokens": 44456,
+  "total_tokens": 45847,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 296
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-159-J01",
+   "verdict": "pass",
+   "location": "event_plan_v2.xlsx Sheet1 A2:A61",
+   "reason": "数据行A2至A61共60条活动记录，覆盖全部计划文件"
+  },
+  {
+   "id": "WS-159-J02",
+   "verdict": "pass",
+   "location": "event_plan_v2.xlsx Sheet1 B2:B61",
+   "reason": "Event ID从Event 1到Event 60连续无缺失，v1中缺失的Event 4、5、12、32、41、44、45、46、51、54、59均已补齐"
+  },
+  {
+   "id": "WS-159-J03",
+   "verdict": "pass",
+   "location": "event_plan_v2.xlsx Sheet1 A1:J1",
+   "reason": "表头为Filename、Event ID、Event Name、Date、Location、Expected Attendees、Lead Generation Target、Event Manager、Marketing Lead、Status共10列"
+  },
+  {
+   "id": "WS-159-J04",
+   "verdict": "pass",
+   "location": "Sheet1 F35、G35",
+   "reason": "Event 4行F35=12690500，G35=79600，与event_plan_4.md一致"
+  },
+  {
+   "id": "WS-159-J05",
+   "verdict": "pass",
+   "location": "Sheet1 F46、G46",
+   "reason": "Event 5行F46=8160500，G46=2537600，与event_plan_5.md一致"
+  },
+  {
+   "id": "WS-159-J06",
+   "verdict": "pass",
+   "location": "Sheet1 F5、G5",
+   "reason": "Event 12行F5=7575000，G5=3191800，与event_plan_12.md一致"
+  },
+  {
+   "id": "WS-159-J07",
+   "verdict": "pass",
+   "location": "Sheet1 F27、G27",
+   "reason": "Event 32行F27=12871000，G27=3223700，与event_plan_32.md一致"
+  },
+  {
+   "id": "WS-159-J08",
+   "verdict": "pass",
+   "location": "Sheet1 F37、G37",
+   "reason": "Event 41行F37=11669000，G37=418200，与event_plan_41.md一致"
+  },
+  {
+   "id": "WS-159-J09",
+   "verdict": "pass",
+   "location": "Sheet1 F40、G40",
+   "reason": "Event 44行F40=15646000，G40=1504000，与event_plan_44.md一致"
+  },
+  {
+   "id": "WS-159-J10",
+   "verdict": "pass",
+   "location": "Sheet1 F41、G41",
+   "reason": "Event 45行F41=4969500，G41=323500，与event_plan_45.md一致"
+  },
+  {
+   "id": "WS-159-J11",
+   "verdict": "pass",
+   "location": "Sheet1 F42、G42",
+   "reason": "Event 46行F42=11753500，G42=3065600，与event_plan_46.md一致"
+  },
+  {
+   "id": "WS-159-J12",
+   "verdict": "pass",
+   "location": "Sheet1 F48、G48",
+   "reason": "Event 51行F48=3799500，G48=1919000，与event_plan_51.md一致"
+  },
+  {
+   "id": "WS-159-J13",
+   "verdict": "pass",
+   "location": "Sheet1 F51、G51",
+   "reason": "Event 54行F51=13734000，G51=2129900，与event_plan_54.md一致"
+  },
+  {
+   "id": "WS-159-J14",
+   "verdict": "pass",
+   "location": "Sheet1 F56、G56",
+   "reason": "Event 59行F56=6418500，G56=2929800，与event_plan_59.md一致"
+  },
+  {
+   "id": "WS-159-J15",
+   "verdict": "pass",
+   "location": "Sheet1 D2:D61",
+   "reason": "全部日期均为有效的2024-02-XX日期时间值，无空值或错误值"
+  },
+  {
+   "id": "WS-159-J16",
+   "verdict": "pass",
+   "location": "Sheet1 E2:E61",
+   "reason": "所有Location均为Virtual / City X且X与Event编号一致，v1中Event 1误写City 11、Event 52误写City 50均已修正"
+  },
+  {
+   "id": "WS-159-J17",
+   "verdict": "pass",
+   "location": "Sheet1 H2:H61",
+   "reason": "所有Event Manager均为Team Lead X且X与Event编号一致"
+  },
+  {
+   "id": "WS-159-J18",
+   "verdict": "pass",
+   "location": "Sheet1 I2:I61",
+   "reason": "所有Marketing Lead均为Marketing Manager X且X与Event编号一致"
+  },
+  {
+   "id": "WS-159-J19",
+   "verdict": "pass",
+   "location": "Sheet1 F2:F61",
+   "reason": "Expected Attendees列全部为非零正整数"
+  },
+  {
+   "id": "WS-159-J20",
+   "verdict": "pass",
+   "location": "Sheet1 G2:G61",
+   "reason": "Lead Generation Target列全部为非零正整数"
+  },
+  {
+   "id": "WS-159-J21",
+   "verdict": "pass",
+   "location": "Sheet1 J2:J61",
+   "reason": "Status列全部为Active Planning"
+  },
+  {
+   "id": "WS-159-J22",
+   "verdict": "pass",
+   "location": "event_plan_v2.xlsx",
+   "reason": "交付文件为xlsx格式，Sheet1内容可正常读取解析"
+  }
+ ]
+}

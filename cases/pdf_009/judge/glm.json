@@ -1,0 +1,28 @@
+{
+  "case": "pdf_009",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "02179671826380801548d0716afcf311b492a4b580ebb46fb7f87",
+  "submission_sha256": "20e9fc87d95f24902e7d094bb27b749ce95ef4960917cb38ca1f4c31d5416dc6",
+  "elapsed_seconds": 3.099,
+  "usage": {
+    "completion_tokens": 148,
+    "prompt_tokens": 1373,
+    "total_tokens": 1521,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 15
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pdf_009-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/pdf_009_theme_transfer_seed.pdf 全文（第1-2页）",
+      "reason": "题面要求对整个PDF应用统一的navy主题（含标题栏和callout框）且文本不变。交付件文本内容与原件逐字一致（第1、2页标题与段落均未改动），但提供的证据仅为文本提取，不含颜色/样式信息，无法验证标题栏、分隔条、callout框是否已统一改为navy配色，需补充渲染图像或颜色提取证据。"
+    }
+  ]
+}

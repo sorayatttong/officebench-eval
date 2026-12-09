@@ -1,0 +1,28 @@
+{
+ "case": "L4-056",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "0217967162375059f744ac2d426a90baacb0f446edf7bf6b0803c",
+ "submission_sha256": "c4e5dd0bc3a66ac602e717df8a080d3b044a1c739d422a1d2cc9fe16117e51d2",
+ "elapsed_seconds": 7.364,
+ "usage": {
+  "completion_tokens": 417,
+  "prompt_tokens": 3847,
+  "total_tokens": 4264,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "L4-056-J01",
+   "verdict": "pass",
+   "location": "交付 deck `/root/submission/docops_v2_l4_056_ppt_docx_incident_review_release_pack_deck.pptx` 第1页对象2、第2页表2第1—5行、第4页表2第1—4行；交付 memo `/root/submission/docops_v2_l4_056_ppt_docx_incident_review_release_pack_memo.docx` 第6—8、27、29—37行；对照原始材料 `incident_timeline_and_actions.xlsx` 的 Timeline!A1:D5、Actions!A1:E4 及 `incident_message_map.docx` 第2行",
+   "reason": "题面要求两份交付对同一事件的时间线与处置状态一致，且摘要归因强度不超过资料。deck 第2页时间线四行与 memo 第29—33行逐行一致，均为09:05告警、09:18支付故障转移、09:42延迟降至阈值以下、10:15发布支持沟通，阶段和S1/S2级别也一致，并与权威工作簿 Timeline!A1:D5 相符。deck 第4页行动表与 memo 第34—37行逐行一致，IR-21/IR-23为Open、IR-22为Watch，负责人和日期均与 Actions!A1:E4 相符。deck 第1页与 memo 第7、27行均使用同一严重度路径“S1 through 09:42, then S2 through closeout”。memo 第6行摘要只陈述阈值告警、故障转移缓解及恢复时点，第8行仅列已批准的D-14、D-15和三项行动状态，未把推测写成已证实根因；客户消息归因也与批准文案“Checkout latency was mitigated by payment failover.”一致，未超出资料。"
+  }
+ ]
+}

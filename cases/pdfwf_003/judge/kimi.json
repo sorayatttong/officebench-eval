@@ -1,0 +1,28 @@
+{
+  "case": "pdfwf_003",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "02179671843594142d61436b42c4faf3c1605a49dd3cadd4793f1",
+  "submission_sha256": "e46a23bcb19eb81ac95bda16c3332886b90bb259b51d55574f9c4fb2567fe078",
+  "elapsed_seconds": 5.99,
+  "usage": {
+    "completion_tokens": 144,
+    "prompt_tokens": 1280,
+    "total_tokens": 1424,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pdfwf_003-R01",
+      "verdict": "pass",
+      "location": "/root/submission/pdfwf_003_policy_appendix_rebuild_seed.pdf 第1–5页",
+      "reason": "交付件5页，Draft:前缀均已移除（各页标题为Cover/Index/Policy A/Policy B/Appendix且正文保持原措辞），原始材料中第6页的Obsolete Appendix草稿页已删除，Index页保留，页序为Cover、Index、Policy A、Policy B、Appendix，与题面要求的结构一致。书签是否添加无法从提供的文本证据判断，但页面内容与结构均已满足明确要求。"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "case": "wordc_009",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718346570e475229d5cee955ec639fde26adb617bc33fb9",
+  "submission_sha256": "a5103ec661c9687876628d3b562337af14007856358ecc2b7b3d3adac25c5363",
+  "elapsed_seconds": 6.251,
+  "usage": {
+    "completion_tokens": 184,
+    "prompt_tokens": 1164,
+    "total_tokens": 1348,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "wordc_009-R01",
+      "verdict": "pass",
+      "location": "/root/submission/wordc_009_insert_status_column_from_notes_seed.docx 第5-8行",
+      "reason": "题面要求在 Owner 与 Due Date 之间新增 Status 列，并依据表格下方注释为每行填入状态。交付件第5行表头为 Owner | Status | Due Date | Action，列位置正确；第6-8行分别为 Maya Chen/Confirm vendor recovery 填 On track、Ravi Shah/Issue install memo 填 Waiting on vendor、Elena Park/Prepare client update 填 Drafting，与原始材料第2-4行注释及第6-8行动作对应一致。交付路径和 .docx 格式也符合输出要求，未见超出明确范围或冲突的改动。"
+    }
+  ]
+}

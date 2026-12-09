@@ -1,0 +1,28 @@
+{
+  "case": "ppt_001",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217967185023398576152ffdd4e725b7d51a061031c1fa7f1839",
+  "submission_sha256": "956ec8e15a2516e18e00049c261028545ac27d1b8942d315c06634ae97fb900e",
+  "elapsed_seconds": 9.358,
+  "usage": {
+    "completion_tokens": 247,
+    "prompt_tokens": 1547,
+    "total_tokens": 1794,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "ppt_001-R01",
+      "verdict": "pass",
+      "location": "/root/submission/ppt_001_generate_risk_points_seed.pptx，第2页对象1“Operational Risks”及对象2；第1页对象1—3",
+      "reason": "原题要求“Generate three concise risk bullets on Slide 2 based on the information already present on Slide 1”，且仅要求生成第2页内容。交付件第2页对象2已将原“TODO”占位文字替换为三条简洁风险要点：进度风险对应第1页对象3的“5-day slip against baseline”及对象2的“Shutdown windows changed twice”；审批风险对应对象2的“Vendor paperwork is incomplete”、对象3的“2 stores waiting on variation order”和“Finance approval still pending”；安全风险对应对象3的“1 store has refrigeration leak risk”。三条内容均有第1页信息依据，数量、页面和对象范围符合要求，第1页原有文字保持不变，交付文件亦为指定路径下的.pptx修订稿。"
+    }
+  ]
+}

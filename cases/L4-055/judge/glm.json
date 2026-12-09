@@ -1,0 +1,28 @@
+{
+  "case": "L4-055",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718417426bfe35b6525b6a24c7ddbea7b420bd5584e3b97",
+  "submission_sha256": "618f58189b5c64d60670391b1f8b7c215807847ecf2d273e52d77d499bbfe46d",
+  "elapsed_seconds": 4.655,
+  "usage": {
+    "completion_tokens": 281,
+    "prompt_tokens": 1836,
+    "total_tokens": 2117,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 68
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L4-055-R01",
+      "verdict": "pass",
+      "location": "/root/submission/docops_v2_l4_055_pdf_invoice_packet_redaction_from_vendor_register_output.pdf 第1-4页",
+      "reason": "交付PDF共4页，顺序为封面、Alpine Labs发票、Birch Clinic发票、Approved Remittance Appendix，符合题面页序要求；重复Alpine页（原第3页）与Internal Payment Routing页（原第5页）已删除；第2、3页Federal Tax ID与Bank Routing均替换为[REDACTED TAX ID]和[REDACTED BANK ROUTING]，无原始税号或路由号残留；封面Status为Final Client Release、Page Count为4；附录内容与approved_remittance_appendix.pdf一致；非目标文本（Vendor、Invoice ID、Amount、Payment Status等）均保留。书签重建无法从文本提取直接验证，但其余全部明确要求均已落实，证据足以判定通过。"
+    }
+  ]
+}

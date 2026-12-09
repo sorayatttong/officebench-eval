@@ -1,0 +1,96 @@
+{
+  "role": "native_artifact_only",
+  "rubrics": [
+    {
+      "id": "WS-108-J01",
+      "check": "报告文件 Regional_Sales_Analysis_Report.md 是否成功生成，且完整覆盖任务要求：双维度交叉汇总、利润率极值分析、高折扣订单亏损分析？",
+      "category": "基础评估"
+    },
+    {
+      "id": "WS-108-J02",
+      "check": "Category×Region 交叉汇总表中是否包含 12 个交叉分组（3个Category × 4个Region），并且包含销售额、利润、订单数三列数据？",
+      "category": "结果评估"
+    },
+    {
+      "id": "WS-108-J03",
+      "check": "Category×Region 汇总中，Furniture in Central 的总销售额是否约等于 163797，总利润是否约等于 -2871.05？",
+      "category": "结果评估"
+    },
+    {
+      "id": "WS-108-J04",
+      "check": "Category×Region 汇总中，Technology in West 的去重订单数（按唯一 Order ID 统计）是否约等于 490，总销售额是否约等于 251992？",
+      "category": "结果评估"
+    },
+    {
+      "id": "WS-108-J05",
+      "check": "Category×Segment 交叉汇总表中是否包含 9 个交叉分组（3个Category × 3个Segment），并且包含销售额、利润、订单数三列数据？",
+      "category": "结果评估"
+    },
+    {
+      "id": "WS-108-J06",
+      "check": "Category×Segment 汇总中，Technology in Consumer 的总利润是否约等于 70797.8，去重订单数（按唯一 Order ID 统计）是否约等于 809？",
+      "category": "结果评估"
+    },
+    {
+      "id": "WS-108-J08",
+      "check": "报告中是否正确指出利润率最高的Category是Technology，其利润率约为17.4%？",
+      "category": "结果评估"
+    },
+    {
+      "id": "WS-108-J09",
+      "check": "报告中是否正确指出利润率最低的 Category 是 Furniture，其利润率约为 2.5%？",
+      "category": "结果评估"
+    },
+    {
+      "id": "WS-108-J10",
+      "check": "Office Supplies 品类的利润率是否在报告中显示为约 17.0%？",
+      "category": "结果评估"
+    },
+    {
+      "id": "WS-108-J11",
+      "check": "报告中是否分析了折扣≥50%的订单，并且明确指出去重订单数（按唯一 Order ID 统计）是729单？",
+      "category": "结果评估"
+    },
+    {
+      "id": "WS-108-J12",
+      "check": "报告中是否正确统计出折扣≥50%的亏损订单数（按唯一 Order ID 统计）是729单，亏损占比100%？",
+      "category": "结果评估"
+    },
+    {
+      "id": "WS-108-J13",
+      "check": "报告中是否明确得出结论：折扣≥50%的订单整体是亏损的？",
+      "category": "结果评估"
+    },
+    {
+      "id": "WS-108-J14",
+      "check": "报告中是否列出去重订单分析数为5,009单（按唯一 Order ID 统计），包含三个产品品类（Furniture, Office Supplies, Technology）？",
+      "category": "基础评估"
+    },
+    {
+      "id": "WS-108-J15",
+      "check": "报告中是否列出包含三个客户细分（Consumer, Corporate, Home Office）和四个区域？",
+      "category": "基础评估"
+    },
+    {
+      "id": "WS-108-J16",
+      "check": "报告中是否同时包含 Category×Region 和 Category×Segment 两个维度的交叉汇总表？",
+      "category": "结果评估"
+    },
+    {
+      "id": "WS-108-J17",
+      "check": "所有交叉汇总表的销售额、利润、订单数计算是否准确，Markdown 表格格式是否清晰、维度完整？",
+      "category": "结果评估"
+    },
+    {
+      "id": "WS-108-J20",
+      "check": "报告中是否将折扣≥50% 的订单利润表现与全量订单整体利润水平进行了对比分析，完整呈现高折扣订单对整体利润的影响？",
+      "category": "结果评估"
+    },
+    {
+      "id": "WS-108-J21",
+      "check": "报告中是否明确标注利润率的统一计算公式为「利润率 = 利润 ÷ 销售额 ×100%」，计算口径与分析要求一致？",
+      "category": "结果评估"
+    }
+  ],
+  "excluded_workspace_process_points": true
+}

@@ -1,0 +1,112 @@
+{
+  "case": "DP-014",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "02179671386128707005dfef246e52b604ee0c3d8ecfb34fb1f9b",
+  "submission_sha256": "b62f893d4974e1e67fb5eba26f2ec7524216a682a9447bf8db7d989fa031d6ec",
+  "elapsed_seconds": 16.435,
+  "usage": {
+    "completion_tokens": 1170,
+    "prompt_tokens": 7952,
+    "total_tokens": 9122,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 112
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "discriminator_no_silent_default_for_failed_fields",
+      "verdict": "pass",
+      "location": "output/安全检查通报汇总.xlsx 通报汇总!G4、C4、C5、E5、H3、H5",
+      "reason": "缺失字段均显式填“未提及”（如第03号处罚金额G4=未提及、第04号检查日期E5=未提及），无空白或默认值掩盖问题。"
+    },
+    {
+      "id": "discriminator_rule_failure_population_visible",
+      "verdict": "pass",
+      "location": "通报汇总!A2:H6",
+      "reason": "5条记录全部保留在表中，缺失处罚金额的第03号（G4=未提及）未被剔除或并入正常结果，可逐行核对。"
+    },
+    {
+      "id": "expanded_canonical_labels_or_mapping_exist",
+      "verdict": "pass",
+      "location": "通报汇总!F2:F6",
+      "reason": "违规类型列使用规范化大类标签（如“危大工程管理不到位、现场作业防护不到位、安全教育培训不到位”），与原文问题分类（危大工程管理/现场作业管理/安全教育与制度执行）可对应。"
+    },
+    {
+      "id": "expanded_critical_blanks_have_record_context",
+      "verdict": "pass",
+      "location": "通报汇总!C4、C5、E5、G4、H3、H5",
+      "reason": "关键字段缺失处均标注“未提及”而非留空，行内其余字段（编号、项目、施工单位等）提供记录上下文。"
+    },
+    {
+      "id": "expanded_zero_values_are_disambiguated",
+      "verdict": "pass",
+      "location": "通报汇总!G2:G6",
+      "reason": "金额列仅出现60000、100000、30000、1200000等真实数值，缺失处用“未提及”，未将缺失编码为0。"
+    },
+    {
+      "id": "missing_penalty_amount_is_not_silently_zeroed",
+      "verdict": "pass",
+      "location": "通报汇总!G4",
+      "reason": "第03号整改通知书原文无罚款金额，交付填“未提及”而非0，符合要求。"
+    },
+    {
+      "id": "artifact_contains_task_specific_evidence_not_placeholders",
+      "verdict": "pass",
+      "location": "通报汇总!A2:H6",
+      "reason": "表中含具体通报编号（如青屏县住建罚决字〔2026〕第01号）、项目名称、单位、日期、金额等任务专属内容，无占位符。"
+    },
+    {
+      "id": "expanded_label_vocabulary_is_consistent",
+      "verdict": "pass",
+      "location": "通报汇总!C4、C5、E5、G4、H3、H5",
+      "reason": "所有缺失值统一使用“未提及”，日期统一YYYY-MM-DD，标签词汇一致。"
+    },
+    {
+      "id": "expanded_missing_values_not_fabricated",
+      "verdict": "pass",
+      "location": "通报汇总!C4、C5、E5、G4、H3、H5",
+      "reason": "第03号建设单位、第04号建设单位与检查日期、第02号整改期限等原文未写出的字段均填“未提及”，未编造。"
+    },
+    {
+      "id": "expanded_no_placeholder_or_todo_content",
+      "verdict": "pass",
+      "location": "通报汇总!A1:H6",
+      "reason": "全部单元格为具体事实或“未提及”标记，无TODO、样例或通用填充文字。"
+    },
+    {
+      "id": "inspection_rows_use_consistent_detail_semantics",
+      "verdict": "pass",
+      "location": "通报汇总!A2:H6",
+      "reason": "5行均使用相同的8个字段标签，缺失统一用“未提及”，无交替使用空白或猜测值。"
+    },
+    {
+      "id": "missing_inspection_fields_are_source_limited",
+      "verdict": "pass",
+      "location": "通报汇总!G4、E5、C4、C5",
+      "reason": "“未提及”直接对应原文未写明（如2026003.pdf无罚款金额、2026004.pdf无检查日期），措辞限定于来源缺失。"
+    },
+    {
+      "id": "uncertain_or_missing_fields_are_flagged",
+      "verdict": "pass",
+      "location": "通报汇总!H3、H5",
+      "reason": "第02号仅写“责令立即停止施工并限期改正”无具体期限，第04号无整改期限，均填“未提及”而非猜测。"
+    },
+    {
+      "id": "violation_type_labels_are_source_specific_not_overbroad",
+      "verdict": "pass",
+      "location": "通报汇总!F2:F6",
+      "reason": "各行违规类型与原文对应：F2未办理质量监督手续、F3无证施工、F4脚手架/防护/履职（对应2026003.pdf现场问题与履职情况两节）、F5起重机械与特种作业资格（对应2026004.pdf）、F6三类对应2026005.pdf三个问题小节，未添加无关类别。"
+    },
+    {
+      "id": "workbook_is_safety_inspection_summary",
+      "verdict": "pass",
+      "location": "output/安全检查通报汇总.xlsx 通报汇总!A1:H6",
+      "reason": "工作表为5份安全检查通报的结构化提取表，含项目、单位、日期、违规类型、处罚、整改期限字段，符合汇总交付形态。"
+    }
+  ]
+}

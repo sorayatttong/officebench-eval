@@ -1,0 +1,18 @@
+{
+  "id": "WS-266",
+  "group": "workspace",
+  "scene": "数据分析",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "胜业电气 2024 年度上下游客户与供应商分析.docx": "b705d0ab3aff7bf06d1f06e21f8f6d65246e7a518b55ee44b27d76513b2a1e28"
+  },
+  "capture_status": "verified",
+  "rule_status": "no_supported_script",
+  "passed": null,
+  "checks": null,
+  "detail": "已校验原卷，暂无适用于实际挂载版本的可运行脚本",
+  "elapsed_seconds": 0.548
+}

@@ -1,0 +1,19 @@
+{
+  "id": "L4-057",
+  "group": "docops",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/docops_v2_l4_057_ppt_pdf_museum_wall_label_print_proof_deck.pptx": "2404f30508de4104ea387174794e18a320173c954eb88987e6f2d740abfa4895",
+    "submission/docops_v2_l4_057_ppt_pdf_museum_wall_label_print_proof_packet.pdf": "e1af35ab5b753384a36e6a006068ba7279d1841ad9ae87dad741acfa4c9cd712"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 0,
+  "checks": 1,
+  "detail": "原版验证器 4 个测试入口；其中断言可能多条，遇首条失败即停止该入口。",
+  "elapsed_seconds": 7.181
+}

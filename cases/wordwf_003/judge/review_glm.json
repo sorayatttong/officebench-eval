@@ -1,0 +1,26 @@
+{
+  "case": "wordwf_003",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "wordwf_003-R01",
+      "verdict": "pass",
+      "location": "/root/submission/wordwf_003_bilingual_report_publication_seed.docx 全文（第1-18行）",
+      "reason": "交付中所有 Draft: 前缀已移除（标题第1行、正文第7-15行、表格单元格第17-18行）；章节按 Abstract、Key Findings、Tables & Data、Conclusion 顺序恢复（第6、9、12、14行）；第2-5行为目录条目，替代了原 TOC placeholder；表格值 Drafts|4、Finals|2 保持不变；Obsolete Draft Notes 草稿节及审阅备注已删除；正文措辞未改写。样式匹配与 TOC 域代码无法从文本提取直接验证，但可见内容与题面要求一致，无冲突证据。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 244,
+    "prompt_tokens": 1211,
+    "total_tokens": 1455,
+    "prompt_tokens_details": {
+      "cached_tokens": 1088
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 52
+    }
+  },
+  "elapsed_seconds": 6.028,
+  "attempts": []
+}

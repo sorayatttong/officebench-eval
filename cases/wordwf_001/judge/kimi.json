@@ -1,0 +1,28 @@
+{
+  "case": "wordwf_001",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217967184448827e51cc0b12bcea53e8635276e1c9d876f4b44a",
+  "submission_sha256": "e0e220af15087a00e9d911fbea2a2122431687253a9231993178b1f424d8d51f",
+  "elapsed_seconds": 9.844,
+  "usage": {
+    "completion_tokens": 246,
+    "prompt_tokens": 1212,
+    "total_tokens": 1458,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "wordwf_001-R01",
+      "verdict": "fail",
+      "location": "/root/submission/wordwf_001_board_memo_publish_pipeline_seed.docx，全文第1-20行；重点为第2-5行目录、第18-20行表格，以及页眉页脚（内容提取未提供页眉页脚或域信息）",
+      "reason": "交付件已按原始材料恢复 Executive Summary、Program Snapshot、Board Actions、Appendix A - Metrics 的顺序，删除 Obsolete Draft Notes 及临时说明，并清理正文和表格中的可见 Draft: 前缀；表格可见值也与原始材料第20-22行一致。但原题明确要求“Replace the placeholder table of contents with a real Word table-of-contents field”，交付件第2-5行只能证实存在目录文字及页码，不能证实其为真实 Word 目录域；同时原题要求“normalize the header and footer”，现有提取完全未覆盖页眉页脚，无法确认已规范化。这两项均属原题明确要求的操作，在缺少相应证据的情况下不能认定全部要求已落实，故按综合评分点判为 fail。"
+    }
+  ]
+}

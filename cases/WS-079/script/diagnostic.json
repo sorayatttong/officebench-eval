@@ -1,0 +1,18 @@
+{
+  "id": "WS-079",
+  "group": "workspace",
+  "scene": "智能写作",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "空调使用规范专项巡检工作手册.doc": "1e92b46f3e6d0123660e97cddd8ae99053519451ae1eeb88e03fd60586cd0e35"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked",
+  "passed": 2,
+  "checks": 3,
+  "detail": null,
+  "elapsed_seconds": 0.148
+}

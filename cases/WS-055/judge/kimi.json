@@ -1,0 +1,106 @@
+{
+ "case": "WS-055",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "0217967159419306bc656bbd49cfaee971fadc31892ba5b14b6e6",
+ "submission_sha256": "1ca6a1799412e9c7e95acff4659c9f371b006d946a513ce24be5471f330301c2",
+ "elapsed_seconds": 33.006,
+ "usage": {
+  "completion_tokens": 908,
+  "prompt_tokens": 16128,
+  "total_tokens": 17036,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-055-J01",
+   "verdict": "evidence_error",
+   "location": "匿名交付《产品侧校验清单及待办事项汇总.doc》全文",
+   "reason": "交付文件内容无法提取（提示ValueError），无法核对是否提取了功能置顶兼容方案业务背景（新用户首登双功能同时置顶混淆），需提供可读取的文件内容。"
+  },
+  {
+   "id": "WS-055-J02",
+   "verdict": "evidence_error",
+   "location": "匿名交付《产品侧校验清单及待办事项汇总.doc》全文",
+   "reason": "交付文件文本不可提取，无法判定是否记录了避免双置顶、减少负反馈的业务目标。"
+  },
+  {
+   "id": "WS-055-J04",
+   "verdict": "evidence_error",
+   "location": "匿名交付《产品侧校验清单及待办事项汇总.doc》功能置顶兼容方案校验清单部分",
+   "reason": "交付文件内容不可读，无法统计校验项数量及是否涵盖新用户首登权限组合场景。"
+  },
+  {
+   "id": "WS-055-J05",
+   "verdict": "evidence_error",
+   "location": "匿名交付《产品侧校验清单及待办事项汇总.doc》全文",
+   "reason": "交付文件文本不可提取，无法核对自动回复badge被消除背景是否正确提取。"
+  },
+  {
+   "id": "WS-055-J07",
+   "verdict": "evidence_error",
+   "location": "匿名交付《产品侧校验清单及待办事项汇总.doc》自动回复功能优化校验清单部分",
+   "reason": "交付文件内容不可读，无法确认是否包含访客触发、引用回复、多设备场景校验。"
+  },
+  {
+   "id": "WS-055-J08",
+   "verdict": "evidence_error",
+   "location": "匿名交付《产品侧校验清单及待办事项汇总.doc》全文",
+   "reason": "交付文件文本不可提取，无法核对跨单元迁移搜到已解散会话的背景是否提取。"
+  },
+  {
+   "id": "WS-055-J10",
+   "verdict": "evidence_error",
+   "location": "匿名交付《产品侧校验清单及待办事项汇总.doc》已解散加密单聊方案校验清单部分",
+   "reason": "交付文件内容不可读，无法确认跨单元迁移多次场景校验是否存在。"
+  },
+  {
+   "id": "WS-055-J11",
+   "verdict": "evidence_error",
+   "location": "匿名交付《产品侧校验清单及待办事项汇总.doc》全文",
+   "reason": "交付文件文本不可提取，无法核对Push峰值降低50%、拉取流量下降20%的量化目标是否提取。"
+  },
+  {
+   "id": "WS-055-J13",
+   "verdict": "evidence_error",
+   "location": "匿名交付《产品侧校验清单及待办事项汇总.doc》预览更新优化校验清单部分",
+   "reason": "交付文件内容不可读，无法确认是否包含流量目标验证校验项。"
+  },
+  {
+   "id": "WS-055-J16",
+   "verdict": "evidence_error",
+   "location": "匿名交付《产品侧校验清单及待办事项汇总.doc》校验清单部分",
+   "reason": "交付文件文本不可提取，无法判定是否按四方案分类且校验项标注优先级。"
+  },
+  {
+   "id": "WS-055-J17",
+   "verdict": "evidence_error",
+   "location": "匿名交付《产品侧校验清单及待办事项汇总.doc》待办汇总部分",
+   "reason": "交付文件内容不可读，无法确认是否汇总P0/P1/P2三个优先级待办事项。"
+  },
+  {
+   "id": "WS-055-J18",
+   "verdict": "evidence_error",
+   "location": "匿名交付《产品侧校验清单及待办事项汇总.doc》P0待办事项部分",
+   "reason": "交付文件文本不可提取，无法核对三项P0核心待办内容是否包含。"
+  },
+  {
+   "id": "WS-055-J19",
+   "verdict": "evidence_error",
+   "location": "匿名交付《产品侧校验清单及待办事项汇总.doc》总结部分",
+   "reason": "交付文件内容不可读，无法确认是否指出方案确定性、边缘场景、量化验证、性能影响四类风险。"
+  },
+  {
+   "id": "WS-055-J20",
+   "verdict": "evidence_error",
+   "location": "匿名交付《产品侧校验清单及待办事项汇总.doc》整体结构",
+   "reason": "交付文件文本不可提取，无法核对是否包含背景汇总、风险分析、路径对齐、校验清单、待办汇总五个核心模块。"
+  }
+ ]
+}

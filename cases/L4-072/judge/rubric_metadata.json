@@ -1,0 +1,22 @@
+{
+ "role": "candidate",
+ "rubrics": [
+  {
+   "id": "L4-072-J01",
+   "dimension": "逻辑性",
+   "use": "语义补评候选｜试跑用，暂不纳入总分",
+   "artifact_refs": "工程变更请求、成本/进度工作簿及支持材料；需定位原件与交付证据",
+   "question": "是否满足以下可核实的内容要求：同一变更在叙述和表格中的金额、进度影响、依据相符；区分请求与已获批准事项？",
+   "pass_criteria": [
+    "同一变更在叙述和表格中的金额、进度影响、依据相符；区分请求与已获批准事项。"
+   ],
+   "fail_criteria": [
+    "把申请额当批准额，成本或工期影响错配，或同一事项两处不同。"
+   ],
+   "basis": [
+    "https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/docops_v2_l4_072_word_xlsx_construction_change_order_claim_package/instruction.md"
+   ]
+  }
+ ],
+ "clipped": []
+}

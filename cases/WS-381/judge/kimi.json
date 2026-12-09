@@ -1,0 +1,124 @@
+{
+ "case": "WS-381",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "021796715864895ed9c07a18069cfb59ad66daf7e7bd921e8def4",
+ "submission_sha256": "2847b925014842ebd3166c317ec3649f041b0356b0b8a11f039eb7ab34748701",
+ "elapsed_seconds": 46.902,
+ "usage": {
+  "completion_tokens": 1753,
+  "prompt_tokens": 29416,
+  "total_tokens": 31169,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-381-J01",
+   "verdict": "fail",
+   "location": "Hospital_Finance_Disease_Report.pptx，第1—16页",
+   "reason": "题面评分点要求标题页加5章内容共6页；交付件实际提取到第1页至第16页，页脚也连续标为“01 / 16”至“16 / 16”，不是6页。"
+  },
+  {
+   "id": "WS-381-J02",
+   "verdict": "fail",
+   "location": "Hospital_Finance_Disease_Report.pptx，第1页对象3、对象4及对象6—10",
+   "reason": "评分点要求标题为“医院财务健康度与疾病负担关联分析报告”并含分析覆盖地区数量信息；第1页实际标题为“2023 年卫生健康统计 · 五表核验”，副标题为“医院收支、机构资产负债、省级次均费用、调查地区慢病率与药品生产流通”，没有指定标题，也没有覆盖地区数量。"
+  },
+  {
+   "id": "WS-381-J03",
+   "verdict": "fail",
+   "location": "Hospital_Finance_Disease_Report.pptx，第4页对象17—24、对象29",
+   "reason": "评分点指定全国公立医院平均结余率为86.06%；交付件第4页明确列示“公立医院收支结余率 4.99%”，并注明“(收入−费用)/收入”，与86.06%不符。"
+  },
+  {
+   "id": "WS-381-J04",
+   "verdict": "pass",
+   "location": "Hospital_Finance_Disease_Report.pptx，第2页对象13、第6页对象25图1及第7页对象6；源表4-6 2023年各类医疗卫生机构资产与负债.xlsx工作表0406第6行",
+   "reason": "评分点要求全国医院资产负债率为48.85%；第6页图表“医院”序列值为48.85，第2页四舍五入写为48.9%，与源表0406的E6=301858195、B6=617931503相除结果一致。"
+  },
+  {
+   "id": "WS-381-J05",
+   "verdict": "fail",
+   "location": "Hospital_Finance_Disease_Report.pptx，第10页对象7—9、对象26及第15页对象7—9；源表9-10 2023年调查地区15岁及以上居民慢性病患病率.xlsx工作表0910 A2、B6",
+   "reason": "评分点要求将36.1‰转换为3.61%；交付件却将按人数计算的合计值展示为“36.1 %”，并在第10页和第15页明确论证不按‰读取，未给出所要求的3.61%转换结果。"
+  },
+  {
+   "id": "WS-381-J06",
+   "verdict": "pass",
+   "location": "Hospital_Finance_Disease_Report.pptx，第3页表5第6行、第12页对象7—9及第14页表5第8行；源表4-4-2 2023年全国药品生产流通.xlsx工作表Sheet1 B4",
+   "reason": "评分点要求全国药品生产许可证总数为8460张；交付件多处列示“药品生产许可证 8,460 件”，并说明31省合计等于全国，和源表Sheet1 B4=8460一致，仅量词使用“件”而非评分点中的“张”。"
+  },
+  {
+   "id": "WS-381-J07",
+   "verdict": "pass",
+   "location": "Hospital_Finance_Disease_Report.pptx，第2页对象22及第3页“口径地图”表5第2—6行",
+   "reason": "评分点要求数据来源章节列出全部五个数据源；第2页明确写出“4-12 / 4-6 / 4-20 / 9-10 / 4-4-2（均为2023年）”，第3页又逐行列出4-12医院收入与支出、4-6机构资产与负债、4-20次均医药费用、9-10慢病患病率和4-4-2药品生产流通，五个来源齐全。"
+  },
+  {
+   "id": "WS-381-J09",
+   "verdict": "fail",
+   "location": "Hospital_Finance_Disease_Report.pptx，全文第1—16页，重点为第13页“可关联性矩阵”和第14页“校验清单”",
+   "reason": "评分点要求相关性分析给出Pearson相关系数和P值具体数值；交付件仅进行跨表可关联性判定和原始值勾稽，第13页还声明多数表不可连接，全文未出现Pearson相关系数或P值。"
+  },
+  {
+   "id": "WS-381-J10",
+   "verdict": "fail",
+   "location": "Hospital_Finance_Disease_Report.pptx，第13页表5第4行、第7行及对象7",
+   "reason": "评分点要求得出药品产业规模与医药费用相关的结论；交付件对4-20与4-4-2判定为“仅并列”，并说明缺人口、诊疗人次、药品销售额等共同分母，明确不作此类关联计算，因此没有给出所要求的相关结论。"
+  },
+  {
+   "id": "WS-381-J11",
+   "verdict": "fail",
+   "location": "Hospital_Finance_Disease_Report.pptx，全文第1—16页，尤其第8—9页省级费用分析和第12页药品生产流通分析",
+   "reason": "评分点要求将31个地区划分为低风险5个、中风险23个、高风险3个；交付件没有风险分级表或低、中、高风险数量，仅展示31省费用、药费占比和许可证指标。"
+  },
+  {
+   "id": "WS-381-J12",
+   "verdict": "fail",
+   "location": "Hospital_Finance_Disease_Report.pptx，全文第1—16页及第16页31省附录表",
+   "reason": "评分点要求高风险区域列表包含北京、江苏、广东；交付件不存在高风险区域列表，第16页只是按原始指标列示31省费用，不能据此认定三地被列为高风险。"
+  },
+  {
+   "id": "WS-381-J14",
+   "verdict": "fail",
+   "location": "Hospital_Finance_Disease_Report.pptx，第2页“结论摘要”及第8—13页",
+   "reason": "评分点要求结论指出高风险区域特征为“门诊费用高且药品产业规模小”；交付件没有高风险区域特征结论，且第13页明确认为药品许可证与医药费用缺共同分母、只能并列展示。"
+  },
+  {
+   "id": "WS-381-J16",
+   "verdict": "fail",
+   "location": "Hospital_Finance_Disease_Report.pptx，全文第1—16页",
+   "reason": "评分点要求提出对高风险地区增加财政投入的针对性建议；交付件没有高风险地区政策建议，也没有增加财政投入的建议内容。"
+  },
+  {
+   "id": "WS-381-J17",
+   "verdict": "fail",
+   "location": "Hospital_Finance_Disease_Report.pptx，全文第1—16页，尤其第12—13页",
+   "reason": "评分点要求提出促进高风险地区医药产业发展以降低成本的建议；交付件仅列示药品许可证数量并说明无法与费用关联，没有提出该类建议。"
+  },
+  {
+   "id": "WS-381-J18",
+   "verdict": "fail",
+   "location": "Hospital_Finance_Disease_Report.pptx，第10—11页慢病分析及全文第1—16页",
+   "reason": "评分点要求提出加强慢性病防控体系建设的全国性建议；交付件只展示慢病率、年龄梯度、病种结构和口径限制，未提出全国性慢病防控体系建设建议。"
+  },
+  {
+   "id": "WS-381-J19",
+   "verdict": "fail",
+   "location": "Hospital_Finance_Disease_Report.pptx，第2页对象21及第13页表5第4行、对象7",
+   "reason": "评分点要求核心结论说明区域药品产业规模与医疗费用呈负相关；交付件核心结论反而是两表“仅并列”、缺共同分母，且声明不做跨表强行计算，没有负相关结论。"
+  },
+  {
+   "id": "WS-381-J20",
+   "verdict": "evidence_error",
+   "location": "Hospital_Finance_Disease_Report.pptx；现有证据仅含第1—16页文本、表格、图表数据及显式RGB提取",
+   "reason": "评分点要求文件大小在50KB到200KB之间且可正常打开编辑；交付证据未提供文件字节大小，也没有实际打开、保存或编辑测试结果，文本和图表提取不能证明这两个条件，需补充文件属性及可打开编辑验证。"
+  }
+ ]
+}

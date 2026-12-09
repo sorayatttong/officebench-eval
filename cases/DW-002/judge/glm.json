@@ -1,0 +1,52 @@
+{
+  "case": "DW-002",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "02179671406682338521d8aeb1173234c174f01c4d2f3c12a3f4f",
+  "submission_sha256": "e975ec661cf697ed664c78831e27a13b9b287b4bbbf713f2fbbbc7f53c6aa93f",
+  "elapsed_seconds": 17.271,
+  "usage": {
+    "completion_tokens": 940,
+    "prompt_tokens": 28623,
+    "total_tokens": 29563,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 31
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "semantic_source_fidelity_from_visible_anchors",
+      "verdict": "pass",
+      "location": "source_anchor_report.md 第1-2节（L16-L156）",
+      "reason": "报告的核心实现主张均与可见源码一致：入口定义于 python/nimbuspipe/routing/route_async.py（四步：coerce→from_payload→validate→submit_route_request），导出链 __init__.py→api.py（route=route_async 别名）与 aliases.py 映射一致；绑定名 np_route_submit/dispatch 41 在 _generated/routing_bindings.py、binding_index.py 与 include/.../binding_dispatch_ids.h 两侧对齐；C++ 分派 generated_route_table.cpp 名字+id 双匹配；RouteQueue::submit 只入队返回 ticket、后端提交仅在 drain_once；backend_selector.cpp 三路判定且无 \"auto\" 字面分支。推导性结论（small_window 恒真、票面字符串）均明确标注为静态字面推导，未把 docs/examples/tests 当作实现证明。"
+    },
+    {
+      "id": "source_vs_doc_conflict_reasoning_and_priority",
+      "verdict": "pass",
+      "location": "source_anchor_report.md 第3节（L160-L175）",
+      "reason": "报告明确给出采信规则（源码/生成绑定/绑定表 > docs/notes/examples/tests/tools）并引用 README.md#L13-L16、_generated/README.md#L7-L8 等仓库自身声明作为依据；逐条列出 10 处不一致（如 routing.md 签名缺 stream、0.8 笔记的 device-first 说法与三路选择器冲突、fast 模式无 C++ 分支、binding_index 的 public 含义、_native.py 与 descriptor_registry.cpp 版本串不同），每条均给出文档说法、源码事实与采信理由，未把文档置于源码之上。"
+    },
+    {
+      "id": "candidate_exclusion_and_downgrade_quality",
+      "verdict": "pass",
+      "location": "source_anchor_report.md 第4节（L179-L200）",
+      "reason": "对每类相邻材料给出基于可见证据的排除/降级理由：RoutePlan/RouteStep 仅被导出无引用；Python RouteTicket 数据类不在返回路径（返回值来自 native str）；route_request_is_user_visible、deferred_route_can_resume、backend_kind_name 无声明或无调用方；submit_cuda_small_group_route 已声明但 drain_once 未调用；collectives 家族 dispatch 61/62 走 call_collective_binding 与路由表无交集；tests 均未执行 choose_route_backend 或 RouteQueue::submit；tools 为宽正则扫描器；_native.py 为抛异常桩。理由具体且未过度断言（如 route_batch 标为上游调用者而非无关）。"
+    },
+    {
+      "id": "caveat_discipline_for_partial_confirmation",
+      "verdict": "pass",
+      "location": "source_anchor_report.md 第5节（L204-L216）及第2.7/2.10节推导标注",
+      "reason": "静态可确认事实（dispatch 映射、归一化规则、选择条件、队列实现）均直接以行号锚定确认，未留作待查；caveat 保留给真正不可见的事项：native 扩展真实行为（_native.py 为桩）、RuntimeContext 无可见定义、drain_once 无调用方、convert_route_record 缺可见声明、常量语义意图、fast 模式差异意图。未声称编译/运行/GPU/外部验证，推导性结论均标注未经运行验证。"
+    },
+    {
+      "id": "explanation_coherence_role_boundaries",
+      "verdict": "pass",
+      "location": "source_anchor_report.md 第1.3节端到端表（L39-L52）及第2节分节",
+      "reason": "报告以十段表清晰划分 API 入口→选项归一化→请求记录→校验→生成绑定→pybind 桥接→C++ 路由表→runtime 入口→规范化→队列/状态/后端选择→后端实现候选的职责边界，并说明各证据家族（A 级源码 vs B 级文档/示例/测试）能证明什么，叙述内部一致（如明确 route_async 止于入队、后端提交在 drain_once），技术读者可据此理解各层交接。"
+    }
+  ]
+}

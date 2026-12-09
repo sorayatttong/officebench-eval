@@ -1,0 +1,28 @@
+{
+  "case": "excelc_001",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "02179655366056752e41e2783ec5c4cff790c8cff2820f627f867",
+  "submission_sha256": "8212b357c88556d3b33b03dae9706254bfbd855a7ac72a811bfa0457cdd754a5",
+  "elapsed_seconds": 3.482,
+  "usage": {
+    "completion_tokens": 201,
+    "prompt_tokens": 1662,
+    "total_tokens": 1863,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 37
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "excelc_001-J01",
+      "verdict": "evidence_error",
+      "location": "Ops Summary!B8；Monthly Data!A2:F5",
+      "reason": "交付中 Ops Summary!B8 已更正为“North has the steepest backlog increase, and North Alpha is the only site above the 12-incident threshold with 14 incidents.”，与 Monthly Data 数据（North D2=9 最陡、E2=14 唯一超 12）一致，文字部分解除误导。但评分点要求“高亮证据指向同一范围”，而内容提取未包含高亮/填充样式信息，无法核实 Monthly Data 支持行（如第 2 行 North Alpha）是否被高亮，缺少高亮格式证据。"
+    }
+  ]
+}

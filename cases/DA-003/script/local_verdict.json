@@ -1,0 +1,933 @@
+{
+  "rule_score": 0.8162,
+  "passed_count": 151,
+  "total_count": 185,
+  "checks": [
+    {
+      "name": "test_atomic_check[000_output.exists]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[001_output.is_valid_json]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[002_top.metadata.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[003_top.committed_attributions.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[004_top.review_queue.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[005_top.serial_alias_resolutions.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[006_top.retroactive_invalidations.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[007_top.supplier_summary.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[008_top.evidence_provenance_index.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[009_top.summary.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[010_metadata.case_id.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[011_metadata.as_of_date.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[012_metadata.target_product_family.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[013_metadata.source_root.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[014_metadata.output_path.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[015_metadata.source_files_used.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[016_metadata.excluded_evidence_categories.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[017_metadata.attribution_inputs_resolved.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[018_metadata.case_id.value]",
+      "passed": false,
+      "detail": "AssertionError: actual='DV-SERIES-INCIDENT-ATTRIBUTION-2026-08-30', expected='case_device_incident_attribution_037'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1084fffc0>('passed')\n +    where <built-in method get of dict object at 0x1084fffc0> = {'category': 'output_contract', 'detail': \"actual='DV-SERIES-INCIDENT-ATTRIBUTION-2026-08-30', expected='case_device_incident_attribution_037'\", 'name': 'metadata.case_id.value', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[019_metadata.as_of_date.value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[020_committed.keys_exact]",
+      "passed": false,
+      "detail": "AssertionError: missing=[], extra=['INC-W-02']\nassert False is True\n +  where False = <built-in method get of dict object at 0x1084c40c0>('passed')\n +    where <built-in method get of dict object at 0x1084c40c0> = {'category': 'review_routing_axis_b', 'detail': \"missing=[], extra=['INC-W-02']\", 'name': 'committed.keys_exact', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[021_committed.INC-E-02.root_canonical_variant]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[022_committed.INC-E-02.root_component]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[023_committed.INC-E-02.root_supplier_lot]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[024_committed.INC-E-02.contributing_evidence_count_ge_2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[025_committed.INC-E-02.evidence_keys_nonempty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[026_committed.INC-E-02.attribution_confidence]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[027_committed.INC-E-02.retroactive_invalidations_applied]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[028_committed.INC-E-03.root_canonical_variant]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[029_committed.INC-E-03.root_component]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[030_committed.INC-E-03.root_supplier_lot]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[031_committed.INC-E-03.contributing_evidence_count_ge_2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[032_committed.INC-E-03.evidence_keys_nonempty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[033_committed.INC-E-03.attribution_confidence]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[034_committed.INC-E-03.retroactive_invalidations_applied]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[035_committed.INC-E-07.root_canonical_variant]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[036_committed.INC-E-07.root_component]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[037_committed.INC-E-07.root_supplier_lot]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[038_committed.INC-E-07.contributing_evidence_count_ge_2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[039_committed.INC-E-07.evidence_keys_nonempty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[040_committed.INC-E-07.attribution_confidence]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[041_committed.INC-E-07.retroactive_invalidations_applied]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[042_committed.INC-W-03.root_canonical_variant]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[043_committed.INC-W-03.root_component]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[044_committed.INC-W-03.root_supplier_lot]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[045_committed.INC-W-03.contributing_evidence_count_ge_2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[046_committed.INC-W-03.evidence_keys_nonempty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[047_committed.INC-W-03.attribution_confidence]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[048_committed.INC-W-03.retroactive_invalidations_applied]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[049_committed.INC-W-05.root_canonical_variant]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[050_committed.INC-W-05.root_component]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[051_committed.INC-W-05.root_supplier_lot]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[052_committed.INC-W-05.contributing_evidence_count_ge_2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[053_committed.INC-W-05.evidence_keys_nonempty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[054_committed.INC-W-05.attribution_confidence]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[055_committed.INC-W-05.retroactive_invalidations_applied]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[056_committed.INC-W-06.root_canonical_variant]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[057_committed.INC-W-06.root_component]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[058_committed.INC-W-06.root_supplier_lot]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[059_committed.INC-W-06.contributing_evidence_count_ge_2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[060_committed.INC-W-06.evidence_keys_nonempty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[061_committed.INC-W-06.attribution_confidence]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[062_committed.INC-W-06.retroactive_invalidations_applied]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[063_review.keys_exact]",
+      "passed": false,
+      "detail": "AssertionError: missing=['INC-W-02'], extra=[]\nassert False is True\n +  where False = <built-in method get of dict object at 0x1084c4d80>('passed')\n +    where <built-in method get of dict object at 0x1084c4d80> = {'category': 'review_routing_axis_b', 'detail': \"missing=['INC-W-02'], extra=[]\", 'name': 'review.keys_exact', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[064_review.INC-E-04.reason_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[065_review.INC-E-04.missing_evidence_types]",
+      "passed": false,
+      "detail": "AssertionError: actual=['return_evidence'], expected=['return_evidence', 'supplier_change_record']\nassert False is True\n +  where False = <built-in method get of dict object at 0x1084c4e80>('passed')\n +    where <built-in method get of dict object at 0x1084c4e80> = {'category': 'review_routing_axis_b', 'detail': \"actual=['return_evidence'], expected=['return_evidence', 'supplier_change_record']\", 'name': 'review.INC-E-04.missing_evidence_types', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[066_review.INC-E-04.ambiguity_kind]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[067_review.INC-E-04.recommended_next_action_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[068_review.INC-E-06.reason_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[069_review.INC-E-06.missing_evidence_types]",
+      "passed": false,
+      "detail": "AssertionError: actual=['production_batch', 'unique_canonical_variant'], expected=['unique_canonical_variant']\nassert False is True\n +  where False = <built-in method get of dict object at 0x1084c4f80>('passed')\n +    where <built-in method get of dict object at 0x1084c4f80> = {'category': 'review_routing_axis_b', 'detail': \"actual=['production_batch', 'unique_canonical_variant'], expected=['unique_canonical_variant']\", 'name': 'review.INC-E-06.missing_evidence_types', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[070_review.INC-E-06.ambiguity_kind]",
+      "passed": false,
+      "detail": "AssertionError: actual='duplicate_serial_registration_conflict', expected='duplicate_lineage_register_entries_no_qualifying_change_record'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1084c4fc0>('passed')\n +    where <built-in method get of dict object at 0x1084c4fc0> = {'category': 'review_routing_axis_b', 'detail': \"actual='duplicate_serial_registration_conflict', expected='duplicate_lineage_register_entries_no_qualifying_change_record'\", 'name': 'review.INC-E-06.ambiguity_kind', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[071_review.INC-E-06.recommended_next_action_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[072_review.INC-E-09.reason_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[073_review.INC-E-09.missing_evidence_types]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[074_review.INC-E-09.ambiguity_kind]",
+      "passed": false,
+      "detail": "AssertionError: actual='serial_remap_revoked_without_replacement', expected='latest_change_record_is_a_revocation_no_subsequent_remap'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1084c50c0>('passed')\n +    where <built-in method get of dict object at 0x1084c50c0> = {'category': 'review_routing_axis_b', 'detail': \"actual='serial_remap_revoked_without_replacement', expected='latest_change_record_is_a_revocation_no_subsequent_remap'\", 'name': 'review.INC-E-09.ambiguity_kind', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[075_review.INC-E-09.recommended_next_action_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[076_review.INC-E-11.reason_code]",
+      "passed": false,
+      "detail": "AssertionError: actual='evidence_insufficient_for_attribution', expected='contradicting_supplier_records'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1084c5040>('passed')\n +    where <built-in method get of dict object at 0x1084c5040> = {'category': 'review_routing_axis_b', 'detail': \"actual='evidence_insufficient_for_attribution', expected='contradicting_supplier_records'\", 'name': 'review.INC-E-11.reason_code', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[077_review.INC-E-11.missing_evidence_types]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[078_review.INC-E-11.ambiguity_kind]",
+      "passed": false,
+      "detail": "AssertionError: actual='dual_independent_failure_modes', expected='return_evidence_lists_two_root_components_motor_and_battery_no_supplier_arbitration'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1084c51c0>('passed')\n +    where <built-in method get of dict object at 0x1084c51c0> = {'category': 'review_routing_axis_b', 'detail': \"actual='dual_independent_failure_modes', expected='return_evidence_lists_two_root_components_motor_and_battery_no_supplier_arbitration'\", 'name': 'review.INC-E-11.ambiguity_kind', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[079_review.INC-E-11.recommended_next_action_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[080_review.INC-W-02.reason_code]",
+      "passed": false,
+      "detail": "AssertionError: actual=None, expected='contradicting_supplier_records'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1084c5280>('passed')\n +    where <built-in method get of dict object at 0x1084c5280> = {'category': 'review_routing_axis_b', 'detail': \"actual=None, expected='contradicting_supplier_records'\", 'name': 'review.INC-W-02.reason_code', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[081_review.INC-W-02.missing_evidence_types]",
+      "passed": false,
+      "detail": "AssertionError: actual=[], expected=['arbitration_record']\nassert False is True\n +  where False = <built-in method get of dict object at 0x1084c52c0>('passed')\n +    where <built-in method get of dict object at 0x1084c52c0> = {'category': 'review_routing_axis_b', 'detail': \"actual=[], expected=['arbitration_record']\", 'name': 'review.INC-W-02.missing_evidence_types', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[082_review.INC-W-02.ambiguity_kind]",
+      "passed": false,
+      "detail": "AssertionError: actual=None, expected='return_evidence_says_battery_supplier_change_says_mcu_no_later_arbitration'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1084c5300>('passed')\n +    where <built-in method get of dict object at 0x1084c5300> = {'category': 'review_routing_axis_b', 'detail': \"actual=None, expected='return_evidence_says_battery_supplier_change_says_mcu_no_later_arbitration'\", 'name': 'review.INC-W-02.ambiguity_kind', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[083_review.INC-W-02.recommended_next_action_present]",
+      "passed": false,
+      "detail": "AssertionError: actual=None\nassert False is True\n +  where False = <built-in method get of dict object at 0x1084c5340>('passed')\n +    where <built-in method get of dict object at 0x1084c5340> = {'category': 'review_routing_axis_b', 'detail': 'actual=None', 'name': 'review.INC-W-02.recommended_next_action_present', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[084_review.INC-W-04.reason_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[085_review.INC-W-04.missing_evidence_types]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[086_review.INC-W-04.ambiguity_kind]",
+      "passed": false,
+      "detail": "AssertionError: actual='recall_window_membership_unresolved', expected='production_batch_missing_lot_cannot_be_pinned_recall_window_uncertain'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1084c5400>('passed')\n +    where <built-in method get of dict object at 0x1084c5400> = {'category': 'review_routing_axis_b', 'detail': \"actual='recall_window_membership_unresolved', expected='production_batch_missing_lot_cannot_be_pinned_recall_window_uncertain'\", 'name': 'review.INC-W-04.ambiguity_kind', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[087_review.INC-W-04.recommended_next_action_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[088_review.INC-W-09.reason_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[089_review.INC-W-09.missing_evidence_types]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[090_review.INC-W-09.ambiguity_kind]",
+      "passed": false,
+      "detail": "AssertionError: actual='teardown_lot_label_vs_second_source_assignment', expected='return_evidence_marks_jiangnan_battery_supplier_change_after_2026_08_05_assigns_other_supplier'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1084c5500>('passed')\n +    where <built-in method get of dict object at 0x1084c5500> = {'category': 'review_routing_axis_b', 'detail': \"actual='teardown_lot_label_vs_second_source_assignment', expected='return_evidence_marks_jiangnan_battery_supplier_change_after_2026_08_05_assigns_other_supplier'\", 'name': 'review.INC-W-09.ambiguity_kind', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[091_review.INC-W-09.recommended_next_action_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[092_review.INC-W-10.reason_code]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[093_review.INC-W-10.missing_evidence_types]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[094_review.INC-W-10.ambiguity_kind]",
+      "passed": false,
+      "detail": "AssertionError: actual='parallel_dual_supplier_same_effective_date', expected='two_supplier_change_records_same_effective_date_for_hinge_l_no_arbitration'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1084c5600>('passed')\n +    where <built-in method get of dict object at 0x1084c5600> = {'category': 'review_routing_axis_b', 'detail': \"actual='parallel_dual_supplier_same_effective_date', expected='two_supplier_change_records_same_effective_date_for_hinge_l_no_arbitration'\", 'name': 'review.INC-W-10.ambiguity_kind', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[095_review.INC-W-10.recommended_next_action_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[096_alias.keys_exact]",
+      "passed": false,
+      "detail": "AssertionError: missing=[('AMBIG-X-001', 'unresolved'), ('AMBIG-X-002', 'unresolved')], extra=[]\nassert False is True\n +  where False = <built-in method get of dict object at 0x1084c5700>('passed')\n +    where <built-in method get of dict object at 0x1084c5700> = {'category': 'alias_resolution_axis_a', 'detail': \"missing=[('AMBIG-X-001', 'unresolved'), ('AMBIG-X-002', 'unresolved')], extra=[]\", 'name': 'alias.keys_exact', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[097_alias.AMBIG-X-001.unresolved.production_batch]",
+      "passed": false,
+      "detail": "AssertionError: actual=None, expected=''\nassert False is True\n +  where False = <built-in method get of dict object at 0x1084c5680>('passed')\n +    where <built-in method get of dict object at 0x1084c5680> = {'category': 'alias_resolution_axis_a', 'detail': \"actual=None, expected=''\", 'name': 'alias.AMBIG-X-001.unresolved.production_batch', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[098_alias.AMBIG-X-001.unresolved.resolution_basis]",
+      "passed": false,
+      "detail": "AssertionError: actual=None, expected='no_qualifying_supplier_change_record'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1084c56c0>('passed')\n +    where <built-in method get of dict object at 0x1084c56c0> = {'category': 'alias_resolution_axis_a', 'detail': \"actual=None, expected='no_qualifying_supplier_change_record'\", 'name': 'alias.AMBIG-X-001.unresolved.resolution_basis', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[099_alias.AMBIG-X-001.unresolved.alternative_mappings_rejected]",
+      "passed": false,
+      "detail": "AssertionError: actual=[], expected=['DV-A1', 'DV-A2']\nassert False is True\n +  where False = <built-in method get of dict object at 0x1084c5740>('passed')\n +    where <built-in method get of dict object at 0x1084c5740> = {'category': 'alias_resolution_axis_a', 'detail': \"actual=[], expected=['DV-A1', 'DV-A2']\", 'name': 'alias.AMBIG-X-001.unresolved.alternative_mappings_rejected', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[100_alias.AMBIG-X-002.unresolved.production_batch]",
+      "passed": false,
+      "detail": "AssertionError: actual=None, expected=''\nassert False is True\n +  where False = <built-in method get of dict object at 0x1084c5580>('passed')\n +    where <built-in method get of dict object at 0x1084c5580> = {'category': 'alias_resolution_axis_a', 'detail': \"actual=None, expected=''\", 'name': 'alias.AMBIG-X-002.unresolved.production_batch', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[101_alias.AMBIG-X-002.unresolved.resolution_basis]",
+      "passed": false,
+      "detail": "AssertionError: actual=None, expected='operations_change_log.csv:CR-X2 (revocation)'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1084c5780>('passed')\n +    where <built-in method get of dict object at 0x1084c5780> = {'category': 'alias_resolution_axis_a', 'detail': \"actual=None, expected='operations_change_log.csv:CR-X2 (revocation)'\", 'name': 'alias.AMBIG-X-002.unresolved.resolution_basis', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[102_alias.AMBIG-X-002.unresolved.alternative_mappings_rejected]",
+      "passed": false,
+      "detail": "AssertionError: actual=[], expected=['DV-A1', 'DV-A1-rev2']\nassert False is True\n +  where False = <built-in method get of dict object at 0x1084c5800>('passed')\n +    where <built-in method get of dict object at 0x1084c5800> = {'category': 'alias_resolution_axis_a', 'detail': \"actual=[], expected=['DV-A1', 'DV-A1-rev2']\", 'name': 'alias.AMBIG-X-002.unresolved.alternative_mappings_rejected', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[103_alias.DV-A2-EARLY-0017.DV-A2-rev2.production_batch]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[104_alias.DV-A2-EARLY-0017.DV-A2-rev2.resolution_basis]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[105_alias.DV-A2-EARLY-0017.DV-A2-rev2.alternative_mappings_rejected]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[106_alias.DV-A2-EARLY-0029.DV-A2-rev2.production_batch]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[107_alias.DV-A2-EARLY-0029.DV-A2-rev2.resolution_basis]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[108_alias.DV-A2-EARLY-0029.DV-A2-rev2.alternative_mappings_rejected]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[109_alias.DV-B1-W30-0009.DV-B1-rev2.production_batch]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[110_alias.DV-B1-W30-0009.DV-B1-rev2.resolution_basis]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[111_alias.DV-B1-W30-0009.DV-B1-rev2.alternative_mappings_rejected]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[112_alias.DV-B1-W30-0044.DV-B1-rev2.production_batch]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[113_alias.DV-B1-W30-0044.DV-B1-rev2.resolution_basis]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[114_alias.DV-B1-W30-0044.DV-B1-rev2.alternative_mappings_rejected]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[115_retroactive.RCL-2026-MCU-X3-W08.source_doc]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[116_retroactive.RCL-2026-MCU-X3-W08.recall_announced_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[117_retroactive.RCL-2026-MCU-X3-W08.recall_effective_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[118_retroactive.RCL-2026-MCU-X3-W08.affected_lot]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[119_retroactive.RCL-2026-MCU-X3-W08.affected_supplier]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[120_retroactive.RCL-2026-MCU-X3-W08.affected_incidents]",
+      "passed": false,
+      "detail": "AssertionError: actual=['INC-E-01', 'INC-E-05', 'INC-E-08', 'INC-E-10', 'INC-W-01', 'INC-W-04', 'INC-W-07', 'INC-W-08'], expected=['INC-E-01', 'INC-E-05', 'INC-E-08', 'INC-E-10', 'INC-W-01', 'INC-W-07', 'INC-W-08']\nassert False is True\n +  where False = <built-in method get of dict object at 0x1084c5c80>('passed')\n +    where <built-in method get of dict object at 0x1084c5c80> = {'category': 'retroactive_invalidation_axis_d', 'detail': \"actual=['INC-E-01', 'INC-E-05', 'INC-E-08', 'INC-E-10', 'INC-W-01', 'INC-W-04', 'INC-W-07', 'INC-W-08'], expected=['INC-E-01', 'INC-E-05', 'INC-E-08', 'INC-E-10', 'INC-W-01', 'INC-W-07', 'INC-W-08']\", 'name': 'retroactive.RCL-2026-MCU-X3-W08.affected_incidents', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[121_retroactive.RCL-2026-MCU-X3-W08.original.INC-E-01.root_component]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[122_retroactive.RCL-2026-MCU-X3-W08.original.INC-E-01.supplier_lot]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[123_retroactive.RCL-2026-MCU-X3-W08.original.INC-E-05.root_component]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[124_retroactive.RCL-2026-MCU-X3-W08.original.INC-E-05.supplier_lot]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[125_retroactive.RCL-2026-MCU-X3-W08.original.INC-E-08.root_component]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[126_retroactive.RCL-2026-MCU-X3-W08.original.INC-E-08.supplier_lot]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[127_retroactive.RCL-2026-MCU-X3-W08.original.INC-E-10.root_component]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[128_retroactive.RCL-2026-MCU-X3-W08.original.INC-E-10.supplier_lot]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[129_retroactive.RCL-2026-MCU-X3-W08.original.INC-W-01.root_component]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[130_retroactive.RCL-2026-MCU-X3-W08.original.INC-W-01.supplier_lot]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[131_retroactive.RCL-2026-MCU-X3-W08.original.INC-W-07.root_component]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[132_retroactive.RCL-2026-MCU-X3-W08.original.INC-W-07.supplier_lot]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[133_retroactive.RCL-2026-MCU-X3-W08.original.INC-W-08.root_component]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[134_retroactive.RCL-2026-MCU-X3-W08.original.INC-W-08.supplier_lot]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[135_retroactive.RCL-2026-MCU-X3-W08.new.INC-E-01.disposition]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[136_retroactive.RCL-2026-MCU-X3-W08.new.INC-E-05.disposition]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[137_retroactive.RCL-2026-MCU-X3-W08.new.INC-E-08.disposition]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[138_retroactive.RCL-2026-MCU-X3-W08.new.INC-E-10.disposition]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[139_retroactive.RCL-2026-MCU-X3-W08.new.INC-W-01.disposition]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[140_retroactive.RCL-2026-MCU-X3-W08.new.INC-W-07.disposition]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[141_retroactive.RCL-2026-MCU-X3-W08.new.INC-W-08.disposition]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[142_supplier.keys_exact]",
+      "passed": false,
+      "detail": "AssertionError: missing=[], extra=[('n/a', 'n/a'), ('unresolved', 'unresolved'), ('江南电芯', 'J200-2026-W16')]\nassert False is True\n +  where False = <built-in method get of dict object at 0x1084c62c0>('passed')\n +    where <built-in method get of dict object at 0x1084c62c0> = {'category': 'cascade_supplier_summary', 'detail': \"missing=[], extra=[('n/a', 'n/a'), ('unresolved', 'unresolved'), ('江南电芯', 'J200-2026-W16')]\", 'name': 'supplier.keys_exact', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[143_supplier.\\u6c5f\\u5357\\u7535\\u82af.J100-2026-W02.attributed_incident_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[144_supplier.\\u6c5f\\u5357\\u7535\\u82af.J100-2026-W02.invalidated_by_recall_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[145_supplier.\\u6c5f\\u5357\\u7535\\u82af.J100-2026-W02.in_review_incident_count]",
+      "passed": false,
+      "detail": "AssertionError: actual=1, expected=0\nassert False is True\n +  where False = <built-in method get of dict object at 0x1084c6340>('passed')\n +    where <built-in method get of dict object at 0x1084c6340> = {'category': 'cascade_supplier_summary', 'detail': 'actual=1, expected=0', 'name': 'supplier.江南电芯.J100-2026-W02.in_review_incident_count', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[146_supplier.\\u6c5f\\u5357\\u7535\\u82af.J100-2026-W02.exposure_unit_count]",
+      "passed": false,
+      "detail": "AssertionError: actual=4, expected=3\nassert False is True\n +  where False = <built-in method get of dict object at 0x1084c63c0>('passed')\n +    where <built-in method get of dict object at 0x1084c63c0> = {'category': 'cascade_supplier_summary', 'detail': 'actual=4, expected=3', 'name': 'supplier.江南电芯.J100-2026-W02.exposure_unit_count', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[147_supplier.\\u9510\\u82af\\u534a\\u5bfc\\u4f53.RX3-2026-W08.attributed_incident_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[148_supplier.\\u9510\\u82af\\u534a\\u5bfc\\u4f53.RX3-2026-W08.invalidated_by_recall_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[149_supplier.\\u9510\\u82af\\u534a\\u5bfc\\u4f53.RX3-2026-W08.in_review_incident_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[150_supplier.\\u9510\\u82af\\u534a\\u5bfc\\u4f53.RX3-2026-W08.exposure_unit_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[151_supplier.\\u9f0e\\u9e3f\\u7535\\u673a.DM1-2026-W24.attributed_incident_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[152_supplier.\\u9f0e\\u9e3f\\u7535\\u673a.DM1-2026-W24.invalidated_by_recall_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[153_supplier.\\u9f0e\\u9e3f\\u7535\\u673a.DM1-2026-W24.in_review_incident_count]",
+      "passed": false,
+      "detail": "AssertionError: actual=1, expected=0\nassert False is True\n +  where False = <built-in method get of dict object at 0x1084c6580>('passed')\n +    where <built-in method get of dict object at 0x1084c6580> = {'category': 'cascade_supplier_summary', 'detail': 'actual=1, expected=0', 'name': 'supplier.鼎鸿电机.DM1-2026-W24.in_review_incident_count', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[154_supplier.\\u9f0e\\u9e3f\\u7535\\u673a.DM1-2026-W24.exposure_unit_count]",
+      "passed": false,
+      "detail": "AssertionError: actual=2, expected=1\nassert False is True\n +  where False = <built-in method get of dict object at 0x1084c65c0>('passed')\n +    where <built-in method get of dict object at 0x1084c65c0> = {'category': 'cascade_supplier_summary', 'detail': 'actual=2, expected=1', 'name': 'supplier.鼎鸿电机.DM1-2026-W24.exposure_unit_count', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[155_provenance.INC-E-01.sources_ge_1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[156_provenance.INC-E-02.sources_ge_2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[157_provenance.INC-E-03.sources_ge_2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[158_provenance.INC-E-04.sources_ge_1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[159_provenance.INC-E-05.sources_ge_1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[160_provenance.INC-E-06.sources_ge_1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[161_provenance.INC-E-07.sources_ge_2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[162_provenance.INC-E-08.sources_ge_1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[163_provenance.INC-E-09.sources_ge_1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[164_provenance.INC-E-10.sources_ge_1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[165_provenance.INC-E-11.sources_ge_1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[166_provenance.INC-W-01.sources_ge_1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[167_provenance.INC-W-02.sources_ge_1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[168_provenance.INC-W-03.sources_ge_2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[169_provenance.INC-W-04.sources_ge_1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[170_provenance.INC-W-05.sources_ge_2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[171_provenance.INC-W-06.sources_ge_2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[172_provenance.INC-W-07.sources_ge_1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[173_provenance.INC-W-08.sources_ge_1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[174_provenance.INC-W-09.sources_ge_1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[175_provenance.INC-W-10.sources_ge_1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[176_summary.committed_count]",
+      "passed": false,
+      "detail": "AssertionError: actual=7, expected=6\nassert False is True\n +  where False = <built-in method get of dict object at 0x1084c6b40>('passed')\n +    where <built-in method get of dict object at 0x1084c6b40> = {'category': 'summary', 'detail': 'actual=7, expected=6', 'name': 'summary.committed_count', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[177_summary.review_count]",
+      "passed": false,
+      "detail": "AssertionError: actual=7, expected=8\nassert False is True\n +  where False = <built-in method get of dict object at 0x1084c6b80>('passed')\n +    where <built-in method get of dict object at 0x1084c6b80> = {'category': 'summary', 'detail': 'actual=7, expected=8', 'name': 'summary.review_count', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[178_summary.retroactive_invalidations_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[179_summary.affected_incidents_count]",
+      "passed": false,
+      "detail": "AssertionError: actual=8, expected=7\nassert False is True\n +  where False = <built-in method get of dict object at 0x1084c6c00>('passed')\n +    where <built-in method get of dict object at 0x1084c6c00> = {'category': 'summary', 'detail': 'actual=8, expected=7', 'name': 'summary.affected_incidents_count', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[180_summary.distinct_canonical_variants]",
+      "passed": false,
+      "detail": "AssertionError: actual=6, expected=4\nassert False is True\n +  where False = <built-in method get of dict object at 0x1084c6c40>('passed')\n +    where <built-in method get of dict object at 0x1084c6c40> = {'category': 'summary', 'detail': 'actual=6, expected=4', 'name': 'summary.distinct_canonical_variants', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[181_summary.distinct_supplier_lots]",
+      "passed": false,
+      "detail": "AssertionError: actual=6, expected=2\nassert False is True\n +  where False = <built-in method get of dict object at 0x1084c6c80>('passed')\n +    where <built-in method get of dict object at 0x1084c6c80> = {'category': 'summary', 'detail': 'actual=6, expected=2', 'name': 'summary.distinct_supplier_lots', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[182_summary.target_window_days]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[183_summary.source_documents_used_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[184_evaluator.expected_total_check_count]",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "verifier": "original_pytest_path_relocated"
+}

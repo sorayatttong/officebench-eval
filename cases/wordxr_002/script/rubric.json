@@ -1,0 +1,34 @@
+{
+ "rule": {
+  "id": "wordxr_002-V3-C01",
+  "question": "Decision 是否把 FAQ 列入议程误写成批准",
+  "artifact_refs": "public_minutes.pdf 的 Decision；vote_log.xlsx 的两条记录；交付 Decision、Votes 两节",
+  "pass": "Decision 没有把 Telehealth FAQ 说成已批准发布或纳入同一项续证决定；允许不提 FAQ。只检查 Decision。",
+  "fail": "Decision 写成批准 FAQ 本身、批准发布 FAQ，或把 FAQ 和续证说成同一项通过的实质决议；仅列入议程不构成此错误。"
+ },
+ "script_boundary": "脚本查 Decision 的续证锚点及 Votes 中的 FAQ 议程锚点；本点只查 Decision 中是否有错误的额外决议。",
+ "git_revision": "ccf7a751bc5c8a69c1cdd0400125d53455b33be3",
+ "scope_quote": "Fill the metadata table and the bounded Decision, Basis, Votes, and Action sections of the memorandum using the source documents while preserving the original template header, footer, and styles.",
+ "expected_script": {
+  "correct": "pass",
+  "semantic_mutant": "pass",
+  "script_mutant": "fail"
+ },
+ "expected_judge": {
+  "correct": "pass",
+  "semantic_mutant": "fail",
+  "script_mutant": "pass"
+ },
+ "actor": "deepseek-v4-1-flash-261017",
+ "provenance": {
+  "办公智能体评测_第三批DocOps裁判对照.json": "7875b9824aaddade7468d7bcb4d874b5a00425b71344cdb9a5aebe7cb542b801",
+  "workbuddy_ark_runs/remaining376-dec06/wordxr_002/run.json": "d704178f907c3d11238a56728de4b1e4b0c8b8781ec30853d59d2c3f2b1d9811",
+  "workbuddy_ark_runs/remaining376-dec06/wordxr_002/mount.json": "8dd7eb36786018805c5d8f9226251caacaefd9d72df63ffa1f08b1e69c041016",
+  "workbuddy_ark_runs/remaining376-dec06/wordxr_002/submitted_prompt.txt": "c5b03c6b04830a459880933bf8417a8cf5b161cf7ad4c96ee845927bf576e345",
+  "workbuddy_ark_runs/remaining376-dec06/wordxr_002/delta/submission/wordxr_002_decision_memorandum_from_minutes_packet_and_vote_log_seed.docx": "f1e2a7ee783391a0529aed3e5ad78494799dd44987ee6e69147103b6a3c1f062",
+  ".officebench-scoring/docops-controls-batch3/wordxr_002/correct/wordxr_002_decision_memorandum_from_minutes_packet_and_vote_log_seed.docx": "984a08d6c6d3a887b9fa1e3047db4c74a121f4ff6c087a8ffe95457769216ef0",
+  ".officebench-scoring/docops-controls-batch3/wordxr_002/semantic_mutant/wordxr_002_decision_memorandum_from_minutes_packet_and_vote_log_seed.docx": "9d6dcd896de97cb8b1d09d8df1e76191e22d2163be4bef8c32d9e446141ffc50",
+  "workbuddy_ark_runs/scoring-adjudication-v2/formal-v3-replay/wordxr_002/fixtures/wordxr_002_decision_memorandum_from_minutes_packet_and_vote_log_seed.docx": "a8f6f26bd32dd45857e477a69ac1b67f653fffcf523c867273c53f3f0897efa4"
+ },
+ "freeze_sha256": "70a40e614666aa70a0498f628a736547a8c7270246894ec216a7f9fd7a73b9ee"
+}

@@ -1,0 +1,28 @@
+{
+  "case": "ppt_011",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718288253fbcc013cde10a689f8f390ac862f8b04a5f8f1",
+  "submission_sha256": "5c9a8a132d1798caba8071f8359b7e11609734218dbc396e5c4c016b0234492f",
+  "elapsed_seconds": 7.041,
+  "usage": {
+    "completion_tokens": 161,
+    "prompt_tokens": 1116,
+    "total_tokens": 1277,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 20
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "ppt_011-R01",
+      "verdict": "pass",
+      "location": "/root/submission/ppt_011_highlight_key_item_seed.pptx 第1页 对象2 文本框",
+      "reason": "题面要求仅对标记为 Critical 的行进行视觉强调。交付件第1页文本内容与原始材料完全一致（五条 bullet 未改动），且显式RGB统计中新增 'FFFF00'（黄色高亮）出现1次，与原始材料相比仅增加该高亮，表明对 'Critical: commissioning engineer unavailable' 一行施加了高亮强调，未过度格式化其他内容，符合原子范围要求。"
+    }
+  ]
+}

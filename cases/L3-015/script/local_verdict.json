@@ -1,0 +1,33 @@
+{
+  "status": "fail",
+  "log": ".FFF.                                                                    [100%]\n=================================== FAILURES ===================================\n__________ test_sheet_order_tabs_tables_formulas_and_privacy_cleanup ___________\n<replay>/tests/test_outputs.py:154: in test_sheet_order_tabs_tables_formulas_and_privacy_cleanup\n    assert tab_color(wb[sheet]) == color\nE   assert None == '70AD47'\nE    +  where None = tab_color(<Worksheet \"Repair Dashboard\">)\n______ test_tables_formats_validation_comments_and_conditional_formatting ______\n<replay>/tests/test_outputs.py:168: in test_tables_formats_validation_comments_and_conditional_formatting\n    assert wb[sheet].freeze_panes == pane\nE   AssertionError: assert 'A5' == 'A4'\nE     \nE     - A4\nE     + A5\n_____________________ test_dashboard_chart_and_protection ______________________\n<replay>/tests/test_outputs.py:198: in test_dashboard_chart_and_protection\n    assert chart_reference(chart, \"cat\") == chart_spec[\"categories\"]\nE   assert \"'Category Rollup'!$A$4:$A$7\" == \"'Category Rollup'!$A$2:$A$7\"\nE     \nE     - 'Category Rollup'!$A$2:$A$7\nE     ?                      ^\nE     + 'Category Rollup'!$A$4:$A$7\nE     ?                      ^\n- generated xml file: <replay>/result.xml -\n=========================== short test summary info ============================\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_sheet_order_tabs_tables_formulas_and_privacy_cleanup\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_tables_formats_validation_comments_and_conditional_formatting\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_dashboard_chart_and_protection\n3 failed, 2 passed in 1.73s\n",
+  "checks": [
+    {
+      "name": "test_output_exists_and_is_xlsx",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_sheet_order_tabs_tables_formulas_and_privacy_cleanup",
+      "verdict": "fail",
+      "detail": "assert None == '70AD47'\n +  where None = tab_color(<Worksheet \"Repair Dashboard\">)\n<replay>/tests/test_outputs.py:154: in test_sheet_order_tabs_tables_formulas_and_privacy_cleanup\n    assert tab_color(wb[sheet]) == color\nE   assert None == '70AD47'\nE    +  where None = tab_color(<Worksheet \"Repair Dashboard\">)"
+    },
+    {
+      "name": "test_tables_formats_validation_comments_and_conditional_formatting",
+      "verdict": "fail",
+      "detail": "AssertionError: assert 'A5' == 'A4'\n  \n  - A4\n  + A5\n<replay>/tests/test_outputs.py:168: in test_tables_formats_validation_comments_and_conditional_formatting\n    assert wb[sheet].freeze_panes == pane\nE   AssertionError: assert 'A5' == 'A4'\nE     \nE     - A4\nE     + A5"
+    },
+    {
+      "name": "test_dashboard_chart_and_protection",
+      "verdict": "fail",
+      "detail": "assert \"'Category Rollup'!$A$4:$A$7\" == \"'Category Rollup'!$A$2:$A$7\"\n  \n  - 'Category Rollup'!$A$2:$A$7\n  ?                      ^\n  + 'Category Rollup'!$A$4:$A$7\n  ?                      ^\n<replay>/tests/test_outputs.py:198: in test_dashboard_chart_and_protection\n    assert chart_reference(chart, \"cat\") == chart_spec[\"categories\"]\nE   assert \"'Category Rollup'!$A$4:$A$7\" == \"'Category Rollup'!$A$2:$A$7\"\nE     \nE     - 'Category Rollup'!$A$2:$A$7\nE     ?                      ^\nE     + 'Category Rollup'!$A$4:$A$7\nE     ?                      ^"
+    },
+    {
+      "name": "test_source_artifact_was_not_modified",
+      "verdict": "pass",
+      "detail": ""
+    }
+  ],
+  "native_assertion_bundle": true,
+  "detail": "原版验证器 5 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+}

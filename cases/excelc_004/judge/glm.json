@@ -1,0 +1,28 @@
+{
+  "case": "excelc_004",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718317436ff09694d6072d8a7d915e5534de6ce67a6ef0f",
+  "submission_sha256": "39d155d40c587d00223594e0af72fea64b6e6885adacfa010e0efc6c9dcb97d5",
+  "elapsed_seconds": 4.258,
+  "usage": {
+    "completion_tokens": 191,
+    "prompt_tokens": 1725,
+    "total_tokens": 1916,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 25
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "excelc_004-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/excelc_004_outline_and_print_ready_program_plan_seed.xlsx，工作表 Program Plan",
+      "reason": "题面要求行4/7/10为顶级节、明细行用行分级（outline）分组、单页横向打印且重复第2行。交付件提取内容仅含单元格值与填充色（A1:D12 与原始材料一致），未提供行分级（outlineLevel/row grouping）、页面设置（orientation、fitToPage、print titles）等证据，无法判定这些明确要求是否落实，需补充工作表 XML 中 sheetFormatPr/row outlineLevel、pageSetup 与 definedName(_xlnm.Print_Titles) 信息。"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "L4-076",
+ "scene": "数据分析",
+ "status": "verified",
+ "rule_score": null,
+ "judge_score": null,
+ "final_score": null,
+ "formal_combined": null,
+ "judge_status": "not_frozen",
+ "rule_status": "checked_bundle",
+ "group": "docops",
+ "lane": "pilot_candidate",
+ "script_files": [
+  "script/local_verdict.json",
+  "script/diagnostic.json"
+ ],
+ "judge_files": [
+  "judge/kimi.json",
+  "judge/glm.json",
+  "judge/rubric_metadata.json"
+ ]
+}

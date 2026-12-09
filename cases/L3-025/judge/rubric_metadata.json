@@ -1,0 +1,22 @@
+{
+ "role": "candidate",
+ "rubrics": [
+  {
+   "id": "L3-025-J01",
+   "dimension": "准确性",
+   "use": "语义补评候选｜试跑用，暂不纳入总分",
+   "artifact_refs": "公开披露 deck 的事件叙述与更正内容；原始演示文件；需定位原件与交付证据",
+   "question": "是否满足以下可核实的内容要求：披露叙述能区分已有结论与尚未确认的说法，与题面规定的公开口径一致？",
+   "pass_criteria": [
+    "披露叙述能区分已有结论与尚未确认的说法，与题面规定的公开口径一致。"
+   ],
+   "fail_criteria": [
+    "把未经证实的归因或状态写成既定结论，或在不同页继续沿用已更正的事实。"
+   ],
+   "basis": [
+    "https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/docops_v2_l3_025_pptx_ai_incident_disclosure_packet/instruction.md"
+   ]
+  }
+ ],
+ "clipped": []
+}

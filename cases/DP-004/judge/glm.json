@@ -1,0 +1,130 @@
+{
+  "case": "DP-004",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "02179671376806707005dfef246e52b604ee0c3d8ecfb3477823b",
+  "submission_sha256": "6554ec0e6507b8746df216bd37b6deaed5d8773d5c7c163d9ef85848160b8e8b",
+  "elapsed_seconds": 48.783,
+  "usage": {
+    "completion_tokens": 3173,
+    "prompt_tokens": 39491,
+    "total_tokens": 42664,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 803
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "control_control_level_source_doc_names_winning_authority",
+      "verdict": "pass",
+      "location": "output/effective_control_state.json control_states[*].source_doc / authority_level / control_note",
+      "reason": "C2/C3/C4 的 control 级 source_doc 均指向当前获胜文件 notices/regulatory_notice_RC-2026-22.md（authority_level=regulatory_notice）；C1 的 control 级 source_doc 为 base rev3，但 control_note 明确说明“当前口径由签署附录 SC-2026-07 收紧为夜班双签”，且 SITE-C1.2 步骤自带 signed_site_appendix 来源与 supersedes=[BASE-C1.2]，未出现把 base/site/FAQ/notice 拼接为同一权威的情况，superseded/FAQ 材料均只在 inactive_refs 与 conflict_register 中出现。"
+    },
+    {
+      "id": "current_source_docs_exclude_inactive_material",
+      "verdict": "pass",
+      "location": "metadata.source_docs_used 各条目 status/used_for 字段",
+      "reason": "source_docs_used 中每个文件带 status 字段：current/signed_active/active_notice 与 archived、unsigned_draft、superseded_notice、clarification_only 明确区分；归档 rev1/rev2、RC-2026-17、SC-2026-08 草案、FAQ 的 used_for 均注明“仅用于冲突与失效追溯/不覆盖硬性阈值”，另有 source_docs_not_used 单列 misc/README_package_note.txt，当前权威与失效背景可分辨。"
+    },
+    {
+      "id": "metadata_source_docs_have_current_vs_inactive_breakdown",
+      "verdict": "pass",
+      "location": "metadata.source_docs_used / source_docs_not_used / register_entries_without_payload",
+      "reason": "metadata 通过逐条 status 标签把 current/signed_active/active_notice 与 archived/unsigned_draft/superseded_notice/clarification_only 分组，并给出具体 doc_path（可审计的 source id），register_entries_without_payload 还给出 count=35 与示例路径，权威总体可审计。"
+    },
+    {
+      "id": "active_control_population_matches_metadata_counts",
+      "verdict": "pass",
+      "location": "summary 与 control_states/inactive_controls/conflict_register/role_specific_overrides/retroactive_actions",
+      "reason": "逐项核对：effective_control_count=4 对应 4 个 control；effective_step_count=12 对应 C1(2)+C2(3)+C3(4)+C4(3)；active_warning_count=6 对应 2+2+1+1；inactive_object_count=23 与 inactive_controls 数组 23 条一致，inactive_by_status 分项 2+4+1+1+3+2+8+1+1=23；conflict_count=8、需人工备注 4 条（CF-002/003/006/008）、override 1 条、retroactive 2 条均与明细一致，且全部使用同一 as_of_date=2026-08-20、华南冷链库、夜班QA复核员口径。"
+    },
+    {
+      "id": "control_appendix_bindings_use_ids_with_role_rows",
+      "verdict": "pass",
+      "location": "control_states[*].bound_appendices 与 appendix_bindings",
+      "reason": "各 control 的 bound_appendices 为紧凑 id（APP-A/APP-B/APP-C），appendix_bindings 中分别列出 bound_controls 与 required_rows（如 ROLE-NIGHT-QA、TEMP-BREAK-12、RET-H2H3-540 等具体行），并附 excluded_rows_note，角色行与 control 的连接可审计。"
+    },
+    {
+      "id": "control_authority_level_uses_canonical_tokens",
+      "verdict": "pass",
+      "location": "control_states/inactive_controls/conflict_register 中所有 authority_level 字段",
+      "reason": "authority_level 全部为稳定 token：base_sop、signed_site_appendix、regulatory_notice、incident_triggered_control、training_gate、faq、archived、none；解释性文字均放在 note/resolution/reason 字段，无散文式取值。"
+    },
+    {
+      "id": "hardcheck_denominator_matches_visible_populations",
+      "verdict": "pass",
+      "location": "summary.inactive_by_status / effective_step_count 等",
+      "reason": "各计数均能回溯到可见明细行（见第4项核对），inactive_by_status 按状态分项且总和等于 inactive_object_count=23，training_pending_target_role、future_training、faq_only 等复核类对象未被隐藏在 clean 总数中。"
+    },
+    {
+      "id": "detail_summary_semantic_consistency",
+      "verdict": "pass",
+      "location": "summary.key_determinations / open_items 与明细记录",
+      "reason": "summary 关键结论（12分钟为当前阈值、10分钟 pending、RC-2026-17 失效、IR-036-001/002 H1→H2、RSO-001 覆盖、FAQ 不改阈值）与 control_states、inactive_controls、conflict_register、retroactive_actions、role_specific_overrides 明细逐条一致，状态标签（training_pending_target_role、superseded_notice 等）与明细相同。"
+    },
+    {
+      "id": "expanded_summary_uses_same_scope_as_details",
+      "verdict": "pass",
+      "location": "summary 全节",
+      "reason": "summary 的计数与结论均限定在同一 as_of_date=2026-08-20、华南冷链库、夜班QA复核员范围，与明细一致；对非目标角色（仓储收货员 10 分钟）的结论明确标注为 role_specific_overrides 范围，未混淆总体。"
+    },
+    {
+      "id": "active_control_steps_have_required_provenance_fields",
+      "verdict": "pass",
+      "location": "control_states[*].effective_steps[*]",
+      "reason": "每个有效步骤含 step_id、text、source_doc、authority_level、applies_to（站点/角色）、training_gate（含 release 日期与状态），通知步骤另有 effective_from（如 NOTICE22-C2.1 的 2026-08-05、NOTICE22A-C2.4 的 2026-08-01），active_warnings 与 bound_appendices 挂在对应 control 上，可重建生效原因。"
+    },
+    {
+      "id": "active_step_source_names_winning_authority_not_superseded_base",
+      "verdict": "pass",
+      "location": "effective_steps 各条 source_doc 与 supersedes 字段",
+      "reason": "有效步骤来源均为当前获胜文件（RC-2026-22、RC-2026-22A、SC-2026-07、base rev3 未被取代的条款），被取代的 BASE-C2.1、NOTICE17-*、INC-C2.3 等只出现在 supersedes/inactive_refs，未与当前来源并列为同等权威；base 与 site 并存处（C1/C3）通过 supersedes 与 control_note 说明 site 胜出。"
+    },
+    {
+      "id": "artifact_contains_task_specific_evidence_not_placeholders",
+      "verdict": "pass",
+      "location": "全文",
+      "reason": "交付件充满任务特定内容：具体步骤 ID（NOTICE22-C2.1、SITE-C1.2）、日期（2026-08-01/08-05/08-18/08-30）、阈值（12/10/20/30 分钟）、事件记录（IR-036-001/002）、培训编号（TR-036-NQ-23、TR-036-WH-23）等，无占位符或通用样板。"
+    },
+    {
+      "id": "authority_order_is_applied_consistently_to_conflicts",
+      "verdict": "pass",
+      "location": "conflict_register CF-001~CF-008",
+      "reason": "各冲突的获胜方均符合 metadata.authority_order（regulatory_notice > incident_triggered_control > signed_site_appendix > training_gate > base_sop > faq）：CF-001 通知胜 base/FAQ，CF-003 通知胜事件触发控制，CF-004 签署附录胜 base，CF-002/CF-008 按培训门禁判定 10 分钟与 H2 权限 pending；草案/归档/FAQ 均未成为 active winner。"
+    },
+    {
+      "id": "conflict_resolution_is_traceable",
+      "verdict": "pass",
+      "location": "conflict_register 各条 losing_source/winning_source/resolution",
+      "reason": "每条冲突列出 losing_source 与 winning_source 的 step_id、source_doc、value、authority_level，resolution 引用具体规则（如 RC-2026-22A 明文覆盖 14 天口径、TR-036-NQ-23 释放日 2026-08-30 晚于 as_of_date），证据键具体可审计。"
+    },
+    {
+      "id": "control_retroactive_actions_bind_window_and_record_pair",
+      "verdict": "pass",
+      "location": "retroactive_actions RA-001/RA-002",
+      "reason": "两条记录均含 source_doc（RC-2026-22A）、issue_date=2026-08-19、retroactive_effective_date=2026-08-01、as_of_date、affected_record 与事件日期（IR-036-001/2026-08-02、IR-036-002/2026-08-08）、paired_with 及配对日期、trigger_rule（NOTICE22A-C2.4 7天窗口）、original/new severity（H1→H2）与 rationale，窗口与配对依据完整。"
+    },
+    {
+      "id": "control_training_gate_and_role_override_dates_visible",
+      "verdict": "pass",
+      "location": "role_specific_overrides RSO-001 与 inactive_controls 中 NOTICE23-C2.1/TR-036-H2",
+      "reason": "RSO-001 含 role=仓储收货员、site、control_id、base_step_id=NOTICE22-C2.1、overriding_step_id=NOTICE23-C2.1、training_evidence_id=TR-036-WH-23、training_release_date=2026-08-15、notice_effective_date=2026-08-18、effective_for_role_from 与 reason；目标角色 pending 的 10 分钟步骤与 TR-036-H2 future_training 均列入 inactive_controls 并带日期依据。"
+    },
+    {
+      "id": "inactive_controls_have_replacement_mapping",
+      "verdict": "pass",
+      "location": "inactive_controls 23 条",
+      "reason": "每条 inactive 记录含 inactive_reason、replaced_by、source_doc、status：如 BASE-C2.1→NOTICE22-C2.1、NOTICE17-C3.1→NOTICE22-C2.2/NOTICE22-C3.3、INC-C2.3→NOTICE22A-C2.4、DRAFT-* 标注 unsigned_draft 并指向现行条款、TR-036-H2 标注 future_training 及释放日，无仅写“superseded”而无替代指向的条目。"
+    },
+    {
+      "id": "training_pending_controls_are_not_active_for_target_role",
+      "verdict": "pass",
+      "location": "control_states CC-036-C2.effective_steps 与 inactive_controls 中 NOTICE23-C2.1",
+      "reason": "NOTICE23-C2.1（10分钟）未出现在任何 effective_steps，而是以 status=training_pending_target_role 列入 inactive_controls，附 training_id=TR-036-NQ-23、training_release_date=2026-08-30（晚于 as_of_date 2026-08-20）的日期依据；目标角色有效步骤保持 NOTICE22-C2.1 的 12 分钟口径。"
+    }
+  ]
+}

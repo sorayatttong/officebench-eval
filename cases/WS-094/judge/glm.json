@@ -1,0 +1,46 @@
+{
+ "case": "WS-094",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "0217967159899691a8dd591c9e3190a609d5cb270370aeee87f8f",
+ "submission_sha256": "42f69b3b44a93b5ece6ec2708172f0f8204575da391f3cdfa950afa1f71e2256",
+ "elapsed_seconds": 3.892,
+ "usage": {
+  "completion_tokens": 245,
+  "prompt_tokens": 2296,
+  "total_tokens": 2541,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-094-J01",
+   "verdict": "evidence_error",
+   "location": "部门职责管理手册.doc（全文无法提取）",
+   "reason": "交付件文本提取失败（ValueError），无法核对采购部、质量部的章节归属及职责条目数量，需提供可提取的文档文本。"
+  },
+  {
+   "id": "WS-094-J02",
+   "verdict": "evidence_error",
+   "location": "部门职责管理手册.doc（全文无法提取）",
+   "reason": "文档内容无法提取，无法判断综合管理部/行政部归口管理职责的表述规范性与完整性，需提供文档正文。"
+  },
+  {
+   "id": "WS-094-J06",
+   "verdict": "evidence_error",
+   "location": "部门职责管理手册.doc（全文无法提取）",
+   "reason": "无法获取文档结构与章节顺序信息，无法评估结构规范性与层级明确性，需提供可读取的文档内容。"
+  },
+  {
+   "id": "WS-094-J08",
+   "verdict": "evidence_error",
+   "location": "部门职责管理手册.doc（全文无法提取）",
+   "reason": "文档文本提取失败，无法比对全部内容与正式发布版核心要求的一致性，需提供文档正文以便逐条核对。"
+  }
+ ]
+}

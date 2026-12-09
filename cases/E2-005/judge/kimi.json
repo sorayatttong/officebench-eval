@@ -1,0 +1,28 @@
+{
+  "case": "E2-005",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718232029f2128ccb571cc61eead5cf4e855d198a68c888",
+  "submission_sha256": "57f38995df3da523e68d83ea21b014ea34276a9500c658585d52a26f51e7dd45",
+  "elapsed_seconds": 7.126,
+  "usage": {
+    "completion_tokens": 249,
+    "prompt_tokens": 2714,
+    "total_tokens": 2963,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-005-R01",
+      "verdict": "pass",
+      "location": "edited.xlsx 的 Data!C5；对照 input.xlsx 的 Data!C5，并复核 Data!A2:H11、Summary!B2/B4 及 Assumptions、Lists 工作表",
+      "reason": "题面要求仅将 SO-104 的城市改为 Chengdu，并保留其他字段、公式、引用和隐藏设置。交付件 edited.xlsx 中 SO-104 仍位于 Data 第5行，Data!C5 已由原件的 Guangzhou 正确改为 Chengdu；该行 A5、B5、D5:H5 均保持原值，G5 仍为公式 =E5*F5。其余订单记录未变，Summary!B2 的 =SUM(Data!G2:G11)、Summary!B4 的 =Data!G2/Assumptions!B3 以及 Assumptions、Lists 的内容均保留，所列填充和数字格式也与原件一致。"
+    }
+  ]
+}

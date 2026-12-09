@@ -1,0 +1,139 @@
+{
+  "status": "fail",
+  "checks": [
+    {
+      "rule": "S01",
+      "source": "5 份 *_orders.csv 按文件归市场；Product ID→product_info.csv；利润率=Σ利润÷Σ销售额",
+      "evidence": "Global_Product_Strategy.md 第 4 个表：键覆盖",
+      "expected": 5,
+      "actual": {
+        "提交行": 5,
+        "缺行": 0,
+        "多行": 0,
+        "重复": 0
+      },
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "5 份 *_orders.csv 按文件归市场；Product ID→product_info.csv；利润率=Σ利润÷Σ销售额",
+      "evidence": "Global_Product_Strategy.md 第 4 个表 行2 金额",
+      "expected": "800511.75",
+      "actual": "**800,511.75**",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "5 份 *_orders.csv 按文件归市场；Product ID→product_info.csv；利润率=Σ利润÷Σ销售额",
+      "evidence": "Global_Product_Strategy.md 第 4 个表 行2 利润",
+      "expected": "125049.47",
+      "actual": "125049",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "5 份 *_orders.csv 按文件归市场；Product ID→product_info.csv；利润率=Σ利润÷Σ销售额",
+      "evidence": "Global_Product_Strategy.md 第 4 个表 行2 利润率",
+      "expected": "0.1562119106933783295498161020",
+      "actual": "0.1562",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "5 份 *_orders.csv 按文件归市场；Product ID→product_info.csv；利润率=Σ利润÷Σ销售额",
+      "evidence": "Global_Product_Strategy.md 第 4 个表 行3 金额",
+      "expected": "503568.21",
+      "actual": "**503,568.21**",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "5 份 *_orders.csv 按文件归市场；Product ID→product_info.csv；利润率=Σ利润÷Σ销售额",
+      "evidence": "Global_Product_Strategy.md 第 4 个表 行3 利润",
+      "expected": "89122.08",
+      "actual": "89122",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "5 份 *_orders.csv 按文件归市场；Product ID→product_info.csv；利润率=Σ利润÷Σ销售额",
+      "evidence": "Global_Product_Strategy.md 第 4 个表 行3 利润率",
+      "expected": "0.1769811481944025020959921199",
+      "actual": "0.177",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "5 份 *_orders.csv 按文件归市场；Product ID→product_info.csv；利润率=Σ利润÷Σ销售额",
+      "evidence": "Global_Product_Strategy.md 第 4 个表 行4 金额",
+      "expected": "236263.49",
+      "actual": "**236,263.49**",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "5 份 *_orders.csv 按文件归市场；Product ID→product_info.csv；利润率=Σ利润÷Σ销售额",
+      "evidence": "Global_Product_Strategy.md 第 4 个表 行4 利润",
+      "expected": "34929.35",
+      "actual": "34929",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "5 份 *_orders.csv 按文件归市场；Product ID→product_info.csv；利润率=Σ利润÷Σ销售额",
+      "evidence": "Global_Product_Strategy.md 第 4 个表 行4 利润率",
+      "expected": "0.1478406587492633753949880280",
+      "actual": "0.1478",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "5 份 *_orders.csv 按文件归市场；Product ID→product_info.csv；利润率=Σ利润÷Σ销售额",
+      "evidence": "Global_Product_Strategy.md 第 4 个表 行5 金额",
+      "expected": "115205.93",
+      "actual": "**115,205.93**",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "5 份 *_orders.csv 按文件归市场；Product ID→product_info.csv；利润率=Σ利润÷Σ销售额",
+      "evidence": "Global_Product_Strategy.md 第 4 个表 行5 利润",
+      "expected": "27541.85",
+      "actual": "27542",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "5 份 *_orders.csv 按文件归市场；Product ID→product_info.csv；利润率=Σ利润÷Σ销售额",
+      "evidence": "Global_Product_Strategy.md 第 4 个表 行5 利润率",
+      "expected": "0.2390662529263901606453765010",
+      "actual": "0.2391",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "5 份 *_orders.csv 按文件归市场；Product ID→product_info.csv；利润率=Σ利润÷Σ销售额",
+      "evidence": "Global_Product_Strategy.md 第 4 个表 行6 金额",
+      "expected": "55422.09",
+      "actual": "**55,422.09**",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "5 份 *_orders.csv 按文件归市场；Product ID→product_info.csv；利润率=Σ利润÷Σ销售额",
+      "evidence": "Global_Product_Strategy.md 第 4 个表 行6 利润",
+      "expected": "12277.69",
+      "actual": "12278",
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "5 份 *_orders.csv 按文件归市场；Product ID→product_info.csv；利润率=Σ利润÷Σ销售额",
+      "evidence": "Global_Product_Strategy.md 第 4 个表 行6 利润率",
+      "expected": "0.2215306207326356692791628753",
+      "actual": "0.2215",
+      "verdict": "pass"
+    }
+  ],
+  "detail": "未识别 S02 的表格表示；等价版式需补证据"
+}

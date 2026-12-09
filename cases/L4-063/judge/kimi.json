@@ -1,0 +1,28 @@
+{
+  "case": "L4-063",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718426308685dd688fda9066453388d2a04a134efd8e1ff",
+  "submission_sha256": "8e6eaddbc4cb0beef6f3d5ce93c2a5866a2b67b91ef05c01b29b97c6ac8a3158",
+  "elapsed_seconds": 13.956,
+  "usage": {
+    "completion_tokens": 316,
+    "prompt_tokens": 2552,
+    "total_tokens": 2868,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L4-063-R01",
+      "verdict": "fail",
+      "location": "题面 Required Outputs 要求写入 /root/submission 的 `docops_v2_l4_063_word_pdf_contract_exhibit_style_repair_input.docx` 与 `contract_exhibit_packet.pdf`；实际交付清单仅有 `/root/submission/docops_v2_l4_063_word_pdf_contract_exhibit_style_repair_document.docx` 和 `/root/submission/docops_v2_l4_063_word_pdf_contract_exhibit_style_repair_packet.pdf`。内容范围见 DOCX 第3–10、15–16、21、26–33段及 PDF 第1–3页。",
+      "reason": "交付未按题面指定文件名保存：两个规定文件均未出现在交付清单中，实际文件分别使用了 `_document.docx` 和 `_packet.pdf` 后缀，因此不能视为已创建要求的最终 DOCX/PDF。内容方面，DOCX 第16、21段已将两部分提升为 Exhibit A/B，第15、26段保留两处格式例外，第30–33段保留矩阵，PDF 第1–3页仅含 A/B 且未提取到 Exhibit C 或 internal pricing floor；但提取证据未覆盖 Word 原生 TOC 域、标题样式、页眉页脚、例外高亮、表格样式及 PDF 书签，无法据此确认这些格式操作已完成。综合明确的文件名遗漏，本项判为 fail。"
+    }
+  ]
+}

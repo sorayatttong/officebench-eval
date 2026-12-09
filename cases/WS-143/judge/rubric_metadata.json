@@ -1,0 +1,121 @@
+{
+ "role": "native_artifact_only",
+ "rubrics": [
+  {
+   "id": "WS-143-J01",
+   "check": "输出报告中是否显示共有67条posts被成功分析？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-143-J02",
+   "check": "平台分析表格中是否包含Facebook和Instagram两行数据？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-143-J03",
+   "check": "Facebook平均互动率是否为6.94%？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-143-J04",
+   "check": "Instagram平均互动率是否为5.66%？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-143-J05",
+   "check": "Facebook平均点赞数是否约为1,026,200？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-143-J06",
+   "check": "Instagram平均点赞数是否约为1,645,666？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-143-J07",
+   "check": "Facebook平均曝光量是否约为140,861,428，Instagram平均曝光量是否约为154,450,566？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-143-J08",
+   "check": "Instagram总新增粉丝数是否为70,152,300？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-143-J09",
+   "check": "Facebook总新增粉丝数是否为16,823,500？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-143-J10",
+   "check": "报告中是否指出Facebook是拥有最高互动率的平台？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-143-J11",
+   "check": "报告中是否指出Instagram是发文最多（53篇）的平台？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-143-J12",
+   "check": "内容类型分析表格中是否包含Image和Text两行数据？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-143-J13",
+   "check": "Text类型内容平均互动率是否为5.97%？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-143-J14",
+   "check": "Image类型内容平均互动率是否为5.90%？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-143-J15",
+   "check": "Text内容平均点赞数是否约为1,612,993？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-143-J16",
+   "check": "Image内容平均曝光量是否约为149,520,000？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-143-J17",
+   "check": "Text内容平均曝光量是否约为153,765,454？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-143-J18",
+   "check": "报告中是否指出Text类型内容是互动率最高的内容类型？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-143-J19",
+   "check": "报告中是否指出Image类型内容是发文最多（34篇）的内容类型？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-143-J20",
+   "check": "报告结论中是否明确给出了哪个平台效果最好，哪种内容类型效果最好？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-143-J22",
+   "check": "输出文件social-media-post-summary.md是否为有效的markdown格式，包含表格和标题层级？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-143-J23",
+   "check": "Facebook详细数据部分是否显示平均评论数约为714,982？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-143-J24",
+   "check": "Instagram详细数据部分是否显示平均分享数约为343,135？",
+   "category": "结果评估"
+  }
+ ],
+ "clipped": []
+}

@@ -1,0 +1,93 @@
+{
+ "case": "WS-358",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "021796715863636c458c1b9272f050d2cdcabf77631faf4fa9662",
+ "submission_sha256": "0423e7811a28cd0e66aff15ccae1742f6e91849b2b723bf6a9c73d831d80c254",
+ "elapsed_seconds": 24.207,
+ "usage": {
+  "completion_tokens": 834,
+  "prompt_tokens": 3076,
+  "total_tokens": 3910,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "error": "ValueError: missing, duplicated, or unexpected rubric IDs"
+  }
+ ],
+ "items": [
+  {
+   "id": "WS-358-J01",
+   "verdict": "fail",
+   "location": "总结报告_2686.csv 第2-20行",
+   "reason": "题面要求从总结报告提取未完成事项；评分点期望12条(待处理6、进行中3、已批准3)。实际统计：待处理6条(第4/6/10/11/17/20行)、进行中7条(第2/7/8/9/13/16/18行)、已批准2条(第5/15行)，共15条，与期望不符"
+  },
+  {
+   "id": "WS-358-J02",
+   "verdict": "fail",
+   "location": "人员清单_7079.csv 第2-20行",
+   "reason": "评分点期望15条(待处理6、进行中6、已批准3)。实际统计：待处理6条(第4/7/10/13/15/16行)、进行中3条(第3/6/12行)、已批准3条(第9/17/19行)，共12条，与期望不符"
+  },
+  {
+   "id": "WS-358-J03",
+   "verdict": "pass",
+   "location": "待办事项.csv 第6-8行",
+   "reason": "财务部3条记录与评分点完全一致：2026-01-13张丽审批(进行中)、2026-01-27周八维护(进行中)、2026-02-09马腾汇报(进行中)"
+  },
+  {
+   "id": "WS-358-J04",
+   "verdict": "pass",
+   "location": "待办事项.csv 第15-16行",
+   "reason": "物流部2条记录与评分点一致：2026-02-01马腾会议(待处理)、2026-02-08王军会议(进行中)"
+  },
+  {
+   "id": "WS-358-J05",
+   "verdict": "pass",
+   "location": "待办事项.csv 第25-28行",
+   "reason": "总经理办公室4条记录与评分点一致：01-31郑十维护(已批准)、02-02孙七汇报(已批准)、02-03张三汇报(已批准)、02-05陈芳检查(待处理)"
+  },
+  {
+   "id": "WS-358-J06",
+   "verdict": "pass",
+   "location": "待办事项.csv 第1-28行",
+   "reason": "文件共28行，含表头1行和27条待办记录，符合要求"
+  },
+  {
+   "id": "WS-358-J11",
+   "verdict": "pass",
+   "location": "待办事项.csv 第1行表头",
+   "reason": "表头包含序号、部门、日期、人员、事项、状态、备注、来源文件，覆盖评分点要求的序号/部门/日期/人员/事项/状态/来源文件七列"
+  },
+  {
+   "id": "WS-358-J12",
+   "verdict": "pass",
+   "location": "待办事项.csv 日期列(第2-28行)",
+   "reason": "所有日期均为YYYY-MM-DD格式，无异常格式"
+  },
+  {
+   "id": "WS-358-J13",
+   "verdict": "pass",
+   "location": "待办事项.csv 来源文件列(第2-28行)",
+   "reason": "逐条核对，如采购部赵六审批标注人员清单_7079.csv、采购部黄欢审批标注总结报告_2686.csv，来源标识与原始材料一致，无错误"
+  },
+  {
+   "id": "WS-358-J14",
+   "verdict": "pass",
+   "location": "待办事项.csv 第2-28行",
+   "reason": "各部门内日期均从早到晚排列，如采购部01-11→01-11→01-12→02-01，总经理办公室01-31→02-02→02-03→02-05，排序正确"
+  },
+  {
+   "id": "WS-358-J15",
+   "verdict": "pass",
+   "location": "待办事项.csv 第2-28行",
+   "reason": "两份CSV中全部27条非完成状态(待处理/进行中/已批准)记录均被提取，仅排除状态为完成的记录，无遗漏"
+  }
+ ]
+}

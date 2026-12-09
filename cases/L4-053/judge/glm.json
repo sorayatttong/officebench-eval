@@ -1,0 +1,28 @@
+{
+  "case": "L4-053",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967184158983742719bd01cfbc48abbca79a5da3a1d6b9c52",
+  "submission_sha256": "4943d1cf36b9b50c4f4e8fbd7cbcc8061f65014bd7376f102be84becaf111f6b",
+  "elapsed_seconds": 10.495,
+  "usage": {
+    "completion_tokens": 579,
+    "prompt_tokens": 8422,
+    "total_tokens": 9001,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 306
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L4-053-R01",
+      "verdict": "pass",
+      "location": "/root/submission/docops_v2_l4_053_pdf_xlsx_film_festival_screening_schedule_public_program.pdf 第1-2页；/root/submission/docops_v2_053_..._schedule_control.xlsx 各工作表",
+      "reason": "两份交付件均位于 /root/submission（文件名带匿名前缀，类型与题面要求的 PDF 公共节目册和 xlsx 排片控制工作簿对应）。PDF 按时间顺序列出全部6场放映，含无障碍服务与 Salt Room 感官提示、rush line 说明，未出现赞助晚宴/酒店/评审/绿room等私密信息。工作簿含公式（Control 表 D5-N10 的 VLOOKUP/IF/COUNTIF 等）、条件格式（Control!L5:L10、N5:N10）、隐藏的 Private Notes 表及打印区域说明（Private Notes!B11）。排片满足约束：Harbor One 各间隔 33/37/49 分钟≥30/45，Studio B 间隔 31 分钟≥20，Mira Chen 13:00 后可用而 Glass Orchard Q&A 在 14:44 开始，场馆时间窗均在营业时间内。"
+    }
+  ]
+}

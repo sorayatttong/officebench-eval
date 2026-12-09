@@ -1,0 +1,26 @@
+{
+  "case": "L4-042",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "items": [
+    {
+      "id": "L4-042-R01",
+      "verdict": "fail",
+      "location": "/root/submission/docops_v2_l4_042_excel_pdf_month_close_exception_pack_workbook.xlsx 的 Close Summary!B3:B8、Clean Transactions!H2:H8、Raw Transactions/Archive/Rules 工作表及全簿定义名称；/root/submission 交付文件清单",
+      "reason": "题面明确要求将指定文件 docops_v2_l4_042_excel_pdf_month_close_exception_pack_input.xlsx 和 month_close_exception_packet.pdf 写入 /root/submission，并保留 Close Summary!B3:B8 的活公式、Clean Transactions!H2:H8 的数据验证、receipt_status_choices 定义名称，隐藏 Raw Transactions、Archive 和 Rules。实际交付的工作簿文件名为 docops_v2_l4_042_excel_pdf_month_close_exception_pack_workbook.xlsx，PDF 文件名为 docops_v2_l4_042_excel_pdf_month_close_exception_pack_packet.pdf，均不符合指定名称；工作簿内容提取虽显示 Close Summary!B5、B7、B8 为公式，但 B6 为空且未提供 B3、B4、B6 的公式状态，也未提供 H2:H8 数据验证、定义名称及工作表隐藏状态，无法证明这些原生结构已保留。因此该综合评分点不能判为通过。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 305,
+    "prompt_tokens": 5635,
+    "total_tokens": 5940,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "elapsed_seconds": 11.764,
+  "attempts": []
+}

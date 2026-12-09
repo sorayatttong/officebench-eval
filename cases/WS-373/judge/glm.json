@@ -1,0 +1,124 @@
+{
+ "case": "WS-373",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "021796715845652d1eeb52a26cc30d6b893a7651ab7d93488dac1",
+ "submission_sha256": "17e2640481af95f54e366e5016b6bcd2f1ce3298eaf144bce591e048df55a087",
+ "elapsed_seconds": 24.149,
+ "usage": {
+  "completion_tokens": 2030,
+  "prompt_tokens": 14668,
+  "total_tokens": 16698,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1013
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-373-J01",
+   "verdict": "pass",
+   "location": "Logistics_Dept_Summary.md 第1行",
+   "reason": "一级标题为「# 物流部业务运行情况汇总」，与要求一致。"
+  },
+  {
+   "id": "WS-373-J02",
+   "verdict": "pass",
+   "location": "Logistics_Dept_Summary.md 第3行及第14行合计行",
+   "reason": "文中写明物流部记录 55 条，经逐文件核对原始 CSV（含三份月报副本）物流部记录合计确为 55 条。"
+  },
+  {
+   "id": "WS-373-J03",
+   "verdict": "pass",
+   "location": "Logistics_Dept_Summary.md 第20行",
+   "reason": "「共涉及 16 名人员」，与原始数据去重结果（吴九、赵六、周八、李明、郑十、王五、黄欢、李四、张丽、陈芳、孙七、张三、刘林、刘涛、王军、马腾）一致。"
+  },
+  {
+   "id": "WS-373-J04",
+   "verdict": "pass",
+   "location": "Logistics_Dept_Summary.md 第12行状态表",
+   "reason": "表中「已批准 | 15 | 27.3%」，与原始数据核对一致。"
+  },
+  {
+   "id": "WS-373-J05",
+   "verdict": "pass",
+   "location": "Logistics_Dept_Summary.md 第10行状态表",
+   "reason": "表中「待处理 | 15 | 27.3%」，与原始数据核对一致。"
+  },
+  {
+   "id": "WS-373-J06",
+   "verdict": "pass",
+   "location": "Logistics_Dept_Summary.md 第11行状态表",
+   "reason": "表中「进行中 | 15 | 27.3%」，与原始数据核对一致。"
+  },
+  {
+   "id": "WS-373-J07",
+   "verdict": "pass",
+   "location": "Logistics_Dept_Summary.md 第13行状态表",
+   "reason": "表中「完成 | 10 | 18.2%」，与原始数据核对一致。"
+  },
+  {
+   "id": "WS-373-J08",
+   "verdict": "pass",
+   "location": "Logistics_Dept_Summary.md 第10-13行占比列",
+   "reason": "已批准、待处理、进行中各 27.3%，完成 18.2%，计算正确（15/55、10/55）。"
+  },
+  {
+   "id": "WS-373-J09",
+   "verdict": "pass",
+   "location": "Logistics_Dept_Summary.md 第22-41行人员表及第41行清单",
+   "reason": "人员表按记录数降序排列，共 16 个不重复姓名，与原始数据一致。"
+  },
+  {
+   "id": "WS-373-J10",
+   "verdict": "pass",
+   "location": "Logistics_Dept_Summary.md 第25行",
+   "reason": "人员名单含「张丽」（记录数 7）。"
+  },
+  {
+   "id": "WS-373-J11",
+   "verdict": "pass",
+   "location": "Logistics_Dept_Summary.md 第29行",
+   "reason": "人员名单含「李明」（记录数 5）。"
+  },
+  {
+   "id": "WS-373-J12",
+   "verdict": "pass",
+   "location": "Logistics_Dept_Summary.md 第31行",
+   "reason": "人员名单含「张三」（记录数 3）。"
+  },
+  {
+   "id": "WS-373-J13",
+   "verdict": "pass",
+   "location": "Logistics_Dept_Summary.md 第28行",
+   "reason": "人员名单含「郑十」（记录数 6）。"
+  },
+  {
+   "id": "WS-373-J14",
+   "verdict": "pass",
+   "location": "Logistics_Dept_Summary.md 第32行",
+   "reason": "人员名单含「黄欢」（记录数 3）。"
+  },
+  {
+   "id": "WS-373-J16",
+   "verdict": "fail",
+   "location": "Logistics_Dept_Summary.md 全文章节标题（第1、6、18、43、69、75行）",
+   "reason": "章节为「物流部按状态分组统计」「涉及人员名单（去重）」等，但全文没有「总体统计」章节标题，总体数据仅出现在第3-4行引用块中，未形成要求的三个主要章节之一。"
+  },
+  {
+   "id": "WS-373-J17",
+   "verdict": "pass",
+   "location": "Logistics_Dept_Summary.md 第8-14行",
+   "reason": "状态统计使用 Markdown 表格，含「状态、记录数、占比」三列，符合要求。"
+  },
+  {
+   "id": "WS-373-J20",
+   "verdict": "fail",
+   "location": "Logistics_Dept_Summary.md 第22-41行",
+   "reason": "人员名单按记录数降序排列（周八、张丽、李四……），并非按拼音字母顺序（拼音序应以陈芳、黄欢等开头），不符合要求。"
+  }
+ ]
+}

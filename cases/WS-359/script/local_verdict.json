@@ -1,0 +1,17 @@
+{
+  "status": "fail",
+  "source_keys": 5,
+  "matched_keys": 5,
+  "missing": [],
+  "unexpected": [],
+  "duplicates": [],
+  "mismatch": [],
+  "bad_rows": [
+    {
+      "location": "医疗器械分类汇总表!B9,F9,G9,H9",
+      "reason": "表中出现无法归入原目录的一级类别"
+    }
+  ],
+  "uncached_formula": [],
+  "sheets": 1
+}

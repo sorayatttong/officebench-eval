@@ -1,0 +1,28 @@
+{
+  "case": "pptxr_005",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967185048972d60f60bba313662d1f7bb8a224af9f4176adb",
+  "submission_sha256": "3df379214ebc928ab31013fe4ee68b6fddf006dbdaca306364fb0ce7fe1e2e51",
+  "elapsed_seconds": 3.381,
+  "usage": {
+    "completion_tokens": 200,
+    "prompt_tokens": 1507,
+    "total_tokens": 1707,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 38
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pptxr_005-R01",
+      "verdict": "pass",
+      "location": "/root/submission/pptxr_005_public_health_briefing_template_fill_from_message_map_seed.pptx 第1–5页",
+      "reason": "第1页标题/副标题占位符已填充（Public Health Briefing / Status brief…）；第2页Metrics数值更新为4/1/7并替换为三条决策信息（对应minutes.pdf与decision_log.docx的Decisions A–C）；第3页更新为Resources and Contacts并列出三个来源文件；第4页新增FAQ幻灯片；第5页保留Appendix；总页数由4页增至5页，恰好插入一张新页，符合题面全部明确要求。"
+    }
+  ]
+}

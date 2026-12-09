@@ -1,0 +1,28 @@
+{
+  "case": "pptxr_002",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967183597988f73c0f4c1cfed8ed110ca0c5c87954450a49e",
+  "submission_sha256": "9b33f7c568a9e6cd3c849102a396857006db13de31bb30721f0286a534563b2f",
+  "elapsed_seconds": 4.661,
+  "usage": {
+    "completion_tokens": 146,
+    "prompt_tokens": 2079,
+    "total_tokens": 2225,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pptxr_002-R01",
+      "verdict": "pass",
+      "location": "交付件第2-7页",
+      "reason": "交付件顺序为：第2页Agenda、第3页Risk Callout（紧随Agenda，内容来自risk_note.docx三行）、第4页Open Risks（表格已按issue_log.xlsx填充Budget variance/Glen Ho/Monitor等三行）、第5页Storyline（在Open Risks之后）、第6页Closing在末尾、第7页参考页保持原样（[Fill]占位未改）；Obsolete Note页已删除。全部明确要求均落实，与题面及原始材料一致。"
+    }
+  ]
+}

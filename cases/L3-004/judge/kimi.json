@@ -1,0 +1,28 @@
+{
+  "case": "L3-004",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "02179671836872679d2e7c3cf49a9962db0730ac2d5dd1326ef54",
+  "submission_sha256": "14bdcaa6e059b5c78cc6083b92b79e5c2278c8684820d5084a40ce2de77d2766",
+  "elapsed_seconds": 8.694,
+  "usage": {
+    "completion_tokens": 314,
+    "prompt_tokens": 3554,
+    "total_tokens": 3868,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L3-004-R01",
+      "verdict": "fail",
+      "location": "交付文件 /root/submission/docops_v2_l3_004_docx_public_loan_agreement_copyedit_repair_output.docx 全文（第1—88行）；对照原题 Required Style and Layout 及 Required Sequential Workflow 第6步",
+      "reason": "事实修正、七个指定公共标题及其顺序、正文与表格内容在提取文本中均有体现，例如第3行列出42件、$240,000及四个正确日期，第39—49行登记修正项，第50—88行重建各表。但题面还明确要求 Aptos Display 18磅粗体且颜色6B2E2E的标题、Aptos 10.5磅正文、6B2E2E标题文字、6B2E2E表头填充及白色粗体、全页0.8英寸页边距、页脚“Public Loan Agreement Repair Packet | 2026”、在 Condition Reporting Workflow 和 Final Consistency Appendix 前分页，以及作者 Collections Office 和标题元数据。现有交付提取仅覆盖文字，未提供这些版式、页脚、分页和元数据的实现证据；同时第7、11、15、30、37行的空行对应表格位置，无法据此确认表头样式。由于原题要求的是完整顺序修复而非仅文字替换，不能据现有证据认定全部明确要求均已完成。"
+    }
+  ]
+}

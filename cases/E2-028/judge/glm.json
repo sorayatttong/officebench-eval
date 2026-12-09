@@ -1,0 +1,28 @@
+{
+  "case": "E2-028",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718285344147fc13e7c90cc4810f707c8a51075ceae410c",
+  "submission_sha256": "7a4b933688941d15a3e5f5b2bab1f650722c98cbbb7736c2ac07ccc82f6edfb6",
+  "elapsed_seconds": 4.273,
+  "usage": {
+    "completion_tokens": 113,
+    "prompt_tokens": 6982,
+    "total_tokens": 7095,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-028-R01",
+      "verdict": "pass",
+      "location": "edited.pptx 第1页 对象4",
+      "reason": "题面要求将封面标题“社区设施经费申报”改为“社区设施无障碍经费申报”，其他内容不动。交付件第1页对象4已为“社区设施无障碍经费申报”，旧措辞不再出现；第1页其余对象（对象5至对象10）及第2–12页全部文本与原件逐项一致，未见改动。"
+    }
+  ]
+}

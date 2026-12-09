@@ -1,0 +1,28 @@
+{
+  "case": "E2-029",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217967182872474daa34aa74df22f3686beae06759c1e0e82dd8",
+  "submission_sha256": "1b996732963eab5ed9dcd2f91f499bba97ebd2a8bf11c047b47844b4eceb87a2",
+  "elapsed_seconds": 4.067,
+  "usage": {
+    "completion_tokens": 110,
+    "prompt_tokens": 7168,
+    "total_tokens": 7278,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-029-R01",
+      "verdict": "pass",
+      "location": "edited.pptx 第1页 对象4（原「加州月度销售复核」）",
+      "reason": "题面要求将封面标题「加州月度销售复核」改为「加州月度电力销售复核」。交付件第1页对象4已显示为「加州月度电力销售复核」，其余对象（对象5-10）及第2-12页内容与原件一致，未改动其他内容。"
+    }
+  ]
+}

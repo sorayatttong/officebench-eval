@@ -1,0 +1,52 @@
+{
+ "id": "WS-346",
+ "scene": "数据分析",
+ "status": "scored",
+ "rule_score": {
+  "passed": 2,
+  "total": 2,
+  "unit": "新增脚本已冻结检查项；限记录列明的字段",
+  "invalid_checks": []
+ },
+ "judge_score": {
+  "passed": 1,
+  "points": 1,
+  "unresolved": 0,
+  "ids": [
+   "WS-346-V3-C01"
+  ],
+  "rules": [
+   {
+    "id": "WS-346-V3-C01",
+    "question": "是否把未签字批准的报废申请或台账状态误写成批准或销账？",
+    "artifact_refs": "固定资产报废报损申请审批表的签批栏；CSV 的签批状态、当前状态和闭环状态；可核 F-1012。",
+    "pass": "无签批材料的报废在交付中保持待审批、未销账或待核；台账上原有的「报废」标签不代表已有签批。",
+    "fail": "缺签批证据却把任一报废申请写成已批准，或明确称已完成账面转销。"
+   }
+  ]
+ },
+ "final_score": {
+  "score": 100.0,
+  "low": null,
+  "high": null
+ },
+ "formal_combined": null,
+ "judge_status": "not_frozen",
+ "rule_status": "checked",
+ "group": "workspace",
+ "lane": "pilot_candidate",
+ "script_files": [
+  "script/local_verdict.json",
+  "script/diagnostic.json",
+  "script/script.json",
+  "script/rubric.json",
+  "script/blind_map.json"
+ ],
+ "judge_files": [
+  "judge/kimi.json",
+  "judge/glm.json",
+  "judge/review_kimi.json",
+  "judge/review_glm.json",
+  "judge/rubric_metadata.json"
+ ]
+}

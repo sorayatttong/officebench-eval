@@ -1,0 +1,22 @@
+{
+ "role": "candidate_overlap",
+ "rubrics": [
+  {
+   "id": "pdf_001-R01",
+   "dimension": "准确性",
+   "use": "原要求复核｜与脚本重合诊断",
+   "question": "交付物是否落实原题明确要求：Extract the requested fields from the PDF and reply using exactly this 6-line template: Vendor: ... | Quote Ref: ... | Quoted Total Including Options: ... | Delivery Window: ... | Warranty Term: ... | Project Contact Email: ...；Only information extraction is explicitly requested in this task.；A structured, template-constrained extraction of the requested fields.",
+   "pass_criteria": [
+    "在原题指定的对象和范围内完成明确要求的操作，结果与题面、原始材料一致。"
+   ],
+   "fail_criteria": [
+    "遗漏明确要求、改错对象或范围，或交付内容与原始材料冲突。"
+   ],
+   "basis": [
+    "Extract the requested fields from the PDF and reply using exactly this 6-line template: Vendor: ... | Quote Ref: ... | Quoted Total Including Options: ... | Delivery Window: ... | Warranty Term: ... | Project Contact Email: ...；Only information extraction is explicitly requested in this task.；A structured, template-constrained extraction of the requested fields."
+   ]
+  }
+ ],
+ "clipped": [],
+ "missing": []
+}

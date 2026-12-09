@@ -1,0 +1,19 @@
+{
+  "id": "L4-053",
+  "group": "docops",
+  "scene": "智能写作",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/docops_v2_l4_053_pdf_xlsx_film_festival_screening_schedule_public_program.pdf": "566a19a63b927da2a358015e233bbeccd2a524499625a1b5409a0100cafe7b5e",
+    "submission/docops_v2_l4_053_pdf_xlsx_film_festival_screening_schedule_schedule_control.xlsx": "909336a5704c6d240cd1d5dede7079fd559278f820c92ab1b04ab688181e6a06"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 0,
+  "checks": 1,
+  "detail": "原版验证器 5 个测试入口；其中断言可能多条，遇首条失败即停止该入口。",
+  "elapsed_seconds": 7.719
+}

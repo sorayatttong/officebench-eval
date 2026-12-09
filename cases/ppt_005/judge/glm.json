@@ -1,0 +1,28 @@
+{
+  "case": "ppt_005",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718280854481e44438fbbf52431a738c0203a9b3aed6dea",
+  "submission_sha256": "e35d42f14142824593d12c1e367ef68b12bfaa448f700bc51229d8bd025ee881",
+  "elapsed_seconds": 2.185,
+  "usage": {
+    "completion_tokens": 106,
+    "prompt_tokens": 1324,
+    "total_tokens": 1430,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "ppt_005-R01",
+      "verdict": "pass",
+      "location": "/root/submission/ppt_005_table_structure_seed.pptx 第1页 表2 第1行",
+      "reason": "交付表头为 Milestone | Owner | Due Date | Status，Owner 列正确插入在 Milestone 与 Due Date 之间；原有三行数据（Variation order approved/22 Apr/Open 等）及列顺序均保留，仅新增列结构，符合题面要求。"
+    }
+  ]
+}

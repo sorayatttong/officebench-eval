@@ -1,0 +1,112 @@
+{
+ "case": "WS-286",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "021796716255656911e8ed2ab1522906e8f4201ada88c1ccbd7dd",
+ "submission_sha256": "2c1f2382a8c18806fa0c367782389a6f70d1ad6142bc4d33e7ee3ecb3b51dd18",
+ "elapsed_seconds": 28.273,
+ "usage": {
+  "completion_tokens": 1763,
+  "prompt_tokens": 18120,
+  "total_tokens": 19883,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-286-J01",
+   "verdict": "fail",
+   "location": "EntityIntegrationTest_Suite.txt 第38-475行 BaseEntityIntegrationTest.java",
+   "reason": "题面要求抽象基类包含 MockMvc 注入、BASE_PATH、generateTestId、getRequestWithHeaders、assertResponseTime 及5个通用CRUD方法。交付在第138-139行有 MockMvc 注入、第124行有 BASE_PATH，第362-421行有5个CRUD封装，但全文未见 generateTestId、getRequestWithHeaders、assertResponseTime 方法，实际使用 uniqueName、requestGet/requestPost 等及 execute 替代，未满足指定方法要求。"
+  },
+  {
+   "id": "WS-286-J02",
+   "verdict": "evidence_error",
+   "location": "EntityIntegrationTest_Suite.txt 第10-35行文件清单、第38-614行及被截断的第615-1321行",
+   "reason": "题面要求完整代码包含1个基类和5个测试子类。可见内容列出6个文件并完整展示基类、正向流程类，边界值类在第607行开始，但异常、并发、数据一致性类及其余边界代码位于截断部分，无法核实6个文件是否均完整。"
+  },
+  {
+   "id": "WS-286-J03",
+   "verdict": "fail",
+   "location": "EntityIntegrationTest_Suite.txt 第148-174行 BaseEntityIntegrationTest.java",
+   "reason": "题面要求基类定义 setupTestData 和 cleanupTestData 两个抽象方法。交付仅定义抽象方法 testDimension()（第149行），并使用具体方法 openIsolationScope()、closeIsolationScope()（第155-174行），没有指定的两个抽象扩展接口。"
+  },
+  {
+   "id": "WS-286-J04",
+   "verdict": "fail",
+   "location": "EntityIntegrationTest_Suite.txt 第218-263行请求构造方法",
+   "reason": "题面要求所有请求方法通过 getRequestWithHeaders 添加 X-Request-ID 和 Content-Type。交付不存在 getRequestWithHeaders；实际由 requestGet、requestDelete、jsonBody 分别构造请求，且追踪头名为 X-Request-Id（第126行），GET/DELETE 不设置 Content-Type（第218-244行），只有 jsonBody 设置 Content-Type（第255-263行）。"
+  },
+  {
+   "id": "WS-286-J05",
+   "verdict": "fail",
+   "location": "EntityIntegrationTest_Suite.txt 第129-130行、第269-274行 execute",
+   "reason": "题面要求所有响应通过 assertResponseTime 断言响应时间不超过500ms。交付没有 assertResponseTime，统一 execute 使用 assertTimeoutPreemptively 包裹请求，REQUEST_TIMEOUT 为5秒（第129行），并非500ms响应时间断言；且无法据此证明所有响应均经过该指定断言。"
+  },
+  {
+   "id": "WS-286-J06",
+   "verdict": "fail",
+   "location": "EntityIntegrationTest_Suite.txt 第478-604行 EntityHappyPathIntegrationTest.java；测试重构说明.txt 第259行映射",
+   "reason": "题面指定 IntegrationTest_1 继承 BaseEntityIntegrationTest 并承担正向流程、至少4个正向用例。交付将 IntegrationTest_1 映射为 EntityHappyPathIntegrationTest，而非保留 IntegrationTest_1 类；该新类虽在第507行继承基类并有6个正向用例（第514-603行），但不满足指定类名及继承关系。"
+  },
+  {
+   "id": "WS-286-J07",
+   "verdict": "evidence_error",
+   "location": "EntityIntegrationTest_Suite.txt 第607-614行及后续截断部分；测试重构说明.txt 第133-148行、第260行",
+   "reason": "题面要求 IntegrationTest_2 继承基类并包含空名称、最大长度、超长名称、ID为0、超大ID、特殊字符6类边界用例。说明文档显示实际类名为 EntityBoundaryValueIntegrationTest，且可见清单未明确列出ID为0用例；但子类源码被截断，无法最终核实继承代码及全部指定用例是否实现。"
+  },
+  {
+   "id": "WS-286-J08",
+   "verdict": "evidence_error",
+   "location": "测试重构说明.txt 第150-166行、第261行；EntityIntegrationTest_Suite.txt 被截断的 FILE 4/6 查找范围",
+   "reason": "题面要求 IntegrationTest_3 继承基类并覆盖不存在ID查询、无效JSON、缺必填字段、非法状态、重复删除、更新不存在、缺Content-Type共7类异常用例。说明文档将类命名为 EntityExceptionIntegrationTest，可见清单未明确列出非法状态、重复删除和缺Content-Type，且对应源码被截断，无法核实实际实现及继承关系。"
+  },
+  {
+   "id": "WS-286-J10",
+   "verdict": "pass",
+   "location": "测试重构说明.txt 第55-60行、第194-209行",
+   "reason": "题面要求清晰描述基类到子类的1对5继承引用关系图。说明文档以树状图列出 BaseEntityIntegrationTest 及5个子类，并在第198-204行用 extends 关系图标明各子类及 testDimension() 覆写，第207-209行补充同包、protected成员和继承用例关系。"
+  },
+  {
+   "id": "WS-286-J11",
+   "verdict": "pass",
+   "location": "测试重构说明.txt 第119-192行",
+   "reason": "题面要求明确每个测试类职责定位和完整用例清单。文档第5.1至5.5节分别说明正向流程、边界值、异常场景、并发、数据一致性5个类的职责，并逐类列出方法名、用例数量、覆盖范围及执行次数。"
+  },
+  {
+   "id": "WS-286-J12",
+   "verdict": "fail",
+   "location": "测试重构说明.txt 第67-117行",
+   "reason": "题面要求以表格列出数据隔离、超时断言、请求头校验三项工程化优化点。文档虽在第4.2、4.3、4.4节分别详细说明这三项，但采用分节编号和项目符号，并非表格；可见表格仅用于契约假设和调用矩阵，未满足指定呈现形式。"
+  },
+  {
+   "id": "WS-286-J14",
+   "verdict": "evidence_error",
+   "location": "测试重构说明.txt 第180-192行，尤其第190行；EntityIntegrationTest_Suite.txt 被截断的 EntityDataConsistencyIntegrationTest.java",
+   "reason": "题面要求计数一致性测试验证创建N个实体后总数增加N，并在删除后恢复原值。说明文档仅明确 collectionSizeTracksCreatedRows 验证新增3条后集合恰好增加3条，未说明删除后恢复原值；实际测试源码处于截断部分，无法确认是否包含删除及恢复计数断言。"
+  },
+  {
+   "id": "WS-286-J16",
+   "verdict": "fail",
+   "location": "EntityIntegrationTest_Suite.txt 第362-421行 CRUD 方法及第269-274行 execute",
+   "reason": "题面指定 createEntity、getEntityById、getAllEntities、updateEntity、deleteEntity 每个通用CRUD方法都包含响应时间断言。交付没有 getEntityById、getAllEntities，而以 fetchEntity、fetchAll 替代；5个实际CRUD方法均只通过 execute 获得5秒超时保护，没有各自包含响应时间断言，更没有 assertResponseTime。"
+  },
+  {
+   "id": "WS-286-J17",
+   "verdict": "fail",
+   "location": "测试重构说明.txt 第17-48行、第62-65行",
+   "reason": "题面要求记录原始5份完全重复代码及重构后代码量减少约60%。文档记录了5份文件仅类名不同、其余逐字节相同，但规模对比写明重构前295行、重构后1244行，代码量显著增加，并未记录减少约60%，与指定结论相反。"
+  },
+  {
+   "id": "WS-286-J18",
+   "verdict": "evidence_error",
+   "location": "EntityIntegrationTest_Suite.txt 第30-35行编译说明、第38-614行可见源码及截断部分；测试重构说明.txt 第286-309行",
+   "reason": "题面要求所有导包完整、语法正确并可通过 mvn test 编译。说明文档仅声称使用接口桩进行 javac 类型与语法检查且未启动真实Spring上下文，并非 mvn test 编译证据；同时交付源码超过一半被截断，无法检查全部导包和语法，因此不能判定通过。"
+  }
+ ]
+}

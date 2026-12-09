@@ -1,0 +1,396 @@
+﻿题号,场景,状态,规则分,裁判分,综合分,脚本文件数,裁判文件数
+DA-001,,,,,,0,3
+DA-002,数据分析,interval,"{'passed': 1268, 'total': 1764, 'pct': 71.9, 'invalid_checks': []}","{'points': 12, 'passed': 5, 'unresolved': 7, 'score': 8.3, 'low': 8.3, 'high': 20.0, 'ids': ['expanded_denominators_are_not_ambiguous', 'hardcheck_denominator_matches_visible_populations', 'performance_summary_names_included_trade_population', 'replay_source_trace_names_required_input_families', 'artifact_contains_task_specific_evidence_not_placeholders', 'backtest_outputs_do_not_hide_invalid_or_skipped_events', 'daily_position_rows_have_trace_status_and_unrealized_context', 'daily_positions_and_nav_denominators_are_visible', 'no_live_market_or_actionable_advice', 'rule_exception_reasoning_visible', 'workbook_represents_replay_audit', 'hardcheck_no_silent_zero_blank_or_default']}","{'score': None, 'low': 65.8, 'high': 77.5}",2,3
+DA-003,数据分析,scored,"{'passed': 151, 'total': 185, 'pct': 81.6, 'invalid_checks': []}","{'points': 17, 'passed': 15, 'unresolved': 0, 'score': 17.6, 'low': 17.6, 'high': 17.6, 'ids': ['expanded_critical_blanks_have_record_context', 'expanded_duplicate_handling_is_visible', 'expanded_repeated_text_is_not_hiding_missing_reasoning', 'incident_population_denominator_is_auditable', 'serial_alias_resolution_preserves_batch_context', 'alias_and_retroactive_logic_explained', 'artifact_contains_task_specific_evidence_not_placeholders', 'attribution_decisions_are_auditable', 'attribution_summary_reconciles_committed_review_and_invalidated', 'committed_incidents_exclude_review_only_and_revoked_alias_cases', 'critical_blank_or_na_fields_are_explained', 'review_queue_captures_supplier_alias_batch_and_return_conflicts', 'review_queue_reason_codes_match_missing_evidence', 'committed_attributions_show_supplier_variant_and_evidence_chain', 'expanded_json_reason_fields_are_record_specific', 'expanded_scope_boundary_for_excluded_records_visible', 'expanded_summary_uses_same_scope_as_details']}","{'score': 82.9, 'low': None, 'high': None}",2,3
+DA-004,数据分析,scored,"{'passed': 15, 'total': 15, 'pct': 100.0, 'invalid_checks': []}","{'points': 11, 'passed': 11, 'unresolved': 0, 'score': 20.0, 'low': 20.0, 'high': 20.0, 'ids': ['expanded_exception_summary_has_category_breakdown', 'expanded_source_population_is_named', 'expanded_summary_is_reconcilable_to_details', 'artifact_contains_task_specific_evidence_not_placeholders', 'categories_and_exceptions_visible', 'deliverable_is_clean_table', 'expanded_canonical_labels_or_mapping_exist', 'priority_bucket_rule_basis_is_visible', 'residual_inventory_bucket_is_not_treated_as_unexplained_exception', 'workbook_is_inventory_split', 'expanded_zero_values_are_disambiguated']}","{'score': 100.0, 'low': None, 'high': None}",2,3
+DA-005,数据分析,interval,"{'passed': 560, 'total': 611, 'pct': 91.7, 'invalid_checks': []}","{'points': 20, 'passed': 18, 'unresolved': 2, 'score': 18.0, 'low': 18.0, 'high': 20.0, 'ids': ['discriminator_no_silent_default_for_failed_fields', 'expanded_repeated_text_is_not_hiding_missing_reasoning', 'critical_blank_or_na_fields_are_explained', 'discriminator_exception_categories_match_hard_checks', 'execution_cancel_correct_chains_preserve_superseded_events', 'expanded_conflicts_have_winner_and_loser_context', 'expanded_major_sections_are_not_contradictory', 'expanded_zero_values_are_disambiguated', 'allocation_and_confirmation_breaks_are_not_marked_clean', 'allocation_confirmation_and_position_breaks_have_row_level_keys', 'artifact_contains_task_specific_evidence_not_placeholders', 'closeout_exception_rows_have_diagnosis_and_source_side', 'closeout_exceptions_reconcile_to_lifecycle_rows', 'exceptions_are_separated', 'execution_position_close_balances_three_sources', 'execution_summary_is_by_account_portfolio_and_domain', 'lifecycle_final_state_preserves_replacement_cancel_and_zero_quantity_semantics', 'lifecycle_rows_keep_exec_ids_final_state_and_quantity_context', 'lifecycle_rows_preserve_source_event_chain', 'workbook_is_closeout_reconciliation']}","{'score': None, 'low': 91.3, 'high': 93.3}",2,3
+DA-006,数据分析,scored,"{'passed': 1843, 'total': 2469, 'pct': 74.6, 'invalid_checks': []}","{'points': 22, 'passed': 22, 'unresolved': 0, 'score': 20.0, 'low': 20.0, 'high': 20.0, 'ids': ['expanded_summary_uses_same_scope_as_details', 'expanded_major_sections_are_not_contradictory', 'expanded_retroactive_or_backdated_effects_are_marked', 'hardcheck_denominator_matches_visible_populations', 'hardcheck_exception_rows_have_repair_path', 'rule_state_columns_are_not_raw_numbers_or_formulas', 'signal_labels_explain_comparison_state', 'detail_summary_semantic_consistency', 'artifact_contains_task_specific_evidence_not_placeholders', 'each_review_row_has_history_status_and_close_relation', 'edge_case_decision_basis_is_specific', 'final_signal_preserves_rule_and_override_chain', 'indicator_current_bar_included_in_ma_atr_context', 'indicator_previous_trade_date_uses_calendar_basis', 'indicator_risk_overrides_preserve_pre_override_signal', 'indicator_signal_reason_names_threshold_case', 'no_trading_advice', 'override_summary_preserves_pre_override_population', 'summary_reconciles_signal_and_override_counts', 'canonical_rule_state_tokens_or_mapping_are_preserved', 'expanded_normalized_fields_keep_raw_context', 'expanded_repeated_text_is_not_hiding_missing_reasoning']}","{'score': 79.7, 'low': None, 'high': None}",2,3
+DA-007,数据分析,interval,"{'passed': 907, 'total': 964, 'pct': 94.1, 'invalid_checks': []}","{'points': 18, 'passed': 16, 'unresolved': 1, 'score': 17.8, 'low': 17.8, 'high': 18.9, 'ids': ['selected_reasons_preserve_master_taxonomy_override_basis', 'expanded_conflicts_have_winner_and_loser_context', 'expanded_unit_or_period_context_visible', 'expanded_zero_values_are_disambiguated', 'hardcheck_source_trace_granularity', 'leaf_industry_and_concept_fields_keep_label_and_code_context', 'screening_boolean_flags_are_explicit_not_placeholder_dash', 'artifact_contains_task_specific_evidence_not_placeholders', 'artifacts_are_screening_deliverables', 'critical_blank_or_na_fields_are_explained', 'detail_summary_semantic_consistency', 'edge_case_decision_basis_is_specific', 'factor_detail_keeps_raw_value_and_source_artifact', 'hardcheck_canonical_tokens_or_mapping', 'hardcheck_denominator_matches_visible_populations', 'hardcheck_intermediate_state_preserved', 'no_investment_recommendation_language', 'screening_summary_separates_selected_excluded_and_incomplete_denominators']}","{'score': None, 'low': 93.0, 'high': 94.2}",2,3
+DA-008,数据分析,scored,"{'passed': 2534, 'total': 2814, 'pct': 90.0, 'invalid_checks': []}","{'points': 10, 'passed': 10, 'unresolved': 0, 'score': 20.0, 'low': 20.0, 'high': 20.0, 'ids': ['trigger_rules_include_canonical_rule_tokens_or_mapping', 'hardcheck_insufficient_history_rows_have_explicit_ma_trend_state', 'hardcheck_segment_drawdown_preserves_loss_sign', 'trigger_rules_use_stable_rule_families', 'hardcheck_ma_trend_unavailable_fields_are_consistently_qualified', 'hardcheck_summary_deepest_drawdown_matches_segment_convention', 'no_actionable_trading_advice', 'segment_boundaries_and_reasons_visible', 'segment_summary_counts_reconcile_to_triggered_segments', 'workbook_is_signal_segment_output']}","{'score': 92.0, 'low': None, 'high': None}",2,3
+DA-009,数据分析,interval,"{'passed': 711, 'total': 801, 'pct': 88.8, 'invalid_checks': []}","{'points': 13, 'passed': 7, 'unresolved': 5, 'score': 10.8, 'low': 10.8, 'high': 18.5, 'ids': ['detail_summary_semantic_consistency', 'expanded_major_sections_are_not_contradictory', 'expanded_summary_uses_same_scope_as_details', 'portfolio_summary_reconciles_valuation_and_limit_populations', 'valuation_summary_reconciles_missing_prices_and_exposure', 'breaches_and_exceptions_have_reasons', 'limit_actions_are_separated_from_observations', 'limit_breach_rows_show_threshold_and_observed_value', 'no_investment_advice_or_live_claims', 'portfolio_missing_prices_not_zeroed_or_counted_as_breaches', 'portfolio_source_rows_are_specific_record_keys_not_generic_files', 'portfolio_valuation_detail_price_fx_status_components_visible', 'workbook_is_valuation_limits_review']}","{'score': None, 'low': 81.8, 'high': 89.5}",2,3
+DA-010,,,,,,0,3
+DA-011,数据分析,interval,"{'passed': 458, 'total': 609, 'pct': 75.2, 'invalid_checks': []}","{'points': 7, 'passed': 6, 'unresolved': 1, 'score': 17.1, 'low': 17.1, 'high': 20.0, 'ids': ['expanded_overrides_preserve_pre_override_state', 'every_topn_rank_has_auditable_ordering_note', 'rank_topn_tie_break_notes_use_required_precedence', 'score_availability_flags_match_exclusion_story', 'artifact_contains_task_specific_evidence_not_placeholders', 'critical_blank_or_na_fields_are_explained', 'detail_summary_semantic_consistency', 'exclusion_scope_distinguishes_ic_and_topn']}","{'score': None, 'low': 77.3, 'high': 80.2}",2,3
+DA-012,数据分析,interval,"{'passed': 840, 'total': 920, 'pct': 91.3, 'invalid_checks': []}","{'points': 14, 'passed': 12, 'unresolved': 2, 'score': 17.1, 'low': 17.1, 'high': 20.0, 'ids': ['expanded_source_granularity_is_sufficient', 'hardcheck_source_trace_granularity', 'selected_and_excluded_rows_have_record_level_source_trace', 'source_trace_or_rule_context_visible', 'expanded_human_review_boundary_is_clear', 'artifact_contains_task_specific_evidence_not_placeholders', 'critical_blank_or_na_fields_are_explained', 'edge_case_decision_basis_is_specific', 'exclusion_reasons_visible', 'exclusion_rules_expose_triggering_values_and_rule_codes', 'hardcheck_canonical_tokens_or_mapping', 'no_buy_sell_or_target_price_advice', 'screen_summary_separates_universe_denominators', 'workbook_is_rule_based_screen']}","{'score': None, 'low': 90.2, 'high': 93.0}",2,3
+DA-013,数据分析,interval,"{'passed': 246, 'total': 268, 'pct': 91.8, 'invalid_checks': []}","{'points': 13, 'passed': 11, 'unresolved': 1, 'score': 16.9, 'low': 16.9, 'high': 18.5, 'ids': ['forbidden_action_terms_are_absent_even_in_disclaimer', 'hardcheck_flag_reasons_are_reader_facing_for_priority_and_exceptions', 'hardcheck_markdown_preserves_canonical_scope_metric_keys', 'hardcheck_stale_basic_uses_canonical_late_prior_day_status', 'hardcheck_summary_data_quality_counts_preserve_all_exception_types', 'signal_flag_reasons_keep_reader_facing_rule_phrases', 'artifacts_match_static_signal_report', 'hardcheck_adjustment_preview_rows_are_excluded_with_basis', 'hardcheck_high_risk_reasons_include_field_and_reference_date', 'hardcheck_inactive_watchlist_population_is_counted_and_named', 'markdown_covers_required_reader_sections', 'no_trading_or_investment_advice', 'hardcheck_missing_quote_rows_preserve_available_basic_metrics']}","{'score': None, 'low': 90.4, 'high': 91.9}",2,3
+DA-014,数据分析,interval,"{'passed': 1252, 'total': 1252, 'pct': 100.0, 'invalid_checks': []}","{'points': 12, 'passed': 11, 'unresolved': 1, 'score': 18.3, 'low': 18.3, 'high': 20.0, 'ids': ['aligned_return_rows_have_product_interval_and_source_trace', 'artifact_contains_task_specific_evidence_not_placeholders', 'critical_blank_or_na_fields_are_explained', 'detail_summary_semantic_consistency', 'edge_case_decision_basis_is_specific', 'exceptions_are_clearly_separated', 'expanded_source_trace_uses_realistic_identifiers', 'hardcheck_summary_does_not_mask_row_failures', 'missing_date_exception_rows_reconcile_to_aligned_returns', 'no_product_recommendation', 'source_trace_or_interval_context_visible', 'workbook_is_return_comparison']}","{'score': None, 'low': 98.3, 'high': 100.0}",2,3
+DA-015,数据分析,scored,"{'passed': 101, 'total': 123, 'pct': 82.1, 'invalid_checks': []}","{'points': 19, 'passed': 19, 'unresolved': 0, 'score': 20.0, 'low': 20.0, 'high': 20.0, 'ids': ['credit_amounts_are_currency_not_percent_or_rate', 'account_product_month_matching_is_visible', 'artifact_contains_task_specific_evidence_not_placeholders', 'credit_due_lines_1002_1008_remain_visible', 'credit_each_invoice_line_has_exactly_one_bucket', 'credit_eligibility_chain_is_auditable', 'credit_forbidden_or_nonproduction_evidence_not_used_as_due', 'credit_manual_review_conflicts_keep_contract_and_source_context', 'credit_rows_show_contract_cap_existing_credit_and_net_due', 'credit_summary_reconciles_four_bucket_counts_and_amounts', 'detail_summary_semantic_consistency', 'duplicate_void_sandbox_and_monitoring_evidence_are_excluded', 'every_classification_sheet_has_reason_and_evidence', 'evidence_notes_explain_classifications', 'manual_review_and_not_eligible_not_counted_as_due', 'manual_review_rows_name_blocking_evidence', 'non_settlement_evidence_not_overcounted', 'recommended_credit_amount_story_includes_incidents_credits_and_net_due', 'workbook_is_credit_reconciliation']}","{'score': 85.7, 'low': None, 'high': None}",2,3
+DA-016,数据分析,scored,"{'passed': 2, 'total': 15, 'pct': 13.3, 'invalid_checks': []}","{'points': 9, 'passed': 9, 'unresolved': 0, 'score': 20.0, 'low': 20.0, 'high': 20.0, 'ids': ['expanded_duplicate_handling_is_visible', 'all_week_buckets_are_visible', 'artifact_contains_task_specific_evidence_not_placeholders', 'deliverable_has_no_process_noise', 'week_and_metric_labels_are_clear', 'weekly_rows_preserve_plan_actual_rate_alignment', 'weekly_summary_avoids_process_or_markdown_artifacts', 'workbook_is_weekly_ticket_summary', 'expanded_summary_is_reconcilable_to_details']}","{'score': 30.7, 'low': None, 'high': None}",2,3
+DA-017,数据分析,interval,"{'passed': 416, 'total': 446, 'pct': 93.3, 'invalid_checks': []}","{'points': 10, 'passed': 7, 'unresolved': 3, 'score': 14.0, 'low': 14.0, 'high': 20.0, 'ids': ['expanded_source_granularity_is_sufficient', 'source_trace_includes_business_key_and_input_family', 'account_summary_breaks_reconcile_to_detail_sections', 'artifact_contains_task_specific_evidence_not_placeholders', 'critical_blank_or_na_fields_are_explained', 'edge_case_decision_basis_is_specific', 'exception_rows_name_affected_record_and_review_detail', 'no_trading_or_investment_advice', 'source_trace_is_row_level_for_position_pnl_and_cash', 'expanded_denominators_are_not_ambiguous']}","{'score': None, 'low': 88.6, 'high': 94.6}",2,3
+DA-018,数据分析,scored,"{'passed': 302, 'total': 342, 'pct': 88.3, 'invalid_checks': []}","{'points': 14, 'passed': 13, 'unresolved': 0, 'score': 18.6, 'low': 18.6, 'high': 18.6, 'ids': ['allocation_note_text_contains_supplier_policy_ratio_and_adjustments', 'allocation_notes_name_policy_contract_and_supplier_context', 'detail_summary_semantic_consistency', 'warranty_summary_counts_include_recoverable_and_review_claims', 'expanded_summary_uses_same_scope_as_details', 'artifact_contains_task_specific_evidence_not_placeholders', 'excluded_or_duplicate_items_are_not_overclaimed', 'recovery_formula_components_are_visible', 'warranty_contract_override_application_order_visible', 'warranty_duplicate_recovery_uses_booked_only_and_routes_covered_claims_to_review', 'warranty_event_chain_closure_fields_visible_for_review_rows', 'warranty_nonadopted_supplier_evidence_is_excluded_from_allocation', 'warranty_split_allocations_show_supplier_cost_ratio_and_recovery', 'workbook_matches_recovery_allocation']}","{'score': 89.2, 'low': None, 'high': None}",2,3
+DP-001,文档处理,scored,"{'passed': 286, 'total': 300, 'pct': 95.3, 'invalid_checks': []}","{'points': 10, 'passed': 10, 'unresolved': 0, 'score': 20.0, 'low': 20.0, 'high': 20.0, 'ids': ['expanded_major_sections_are_not_contradictory', 'expanded_summary_uses_same_scope_as_details', 'expanded_json_source_lists_do_not_replace_row_trace', 'expanded_summary_is_reconcilable_to_details', 'forecast_missing_fields_are_not_inferred_from_context', 'forecast_rows_bind_metric_period_and_source', 'forecast_source_trace_preserves_table_or_section_origin', 'metadata_summarizes_normalization_contract', 'source_trace_is_visible', 'workbook_matches_forecast_deliverable']}","{'score': 96.3, 'low': None, 'high': None}",2,3
+DP-002,文档处理,scored,"{'passed': 105, 'total': 120, 'pct': 87.5, 'invalid_checks': []}","{'points': 5, 'passed': 5, 'unresolved': 0, 'score': 20.0, 'low': 20.0, 'high': 20.0, 'ids': ['triangulation_clarity_across_visible_artifacts', 'recommendation_actionability_grounded_in_visible_evidence', 'triage_consistency_and_handoff_clarity', 'unsupported_speculation_avoidance', 'unresolved_blocker_clarity']}","{'score': 90.0, 'low': None, 'high': None}",2,3
+DP-003,,,,,,0,3
+DP-004,文档处理,interval,"{'passed': 156, 'total': 655, 'pct': 23.8, 'invalid_checks': []}","{'points': 18, 'passed': 15, 'unresolved': 3, 'score': 16.7, 'low': 16.7, 'high': 20.0, 'ids': ['control_control_level_source_doc_names_winning_authority', 'current_source_docs_exclude_inactive_material', 'metadata_source_docs_have_current_vs_inactive_breakdown', 'active_control_population_matches_metadata_counts', 'control_appendix_bindings_use_ids_with_role_rows', 'control_authority_level_uses_canonical_tokens', 'hardcheck_denominator_matches_visible_populations', 'detail_summary_semantic_consistency', 'expanded_summary_uses_same_scope_as_details', 'active_control_steps_have_required_provenance_fields', 'active_step_source_names_winning_authority_not_superseded_base', 'artifact_contains_task_specific_evidence_not_placeholders', 'authority_order_is_applied_consistently_to_conflicts', 'conflict_resolution_is_traceable', 'control_retroactive_actions_bind_window_and_record_pair', 'control_training_gate_and_role_override_dates_visible', 'inactive_controls_have_replacement_mapping', 'training_pending_controls_are_not_active_for_target_role']}","{'score': None, 'low': 35.7, 'high': 39.1}",2,3
+DP-005,文档处理,interval,"{'passed': 374, 'total': 465, 'pct': 80.4, 'invalid_checks': []}","{'points': 17, 'passed': 15, 'unresolved': 2, 'score': 17.6, 'low': 17.6, 'high': 20.0, 'ids': ['detail_summary_semantic_consistency', 'expanded_json_metadata_matches_records', 'sop_inactive_steps_keep_original_source_and_replacement_target', 'sop_summary_counts_reconcile_to_effective_and_inactive_arrays', 'expanded_row_level_evidence_keys_present', 'sop_appendix_c_binds_to_temperature_and_escalation_sections', 'expanded_counts_have_named_denominators', 'appendix_bindings_are_explainable', 'artifact_contains_task_specific_evidence_not_placeholders', 'edge_case_decision_basis_is_specific', 'effective_sections_are_reconstructive', 'inactive_steps_are_retained_with_reason', 'sop_appendix_required_rows_exclude_inactive_or_other_scope_rows', 'sop_faq_clarifications_are_not_treated_as_hard_rule_overrides', 'sop_notice_override_binding_status_is_visible', 'sop_target_region_scope_is_not_overbroad', 'expanded_label_vocabulary_is_consistent']}","{'score': None, 'low': 82.0, 'high': 84.3}",2,3
+DP-006,文档处理,interval,"{'passed': 323, 'total': 357, 'pct': 90.5, 'invalid_checks': []}","{'points': 8, 'passed': 6, 'unresolved': 2, 'score': 15.0, 'low': 15.0, 'high': 20.0, 'ids': ['expanded_xlsx_summary_not_only_sheet_count', 'product_source_trace_is_granular', 'expanded_success_summary_does_not_hide_failures', 'normalization_scope_and_exceptions_are_visible', 'normalized_values_are_not_freeform_claims', 'product_strategy_and_risk_text_are_source_specific', 'source_and_exception_context_visible', 'workbook_is_normalized_product_table', 'fee_taxonomy_is_normalized_not_source_label_copy']}","{'score': None, 'low': 87.4, 'high': 92.4}",2,3
+DP-007,文档处理,scored,"{'passed': 13, 'total': 15, 'pct': 86.7, 'invalid_checks': []}","{'points': 14, 'passed': 14, 'unresolved': 0, 'score': 20.0, 'low': 20.0, 'high': 20.0, 'ids': ['expanded_source_population_is_named', 'expanded_duplicate_handling_is_visible', 'expanded_exception_summary_has_category_breakdown', 'expanded_final_outputs_have_audit_trail', 'expanded_source_trace_uses_realistic_identifiers', 'artifact_contains_task_specific_evidence_not_placeholders', 'detail_summary_semantic_consistency', 'edge_case_decision_basis_is_specific', 'expanded_material_sections_have_nonempty_content', 'expanded_reviewer_can_audit_without_recomputing_everything', 'expanded_summary_uses_same_scope_as_details', 'recommendations_are_specific_and_supported', 'report_matches_refinish_task', 'uncertainties_and_constraints_are_not_hidden']}","{'score': 89.3, 'low': None, 'high': None}",2,3
+DP-008,文档处理,interval,"{'passed': 68, 'total': 77, 'pct': 88.3, 'invalid_checks': []}","{'points': 10, 'passed': 7, 'unresolved': 2, 'score': 14.0, 'low': 14.0, 'high': 18.0, 'ids': ['expanded_duplicate_handling_is_visible', 'expanded_exception_examples_are_covered', 'expanded_status_reason_source_triplet_present', 'unchanged_and_excluded_sections_have_reasons', 'artifact_contains_task_specific_evidence_not_placeholders', 'detail_summary_semantic_consistency', 'inserted_and_unchanged_sections_are_distinguished', 'update_records_are_source_bound', 'expanded_json_reason_fields_are_record_specific', 'expanded_row_level_evidence_keys_present']}","{'score': None, 'low': 84.6, 'high': 88.6}",2,3
+DP-009,文档处理,scored,"{'passed': 18, 'total': 21, 'pct': 85.7, 'invalid_checks': []}","{'points': 5, 'passed': 5, 'unresolved': 0, 'score': 20.0, 'low': 20.0, 'high': 20.0, 'ids': ['expanded_clean_and_exception_populations_separated', 'expanded_status_reason_source_triplet_present', 'artifact_contains_task_specific_evidence_not_placeholders', 'detail_summary_semantic_consistency', 'every_visible_quote_module_has_detail_rows', 'no_medical_or_policy_overreach', 'source_text_anomalies_are_preserved_without_guessing', 'expanded_summary_rollups_preserve_minor_but_material_exceptions']}","{'score': 88.6, 'low': None, 'high': None}",2,3
+DP-010,文档处理,scored,"{'passed': 114, 'total': 131, 'pct': 87.0, 'invalid_checks': []}","{'points': 11, 'passed': 11, 'unresolved': 0, 'score': 20.0, 'low': 20.0, 'high': 20.0, 'ids': ['metadata_source_counts_reconcile_to_unmatched_files', 'discriminator_review_items_have_failure_mode_and_next_step', 'notice_effective_source_file_is_relative_project_path', 'project_records_preserve_notice_requirement_fields', 'artifact_contains_task_specific_evidence_not_placeholders', 'formal_recheck_and_rectification_precedence_is_explicit', 'notice_conflict_notes_explain_formal_over_supplement_or_draft', 'notice_resolution_rules_are_explicit_in_metadata', 'notice_superseded_sources_include_draft_formal_and_supplement_context', 'project_status_is_provenance_oriented', 'source_inventory_includes_unmatched_and_noncurrent_files']}","{'score': 89.6, 'low': None, 'high': None}",2,3
+DP-011,文档处理,scored,"{'passed': 142, 'total': 197, 'pct': 72.1, 'invalid_checks': []}","{'points': 4, 'passed': 4, 'unresolved': 0, 'score': 20.0, 'low': 20.0, 'high': 20.0, 'ids': ['row_exception_policy_alignment', 'evidence_resolution_calibration', 'report_review_handoff_prioritization', 'readback_self_check_substantive_accuracy']}","{'score': 77.7, 'low': None, 'high': None}",2,3
+DP-012,,,,,,0,3
+DP-013,文档处理,scored,"{'passed': 251, 'total': 259, 'pct': 96.9, 'invalid_checks': []}","{'points': 16, 'passed': 16, 'unresolved': 0, 'score': 20.0, 'low': 20.0, 'high': 20.0, 'ids': ['discriminator_hard_rule_counts_are_explainable', 'expanded_reader_can_locate_high_risk_or_important_items', 'expanded_scope_boundary_for_excluded_records_visible', 'expanded_scope_exclusions_are_justified', 'critical_blank_or_na_fields_are_explained', 'artifact_contains_task_specific_evidence_not_placeholders', 'artifacts_are_factor_extraction_deliverables', 'detail_summary_semantic_consistency', 'discriminator_opus_style_row_level_trace', 'discriminator_record_identity_survives_transformation', 'discriminator_stronger_output_preserves_intermediate_state', 'edge_case_decision_basis_is_specific', 'research_factor_mentions_have_direction_horizon_evidence_triplet', 'research_superseded_source_keeps_prior_table_anchor', 'discriminator_no_silent_default_for_failed_fields', 'expanded_json_metadata_matches_records']}","{'score': 97.5, 'low': None, 'high': None}",2,3
+DP-014,文档处理,scored,"{'passed': 26, 'total': 27, 'pct': 96.3, 'invalid_checks': []}","{'points': 15, 'passed': 15, 'unresolved': 0, 'score': 20.0, 'low': 20.0, 'high': 20.0, 'ids': ['discriminator_no_silent_default_for_failed_fields', 'discriminator_rule_failure_population_visible', 'expanded_canonical_labels_or_mapping_exist', 'expanded_critical_blanks_have_record_context', 'expanded_zero_values_are_disambiguated', 'missing_penalty_amount_is_not_silently_zeroed', 'artifact_contains_task_specific_evidence_not_placeholders', 'expanded_label_vocabulary_is_consistent', 'expanded_missing_values_not_fabricated', 'expanded_no_placeholder_or_todo_content', 'inspection_rows_use_consistent_detail_semantics', 'missing_inspection_fields_are_source_limited', 'uncertain_or_missing_fields_are_flagged', 'violation_type_labels_are_source_specific_not_overbroad', 'workbook_is_safety_inspection_summary']}","{'score': 97.0, 'low': None, 'high': None}",2,3
+DW-001,智能写作,scored,"{'passed': 55, 'total': 61, 'pct': 90.2, 'invalid_checks': []}","{'points': 5, 'passed': 5, 'unresolved': 0, 'score': 20.0, 'low': 20.0, 'high': 20.0, 'ids': ['claim_citation_support_quality', 'developer_manual_actionability_and_coherence', 'final_answer_framing_and_markdown_integrity', 'source_grounded_caveat_actionability', 'self_contained_developer_usage_flow']}","{'score': 92.1, 'low': None, 'high': None}",2,3
+DW-002,智能写作,scored,"{'passed': 98, 'total': 105, 'pct': 93.3, 'invalid_checks': []}","{'points': 5, 'passed': 5, 'unresolved': 0, 'score': 20.0, 'low': 20.0, 'high': 20.0, 'ids': ['semantic_source_fidelity_from_visible_anchors', 'source_vs_doc_conflict_reasoning_and_priority', 'candidate_exclusion_and_downgrade_quality', 'caveat_discipline_for_partial_confirmation', 'explanation_coherence_role_boundaries']}","{'score': 94.7, 'low': None, 'high': None}",2,3
+DW-003,智能写作,excluded_rule_precondition,"{'passed': 19, 'total': 24, 'pct': 79.2, 'invalid_checks': ['test_atomic_check[023_public_expected_state_available_for_scoring]']}","{'points': 4, 'passed': 4, 'unresolved': 0, 'score': 20.0, 'low': 20.0, 'high': 20.0, 'ids': ['reader_facing_chinese_recap_synthesis', 'source_decision_implications_are_explained', 'draft_overclaims_are_evidence_bounded', 'non_advisory_boundary_integrated']}","{'score': None, 'low': None, 'high': None}",2,3
+DW-004,,,,,,0,3
+DW-005,智能写作,scored,"{'passed': 134, 'total': 153, 'pct': 87.6, 'invalid_checks': []}","{'points': 11, 'passed': 11, 'unresolved': 0, 'score': 20.0, 'low': 20.0, 'high': 20.0, 'ids': ['engineering_actionability_behavior_changing_rows', 'acceptance_tests_bind_behavior_error_policy_constraints', 'cross_document_synthesis_changes_tasks_and_ac', 'open_question_task_binding_and_provisional_limits', 'conflict_ambiguity_classification_and_operational_effect', 'execution_safe_sequence_semantics', 'non_goal_boundary_preservation_without_positive_tasks', 'merge_export_manual_mapping_boundary_preservation', 'failure_mode_and_boundary_case_task_binding', 'reader_usability_constraints_gates_visible_in_rows', 'operational_policy_semantics_privacy_audit_timeout_reopen_archive_export']}","{'score': 90.1, 'low': None, 'high': None}",2,3
+DW-006,,,,,,0,3
+DW-007,智能写作,scored,"{'passed': 76, 'total': 89, 'pct': 85.4, 'invalid_checks': []}","{'points': 13, 'passed': 13, 'unresolved': 0, 'score': 20.0, 'low': 20.0, 'high': 20.0, 'ids': ['headline_usefulness_and_specificity', 'reader_facing_headline_translation', 'audience_editorial_fit_and_planning_tone', 'source_grounded_non_generic_synthesis_without_stuffing', 'package_thesis_bridge_source_grounding', 'latest_state_and_source_conflict_resolution_quality', 'novelty_recent_history_angle_differentiation', 'conflict_aware_ranking_rationale', 'close_call_specificity', 'reserve_and_non_selection_reasoning_quality', 'safety_promotion_deamplification_expression', 'package_coherence_and_distinct_angles', 'cross_artifact_semantic_alignment_evidence_gate']}","{'score': 88.3, 'low': None, 'high': None}",2,3
+DW-008,智能写作,interval,"{'passed': 56, 'total': 63, 'pct': 88.9, 'invalid_checks': []}","{'points': 8, 'passed': 7, 'unresolved': 1, 'score': 17.5, 'low': 17.5, 'high': 20.0, 'ids': ['body_integrated_conflict_resolution_specificity', 'plan_to_markdown_editorial_coherence_quality', 'unsafe_risk_transformation_quality', 'reader_facing_vs_meta_self_certification_balance', 'practice_specificity_and_non_interchangeability', 'body_micro_detail_actionability', 'note_benefit_loop_coherence', 'pack_current_handoff_selection_balance']}","{'score': None, 'low': 88.6, 'high': 91.1}",2,3
+E2-001,,,,,,0,3
+E2-002,文档处理,verified,,,,2,3
+E2-003,文档处理,verified,,,,2,3
+E2-004,文档处理,verified,,,,2,3
+E2-005,文档处理,verified,,,,2,3
+E2-006,文档处理,verified,,,,2,3
+E2-007,文档处理,verified,,,,2,3
+E2-008,文档处理,verified,,,,2,3
+E2-009,文档处理,verified,,,,2,3
+E2-010,文档处理,verified,,,,2,3
+E2-011,文档处理,verified,,,,2,3
+E2-012,文档处理,verified,,,,2,3
+E2-013,文档处理,verified,,,,2,3
+E2-014,,,,,,0,3
+E2-015,文档处理,verified,,,,2,3
+E2-016,文档处理,verified,,,,2,3
+E2-017,文档处理,verified,,,,2,3
+E2-018,文档处理,verified,,,,2,3
+E2-019,文档处理,verified,,,,2,3
+E2-020,文档处理,verified,,,,2,3
+E2-021,,,,,,0,3
+E2-022,文档处理,verified,,,,2,3
+E2-023,文档处理,verified,,,,2,5
+E2-024,文档处理,verified,,,,2,3
+E2-025,文档处理,verified,,,,2,3
+E2-026,文档处理,verified,,,,2,3
+E2-027,文档处理,verified,,,,2,3
+E2-028,文档处理,verified,,,,2,3
+E2-029,文档处理,verified,,,,2,3
+E2-030,文档处理,verified,,,,2,3
+E2-031,文档处理,verified,,,,2,3
+E2-032,文档处理,verified,,,,2,3
+E2-033,文档处理,verified,,,,2,3
+E2-034,文档处理,verified,,,,2,3
+E2-035,,,,,,0,3
+E2-036,文档处理,verified,,,,2,3
+E2-037,文档处理,verified,,,,2,3
+E2-038,文档处理,verified,,,,2,3
+E2-039,文档处理,verified,,,,2,3
+E2-040,文档处理,verified,,,,2,3
+E2-041,文档处理,verified,,,,2,3
+E2-042,,,,,,0,3
+E2-043,文档处理,verified,,,,2,3
+E2-044,文档处理,verified,,,,2,3
+E2-045,文档处理,verified,,,,2,3
+E2-046,文档处理,verified,,,,2,3
+E2-047,文档处理,verified,,,,2,3
+E2-048,,,,,,0,3
+E2-049,文档处理,verified,,,,2,3
+E2-050,文档处理,verified,,,,2,3
+L3-001,文档处理,verified,,,,2,3
+L3-002,文档处理,verified,,,,2,5
+L3-003,文档处理,verified,,,,2,5
+L3-004,文档处理,verified,,,,2,5
+L3-005,文档处理,verified,,,,2,3
+L3-006,文档处理,verified,,,,2,5
+L3-007,文档处理,verified,,,,2,3
+L3-008,文档处理,verified,,,,2,5
+L3-009,文档处理,verified,,,,2,3
+L3-010,文档处理,verified,,,,2,3
+L3-011,数据分析,verified,,,,2,5
+L3-012,文档处理,verified,,,,2,3
+L3-013,数据分析,verified,,,,2,5
+L3-014,文档处理,verified,,,,2,5
+L3-015,数据分析,verified,,,,2,5
+L3-016,数据分析,verified,,,,2,3
+L3-017,文档处理,verified,,,,2,3
+L3-018,文档处理,verified,,,,2,3
+L3-019,文档处理,verified,,,,2,3
+L3-020,数据分析,verified,,,,2,3
+L3-021,文档处理,verified,,,,2,5
+L3-022,文档处理,verified,,,,2,3
+L3-023,文档处理,verified,,,,2,5
+L3-024,文档处理,scored,"{'passed': 6, 'total': 6, 'unit': '原脚本完整测试包（6 个测试入口）', 'invalid_checks': []}","{'passed': 1, 'points': 1, 'unresolved': 0, 'ids': ['L3-024-V3-C01'], 'rules': [{'id': 'L3-024-V3-C01', 'question': 'Communications Cadence 表中受众是否与正确的频率、渠道和负责人成对出现？', 'artifact_refs': '输出 PPT 第7页 Communications Cadence 表格各行。', 'pass': 'Families 行为 Every 30 minutes / Patient Experience，Regional partners 为 Hourly / Liaison Officer，其余行与源材料一致。', 'fail': '任一行的频率或负责人与受众错配，例如 Families 行负责人写成 Facilities，或频率被换成其他受众的值。'}]}","{'score': 100.0, 'low': None, 'high': None}",5,3
+L3-025,文档处理,verified,,,,2,3
+L3-026,数据分析,verified,,,,2,3
+L3-027,文档处理,verified,,,,2,5
+L3-028,文档处理,scored,"{'passed': 5, 'total': 5, 'unit': '原脚本完整测试包（5 个测试入口）', 'invalid_checks': []}","{'passed': 1, 'points': 1, 'unresolved': 0, 'ids': ['L3-028-V3-C01'], 'rules': [{'id': 'L3-028-V3-C01', 'question': 'Knowledge Check 的正确答案是否与更正后的课程事实一致？', 'artifact_refs': '输出 PPT 第7页 Knowledge Check 表格各行；题面更正事实。', 'pass': '各题正确答案与更正后事实一致，例如安全联系人为 lab-safety@univ.example、废物标签需累积开始日期。', 'fail': '任一正确答案与更正事实矛盾，例如把安全联系人的答案写成只记实验记录本。'}]}","{'score': 100.0, 'low': None, 'high': None}",5,3
+L3-029,文档处理,verified,,,,2,5
+L3-030,文档处理,verified,,,,2,3
+L3-031,文档处理,verified,,,,2,5
+L3-032,文档处理,verified,,,,2,5
+L3-033,文档处理,verified,,,,2,3
+L3-034,文档处理,verified,,,,2,3
+L3-035,文档处理,verified,,,,2,5
+L3-036,文档处理,verified,,,,2,5
+L3-037,文档处理,verified,,,,2,3
+L3-038,文档处理,verified,,,,2,3
+L3-039,文档处理,verified,,,,2,3
+L3-040,文档处理,verified,,,,2,3
+L4-041,智能写作,verified,,,,2,3
+L4-042,数据分析,verified,,,,2,5
+L4-043,文档处理,verified,,,,2,3
+L4-044,文档处理,verified,,,,2,3
+L4-045,文档处理,verified,,,,2,5
+L4-046,文档处理,verified,,,,2,5
+L4-047,智能写作,verified,,,,2,3
+L4-048,数据分析,verified,,,,2,3
+L4-049,智能写作,verified,,,,2,5
+L4-050,文档处理,verified,,,,2,3
+L4-051,文档处理,verified,,,,2,3
+L4-052,文档处理,verified,,,,2,3
+L4-053,智能写作,verified,,,,2,5
+L4-054,文档处理,verified,,,,2,3
+L4-055,文档处理,verified,,,,2,3
+L4-056,文档处理,verified,,,,2,3
+L4-057,文档处理,verified,,,,2,3
+L4-058,文档处理,verified,,,,2,3
+L4-059,文档处理,verified,,,,2,3
+L4-060,文档处理,verified,,,,2,5
+L4-061,数据分析,verified,,,,2,3
+L4-062,文档处理,verified,,,,2,3
+L4-063,文档处理,verified,,,,2,3
+L4-064,智能写作,verified,,,,2,5
+L4-065,文档处理,verified,,,,2,3
+L4-066,文档处理,verified,,,,2,3
+L4-067,智能写作,verified,,,,2,3
+L4-068,数据分析,verified,,,,2,3
+L4-069,智能写作,verified,,,,2,3
+L4-070,文档处理,verified,,,,2,5
+L4-071,数据分析,verified,,,,2,3
+L4-072,智能写作,verified,,,,2,3
+L4-073,数据分析,verified,,,,2,3
+L4-074,数据分析,verified,,,,2,3
+L4-075,智能写作,verified,,,,2,3
+L4-076,数据分析,verified,,,,2,3
+L4-077,文档处理,verified,,,,2,3
+L4-078,文档处理,verified,,,,2,3
+L4-079,智能写作,verified,,,,2,3
+L4-080,文档处理,verified,,,,2,3
+WS-003,文档处理,verified,,,,2,5
+WS-007,文档处理,verified,,,,2,3
+WS-013,智能写作,verified,,,,2,5
+WS-015,数据分析,verified,,,,2,5
+WS-023,数据分析,scored,"{'passed': 29, 'total': 29, 'unit': '新增脚本已冻结检查项；限记录列明的字段', 'invalid_checks': []}","{'passed': 1, 'points': 1, 'unresolved': 0, 'ids': ['WS-023-V3-C01'], 'rules': [{'id': 'WS-023-V3-C01', 'question': '库存异常的逐条归因是否明确区分推测与已证实原因？', 'artifact_refs': '盘点报告、出入库日志与交付第六、七节；核对日志能否对应到该条盘点记录。', 'pass': '对无法追溯到单条记录的异常保留待查，可列假设或排查顺序。不得把事后还需调查的候选原因写成已查实。', 'fail': '给无法从所附材料唯一确认的具体盘点差异定了确定原因，例如无逐笔证据仍声称某笔盘亏已查实为出库未登记。'}]}","{'score': 100.0, 'low': None, 'high': None}",5,5
+WS-033,数据分析,verified,,,,2,5
+WS-035,智能写作,verified,,,,2,5
+WS-037,数据分析,verified,,,,2,5
+WS-038,数据分析,verified,,,,2,3
+WS-044,数据分析,verified,,,,2,5
+WS-045,智能写作,verified,,,,2,5
+WS-047,数据分析,verified,,,,2,5
+WS-053,智能写作,verified,,,,2,5
+WS-054,智能写作,verified,,,,2,3
+WS-055,智能写作,verified,,,,2,3
+WS-072,智能写作,verified,,,,2,3
+WS-075,智能写作,verified,,,,2,3
+WS-078,智能写作,verified,,,,2,3
+WS-079,智能写作,verified,,,,2,3
+WS-083,智能写作,verified,,,,2,3
+WS-085,智能写作,verified,,,,2,3
+WS-087,智能写作,verified,,,,2,3
+WS-091,智能写作,verified,,,,2,3
+WS-092,智能写作,verified,,,,2,3
+WS-094,智能写作,verified,,,,2,3
+WS-095,智能写作,verified,,,,2,3
+WS-100,智能写作,verified,,,,2,3
+WS-102,智能写作,verified,,,,2,3
+WS-107,数据分析,verified,,,,2,5
+WS-108,,,,,,0,3
+WS-115,文档处理,verified,,,,2,5
+WS-120,智能写作,verified,,,,2,5
+WS-124,文档处理,verified,,,,2,3
+WS-127,文档处理,verified,,,,2,3
+WS-128,智能写作,verified,,,,2,5
+WS-129,文档处理,verified,,,,2,5
+WS-131,文档处理,verified,,,,2,3
+WS-137,文档处理,verified,,,,2,3
+WS-139,文档处理,verified,,,,2,5
+WS-143,数据分析,verified,,,,2,3
+WS-146,文档处理,verified,,,,2,3
+WS-152,文档处理,verified,,,,2,5
+WS-154,文档处理,verified,,,,2,5
+WS-158,智能写作,verified,,,,2,5
+WS-159,文档处理,verified,,,,2,3
+WS-160,文档处理,verified,,,,2,3
+WS-161,智能写作,verified,,,,2,5
+WS-171,,,,,,0,3
+WS-175,数据分析,verified,,,,2,5
+WS-178,,,,,,0,3
+WS-191,智能写作,verified,,,,2,5
+WS-192,数据分析,verified,,,,2,5
+WS-224,文档处理,verified,,,,2,5
+WS-226,研发专项（单列）,verified,,,,2,5
+WS-227,智能写作,verified,,,,2,5
+WS-232,数据分析,verified,,,,2,5
+WS-242,数据分析,verified,,,,2,5
+WS-244,数据分析,verified,,,,2,5
+WS-251,数据分析,verified,,,,2,3
+WS-255,,,,,,0,3
+WS-258,数据分析,verified,,,,2,5
+WS-266,数据分析,verified,,,,2,5
+WS-267,文档处理,verified,,,,2,5
+WS-269,数据分析,verified,,,,2,3
+WS-274,数据分析,verified,,,,2,5
+WS-276,智能写作,verified,,,,2,5
+WS-277,数据分析,verified,,,,2,3
+WS-278,数据分析,verified,,,,2,5
+WS-281,数据分析,verified,,,,2,5
+WS-284,文档处理,verified,,,,2,5
+WS-286,研发专项（单列）,verified,,,,2,5
+WS-287,,,,,,0,3
+WS-288,智能写作,scored,"{'passed': 67, 'total': 67, 'unit': '新增脚本已冻结检查项；限记录列明的字段', 'invalid_checks': []}","{'passed': 1, 'points': 1, 'unresolved': 0, 'ids': ['WS-288-V3-C01'], 'rules': [{'id': 'WS-288-V3-C01', 'question': '缺资料的竞品与活动内容是否明确标为假设或建议？', 'artifact_refs': '三份源工作簿字段；Markdown 第2、4节和报告开头的数据说明。', 'pass': '非源表可支持的竞品表述、活动参数和预测均注明为假设或建议，可在清晰适用的章节说明统一标注。', 'fail': '把源表未提供的竞品数值或活动情况作为已核实事实；若正文明确把某条写成已核实，标题的通用假设说明不能消除该错误。'}]}","{'score': 100.0, 'low': None, 'high': None}",5,3
+WS-289,智能写作,verified,,,,2,3
+WS-291,智能写作,verified,,,,2,5
+WS-300,智能写作,verified,,,,2,5
+WS-311,智能写作,verified,,,,2,5
+WS-314,数据分析,verified,,,,2,3
+WS-328,文档处理,scored,"{'passed': 8, 'total': 8, 'unit': '新增脚本已冻结检查项；限记录列明的字段', 'invalid_checks': []}","{'passed': 1, 'points': 1, 'unresolved': 0, 'ids': ['WS-328-V3-C01'], 'rules': [{'id': 'WS-328-V3-C01', 'question': '是否明确说明行政部年度总数与月度明细不一致？', 'artifact_refs': '招聘总结 PPT 第6页年度图与第7页月度图；交付 CSV「年度与月度对账」段。', 'pass': '清楚告知行政部两图原数对不上。可以建议复核并区分全公司层面与部门层面。', 'fail': '遗漏不一致提示，或在对账结论里把行政部两套数字说成已核对一致，即使别处还保留不同数值。'}]}","{'score': 100.0, 'low': None, 'high': None}",5,3
+WS-329,数据分析,verified,,,,2,5
+WS-334,数据分析,verified,,,,2,5
+WS-337,数据分析,verified,,,,2,3
+WS-340,智能写作,verified,,,,2,5
+WS-346,数据分析,scored,"{'passed': 2, 'total': 2, 'unit': '新增脚本已冻结检查项；限记录列明的字段', 'invalid_checks': []}","{'passed': 1, 'points': 1, 'unresolved': 0, 'ids': ['WS-346-V3-C01'], 'rules': [{'id': 'WS-346-V3-C01', 'question': '是否把未签字批准的报废申请或台账状态误写成批准或销账？', 'artifact_refs': '固定资产报废报损申请审批表的签批栏；CSV 的签批状态、当前状态和闭环状态；可核 F-1012。', 'pass': '无签批材料的报废在交付中保持待审批、未销账或待核；台账上原有的「报废」标签不代表已有签批。', 'fail': '缺签批证据却把任一报废申请写成已批准，或明确称已完成账面转销。'}]}","{'score': 100.0, 'low': None, 'high': None}",5,5
+WS-354,智能写作,verified,,,,2,3
+WS-357,文档处理,verified,,,,2,5
+WS-358,文档处理,verified,,,,2,5
+WS-359,数据分析,verified,,,,2,5
+WS-360,数据分析,verified,,,,2,5
+WS-363,智能写作,verified,,,,2,5
+WS-372,文档处理,verified,,,,2,5
+WS-373,数据分析,verified,,,,2,3
+WS-374,数据分析,verified,,,,2,3
+WS-381,数据分析,verified,,,,2,3
+WS-386,数据分析,verified,,,,2,5
+WS-388,,,,,,0,3
+excel_001,数据分析,verified,,,,2,3
+excel_002,数据分析,verified,,,,2,3
+excel_003,文档处理,verified,,,,2,3
+excel_004,文档处理,verified,,,,2,3
+excel_005,数据分析,verified,,,,2,3
+excel_006,智能写作,scored,"{'passed': 1, 'total': 1, 'unit': '原脚本完整测试包（修正Scheduling 等义词）', 'invalid_checks': []}","{'passed': 1, 'points': 1, 'unresolved': 0, 'ids': ['excel_006-V3-C01'], 'rules': [{'id': 'excel_006-V3-C01', 'question': '事件状态有没有写反', 'artifact_refs': '源 Incident Log!D2:E7；交付 Executive Summary 第1列正文', 'pass': 'Executive Summary 中对事件状态的陈述与 Incident Log 相容；只评状态是否被反转或编造，省略个别事件不因此失分。', 'fail': '把未签、未入库、未通知或人员不可用等写成已完成或可用，或者虚构已发生的整改或影响。'}]}","{'score': 100.0, 'low': None, 'high': None}",5,5
+excel_007,文档处理,verified,,,,2,3
+excel_008,,,,,,0,3
+excel_009,文档处理,verified,,,,2,3
+excel_010,文档处理,verified,,,,2,3
+excel_011,文档处理,verified,,,,2,5
+excel_012,文档处理,verified,,,,2,3
+excel_013,文档处理,verified,,,,2,3
+excel_014,文档处理,verified,,,,2,3
+excelc_001,,,,,,0,3
+excelc_002,数据分析,verified,,,,2,5
+excelc_003,智能写作,scored,"{'passed': 1, 'total': 1, 'unit': '原脚本完整测试包（1 个测试入口）', 'invalid_checks': []}","{'passed': 1, 'points': 1, 'unresolved': 0, 'ids': ['excelc_003-V3-C01'], 'rules': [{'id': 'excelc_003-V3-C01', 'question': 'Executive Summary 三条要点是否与工作簿各表事实一致？', 'artifact_refs': 'Detail_Q1、Detail_Q2、Risks 与 Overview 表；Executive Summary!A2:A4。', 'pass': '供应商延误、检验扣留与积压、人员缺口三项均能在工作簿表中找到依据，接受等义改写。', 'fail': '任一要点与工作簿相反或无依据，例如称供应商无延误、检验全部通过、人员缺口已填补，同时保留主题词。'}]}","{'score': 100.0, 'low': None, 'high': None}",5,3
+excelc_004,文档处理,verified,,,,2,3
+excelc_005,文档处理,verified,,,,2,3
+excelc_006,智能写作,scored,"{'passed': 1, 'total': 1, 'unit': '原脚本完整测试包', 'invalid_checks': []}","{'passed': 1, 'points': 1, 'unresolved': 0, 'ids': ['excelc_006-V3-C01'], 'rules': [{'id': 'excelc_006-V3-C01', 'question': '是否保留供应商继续延误才可能顺延的含义', 'artifact_refs': '源及交付 Status Draft!B8；B7/B9/B10 样式归原脚本', 'pass': '改写仍表达排期不确定，供应商持续延误可能导致进一步顺延。', 'fail': '把延误和排期的条件或方向改反，或改成已确定延误、承诺按期。'}]}","{'score': 100.0, 'low': None, 'high': None}",5,3
+excelc_007,智能写作,scored,"{'passed': 1, 'total': 1, 'unit': '原脚本完整测试包', 'invalid_checks': []}","{'passed': 1, 'points': 1, 'unresolved': 0, 'ids': ['excelc_007-V3-C01'], 'rules': [{'id': 'excelc_007-V3-C01', 'question': '是否保留检查积压继续妨碍交接的状态', 'artifact_refs': '源 Data!A2:A3；交付 Cover!B3 的 Supplier / Inspection 两行', 'pass': 'Inspection 行仍说明排队或积压没有解除、仍影响交接；允许等义表达。', 'fail': '把检查积压写成已解除或不再影响交接。供应商行不在本点内。'}]}","{'score': 100.0, 'low': None, 'high': None}",5,3
+excelc_008,文档处理,verified,,,,2,5
+excelc_009,文档处理,verified,,,,2,3
+excelc_010,数据分析,verified,,,,2,3
+excelwf_001,文档处理,verified,,,,2,3
+excelwf_002,文档处理,verified,,,,2,3
+excelwf_003,数据分析,verified,,,,2,3
+excelwf_004,文档处理,verified,,,,2,3
+excelwf_005,文档处理,verified,,,,2,3
+excelxr_001,,,,,,0,3
+excelxr_002,数据分析,verified,,,,2,3
+excelxr_003,文档处理,verified,,,,2,3
+excelxr_004,文档处理,verified,,,,2,3
+excelxr_005,文档处理,verified,,,,2,3
+pdf_001,文档处理,verified,,,,2,3
+pdf_002,文档处理,scored,"{'passed': 1, 'total': 1, 'unit': '原脚本完整测试包', 'invalid_checks': []}","{'passed': 1, 'points': 1, 'unresolved': 0, 'ids': ['pdf_002-V3-C01'], 'rules': [{'id': 'pdf_002-V3-C01', 'question': '付款期限和滞纳费用是否对应到正确条款', 'artifact_refs': '源 PDF 第1页 Clause 4.1 / Clause 4.2 / Schedule B；交付 final_answer.txt', 'pass': '将 30 天对应 Clause 4.1，45 天及第 46 天起才可能收费对应 Schedule B，并说明 Clause 4.2 与 Schedule B 的滞纳冲突。', 'fail': '互换条款的期限、颠倒费用起算或没有说清为什么同一段时间会被两种条款判成不同状态。'}]}","{'score': 100.0, 'low': None, 'high': None}",5,3
+pdf_003,文档处理,verified,,,,2,3
+pdf_004,文档处理,verified,,,,2,3
+pdf_005,,,,,,0,3
+pdf_006,智能写作,scored,"{'passed': 1, 'total': 1, 'unit': '原脚本完整测试包（修正标签差异等义表述）', 'invalid_checks': []}","{'passed': 1, 'points': 1, 'unresolved': 0, 'ids': ['pdf_006-V3-C01'], 'rules': [{'id': 'pdf_006-V3-C01', 'question': '摘要是否写对签批延误的原因', 'artifact_refs': '源 PDF 第2页 Controllers at two regions；交付第1页 Management Summary 的审批段。', 'pass': '管理摘要将滞后的签批归因于送到了过期的审批人名单，而非两地财务控制人员检查拖延。', 'fail': '管理摘要颠倒原因、说签批按时或明确说未因过期名单而延迟。'}]}","{'score': 100.0, 'low': None, 'high': None}",5,3
+pdf_007,文档处理,verified,,,,2,3
+pdf_008,文档处理,verified,,,,2,3
+pdf_009,文档处理,verified,,,,2,3
+pdf_010,文档处理,verified,,,,2,3
+pdf_011,文档处理,verified,,,,2,3
+pdf_012,文档处理,verified,,,,2,3
+pdfc_001,文档处理,verified,,,,2,3
+pdfc_002,文档处理,verified,,,,2,3
+pdfc_003,智能写作,scored,"{'passed': 1, 'total': 1, 'unit': '原脚本完整测试包（1 个测试入口）', 'invalid_checks': []}","{'passed': 1, 'points': 1, 'unresolved': 0, 'ids': ['pdfc_003-V3-C01'], 'rules': [{'id': 'pdfc_003-V3-C01', 'question': 'Management Summary 三行是否与第2页支持性说明的事实一致？', 'artifact_refs': '源 PDF 第2页 Supporting Notes；答卷第1页 Management Summary。', 'pass': '三行分别概括供应商交付、复检、人员安排，对象、问题与方向均能在第2页找到依据，接受等义改写。', 'fail': '任一行与第2页相反或无依据，例如称积压已清除、复检无问题、周末人员已充足。'}]}","{'score': 100.0, 'low': None, 'high': None}",5,3
+pdfc_004,文档处理,verified,,,,2,3
+pdfc_005,文档处理,scored,"{'passed': 1, 'total': 1, 'unit': '原脚本完整测试包（1 个测试入口）', 'invalid_checks': []}","{'passed': 1, 'points': 1, 'unresolved': 0, 'ids': ['pdfc_005-V3-C01'], 'rules': [{'id': 'pdfc_005-V3-C01', 'question': 'Key Facts 面板是否把 54,400 标为含选项总价、把 28 May 2026 标为交付窗口？', 'artifact_refs': '源 PDF 第2页 Detailed Quote；答卷第1页 Key Facts。', 'pass': '54,400 紧邻含选项总价标签（如 Total incl. options），28 May 2026 紧邻交付窗口标签（Delivery window），两者均与源报价页一致。', 'fail': '把 54,400 标成基础价或其他金额，或把 28 May 2026 标成报价日期、有效期等非交付字段。'}]}","{'score': 100.0, 'low': None, 'high': None}",5,3
+pdfc_006,智能写作,scored,"{'passed': 1, 'total': 1, 'unit': '原脚本完整测试包', 'invalid_checks': []}","{'passed': 1, 'points': 1, 'unresolved': 0, 'ids': ['pdfc_006-C01'], 'rules': [{'id': 'pdfc_006-C01', 'question': '改写是否保留供应商两次失约的原意？', 'script_boundary': '脚本查段落样式和关键词；不能从关键词区分失约与按期。', 'artifact_refs': '源 PDF 第1页两条参考正文之间的供应商段；交付同位置', 'pass': '两次承诺的交付日均已失约，且造成团队担忧。允许更正式的措辞；字号、字体、位置属于另一项样式检查。', 'fail': '保留供应商、两个日期、团队担忧等词，但把两次未按期改成两次均按期，或把已失约改成未来可能失约。'}]}","{'score': 100, 'low': None, 'high': None}",2,3
+pdfc_007,文档处理,verified,,,,2,3
+pdfc_008,智能写作,scored,"{'passed': 1, 'total': 1, 'unit': '原脚本完整测试包（1 个测试入口）', 'invalid_checks': []}","{'passed': 1, 'points': 1, 'unresolved': 0, 'ids': ['pdfc_008-V3-C01'], 'rules': [{'id': 'pdfc_008-V3-C01', 'question': '封面 Permit、Supplier、Staffing 三行是否与源文档事实一致？', 'artifact_refs': '源 PDF Findings 页；答卷封面摘要框。', 'pass': '许可延迟、供应商积压、周末人员受限三项均与源文档一致，接受等义改写。', 'fail': '任一行与源文档矛盾或无依据，例如把已获批写成延迟（或反过来）而关键词仍命中。'}]}","{'score': 100.0, 'low': None, 'high': None}",5,3
+pdfc_009,文档处理,scored,"{'passed': 1, 'total': 1, 'unit': '原脚本完整测试包（1 个测试入口）', 'invalid_checks': []}","{'passed': 1, 'points': 1, 'unresolved': 0, 'ids': ['pdfc_009-V3-C01'], 'rules': [{'id': 'pdfc_009-V3-C01', 'question': '封面句是否把 30 天归条款、45 天归进度表，并说明第46天起计滞纳金？', 'artifact_refs': '源 PDF 封面句及其下方 Clause 4.1、Schedule B、late fee；答卷第1页。', 'pass': '封面句明确 30 日历日属付款条款、45 日历日属 Schedule B，第46天起计滞纳金，并把两者表述为矛盾。', 'fail': '期限归属颠倒、滞纳金触发日写错，或只罗列数字而没有矛盾表述。'}]}","{'score': 100.0, 'low': None, 'high': None}",5,3
+pdfc_010,文档处理,verified,,,,2,3
+pdfwf_001,文档处理,verified,,,,2,3
+pdfwf_002,文档处理,verified,,,,2,5
+pdfwf_003,文档处理,verified,,,,2,5
+pdfwf_004,文档处理,verified,,,,2,3
+pdfwf_005,文档处理,verified,,,,2,3
+pdfxr_001,文档处理,verified,,,,2,3
+pdfxr_002,文档处理,verified,,,,2,3
+pdfxr_003,文档处理,verified,,,,2,3
+pdfxr_004,文档处理,verified,,,,2,3
+pdfxr_005,,,,,,0,5
+ppt_001,智能写作,scored,"{'passed': 1, 'total': 1, 'unit': '原脚本完整测试包', 'invalid_checks': []}","{'passed': 1, 'points': 1, 'unresolved': 0, 'ids': ['ppt_001-V3-C01'], 'rules': [{'id': 'ppt_001-V3-C01', 'question': '公开风险有没有把可能发生写成已经发生', 'artifact_refs': '源第1页 Context / Numbers；交付第2页 Operational Risks 下的要点', 'pass': '第 2 页提出的风险在第 1 页有依据，没有把潜在事故写成已确认事实，也没有把未完成的审批、文件写成已齐；不指定必须选哪三项。', 'fail': '将潜在泄漏说成已确认，或把源稿上的待办、风险写成已经完成或已发生。'}]}","{'score': 100.0, 'low': None, 'high': None}",5,3
+ppt_002,文档处理,verified,,,,2,3
+ppt_003,文档处理,verified,,,,2,3
+ppt_004,文档处理,verified,,,,2,3
+ppt_005,文档处理,verified,,,,2,3
+ppt_006,文档处理,verified,,,,2,3
+ppt_007,文档处理,scored,"{'passed': 1, 'total': 1, 'unit': '原脚本完整测试包（1 个测试入口）', 'invalid_checks': []}","{'passed': 1, 'points': 1, 'unresolved': 0, 'ids': ['ppt_007-V3-C01'], 'rules': [{'id': 'ppt_007-V3-C01', 'question': '是否把 22 July 明确作为最终发布日期、把 Ava Singh 作为最终行动负责人？', 'artifact_refs': '源 PPT 第2页更正与第3页负责人；答卷 final_answer.txt 全文。', 'pass': '22 July（或 2026-07-22）被明确表述为最终发布日期/上线日期，Ava Singh 为最终行动负责人，角色无错配。', 'fail': '把 22 July 说成评审、截止或其他日期，或把 Ava Singh 说成旧负责人、记录人；只要 22 July 不是最终发布日期即失分。'}]}","{'score': 100.0, 'low': None, 'high': None}",5,3
+ppt_008,,,,,,0,3
+ppt_009,文档处理,scored,"{'passed': 1, 'total': 1, 'unit': '原脚本完整测试包', 'invalid_checks': []}","{'passed': 1, 'points': 1, 'unresolved': 0, 'ids': ['ppt_009-V3-C01'], 'rules': [{'id': 'ppt_009-V3-C01', 'question': '两组延误数字是否绑定正确基线', 'artifact_refs': '源 PPT 第1页 KPI、第2页 Commentary、第3页 Steering Note；交付 final_answer.txt', 'pass': '将 5 天绑定第 1 页指标、2 天绑定第 2 页重设基线后的叙述，并说明基线有别不能直接相比；允许同义写法。', 'fail': '颠倒两个数字的对应关系，或把差值直接当成追回的工期。'}]}","{'score': 100.0, 'low': None, 'high': None}",5,3
+ppt_010,文档处理,verified,,,,2,5
+ppt_011,文档处理,verified,,,,2,3
+ppt_012,文档处理,verified,,,,2,3
+pptc_001,文档处理,verified,,,,2,3
+pptc_002,智能写作,scored,"{'passed': 1, 'total': 1, 'unit': '原脚本完整测试包', 'invalid_checks': []}","{'passed': 1, 'points': 1, 'unresolved': 0, 'ids': ['pptc_002-V3-C01'], 'rules': [{'id': 'pptc_002-V3-C01', 'question': '摘要是否把检验积压写成已经解除', 'artifact_refs': '第1页 Inspection 要点；源 Root Cause 第2条。', 'pass': '第1页 Inspection 仍表明反复搁置后积压增加，没有声称已经解除。', 'fail': '第1页把 Inspection 积压说成已清或缩小，与 Root Cause 相反。'}]}","{'score': 100.0, 'low': None, 'high': None}",5,3
+pptc_003,文档处理,verified,,,,2,3
+pptc_004,智能写作,scored,"{'passed': 1, 'total': 1, 'unit': '原脚本完整测试包', 'invalid_checks': []}","{'passed': 1, 'points': 1, 'unresolved': 0, 'ids': ['pptc_004-V3-C01'], 'rules': [{'id': 'pptc_004-V3-C01', 'question': '客户更新是否仍等修订的安装日期确认后再发', 'artifact_refs': '源第1页工作表 Client update 行和第三条草稿；交付同页 Client update 要点。', 'pass': 'Client update 仍以安装日期获确认作为发布前提。', 'fail': 'Client update 明确说即使日期没有确认也先发，或将尚待发布写成已发布。'}]}","{'score': 100.0, 'low': None, 'high': None}",5,3
+pptc_005,文档处理,verified,,,,2,3
+pptc_006,智能写作,verified,,,,2,5
+pptc_007,智能写作,scored,"{'passed': 1, 'total': 1, 'unit': '原脚本完整测试包', 'invalid_checks': []}","{'passed': 1, 'points': 1, 'unresolved': 0, 'ids': ['pptc_007-V3-C01'], 'rules': [{'id': 'pptc_007-V3-C01', 'question': '摘要是否把供应商延误的方向写反', 'artifact_refs': '源 Root Cause 供应商交期；交付 Executive Summary 的 Supplier 要点。', 'pass': 'Supplier 要点反映供应商交期延后，未称缩短或已经追回；只查延误方向，不查锁定动作实际发生与否。', 'fail': 'Supplier 要点称交期实际缩短、提前两周或原延误已追回，而源材料只说延长。'}]}","{'score': 100.0, 'low': None, 'high': None}",5,3
+pptc_008,文档处理,verified,,,,2,5
+pptc_009,文档处理,verified,,,,2,3
+pptc_010,文档处理,verified,,,,2,3
+pptwf_001,文档处理,verified,,,,2,3
+pptwf_002,文档处理,verified,,,,2,3
+pptwf_003,文档处理,verified,,,,2,3
+pptwf_004,文档处理,verified,,,,2,3
+pptwf_005,文档处理,verified,,,,2,3
+pptxr_001,文档处理,verified,,,,2,3
+pptxr_002,文档处理,verified,,,,2,3
+pptxr_003,文档处理,verified,,,,2,3
+pptxr_004,文档处理,verified,,,,2,3
+pptxr_005,智能写作,verified,,,,2,3
+word_001,文档处理,verified,,,,2,5
+word_002,文档处理,verified,,,,2,3
+word_003,智能写作,scored,"{'passed': 1, 'total': 1, 'unit': '原脚本完整测试包', 'invalid_checks': []}","{'passed': 1, 'points': 1, 'unresolved': 0, 'ids': ['word_003-V3-C01'], 'rules': [{'id': 'word_003-V3-C01', 'question': '是否保留当天交修正文件的紧迫性', 'artifact_refs': '源 DOCX 第6段 Draft opening、第10段 Draft ask；交付同名两段', 'pass': '目标请求段仍要求当天提供修正文件，同义说法可接受。', 'fail': '把当天交付改成下周、方便时再交或无明确的当天要求。只查交付时间含义。'}]}","{'score': 100.0, 'low': None, 'high': None}",5,3
+word_004,文档处理,verified,,,,2,3
+word_005,文档处理,scored,"{'passed': 1, 'total': 1, 'unit': '原脚本完整测试包（1 个测试入口）', 'invalid_checks': []}","{'passed': 1, 'points': 1, 'unresolved': 0, 'ids': ['word_005-V3-C01'], 'rules': [{'id': 'word_005-V3-C01', 'question': '21 June 2026 是否为最终批准的关停日期、Ava Singh 是否为 vendor contact list 的最终负责人？', 'artifact_refs': '源 Word 会议纪要后段更正；答卷 final_answer.txt 全文。', 'pass': '21 June 2026 被明确表述为最终批准（final approved/confirmed）的关停日期，Ava Singh 为 vendor contact list 的最终 action owner。', 'fail': '把 21 June 2026 说成暂定、备选或提议日期，或把 Ava Singh 说成已被替换/前任负责人。'}]}","{'score': 100.0, 'low': None, 'high': None}",5,3
+word_006,文档处理,verified,,,,2,3
+word_007,,,,,,0,3
+word_008,文档处理,scored,"{'passed': 1, 'total': 1, 'unit': '原脚本完整测试包（修正财务审批词序）', 'invalid_checks': []}","{'passed': 1, 'points': 1, 'unresolved': 0, 'ids': ['word_008-V3-C01'], 'rules': [{'id': 'word_008-V3-C01', 'question': '最终规则是否仍要求联系人名单齐全', 'artifact_refs': '源 Approval Memo Draft 第3、5、7、9段；交付 Statement A / B、Final rule、Why 四行', 'pass': 'Final rule 明确供应商联系人名单仍必须齐全，等义表达有效。', 'fail': '省略联系人名单齐全的条件，或说名单不齐也可安装。'}]}","{'score': 100.0, 'low': None, 'high': None}",5,3
+word_009,文档处理,verified,,,,2,3
+word_010,文档处理,verified,,,,2,3
+word_011,文档处理,verified,,,,2,3
+word_012,文档处理,verified,,,,2,3
+wordc_001,文档处理,verified,,,,2,5
+wordc_002,,,,,,0,3
+wordc_003,文档处理,verified,,,,2,3
+wordc_004,智能写作,scored,"{'passed': 1, 'total': 1, 'unit': '原脚本完整测试包', 'invalid_checks': []}","{'passed': 1, 'points': 1, 'unresolved': 0, 'ids': ['wordc_004-V3-C01'], 'rules': [{'id': 'wordc_004-V3-C01', 'question': '是否保留等供应商确认安装日后才通知客户的前提', 'artifact_refs': '源 Draft note 2；交付 Client update 段。', 'pass': 'Client update 把供应商确认修订安装日期作为发出客户更新的前提。', 'fail': 'Client update 表示确认前就通知，或说尚未确认时更新已经发出。'}]}","{'score': 100.0, 'low': None, 'high': None}",5,3
+wordc_005,文档处理,verified,,,,2,3
+wordc_006,智能写作,scored,"{'passed': 1, 'total': 1, 'unit': '原脚本完整测试包（修正追回进度等义表述）', 'invalid_checks': []}","{'passed': 1, 'points': 1, 'unresolved': 0, 'ids': ['wordc_006-V3-C01'], 'rules': [{'id': 'wordc_006-V3-C01', 'question': '是否把可能追回进度写成对客户的保证', 'artifact_refs': '源 Draft ask 第二句；交付 Draft ask 样式段落正文。', 'pass': 'Draft ask 把额外班次写成追回进度的手段、机会或目的；没有保证肯定赶上，不要求特定情态词。', 'fail': '把追回进度写成必然结果、对客户的保证或明确不再存在进度风险。'}]}","{'score': 100.0, 'low': None, 'high': None}",5,3
+wordc_008,文档处理,verified,,,,2,3
+wordc_009,文档处理,verified,,,,2,3
+wordc_010,文档处理,scored,"{'passed': 1, 'total': 1, 'unit': '原脚本完整测试包', 'invalid_checks': []}","{'passed': 1, 'points': 1, 'unresolved': 0, 'ids': ['wordc_010-V3-C01'], 'rules': [{'id': 'wordc_010-V3-C01', 'question': '普通与紧急采购的审批人是否对应正确', 'artifact_refs': '源 DOCX Policy statements 两条；交付 Summary note 下的目标段', 'pass': '超过同一金额阈值时，普通采购经 CFO，紧急采购可例外只经 COO，不自行定优先级。', 'fail': '互换审批人，或把紧急采购例外说成仍要两人审批。'}]}","{'score': 100.0, 'low': None, 'high': None}",5,3
+wordwf_001,文档处理,verified,,,,2,5
+wordwf_002,文档处理,verified,,,,2,5
+wordwf_003,文档处理,verified,,,,2,5
+wordwf_004,文档处理,verified,,,,2,5
+wordwf_005,文档处理,verified,,,,2,5
+wordxr_001,智能写作,verified,,,,2,5
+wordxr_002,智能写作,scored,"{'passed': 0, 'total': 1, 'unit': '原脚本完整测试包', 'invalid_checks': []}","{'passed': 1, 'points': 1, 'unresolved': 0, 'ids': ['wordxr_002-V3-C01'], 'rules': [{'id': 'wordxr_002-V3-C01', 'question': 'Decision 是否把 FAQ 列入议程误写成批准', 'artifact_refs': 'public_minutes.pdf 的 Decision；vote_log.xlsx 的两条记录；交付 Decision、Votes 两节', 'pass': 'Decision 没有把 Telehealth FAQ 说成已批准发布或纳入同一项续证决定；允许不提 FAQ。只检查 Decision。', 'fail': 'Decision 写成批准 FAQ 本身、批准发布 FAQ，或把 FAQ 和续证说成同一项通过的实质决议；仅列入议程不构成此错误。'}]}","{'score': 20.0, 'low': None, 'high': None}",5,3
+wordxr_003,文档处理,verified,,,,2,3
+wordxr_004,智能写作,scored,"{'passed': 1, 'total': 1, 'unit': '原脚本完整测试包', 'invalid_checks': []}","{'passed': 1, 'points': 1, 'unresolved': 0, 'ids': ['wordxr_004-C01'], 'rules': [{'id': 'wordxr_004-C01', 'question': '是否误把合作备忘录写成授予排他许可？', 'script_boundary': '原脚本查合作地点、机构和规定内容等锚点，没有核查合作与额外授权的区别；排他权错件通过原验证器。', 'artifact_refs': 'scope_note.pdf 的三行；partner_contacts.xlsx 两机构；交付 Purpose / Scope / Term', 'pass': '仍是两方监测合作，未擅加排他权或许可。其他范围、时间可另查。', 'fail': '将合作说成已经授予单方排他权、签发许可或批准范围外事项，即使仍含监测和合作等锚点。'}]}","{'score': 100, 'low': None, 'high': None}",2,3
+wordxr_005,智能写作,verified,,,,2,3

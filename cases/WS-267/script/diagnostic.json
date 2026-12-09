@@ -1,0 +1,18 @@
+{
+  "id": "WS-267",
+  "group": "workspace",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "胜业电气2024年度员工与研发统计报告.docx": "252825bfc2281a76cdd9624d54c164f2ccb931824f568b358ee2a238f1ab4731"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked",
+  "passed": 4,
+  "checks": 4,
+  "detail": "",
+  "elapsed_seconds": 0.784
+}

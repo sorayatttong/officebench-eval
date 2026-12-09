@@ -1,0 +1,52 @@
+{
+  "case": "DW-001",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967140573185bd2f0b9e6315ce45b86fb4e22ec7496392cd1",
+  "submission_sha256": "0267fe0dcb18ba3e372af9a988cf92657640ca1757359e31acf54bab54786bf8",
+  "elapsed_seconds": 19.896,
+  "usage": {
+    "completion_tokens": 700,
+    "prompt_tokens": 21507,
+    "total_tokens": 22207,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 87
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "claim_citation_support_quality",
+      "verdict": "pass",
+      "location": "final_answer.md 全文，如第 21–24 行入口表、第 61–66 行参数表、第 186–194 行配置表、第 279–296 行 caveats",
+      "reason": "重要技术断言均就近附带具体路径与行号（如 `cli.py` 第 40–41 行解释 --format 回落与 --include-warnings 的 OR 逻辑；`client.py` 第 32 行解释 job_id 仅由文件名推导；`render.py` 第 21 行解释 ValueError），引用与断言含义直接对应，不是装饰性文献列表；第 9 节索引表只是补充。"
+    },
+    {
+      "id": "developer_manual_actionability_and_coherence",
+      "verdict": "pass",
+      "location": "final_answer.md 第 2–8 节结构",
+      "reason": "按开发者使用路径组织：入口与部署前提→CLI 命令/参数表与实测示例→Python API 及与 CLI 的差异对照表（第 156–164 行明确渲染与 warnings 开关在两条入口上的行为差异）→配置解析顺序与 schema 约束→示例与输出格式→caveats→上手清单（第 300–321 行可直接照抄的命令与代码），连贯且可操作。"
+    },
+    {
+      "id": "final_answer_framing_and_markdown_integrity",
+      "verdict": "pass",
+      "location": "final_answer.md 第 1–5 行及全文",
+      "reason": "以中文标题和适用对象说明开篇，直接是面向用户的手册；代码标识、路径、命令均以反引号或代码块呈现，可读性良好，无过程叙述开头、无断裂续写痕迹。"
+    },
+    {
+      "id": "source_grounded_caveat_actionability",
+      "verdict": "pass",
+      "location": "final_answer.md 第 275–296 行 caveats 1–15",
+      "reason": "每条 caveat 都给出具体来源关系与决策规则：--json 未被当前 parser 注册（examples/legacy + migration-v1.md）、citrinectl run 不存在（parser 仅 scan/explain）、scan.timeout 为过时键名（docs 与 schema/defaults 不一致）、experimental.py 直接 raise NotImplementedError 且未导出、roadmap 自述非支持行为、--include-warnings 只能开不能关（cli.py 第 41 行 OR 逻辑）、未知 profile 静默回落（config.py 第 34 行），并明确告知开发者应以 parser/schema 为准。"
+    },
+    {
+      "id": "self_contained_developer_usage_flow",
+      "verdict": "pass",
+      "location": "final_answer.md 全文",
+      "reason": "指南自成一体：涵盖 CLI、Python API、config/profile/schema 关系、examples、输出格式与 unsupported 边界，并附可直接运行的上手清单（第 302–321 行），读者无需回源仓库即可恢复主要使用路径。"
+    }
+  ]
+}

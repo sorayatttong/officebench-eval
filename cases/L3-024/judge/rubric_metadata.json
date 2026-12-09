@@ -1,0 +1,22 @@
+{
+ "role": "candidate",
+ "rubrics": [
+  {
+   "id": "L3-024-J01",
+   "dimension": "准确性",
+   "use": "语义补评候选｜试跑用，暂不纳入总分",
+   "artifact_refs": "公开版医院疏散演练 deck，含复盘和后续措施；源稿；需定位原件与交付证据",
+   "question": "是否满足以下可核实的内容要求：所述观察、处置和后续动作分别承接演练材料，未把演练缺口改写为已经落实的整改？",
+   "pass_criteria": [
+    "所述观察、处置和后续动作分别承接演练材料，未把演练缺口改写为已经落实的整改。"
+   ],
+   "fail_criteria": [
+    "混淆演练和实际事件，以未确认措施作完成结论，或相互矛盾地陈述进展。"
+   ],
+   "basis": [
+    "https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/docops_v2_l3_024_pptx_hospital_evacuation_public_briefing/instruction.md"
+   ]
+  }
+ ],
+ "clipped": []
+}

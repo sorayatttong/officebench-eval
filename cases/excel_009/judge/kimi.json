@@ -1,0 +1,28 @@
+{
+  "case": "excel_009",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "02179671823025818cc43a51b6401697ec9c1020299b4d6a751b8",
+  "submission_sha256": "7cfdb0b8d795a7e32c6486837a1de0206560adb69009211b81d86e8612e392ba",
+  "elapsed_seconds": 8.712,
+  "usage": {
+    "completion_tokens": 227,
+    "prompt_tokens": 1902,
+    "total_tokens": 2129,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "excel_009-R01",
+      "verdict": "pass",
+      "location": "/root/submission/excel_009_body_style_consistency_seed.xlsx，工作表 Hiring Tracker，A4:D10；对照非目标区域 A1、A3:D3、A13",
+      "reason": "题面要求将 Hiring Tracker 的第4:10行统一为与第4行一致的正文样式，并保持标题行、表头行及第13行备注不变。交付中第5、6、7、9、10行原有的直接实色填充均已移除，第8行原本无此类填充，因此A4:D10不再呈现原先各行不同的填充噪声；仅A3:D3仍保留原表头填充rgb:001F4E78，与原始材料一致。A1标题、A3:D3表头文字、A13备注及第4:10行候选数据均保持原值，未见改错对象、扩大范围或修改内容。交付文件仍为指定的.xlsx工作簿，符合仅做正文格式一致性处理的要求。"
+    }
+  ]
+}

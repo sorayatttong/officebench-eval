@@ -1,0 +1,26 @@
+{
+  "case": "ppt_010",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "ppt_010-R01",
+      "verdict": "pass",
+      "location": "/root/submission/ppt_010_style_consistency_seed.pptx 第1-3页 对象1/对象2 及各页显式RGB统计",
+      "reason": "题面要求统一各页标题、正文与卡片外观的样式且仅做样式一致性修改。交付中三页文字内容与原始材料完全一致（未改动内容），而卡片/背景颜色由原先各页不同的 FAF0D2、F0FAFF/DCEBFF、FFF5FA/F0DCEB 统一为第1-3页相同的 FFFFFF 与 FAF0D2，说明显式颜色样式已跨页统一，符合原题明确要求；未见改错对象或与原始材料冲突之处。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 214,
+    "prompt_tokens": 1456,
+    "total_tokens": 1670,
+    "prompt_tokens_details": {
+      "cached_tokens": 1344
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 42
+    }
+  },
+  "elapsed_seconds": 4.293,
+  "attempts": []
+}

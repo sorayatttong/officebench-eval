@@ -1,0 +1,28 @@
+{
+  "case": "excelc_005",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718318658f209293b0689fc4da4ccbf3e82cce55d9713da",
+  "submission_sha256": "39c308d052f9751f2b1b9a79283cfe5a173d7e55cf11c9113393d50710de9a21",
+  "elapsed_seconds": 3.267,
+  "usage": {
+    "completion_tokens": 141,
+    "prompt_tokens": 1596,
+    "total_tokens": 1737,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "excelc_005-R01",
+      "verdict": "pass",
+      "location": "交付件 /root/submission/excelc_005_extract_credit_amount_and_highlight_source_seed.xlsx：Summary!B3；Requests!A3:E3",
+      "reason": "CR-1184（Requests 第3行，发货日期2026-04-21晚于2026-04-18，Decision=Final Approved）的批准金额12500已填入Summary!B3；Requests第3行A3:E3整行新增黄色实色填充（rgb:FFFFFF00），其余数据与原始材料一致，未修改源文件，符合题面要求。"
+    }
+  ]
+}

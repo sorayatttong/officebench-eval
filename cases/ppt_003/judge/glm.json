@@ -1,0 +1,28 @@
+{
+  "case": "ppt_003",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "02179671827762738dad7317fdfd631ca8d09889ef8659d23ff79",
+  "submission_sha256": "53d434145d653ecb0e03239f8fe28b7cd8088f2e9b337540d237e43cd3e41f93",
+  "elapsed_seconds": 3.258,
+  "usage": {
+    "completion_tokens": 180,
+    "prompt_tokens": 1506,
+    "total_tokens": 1686,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 30
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "ppt_003-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/ppt_003_theme_transfer_seed.pptx 全部3页",
+      "reason": "题面要求'Apply a unified blue professional theme across the whole presentation'。交付件文本内容与原件一致且保存路径正确，但提取信息显示三页显式RGB均为空（原件有FFE6DC、EBEBDC、D7F0DC等杂色），无法判断蓝色主题是通过主题色（theme XML）应用还是完全未应用。缺少主题文件（theme1.xml）配色方案或幻灯片母版/版式颜色信息，无法判定是否落实统一蓝色主题。"
+    }
+  ]
+}

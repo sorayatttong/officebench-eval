@@ -1,0 +1,28 @@
+{
+  "case": "excelwf_003",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217967184958228e05db81a26ab4b44637eb56f02aba9439ce05",
+  "submission_sha256": "e03fdf3a531bdce565d3f8c599c50736e18fbe01e5084834035ce937a6d9c63f",
+  "elapsed_seconds": 6.65,
+  "usage": {
+    "completion_tokens": 260,
+    "prompt_tokens": 1299,
+    "total_tokens": 1559,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "excelwf_003-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/excelwf_003_budget_review_pack_seed.xlsx：Summary!A1:B3、Budget Q1!A1:B3、Budget Q2!A1:B3、Archive!A1:B2；需进一步核查工作簿的表对象定义、批注、工作表可见状态及冻结窗格属性",
+      "reason": "交付文本可确认 Summary 已建立并置于首位，A2/A3 的 Draft: 前缀已移除，B2、B3 分别使用 =SUM('Budget Q1'!B2:B3) 和 =SUM('Budget Q2'!B2:B3)，Budget Q1/Q2 数据与原始材料一致，标签顺序为 Summary→Budget Q1→Budget Q2→Archive。但题面还明确要求将汇总块转换为名为 BudgetSummary 的正式表、在汇总标题单元格添加审阅者备注、保持 Archive 隐藏并冻结活动审核表表头；现有提取未覆盖表对象、批注、隐藏状态及冻结窗格，无法判断这些明确要求是否完成，因此不能判定整体通过或失败。"
+    }
+  ]
+}

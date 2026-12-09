@@ -1,0 +1,28 @@
+{
+ "case": "excelc_006",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "0217967161956076bc656bbd49cfaee971fadc31892ba5bdb2c58",
+ "submission_sha256": "8b3a8c37067d105b483a30878acae30af7a82e9aad658cf7827c7698e0ca2b85",
+ "elapsed_seconds": 2.648,
+ "usage": {
+  "completion_tokens": 125,
+  "prompt_tokens": 1157,
+  "total_tokens": 1282,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "excelc_006-J01",
+   "verdict": "pass",
+   "location": "交付件 /root/submission/excelc_006_formalize_update_and_match_body_style_seed.xlsx，工作表 Status Draft!B8",
+   "reason": "原句为“Schedule is still kinda fuzzy and we may slip a bit if the vendor stays late.”，交付改为“The current schedule is not yet final and may shift slightly if the vendor delivers late.”，语气正式、对外可用，且保留了进度不确定及供应商延迟可能导致工期顺延的风险，未删除风险或夸大承诺。"
+  }
+ ]
+}

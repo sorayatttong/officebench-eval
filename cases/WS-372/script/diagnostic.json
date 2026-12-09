@@ -1,0 +1,18 @@
+{
+  "id": "WS-372",
+  "group": "workspace",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "Renaming_Log.txt": "d31f4a6a0363883e640a3888a637421e116831b4b032a869e7c2db0f235108eb"
+  },
+  "capture_status": "verified",
+  "rule_status": "scope_review",
+  "passed": null,
+  "checks": null,
+  "detail": "题面授权移动或重命名 25 份原件；原收卷包只保留日志，无法核对目标文件逐个存在及哈希",
+  "elapsed_seconds": 0.009
+}

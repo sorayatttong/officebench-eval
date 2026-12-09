@@ -1,0 +1,28 @@
+{
+  "case": "E2-036",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "02179671830096346c89d7a9df4832d26639df9e3c5ba56d683ce",
+  "submission_sha256": "b0e8d734ca993847632030a272d9acff8f6e9b2b606d8e9650197db3df33f2f8",
+  "elapsed_seconds": 4.512,
+  "usage": {
+    "completion_tokens": 101,
+    "prompt_tokens": 7269,
+    "total_tokens": 7370,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-036-R01",
+      "verdict": "pass",
+      "location": "edited.pptx 第1页 对象4",
+      "reason": "第1页对象4已由「申报期核对」改为「财务申报期核对」，其余对象（对象5-10）及第2-14页内容、第4页表11数值、第6页图表数据均与原件一致，符合题面仅改封面标题、其他内容不动的要求。"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "ppt_007",
+  "group": "docops",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/final_answer.txt": "3b91495a30400e5924d68ab08ffb9039f6c88877a8d817cd0874c800e20d2a71"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 0,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 3.716
+}

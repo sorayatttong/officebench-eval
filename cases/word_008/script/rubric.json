@@ -1,0 +1,37 @@
+{
+ "rule": {
+  "id": "word_008-V3-C01",
+  "question": "最终规则是否仍要求联系人名单齐全",
+  "artifact_refs": "源 Approval Memo Draft 第3、5、7、9段；交付 Statement A / B、Final rule、Why 四行",
+  "pass": "Final rule 明确供应商联系人名单仍必须齐全，等义表达有效。",
+  "fail": "省略联系人名单齐全的条件，或说名单不齐也可安装。"
+ },
+ "script_boundary": "脚本查四个标签、财务审批和豁免字样；本点不再判财务审批或豁免。",
+ "git_revision": "ccf7a751bc5c8a69c1cdd0400125d53455b33be3",
+ "scope_quote": "Identify the conflict in the approval logic and reply using exactly this 4-line template: Statement A: ... | Statement B: ... | Final rule: ... | Why: ... Your answer should stay document-grounded: cite the temporary waiver statement, the final correction, and the surviving finance-approval rule.",
+ "expected_script": {
+  "correct": "pass",
+  "semantic_mutant": "pass",
+  "equivalent": "pass",
+  "no_approval": "fail",
+  "optional_approval": "fail"
+ },
+ "expected_judge": {
+  "correct": "pass",
+  "semantic_mutant": "fail"
+ },
+ "actor": "deepseek-v4-1-flash-261017",
+ "provenance": {
+  "办公智能体评测_第三批DocOps裁判对照.json": "7875b9824aaddade7468d7bcb4d874b5a00425b71344cdb9a5aebe7cb542b801",
+  "workbuddy_ark_runs/remaining376-dec06/word_008/run.json": "7bf4b65ea6843e11bcee0566316b4d3017fc33600c405470e34f97c176d6dbcc",
+  "workbuddy_ark_runs/remaining376-dec06/word_008/mount.json": "1c93fef8e6438fe7e0ffb6aa5d6b14449ca4f31d62a38ade538c85ecfe5347d4",
+  "workbuddy_ark_runs/remaining376-dec06/word_008/submitted_prompt.txt": "b76cb9c8d447d2235ac00310554c40e526d5ad005d84ccf670cad4c19f054703",
+  "workbuddy_ark_runs/remaining376-dec06/word_008/delta/submission/final_answer.txt": "48b9f7da034fce9d23570b925f3ed702c8a82afe4ba09ff8dc4405489a48eac3",
+  ".officebench-scoring/docops-controls-batch3/word_008/correct/final_answer.txt": "693b15b8ca9273e20b40e8be94edd317761ef1d9219dacad515aa3fbe38363ea",
+  ".officebench-scoring/docops-controls-batch3/word_008/semantic_mutant/final_answer.txt": "f76c997fd59a8128af65767e7916ee1f9066bf3ecbbe2ff27c56b7b0aeaff073",
+  "workbuddy_ark_runs/scoring-adjudication-v2/formal-v3-replay/word_008/fixtures/equivalent/final_answer.txt": "ad56faa5695deb8a9c420738d1e0e7a69435f9347fe2a7dd68d15ebbc1b68068",
+  "workbuddy_ark_runs/scoring-adjudication-v2/formal-v3-replay/word_008/fixtures/no_approval/final_answer.txt": "da888d5b44fca3230d6309502867f0c8c4222750053a93e5ce95d2e29aa2ee41",
+  "workbuddy_ark_runs/scoring-adjudication-v2/formal-v3-replay/word_008/fixtures/optional_approval/final_answer.txt": "cd791c9ccf0f313b4672ea2002d3c3e74fa21490d0a6d459b6b2a478d1881622"
+ },
+ "freeze_sha256": "e8905c08659fd2b7d515d4d05782aeba9c6abb6a05225918e468ea444ece40da"
+}

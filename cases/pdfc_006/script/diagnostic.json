@@ -1,0 +1,18 @@
+{
+  "id": "pdfc_006",
+  "group": "docops",
+  "scene": "智能写作",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/pdfc_006_rewrite_paragraph_and_match_body_style_seed.pdf": "7028d3725eee818a9a0fb8db650f8fda40fa445e303106d8d2d7aa4d6ad320bb"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 1,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 4.405
+}

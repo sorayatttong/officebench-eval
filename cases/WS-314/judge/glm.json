@@ -1,0 +1,112 @@
+{
+ "case": "WS-314",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "021796715771210e17ae498a5425eec402948758cfa50d4c8cfb7",
+ "submission_sha256": "4052a3ba6dc8809f3eff13e2cf4ed1666e670eb4dde6fb790fca830f7bb6e3de",
+ "elapsed_seconds": 14.915,
+ "usage": {
+  "completion_tokens": 1168,
+  "prompt_tokens": 13408,
+  "total_tokens": 14576,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 246
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-314-J01",
+   "verdict": "pass",
+   "location": "复盘报告.pdf 第3页 表2",
+   "reason": "表2含1—5月共5行，采购执行率依次为98.0、99.0、99.5、100.0、100.0，符合要求。"
+  },
+  {
+   "id": "WS-314-J02",
+   "verdict": "pass",
+   "location": "复盘报告.pdf 第3页 表2",
+   "reason": "库存周转率依次为4.2、4.5、4.8、5.0、5.2次，与评分点一致。"
+  },
+  {
+   "id": "WS-314-J03",
+   "verdict": "pass",
+   "location": "复盘报告.pdf 第3页 表2",
+   "reason": "设备故障率依次为0.30、0.20、0.15、0.10、0.08%，与评分点一致。"
+  },
+  {
+   "id": "WS-314-J04",
+   "verdict": "fail",
+   "location": "复盘报告.pdf 第5页 表5",
+   "reason": "台账含4个问题，但关闭率标注为50%（含缓解口径75%），未标注整改完成率100%。"
+  },
+  {
+   "id": "WS-314-J05",
+   "verdict": "fail",
+   "location": "复盘报告.pdf 第5页 表5 P1—P3行",
+   "reason": "三项问题均存在且首次提出为2024-01-10，但P1状态为「已缓解」而非已闭环，仅P2、P3标为已解决。"
+  },
+  {
+   "id": "WS-314-J06",
+   "verdict": "fail",
+   "location": "复盘报告.pdf 第5页 表5 P4行",
+   "reason": "「宿舍水电损耗偏高」首次提出2024-02-10，但状态为「整改中（未闭环）」，非已闭环。"
+  },
+  {
+   "id": "WS-314-J07",
+   "verdict": "fail",
+   "location": "复盘报告.pdf 第6页 表6",
+   "reason": "决议统计为去重4项/16条记录，非6项；且全部标注「未闭环」，闭环0项，落实率非100%。"
+  },
+  {
+   "id": "WS-314-J08",
+   "verdict": "pass",
+   "location": "复盘报告.pdf 第7页 第五部分",
+   "reason": "明确给出01/02/03共3条建议，分别针对决议闭环、问题验收标准、纪要模板与指标口径，均有具体改进方向。"
+  },
+  {
+   "id": "WS-314-J09",
+   "verdict": "fail",
+   "location": "复盘报告.pdf 第7页 建议01",
+   "reason": "第一条建议为「建立决议编号—月度回访—销号留痕闭环机制」，并非针对库存周转率的ABC分类精细化库存管理建议。"
+  },
+  {
+   "id": "WS-314-J10",
+   "verdict": "fail",
+   "location": "复盘报告.pdf 第7页 建议02",
+   "reason": "第二条建议为「为跨期问题设定量化验收标准并开展回头看」，并非宿舍水电能耗管理数字化建议。"
+  },
+  {
+   "id": "WS-314-J13",
+   "verdict": "pass",
+   "location": "后勤工作核心数据统计.xlsx 月度指标!D9",
+   "reason": "采购执行率累计变化标注「+2.0 个百分点」，月度数据98→100整体持续上升（4—5月持平于上限）。"
+  },
+  {
+   "id": "WS-314-J14",
+   "verdict": "pass",
+   "location": "后勤工作核心数据统计.xlsx 月度指标!E9",
+   "reason": "库存周转率累计变化标注「+1.0 次（+23.8%）」，逐月4.2→5.2稳步提升。"
+  },
+  {
+   "id": "WS-314-J15",
+   "verdict": "pass",
+   "location": "后勤工作核心数据统计.xlsx 月度指标!F9",
+   "reason": "设备故障率累计变化标注「-0.22 个百分点（-73.3%）」，逐月0.3→0.08持续下降。"
+  },
+  {
+   "id": "WS-314-J16",
+   "verdict": "fail",
+   "location": "后勤工作核心数据统计.xlsx 问题整改!A7合计行",
+   "reason": "台账含4项问题，但关闭率为50%（含缓解口径75%），非100%；亦无「平均整改周期2个月」标注。"
+  },
+  {
+   "id": "WS-314-J18",
+   "verdict": "fail",
+   "location": "复盘报告.pdf 第1页 核心结论",
+   "reason": "总结说明三项指标持续改善，但明确问题关闭率50%、决议闭环0项，未称所有问题和决议完成率100%。"
+  }
+ ]
+}

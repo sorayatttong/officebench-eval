@@ -1,0 +1,28 @@
+{
+  "case": "pdfxr_003",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718353681e78865964099cb4ca259751f97dcc861575f58",
+  "submission_sha256": "864ef4ab51625a9d9657f0d8a25ee813c0a1950ec0ad54019eb1b1ef5a50474d",
+  "elapsed_seconds": 8.875,
+  "usage": {
+    "completion_tokens": 333,
+    "prompt_tokens": 1250,
+    "total_tokens": 1583,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pdfxr_003-R01",
+      "verdict": "evidence_error",
+      "location": "交付件 /root/submission/pdfxr_003_due_diligence_latest_uploads_packet_and_nested_bookmarks_seed.pdf 第1—6页；原始材料 bookmark_plan.docx 第1—8行、cover_values.xlsx 工作表 CoverValues、upload_rules.docx 第1—3行、upload_log.pdf 第1页、folder_map.pdf 第1页及种子 PDF 第1—5页",
+      "reason": "已提取文本显示封面 Room、Inserted Pages=2、Latest Uploads=3 与 cover_values.xlsx 一致；规则页三行与 upload_rules.docx 一致；Upload Log 和 Folder Map 分别位于第3、4页，保留 Evidence Folder A、B 于第5、6页，且原第4页 Stale Request Index 已删除，页面顺序符合要求。但题面明确要求 build nested bookmarks that mirror the request-list hierarchy，bookmark_plan.docx 第1—8行规定了 Packet 下 Cover、Latest Upload Rules、Supporting Pages（其下嵌套 Upload Log、Folder Map）及 Evidence Folder A、B 的大纲层级；现有交付提取仅含逐页文本，未提供 PDF outline/bookmark 的实际条目、层级或目标页，无法核验该必需操作。另“Preserve the image-bearing evidence pages”所需图像保留情况也未由文本提取覆盖。需补充交付 PDF 的书签树及证据页图像/对象检查信息后才能判定。"
+    }
+  ]
+}

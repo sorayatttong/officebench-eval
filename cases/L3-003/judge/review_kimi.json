@@ -1,0 +1,26 @@
+{
+  "case": "L3-003",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "items": [
+    {
+      "id": "L3-003-R01",
+      "verdict": "evidence_error",
+      "location": "题面要求的完整顺序工作流、隐藏内容清理、元数据及版式；现有交付证据仅覆盖 /root/submission/docops_v2_l3_003_docx_public_records_release_metadata_cleanup_output.docx 的正文第1—28行及表格第29—53行",
+      "reason": "可见正文和表格已按题面列出七个标题，采用2026-01-18、37、$650、Public Records Desk和2026-08-15等更正值，并包含三类表格及附录索引；但原题还明确要求接受或解决修订、删除批注及其关系和范围标记、清除w:ins/w:del等隐藏XML、移除私有文档属性并设置作者和主题、应用指定字体字号颜色及0.75英寸页边距、添加指定页脚，以及在Redaction and Metadata Checklist和Public Appendix Index前插入分页符，同时不得修改源文件。现有材料未提供输出DOCX的XML、文档属性、样式、页面设置、页脚和分页信息，也未提供源文件未改动的核验信息，无法据此判定这些明确要求是否全部完成；第50—53行的Verified声明不能替代实际文件证据。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 296,
+    "prompt_tokens": 2730,
+    "total_tokens": 3026,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "elapsed_seconds": 9.013,
+  "attempts": []
+}

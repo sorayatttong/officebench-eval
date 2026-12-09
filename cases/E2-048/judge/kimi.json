@@ -1,0 +1,28 @@
+{
+  "case": "E2-048",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "02179671852340714537b8110db3a4fe3c298b5fc7a850a21c54a",
+  "submission_sha256": "b408786ad9ad876c032b4db58bf5df819a6082a60cf2519b1ed99907dc34877c",
+  "elapsed_seconds": 4.56,
+  "usage": {
+    "completion_tokens": 154,
+    "prompt_tokens": 797,
+    "total_tokens": 951,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-048-R01",
+      "verdict": "pass",
+      "location": "edited.docx 正文第 8 个段落（Action 段，行 8）；对照 input.docx 行 8",
+      "reason": "题面要求在 Action 段落将 'verify publication dates' 替换为 'verify source coverage'，并保持数据和其他文字不变。交付件第 8 段为 'Owner: Data editor. Next step: verify source coverage before the appendix is finalized.'，替换准确完整，无旧行动文字残留；第 1-7 行及第 9-12 行的标题、说明文字与国家数据均与原件一致，未发现非目标内容改动。"
+    }
+  ]
+}

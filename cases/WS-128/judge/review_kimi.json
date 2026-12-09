@@ -1,0 +1,32 @@
+{
+  "case": "WS-128",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "items": [
+    {
+      "id": "WS-128-J15",
+      "verdict": "fail",
+      "location": "《ST-Raptor运行指令与参数说明.md》第1行标题、第3—17行及后续各节；全文可见范围第1—664行",
+      "reason": "题面要求输出标准Markdown说明。交付件有第1行一级标题，并在第64—67、79—82、116—119、123—157、159—164行等多处使用代码块；但全文开头没有目录，第3行总述后直接进入第9行“1. 五个脚本的职责与入口”，后续各节也未提供目录。因此未同时满足标题、目录和代码块三项要求。"
+    },
+    {
+      "id": "WS-128-J16",
+      "verdict": "fail",
+      "location": "《ST-Raptor运行指令与参数说明.md》第170—327行（table_preprocess.py）、第331—362行（clean_cache.py）、第366—462行（embedding.py）、第466—565行（gradio_app.py）、第570—664行（ai_evaluate.py）",
+      "reason": "题面要求对5个.py文件分别总结运行指令与参数。table_preprocess.py有功能、入口模版、完整参数列表和参数组合；embedding.py有功能、入口模版、参数列表及第436—455行换参数示例；gradio_app.py有功能、入口模版、参数列表及第527—559行批量问答示例；ai_evaluate.py有功能、入口模版、参数列表及第624—641行换参数示例。但clean_cache.py部分仅有第333—335行作用、第337—347行入口指令模版、第349—354行参数列表和第356—362行注意事项，没有独立或明确的使用示例部分，故并非每个文件都具备要求的四个部分。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 385,
+    "prompt_tokens": 26469,
+    "total_tokens": 26854,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "elapsed_seconds": 9.769,
+  "attempts": []
+}

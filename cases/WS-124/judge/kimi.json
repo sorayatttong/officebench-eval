@@ -1,0 +1,100 @@
+{
+ "case": "WS-124",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "02179671551060085f36e5500b1e72470cfcfcd79be288aec15cf",
+ "submission_sha256": "011773e733f9813ad3d2714687e87f0d04728a1497c6399a0839a7b29d0b531d",
+ "elapsed_seconds": 20.798,
+ "usage": {
+  "completion_tokens": 1142,
+  "prompt_tokens": 8337,
+  "total_tokens": 9479,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-124-J01",
+   "verdict": "fail",
+   "location": "output.txt 第1行",
+   "reason": "题面要求 output.txt 包含论文标题 \"CL-BENCH: A BENCHMARK FOR CONTEXT LEARNING\"，但第1行直接从 \"Current language models...\" 开始，全文未包含该标题。"
+  },
+  {
+   "id": "WS-124-J02",
+   "verdict": "fail",
+   "location": "output.txt 第1行",
+   "reason": "题面要求包含完整的 ABSTRACT 章节标题；交付文件只有摘要正文，没有出现 \"ABSTRACT\" 标题。"
+  },
+  {
+   "id": "WS-124-J03",
+   "verdict": "pass",
+   "location": "output.txt 第1行开头",
+   "reason": "交付摘要以 \"Current language models (LMs) excel at reasoning over prompts using pre-trained knowledge.\" 开头，与指定开头一致。"
+  },
+  {
+   "id": "WS-124-J04",
+   "verdict": "pass",
+   "location": "output.txt 第1行 \"To this end, we introduce CL-bench...\" 句",
+   "reason": "该句明确写明 CL-bench 包含 \"500 complex contexts, 1,899 tasks, and 31,607 verification rubrics\"，对应500个复杂上下文、1899个任务和31607个验证标准。"
+  },
+  {
+   "id": "WS-124-J05",
+   "verdict": "pass",
+   "location": "output.txt 第1行 \"Our evaluations of ten frontier LMs...\" 句",
+   "reason": "摘要明确写明对十个前沿语言模型的评估中，模型平均只解决了17.2%的任务。"
+  },
+  {
+   "id": "WS-124-J06",
+   "verdict": "pass",
+   "location": "output.txt 第1行 \"Even the best-performing model, GPT-5.1...\" 句",
+   "reason": "该句明确说明最佳表现模型 GPT-5.1 只解决了23.7%的任务。"
+  },
+  {
+   "id": "WS-124-J07",
+   "verdict": "pass",
+   "location": "output.txt 第1行末尾",
+   "reason": "结尾写明 \"CL-bench represents a step towards building LMs with this fundamental capability\"，并提到使其更智能及 \"advancing their deployment in real-world scenarios\"，覆盖构建具备上下文学习能力模型和推进真实场景部署的要求。"
+  },
+  {
+   "id": "WS-124-J10",
+   "verdict": "pass",
+   "location": "output.txt 第1行全文；对照 CL-Bench.pdf 第1页 ABSTRACT",
+   "reason": "交付内容从摘要首句连续覆盖至末句，包含上下文学习定义、基准规模、专家构建、任务所需新知识、与长上下文及传统上下文学习的区别、十模型评估结果和最终意义，与原论文第1页 ABSTRACT 正文完整对应，无关键内容遗漏。"
+  },
+  {
+   "id": "WS-124-J11",
+   "verdict": "pass",
+   "location": "output.txt 第1行 \"We term this capability context learning...\" 句",
+   "reason": "该句准确称 context learning 为 \"a crucial ability that humans naturally possess but has been largely overlooked\"，明确表达人类自然具备但被研究 largely overlooked 的关键能力。"
+  },
+  {
+   "id": "WS-124-J12",
+   "verdict": "pass",
+   "location": "output.txt 第1行 \"Resolving tasks in CL-bench requires models to learn from the context...\" 句",
+   "reason": "摘要说明解决任务需要从上下文学习，范围包括 \"new domain-specific knowledge, rule systems, and complex procedures\" 以及由经验数据得到的规律，并明确这些内容 \"are absent from pre-training\"，符合评分点。"
+  },
+  {
+   "id": "WS-124-J15",
+   "verdict": "pass",
+   "location": "交付文件 output.txt 第1行",
+   "reason": "交付件为 output.txt，且其中以文本形式提供了完整摘要正文，满足以 txt 格式输出提取摘要内容的要求。"
+  },
+  {
+   "id": "WS-124-J16",
+   "verdict": "pass",
+   "location": "output.txt 第1行 \"This goes far beyond long-context tasks...\" 句",
+   "reason": "该句明确将 CL-bench 与主要测试检索或阅读理解的长上下文任务，以及通过指令和演示学习简单任务模式的传统 in-context learning 任务区分开，并说明 CL-bench 远超二者。"
+  },
+  {
+   "id": "WS-124-J17",
+   "verdict": "pass",
+   "location": "output.txt 第1行 \"To this end, we introduce CL-bench...\" 句",
+   "reason": "该句在列出500个上下文、1899个任务和31607个验证标准后写明 \"all crafted by experienced domain experts\"，明确说明这些任务和评估标准均由经验丰富的领域专家设计。"
+  }
+ ]
+}

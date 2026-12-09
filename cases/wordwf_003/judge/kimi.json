@@ -1,0 +1,28 @@
+{
+  "case": "wordwf_003",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718448256e2e425e7482a92db97bab17cb602abe8ed1af5",
+  "submission_sha256": "d3d995fa888f8a3c3d3bf36b0b0280cb382281709692f4b0cb8a6543ad68d4c8",
+  "elapsed_seconds": 8.856,
+  "usage": {
+    "completion_tokens": 205,
+    "prompt_tokens": 1142,
+    "total_tokens": 1347,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "wordwf_003-R01",
+      "verdict": "evidence_error",
+      "location": "交付文件 /root/submission/wordwf_003_bilingual_report_publication_seed.docx 第1—18行；原始文件 wordwf_003_bilingual_report_publication_seed.docx 第1—19行",
+      "reason": "文本证据显示已去除可见 Draft: 前缀，按 Abstract、Key Findings、Tables & Data、Conclusion 恢复顺序，删除 Obsolete Draft Notes 及草稿说明，表格值仍为 Drafts | 4、Finals | 2；但第2—5行仅为静态目录文本，无法确认是否已替换为真实 Word 目录域，且缺少样式信息，无法核对正文样式是否与原文第16行“Reference body style anchor.”一致，也无法核验页眉页脚是否规范化。"
+    }
+  ]
+}

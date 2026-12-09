@@ -1,0 +1,28 @@
+{
+  "case": "wordwf_004",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217967184492111883cd0e543057f1d760ca21bba67f3cbfc1c8",
+  "submission_sha256": "7a10e3417ee668471d21f8fc667985ef913a0539526b05343ec00b7594799c4e",
+  "elapsed_seconds": 6.128,
+  "usage": {
+    "completion_tokens": 230,
+    "prompt_tokens": 1222,
+    "total_tokens": 1452,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "wordwf_004-R01",
+      "verdict": "evidence_error",
+      "location": "交付文件 /root/submission/wordwf_004_contract_schedule_cleanup_seed.docx 全文提取第1—22行；原要求为 Remove the visible Draft: prefixes, restore the exact section order, refresh the table of contents, keep the schedule table values unchanged, normalize body style, and make the Appendix start on a fresh page.",
+      "reason": "文本证据可确认标题及表格单元格的 Draft: 前缀已移除，章节顺序为 Contract Overview、Clause Hierarchy、Schedule、Conflict Note、Appendix，Obsolete Draft Notes 及其草稿内容已删除，日期、负责人和状态值均保留。但第2—6行仅显示目录文字，无法确认是否为真实 Word 目录域；同时缺少正文样式及分页信息，无法确认 body style 已规范化、Appendix 是否另起一页，也无法核查页眉页脚。需补充该 docx 的域代码、段落样式和分页/分节属性（含页眉页脚）证据。"
+    }
+  ]
+}

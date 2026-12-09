@@ -1,0 +1,18 @@
+{
+  "id": "excel_007",
+  "group": "docops",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/final_answer.txt": "1f43ac8caf39836b5c9830e40250e6ba93ed28d1fd4fca8535b1e9656b3e40c0"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 1,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 3.911
+}

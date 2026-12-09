@@ -1,0 +1,18 @@
+{
+  "id": "WS-374",
+  "group": "workspace",
+  "scene": "数据分析",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "LiSi_360_Profile.md": "5a0918d3e44a55745b2f599d3fa3d697ed7e93a513ec9fd5114fc93e1cb1caa6"
+  },
+  "capture_status": "verified",
+  "rule_status": "no_supported_script",
+  "passed": null,
+  "checks": null,
+  "detail": "已校验原卷，暂无适用于实际挂载版本的可运行脚本",
+  "elapsed_seconds": 0.023
+}

@@ -1,0 +1,18 @@
+{
+  "id": "WS-003",
+  "group": "workspace",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "project_dependencies_unique_list.md": "d9ca281981d8a42f54429dd6bee4ba053fd1b43303f81dac30b3b9e64f2a17f7"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked",
+  "passed": 9,
+  "checks": 9,
+  "detail": "",
+  "elapsed_seconds": 0.251
+}

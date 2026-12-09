@@ -1,0 +1,32 @@
+{
+  "case": "WS-284",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "items": [
+    {
+      "id": "WS-284-J01",
+      "verdict": "fail",
+      "location": "题面要求输出“本周工作进度清单.txt”；匿名交付仅见“本周工作进度清单.txt”第1-20行",
+      "reason": "题面指定交付文件为“本周工作进度清单.txt”，该文件已生成且包含本周进度内容；但评分点检查的是另一文件名“本周完成工作清单.txt”，交付中没有该文件，不能因内容相近而视为已生成。"
+    },
+    {
+      "id": "WS-284-J02",
+      "verdict": "fail",
+      "location": "“本周工作进度清单.txt”第6-20行；对应“通用周工作计划_.xlsx”Sheet1的C4:J11",
+      "reason": "评分点要求输出文件包含正好8条本周已完成工作，且题面明确只有原表进度100%才算完成。原表8项完成情况依次为83、88、87、83、97、98、81、82，均非100%；交付第17行也明确写“完成0项（共8项）”，列出的是8项本周工作及其进度，并非8条已完成工作，因此不符合该评分点。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 246,
+    "prompt_tokens": 10424,
+    "total_tokens": 10670,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "elapsed_seconds": 6.536,
+  "attempts": []
+}

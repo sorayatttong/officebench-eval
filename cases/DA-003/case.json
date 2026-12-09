@@ -1,0 +1,57 @@
+{
+ "id": "DA-003",
+ "scene": "数据分析",
+ "status": "scored",
+ "rule_score": {
+  "passed": 151,
+  "total": 185,
+  "pct": 81.6,
+  "invalid_checks": []
+ },
+ "judge_score": {
+  "points": 17,
+  "passed": 15,
+  "unresolved": 0,
+  "score": 17.6,
+  "low": 17.6,
+  "high": 17.6,
+  "ids": [
+   "expanded_critical_blanks_have_record_context",
+   "expanded_duplicate_handling_is_visible",
+   "expanded_repeated_text_is_not_hiding_missing_reasoning",
+   "incident_population_denominator_is_auditable",
+   "serial_alias_resolution_preserves_batch_context",
+   "alias_and_retroactive_logic_explained",
+   "artifact_contains_task_specific_evidence_not_placeholders",
+   "attribution_decisions_are_auditable",
+   "attribution_summary_reconciles_committed_review_and_invalidated",
+   "committed_incidents_exclude_review_only_and_revoked_alias_cases",
+   "critical_blank_or_na_fields_are_explained",
+   "review_queue_captures_supplier_alias_batch_and_return_conflicts",
+   "review_queue_reason_codes_match_missing_evidence",
+   "committed_attributions_show_supplier_variant_and_evidence_chain",
+   "expanded_json_reason_fields_are_record_specific",
+   "expanded_scope_boundary_for_excluded_records_visible",
+   "expanded_summary_uses_same_scope_as_details"
+  ]
+ },
+ "final_score": {
+  "score": 82.9,
+  "low": null,
+  "high": null
+ },
+ "formal_combined": null,
+ "judge_status": "not_frozen",
+ "rule_status": "checked",
+ "group": "workbuddy",
+ "lane": "pilot_candidate",
+ "script_files": [
+  "script/local_verdict.json",
+  "script/diagnostic.json"
+ ],
+ "judge_files": [
+  "judge/kimi.json",
+  "judge/glm.json",
+  "judge/coverage.json"
+ ]
+}

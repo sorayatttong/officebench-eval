@@ -1,0 +1,28 @@
+{
+  "case": "L3-027",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718392268b41cdf8444809c3dc7e829c918a03a80ed6073",
+  "submission_sha256": "ea4bab1f1bdff7e97c1bdc53b5ecb5f00ff7d52c4b1da1756595bd494eac0516",
+  "elapsed_seconds": 4.31,
+  "usage": {
+    "completion_tokens": 279,
+    "prompt_tokens": 4224,
+    "total_tokens": 4503,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 33
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L3-027-R01",
+      "verdict": "pass",
+      "location": "交付件 /root/submission/docops_v2_l3_027_pptx_food_recall_public_briefing_repair_output.pptx 第1–7页",
+      "reason": "七页标题依次为 Public Food Recall Briefing、Correction Register Applied、Affected Product Summary、Consumer Action Workflow、Retailer Removal Checklist、Communication Timeline、Final Release Checklist，与题面规定顺序一致；第2页表10及各页均使用修正值 2026-08-22、FR-2407-B、126、undeclared sesame、1-888-555-0134、https://health.example/recalls/FR-2407-B；全文提取内容中未出现 DRAFT、PRIVATE、INTERNAL、peanut、FR-2407-D、2026-08-12、162 stores、555-0100、do not publish，内部页（原第2、5、6、7、8页）已移除，公共表格已重建。演讲者备注内容未在提取材料中体现，但可见证据足以判定主要要求已落实。"
+    }
+  ]
+}

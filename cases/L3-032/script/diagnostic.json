@@ -1,0 +1,18 @@
+{
+  "id": "L3-032",
+  "group": "docops",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/docops_v2_l3_032_pdf_hazmat_field_guide_rebuild_output.pdf": "5bce2062895d2541a69b9c88cbf099a0486d0a086cb48c7baa211dca57c7aebb"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 0,
+  "checks": 1,
+  "detail": "原版验证器 7 个测试入口；其中断言可能多条，遇首条失败即停止该入口。",
+  "elapsed_seconds": 5.213
+}

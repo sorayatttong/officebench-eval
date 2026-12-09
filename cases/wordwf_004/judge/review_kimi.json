@@ -1,0 +1,26 @@
+{
+  "case": "wordwf_004",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "items": [
+    {
+      "id": "wordwf_004-R01",
+      "verdict": "evidence_error",
+      "location": "交付文件 /root/submission/wordwf_004_contract_schedule_cleanup_seed.docx 全文提取：第1—22行；重点为第2—6行目录、第8—18行章节顺序、第18—19行 Appendix、第20—22行表格。",
+      "reason": "文本证据可确认 Draft: 前缀及 Obsolete Draft Notes 草稿段已移除，章节按 Contract Overview、Clause Hierarchy、Schedule、Conflict Note、Appendix 排列，表格可见值与原始材料第20—22行一致，Appendix 位于目录所列第3页而正文为第2页。但仍无法核验原题明确要求的“replace the placeholder table of contents with a real Word table-of-contents field”“normalize body style”及“make the Appendix start on a fresh page”：第2—6行仅是带页码的目录文本，提取内容未提供 TOC 域代码/域结果、正文样式定义，或 Appendix 前的分页符/分节符。缺少该 .docx 的 XML 结构或相应版式检查证据，不能仅凭目录外观判定这些要求已完成。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 260,
+    "prompt_tokens": 1299,
+    "total_tokens": 1559,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "elapsed_seconds": 7.576,
+  "attempts": []
+}

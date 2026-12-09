@@ -1,0 +1,35 @@
+{
+  "status": "pass",
+  "checks": [
+    {
+      "rule": "S01",
+      "source": "人力资源决策分析大屏 数据!A5:B6",
+      "evidence": "公司人力资源综合分析报告.docx 应出勤 人数；表块/行 [(3, 2)]",
+      "expected": 800,
+      "actual": [
+        "800"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "人力资源决策分析大屏 数据!A5:B6",
+      "evidence": "公司人力资源综合分析报告.docx 实到 人数；表块/行 [(3, 3)]",
+      "expected": 600,
+      "actual": [
+        "600"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "人力资源决策分析大屏 数据!A5:B6",
+      "evidence": "公司人力资源综合分析报告.docx 原件键覆盖",
+      "expected": 2,
+      "actual": 2,
+      "verdict": "pass"
+    }
+  ],
+  "unevaluated": [],
+  "detail": ""
+}

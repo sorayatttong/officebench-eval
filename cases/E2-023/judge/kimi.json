@@ -1,0 +1,28 @@
+{
+  "case": "E2-023",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217967182752494d276ae6b5ce6fd767138ff54dc0bd26338045",
+  "submission_sha256": "a0990c0039704477c736bb86fe60d43e95acef4fa6840b3aa279bc5d1d280dba",
+  "elapsed_seconds": 3.002,
+  "usage": {
+    "completion_tokens": 188,
+    "prompt_tokens": 2090,
+    "total_tokens": 2278,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-023-R01",
+      "verdict": "evidence_error",
+      "location": "edited.pptx 第2页 对象4（Margin / 38%）的填充色属性；对比 input.pptx 第2页",
+      "reason": "内容提取只给出了第2页出现的显式RGB颜色频次（交付件第2页新增了DFF3E4 一次，原件该页为FCE8E6 与 FFF2CC 等），未标明该颜色对应的具体形状/卡片，无法确认DFF3E4是否施加于Margin卡片（对象4）而非旁近的Revenue、NPS或FX卡片；同时提取结果不含形状填充、位置尺寸等版式信息，无法核验卡片文字与布局是否保持不变。因此证据不足以判定，需提供第2页各形状的填充色映射及位置/尺寸对比数据。"
+    }
+  ]
+}

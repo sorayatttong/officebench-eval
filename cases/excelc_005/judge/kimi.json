@@ -1,0 +1,28 @@
+{
+  "case": "excelc_005",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217967183185022bb0e15ce9d6e916e2131d2dc0777c54c7cf6d",
+  "submission_sha256": "39c308d052f9751f2b1b9a79283cfe5a173d7e55cf11c9113393d50710de9a21",
+  "elapsed_seconds": 6.871,
+  "usage": {
+    "completion_tokens": 194,
+    "prompt_tokens": 1596,
+    "total_tokens": 1790,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "excelc_005-R01",
+      "verdict": "pass",
+      "location": "/root/submission/excelc_005_extract_credit_amount_and_highlight_source_seed.xlsx：Summary!B3；Requests 第3行（A3:E3）",
+      "reason": "原题要求将 CR-1184 且发货日期晚于 2026-04-18 的最终批准金额填入 Summary!B3，并高亮 Requests 中对应决策行。原始材料显示 Requests!A3=CR-1184、C3=2026-04-21、D3=12500、E3=Final Approved，符合条件；交付中 Summary!B3=12500，且 Requests!A3:E3 均有 FFFFFF00 实色填充，正确覆盖支持决策行。原有表头填充及其他数据保持不变，未见改错对象或范围。"
+    }
+  ]
+}

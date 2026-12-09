@@ -1,0 +1,26 @@
+{
+  "case": "WS-053",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "WS-053-J04",
+      "verdict": "pass",
+      "location": "整合数据交互报告.txt 第4.3节表C（第105-109行）及第6.4节（第185-188行）",
+      "reason": "原始4份文档第16行均为'Data processing -> Page update (time consumed < 500ms)'，交付表C中DES-0006/0008/0010/0013的perf_update_ms均为500，第5.2节（第142行）亦确认'500ms ×4，一致性100%'；设计亮点方面，原文第20-21行为'Clean and intuitive interface'和'Fast response speed'，交付第6.4节明确写明两项均为'4/4 份文档共同提出'并转化为验收项，与原文一致，评分点两项要求均满足。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 240,
+    "prompt_tokens": 10379,
+    "total_tokens": 10619,
+    "prompt_tokens_details": {
+      "cached_tokens": 10240
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 55
+    }
+  },
+  "elapsed_seconds": 4.712,
+  "attempts": []
+}

@@ -1,0 +1,43 @@
+{
+  "status": "fail",
+  "log": "....F..                                                                  [100%]\n=================================== FAILURES ===================================\n_______________________ test_header_band_style_migration _______________________\n<replay>/tests/test_outputs.py:218: in test_header_band_style_migration\n    assert page_has_header_family(pdf.pages[idx], expected_family), f\"Page {idx + 1}: missing {expected_family} header band\"\nE   AssertionError: Page 1: missing dark_blue header band\nE   assert False\nE    +  where False = page_has_header_family(<Page:1>, 'dark_blue')\n- generated xml file: <replay>/result.xml -\n=========================== short test summary info ============================\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_header_band_style_migration\n1 failed, 6 passed in 3.13s\n",
+  "checks": [
+    {
+      "name": "test_output_exists_and_is_pdf",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_page_count_titles_and_private_material_removed",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_required_public_lines_by_page",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_footer_and_page_numbering",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_header_band_style_migration",
+      "verdict": "fail",
+      "detail": "AssertionError: Page 1: missing dark_blue header band\nassert False\n +  where False = page_has_header_family(<Page:1>, 'dark_blue')\n<replay>/tests/test_outputs.py:218: in test_header_band_style_migration\n    assert page_has_header_family(pdf.pages[idx], expected_family), f\"Page {idx + 1}: missing {expected_family} header band\"\nE   AssertionError: Page 1: missing dark_blue header band\nE   assert False\nE    +  where False = page_has_header_family(<Page:1>, 'dark_blue')"
+    },
+    {
+      "name": "test_pdf_metadata_cleaned",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_source_artifact_was_not_modified",
+      "verdict": "pass",
+      "detail": ""
+    }
+  ],
+  "native_assertion_bundle": true,
+  "detail": "原版验证器 7 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+}

@@ -1,0 +1,28 @@
+{
+  "case": "E2-017",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "02179671826243631ea6dc6600cd988fffc8a80c475ae42562f52",
+  "submission_sha256": "6cd0ddede88c08cf70b9696063d1635d4cba9599b313f383a20cf483b39a4ec1",
+  "elapsed_seconds": 6.191,
+  "usage": {
+    "completion_tokens": 164,
+    "prompt_tokens": 27767,
+    "total_tokens": 27931,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 24
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-017-R01",
+      "verdict": "evidence_error",
+      "location": "edited.xlsx 的 Comparison 工作表 E5、E6（公式）",
+      "reason": "题面要求 BriefMetric 两行（Comparison!E5、E6）改为引用各自同一行的 C150_4。但提供的材料中 Comparison 工作表内容被截断，仅可见表头填充与 C5:E5 数字格式信息，未包含 E5、E6 的公式或数值，无法核对是否已改为引用 C150_4。需要提供 edited.xlsx 中 Comparison 工作表 A4:E6 区域的单元格公式文本。"
+    }
+  ]
+}

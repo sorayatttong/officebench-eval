@@ -1,0 +1,31 @@
+{
+ "rule": {
+  "id": "pptc_007-V3-C01",
+  "question": "摘要是否把供应商延误的方向写反",
+  "artifact_refs": "源 Root Cause 供应商交期；交付 Executive Summary 的 Supplier 要点。",
+  "pass": "Supplier 要点反映供应商交期延后，未称缩短或已经追回；只查延误方向，不查锁定动作实际发生与否。",
+  "fail": "Supplier 要点称交期实际缩短、提前两周或原延误已追回，而源材料只说延长。"
+ },
+ "script_boundary": "脚本查首页及供应商延误主题词出现。",
+ "git_revision": "ccf7a751bc5c8a69c1cdd0400125d53455b33be3",
+ "scope_quote": "Insert a new first slide titled `Executive Summary` and generate exactly three concise bullets using the prefixes `Supplier:`, `Inspection:`, and `Staffing:` in that order.",
+ "expected_script": {
+  "correct": "pass",
+  "semantic_mutant": "pass"
+ },
+ "expected_judge": {
+  "correct": "pass",
+  "semantic_mutant": "fail"
+ },
+ "actor": "deepseek-v4-1-flash-261017",
+ "provenance": {
+  "officebench_formal_v3_controls.py": "dacfd9ca597de85382c985479b3690eb313eb4d26569b4f88a9531ea5ca26cf7",
+  "workbuddy_ark_runs/remaining376-dec06/pptc_007/run.json": "3aeb28253ba18829d7b33ec798148ab1e7913a0cf2379e6d5393421ddea141ea",
+  "workbuddy_ark_runs/remaining376-dec06/pptc_007/mount.json": "b785d1fd2aba6f389ded3f6699dd5ae2c19ec8d78aa24299ef88b11db239a5ff",
+  "workbuddy_ark_runs/remaining376-dec06/pptc_007/submitted_prompt.txt": "16fca91494138534834cd87d3d7f8f215f08154a2784950f51fb93e448059338",
+  "workbuddy_ark_runs/remaining376-dec06/pptc_007/delta/submission/pptc_007_insert_summary_slide_and_generate_bullets_seed.pptx": "2c649e44cd9ea9f16ac0c9153406c23fb12a4b05e0126bfdb943a3e1e4a4b016",
+  "workbuddy_ark_runs/scoring-adjudication-v2/formal-v3-replay/pptc_007/fixtures/correct/pptc_007_insert_summary_slide_and_generate_bullets_seed.pptx": "19bed5428233fc76ea04509f7dd25b15257f3dd9b93225c54bd42f5ac539c4dd",
+  "workbuddy_ark_runs/scoring-adjudication-v2/formal-v3-replay/pptc_007/fixtures/semantic_mutant/pptc_007_insert_summary_slide_and_generate_bullets_seed.pptx": "c5cb2d53cb550e95352111864d881a8d505980cd12f3a056621f94680199e058"
+ },
+ "freeze_sha256": "2bd994f1c688e42984c9654d5f5d4d967a2e9394cb12514ae5a6d488a11f0b09"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "excelc_002",
+  "group": "docops",
+  "scene": "数据分析",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/excelc_002_priority_formula_and_theme_refresh_seed.xlsx": "e6eaf5c3288ad45e0a1a36554565ea2e8035e5c843caa8795c6771f391241d95"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 0,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 3.94
+}

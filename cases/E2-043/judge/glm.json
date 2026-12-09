@@ -1,0 +1,28 @@
+{
+  "case": "E2-043",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967183147832fd371616c426ef2ef1e8283345b07ab897b34",
+  "submission_sha256": "0ca695d4fba226a2a3dc0952fe6963fca879dee96eec819875b0d10a5667c437",
+  "elapsed_seconds": 3.682,
+  "usage": {
+    "completion_tokens": 77,
+    "prompt_tokens": 813,
+    "total_tokens": 890,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-043-R01",
+      "verdict": "pass",
+      "location": "edited.docx 第9行（表头行）第3列",
+      "reason": "表头由 'Completion rate' 改为 'Completion rate (%)'，数据行（第10-12行）及正文文字与原件一致，未改动其他内容。"
+    }
+  ]
+}

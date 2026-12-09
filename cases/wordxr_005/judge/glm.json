@@ -1,0 +1,28 @@
+{
+ "case": "wordxr_005",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "021796716222606cd483641bd2945773645203cda9eaa139e4fd4",
+ "submission_sha256": "9daeab154ce352d275625c9b7ef9f550ece2105f0c4a088b318f22ebf148e449",
+ "elapsed_seconds": 2.985,
+ "usage": {
+  "completion_tokens": 164,
+  "prompt_tokens": 1373,
+  "total_tokens": 1537,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "wordxr_005-J01",
+   "verdict": "pass",
+   "location": "交付件 wordxr_005_closeout_exception_memo_from_om_index_punchlist_and_warranty_log_seed.docx 第7-12行（Turnover Summary / Owner Preconditions / Exception Watch 小节）",
+   "reason": "三个正文小节分别填入 handover_extract.pdf 中对应内容：Turnover Summary=“Transmit the final closeout set after the warranty and O&M appendix is complete.”，Owner Preconditions=“Reserve five business days for owner review before archive release.”，Exception Watch=“Do not issue the unsigned startup letter in the appendix set.”，各例外归到对应小节，保留材料确认的实际状态与限制，无错配或遗漏。"
+  }
+ ]
+}

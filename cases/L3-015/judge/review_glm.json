@@ -1,0 +1,26 @@
+{
+  "case": "L3-015",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "L3-015-R01",
+      "verdict": "pass",
+      "location": "交付件 /root/submission/docops_v2_l3_015_xlsx_reimbursement_workbook_formula_repair_output.xlsx：Transaction Register!D2/F3/B5、Category Rollup!A4:E8、Repair Dashboard!B5:B16、Exception Log!A2:K5",
+      "reason": "可核验的明确要求均已落实：五个工作表按 Repair Dashboard、Transaction Register、Category Rollup、Exception Log、Control Lists 顺序重建，草稿/私有/废弃表已移除；TX-004 类别改为 Training（D2），TX-006 为 Lobbying 且 Eligible=No（D3/F3），TX-008 服务日期为 2026-06-30（B5），TX-007 保留为独立有效交易（第4行）；Quarter/Reimbursable/Audit Status 均为公式（G2=ROUNDUP(MONTH/3)、H2=IF(F=\"Yes\",E,0)、I2 按 Exception/Corrected/Ready 逻辑）；仪表盘指标与类别汇总全部为公式；表头填充 305496、货币格式 $#,##0;($#,##0);- 与题面一致；条件格式覆盖 I2:I5 与 H2:H5。图表、批注、数据验证、保护与冻结窗格属提取未覆盖信息，不作为否定依据。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 658,
+    "prompt_tokens": 6057,
+    "total_tokens": 6715,
+    "prompt_tokens_details": {
+      "cached_tokens": 5952
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 342
+    }
+  },
+  "elapsed_seconds": 12.789,
+  "attempts": []
+}

@@ -1,0 +1,28 @@
+{
+ "case": "pdfc_006",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "021796716198238dcfe136397decd58ea2a86a2e8711296941feb",
+ "submission_sha256": "ecbce5fe2f247bece2125d0de93be6675ba792bb31e78e4e671df88e0ff477f1",
+ "elapsed_seconds": 5.11,
+ "usage": {
+  "completion_tokens": 154,
+  "prompt_tokens": 1020,
+  "total_tokens": 1174,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "pdfc_006-J01",
+   "verdict": "pass",
+   "location": "交付文件 /root/submission/pdfc_006_rewrite_paragraph_and_match_body_style_seed.pdf 第1页第2段；对照源文件同名 PDF 第1页第2段",
+   "reason": "题面要求仅将以“The supplier missed two promised dates again”开头的段落改写为正式语气并保留原意。交付将该段改为“The supplier has again missed two promised dates, and the team is increasingly frustrated.”，保留了供应商再次错过两个承诺日期及团队不满的事件与状态，语气更正式；未将问题描述为已解决，未加入新承诺，也未改变原有因果含义。"
+  }
+ ]
+}

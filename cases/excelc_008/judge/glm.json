@@ -1,0 +1,28 @@
+{
+  "case": "excelc_008",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718321516b538a17431386f9d946dfdd644798a022d16a4",
+  "submission_sha256": "2bd54c53a9a19246e54fc84d2ac16d417f6f56e53f87539a9515dcab6fbd2a17",
+  "elapsed_seconds": 10.049,
+  "usage": {
+    "completion_tokens": 370,
+    "prompt_tokens": 1320,
+    "total_tokens": 1690,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 189
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "excelc_008-R01",
+      "verdict": "pass",
+      "location": "/root/submission/excelc_008_reorder_tabs_and_apply_review_theme_seed.xlsx：工作表顺序 Cover→Metrics→Risks→Notes；各表 A1 填充",
+      "reason": "交付工作表顺序为 Cover、Metrics、Risks、Notes，符合题面要求的 `Cover -> Metrics -> Risks -> Notes`；四个工作表 A1 标题带填充均由原始的 rgb:00E0E0E0 改为柔和蓝色 rgb:FF4F81BD，实现蓝色主题转移；各表内容（A1 标题、A3=placeholder）与原始材料一致，未改动无关内容，输出为同格式 .xlsx。可见标签颜色属于提取未覆盖的样式信息，不作判定依据。"
+    }
+  ]
+}

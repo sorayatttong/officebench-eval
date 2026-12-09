@@ -1,0 +1,106 @@
+{
+ "case": "WS-055",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "021796715945309618be72f3907769bd1896ffa0351d575a59e33",
+ "submission_sha256": "1ca6a1799412e9c7e95acff4659c9f371b006d946a513ce24be5471f330301c2",
+ "elapsed_seconds": 11.446,
+ "usage": {
+  "completion_tokens": 872,
+  "prompt_tokens": 13944,
+  "total_tokens": 14816,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 26
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-055-J01",
+   "verdict": "evidence_error",
+   "location": "产品侧校验清单及待办事项汇总.doc（全文）",
+   "reason": "交付文件文本提取失败（ValueError），无法核对是否提取功能置顶兼容方案的业务背景（新用户首登双功能同时置顶导致混淆）"
+  },
+  {
+   "id": "WS-055-J02",
+   "verdict": "evidence_error",
+   "location": "产品侧校验清单及待办事项汇总.doc（全文）",
+   "reason": "交付文件文本提取失败，无法核对是否记录避免双功能同时置顶、减少负反馈的业务目标"
+  },
+  {
+   "id": "WS-055-J04",
+   "verdict": "evidence_error",
+   "location": "产品侧校验清单及待办事项汇总.doc（功能置顶兼容方案校验清单部分）",
+   "reason": "交付文件文本提取失败，无法核对校验清单是否含10条校验项及权限组合场景覆盖"
+  },
+  {
+   "id": "WS-055-J05",
+   "verdict": "evidence_error",
+   "location": "产品侧校验清单及待办事项汇总.doc（全文）",
+   "reason": "交付文件文本提取失败，无法核对自动回复badge被异常消除的业务背景提取情况"
+  },
+  {
+   "id": "WS-055-J07",
+   "verdict": "evidence_error",
+   "location": "产品侧校验清单及待办事项汇总.doc（自动回复校验清单部分）",
+   "reason": "交付文件文本提取失败，无法核对是否包含访客触发、引用回复、多设备场景校验"
+  },
+  {
+   "id": "WS-055-J08",
+   "verdict": "evidence_error",
+   "location": "产品侧校验清单及待办事项汇总.doc（全文）",
+   "reason": "交付文件文本提取失败，无法核对跨单元迁移后搜索到已解散会话的业务背景提取情况"
+  },
+  {
+   "id": "WS-055-J10",
+   "verdict": "evidence_error",
+   "location": "产品侧校验清单及待办事项汇总.doc（已解散加密单聊校验清单部分）",
+   "reason": "交付文件文本提取失败，无法核对是否包含跨单元迁移多次场景校验"
+  },
+  {
+   "id": "WS-055-J11",
+   "verdict": "evidence_error",
+   "location": "产品侧校验清单及待办事项汇总.doc（全文）",
+   "reason": "交付文件文本提取失败，无法核对Push峰值流量降低50%、拉取流量下降20%的量化目标提取情况"
+  },
+  {
+   "id": "WS-055-J13",
+   "verdict": "evidence_error",
+   "location": "产品侧校验清单及待办事项汇总.doc（预览更新优化校验清单部分）",
+   "reason": "交付文件文本提取失败，无法核对是否包含流量目标验证校验项"
+  },
+  {
+   "id": "WS-055-J16",
+   "verdict": "evidence_error",
+   "location": "产品侧校验清单及待办事项汇总.doc（校验清单部分）",
+   "reason": "交付文件文本提取失败，无法核对是否按四个方案分类并标注优先级"
+  },
+  {
+   "id": "WS-055-J17",
+   "verdict": "evidence_error",
+   "location": "产品侧校验清单及待办事项汇总.doc（待办汇总部分）",
+   "reason": "交付文件文本提取失败，无法核对是否汇总P0、P1、P2三级待办事项"
+  },
+  {
+   "id": "WS-055-J18",
+   "verdict": "evidence_error",
+   "location": "产品侧校验清单及待办事项汇总.doc（P0待办部分）",
+   "reason": "交付文件文本提取失败，无法核对P0待办是否包含三项核心内容"
+  },
+  {
+   "id": "WS-055-J19",
+   "verdict": "evidence_error",
+   "location": "产品侧校验清单及待办事项汇总.doc（总结部分）",
+   "reason": "交付文件文本提取失败，无法核对总结是否指出四类主要风险"
+  },
+  {
+   "id": "WS-055-J20",
+   "verdict": "evidence_error",
+   "location": "产品侧校验清单及待办事项汇总.doc（全文结构）",
+   "reason": "交付文件文本提取失败，无法核对是否包含背景汇总、风险分析、路径对齐、校验清单、待办汇总五个模块"
+  }
+ ]
+}

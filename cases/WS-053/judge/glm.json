@@ -1,0 +1,64 @@
+{
+ "case": "WS-053",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "02179671591835588db556329240132465f0386a4fcfe591a0cd7",
+ "submission_sha256": "f5484f4049b6d7e2c6b31e02bb7110f527113266d63cf6d0d497c3f68f114c8f",
+ "elapsed_seconds": 17.472,
+ "usage": {
+  "completion_tokens": 891,
+  "prompt_tokens": 10586,
+  "total_tokens": 11477,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 292
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-053-J01",
+   "verdict": "pass",
+   "location": "整合数据交互报告.txt 第四节 4.1/4.2/4.3 表及 4.4 CSV（第89-117行）",
+   "reason": "标准化主表含4条记录，design_id 分别为 DES-0006、DES-0008、DES-0010、DES-0013，与4份源文档一一对应。"
+  },
+  {
+   "id": "WS-053-J02",
+   "verdict": "pass",
+   "location": "整合数据交互报告.txt 4.1 表A（第90行）与 4.3 表C（第106行）",
+   "reason": "DES-0006 记录设计日期为 2024-12-18，颜色规范为 Brand Color Series 2，字体为 Font 1，与原文一致。"
+  },
+  {
+   "id": "WS-053-J03",
+   "verdict": "pass",
+   "location": "整合数据交互报告.txt 4.3 表C（第106-109行）及 5.2 性能维度（第140-141行）",
+   "reason": "4条记录 perf_load_ms 均为1000（即<1s），perf_feedback_ms 均为200（即<200ms），并判定一致性100%。"
+  },
+  {
+   "id": "WS-053-J04",
+   "verdict": "pass",
+   "location": "整合数据交互报告.txt 4.3 表C（第106-109行）及 6.4 节（第187-188行）",
+   "reason": "4条记录 perf_update_ms 均为500（<500ms）；6.4 明确 Clean and intuitive interface（简洁直观的界面）与 Fast response speed（快速响应速度）为4/4份文档共同设计亮点并转为验收项。"
+  },
+  {
+   "id": "WS-053-J05",
+   "verdict": "pass",
+   "location": "整合数据交互报告.txt 4.2 表B（第98-101行）与 4.3 表C（第106-109行）",
+   "reason": "4条记录 spacing_token 均为 Standard spacing（标准间距），page_function 均为 List display（列表展示）。"
+  },
+  {
+   "id": "WS-053-J07",
+   "verdict": "pass",
+   "location": "整合数据交互报告.txt 7.1 强制指标 P-02（第198行）",
+   "reason": "统一性能标准规定操作反馈 p95 < 200ms，属P0强制指标，不达标即阻塞发布。"
+  },
+  {
+   "id": "WS-053-J10",
+   "verdict": "pass",
+   "location": "整合数据交互报告.txt 第一节摘要第5条（第18行）及 5.1 一致性矩阵（第135行）",
+   "reason": "报告明确说明4份文档审批状态均为 Pending approval（待审批），占比100%，并作为最大阻塞项要求先完成审批。"
+  }
+ ]
+}

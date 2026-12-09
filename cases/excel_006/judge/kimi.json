@@ -1,0 +1,28 @@
+{
+ "case": "excel_006",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "021796716184431e9cb6370e1c023d3432663e680fc5c294cd29c",
+ "submission_sha256": "3d13271e9d870d9646f91166cc3834d9282385edd657eac234d723fe8dedc131",
+ "elapsed_seconds": 7.731,
+ "usage": {
+  "completion_tokens": 278,
+  "prompt_tokens": 2001,
+  "total_tokens": 2279,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "excel_006-J01",
+   "verdict": "fail",
+   "location": "交付件 /root/submission/excel_006_summary_generation_seed.xlsx 的 Executive Summary 工作表 A5:A7，并对照 Incident Log 工作表 A2:E7",
+   "reason": "题面要求三条摘要分别概括可由多条记录支撑的主要主题，重叠时区分主题，且不得把一次事件扩写成普遍结论或引入日志无法支撑的原因。A5 将 Paperwork 与 Comms 归为文件控制主题，有 A2、A5、A7 三条记录支撑；A6 的排期变更主题有 A3、A6 两条记录支撑。但 A7 的“Vendor and site hand-offs”主题实质上仅由 Incident Log 第4行的调试工程师不可用这一条 Vendor 记录支撑，却进一步概括为供应商与站点交接的普遍问题，并提出供应商确认和升级建议。该条还将全部三起 High 事件归因于这一交接主题，而第2行未签变更单、第6行安装日期滑期分别属于 Paperwork 和 Scheduling，不能支撑该归因；其中“led by an unavailable commissioning engineer”及“worst outcomes”也把单次事件扩大为主题性结论。因此三条摘要未全部满足可核实的内容要求。"
+  }
+ ]
+}

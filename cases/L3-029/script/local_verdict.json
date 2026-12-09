@@ -1,0 +1,13 @@
+{
+  "status": "pass",
+  "log": ".                                                                        [100%]\n- generated xml file: <replay>/result.xml -\n1 passed in 1.25s\n",
+  "checks": [
+    {
+      "name": "test_qbr_release_deck_longflow",
+      "verdict": "pass",
+      "detail": ""
+    }
+  ],
+  "native_assertion_bundle": true,
+  "detail": "原版验证器 1 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "wordwf_002",
+  "group": "docops",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/wordwf_002_policy_manual_resection_and_numbering_seed.docx": "6998b6a9c0bb315d9fcd6924c7f7e6f54f9ed23ce0fa77e506571fa41f1813bb"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 1,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 3.715
+}

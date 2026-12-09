@@ -1,0 +1,50 @@
+{
+ "id": "L3-028",
+ "scene": "文档处理",
+ "status": "scored",
+ "rule_score": {
+  "passed": 5,
+  "total": 5,
+  "unit": "原脚本完整测试包（5 个测试入口）",
+  "invalid_checks": []
+ },
+ "judge_score": {
+  "passed": 1,
+  "points": 1,
+  "unresolved": 0,
+  "ids": [
+   "L3-028-V3-C01"
+  ],
+  "rules": [
+   {
+    "id": "L3-028-V3-C01",
+    "question": "Knowledge Check 的正确答案是否与更正后的课程事实一致？",
+    "artifact_refs": "输出 PPT 第7页 Knowledge Check 表格各行；题面更正事实。",
+    "pass": "各题正确答案与更正后事实一致，例如安全联系人为 lab-safety@univ.example、废物标签需累积开始日期。",
+    "fail": "任一正确答案与更正事实矛盾，例如把安全联系人的答案写成只记实验记录本。"
+   }
+  ]
+ },
+ "final_score": {
+  "score": 100.0,
+  "low": null,
+  "high": null
+ },
+ "formal_combined": null,
+ "judge_status": "not_frozen",
+ "rule_status": "checked_bundle",
+ "group": "docops",
+ "lane": "pilot_candidate",
+ "script_files": [
+  "script/local_verdict.json",
+  "script/diagnostic.json",
+  "script/script.json",
+  "script/rubric.json",
+  "script/blind_map.json"
+ ],
+ "judge_files": [
+  "judge/kimi.json",
+  "judge/glm.json",
+  "judge/rubric_metadata.json"
+ ]
+}

@@ -1,0 +1,28 @@
+{
+  "case": "ppt_004",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718279390fb89e181bd9b21545a0eb5a18e7fe8de27dffb",
+  "submission_sha256": "e608364384c8368c259fc4dcc2bfa538b5f59b7f61aed31d0fce5540e208d5d5",
+  "elapsed_seconds": 2.687,
+  "usage": {
+    "completion_tokens": 120,
+    "prompt_tokens": 1596,
+    "total_tokens": 1716,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "ppt_004-R01",
+      "verdict": "pass",
+      "location": "/root/submission/ppt_004_slide_reorder_seed.pptx 第1-4页",
+      "reason": "交付件第1页为1. Executive Summary，第2页为2. Root Cause，第3页为3. Implementation Plan，第4页为4. Appendix，与题面要求的顺序完全一致；各页副标题与原始材料对应页内容一致，仅完成重排，未改动其他内容，且保存为.pptx格式。"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "case": "L3-010",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718464867bfe35b6525b6a24c7ddbea7b420bd558447f64",
+  "submission_sha256": "b1c437de1ab6388afdfa2431fe14a04c011239d4d557f10d85438324f4707bef",
+  "elapsed_seconds": 5.564,
+  "usage": {
+    "completion_tokens": 368,
+    "prompt_tokens": 1634,
+    "total_tokens": 2002,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 110
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L3-010-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/docops_v2_l3_010_docx_policy_exception_cascade_output.docx 全文（行1-31）",
+      "reason": "文本提取可确认：手动TOC占位符已移除并出现目录条目（行2-7）、章节顺序为Scope/Controls/Exceptions/Appendix A/Appendix B（行8、10、14、18、22）、无Draft字样、Release Matrix表（行26-28）与Exception Register表（行29-31）内容与题面一致且未作为标题章节。但提取内容不包含页眉页脚、段落高亮、分页符及TOC域代码信息，无法验证：页眉是否为'Policy Manual | Exceptions Open: 2 | 2026-06-05'、页脚是否含Page且无confidential/draft字样、MFA异常段落（行15）是否高亮、两个附录是否另起新页、目录是否为真实TOC域。需补充页眉/页脚文本、段落高亮属性、分页符及域代码的检查证据。"
+    }
+  ]
+}

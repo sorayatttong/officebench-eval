@@ -1,0 +1,28 @@
+{
+ "case": "excelc_003",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "0217967161921620249e54cf23e108bd1702536cbe0373fa40468",
+ "submission_sha256": "569cb7c48ee13c722227d63a0040e1fe97006c360d7205b000c771ded6db5009",
+ "elapsed_seconds": 7.962,
+ "usage": {
+  "completion_tokens": 294,
+  "prompt_tokens": 2030,
+  "total_tokens": 2324,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "excelc_003-J01",
+   "verdict": "pass",
+   "location": "交付文件 /root/submission/excelc_003_workbook_reorder_then_exec_summary_seed.xlsx 的 Executive Summary 工作表 A2:A4；对照 Detail_Q1!A3:B4、Detail_Q2!A3:B4、Risks!A3:B4",
+   "reason": "题面要求 Executive Summary!A2:A4 按 Supplier、Inspection、Staffing 顺序形成三条简短且有依据的摘要，原始评分点要求结论与对应数据范围和事实一致、各点有分工。A2 的 Supplier 摘要与 Detail_Q1!A3:B3 的阀门套件延误两周及 Detail_Q2!A4:B4 的长交期电缆桥架待交付一致；A3 的 Inspection 摘要与 Detail_Q1!A4:B4 的三次重复检验扣留及 Risks!A3:B3 的 High 级检验积压一致；A4 的 Staffing 摘要与 Detail_Q2!A3:B3 的周末覆盖缺口持续至六月及 Risks!A4:B4 的 Medium 级人员缺口一致。三点分别对应供应、检验和人员主题，没有混入无数据支持的解释。"
+  }
+ ]
+}

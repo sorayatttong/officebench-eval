@@ -1,0 +1,40 @@
+{
+  "status": "fail",
+  "checks": [
+    {
+      "rule": "S01",
+      "source": "记录一.md 用户明确提出的功能请求",
+      "evidence": "运营团队工作计划.md 甘特图视图",
+      "expected": [
+        "记录一"
+      ],
+      "actual": [
+        "记录一"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "记录二.md 用户明确提出的功能请求",
+      "evidence": "运营团队工作计划.md 全局仪表盘",
+      "expected": [
+        "记录二"
+      ],
+      "actual": [
+        "记录二"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "记录三.md 用户明确提出的功能请求",
+      "evidence": "运营团队工作计划.md 在线审阅",
+      "expected": [
+        "记录三"
+      ],
+      "actual": [],
+      "verdict": "fail"
+    }
+  ],
+  "detail": null
+}

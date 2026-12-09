@@ -1,0 +1,28 @@
+{
+ "case": "excelc_006",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "021796716193351ccbdf6fa4f62a84920463b89d4ca27ee4e535c",
+ "submission_sha256": "8b3a8c37067d105b483a30878acae30af7a82e9aad658cf7827c7698e0ca2b85",
+ "elapsed_seconds": 3.522,
+ "usage": {
+  "completion_tokens": 157,
+  "prompt_tokens": 1162,
+  "total_tokens": 1319,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "excelc_006-J01",
+   "verdict": "pass",
+   "location": "交付件 /root/submission/excelc_006_formalize_update_and_match_body_style_seed.xlsx 的 Status Draft!B8；对照源文件同名工作表 B8",
+   "reason": "题面要求仅将 B8 改为正式、客户可用表述并保留排期不确定性。原句为“Schedule is still kinda fuzzy and we may slip a bit if the vendor stays late.”，交付句为“The current schedule is not yet final and may shift slightly if the vendor delivers late.”，已去除口语化表达，同时保留排期尚未确定、供应商延迟交付时可能小幅变动的风险，未作夸大承诺。"
+  }
+ ]
+}

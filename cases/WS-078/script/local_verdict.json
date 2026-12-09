@@ -1,0 +1,26 @@
+{
+  "status": "pass",
+  "checks": [
+    {
+      "rule": "S01",
+      "source": "用水_用电制度3 第十一条",
+      "evidence": "公司节水节电管理规范手册.doc：夏季空调设定",
+      "expected": ">= 26°c",
+      "actual": [
+        ">= 26°c"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "用水_用电制度3 第十一条",
+      "evidence": "公司节水节电管理规范手册.doc：冬季空调设定",
+      "expected": "<= 20°c",
+      "actual": [
+        "<= 20°c"
+      ],
+      "verdict": "pass"
+    }
+  ],
+  "detail": null
+}

@@ -1,0 +1,28 @@
+{
+  "case": "pdfxr_002",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718354677ecb0d1ecabc2ef46c8096e92eb285582f3305d",
+  "submission_sha256": "b727bc72497979847e978b19665b50a7913567e275f99273da2a927615193dd9",
+  "elapsed_seconds": 11.053,
+  "usage": {
+    "completion_tokens": 446,
+    "prompt_tokens": 1247,
+    "total_tokens": 1693,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 187
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pdfxr_002-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/pdfxr_002_resubmittal_package_selective_replace_preserve_approved_pages_seed.pdf 全文6页",
+      "reason": "文本内容可核验部分均符合：第1页封面已填 Package: Resubmittal Rev B / Approved Pages: 2 / Inserted Notes: 1（与 cover_values.xlsx 一致）；第2页为紧随封面插入的 Revision Note；第3页 Revision Summary 已填 Lena Ortiz 等三项（与 revision_summary.docx 一致）；第4、6页保留 Approved Sheet A/C 原文；第5页为 Revised Sheet B 替换页；原第4页 Superseded Sheet B 与第6页 Legacy Divider 已删除，最终页序与 bookmark_plan.docx 的页面顺序一致。但题面明确要求 preserve the bookmark order（书签/大纲结构），所提供的文本提取未包含交付 PDF 的书签大纲信息，无法确认 Package/Cover/Revision Note/Revision Summary/Approved Pages（含 Approved Sheet A、Revised Sheet B、Approved Sheet C）的书签层级与顺序是否保留，故该项证据不足。"
+    }
+  ]
+}

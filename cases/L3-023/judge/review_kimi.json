@@ -1,0 +1,26 @@
+{
+  "case": "L3-023",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "items": [
+    {
+      "id": "L3-023-R01",
+      "verdict": "evidence_error",
+      "location": "交付文件 /root/submission/docops_v2_l3_023_pptx_transit_board_deck_style_cleanup_output.pptx 第1—7页；对照原题七页顺序、五项 correction-log、样式迁移及 speaker notes 要求",
+      "reason": "可见正文证据支持七页顺序正确（第1页标题至第7页 Board Actions），且 East Bay Connector、+9%、Zone B subsidy cap $16、Procurement gate May 22, 2026、accessibility 等修正已出现；第3—6页表7及第2、7页结构化内容也体现了公开表格/区块重建，页脚为 HarborLink Public Board Packet | July 2026，RGB 中出现 12355B、F7F3EA、C85A3D。但交付提取完全未提供任何 speaker notes，无法核实原题要求的“Keep concise public speaker notes on every slide”以及 confidential notes、personal contact details 是否已从备注中清除；同时未提供字体信息，无法核实 Georgia bold titles。背景色和禁用词也只能由有限显式RGB及可见文本间接判断，不能补足上述两项关键证据。因此不能判定整个 presentation-wide workflow 已通过，需补充七页备注全文及标题字体/加粗属性（最好同时提供全文件禁用词扫描与背景填充属性）。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 308,
+    "prompt_tokens": 4904,
+    "total_tokens": 5212,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "elapsed_seconds": 8.842,
+  "attempts": []
+}

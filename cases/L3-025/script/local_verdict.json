@@ -1,0 +1,38 @@
+{
+  "status": "fail",
+  "log": "..F...                                                                   [100%]\n=================================== FAILURES ===================================\n___________________ test_required_public_content_and_tables ____________________\n<replay>/tests/test_outputs.py:193: in test_required_public_content_and_tables\n    assert_any(checklist, [\"Complete\", \"Yes\"], \"Public Disclosure Checklist status\")\n<replay>/tests/test_outputs.py:61: in assert_any\n    assert any(normalize_text(term) in text for term in terms), f\"{label}: missing one of {terms}\"\nE   AssertionError: Public Disclosure Checklist status: missing one of ['Complete', 'Yes']\nE   assert False\nE    +  where False = any(<generator object assert_any.<locals>.<genexpr> at 0x110982a40>)\n- generated xml file: <replay>/result.xml -\n=========================== short test summary info ============================\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_required_public_content_and_tables\n1 failed, 5 passed in 2.21s\n",
+  "checks": [
+    {
+      "name": "test_output_exists_and_is_pptx",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_slide_order_and_private_material_removed",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_required_public_content_and_tables",
+      "verdict": "fail",
+      "detail": "AssertionError: Public Disclosure Checklist status: missing one of ['Complete', 'Yes']\nassert False\n +  where False = any(<generator object assert_any.<locals>.<genexpr> at 0x110982a40>)\n<replay>/tests/test_outputs.py:193: in test_required_public_content_and_tables\n    assert_any(checklist, [\"Complete\", \"Yes\"], \"Public Disclosure Checklist status\")\n<replay>/tests/test_outputs.py:61: in assert_any\n    assert any(normalize_text(term) in text for term in terms), f\"{label}: missing one of {terms}\"\nE   AssertionError: Public Disclosure Checklist status: missing one of ['Complete', 'Yes']\nE   assert False\nE    +  where False = any(<generator object assert_any.<locals>.<genexpr> at 0x110982a40>)"
+    },
+    {
+      "name": "test_speaker_notes_cleaned_and_preserved",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_style_migration_applied",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_source_artifact_was_not_modified",
+      "verdict": "pass",
+      "detail": ""
+    }
+  ],
+  "native_assertion_bundle": true,
+  "detail": "原版验证器 6 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+}

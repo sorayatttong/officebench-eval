@@ -1,0 +1,28 @@
+{
+  "case": "pptwf_002",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "02179671844080568a4d5226e4976fceebdcfa7e5c0e7229d2da9",
+  "submission_sha256": "406c4ff05dbc6a9042d4d2e891ab9271971d71c7d1a5f1d26a9d9fab4a468b5d",
+  "elapsed_seconds": 6.817,
+  "usage": {
+    "completion_tokens": 192,
+    "prompt_tokens": 1558,
+    "total_tokens": 1750,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 21
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pptwf_002-R01",
+      "verdict": "pass",
+      "location": "交付件第1-6页",
+      "reason": "题面要求移除Draft:前缀、删除Old Risk Appendix、恢复从Quarterly Business Review到锁定参考页的顺序且不修改锁定页。交付件中所有标题与要点均无Draft:前缀（如第1页'Quarterly Business Review'、第3页'Risk A remains open.'）；原第7页Old Risk Appendix已删除；顺序为QBR→Agenda→Risk Review→Open Actions→Closing→Layout Reference - Master，锁定参考页文本（'Layout Reference - Master'、'LOCKED LAYOUT FOOTER - use this spacing and style'）与原始材料一致，RGB统计也一致，未见额外改动。"
+    }
+  ]
+}

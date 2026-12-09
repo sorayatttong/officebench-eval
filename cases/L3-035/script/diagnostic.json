@@ -1,0 +1,18 @@
+{
+  "id": "L3-035",
+  "group": "docops",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/docops_v2_l3_035_pdf_stormwater_compliance_public_report_output.pdf": "9649d0f8daa4d169966998ab029bc081ca2984321255c9c8e32a5f92c102d47d"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 0,
+  "checks": 1,
+  "detail": "原版验证器 7 个测试入口；其中断言可能多条，遇首条失败即停止该入口。",
+  "elapsed_seconds": 5.006
+}

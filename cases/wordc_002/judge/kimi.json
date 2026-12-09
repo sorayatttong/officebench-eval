@@ -1,0 +1,28 @@
+{
+  "case": "wordc_002",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217965536471454d276ae6b5ce6fd767138ff54dc0bd2674b719",
+  "submission_sha256": "0463406bea170679b62321f29d492644bc1a8dd4638608eefcdefc58ba3ce23e",
+  "elapsed_seconds": 6.489,
+  "usage": {
+    "completion_tokens": 205,
+    "prompt_tokens": 1234,
+    "total_tokens": 1439,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "wordc_002-J01",
+      "verdict": "pass",
+      "location": "/root/submission/wordc_002_reorder_sections_then_generate_summary_seed.docx 第2-9行",
+      "reason": "题面要求摘要基于正文事实概括主要内容且不得与调整后的正文矛盾。交付件第3行“Permit: approval is still delayed by one cycle.”对应第7行许可审批仍延迟一个周期；第4行“Supplier: backlog is pushing the valve-kit arrival into the second half of June.”对应第8行供应商积压导致阀门套件到货推迟至六月下半月；第5行“Safety: teams are using a temporary workaround to keep inspections moving.”对应第9行团队采用临时安全措施维持检查推进。三行分别保留许可、供应商和安全主题，概括内容与正文一致，无无关复制或结论冲突。"
+    }
+  ]
+}

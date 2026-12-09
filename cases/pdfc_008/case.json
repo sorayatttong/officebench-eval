@@ -1,0 +1,50 @@
+{
+ "id": "pdfc_008",
+ "scene": "智能写作",
+ "status": "scored",
+ "rule_score": {
+  "passed": 1,
+  "total": 1,
+  "unit": "原脚本完整测试包（1 个测试入口）",
+  "invalid_checks": []
+ },
+ "judge_score": {
+  "passed": 1,
+  "points": 1,
+  "unresolved": 0,
+  "ids": [
+   "pdfc_008-V3-C01"
+  ],
+  "rules": [
+   {
+    "id": "pdfc_008-V3-C01",
+    "question": "封面 Permit、Supplier、Staffing 三行是否与源文档事实一致？",
+    "artifact_refs": "源 PDF Findings 页；答卷封面摘要框。",
+    "pass": "许可延迟、供应商积压、周末人员受限三项均与源文档一致，接受等义改写。",
+    "fail": "任一行与源文档矛盾或无依据，例如把已获批写成延迟（或反过来）而关键词仍命中。"
+   }
+  ]
+ },
+ "final_score": {
+  "score": 100.0,
+  "low": null,
+  "high": null
+ },
+ "formal_combined": null,
+ "judge_status": "not_frozen",
+ "rule_status": "checked_bundle",
+ "group": "docops",
+ "lane": "pilot_candidate",
+ "script_files": [
+  "script/local_verdict.json",
+  "script/diagnostic.json",
+  "script/script.json",
+  "script/rubric.json",
+  "script/blind_map.json"
+ ],
+ "judge_files": [
+  "judge/kimi.json",
+  "judge/glm.json",
+  "judge/rubric_metadata.json"
+ ]
+}

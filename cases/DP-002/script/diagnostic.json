@@ -1,0 +1,18 @@
+{
+  "id": "DP-002",
+  "group": "workbuddy",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "input/workspace/output/validation_report.md": "d17c89cbda7463888b9b279e9435de085769119d2d1a0c9c963e7318807a583d"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked",
+  "passed": 105,
+  "checks": 120,
+  "detail": "",
+  "elapsed_seconds": 2.385
+}

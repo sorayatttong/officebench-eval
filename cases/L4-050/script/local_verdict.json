@@ -1,0 +1,33 @@
+{
+  "status": "fail",
+  "log": "..FFF                                                                    [100%]\n=================================== FAILURES ===================================\n___________ test_workbook_native_controls_and_privilege_log_content ____________\n<replay>/tests/test_outputs.py:368: in test_workbook_native_controls_and_privilege_log_content\n    assert wb.sheetnames == EXPECT['workbook_sheet_order'], f\"Unexpected sheets: {wb.sheetnames!r}\"\nE   AssertionError: Unexpected sheets: ['Production Index', 'Privilege Log', 'Excluded Items', 'QC Summary', 'Review Rules', 'Attorney Notes']\nE   assert ['Production ...torney Notes'] == ['Production ...torney Notes']\nE     \nE     At index 4 diff: 'Review Rules' != 'Rules'\nE     Use -v to get more diff\n___________ test_docx_production_memo_structure_and_public_boundary ____________\n<replay>/tests/test_outputs.py:445: in test_docx_production_memo_structure_and_public_boundary\n    assert _heading_sequence_matches(headings, EXPECT['doc_heading_order']), f\"Unexpected heading order: {_doc_heading_order(doc)!r}\"\nE   AssertionError: Unexpected heading order: ['1. Purpose and Scope', '2. Produced Exhibits', '3. Privilege and Exclusion Summary', '3.1 Privilege log entries', '3.2 Excluded items', '4. Binder Construction, Stamping and Bookmarks', '5. Quality Control Certification', '6. Cross-File Reconciliation', '7. Statement of Completion']\nE   assert False\nE    +  where False = _heading_sequence_matches(['1. Purpose and Scope', '2. Produced Exhibits', '3. Privilege and Exclusion Summary', '3.1 Privilege log entries', '3.2 Excluded items', '4. Binder Construction, Stamping and Bookmarks', ...], ['Production Index Memo', 'Production Scope', 'Produced Exhibit Index', 'Privilege and Exclusion Summary', 'Cross-File Reconciliation'])\n____________ test_cross_output_production_and_privilege_consistency ____________\n<replay>/tests/test_outputs.py:464: in test_cross_output_production_and_privilege_consistency\n    prod_rows = _vopt_table_rows(prod, 'production_index')\n<replay>/tests/test_outputs.py:115: in _vopt_table_rows\n    table = _vopt_table(ws, table_name)\n<replay>/tests/test_outputs.py:99: in _vopt_table\n    raise AssertionError(f\"No Excel native table named {expected_name!r} found on sheet {ws.title!r}\")\nE   AssertionError: No Excel native table named 'production_index' found on sheet 'Production Index'\n- generated xml file: <replay>/result.xml -\n=========================== short test summary info ============================\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_workbook_native_controls_and_privilege_log_content\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_docx_production_memo_structure_and_public_boundary\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_cross_output_production_and_privilege_consistency\n3 failed, 2 passed in 2.26s\n",
+  "checks": [
+    {
+      "name": "test_outputs_exist",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_pdf_binder_scope_bates_bookmarks_and_confidentiality",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_workbook_native_controls_and_privilege_log_content",
+      "verdict": "fail",
+      "detail": "AssertionError: Unexpected sheets: ['Production Index', 'Privilege Log', 'Excluded Items', 'QC Summary', 'Review Rules', 'Attorney Notes']\nassert ['Production ...torney Notes'] == ['Production ...torney Notes']\n  \n  At index 4 diff: 'Review Rules' != 'Rules'\n  Use -v to get more diff\n<replay>/tests/test_outputs.py:368: in test_workbook_native_controls_and_privilege_log_content\n    assert wb.sheetnames == EXPECT['workbook_sheet_order'], f\"Unexpected sheets: {wb.sheetnames!r}\"\nE   AssertionError: Unexpected sheets: ['Production Index', 'Privilege Log', 'Excluded Items', 'QC Summary', 'Review Rules', 'Attorney Notes']\nE   assert ['Production ...torney Notes'] == ['Production ...torney Notes']\nE     \nE     At index 4 diff: 'Review Rules' != 'Rules'\nE     Use -v to get more diff"
+    },
+    {
+      "name": "test_docx_production_memo_structure_and_public_boundary",
+      "verdict": "fail",
+      "detail": "AssertionError: Unexpected heading order: ['1. Purpose and Scope', '2. Produced Exhibits', '3. Privilege and Exclusion Summary', '3.1 Privilege log entries', '3.2 Excluded items', '4. Binder Construction, Stamping and Bookmarks', '5. Quality Control Certification', '6. Cross-File Reconciliation', '7. Statement of Completion']\nassert False\n +  where False = _heading_sequence_matches(['1. Purpose and Scope', '2. Produced Exhibits', '3. Privilege and Exclusion Summary', '3.1 Privilege log entries', '3.2 Excluded items', '4. Binder Construction, Stamping and Bookmarks', ...], ['Production Index Memo', 'Production Scope', 'Produced Exhibit Index', 'Privilege and Exclusion Summary', 'Cross-File Reconciliation'])\n<replay>/tests/test_outputs.py:445: in test_docx_production_memo_structure_and_public_boundary\n    assert _heading_sequence_matches(headings, EXPECT['doc_heading_order']), f\"Unexpected heading order: {_doc_heading_order(doc)!r}\"\nE   AssertionError: Unexpected heading order: ['1. Purpose and Scope', '2. Produced Exhibits', '3. Privilege and Exclusion Summary', '3.1 Privilege log entries', '3.2 Excluded items', '4. Binder Construction, Stamping and Bookmarks', '5. Quality Control Certification', '6. Cross-File Reconciliation', '7. Statement of Completion']\nE   assert False\nE    +  where False = _heading_sequence_matches(['1. Purpose and Scope', '2. Produced Exhibits', '3. Privilege and Exclusion Summary', '3.1 Privilege log entries', '3.2 Excluded items', '4. Binder Construction, Stamping and Bookmarks', ...], ['Production Index Memo', 'Production Scope', 'Produced Exhibit Index', 'Privilege and Exclusion Summary', 'Cross-File Reconciliation'])"
+    },
+    {
+      "name": "test_cross_output_production_and_privilege_consistency",
+      "verdict": "fail",
+      "detail": "AssertionError: No Excel native table named 'production_index' found on sheet 'Production Index'\n<replay>/tests/test_outputs.py:464: in test_cross_output_production_and_privilege_consistency\n    prod_rows = _vopt_table_rows(prod, 'production_index')\n<replay>/tests/test_outputs.py:115: in _vopt_table_rows\n    table = _vopt_table(ws, table_name)\n<replay>/tests/test_outputs.py:99: in _vopt_table\n    raise AssertionError(f\"No Excel native table named {expected_name!r} found on sheet {ws.title!r}\")\nE   AssertionError: No Excel native table named 'production_index' found on sheet 'Production Index'"
+    }
+  ],
+  "native_assertion_bundle": true,
+  "detail": "原版验证器 5 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+}

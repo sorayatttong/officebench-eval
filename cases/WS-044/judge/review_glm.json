@@ -1,0 +1,32 @@
+{
+  "case": "WS-044",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "WS-044-J13",
+      "verdict": "evidence_error",
+      "location": "DevTask_Dashboard.html 侧边导航（第2个面板按钮 data-target=\"stack\"，文本“技术栈分布”）及 <section id=\"stack\"> 面板正文",
+      "reason": "题面要求看板包含技术栈分布视图。交付导航中确有“技术栈分布”入口（无💻表情），但该面板正文位于交付件第496行之后，材料被截断（原文2535行仅保留前496行），无法确认模块标题是否为“💻 技术栈分布”以及是否使用横向柱状图。需补充 <section id=\"stack\"> 的完整HTML内容。"
+    },
+    {
+      "id": "WS-044-J15",
+      "verdict": "evidence_error",
+      "location": "DevTask_Dashboard.html 各panel：<section id=\"overview\">（优先级分布，可见）、<section id=\"people\">（工作量构成，可见）、<section id=\"stack\">、<section id=\"risk\"> 及全文查找“复杂度”图表",
+      "reason": "可见部分已确认优先级图（overview面板“优先级分布”横条）和人员图（people面板“工作量构成”堆叠条），但技术栈面板、风险面板正文均在截断范围外；且可见的496行中未出现任何“复杂度”图表（源数据复杂度全为“简单”，概览仅以文字提及），无法确认5个图表是否齐备。需提供交付件第496行之后的完整内容。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 530,
+    "prompt_tokens": 42315,
+    "total_tokens": 42845,
+    "prompt_tokens_details": {
+      "cached_tokens": 41984
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 199
+    }
+  },
+  "elapsed_seconds": 9.799,
+  "attempts": []
+}

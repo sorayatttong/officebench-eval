@@ -1,0 +1,28 @@
+{
+  "case": "L3-030",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217967185051616f6053399c9cd9a88fffa867c8208833a3e6a1",
+  "submission_sha256": "126562aeb27eef6ff8f964e6acdb2af604cc8bc86c24b23fe0637180c43c0643",
+  "elapsed_seconds": 10.175,
+  "usage": {
+    "completion_tokens": 305,
+    "prompt_tokens": 2481,
+    "total_tokens": 2786,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L3-030-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/docops_v2_l3_030_pptx_webinar_over10_output.pptx：已核对第1—8页标题、页序、表格、Section: Delivery 标签及页脚；Actions 备注位于第7页备注区，但交付提取未覆盖备注。",
+      "reason": "交付已显示删除 Scratch Backup 和 Deprecated Poll，保留页标题均去除 Draft，页序为 Title、Agenda、Setup、Scenario、Deep Dive、Quiz、Actions、Reference - Legal；第2页 Agenda 表和第6页 Quiz 表的行列内容与题面一致，第3—7页均有 Section: Delivery，第1—7页页脚分别为 Slide 1 of 8 至 Slide 7 of 8，第8页保留 Reference - Legal 与 Do not change this slide.。但题面明确要求 Actions speaker notes 必须恰好包含“Facilitator note: send recap within 24 hours.”，现有材料没有第7页备注内容，无法确认该必做项；同时“native PowerPoint table”仅有表格文本提取，未提供可确认原生表格结构的信息，且一致发布样式亦缺少足够版式依据。需补充第7页 speaker notes 的完整文本及表格对象类型信息，才能判定整个高耦合工作流是否完成。"
+    }
+  ]
+}

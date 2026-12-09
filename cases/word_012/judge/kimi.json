@@ -1,0 +1,28 @@
+{
+  "case": "word_012",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "02179671831452358f1497fbd9e03fa5d60a1e5b6b4655b1d8229",
+  "submission_sha256": "66c357b5622d9987f656dee8d1606cbfcda8874f053fd8a66d7e9f60714f37c6",
+  "elapsed_seconds": 6.454,
+  "usage": {
+    "completion_tokens": 172,
+    "prompt_tokens": 997,
+    "total_tokens": 1169,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "word_012-R01",
+      "verdict": "pass",
+      "location": "/root/submission/word_012_table_structure_seed.docx 第2-5行（表头及三行数据）",
+      "reason": "题面要求“Insert a new Status column between Owner and Due Date while preserving the existing rows”，且仅要求表格结构变更并交付修订后的 .docx。交付件表头为“Item | Owner | Status | Due Date”，Status 已插入 Owner 与 Due Date 之间；原有“Drain survey | Nina | 22 Apr”“Valve relabel | Karl | 24 Apr”“Shutdown note | Ava | 26 Apr”三行均保留，新增 Status 单元格为空，原数据仍与对应行对齐，未见超出范围的内容改动。"
+    }
+  ]
+}

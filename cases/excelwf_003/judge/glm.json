@@ -1,0 +1,28 @@
+{
+  "case": "excelwf_003",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "02179671849692064679ac7d60129ae9e4930c44bc9a1c4328370",
+  "submission_sha256": "e03fdf3a531bdce565d3f8c599c50736e18fbe01e5084834035ce937a6d9c63f",
+  "elapsed_seconds": 7.339,
+  "usage": {
+    "completion_tokens": 270,
+    "prompt_tokens": 1288,
+    "total_tokens": 1558,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 74
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "excelwf_003-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/excelwf_003_budget_review_pack_seed.xlsx 全工作簿",
+      "reason": "可见部分符合要求：Summary!A2:A3 已去除 Draft: 前缀，B2/B3 为 =SUM('Budget Q1'!B2:B3)、=SUM('Budget Q2'!B2:B3) 公式，工作表顺序为 Summary→Budget Q1→Budget Q2→Archive。但题面还要求将汇总区转为名为 BudgetSummary 的正式表格、在汇总标题单元格添加审阅者批注、冻结表头行、隐藏 Archive 归档表，这些信息（表格定义、批注、冻结窗格、隐藏状态）在提供的提取内容中均未体现，无法判定是否完成，需补充表格/批注/冻结/隐藏状态的证据。"
+    }
+  ]
+}

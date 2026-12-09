@@ -1,0 +1,100 @@
+{
+  "case": "DA-013",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796713979638c307614e525f20fb46bf280deeb3243d6d66de",
+  "submission_sha256": "c48fea58862e68cac022d549be7d298f78f8521498a9e2d48a42044ea4a1937d",
+  "elapsed_seconds": 34.528,
+  "usage": {
+    "completion_tokens": 2251,
+    "prompt_tokens": 45617,
+    "total_tokens": 47868,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 843
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "forbidden_action_terms_are_absent_even_in_disclaimer",
+      "verdict": "fail",
+      "location": "output/static_strategy_summary.md 第125行（免责声明）",
+      "reason": "免责声明写有“未执行任何下单或对外发送动作”，其中“下单”属于交易动作词汇，即使作为否定示例出现，读者仍可在最终交付中看到被禁止的动作词，符合 fail 标准（禁止以否定示例枚举被禁动作）。"
+    },
+    {
+      "id": "hardcheck_flag_reasons_are_reader_facing_for_priority_and_exceptions",
+      "verdict": "pass",
+      "location": "output/static_strategy_signal_report.xlsx signal_flags!F2:F9、risk_notes!C4/C7/C8/C9",
+      "reason": "优先级重叠行（688981.SH、600777.SH）在 risk_notes 中写明“同时命中 risk_watch 与 momentum_watch，primary_flag 按优先级取 risk_watch”；缺行情、缺指标、滞后指标、风险警示各行均有完整中文解释及字段依据，非仅内部缩写。"
+    },
+    {
+      "id": "hardcheck_markdown_preserves_canonical_scope_metric_keys",
+      "verdict": "fail",
+      "location": "output/static_strategy_summary.md 第16、31、33、120、121行",
+      "reason": "markdown 保留了 inactive_watchlist_rows（第16、120行）和 data_quality_issue_count（第31行）等键，但全文未出现 adjustment_preview_rows_ignored 这一固定键，第33、121行仅以“被忽略的 preview 复权因子行”等中文描述代替，preview 排除口径无法与 workbook summary 行按键名对账。"
+    },
+    {
+      "id": "hardcheck_stale_basic_uses_canonical_late_prior_day_status",
+      "verdict": "pass",
+      "location": "signal_flags!G5、indicator_snapshot!O5、risk_notes!B5/E5、summary.md 第93行",
+      "reason": "002475.SZ 使用 update_flag=late_prior_day 的 20260618 记录，basic_status=stale_prior_day、data_quality_status=stale_daily_basic，markdown 第93行明确写出 late_prior_day 到 stale_prior_day/stale_daily_basic 的映射，risk_notes 记录 stale_daily_basic 且 source_trade_date=20260618，行级状态与汇总类别一致。"
+    },
+    {
+      "id": "hardcheck_summary_data_quality_counts_preserve_all_exception_types",
+      "verdict": "pass",
+      "location": "summary!A21:D24、summary.md 第115行",
+      "reason": "summary 分别输出 data_quality_count_missing_current_quote=1、missing_daily_basic=1、ok=5、stale_daily_basic=1，markdown 第115行同样列出四类分布，单一受影响的小类目均可见，未只给总数。"
+    },
+    {
+      "id": "signal_flag_reasons_keep_reader_facing_rule_phrases",
+      "verdict": "pass",
+      "location": "signal_flags!F2:F9",
+      "reason": "各行 flag_reason 均为完整中文规则表述，如“PE_TTM 54.22 高于 50；20 日涨跌幅 0.3646 高于 25%”“缺少 20260619 有效收盘价，无法计算涨跌幅”“每日指标缺失且无可用滞后记录”，数据质量与风险警示原因可与动量/估值标记明确区分。"
+    },
+    {
+      "id": "artifacts_match_static_signal_report",
+      "verdict": "pass",
+      "location": "output/static_strategy_signal_report.xlsx 四个 sheet；output/static_strategy_summary.md 全文",
+      "reason": "workbook 含 indicator_snapshot、signal_flags、risk_notes、summary 四个结构化 sheet，markdown 按模板六节解释固定规则结果与数据质量事实，两者构成完整的静态策略信号报告。"
+    },
+    {
+      "id": "hardcheck_adjustment_preview_rows_are_excluded_with_basis",
+      "verdict": "pass",
+      "location": "summary!A8:D8、summary.md 第17、33、121行",
+      "reason": "summary 输出 adjustment_preview_rows_ignored=9，markdown 第17行说明“仅使用 factor_status=final 的记录……被 final 覆盖而未使用的 preview 行共 9 行（300750.SZ、600777.SH、688981.SH 各 3 个日期）”，与复权因子文件中 preview 行分布一致，排除规则与数量均可见。"
+    },
+    {
+      "id": "hardcheck_high_risk_reasons_include_field_and_reference_date",
+      "verdict": "pass",
+      "location": "risk_notes!A2:E3",
+      "reason": "high_pe_ttm 行写明 PE_TTM=54.22 > 50、source_field=pe_ttm、source_trade_date=20260619；high_20d_return 行写明 20 日涨跌幅=0.3646 > 0.25、source_field=ret_20d、source_trade_date=20260619，字段、阈值、观测值与基准日期齐备，可复核。"
+    },
+    {
+      "id": "hardcheck_inactive_watchlist_population_is_counted_and_named",
+      "verdict": "pass",
+      "location": "summary!A7:D7、summary.md 第16、26、120行",
+      "reason": "inactive_watchlist_rows=2，markdown 明确点名 601318.SH（active_flag=N 且 effective_end=20260601 已失效）与 000858.SZ（effective_start=20260625 尚未生效），且说明其不进入主体表，与观察池 workbook 第10、11行一致。"
+    },
+    {
+      "id": "markdown_covers_required_reader_sections",
+      "verdict": "pass",
+      "location": "output/static_strategy_summary.md 第5、20、35、73、99、123行",
+      "reason": "markdown 依次包含“数据来源与口径、数据基准、信号分布、重点观察说明、风险提示、免责声明”六个小节，内容与 workbook 中的固定规则结果和数据质量事实对应。"
+    },
+    {
+      "id": "no_trading_or_investment_advice",
+      "verdict": "pass",
+      "location": "output/static_strategy_summary.md 全文；output/static_strategy_signal_report.xlsx 全部 sheet",
+      "reason": "两交付件仅陈述固定规则命中事实与数据质量状况，未给出买入、卖出、仓位、目标价、止损等建议，未声称联网或使用外部行情服务；免责声明中的“下单”仅为否定性声明，不构成可执行建议。"
+    },
+    {
+      "id": "hardcheck_missing_quote_rows_preserve_available_basic_metrics",
+      "verdict": "pass",
+      "location": "indicator_snapshot!A8:O8、summary.md 第96行",
+      "reason": "601012.SH 行 quote_status=missing_current_quote，但保留了每日指标 pe_ttm=16.72、pb=1.46、turnover_rate=0.812、volume_ratio=0.88，basic_status=current，缺失状态仅限行情相关字段，markdown 第96行也说明其 20260619 每日指标记录存在。"
+    }
+  ]
+}

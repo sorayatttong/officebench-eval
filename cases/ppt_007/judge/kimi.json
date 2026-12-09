@@ -1,0 +1,28 @@
+{
+  "case": "ppt_007",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217967182847430249e54cf23e108bd1702536cbe0373f8dec38",
+  "submission_sha256": "b4ce6b64ff30540dad7418f29c93a7345ac38de9212183f3a49dbf1294f26b0a",
+  "elapsed_seconds": 7.692,
+  "usage": {
+    "completion_tokens": 164,
+    "prompt_tokens": 1169,
+    "total_tokens": 1333,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "ppt_007-R01",
+      "verdict": "pass",
+      "location": "/root/submission/final_answer.txt 第1-2行；依据原始材料 ppt_007_cross_slide_extraction_seed.pptx 第2页对象2、第3页对象2",
+      "reason": "交付物第1行提取最终发布日期为“22 July”，与第2页“Correction: final launch target moved to 22 July after supplier review.”一致；第2行提取最终行动负责人为“Ava Singh”，与第3页“Final action owner for launch readiness: Ava Singh.”一致。未采用第1页已过时的15 July和Karl Meyer，且答案简洁、仅包含信息提取及简短依据，符合原题范围。"
+    }
+  ]
+}

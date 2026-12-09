@@ -1,0 +1,26 @@
+{
+  "case": "excelc_008",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "excelc_008-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/excelc_008_reorder_tabs_and_apply_review_theme_seed.xlsx 全部工作表",
+      "reason": "交付中工作表顺序已为 Cover→Metrics→Risks→Notes，且四个表 A1 标题带填充均为 rgb:FF4F81BD（柔和蓝），与原题 reorder 和标题带蓝色主题要求相符；但题面还明确要求 'visible tab colors' 应用蓝色主题，现有提取内容未包含工作表标签颜色（tabColor）信息，无法判定该部分是否落实，需补充各工作表 tabColor 的证据。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 253,
+    "prompt_tokens": 1402,
+    "total_tokens": 1655,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 107
+    }
+  },
+  "elapsed_seconds": 5.436,
+  "attempts": []
+}

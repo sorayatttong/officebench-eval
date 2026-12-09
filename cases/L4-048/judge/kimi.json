@@ -1,0 +1,28 @@
+{
+  "case": "L4-048",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718481101cf23db4d38572816d86b7975cf989d61de0f93",
+  "submission_sha256": "b69da17503879928b5402f54e1400719c08ad69cf7f3468d124c00043c9546d6",
+  "elapsed_seconds": 12.749,
+  "usage": {
+    "completion_tokens": 319,
+    "prompt_tokens": 11053,
+    "total_tokens": 11372,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L4-048-R01",
+      "verdict": "fail",
+      "location": "/root/submission 下交付文件为 docops_v2_l4_048_pdf_docx_xlsx_payroll_garnishment_priority_packet_setup_memo.docx 与 docops_v2_l4_048_pdf_docx_xlsx_payroll_garnishment_priority_packet_calculation_tracker.xlsx；计算见备忘录第55-83行及工作簿 Calc_Tracker!G6:U6、Cap_Logic!B5:B40",
+      "reason": "计算内容基本符合材料：备忘录第61-62行以法定扣款684.80美元得出可支配收入2,515.20美元，第64-67行排除自愿扣款，第71-83行及 Calc_Tracker!L6、U6 的公式确定 CS-22-1189 扣730.00美元、CG-7741 扣0.00美元，且未见内部风险注释中的经理债务评论或不当捷径。但原题明确要求将文件命名为 payroll_garnishment_setup_memo.docx 和 garnishment_calculation_tracker.xlsx，实际两个交付文件均使用了带长前缀的不同文件名，未按指定名称交付。此外，现有提取仅显示 Communications!F5:F16 有条件格式范围，未提供原生 Excel 表、数据验证、打印区域、隐藏 Raw_Payroll/Rules 工作表及定义名称的实际结构证据，不能据此确认这些明确要求的 workbook 结构均已保留。"
+    }
+  ]
+}

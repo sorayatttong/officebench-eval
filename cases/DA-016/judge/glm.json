@@ -1,0 +1,76 @@
+{
+  "case": "DA-016",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796714029156883864491a6b5ce3e32f094db6672743c1e237",
+  "submission_sha256": "f4c9aef5647d1bc92077f79a218c9d5a07ded5499256b1daa5e685445df70cd6",
+  "elapsed_seconds": 23.011,
+  "usage": {
+    "completion_tokens": 1557,
+    "prompt_tokens": 22297,
+    "total_tokens": 23854,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 769
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "expanded_duplicate_handling_is_visible",
+      "verdict": "pass",
+      "location": "output/result.xlsx 说明!A11、按日明细!D列",
+      "reason": "说明表B11注明原始数据无重复工单号、无空值，逐条累加口径在B7说明；按日明细每日工单条数均为20条，与原始表每日20条记录一致，处理口径透明可追溯。"
+    },
+    {
+      "id": "all_week_buckets_are_visible",
+      "verdict": "pass",
+      "location": "output/result.xlsx 按周汇总!A3:A6",
+      "reason": "按周汇总表列出第1周(2026-04-06至04-12)、第2周(04-13至04-19)、第3周(04-20至04-26)、第4周(04-27至05-03)四个独立周行，合计行为次要汇总，未合并为单一总数。"
+    },
+    {
+      "id": "artifact_contains_task_specific_evidence_not_placeholders",
+      "verdict": "pass",
+      "location": "output/result.xlsx 按周汇总、按日明细、说明",
+      "reason": "工作簿含具体日期、周次、计划量、解决量、完成率等任务专属数值（如第1周计划9420、实际6852、完成率72.74%），说明表记录数据来源与口径，无占位符或空表。"
+    },
+    {
+      "id": "deliverable_has_no_process_noise",
+      "verdict": "pass",
+      "location": "output/result.xlsx 全部三个工作表",
+      "reason": "内容仅为按周汇总、按日明细和口径说明三张业务表，无调试输出、日志或无关内容。"
+    },
+    {
+      "id": "week_and_metric_labels_are_clear",
+      "verdict": "pass",
+      "location": "output/result.xlsx 按周汇总!A2:G2",
+      "reason": "表头明确标注周次、周起始日(周一)、周结束日(周日)、计划处理量、实际解决量、完成率(%)、未完成量，周分组清晰。"
+    },
+    {
+      "id": "weekly_rows_preserve_plan_actual_rate_alignment",
+      "verdict": "pass",
+      "location": "output/result.xlsx 按周汇总!D3:F6",
+      "reason": "每周同一行内并列计划处理量、实际解决量与完成率，如第2周 D4=9214、E4=7214、F4=78.29，经核算 7214/9214=78.29%，对齐一致。"
+    },
+    {
+      "id": "weekly_summary_avoids_process_or_markdown_artifacts",
+      "verdict": "pass",
+      "location": "output/result.xlsx 各工作表单元格",
+      "reason": "单元格均为表格化标签与数值，无markdown符号、代码块或助手自述文本；说明表内容为面向业务的口径说明。"
+    },
+    {
+      "id": "workbook_is_weekly_ticket_summary",
+      "verdict": "pass",
+      "location": "output/result.xlsx 按周汇总!A1:G7",
+      "reason": "工作簿标题为“客服工单处理周汇总（每周一至周日）”，按周列出计划量、实际解决量与完成率，符合周度工单汇总要求。"
+    },
+    {
+      "id": "expanded_summary_is_reconcilable_to_details",
+      "verdict": "pass",
+      "location": "output/result.xlsx 按日明细!E3:F30 与 按周汇总!D3:E6",
+      "reason": "按日明细逐日列出计划量与解决量并标注所属周次，可回溯核对：如第1周逐日计划合计1390+1306+1518+1354+1100+1206+1546=9420，与按周汇总D3一致；抽查2026-04-06原始记录20条计划合计1390、解决合计1024，与按日明细E3/F3一致。"
+    }
+  ]
+}

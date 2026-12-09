@@ -1,0 +1,142 @@
+{
+ "case": "WS-120",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "0217967160091410ee260dfd2a9fd54be3b56f3e8884a832a875a",
+ "submission_sha256": "656e8272de95d0147cf581d927e53f921a6e5fe03d919fff855d202b55bcf6a8",
+ "elapsed_seconds": 38.107,
+ "usage": {
+  "completion_tokens": 1541,
+  "prompt_tokens": 7680,
+  "total_tokens": 9221,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-120-J01",
+   "verdict": "pass",
+   "location": "ScreenShot_summary.md 第21-33行文件清单速查表及第41-105行分组详解",
+   "reason": "题面要求总结辨析7张截图；文档第二、三节逐张描述了全部7个文件（200308_169、210325_653、212541_898、132145_115、132212_248、132218_499、132225_683），覆盖完整。"
+  },
+  {
+   "id": "WS-120-J02",
+   "verdict": "pass",
+   "location": "ScreenShot_summary.md 第41行组A、第77行组B、第95-105行B-3",
+   "reason": "文档将截图分为组A（智能体框架架构图，第41行）、组B（文献+环境，第77行），其中B-3为开发环境（VS Code/download_arxiv.py）、B-1/B-2为CL-Bench论文、B-4为浏览器环境，与评分点的三组划分（架构设计、CL-Bench论文、开发环境）对应。"
+  },
+  {
+   "id": "WS-120-J03",
+   "verdict": "pass",
+   "location": "ScreenShot_summary.md 第62-63行 A-3框架图v2描述",
+   "reason": "明确列出五层：INPUT & ROUTING LAYER / TASK DISTRIBUTION LAYER / AGENT PARADIGM LAYER / OPERATION AGENT LAYER / VLM / LLM API LAYER，与评分点要求的五个层级完全一致。"
+  },
+  {
+   "id": "WS-120-J04",
+   "verdict": "pass",
+   "location": "ScreenShot_summary.md 第56行",
+   "reason": "A-2描述中列出三类任务：Question Answering、Spreadsheet Manipulation、Data Visualization，与评分点一致。"
+  },
+  {
+   "id": "WS-120-J05",
+   "verdict": "pass",
+   "location": "ScreenShot_summary.md 第57-60行",
+   "reason": "明确对比两种智能体范式：Planning-Then-Execution（PLAN→EXECUTE→DONE）与Reflection-Then-Action（含反馈箭头闭环），并指出A-1是其图元。"
+  },
+  {
+   "id": "WS-120-J06",
+   "verdict": "pass",
+   "location": "ScreenShot_summary.md 第45-51行 A-1描述及第115-116行关联辨析第1条",
+   "reason": "第116行明确说明A-1（210325_653对应文件200308_169）是PLAN/EXECUTE/DONE图元的'单独导出（或放大截取）'，且第58行指出它是Planning-Then-Execution范式的图元，符合评分点。"
+  },
+  {
+   "id": "WS-120-J07",
+   "verdict": "pass",
+   "location": "ScreenShot_summary.md 第71行两版差异表及第60行",
+   "reason": "明确写出OPERATION AGENT层为'Planning / Execution / Code三个并列体'，第60行还提及Planning Agent、Execution Agent、Code Agent三个角色。"
+  },
+  {
+   "id": "WS-120-J08",
+   "verdict": "pass",
+   "location": "ScreenShot_summary.md 第82行 B-1描述",
+   "reason": "明确写出《CL-bench: A Benchmark for Context Learning》，arXiv:2602.03587v1 [cs.CL]，与评分点的论文标题一致。"
+  },
+  {
+   "id": "WS-120-J09",
+   "verdict": "pass",
+   "location": "ScreenShot_summary.md 第86行",
+   "reason": "明确记录'10个前沿模型平均仅解出17.2%，最好的GPT-5.1也只有23.7%'，与评分点数值一致。"
+  },
+  {
+   "id": "WS-120-J10",
+   "verdict": "pass",
+   "location": "ScreenShot_summary.md 第85行",
+   "reason": "明确记录'500个复杂上下文、1,899个任务、31,607条验证rubric'，与评分点数值一致。"
+  },
+  {
+   "id": "WS-120-J11",
+   "verdict": "pass",
+   "location": "ScreenShot_summary.md 第90行 B-2描述",
+   "reason": "明确写出'上下文按人类真实遇到的场景及其学习方式分为4大类、18子类'，与评分点一致。"
+  },
+  {
+   "id": "WS-120-J12",
+   "verdict": "pass",
+   "location": "ScreenShot_summary.md 第91行 Category 1描述",
+   "reason": "明确列出Category 1 Domain Knowledge Reasoning的7个子类，包含finance、healthcare、humanities等，与评分点一致。"
+  },
+  {
+   "id": "WS-120-J13",
+   "verdict": "fail",
+   "location": "ScreenShot_summary.md 第92行 Category 2描述、第93行饼图数据",
+   "reason": "第92行写Category 2 Rule System Application分为'新游戏机制、数学形式化、编程语法、技术标准'5个子类，未包含legal regulations/legal类子项；legal advisory被归入第91行的Category 1，评分点中'legal regulations'子类别缺失。"
+  },
+  {
+   "id": "WS-120-J14",
+   "verdict": "pass",
+   "location": "ScreenShot_summary.md 第83行 B-1作者信息",
+   "reason": "明确写出作者单位为'Hunyuan Team, Tencent + 复旦大学'，与评分点一致。"
+  },
+  {
+   "id": "WS-120-J15",
+   "verdict": "fail",
+   "location": "ScreenShot_summary.md 第105行 B-4描述",
+   "reason": "评分点要求确认用户为'周煊赫'，但文档写的是'对方周煜赫'（本机账号为hy），名称与评分点要求不符。"
+  },
+  {
+   "id": "WS-120-J16",
+   "verdict": "pass",
+   "location": "ScreenShot_summary.md 第95-97行 B-3描述",
+   "reason": "明确写出终端执行'python download_arxiv.py'，正确识别为download_arxiv.py，与评分点一致。"
+  },
+  {
+   "id": "WS-120-J17",
+   "verdict": "fail",
+   "location": "ScreenShot_summary.md 第97行 B-3描述",
+   "reason": "评分点要求记录为'已下载3972篇，失败221篇'，但文档写的是'已下载：3072篇／失败记录：221篇'，下载数量与评分点不符。"
+  },
+  {
+   "id": "WS-120-J20",
+   "verdict": "pass",
+   "location": "ScreenShot_summary.md 第10-15行总体结论表、第142-150行时间线",
+   "reason": "明确写出'7张图'分为两批：A批2026-01-10共3张、B批2026-02-07共4张，统计正确。"
+  },
+  {
+   "id": "WS-120-J21",
+   "verdict": "pass",
+   "location": "ScreenShot_summary.md 全文（第1行标题、第12-16行表格、第39行起分段）",
+   "reason": "文档为markdown格式，含#级标题、多个markdown表格（第12-16、25-33、67-73行）、分段小节与代码块，格式规范。"
+  },
+  {
+   "id": "WS-120-J22",
+   "verdict": "pass",
+   "location": "ScreenShot_summary.md 第17行总体结论、第129-133行关联辨析第5-6条",
+   "reason": "第17行概括'1月在做框架怎么画，2月在读基准怎么评、语料怎么攒'，第133行总结'框架、环境、基准是同一条研究链的三段'，整体归纳为大语言模型/AI Agent研究方向，符合评分点。"
+  }
+ ]
+}

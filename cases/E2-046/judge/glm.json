@@ -1,0 +1,28 @@
+{
+  "case": "E2-046",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718321923b2e00d42ccf2abcf2b94e8538c7e03c09e883c",
+  "submission_sha256": "981750925ecbe9b05222c0dabd25c627de470478e10904168eada25736cd6aac",
+  "elapsed_seconds": 3.248,
+  "usage": {
+    "completion_tokens": 80,
+    "prompt_tokens": 777,
+    "total_tokens": 857,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-046-R01",
+      "verdict": "pass",
+      "location": "edited.docx 第1行（正文第1个段落）",
+      "reason": "标题已由'Energy Use Planning Note'改为'Annual Energy Use Planning Note'，其余段落（第2-11行）与原件逐字一致，替换完整且未改动保留内容。"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "case": "E2-007",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217967182372920730b6660d857180baac0c56a1cd6448f1d963",
+  "submission_sha256": "314eeda9ab45e6eab4ecad4e7489be8986e473e186b76c78644ef64d36a1aac5",
+  "elapsed_seconds": 5.628,
+  "usage": {
+    "completion_tokens": 225,
+    "prompt_tokens": 2701,
+    "total_tokens": 2926,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-007-R01",
+      "verdict": "pass",
+      "location": "edited.xlsx：Data!A2:H2（重点 F2、G2）；并对照 Data!A3:H11、Summary!B2/B4 与 input.xlsx 同位置",
+      "reason": "题面要求仅将订单 SO-101 的 Price 更新为 105，并保留 revenue 公式及货币格式。交付件 Data!A2 仍为 SO-101，Data!F2 已由原件的 100 正确改为 105；Data!G2 仍保留公式 =E2*F2，且交付件数字格式清单显示 F2、G2 均为 ¥#,##0.00。Data!A3:H11 各非目标订单记录与原件一致，Summary!B2 仍为 =SUM(Data!G2:G11)、Summary!B4 仍为 =Data!G2/Assumptions!B3，未见原有关联或非目标数据被改变。"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "case": "excel_011",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217967182357591bf4585e48db892caa0c2994c3199374e13223",
+  "submission_sha256": "f16947cd8226497dd01d477b1f5d35e8a48e19f38248a65deda3d74ab25442a3",
+  "elapsed_seconds": 14.474,
+  "usage": {
+    "completion_tokens": 264,
+    "prompt_tokens": 1957,
+    "total_tokens": 2221,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "excel_011-R01",
+      "verdict": "evidence_error",
+      "location": "交付文件 /root/submission/excel_011_theme_transfer_seed.xlsx：Pipeline、Risks、Staffing 的 A1:C1 与 A3:C3；工作表标签颜色及文件保存状态未在提取材料中呈现",
+      "reason": "题面明确要求“Apply a muted navy-and-steel visual theme across all visible sheets ... including section headers and tab colors, while keeping the workbook content unchanged”，并要求另存为 /root/submission/excel_011_theme_transfer_seed.xlsx。交付提取显示三张工作表的单元格文本与原始材料一致，且各表 A3:C3 均统一为 FF2E4A66、A1:C1 均统一为 FFE8EDF1，可支持跨表标题配色一致；但材料没有任何工作表 tabColor 信息，无法确认“tab colors”这一明确要求是否落实，也未提供源文件未被原地修改及输出确为有效 .xlsx 的验证信息。因此现有证据不足以判定整个评分点通过或失败，需补充三张工作表的标签颜色、工作簿可见表范围及文件保存/源文件未改动检查结果。"
+    }
+  ]
+}

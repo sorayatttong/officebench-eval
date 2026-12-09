@@ -1,0 +1,28 @@
+{
+  "case": "pptc_001",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718334554e9364cfcb645e8222cc1f22dec5fb73685a8f4",
+  "submission_sha256": "c40b93c615296690c37aeb4297c51057ff8329006bcf65dd96ff1a1f3f6b197c",
+  "elapsed_seconds": 4.144,
+  "usage": {
+    "completion_tokens": 205,
+    "prompt_tokens": 1498,
+    "total_tokens": 1703,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 66
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pptc_001-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/pptc_001_retheme_restyle_and_realign_seed.pptx 全部3页",
+      "reason": "题面要求统一navy主题、标题与正文样式一致、第2页三张卡片水平对齐等距。交付件文本内容与原文一致且新增了空对象（可能是背景/装饰形状），显式RGB为空可能表示改用主题色，但提取内容不含主题色定义、字体样式和形状位置坐标，无法核实navy主题、样式一致性及卡片对齐是否落实，证据不足。"
+    }
+  ]
+}

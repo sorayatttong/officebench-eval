@@ -1,0 +1,13 @@
+{
+  "role": "candidate",
+  "rubrics": [
+    {
+      "id": "ppt_008-J01",
+      "evidence": "源 PPT Draft bullets 文本框；交付其中三条改写",
+      "pass": "维持三个原意：文件还需纠正、修正件今天或尽快给、再延误才升级给指导组或管理层。语气专业，不把尚未发生的升级写成已发生。",
+      "fail": "把条件性升级写成已经升级或无需升级；仅提到 leadership 仍不通过。",
+      "instructions": "Rewrite the three draft bullets so they sound professional and executive-appropriate while preserving the underlying message slots: paperwork/files still need correction; corrected files/materials are needed today or promptly; and another delay would require escalation to the steering team or leadership."
+    }
+  ],
+  "excluded_workspace_process_points": false
+}

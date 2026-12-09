@@ -1,0 +1,18 @@
+{
+  "id": "excel_012",
+  "group": "docops",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/excel_012_archive_sheet_delete_seed.xlsx": "64b0e84edde3b5d9aefe7d89729d401d19bbb7b8ac72b5ec917355075c1c3000"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 1,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 3.951
+}

@@ -1,0 +1,28 @@
+{
+  "case": "E2-042",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967185232144ec3e2d763ce0a518bca21e33c72fe68f44ab8",
+  "submission_sha256": "f975d96be5d19097e778d42ff638353bb9caccd954e68ea4de1e8d138f6fdd7a",
+  "elapsed_seconds": 2.312,
+  "usage": {
+    "completion_tokens": 96,
+    "prompt_tokens": 813,
+    "total_tokens": 909,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-042-R01",
+      "verdict": "pass",
+      "location": "edited.docx 第9行表头（第1张表第1行第2列）",
+      "reason": "表头已由 'Current status' 改为 'Approval status'，其余表头、备忘录文字（第1-8行）及数据行（第10-12行）与原件完全一致，未改动数据行。"
+    }
+  ]
+}

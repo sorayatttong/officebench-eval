@@ -1,0 +1,28 @@
+{
+  "case": "ppt_001",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "02179671850246578a74243d99c3298b2ec93aa83bab7a0c5bb78",
+  "submission_sha256": "956ec8e15a2516e18e00049c261028545ac27d1b8942d315c06634ae97fb900e",
+  "elapsed_seconds": 2.675,
+  "usage": {
+    "completion_tokens": 134,
+    "prompt_tokens": 1533,
+    "total_tokens": 1667,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "ppt_001-R01",
+      "verdict": "pass",
+      "location": "/root/submission/ppt_001_generate_risk_points_seed.pptx 第2页 对象2",
+      "reason": "第2页对象2已替换占位符TODO，生成三条简洁风险要点（Schedule/Approvals/Safety），内容均源自第1页的Context与Numbers信息（5天延误、停机窗口两次变更、供应商文件、2个变更单、财务审批、1店泄漏风险）；第1页内容未改动，格式仍为.pptx，符合仅对第2页做内容生成的范围要求。"
+    }
+  ]
+}

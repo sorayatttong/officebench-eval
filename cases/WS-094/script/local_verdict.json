@@ -1,0 +1,28 @@
+{
+  "status": "fail",
+  "checks": [
+    {
+      "rule": "S01",
+      "source": "部门职责管理10.txt 第六、七章标题",
+      "evidence": "部门职责管理手册.doc 采购部",
+      "expected": 6,
+      "actual": [
+        6,
+        8
+      ],
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "部门职责管理10.txt 第六、七章标题",
+      "evidence": "部门职责管理手册.doc 质量部",
+      "expected": 7,
+      "actual": [
+        7,
+        9
+      ],
+      "verdict": "fail"
+    }
+  ],
+  "detail": null
+}

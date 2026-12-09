@@ -1,0 +1,28 @@
+{
+  "case": "E2-050",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718328791ba9f922dd9222ae26d697747c3d02688d9c47c",
+  "submission_sha256": "b91bdf4994b4cbc13e37a06eac4003704469496f8d750ed6f436fb42a0300815",
+  "elapsed_seconds": 5.792,
+  "usage": {
+    "completion_tokens": 186,
+    "prompt_tokens": 770,
+    "total_tokens": 956,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-050-R01",
+      "verdict": "pass",
+      "location": "input.docx 正文第 8 段 ↔ edited.docx 正文第 8 段（Action 段落，Owner: Policy editor. Next step: ...）；并核对 edited.docx 第 1–12 行",
+      "reason": "题面要求在 Action 段落将“circulate the draft”替换为“circulate the revised definitions”，并保持已批准定义及其他文字不变。edited.docx 第 8 段已为“Owner: Policy editor. Next step: circulate the revised definitions to service leads for comments.”，替换完整且未残留旧行动文字；第 9–12 行定义表及第 1–7 行其余文字与 input.docx 一致。现有文本证据未发现非目标内容改动。"
+    }
+  ]
+}

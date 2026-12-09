@@ -1,0 +1,20 @@
+{
+  "id": "WS-013",
+  "group": "workspace",
+  "scene": "智能写作",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "看图猜词_成语_.pptx": "dabf212127fa501a7bfe44f8a6adcc3979099cdf9cdd1a5514ec04b74966bbe3",
+    "看图猜词_动物_.pptx": "2640abe988261ab27d6081999d56f20ed5abac089123943458cf17c5f798ccc8",
+    "看图猜词_日常物品与动作_.pptx": "1b621e0b8072a87cd2765e29462593f4947875dc2666afff6084ed8ac85687ca"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked",
+  "passed": 28,
+  "checks": 28,
+  "detail": null,
+  "elapsed_seconds": 0.233
+}

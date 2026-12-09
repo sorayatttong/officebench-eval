@@ -1,0 +1,18 @@
+{
+  "id": "pptc_003",
+  "group": "docops",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/pptc_003_delay_conflict_reason_and_emphasize_seed.pptx": "7f217ab167e9859f2e04be91fa864bd92199460097efd51a0ca4782837e6248e"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 1,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 3.054
+}

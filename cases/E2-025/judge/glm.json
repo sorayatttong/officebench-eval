@@ -1,0 +1,28 @@
+{
+  "case": "E2-025",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "02179671827996701548d0716afcf311b492a4b580ebb4685a0d0",
+  "submission_sha256": "20c79c56a97aa5514c31c465f44fe5ffacfb2fcce83e3cb497f136ad8124b33f",
+  "elapsed_seconds": 1.878,
+  "usage": {
+    "completion_tokens": 83,
+    "prompt_tokens": 2102,
+    "total_tokens": 2185,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-025-R01",
+      "verdict": "pass",
+      "location": "edited.pptx 第5页 对象4",
+      "reason": "第5页对象4已由「2  Accelerate hiring」改为「2  Accelerate support hiring」，位置（对象4）不变，其余行动项（对象3、对象5）及其他内容均与原件一致。"
+    }
+  ]
+}

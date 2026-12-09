@@ -1,0 +1,28 @@
+{
+  "case": "word_004",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967182986463ae70deb993b0580bab03c74c65afc7c66fb13",
+  "submission_sha256": "e5ad8ee514c1edae14e3863410e89fb4c222801e4aef3fd1a228144b2b48f6b6",
+  "elapsed_seconds": 6.114,
+  "usage": {
+    "completion_tokens": 245,
+    "prompt_tokens": 1387,
+    "total_tokens": 1632,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 76
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "word_004-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/word_004_transcript_style_consistency_seed.docx 全文（第1–12行）",
+      "reason": "题面要求统一标题外观与正文格式（含段落缩进/间距及 run 级样式）。文本提取仅显示文字内容：章节标签已统一为 'Session 1/2/3/4'、'Wrap-Up'，正文文字与原文一致，但提取结果不包含字体、字号、加粗、缩进、段间距等样式信息，无法判定标题与正文的 run 级和段落级样式是否真正统一。需补充文档样式/段落格式（如 styles.xml、pPr/rPr）证据方可判定。"
+    }
+  ]
+}

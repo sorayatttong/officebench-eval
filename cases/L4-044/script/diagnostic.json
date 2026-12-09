@@ -1,0 +1,18 @@
+{
+  "id": "L4-044",
+  "group": "docops",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/docops_v2_l4_044_excel_vendor_onboarding_tracker_from_policy_pack_output.xlsx": "08457c765ae3ae7c2acea9f5a0c6e9ff40bc3637a6f933ffde9eee1cda83a1fc"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 1,
+  "checks": 1,
+  "detail": "原版验证器 5 个测试入口；其中断言可能多条，遇首条失败即停止该入口。",
+  "elapsed_seconds": 3.618
+}

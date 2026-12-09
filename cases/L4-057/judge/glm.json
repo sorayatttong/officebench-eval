@@ -1,0 +1,28 @@
+{
+  "case": "L4-057",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967184197444d75fdb53d3f925b15dbd3d601375baae40a45",
+  "submission_sha256": "ad034dbbef4eeb27cdc3f68aed34696710ec705f922d8c29cf9abf84517b69cb",
+  "elapsed_seconds": 5.523,
+  "usage": {
+    "completion_tokens": 333,
+    "prompt_tokens": 2925,
+    "total_tokens": 3258,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 87
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L4-057-R01",
+      "verdict": "fail",
+      "location": "/root/submission/docops_v2_l4_057_ppt_pdf_museum_wall_label_print_proof_deck.pptx 与 /root/submission/docops_v2_l4_057_ppt_pdf_museum_wall_label_print_proof_packet.pdf",
+      "reason": "题面明确要求输出文件名为 docops_v2_l4_057_ppt_pdf_museum_wall_label_print_proof_input.pptx 和 museum_wall_label_print_proof.pdf，但交付文件名为 _deck.pptx 与 _packet.pdf，与指定文件名不符。此外，内容层面基本达标：PPTX 第2-4页仅含 OBJ-104/118/126 三个公开对象，无 OBJ-133，第5页保留 'Reference Grid — Locked' 参考网格页，配色使用 2F2F2F/2A9D8F/F7F1E1；PDF 为封面加三页公开对象。但 PDF 'rebuilt bookmarks'（重建书签）在提取内容中无任何证据，无法确认；且文件名不符已构成明确要求遗漏。"
+    }
+  ]
+}

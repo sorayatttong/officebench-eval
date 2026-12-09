@@ -1,0 +1,26 @@
+{
+  "case": "L3-011",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "items": [
+    {
+      "id": "L3-011-R01",
+      "verdict": "evidence_error",
+      "location": "交付文件 /root/submission/docops_v2_l3_011_xlsx_service_recovery_closeout_output.xlsx 的 Dashboard、Release Queue、Exception Review、Customer Notices、Raw Intake、SLA Policy、Owner Map、Part Catalog、Technician Roster、Scratch Notes、Archive 全部已提取内容；其中 Release Queue 条件格式范围列为 A2:T10、G2:G10",
+      "reason": "题面要求完成整套发布流程，包括替换旧 Dashboard、新建三个派生表、保留源查找表、从 Raw Intake 填充九行、计算优先级/负责人/SLA/账龄/ breach/配件成本、生成升级原因和客户通知、抑制内部说明、修复 Dashboard 公式，以及原生 Excel 表、状态验证、冻结表头、标记行、发布排序和隐藏指定工作表。已提取内容能证明主要业务数据与公式大体落实：Dashboard!B2 为固定复核时间，B6:B11 使用 Release Queue 公式；Release Queue!A2:T10 含九张工单及 Priority 至 Ready To Publish 列，N2:N10 公式按关闭时间或 Dashboard!$B$2 计算账龄；Exception Review!A2:N6 包含 breach、等件或敏感说明行；Customer Notices!A2:H6 仅含五个 Ready To Publish=Yes 的开放行，未含 TCK-1003，通知文本未出现其 Do not publish 内容；Raw Intake、SLA Policy、Owner Map、Part Catalog、Technician Roster 的已列值与原材料一致，工作表列举中也没有 Legacy Dashboard。可是题面第18至20步明确要求的原生表对象及范围、Release Queue!G2:G10 状态数据验证、冻结窗格、条件格式具体规则、工作表可见性和实际排列顺序均未在提取结果中给出；Release Queue 虽列出 A2:T10、G2:G10 条件格式范围，但没有规则或公式，无法确认是否确实高亮 flagged rows。仅凭这些提取内容不能判定完整长流程全部合格，需补充工作簿表对象、数据验证、freeze_panes、条件格式规则、sheet_state 和 sheet order 的检查结果。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 499,
+    "prompt_tokens": 10374,
+    "total_tokens": 10873,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "elapsed_seconds": 17.953,
+  "attempts": []
+}

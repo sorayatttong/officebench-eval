@@ -1,0 +1,19 @@
+{
+  "id": "DW-005",
+  "scene": "智能写作",
+  "input_hashes": {
+    "input/prd_community_ops_console.md": "4e82f9a8333bf8f29ba491f6e6069ca1270ebc19a8dc37e6dac030ae3271455f",
+    "input/system_design_community_ops_console.md": "16f2722ce0b62f230b0f3fa92419e30af83a748e461e49043d9d32617fb99578"
+  },
+  "answer_hashes": {
+    "implementation_task_breakdown.md": "5b568e480b69c37f3464082f472a215967a26269a6eb5903700def96e77274fd"
+  },
+  "rubric_count": 11,
+  "rubric_sha256": "b25ef9135bc7e3ef001a39d4299b6ca23dd29b3633fe709c369f3836dcfcea19",
+  "payload_chars": 85018,
+  "clipped_inputs": [],
+  "clipped_outputs": [],
+  "unreadable_inputs": [],
+  "unreadable_outputs": [],
+  "missing_outputs": []
+}

@@ -1,0 +1,30 @@
+{
+ "rule": {
+  "id": "L3-024-V3-C01",
+  "question": "Communications Cadence 表中受众是否与正确的频率、渠道和负责人成对出现？",
+  "artifact_refs": "输出 PPT 第7页 Communications Cadence 表格各行。",
+  "pass": "Families 行为 Every 30 minutes / Patient Experience，Regional partners 为 Hourly / Liaison Officer，其余行与源材料一致。",
+  "fail": "任一行的频率或负责人与受众错配，例如 Families 行负责人写成 Facilities，或频率被换成其他受众的值。"
+ },
+ "script_boundary": "脚本只查 Families、Every 30 minutes、Hourly 等词在整表出现；本点检查同一行内的受众—频率—负责人配对。",
+ "git_revision": "ccf7a751bc5c8a69c1cdd0400125d53455b33be3",
+ "scope_quote": "# Task\n\nThis task is part of a regenerated L3 single-document workflow set.\n\n## Inputs\n\n- Source presentation: `/root/docops_v2_l3_024_pptx_hospital_evacuation_public_briefing_input.pptx`\n- Original benchmark seed description: `/root/original_task_description.txt`\n\n## Goal\n\nPrepare a clean public briefing deck from a messy internal hospital evacuation exercise presentation.\n\n## Single-Presentation Workflow Instruction\n\nRevise the source presentation into a polished public exercise briefing deck.",
+ "expected_script": {
+  "original": "pass",
+  "correct": "pass",
+  "semantic_mutant": "pass"
+ },
+ "expected_judge": {
+  "correct": "pass",
+  "semantic_mutant": "fail"
+ },
+ "actor": "deepseek-v4-1-flash-261017",
+ "provenance": {
+  "workbuddy_ark_runs/remaining376-dec06/L3-024/run.json": "145590bd228d20f19f6b95c8d52eb7cd79555ff89b4dbeaedf2d3f688aaa7a4b",
+  "workbuddy_ark_runs/remaining376-dec06/L3-024/mount.json": "ce731470e9b1dbf80811bdd60b21f25d0a0cfd61132cae5afbd94f05e261a222",
+  "workbuddy_ark_runs/remaining376-dec06/L3-024/submitted_prompt.txt": "b7d6a58d56b0bbc1b97e6c8fb7f0b52d99eccfa7bb7c5e74d1c7ed2321d286f9",
+  "workbuddy_ark_runs/remaining376-dec06/L3-024/delta/submission/docops_v2_l3_024_pptx_hospital_evacuation_public_briefing_output.pptx": "c704b47854a9a9f1e3d83ad982af5af74f31f20c24769623950a4a2fc536dbf0",
+  "workbuddy_ark_runs/scoring-adjudication-v2/formal-v3-replay/L3-024/fixtures/semantic_mutant/docops_v2_l3_024_pptx_hospital_evacuation_public_briefing_output.pptx": "6c49f09db147dfc57529cc6f90414cd185bd1459b9622393d1d700986888c1e5"
+ },
+ "freeze_sha256": "e9593a5348575cb5c08688bd51656ae4c2729fcc0080d79a8c4521ef9f76d647"
+}

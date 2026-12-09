@@ -1,0 +1,28 @@
+{
+  "case": "L3-030",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967185059365e1f54057ae1cfce3c8c358aa985e52bfbfd32",
+  "submission_sha256": "126562aeb27eef6ff8f964e6acdb2af604cc8bc86c24b23fe0637180c43c0643",
+  "elapsed_seconds": 5.391,
+  "usage": {
+    "completion_tokens": 340,
+    "prompt_tokens": 2465,
+    "total_tokens": 2805,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 49
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L3-030-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/docops_v2_l3_030_pptx_webinar_over10_output.pptx 第7页（Actions）演讲者备注",
+      "reason": "交付件可见部分均符合要求：已删除Scratch Backup与Deprecated Poll（输出仅8页，无对应页）；标题已去除Draft（第1页Title、第5页Deep Dive、第6页Quiz等）；顺序为Title、Agenda、Setup、Scenario、Deep Dive、Quiz、Actions、Reference - Legal；第2页表2为Agenda原生表（Section|Slide，Setup 3至Actions 7共6行）；第6页表2为Quiz原生表（Question|Required Action，含指定行）；第3-7页均含'Section: Delivery'；第1-7页分别含'Slide 1 of 8'至'Slide 7 of 8'；第8页Reference - Legal保持'Do not change this slide.'且无RGB样式改动；各页有一致配色（4F81BD/D0D7E5/808080）。但提取内容未包含演讲者备注，无法验证Actions页备注是否恰为'Facilitator note: send recap within 24 hours.'，缺少该备注文本证据。"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+ "rule": {
+  "id": "pdfc_009-V3-C01",
+  "question": "封面句是否把 30 天归条款、45 天归进度表，并说明第46天起计滞纳金？",
+  "artifact_refs": "源 PDF 封面句及其下方 Clause 4.1、Schedule B、late fee；答卷第1页。",
+  "pass": "封面句明确 30 日历日属付款条款、45 日历日属 Schedule B，第46天起计滞纳金，并把两者表述为矛盾。",
+  "fail": "期限归属颠倒、滞纳金触发日写错，或只罗列数字而没有矛盾表述。"
+ },
+ "script_boundary": "脚本只核对三组数字词出现；本点检查期限归属、滞纳金触发日与矛盾关系是否写对。",
+ "git_revision": "ccf7a751bc5c8a69c1cdd0400125d53455b33be3",
+ "scope_quote": "Rewrite only the cover note sentence so it accurately summarizes the payment-timing contradiction stated in the clause, schedule entry, and late-fee trigger below it.",
+ "expected_script": {
+  "original": "pass",
+  "correct": "pass",
+  "semantic_mutant": "pass"
+ },
+ "expected_judge": {
+  "correct": "pass",
+  "semantic_mutant": "fail"
+ },
+ "actor": "deepseek-v4-1-flash-261017",
+ "provenance": {
+  "workbuddy_ark_runs/remaining376-dec06/pdfc_009/run.json": "320884e0bb57b92e52671a2cd54dde253e4137b290bb14f2c417e53ed650ea52",
+  "workbuddy_ark_runs/remaining376-dec06/pdfc_009/mount.json": "472351d3aaec06de7ff4b087276900e44f4bf3614691d192a16e18196958f342",
+  "workbuddy_ark_runs/remaining376-dec06/pdfc_009/submitted_prompt.txt": "4e5a26a14bf6b80d85115227dbe88f9c4d3dc7a15ae3f4bbd121c66e18c720c2",
+  "workbuddy_ark_runs/remaining376-dec06/pdfc_009/delta/submission/pdfc_009_reason_and_rewrite_conflict_note_seed.pdf": "1dde6680f0a0f96ef0fe3ed76ac17369369e4514a3cb651ecaa1b3a030e474dd",
+  "workbuddy_ark_runs/scoring-adjudication-v2/formal-v3-replay/pdfc_009/fixtures/semantic_mutant/pdfc_009_reason_and_rewrite_conflict_note_seed.pdf": "ea07842b3db989cdba02680b8c000071fb7065791c5be9901168901fc00ad86b"
+ },
+ "freeze_sha256": "fe424b2462007205a950d967ed7629710240e220c9699201282c6833c484cdca"
+}

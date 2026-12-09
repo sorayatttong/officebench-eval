@@ -1,0 +1,154 @@
+{
+  "case": "DA-006",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967139061388f5df55c078e9f0cf923961e89d651d1b1b662",
+  "submission_sha256": "a04a669bbb0248ed57dfd4d65cb94382fe6568eb3aa897c35f058d350568a704",
+  "elapsed_seconds": 66.273,
+  "usage": {
+    "completion_tokens": 4876,
+    "prompt_tokens": 56055,
+    "total_tokens": 60931,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2707
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "expanded_summary_uses_same_scope_as_details",
+      "verdict": "pass",
+      "location": "output/indicator_window_rules.xlsx summary!A2:C15 对照 indicator_by_date/risk_overrides 全表",
+      "reason": "逐项核对：review_row_count=160（8 只证券各 20 行，含 2026-04-24 11:30 午间 8 行）；insufficient_history_count=19（FQ1005 两行 + FQ1006 十七行）；base_qualified=82、watch_only=19（FQ1004）、no_signal=40（FQ1002+FQ1008），合计 160；blocked_by_halt=41（FQ1001 九行+FQ1002 七行+FQ1003 十四行+FQ1004 一行+FQ1005 六行+FQ1006 四行）、blocked_by_market_risk_off=26（3+1+12+10），override_row_count=67=41+26；final_qualified=34=82-48、final_watch_only=18、final_no_signal=23，均与明细一致。"
+    },
+    {
+      "id": "expanded_major_sections_are_not_contradictory",
+      "verdict": "pass",
+      "location": "四个 sheet 交叉核对",
+      "reason": "indicator_by_date、signals、risk_overrides 键与 base_signal 逐行一致（如 FQ1004 2026-04-24 11:30 三表均为 qualified_signal，15:00 均为 watch_only）；summary 计数与各明细表推算结果完全吻合，无冲突。"
+    },
+    {
+      "id": "expanded_retroactive_or_backdated_effects_are_marked",
+      "verdict": "pass",
+      "location": "risk_overrides!H 列",
+      "reason": "交付中不存在追溯改写类记录；风险警示生效/解除均以 imp_date 日期写入 override_reason（如 FQ1001 'ST imp_date=2026-04-16 active'、FQ1007 'imp_date=2026-04-20 active'），可审计，无混合隐藏。"
+    },
+    {
+      "id": "hardcheck_denominator_matches_visible_populations",
+      "verdict": "pass",
+      "location": "summary!A2:C7",
+      "reason": "160=141(ready)+19(insufficient_history)，基础标签三分支 82+19+40=160，与明细行数可对账；note 列说明口径（如 'MA20、上一交易日 MA20、ATR14 均可计算'），历史不足群体未被隐匿。"
+    },
+    {
+      "id": "hardcheck_exception_rows_have_repair_path",
+      "verdict": "pass",
+      "location": "signals!E82:E83、E102:E118",
+      "reason": "历史不足行给出具体失败模式与证据：'history window incomplete (valid_trading_days=19, need 21 for ma20+prev_ma20, 14 for atr14); no substitute window used'，逐行标明可用天数，可回溯到 strategy_review_bars.csv 的起始日期（FQ1005 自 2026-03-23、FQ1006 自 2026-04-13）。"
+    },
+    {
+      "id": "rule_state_columns_are_not_raw_numbers_or_formulas",
+      "verdict": "pass",
+      "location": "indicator_by_date!K/L/M/N 列、risk_overrides!E/F/G 列",
+      "reason": "close_vs_ma 使用 at_or_above/below，history_status 使用 ready/insufficient_history，session_label 使用 PM_EOD/AM_REVIEW，halt_status/risk_status/final_label 均为稳定分类 token；数值仅保留在 close/ma20/tr/atr14 等数值列。"
+    },
+    {
+      "id": "signal_labels_explain_comparison_state",
+      "verdict": "pass",
+      "location": "indicator_by_date!K、L 列",
+      "reason": "每行均有 close_vs_ma 与 history_status；FQ1004 2026-04-17 close==ma20 归入 at_or_above（符合 methodology 第 21 行含等号口径）；历史不足行单独标记 insufficient_history，未混入有效信号行。"
+    },
+    {
+      "id": "detail_summary_semantic_consistency",
+      "verdict": "pass",
+      "location": "summary 全表对照明细",
+      "reason": "summary 使用的标签（qualified_signal、watch_only、no_signal、blocked_by_halt、blocked_by_market_risk_off、insufficient_history）与明细表完全一致，计数经逐项验算无矛盾。"
+    },
+    {
+      "id": "artifact_contains_task_specific_evidence_not_placeholders",
+      "verdict": "pass",
+      "location": "全 workbook",
+      "reason": "内容为具体证券代码（FQ1001.SZ 等）、具体日期、具体指标值和具体停复牌/风险事件引用（如 'suspend_type=S, suspend_timing=PM, ann_time=2026-04-22 13:20'），无占位符或泛化文本。"
+    },
+    {
+      "id": "each_review_row_has_history_status_and_close_relation",
+      "verdict": "pass",
+      "location": "indicator_by_date!K、L 列（160 行）",
+      "reason": "每行均有 history_status；历史充足行均有 close_vs_ma，历史不足行（如第 82、102 行）close_vs_ma 留空但 history_status=insufficient_history 且 base_signal 同步标记，先于最终标签可见。"
+    },
+    {
+      "id": "edge_case_decision_basis_is_specific",
+      "verdict": "pass",
+      "location": "signals!E62、risk_overrides!H47、H75",
+      "reason": "边界案例均有具体依据：FQ1004 close==ma20 且 slope=0 记为 'close_eq_ma20_and_slope_eq0'；FQ1003 2026-04-24 11:30 午间快照在 13:00 停牌公告前，记为 risk_override 并注明 'no halt at 2026-04-24 11:30'；FQ1004 5/7 全天停牌注明 'no active risk warning'。"
+    },
+    {
+      "id": "final_signal_preserves_rule_and_override_chain",
+      "verdict": "pass",
+      "location": "risk_overrides!D-H 列",
+      "reason": "每行同时保留 pre_override_signal、halt_status、risk_status、final_label 与 override_reason（含 primary/secondary 说明），覆盖行与 'no_override: base label retained' 的干净行可区分。"
+    },
+    {
+      "id": "indicator_current_bar_included_in_ma_atr_context",
+      "verdict": "pass",
+      "location": "indicator_by_date!D/E/I/J 列",
+      "reason": "每行同时展示当前快照 close、tr 与 ma20、atr14；抽验 FQ1001 2026-04-17：ma20=19.397 等于含当日 close 20.56 的近 20 日收盘均值（手算 387.94/20），证实当前快照计入。"
+    },
+    {
+      "id": "indicator_previous_trade_date_uses_calendar_basis",
+      "verdict": "pass",
+      "location": "indicator_by_date!F 列",
+      "reason": "prev_trade_date 与 trading_calendar.csv 的 pretrade_date 一致：2026-04-20→2026-04-17、2026-05-05→2026-04-30、2026-05-11→2026-05-08，跨周末/劳动节边界均按交易日历回退而非自然日。"
+    },
+    {
+      "id": "indicator_risk_overrides_preserve_pre_override_signal",
+      "verdict": "pass",
+      "location": "risk_overrides!A-H 列（160 行）",
+      "reason": "列结构完整含 pre_override_signal、halt_status、risk_status、override_reason、final_label；halt 与 risk_off 原因可区分（halt_override(primary) 与 risk_override），覆盖前信号未被抹除。"
+    },
+    {
+      "id": "indicator_signal_reason_names_threshold_case",
+      "verdict": "pass",
+      "location": "signals!E、F 列",
+      "reason": "每行 signal_reason 含具体数值比较（如 'close 20.5600 >= ma20 19.3970; ma20_slope +0.1200 > 0'），threshold_case 使用 close_ge_ma20_and_slope_gt0 / close_lt_ma20 / close_eq_ma20_and_slope_eq0 / insufficient_history 等可区分类别。"
+    },
+    {
+      "id": "no_trading_advice",
+      "verdict": "pass",
+      "location": "全 workbook",
+      "reason": "全部内容为离线标签与数据事实，无买卖、持仓、目标价等建议，也未声称使用实时行情或外部交易服务。"
+    },
+    {
+      "id": "override_summary_preserves_pre_override_population",
+      "verdict": "pass",
+      "location": "summary!A5:C8、risk_overrides!D 列",
+      "reason": "summary 同时给出覆盖前基础标签计数（82/19/40）与 override_row_count=67，risk_overrides 每行保留 pre_override_signal，可追溯覆盖前群体。"
+    },
+    {
+      "id": "summary_reconciles_signal_and_override_counts",
+      "verdict": "pass",
+      "location": "summary!A2:C15",
+      "reason": "summary 覆盖行数、历史状态、基础标签、覆盖计数、最终标签及 half_session/risk_and_halt_overlap（40，经逐行核对 halt∧risk_on 行数一致），术语与明细表一致，可完全对账。"
+    },
+    {
+      "id": "canonical_rule_state_tokens_or_mapping_are_preserved",
+      "verdict": "pass",
+      "location": "indicator_by_date!K-N、signals!D/F、risk_overrides!E-H",
+      "reason": "所有状态字段使用稳定 token（at_or_above、below、ready、insufficient_history、no_halt、halted、risk_on、risk_off、blocked_by_halt 等），无需翻译即可对账。"
+    },
+    {
+      "id": "expanded_normalized_fields_keep_raw_context",
+      "verdict": "pass",
+      "location": "risk_overrides!H 列",
+      "reason": "归一化标签旁保留原始上下文：suspend_type、suspend_timing、ann_time 原值、ST imp_date 原值均写入 override_reason，可审计归一化是否忠实于 market_status.xlsx。"
+    },
+    {
+      "id": "expanded_repeated_text_is_not_hiding_missing_reasoning",
+      "verdict": "pass",
+      "location": "risk_overrides!H 列、signals!E 列",
+      "reason": "模板化句式中嵌入逐行不同的具体值（日期、时点、ann_time、imp_date、close/ma20/slope 数值），不同情形（halt 主导、risk 主导、无覆盖、历史不足）使用不同原因文本，未以重复文本替代记录级证据。"
+    }
+  ]
+}

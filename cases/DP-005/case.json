@@ -1,0 +1,57 @@
+{
+ "id": "DP-005",
+ "scene": "文档处理",
+ "status": "interval",
+ "rule_score": {
+  "passed": 374,
+  "total": 465,
+  "pct": 80.4,
+  "invalid_checks": []
+ },
+ "judge_score": {
+  "points": 17,
+  "passed": 15,
+  "unresolved": 2,
+  "score": 17.6,
+  "low": 17.6,
+  "high": 20.0,
+  "ids": [
+   "detail_summary_semantic_consistency",
+   "expanded_json_metadata_matches_records",
+   "sop_inactive_steps_keep_original_source_and_replacement_target",
+   "sop_summary_counts_reconcile_to_effective_and_inactive_arrays",
+   "expanded_row_level_evidence_keys_present",
+   "sop_appendix_c_binds_to_temperature_and_escalation_sections",
+   "expanded_counts_have_named_denominators",
+   "appendix_bindings_are_explainable",
+   "artifact_contains_task_specific_evidence_not_placeholders",
+   "edge_case_decision_basis_is_specific",
+   "effective_sections_are_reconstructive",
+   "inactive_steps_are_retained_with_reason",
+   "sop_appendix_required_rows_exclude_inactive_or_other_scope_rows",
+   "sop_faq_clarifications_are_not_treated_as_hard_rule_overrides",
+   "sop_notice_override_binding_status_is_visible",
+   "sop_target_region_scope_is_not_overbroad",
+   "expanded_label_vocabulary_is_consistent"
+  ]
+ },
+ "final_score": {
+  "score": null,
+  "low": 82.0,
+  "high": 84.3
+ },
+ "formal_combined": null,
+ "judge_status": "not_frozen",
+ "rule_status": "checked",
+ "group": "workbuddy",
+ "lane": "pilot_candidate",
+ "script_files": [
+  "script/local_verdict.json",
+  "script/diagnostic.json"
+ ],
+ "judge_files": [
+  "judge/kimi.json",
+  "judge/glm.json",
+  "judge/coverage.json"
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "case": "L4-043",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "021796716159408de59e7b01c771a1e3349b49844f89aaebc90b9",
+ "submission_sha256": "28ac98c86c465784aa4ed7ddd4dfe62e214321e0aba7bf21b8532dab6aa24d0b",
+ "elapsed_seconds": 12.434,
+ "usage": {
+  "completion_tokens": 386,
+  "prompt_tokens": 5405,
+  "total_tokens": 5791,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "L4-043-J01",
+   "verdict": "pass",
+   "location": "交付 deck：/root/submission/docops_v2_l4_043_xlsx_ppt_capa_audit_response_pack_deck.pptx 第2页表3、第3页表3及对象4、第4页对象3-5、第5页；交付 tracker：/root/submission/docops_v2_l4_043_xlsx_ppt_capa_audit_response_pack_tracker.xlsx 的 CAPA Tracker!A2:K5、Evidence Readiness!A2:F6；范围依据：audit_scope_note.docx 第2-5行",
+   "reason": "公开范围要求仅包含 CAPA-17、CAPA-18、CAPA-24，deck 第2页矩阵正好列出这三项，且与 tracker 一致：CAPA-17 为 At Risk、负责人 Priya Shah，CAPA-18 为 Ready、负责人 Mateo Cruz，CAPA-24 为 Blocked、负责人 Lena Ortiz；tracker 的 E2:E5 已展开规范姓名，G2:G5 状态亦符合题面。内部条目 CAPA-21/D-226/E-21A 保留在 CAPA Tracker 第4行及 Evidence Readiness 第5行，H4 为 Internal Only，K4 公式按该决定排除出 deck，D5 为 No、F5 公式归为 Internal only。交付 deck 已不含原输入第2页的内部根因页，公开矩阵、Evidence Readiness 注释和 Executive Summary 均未出现 CAPA-21、D-226、E-21A 或相关内部根因细节；原第6页矩阵模板参考页保留为交付第5页。"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "case": "L3-024",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "021796716228927f5028489cb353b460b901382cc7748692090d8",
+ "submission_sha256": "6b37d042b1c3703526863081e413bf086421e9f71df9849083fb1d57e83be10f",
+ "elapsed_seconds": 15.867,
+ "usage": {
+  "completion_tokens": 492,
+  "prompt_tokens": 5708,
+  "total_tokens": 6200,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "L3-024-J01",
+   "verdict": "pass",
+   "location": "/root/submission/docops_v2_l3_024_pptx_hospital_evacuation_public_briefing_output.pptx：第1页对象3，第2页对象4，第3页表4第1—6行，第4页表4第1—5行，第5页表4第1—5行，第6页表4第1—5行，第7页表4第1—5行，第8页表4第1—5行，第10页表4第1—5行；对照源文件 docops_v2_l3_024_pptx_hospital_evacuation_public_briefing_input.pptx 第3—10页及第13页",
+   "reason": "题面要求保留公开演练事实、应用更正并重建公开简报，且不得把演练缺口写成已完成整改。交付件第1页明确为“Public exercise briefing”，日期为2026-09-12；第2页仍表述为“Scenario: partial evacuation following utility loss in West Tower 5C”，并说明演练目标与范围，没有改写为真实事故。第3页时间线承接源稿的08:10公用设施损失、08:25启动疏散分支、09:05儿科单元搬迁、家庭团聚中心开放及11:40演练患者清点，并按更正日志改为West Tower 5C、Pediatric Unit和10:15；这些状态是源演练时间线中的Confirmed/Complete，并非新增整改完成结论。第4—7页分别承接源稿的单元影响、运输资源、家庭团聚流程和通信节奏，救护车数量已改为18，未虚构处置成效。第8页仍以“Commitment / Owner / Due”列出后续承诺，保留2026-09-30、2026-10-04、2026-10-07和2026-10-15等未来到期日，并将地图、运输清单及儿科演练承诺对应更正为West Tower 5C、ambulance count 18、Pediatric Unit和Dr. Helena Mora，没有声称这些承诺已经落实。第10页附录索引也与交付页码2、3、5、8一致，未见相互矛盾的进展陈述。"
+  }
+ ]
+}

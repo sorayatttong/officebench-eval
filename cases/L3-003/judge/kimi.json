@@ -1,0 +1,28 @@
+{
+  "case": "L3-003",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718364720e1d4082764930dbbed2aa61ee6ceaee49ae221",
+  "submission_sha256": "0caa3f1499a5b7b33ca6473b2b6db6cc57d19c7cad8cd40df71a860cc0d480ad",
+  "elapsed_seconds": 22.881,
+  "usage": {
+    "completion_tokens": 297,
+    "prompt_tokens": 2653,
+    "total_tokens": 2950,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L3-003-R01",
+      "verdict": "evidence_error",
+      "location": "交付件 /root/submission/docops_v2_l3_003_docx_public_records_release_metadata_cleanup_output.docx 的文本提取第1—53行；原始材料 docops_v2_l3_003_docx_public_records_release_metadata_cleanup_input.docx 第1—18行",
+      "reason": "现有文本可确认七个标题顺序正确，且已采用2026-01-18、37项索赔、$650、Public Records Desk和2026-08-15等更正；三张表的文本也可见，提取范围内未见旧值、索赔人姓名、住址、电话号码或内部人员姓名。但原题还明确要求接受或解决修订、删除批注及其关系和范围标记、清除w:ins/w:del等隐藏XML、清理并设置文档属性、不修改源文件，以及Aptos Display/Aptos字体字号颜色、表头填充、0.75英寸页边距、指定页脚和两处分页。这些要求无法由当前纯文本提取核实；尤其无法确认隐藏修订、批注、私有元数据和法律保留属性是否真正清除，也无法确认源文件未被改动。需补充输出DOCX的XML/关系与核心及自定义属性检查、样式和页面设置及页脚分页检查，并对照源文件确认其未被修改。"
+    }
+  ]
+}

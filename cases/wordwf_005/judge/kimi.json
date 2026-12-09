@@ -1,0 +1,28 @@
+{
+  "case": "wordwf_005",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718450552833b5625726f7c6da3e0b25f98b670c662f511",
+  "submission_sha256": "cb987af52e10b5149661f4a1a2c9c28d571e1e1e81e57b99fe9319fa9e25b22b",
+  "elapsed_seconds": 13.406,
+  "usage": {
+    "completion_tokens": 362,
+    "prompt_tokens": 1614,
+    "total_tokens": 1976,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "wordwf_005-R01",
+      "verdict": "evidence_error",
+      "location": "交付文件 /root/submission/wordwf_005_comprehensive_handbook_publication_seed.docx 的文本提取第1—35行；原文件同名种子文档第1—32行",
+      "reason": "文本证据可核对多项内容：交付第1、10—26、28—35行已去除可见“Draft:”前缀，章节按 Introduction、Typography & Styling、Tables & Data、Multi-Language Content、Headers, Footers & Page Numbers、Conclusion、Appendix A - Release Checklist 排列；英文及中文正文保留，原第25—27行 Obsolete Draft Notes 及其草稿说明已删除；第32—35行表格数值45000、52000、97000、32000、38000、70000及标签均保留，Feature Coverage 行仅清除草稿前缀。交付第2—8行也形成了目录文字并列出页码。但原评分点还要求“refresh the table of contents”且原题明确限定为“a real Word table-of-contents field”，同时要求“normalize body style”以及附录位于新页并带文档页眉、页脚。现有纯文本提取无法确认第2—8行是否为真实Word TOC域而非静态文字，也无法确认正文样式是否统一、第28行 Appendix A - Release Checklist 前是否存在分页符或分节符，以及页眉和页脚是否实际设置并适用于附录。因此证据足以支持已完成的部分，却不足以判定整个复合评分点通过；需补充该DOCX的段落样式、域代码、分页/分节及页眉页脚结构证据。"
+    }
+  ]
+}

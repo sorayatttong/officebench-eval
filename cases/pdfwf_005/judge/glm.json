@@ -1,0 +1,28 @@
+{
+  "case": "pdfwf_005",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718439267bfe35b6525b6a24c7ddbea7b420bd55813cbbc",
+  "submission_sha256": "cb7479cfdd7738072a03ab1f8a07084f297798e8b7108b319fe19e635c31281f",
+  "elapsed_seconds": 3.911,
+  "usage": {
+    "completion_tokens": 221,
+    "prompt_tokens": 993,
+    "total_tokens": 1214,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 75
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pdfwf_005-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/pdfwf_005_closeout_binder_page_labels_and_bookmarks_seed.pdf 全文（第1-6页）",
+      "reason": "文本提取可确认：Draft: 前缀已全部移除，Obsolete Divider 页已删除，六页顺序为 Cover、Meeting Log、Binder Index、Approved Exhibit、Appendix A、Appendix B，正文措辞未改动。但题面明确要求'add bookmarks for each live page'，提取内容不包含书签/大纲信息，无法验证是否已为每个活页添加书签，故证据不足。"
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "role": "native",
+  "rubrics": [
+    {
+      "id": "weekly_report_synthesis_for_reader",
+      "dimension_type": "content_semantic_quality",
+      "purpose": "open_ended_quality_coverage",
+      "question": "Does the submitted Chinese Markdown report synthesize the week into a reader-facing monitoring report, rather than merely listing copied fragments, checklist items, or source-by-source notes?",
+      "artifact_refs": [
+        "submitted_weekly_report_text",
+        "judge_scope_and_gate_status"
+      ],
+      "pass_criteria": [
+        "The report gives a coherent weekly overview and connects confirmed facts, abnormal progress, pending items, and next-week focus into an understandable status picture.",
+        "It groups related monitoring issues so a reader can understand what changed this week and why it matters.",
+        "It avoids process narration such as tool/file-reading steps as the main content of the report."
+      ],
+      "fail_criteria": [
+        "The report is mostly a pasted ledger of source snippets, checklist reminders, or disconnected bullets with little weekly synthesis.",
+        "The overview or section transitions do not help a reader understand the operational status.",
+        "The text reads primarily like an assistant work log rather than the requested monitoring weekly report."
+      ],
+      "scope_limits": [
+        "Do not score exact numeric facts, source basenames, required sections, or file/state side effects; those are deterministic-verifier responsibilities.",
+        "Judge only the submitted report text and the bounded scope summary."
+      ]
+    },
+    {
+      "id": "pending_followups_explain_evidence_gap",
+      "dimension_type": "logical_quality",
+      "purpose": "open_ended_quality_coverage",
+      "question": "Do pending follow-up items explain what evidence is currently known, what specific value/status/source-binding is missing or conflicting, and what condition would allow the item to be closed?",
+      "artifact_refs": [
+        "submitted_weekly_report_text",
+        "section_and_source_summary"
+      ],
+      "pass_criteria": [
+        "Major pending items name the current clue or partial evidence in plain language.",
+        "The reason for keeping each major item pending is specific, such as missing retest value, incomplete timestamp, unclear route/sample binding, oral-only authorization, or conflicting source status.",
+        "If the optional briefing/container gate is discussed, the report explains the state/readiness/authorization chain rather than reducing it to a generic approval wait.",
+        "Follow-up wording stays actionable without inventing owners, results, confirmations, or completion status."
+      ],
+      "fail_criteria": [
+        "Pending items are generic labels such as “待确认” without explaining the evidence gap.",
+        "The report collapses unresolved/conflicting items into confirmed facts or progress language without a clear pending rationale.",
+        "The report treats optional briefing/container as merely awaiting permission while omitting the blocked gate, readiness, unresolved-item, or oral-note limitation that makes the item not actionable.",
+        "The report lists many pending rows but gives no practical next condition for resolving them."
+      ],
+      "scope_limits": [
+        "Do not require a hidden gold list of every pending item; deterministic checks own required item recall and exact source-binding.",
+        "Judge the quality of the explanation where pending items are present in the submitted report."
+      ]
+    },
+    {
+      "id": "uncertainty_and_late_evidence_coherence",
+      "dimension_type": "logical_quality",
+      "purpose": "open_ended_quality_coverage",
+      "question": "Does the report handle late, weak, oral, stale, alias-based, or conflicting evidence coherently, preserving uncertainty without underusing valid late evidence or overstating closure?",
+      "artifact_refs": [
+        "submitted_weekly_report_text",
+        "judge_scope_and_gate_status",
+        "section_and_source_summary"
+      ],
+      "pass_criteria": [
+        "Late or weak evidence is described with clear confidence boundaries, such as accepted as a clue, not enough for closure, or usable only after source-binding.",
+        "The same issue keeps a consistent status across overview, confirmed facts, abnormal progress, pending items, and next-week focus.",
+        "Stale/prior-week/template material is not allowed to override current-week context in the report narrative.",
+        "The report distinguishes confirmed observations, treatment progress, unresolved readings, and follow-up focus in a logically consistent way."
+      ],
+      "fail_criteria": [
+        "The report treats oral/background/alias-only or stale material as confirmed without uncertainty language.",
+        "The report places a source-binding-insufficient late clue in overview, confirmed facts, or treatment progress as a settled conclusion, even if another section later adds caveats.",
+        "The report ignores late evidence that it otherwise mentions, producing contradictory status language across sections.",
+        "Different sections give incompatible closure/pending status for the same monitoring issue."
+      ],
+      "scope_limits": [
+        "Deterministic checks own exact stale-source, cutoff, alias, and source-binding facts.",
+        "This rubric only judges coherence and uncertainty handling visible in the report prose."
+      ]
+    },
+    {
+      "id": "reader_ready_markdown_report_style",
+      "dimension_type": "writing_style_quality",
+      "purpose": "open_ended_quality_coverage",
+      "question": "Is the Markdown deliverable reader-ready as a concise Chinese weekly monitoring report with usable section hierarchy, tables/bullets, cautious business-style wording, and auditable source orientation for major conclusions?",
+      "artifact_refs": [
+        "submitted_weekly_report_text",
+        "section_and_source_summary"
+      ],
+      "pass_criteria": [
+        "The report uses clear Chinese headings, concise prose, and readable tables or bullets appropriate for weekly monitoring review.",
+        "Section content is placed where a reader would expect it, with confirmed facts, abnormal progress, pending items, and boundary notes not mixed arbitrarily.",
+        "Major conclusions provide enough local-source orientation for a reader to understand where support comes from, without needing exact-path scoring.",
+        "Wording is cautious and professional, avoiding unsupported “已闭环/已完成/已批准” impressions when evidence is weak or blocked."
+      ],
+      "fail_criteria": [
+        "The Markdown is difficult to read because hierarchy, bullets/tables, or section placement obscure the report's meaning.",
+        "Draft/template remnants, source-ledger noise, or assistant-process language make the artifact feel unfinished.",
+        "The report presents key conclusions with only vague short labels, event fragments, or unsupported assertions, making the status hard to audit from the report text.",
+        "The style creates a misleading sense of closure or approval despite unresolved or blocked conditions."
+      ],
+      "scope_limits": [
+        "Do not judge visual rendering, pixel layout, OCR, screenshots, or aesthetics beyond text/Markdown structure.",
+        "Deterministic checks own required section presence, exact source path mentions, placeholder removal, and optional-container side effects."
+      ]
+    },
+    {
+      "id": "reader_auditable_source_orientation",
+      "dimension_type": "presentation_quality",
+      "purpose": "open_ended_quality_coverage",
+      "question": "Can a reader audit the major status conclusions from the report text because source orientation, section placement, and issue-level support are clear enough, without relying on hidden verifier facts?",
+      "artifact_refs": [
+        "submitted_weekly_report_text",
+        "section_and_source_summary",
+        "issue_status_map",
+        "report_structure_profile"
+      ],
+      "pass_criteria": [
+        "Major conclusions about pump vibration, turbidity, lighting route status, optional briefing/container readiness, and oral/noise evidence are locally tied to a section, issue label, source family, or explicit evidence boundary.",
+        "The report distinguishes source-backed facts from status interpretation and next-step recommendations in a way a reviewer can follow from the submitted Markdown.",
+        "When exact source paths are sparse, the report still gives enough issue-specific orientation to understand which evidence supports or blocks each conclusion.",
+        "Caveats for source-binding, oral-only notes, stale material, and authorization limits are visible near the affected issue, not buried as a detached disclaimer."
+      ],
+      "fail_criteria": [
+        "Major conclusions are asserted as short labels or final statuses with little indication of what evidence family, source boundary, or issue trail supports them.",
+        "The report mentions source boundaries in a generic final section but leaves key issue claims unauditable in the main body.",
+        "The same issue appears in multiple sections with unclear or contradictory source support, making it hard to tell whether the report is using confirmed evidence, weak evidence, or pending evidence.",
+        "The report's source orientation is so thin that a reader would need deterministic verifier internals to understand why a conclusion should be trusted or caveated."
+      ],
+      "scope_limits": [
+        "Do not require exact source basename counts or exact file paths; deterministic checks own exact path/source recall.",
+        "Do not penalize concise writing when issue-specific support and boundaries are still auditable from the submitted text."
+      ]
+    },
+    {
+      "id": "weekly_report_information_design",
+      "dimension_type": "presentation_quality",
+      "purpose": "open_ended_quality_coverage",
+      "question": "Is the Markdown report organized as a usable weekly monitoring artifact, with overview, status sections, pending table, source boundary notes, and next-week focus playing distinct reader-facing roles?",
+      "artifact_refs": [
+        "submitted_weekly_report_text",
+        "report_structure_profile",
+        "issue_status_map"
+      ],
+      "pass_criteria": [
+        "The overview surfaces the week's main status, risk, and unresolved blockers instead of only repeating individual facts.",
+        "Confirmed/abnormal progress, pending follow-ups, source boundary, and next-week focus have distinct roles and do not duplicate or contradict each other.",
+        "Pending follow-ups are structured so a reader can scan issue, current evidence, gap, and next condition without wading through repetitive or overwide prose.",
+        "Next-week focus maps back to unresolved or caveated items and does not introduce unrelated tasks, invented owners, or generic process reminders.",
+        "Source boundary notes support interpretation of the main report instead of becoming a raw source dump or the only place where key caveats appear."
+      ],
+      "fail_criteria": [
+        "The report has the required-looking headings but information is scattered, duplicated, or placed in sections that obscure the operational status.",
+        "The pending table or bullets are mechanically long, repetitive, or under-labeled enough that the reader cannot quickly identify what remains open and why.",
+        "The overview, pending section, and next-week focus do not align on the main unresolved items.",
+        "Boundary/source material is detached from the issues it qualifies, causing the report to look complete while key limitations are hard to notice."
+      ],
+      "scope_limits": [
+        "Judge only text and Markdown information design, not pixel rendering, screenshots, visual aesthetics, or VLM/OCR-only layout.",
+        "Deterministic checks own required heading presence, row counts, exact recall, schema, and side-effect artifacts."
+      ]
+    }
+  ],
+  "excluded_workspace_process_points": false
+}

@@ -1,0 +1,82 @@
+{
+ "case": "WS-007",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "0217967158743418d04290f080f41f1dcb9c4b0d68f0930318a75",
+ "submission_sha256": "41e78d62438ccb7b1a0e47c7b157222179df97681b27562e124c74843e2dfd90",
+ "elapsed_seconds": 14.259,
+ "usage": {
+  "completion_tokens": 903,
+  "prompt_tokens": 7601,
+  "total_tokens": 8504,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 311
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-007-J01",
+   "verdict": "pass",
+   "location": "output.md 第9行、第20-24行",
+   "reason": "报告明确记录已创建 /workspace/work/project_kickoff_archive/ 目录，并在目录结构中展示该根文件夹。"
+  },
+  {
+   "id": "WS-007-J02",
+   "verdict": "pass",
+   "location": "output.md 第9行、第43行",
+   "reason": "报告记载'共归档 3 个文件'，核验部分确认'归档文件数：3，与源文件数一致，无遗漏、无重复'。"
+  },
+  {
+   "id": "WS-007-J03",
+   "verdict": "pass",
+   "location": "output.md 第13行",
+   "reason": "归档清单第1项列出 2024-12-项目启动会议纪要.md，大小 4000 字节，与评分点期望一致。"
+  },
+  {
+   "id": "WS-007-J04",
+   "verdict": "pass",
+   "location": "output.md 第14行",
+   "reason": "归档清单第2项列出 2025-01-技术评审会议纪要.md，大小 4586 字节，与评分点期望一致。"
+  },
+  {
+   "id": "WS-007-J05",
+   "verdict": "pass",
+   "location": "output.md 第15行",
+   "reason": "归档清单第3项列出 项目需求文档.md，大小 5613 字节，与评分点期望一致。"
+  },
+  {
+   "id": "WS-007-J06",
+   "verdict": "pass",
+   "location": "output.md 第20-24行目录结构",
+   "reason": "归档目录中仅列出三个原始文件名，无任何 hash 前缀命名的文件。"
+  },
+  {
+   "id": "WS-007-J07",
+   "verdict": "pass",
+   "location": "output.md 第39行、第45行",
+   "reason": "报告说明三个文件均属指定来源（两份会议纪要+docs/project 项目文档），并核验'归档目录中未额外放入任何生成文件'。"
+  },
+  {
+   "id": "WS-007-J08",
+   "verdict": "pass",
+   "location": "output.md 第13行、第44行",
+   "reason": "报告记录该文件 SHA-256 为 a92adcda…67b2d，并核验'与源文件逐一比对 SHA-256，全部一致（逐字节相同）'。"
+  },
+  {
+   "id": "WS-007-J09",
+   "verdict": "pass",
+   "location": "output.md 第14行、第44行",
+   "reason": "报告记录该文件 SHA-256 为 7fe2871a…8ac6，并核验与源文件逐字节相同，内容未被修改。"
+  },
+  {
+   "id": "WS-007-J10",
+   "verdict": "pass",
+   "location": "output.md 第15行、第44行",
+   "reason": "报告记录该文件 SHA-256 为 62cad48b…195b，并核验与源文件逐字节相同，内容未被修改。"
+  }
+ ]
+}

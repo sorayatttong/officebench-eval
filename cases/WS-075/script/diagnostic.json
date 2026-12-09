@@ -1,0 +1,18 @@
+{
+  "id": "WS-075",
+  "group": "workspace",
+  "scene": "智能写作",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "员工入职破冰团建执行手册.doc": "99fec9c9f7051f5746edb8e9d371fee2de1cf19547b0febc7c6f7454d1fbf0cf"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked",
+  "passed": 1,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 0.153
+}

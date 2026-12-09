@@ -1,0 +1,28 @@
+{
+  "case": "wordc_005",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718345585cb4471f0f910e4739f2e6b993dd0a535a1eaa8",
+  "submission_sha256": "39761e86d9dc06b5b559c838a8257906fa058c4060a7a4f28151dcee6ec65be4",
+  "elapsed_seconds": 5.69,
+  "usage": {
+    "completion_tokens": 191,
+    "prompt_tokens": 1086,
+    "total_tokens": 1277,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "wordc_005-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/wordc_005_extract_fields_into_cover_table_and_highlight_seed.docx 第1–7行（正文第2–3行证据句；封面表第5–7行）",
+      "reason": "题面要求填充封面表两项字段，并仅高亮正文中支持这两项字段的两条证据行。交付件第6行已将 Shutdown date 填为 28 June 2026，第7行已将 Action owner 填为 Elena Park，与原始材料第2–3行一致；但现有内容提取仅提供纯文本，未包含高亮格式信息，无法确认正文第2–3行是否已高亮，也无法确认第4行及其他内容是否未被高亮。因此缺少判定高亮操作及其范围是否符合要求所需的格式证据。"
+    }
+  ]
+}

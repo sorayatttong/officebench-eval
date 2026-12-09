@@ -1,0 +1,18 @@
+{
+  "id": "WS-023",
+  "group": "workspace",
+  "scene": "数据分析",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "Inventory_Optimization_Report.txt": "a7af4113f18e68e963d3e02a43c9bd7c47d87992c8067cc9631e169b886f134a"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked",
+  "passed": 29,
+  "checks": 29,
+  "detail": "",
+  "elapsed_seconds": 0.031
+}

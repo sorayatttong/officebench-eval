@@ -1,0 +1,18 @@
+{
+  "id": "pptc_007",
+  "group": "docops",
+  "scene": "智能写作",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/pptc_007_insert_summary_slide_and_generate_bullets_seed.pptx": "2c649e44cd9ea9f16ac0c9153406c23fb12a4b05e0126bfdb943a3e1e4a4b016"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 1,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 3.482
+}

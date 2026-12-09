@@ -1,0 +1,28 @@
+{
+  "case": "L4-051",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "02179671841072218cc43a51b6401697ec9c1020299b4d6fa3e7f",
+  "submission_sha256": "40f0b7dbf917f45bb6db648a27fa871e5648b5dafdee9c0c3acc4768ab492d02",
+  "elapsed_seconds": 6.755,
+  "usage": {
+    "completion_tokens": 260,
+    "prompt_tokens": 5330,
+    "total_tokens": 5590,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L4-051-R01",
+      "verdict": "fail",
+      "location": "/root/submission/docops_v2_l4_051_pdf_xlsx_carton_artwork_locale_proof_packet.pdf（第1—5页）；/root/submission/docops_v2_l4_051_pdf_xlsx_carton_artwork_locale_proof_workbook.xlsx（QA Checklist、Rules）",
+      "reason": "交付物未按原题要求使用指定文件名：PDF 应为 docops_v2_l4_051_pdf_xlsx_carton_artwork_locale_proof_input.pdf，实际为 ..._proof_packet.pdf；Excel 应为 carton_artwork_qa_checklist.xlsx，实际为 ..._proof_workbook.xlsx。虽然 PDF 第1—5页包含封面、三个公开面板及 QA Certificate，且未见 SKU-X99，Excel 的 QA Checklist 第14、16行也保留了 Spanish Panel 的 Warning 状态，但 Rules 工作表是否隐藏、原生表格、打印区域、冻结窗格、数据验证及定义名称等结构未在证据中体现，无法据此确认全部要求已落实。"
+    }
+  ]
+}

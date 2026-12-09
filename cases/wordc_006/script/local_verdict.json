@@ -1,0 +1,5 @@
+{
+  "status": "fail",
+  "log": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/var/folders/3y/8chyvg8x3jb80qq5nmc2tgwh0000gn/T/officebench-docops-kw8_xtys/test_outputs.py\", line 33, in test_semantic_verifier\n    verify_task()\n  File \"/var/folders/3y/8chyvg8x3jb80qq5nmc2tgwh0000gn/T/officebench-docops-kw8_xtys/test_outputs.py\", line 22, in verify_task\n    require_group_hits(norm, [\n  File \"/var/folders/3y/8chyvg8x3jb80qq5nmc2tgwh0000gn/T/officebench-docops-kw8_xtys/verifier_utils.py\", line 55, in require_group_hits\n    assert not missing, f'{label}: missing required concept groups: {missing}'\nAssertionError: Rewritten letter: missing required concept groups: [['catch up', 'recover lost time', 'recover the schedule', 'make up lost time']]\n",
+  "native_assertion_bundle": true
+}

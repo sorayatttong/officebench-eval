@@ -1,0 +1,18 @@
+{
+  "id": "pptc_002",
+  "group": "docops",
+  "scene": "智能写作",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/pptc_002_reorder_storyline_and_add_exec_summary_seed.pptx": "b7a4b04ab743a52a609657795047f7adbb1301d92af0a043e5f26ed1f0dd670a"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 1,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 3.524
+}

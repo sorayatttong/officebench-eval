@@ -1,0 +1,28 @@
+{
+  "case": "L3-026",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718476808faae7fb2907d9df6cb16d7e62d67e7fd6b7b1c",
+  "submission_sha256": "071d34167a7cfc9fb0c49a34bc3637e37e816134fd3688121bc8843d80df5f24",
+  "elapsed_seconds": 8.39,
+  "usage": {
+    "completion_tokens": 417,
+    "prompt_tokens": 4643,
+    "total_tokens": 5060,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 96
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L3-026-R01",
+      "verdict": "pass",
+      "location": "/root/submission/docops_v2_l3_026_pptx_climate_disclosure_chart_rebuild_output.pptx 全文9页",
+      "reason": "交付件包含题面要求的九张公开幻灯片且顺序正确（第1-9页标题依次为 Northline Climate Disclosure Briefing、Disclosure Boundary、Corrected Emissions Inventory、Emissions Trend Chart、Assurance Status、Transition Action Plan、Supplier Engagement Register、Board Actions、Publication Style Guide）。修正日志全部落实：第2页与第3页表4 Scope 2 location-based 为 13,480 tCO2e、可再生电力 48%、基准年 2024、状态 Submitted；第5页边界审查负责人为 Kara Saito。第4页图1为簇状柱形图，分类 2024/2025/2026，序列 Total emissions tCO2e，数值 42800/39750/36220，符合要求。样式迁移符合：第1页含 0F172A 背景，第2-9页含 F8FAFC 背景，每页含 22C55E 强调色，第3、7页表头含 166534 与白色文字，每页均有页脚 Northline Public Climate Disclosure | FY2026。全文未见 DRAFT/PRIVATE/INTERNAL/do not publish、法律保留、个人电话、供应商纠纷、未发布预测等被排除内容。"
+    }
+  ]
+}

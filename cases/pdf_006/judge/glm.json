@@ -1,0 +1,28 @@
+{
+ "case": "pdf_006",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "021796716190289b07cf2d4a8878f476632fa0759076466fdaaa5",
+ "submission_sha256": "1257e19fecfaee5126e24e8be2c63dbe5f9ce4adac1fb7a9fbbef2a7bfab9322",
+ "elapsed_seconds": 3.062,
+ "usage": {
+  "completion_tokens": 132,
+  "prompt_tokens": 1770,
+  "total_tokens": 1902,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "pdf_006-J01",
+   "verdict": "pass",
+   "location": "/root/submission/pdf_006_management_summary_generation_seed.pdf 第1页 Management Summary 段落",
+   "reason": "交付摘要归纳三类主题：文件质量（Site North 三个缺陷归因于过时映射文件、供应商重发更改两个表头标签）、审批延误（两地区检查按时完成但签发因过时审批人名单停滞）、工单标签不一致（APAC 与 EMEA 队列标签不同需重新分类），与第2页原始发现一一对应，无错配或虚构因果。"
+  }
+ ]
+}

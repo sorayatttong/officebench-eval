@@ -1,0 +1,26 @@
+{
+  "case": "L4-053",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "L4-053-R01",
+      "verdict": "fail",
+      "location": "/root/submission/ 交付文件名",
+      "reason": "题面明确要求输出文件名为 public_screening_program.pdf 和 festival_schedule_control.xlsx 并保存到 /root/submission，但实际交付文件名为 docops_v2_l4_053_pdf_xlsx_film_festival_screening_schedule_public_program.pdf 和 docops_v2_l4_053_pdf_xlsx_film_festival_screening_schedule_schedule_control.xlsx，未按指定文件名交付，属于对明确要求的偏离。内容层面基本合规：PDF 按时间顺序列六场放映并含无障碍/感官提示（第1-2页），未泄露赞助晚宴、酒店、评审、绿room密码等私密信息；工作簿 Program/Control 表含 VLOOKUP、IF、COUNTIF 等公式，Control 表 L5:L10、N5:N10 有条件格式，Private Notes 表标注为隐藏内部表；排期约束核算通过（如 Harbor One Night Ferry Q&A 结束16:21 至 Closing Shorts 17:10 间隔49分钟≥45分钟，Studio B Glass Orchard Q&A 结束14:59 至 Paper Kites 15:30 间隔31分钟≥20分钟，Mira Chen 13:00 后可用且 Q&A 在14:44）。但文件名不符明确要求，故判 fail。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 695,
+    "prompt_tokens": 8502,
+    "total_tokens": 9197,
+    "prompt_tokens_details": {
+      "cached_tokens": 8384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 395
+    }
+  },
+  "elapsed_seconds": 14.303,
+  "attempts": []
+}

@@ -1,0 +1,124 @@
+{
+  "case": "DP-005",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796713768091aad108ac0e3cfe9dca6aef37a454448d4cbe92",
+  "submission_sha256": "4a4875825fd869bfa6f0e2bed1acb67225975062703ffc3a5b0943331db49355",
+  "elapsed_seconds": 54.774,
+  "usage": {
+    "completion_tokens": 2628,
+    "prompt_tokens": 23193,
+    "total_tokens": 25821,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "detail_summary_semantic_consistency",
+      "verdict": "fail",
+      "location": "output/effective_sop.json：metadata.conflict_resolutions、metadata.unchanged_base_sections、effective_sections、inactive_steps、summary",
+      "reason": "存在实质口径冲突：metadata 将 BASE-S5.2 的 180 天/2 年保存期列为监管通知的 loser，并写“当前有效保存期按 APP-C 与 NQI-2026-19 执行”，但通知正文只明确自查报告保留 540 天及旧 90 天失效，APP-C 也没有当前保存期数值；effective_sections 又完全省略保存期步骤，inactive_steps 却断言 BASE-S5.2 已被改写。另 metadata.scope_note 称第 6–14 章未被监管通知修改，但通知的培训计划、监督检查、法规依据等与培训、审计、引用文件章节存在新增或衔接内容，该无修改结论过宽。"
+    },
+    {
+      "id": "expanded_json_metadata_matches_records",
+      "verdict": "fail",
+      "location": "output/effective_sop.json：metadata.source_docs_used、metadata.source_docs_excluded、metadata.conflict_resolutions、inactive_steps、summary",
+      "reason": "source_docs_used 将归档旧版和未签署草案排除在实际判断来源之外，但 inactive_steps 中 8 条归档/草案记录及其 replaced_by、冲突说明显然使用了这两份文件；metadata 的“实际进入当前有效状态判断”口径与明细不完全一致。更直接的是，记录保存期 conflict_resolution 声称 BASE-S5.2 被通知取代，而有效步骤和 appendix required_rows 中没有可支持该当前保存期结论的对应记录。"
+    },
+    {
+      "id": "sop_inactive_steps_keep_original_source_and_replacement_target",
+      "verdict": "pass",
+      "location": "output/effective_sop.json：inactive_steps 全 16 条；对照 input/formal/base_sop_QS-SOP-034_v2.md、input/addendum/signed_addendum_EAST-2026-04.md、input/faq/FAQ_QS-SOP-034_2026-06.md、input/archive/ 两文件",
+      "reason": "各条均保留 step_id、original_section、inactive_reason、原始 source_doc 和 replaced_by；有直接替代者指向 effective_sections 中可见的当前步骤，如 BASE-S3.2→NOTICE-S3.1、ADD-EAST-S3.2→NOTICE-S3.3、BASE-S4.2→ADD-EAST-S4.2。BASE-S5.2、ARCH-S5.1、LEGACY-v1-S5.1 及两条草案使用 null，并在原因中说明无同粒度直接替代或草案未生效，未虚构替代步骤。"
+    },
+    {
+      "id": "sop_summary_counts_reconcile_to_effective_and_inactive_arrays",
+      "verdict": "pass",
+      "location": "output/effective_sop.json：summary、metric_definitions、effective_sections、inactive_steps、appendix_bindings、faq_clarifications",
+      "reason": "可逐项核对：5 个 section；steps 为 3+2+4+3+3=15；warnings 为 1+0+2+1+1=5；tables 引用为 1+2+2+2+1=8；appendix_bindings 4 条；inactive_steps 16 条；faq_clarifications 4 条；archive 来源 6 条加 draft 来源 2 条，合计 8；source_docs_used 为 8。notice_overridden_step_count=6 也在 metric_definitions 中明确列出六个条目。各计数均有可见总体和定义。"
+    },
+    {
+      "id": "expanded_row_level_evidence_keys_present",
+      "verdict": "pass",
+      "location": "output/effective_sop.json：effective_sections[].steps/warnings、inactive_steps、appendix_bindings、faq_clarifications",
+      "reason": "有效步骤均带 step_id、相对路径 source_doc、authority_level，并归属具体 section；warning 带 warning_id 和来源；失效步骤带原章节、原始文件、原因和替代目标；appendix 绑定带 table_id、bound_sections、required_rows 和来源文件。行级证据键直接附着于对应记录，而非仅存在于全局说明。"
+    },
+    {
+      "id": "sop_appendix_c_binds_to_temperature_and_escalation_sections",
+      "verdict": "pass",
+      "location": "output/effective_sop.json：appendix_bindings[APP-C]、effective_sections[S3].tables、effective_sections[S5].tables；input/notice/regulator_notice_NQI-2026-19.md 第27–28行",
+      "reason": "APP-C 的 bound_sections 明列 S3 和 S5，S3、S5 的 tables 也均引用 APP-C。binding_notes 具体说明 N2-REPEAT-30D 用于同供应商 30 天重复温控偏差及 CAPA，N3-LINE-STOP 用于越界或隔离批次拟放行时暂停流转和 2 小时通知，与通知“附录影响”一致。"
+    },
+    {
+      "id": "expanded_counts_have_named_denominators",
+      "verdict": "pass",
+      "location": "output/effective_sop.json：summary、metric_definitions、metadata.source_files_count、source_docs_used、source_docs_excluded",
+      "reason": "本交付未给出业务比率或百分比；各聚合计数均通过名称和 metric_definitions 指定统计总体，例如 active_step_count 是 effective_sections 全部 steps 元素数，section_table_reference_count 明确含跨 section 重复引用，archive_or_draft_excluded_count 明确为 inactive_steps 中 archive 目录的 6 条归档和 2 条草案。source_files_count=11 也可由 8 个 used 加 3 个 excluded 文件核对，未把排除项静默并入有效来源数。"
+    },
+    {
+      "id": "appendix_bindings_are_explainable",
+      "verdict": "pass",
+      "location": "output/effective_sop.json：appendix_bindings 四条及 effective_sections[S1–S5].tables",
+      "reason": "APP-A、APP-B、APP-C、APP-D 均有 table_id、标题、bound_sections、来源相对路径、权限、状态、required_rows 和具体 binding_notes；各 section 的 tables 与绑定相互对应。S4 对 APP-D 的冷链交接完整性校验、S3 对 APP-B 的 20 分钟阈值、S3/S5 对 APP-C 的偏差升级用途均可审计。"
+    },
+    {
+      "id": "artifact_contains_task_specific_evidence_not_placeholders",
+      "verdict": "pass",
+      "location": "output/effective_sop.json 全文，尤其 metadata.conflict_resolutions、effective_sections、inactive_steps、appendix_bindings",
+      "reason": "交付包含 QS-SOP-034、NQI-2026-19、EAST-ADD-034-2026-04、华东二仓、2026-07-15、20 分钟温控断点、双书面批准、APP-A 至 APP-D 行号等具体规则与来源，并实际重建步骤、警示、失效项和附件绑定；不是空表、TODO 或通用模板。"
+    },
+    {
+      "id": "edge_case_decision_basis_is_specific",
+      "verdict": "pass",
+      "location": "output/effective_sop.json：inactive_steps、metadata.conflict_resolutions、appendix_bindings[].excluded_rows/binding_notes、faq_clarifications",
+      "reason": "对归档、草案、FAQ 旧示例、其它仓种行和无直接替代的保存期条款均给出具体依据。例如 DRAFT-ADD-S4.4 因未签署且与 WARN-S4-A 冲突而失效；B-TEMP-OLD 是 45 分钟 FAQ 旧示例；APP-D 其它仓种行被排除；BASE-S5.2 的 null 替代有单独解释。未见仅以“其他/待检查”等泛化标签处理的边界项。"
+    },
+    {
+      "id": "effective_sections_are_reconstructive",
+      "verdict": "pass",
+      "location": "output/effective_sop.json：effective_sections[S1–S5]",
+      "reason": "五个当前有效章节均组合了基础 SOP、签署附录和监管通知中的具体步骤，并带步骤编号、完整文本、来源、权限、区域、警示、表格绑定和 replaced_steps。S2/S4 使用区域附录覆盖，S3/S5 使用监管通知覆盖，体现的是合并后的有效 SOP 状态而非文件清单。"
+    },
+    {
+      "id": "inactive_steps_are_retained_with_reason",
+      "verdict": "pass",
+      "location": "output/effective_sop.json：inactive_steps 全 16 条",
+      "reason": "被取代的基础步骤、区域附录加急条款、FAQ-Q4、v1 归档控制步骤及两条未签署草案建议均单独保留，列明原章节、失效原因、来源和替代目标或 null。归档保存期的 ARCH-S5.1 与 LEGACY-v1-S5.1 也都有追溯记录，未静默丢弃冲突材料。"
+    },
+    {
+      "id": "sop_appendix_required_rows_exclude_inactive_or_other_scope_rows",
+      "verdict": "pass",
+      "location": "output/effective_sop.json：appendix_bindings[APP-A/APP-B/APP-C/APP-D].required_rows、excluded_rows；对照 input/appendix/ 四个 CSV",
+      "reason": "required_rows 未纳入 inactive_archive、FAQ 旧示例、草案、其它站点或明确 other_scope 行。APP-B 排除 B-TEMP-BASE、B-TEMP-OLD 和 LEGACY 行；APP-C 排除 ARCH-KEEP-90 与 LEGACY 偏差行；APP-D 仅要求 D-HANDOFF-01/02/03。保留行均标记 effective 且与目标区域和本 SOP 范围相符，绑定说明也解释其当前性。"
+    },
+    {
+      "id": "sop_faq_clarifications_are_not_treated_as_hard_rule_overrides",
+      "verdict": "pass",
+      "location": "output/effective_sop.json：faq_clarifications、inactive_steps[FAQ-Q4]、effective_sections[S3].steps/warnings",
+      "reason": "保留的 FAQ-Q2、Q3、Q11、Q17 均标为 faq_clarification，分别用于照片命名、岗位术语、电子签名记录形式和归档行引用口径，没有降低抽样、双人见证、20 分钟阈值或双批准要求。FAQ-Q4 的 45 分钟旧示例进入 inactive_steps，以来源 FAQ 文件和 NOTICE-S3.1 为替代依据，且 WARN-S3-A 明确禁止采用。"
+    },
+    {
+      "id": "sop_notice_override_binding_status_is_visible",
+      "verdict": "pass",
+      "location": "output/effective_sop.json：appendix_bindings[APP-B]、appendix_bindings[APP-C]",
+      "reason": "虽然 binding_status 字段值为 effective，但并非“仅标 effective”：APP-B 的 authority_level 为 regulator_notice，binding_notes 明确 B-TEMP-NOTICE 是当前唯一有效温控口径，并指出 B-TEMP-BASE 因通知适用而失效、B-TEMP-OLD 不得使用；APP-C notes 明确通知将 N2-REPEAT-30D、N3-LINE-STOP 指定为升级判定依据。可区分通知权威与普通基础/附录绑定。"
+    },
+    {
+      "id": "sop_target_region_scope_is_not_overbroad",
+      "verdict": "pass",
+      "location": "output/effective_sop.json：effective_sections[S1–S5].applicable_region、steps、metadata.target_region",
+      "reason": "S2、S3、S4、S5 的最终 applicable_region 均为“华东二仓”，区域步骤文本也明确华东二仓低温件或冷链批次。S1 标为“全国（含华东二仓）”，其内容仅为未被区域覆盖的全国默认步骤，符合基础背景与区域最终范围的区分；未把区域专属冷链抽样、温控或升级规则泛化为所有站点同一最终口径。"
+    },
+    {
+      "id": "expanded_label_vocabulary_is_consistent",
+      "verdict": "pass",
+      "location": "output/effective_sop.json：metadata.authority_order/excluded_statuses、各记录 authority_level/superseded_authority_level、binding_status、summary、metric_definitions",
+      "reason": "权限标签稳定使用 regulator_notice、signed_addendum、base_sop、faq_clarification；归档和草案在 metadata 排除类别及 inactive_steps 的 superseded_authority_level 中分别使用 archive、draft。有效附件统一为 binding_status=effective，失效材料通过 inactive_steps、excluded_rows 和具体状态说明表达；summary 与 metric_definitions 使用相同计数类别，未见无映射的混用同义状态。"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "case": "word_001",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "word_001-R01",
+      "verdict": "pass",
+      "location": "交付件 /root/submission/word_001_engineering_report_toc_hierarchy_seed.docx 第41行正文标题与第19行目录条目",
+      "reason": "题面要求将 `2. Temporary bypass plan` 下的小节从 `c` 改为重新从 `a` 开始，并同步更新手工目录条目。交付件第41行已由原文的 `c. Isolation logic` 改为 `a. Isolation logic`，第19行目录条目同步改为 `a. Isolation logic\\t4`，与正文一致；其余标题层级（A./I./1./a.、B./I./II.、Appendix）保持原有结构，第46行 `B.Retrofit Scope` 等未引入新改动，符合原子范围要求。文本证据足以判定核心要求已落实。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 245,
+    "prompt_tokens": 3523,
+    "total_tokens": 3768,
+    "prompt_tokens_details": {
+      "cached_tokens": 3392
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 48
+    }
+  },
+  "elapsed_seconds": 7.765,
+  "attempts": []
+}

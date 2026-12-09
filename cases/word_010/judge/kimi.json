@@ -1,0 +1,28 @@
+{
+  "case": "word_010",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718309229588022a43ae333bc02487ccce5f6a128d85da1",
+  "submission_sha256": "b3c59f3db9370d21ebda11613354e3f757036ea33a526a3872d345ef4a7fdff9",
+  "elapsed_seconds": 8.13,
+  "usage": {
+    "completion_tokens": 227,
+    "prompt_tokens": 983,
+    "total_tokens": 1210,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "word_010-R01",
+      "verdict": "evidence_error",
+      "location": "交付文件 /root/submission/word_010_image_layout_seed.docx 第3行“ |  | ”；原始材料 word_010_image_layout_seed.docx 第3行“ |  | ”；题面 Single-Step Benchmark Instruction 与 Expected Output Type",
+      "reason": "题面明确要求将三张图片调整为一行、间距均衡且对齐，并且仅进行版式控制。但现有提取内容只有标题、说明文字及第3行的三个分隔符，未提供交付文档中三张图片的数量、尺寸、所在段落或表格、横向位置、换行方式、间距与对齐信息，无法判断是否已形成整齐的一行，也无法核查是否仅改动布局。交付文本与原始材料提取文本相同本身不能证明未完成，因为图片版式可能未被文本提取覆盖；需要补充该 docx 的图片及锚定/环绕信息、所在容器和段落/表格结构，或能显示三图相对位置的页面渲染证据。"
+    }
+  ]
+}

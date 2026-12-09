@@ -1,0 +1,28 @@
+{
+  "case": "pdfc_007",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718333149764cb85af6e95477278739ec97beec4b6c55b8",
+  "submission_sha256": "7ad8e85b7a1b53b4f997fd734bb449b7cc2fecbf15634cfa7108d1dab5b5e636",
+  "elapsed_seconds": 6.404,
+  "usage": {
+    "completion_tokens": 179,
+    "prompt_tokens": 1003,
+    "total_tokens": 1182,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 43
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pdfc_007-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/pdfc_007_delete_superseded_page_and_refresh_theme_seed.pdf 全文（第1-2页）",
+      "reason": "文本提取显示交付件已删除标题为 Superseded Rate Card 的页面（原第2页），仅剩 Report Overview 与 Findings 两页，删除要求可判定为满足；但题面还要求将剩余标题栏和标注框重新配色为统一的蓝灰色调，文本提取不包含颜色/样式信息，无法验证主题是否已改为蓝灰色，缺少颜色或渲染层面的证据。"
+    }
+  ]
+}

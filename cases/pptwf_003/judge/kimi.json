@@ -1,0 +1,28 @@
+{
+  "case": "pptwf_003",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718441185d2dce40f454d7265773595afb8337763fe1385",
+  "submission_sha256": "127ddf1be7f5395a206e22e97c6f9090df22aa3b706daf5a40864428baeffdbf",
+  "elapsed_seconds": 8.037,
+  "usage": {
+    "completion_tokens": 256,
+    "prompt_tokens": 1576,
+    "total_tokens": 1832,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pptwf_003-R01",
+      "verdict": "pass",
+      "location": "/root/submission/pptwf_003_training_deck_appendix_and_theme_seed.pptx：第1页对象2—4；第2页对象2—3；第3页对象2—3；第4页对象2—3及表4第1—3行；第5页对象2—3；全稿第1—5页",
+      "reason": "题面要求删除可见“Draft:”前缀、删除“Old Appendix Divider”页、恢复有效页顺序、保持Checklist表值不变且不修改锁定参考页。交付第2—5页标题、正文及第4页表4均已去除“Draft:”且保留其余原文，如第2页为“Training Deck”，第4页表值仍为“Policy | Editor”和“Appendix | PMO”；原第6页“Old Appendix Divider”已删除，交付依次为锁定参考页、Training Deck、Overview、Checklist、Appendix Divider，与原材料有效页顺序一致；第1页“Layout Reference - Comparison”等文字及所列显式RGB均保持不变，未见超范围改动。"
+    }
+  ]
+}

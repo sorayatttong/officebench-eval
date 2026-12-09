@@ -1,0 +1,28 @@
+{
+  "case": "E2-034",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718298850314cbdff50da45319a607e6bbd0e7cd873d6ae",
+  "submission_sha256": "257022f99455bd21c589e6668bce5c1c5575f9403609e7364a7dc45acd87462b",
+  "elapsed_seconds": 6.768,
+  "usage": {
+    "completion_tokens": 217,
+    "prompt_tokens": 7296,
+    "total_tokens": 7513,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-034-R01",
+      "verdict": "pass",
+      "location": "edited.pptx 第3页 对象6；对照 input.pptx 第3页 对象6及第1—14页其余对象、表和图表",
+      "reason": "题面要求仅将第3页原文本框中的“当前不适合本页的 150% 比较。”替换为“不用于本页的 150% 比较。”，其他定义及保留内容不动。交付件第3页对象6现为“C200_4：正常时间 200% 内完成，不用于本页的 150% 比较。”，目标措辞已准确替换且无旧措辞残留；同页“完成率定义”“分母和时间窗口同时限定”等内容未变。对其余页面文本、第4页表格、第6页原生柱形图及各页显式RGB逐项对照，均与原件一致，未见改错页、改漏或改变保留内容。"
+    }
+  ]
+}

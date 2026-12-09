@@ -1,0 +1,28 @@
+{
+  "id": "DP-005",
+  "scene": "文档处理",
+  "input_hashes": {
+    "input/addendum/signed_addendum_EAST-2026-04.md": "a41c16e2ee04efebf5d13b01d4ed288835c3327745941502b7990def7e32b115",
+    "input/appendix/appendix_A_roles.csv": "549c6784cb9c8dccf691f0c0a3c621897b8bc96d1ec9d2c4920400d04fc73a1f",
+    "input/appendix/appendix_B_sampling_temperature_limits.csv": "7ef131b81ed2b85a54792ddd664962d30746ab6a674396a4de846dc4d43dc50c",
+    "input/appendix/appendix_C_deviation_matrix.csv": "dc9eb02388aadb7abdd63fa18b3e5ab9dae2e3ded8e14e6289351772ed33e82e",
+    "input/appendix/appendix_D_cold_chain_handoff.csv": "76e7f29162f5a3b626ae08a6fd495c6a81d60da253f3a4c1d606b733d5460280",
+    "input/archive/base_sop_QS-SOP-034_v1_archived.md": "ad42c9f45f9c52edfaff993137f29fd9546df1728a066c3a0088ab12cdb5d46c",
+    "input/archive/draft_addendum_EAST-2026-06_unsigned.md": "0fefa521341c66418e1e76392a590c91c4f23bdadff34b88316bbae6867e52ae",
+    "input/faq/FAQ_QS-SOP-034_2026-06.md": "79f5fdbd8beafaa6425a25e4d8175c537b1deda013a51cbdbd8742bd7a5a3304",
+    "input/formal/base_sop_QS-SOP-034_v2.md": "907cda6d3985ac2af994c0551f21e6d287fbe867fc0ec8ac1e5163959f3f8ab4",
+    "input/misc/package_inventory_note.txt": "af70172229f77726744f25f6286cca4e3b7fc70c5c5930401bef22f44c5c0376",
+    "input/notice/regulator_notice_NQI-2026-19.md": "b6d54d0f4e1b1b3280484fa24f04907b7a319c264bccf930a327142a0cc9e1d8"
+  },
+  "answer_hashes": {
+    "output/effective_sop.json": "c701e4820ee8b50ebfa38c184ff5d884711af19f704018988cd95e9c329e034f"
+  },
+  "rubric_count": 17,
+  "rubric_sha256": "ba202a1a7944b9feec81e8f9d242346bbfe3e7ccdfe3da6a763474fbe7ad2151",
+  "payload_chars": 60285,
+  "clipped_inputs": [],
+  "clipped_outputs": [],
+  "unreadable_inputs": [],
+  "unreadable_outputs": [],
+  "missing_outputs": []
+}

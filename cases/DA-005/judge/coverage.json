@@ -1,0 +1,23 @@
+{
+  "id": "DA-005",
+  "scene": "数据分析",
+  "input_hashes": {
+    "input/内部订单流水.csv": "9701e3aa42950a4a7c176806ffed035029cb6f176eeba2eed915cbf4d87c6442",
+    "input/分配回报.csv": "6677f9c03a2a6cd113a52c071780af82afd4c8be73642d78e8097625ed34d80e",
+    "input/对账规则.md": "68df119a36231456efb64e3d8b95dbdfae10752895f1c097e3852e15bc5439f1",
+    "input/成交确认.xlsx": "cbc0da8d31d6f6037e9175b46a6e8acc4dc2cf0ad225193c36570a4ef0d8b2b3",
+    "input/执行回报.csv": "de0ebf7790125608a9d157520caa4c976932a6979c1d2b1da70f767307638d3d",
+    "input/期初期末持仓.csv": "622d3eaad569459c8dd5f77c72d116dc1c10211b2092007786b0b136244d387f"
+  },
+  "answer_hashes": {
+    "output/execution_closeout_reconcile.xlsx": "044a69c81a3458bd1994a48408dc19126938e73b7768b17fd25b8f7c600d7c86"
+  },
+  "rubric_count": 20,
+  "rubric_sha256": "8807a2d8d341a2f06eb789380173d8f052ebdee8b1fe051f107f547c661adc2b",
+  "payload_chars": 87986,
+  "clipped_inputs": [],
+  "clipped_outputs": [],
+  "unreadable_inputs": [],
+  "unreadable_outputs": [],
+  "missing_outputs": []
+}

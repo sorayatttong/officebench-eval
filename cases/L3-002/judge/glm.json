@@ -1,0 +1,28 @@
+{
+  "case": "L3-002",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967183644530abef843717a049b367df527ee7bcb35d7abfb",
+  "submission_sha256": "5cd3761adec28280c5b3b6723c580280e548ccf11de0709d0dbcd11819f4269f",
+  "elapsed_seconds": 4.088,
+  "usage": {
+    "completion_tokens": 292,
+    "prompt_tokens": 2427,
+    "total_tokens": 2719,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 23
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L3-002-R01",
+      "verdict": "pass",
+      "location": "/root/submission/docops_v2_l3_002_docx_meeting_minutes_public_repair_output.docx 全文（行1-93）",
+      "reason": "题面要求的七个标题均按序出现（行1/6、9、12、16、20、23、27）；全部更正值已落实：Lakeside School Board（行2）、2026-04-21（行2）、5 members present（行13、15、42）、4-1（行19、43）、$1,275,000（行21、44）、Policy 6145（行21、45）、8:42 PM（行46、90）、2026-05-06（行24、47、76-81）；拼写错误 approvl/attendence/minits/resoultion/budgte/calender 均已更正（行48-53），全文无 DRAFT、PRIVATE、TODO 及过时值（2026-04-12、3-2、$1,257,000、Policy 6154、8:24 PM、2026-05-16 均未出现），与题面及原始材料一致。"
+    }
+  ]
+}

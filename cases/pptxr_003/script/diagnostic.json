@@ -1,0 +1,18 @@
+{
+  "id": "pptxr_003",
+  "group": "docops",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/pptxr_003_security_readout_appendix_refresh_from_questionnaire_and_evidence_seed.pptx": "e8dea0041b407bd8d32b7cc593ea2079c94770f09dc34fab38f6a3dc61761335"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 0,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 3.146
+}

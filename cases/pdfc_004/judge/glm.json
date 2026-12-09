@@ -1,0 +1,28 @@
+{
+  "case": "pdfc_004",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "02179671833124372ef85a6275c3d23ad0e45d46a442cf7fef8d1",
+  "submission_sha256": "897a26edaaa6046ce5b0b7c569e45e77d5040100a4fcc7f111cbd944e8502d5b",
+  "elapsed_seconds": 4.261,
+  "usage": {
+    "completion_tokens": 186,
+    "prompt_tokens": 1111,
+    "total_tokens": 1297,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 56
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pdfc_004-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/pdfc_004_split_owner_team_and_flag_critical_rows_seed.pdf 第1页表格",
+      "reason": "文本提取可确认表头已拆分为 Owner 与 Team 两列，且三行措辞（Valve kit release/Maya Chen/Electrical/14 Jun/Critical 等）与原文一致；但“仅对两行 Critical 行进行视觉强调”属于高亮/样式信息，提取内容中无任何体现，无法判定是否完成强调，需补充版式或视觉证据。"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "case": "E2-030",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "02179671828963141b543c0bdbbf2d644f33f27e04d485ee2d61f",
+  "submission_sha256": "f4d7e337fa91497a1fc44fa92b59f0c97c730c6aaf253a400faaaa772beae98c",
+  "elapsed_seconds": 5.939,
+  "usage": {
+    "completion_tokens": 187,
+    "prompt_tokens": 6462,
+    "total_tokens": 6649,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-030-R01",
+      "verdict": "pass",
+      "location": "edited.pptx 第3页对象6（均值定义文本框）；对照 input.pptx 第3页对象6及第6页对象9图1",
+      "reason": "题面要求将第3页均值口径第二句“不同年份分别计算，不能混入地区聚合。”改为“各年份应分别计算，不应混入地区聚合值。”，并保留原文本框、数值和图表。交付件第3页对象6已准确显示新句，旧措辞未保留，首句“均值是批准成员国家的 GDP 算术平均。”未变；第4页表11数值及第6页对象9图1的分类和序列数值均与原件一致，各页显式RGB统计也一致，未见保留内容被改变。"
+    }
+  ]
+}

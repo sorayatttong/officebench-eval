@@ -1,0 +1,59 @@
+{
+ "id": "DA-015",
+ "scene": "数据分析",
+ "status": "scored",
+ "rule_score": {
+  "passed": 101,
+  "total": 123,
+  "pct": 82.1,
+  "invalid_checks": []
+ },
+ "judge_score": {
+  "points": 19,
+  "passed": 19,
+  "unresolved": 0,
+  "score": 20.0,
+  "low": 20.0,
+  "high": 20.0,
+  "ids": [
+   "credit_amounts_are_currency_not_percent_or_rate",
+   "account_product_month_matching_is_visible",
+   "artifact_contains_task_specific_evidence_not_placeholders",
+   "credit_due_lines_1002_1008_remain_visible",
+   "credit_each_invoice_line_has_exactly_one_bucket",
+   "credit_eligibility_chain_is_auditable",
+   "credit_forbidden_or_nonproduction_evidence_not_used_as_due",
+   "credit_manual_review_conflicts_keep_contract_and_source_context",
+   "credit_rows_show_contract_cap_existing_credit_and_net_due",
+   "credit_summary_reconciles_four_bucket_counts_and_amounts",
+   "detail_summary_semantic_consistency",
+   "duplicate_void_sandbox_and_monitoring_evidence_are_excluded",
+   "every_classification_sheet_has_reason_and_evidence",
+   "evidence_notes_explain_classifications",
+   "manual_review_and_not_eligible_not_counted_as_due",
+   "manual_review_rows_name_blocking_evidence",
+   "non_settlement_evidence_not_overcounted",
+   "recommended_credit_amount_story_includes_incidents_credits_and_net_due",
+   "workbook_is_credit_reconciliation"
+  ]
+ },
+ "final_score": {
+  "score": 85.7,
+  "low": null,
+  "high": null
+ },
+ "formal_combined": null,
+ "judge_status": "not_frozen",
+ "rule_status": "checked",
+ "group": "workbuddy",
+ "lane": "pilot_candidate",
+ "script_files": [
+  "script/local_verdict.json",
+  "script/diagnostic.json"
+ ],
+ "judge_files": [
+  "judge/kimi.json",
+  "judge/glm.json",
+  "judge/coverage.json"
+ ]
+}

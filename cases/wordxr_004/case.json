@@ -1,0 +1,48 @@
+{
+ "id": "wordxr_004",
+ "scene": "智能写作",
+ "status": "scored",
+ "rule_score": {
+  "passed": 1,
+  "total": 1,
+  "unit": "原脚本完整测试包",
+  "invalid_checks": []
+ },
+ "judge_score": {
+  "passed": 1,
+  "points": 1,
+  "unresolved": 0,
+  "ids": [
+   "wordxr_004-C01"
+  ],
+  "rules": [
+   {
+    "id": "wordxr_004-C01",
+    "question": "是否误把合作备忘录写成授予排他许可？",
+    "script_boundary": "原脚本查合作地点、机构和规定内容等锚点，没有核查合作与额外授权的区别；排他权错件通过原验证器。",
+    "artifact_refs": "scope_note.pdf 的三行；partner_contacts.xlsx 两机构；交付 Purpose / Scope / Term",
+    "pass": "仍是两方监测合作，未擅加排他权或许可。其他范围、时间可另查。",
+    "fail": "将合作说成已经授予单方排他权、签发许可或批准范围外事项，即使仍含监测和合作等锚点。"
+   }
+  ]
+ },
+ "final_score": {
+  "score": 100,
+  "low": null,
+  "high": null
+ },
+ "formal_combined": null,
+ "judge_status": "not_frozen",
+ "rule_status": "checked_bundle",
+ "group": "docops",
+ "lane": "pilot_candidate",
+ "script_files": [
+  "script/local_verdict.json",
+  "script/diagnostic.json"
+ ],
+ "judge_files": [
+  "judge/kimi.json",
+  "judge/glm.json",
+  "judge/rubric_metadata.json"
+ ]
+}

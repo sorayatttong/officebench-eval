@@ -1,0 +1,48 @@
+{
+ "id": "DA-011",
+ "scene": "数据分析",
+ "status": "interval",
+ "rule_score": {
+  "passed": 458,
+  "total": 609,
+  "pct": 75.2,
+  "invalid_checks": []
+ },
+ "judge_score": {
+  "points": 7,
+  "passed": 6,
+  "unresolved": 1,
+  "score": 17.1,
+  "low": 17.1,
+  "high": 20.0,
+  "ids": [
+   "expanded_overrides_preserve_pre_override_state",
+   "every_topn_rank_has_auditable_ordering_note",
+   "rank_topn_tie_break_notes_use_required_precedence",
+   "score_availability_flags_match_exclusion_story",
+   "artifact_contains_task_specific_evidence_not_placeholders",
+   "critical_blank_or_na_fields_are_explained",
+   "detail_summary_semantic_consistency",
+   "exclusion_scope_distinguishes_ic_and_topn"
+  ]
+ },
+ "final_score": {
+  "score": null,
+  "low": 77.3,
+  "high": 80.2
+ },
+ "formal_combined": null,
+ "judge_status": "not_frozen",
+ "rule_status": "checked",
+ "group": "workbuddy",
+ "lane": "pilot_candidate",
+ "script_files": [
+  "script/local_verdict.json",
+  "script/diagnostic.json"
+ ],
+ "judge_files": [
+  "judge/kimi.json",
+  "judge/glm.json",
+  "judge/coverage.json"
+ ]
+}

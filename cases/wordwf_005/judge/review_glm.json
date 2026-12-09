@@ -1,0 +1,26 @@
+{
+  "case": "wordwf_005",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "wordwf_005-R01",
+      "verdict": "pass",
+      "location": "交付件全文（第1-35行）",
+      "reason": "交付件已移除全部 Draft: 前缀（如第11行正文、第33-35行表格单元格），章节标题按原顺序恢复（Introduction、Typography & Styling、Tables & Data、Multi-Language Content、Headers, Footers & Page Numbers、Conclusion），删除了 Obsolete Draft Notes 草稿节及 'Reference body style anchor.' 等废弃内容；目录已替换为带页码的条目列表（第2-8行），Appendix A - Release Checklist 位于第28行且目录显示其从第3页开始，前有分页（第27行空行），符合新页要求；英文与中文段落（第20-21行）原样保留，表格数值 45000/52000/97000 等未改动。文本提取无法直接验证页眉页脚与 TOC 域代码，但可见内容与题面要求一致，无遗漏或冲突。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 331,
+    "prompt_tokens": 1674,
+    "total_tokens": 2005,
+    "prompt_tokens_details": {
+      "cached_tokens": 1536
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 95
+    }
+  },
+  "elapsed_seconds": 6.327,
+  "attempts": []
+}

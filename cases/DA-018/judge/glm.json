@@ -1,0 +1,106 @@
+{
+  "case": "DA-018",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967140521481fabb13063b3e354601db29cbe6491e11959fe",
+  "submission_sha256": "a4cece48d571142e6941cffd212819325b6e1990ea32d97496cda8bd498e6525",
+  "elapsed_seconds": 45.794,
+  "usage": {
+    "completion_tokens": 3404,
+    "prompt_tokens": 24110,
+    "total_tokens": 27514,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1592
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "allocation_note_text_contains_supplier_policy_ratio_and_adjustments",
+      "verdict": "fail",
+      "location": "output/warranty_recovery_allocation.xlsx 可追偿明细 J2:J24",
+      "reason": "分摊说明均未在说明文本中点名供应商，供应商身份仅出现在 C 列 supplier 单元格（如 J2“默认分摊 100%；PV1-2026Q1 政策比例 62%…”无“星桥电子”字样），不满足“说明文本本身包含供应商身份”的通过标准；政策比例与封顶/扣减原因虽在说明中体现，但供应商点名缺失。"
+    },
+    {
+      "id": "allocation_notes_name_policy_contract_and_supplier_context",
+      "verdict": "pass",
+      "location": "可追偿明细 A2:J24；不可追偿或待核查 A2:E6",
+      "reason": "每行同时给出 claim_id、supplier、policy_version、contract_exception、已追偿金额与本次可追偿金额，说明列写明政策比例依据（如 J6 PV2 74%）、封顶（CE-CAP-NH-PUMP 上限 1500.00）、分摊改写（J11 CE-SPLIT-GX7-CTRL 覆盖默认 60%）、扣减（J8 扣减已入账 400.00）及不适用原因（J13 合同改写自 2026-04-01 生效不适用），可追溯完整。"
+    },
+    {
+      "id": "detail_summary_semantic_consistency",
+      "verdict": "pass",
+      "location": "供应商追偿汇总 A2:F6 对照可追偿明细与不可追偿或待核查",
+      "reason": "逐项核对一致：星桥电子 claim_count=9（001,002,010,011,012,014,015,020,021），gross 15600、already 1280（780+500）、本次 8725.2、待核查 1700（WR-033-015）；南衡传动待核查 2500（WR-033-016）、北陆材料待核查 1200（WR-033-017）、云岱模组待核查 0（WR-033-018 重复追偿）均与明细口径吻合。"
+    },
+    {
+      "id": "warranty_summary_counts_include_recoverable_and_review_claims",
+      "verdict": "pass",
+      "location": "供应商追偿汇总 B2:B6",
+      "reason": "claim_count 同时计入可追偿与待核查/重复追偿 claim：如岚川组件 7（003,004,011,012,014,022,023）、北陆材料 5 含待核查 WR-033-017、云岱模组 2 含重复追偿 WR-033-018，金额均可追溯到明细行。"
+    },
+    {
+      "id": "expanded_summary_uses_same_scope_as_details",
+      "verdict": "pass",
+      "location": "供应商追偿汇总 A2:F6",
+      "reason": "汇总实体（5 家供应商）、状态口径（已入账才计入 already_recovered，草稿/作废不计）与明细一致；本次可追偿合计 8725.2+4773+5952+3198+1218 与可追偿明细逐行加总一致，无非本批次（WR-033-888、OOS 记录）混入。"
+    },
+    {
+      "id": "artifact_contains_task_specific_evidence_not_placeholders",
+      "verdict": "pass",
+      "location": "三个 sheet 全部数据区",
+      "reason": "内容为具体 claim_id、供应商、政策版本、合同例外编号、金额与规则说明（如 CE-CAP-NH-PUMP、HR-033-014B 草稿不扣减），无占位符或通用样板文字。"
+    },
+    {
+      "id": "excluded_or_duplicate_items_are_not_overclaimed",
+      "verdict": "pass",
+      "location": "不可追偿或待核查 A2:E6；可追偿明细",
+      "reason": "WR-033-010、WR-033-018 已入账追偿覆盖（780≥780、1100≥1044）被归入重复追偿，未进入可追偿明细；WR-033-015/016/017 事件链未闭环进入待核查；责任链“排除”行（云岱模组 WR-033-011、南衡传动 WR-033-014）未出现在输出中。"
+    },
+    {
+      "id": "recovery_formula_components_are_visible",
+      "verdict": "pass",
+      "location": "可追偿明细 F/G/H/I/J 列",
+      "reason": "每行可见维修成本、责任比例、已追偿金额、合同例外与本次可追偿金额，说明列给出算式（如 J17：1820.00×0.78=1419.60，扣减 500.00 得 919.60），封顶行 J6/J15/J19 解释封顶上限 1500.00。"
+    },
+    {
+      "id": "warranty_contract_override_application_order_visible",
+      "verdict": "pass",
+      "location": "可追偿明细 D/E/F/H/I/J 列（如行 6、11、15、17）",
+      "reason": "受影响行同时展示 policy_version、contract_exception、责任比例、已追偿扣减与最终金额，说明按“政策比例→封顶/改写→扣减”顺序陈述（J17 先 78% 比例 1419.60 再扣减 500.00）；默认行与改写行通过 E 列“无”与具体例外编号区分。"
+    },
+    {
+      "id": "warranty_duplicate_recovery_uses_booked_only_and_routes_covered_claims_to_review",
+      "verdict": "pass",
+      "location": "不可追偿或待核查 行2、行6；可追偿明细 H8、J18、J24",
+      "reason": "仅扣减已入账记录（WR-033-007 扣 400、WR-033-014 扣 500）；草稿 HR-033-014B 200 与作废 HR-033-024A 300 明确标注不扣减；已覆盖的 WR-033-010、WR-033-018 以“重复追偿”原因进入待核查表且本次可追偿为 0。"
+    },
+    {
+      "id": "warranty_event_chain_closure_fields_visible_for_review_rows",
+      "verdict": "pass",
+      "location": "不可追偿或待核查 行3-行5（WR-033-015/016/017）",
+      "reason": "触发规则列具体指出阻塞状态：WR-033-015 RETURN_INSPECTED=缺失、RECOVERY_READY=WAITING；WR-033-016 HOLD_OPEN=OPEN、RECOVERY_READY=缺失；WR-033-017 RETURN_INSPECTED=PENDING，并附缺失证据与 next_action，非泛化“人工复核”。"
+    },
+    {
+      "id": "warranty_nonadopted_supplier_evidence_is_excluded_from_allocation",
+      "verdict": "pass",
+      "location": "可追偿明细 全表对照 return_inspection.xlsx 责任链明细 F24、F31",
+      "reason": "责任链中 evidence_state=排除 的行（EC-033-011 云岱模组 0.1、EC-033-014 南衡传动 0.2）未出现在可追偿明细；对应 claim 仅按采纳行分摊（WR-033-011 为 70/30 改写，WR-033-014 为 70/30 改写），排除供应商无追偿金额。"
+    },
+    {
+      "id": "warranty_split_allocations_show_supplier_cost_ratio_and_recovery",
+      "verdict": "pass",
+      "location": "可追偿明细 行11-12、13-14、15-16、17-18",
+      "reason": "分摊行均展示供应商级维修成本（如 WR-033-011 星桥 2100、岚川 900）、责任比例、已追偿金额与本次可追偿金额，说明列注明比例来源（合同改写 70%/30% 覆盖默认 60%/40%，或默认分摊 60%/40%），与 E 列例外字段一致。"
+    },
+    {
+      "id": "workbook_matches_recovery_allocation",
+      "verdict": "pass",
+      "location": "output/warranty_recovery_allocation.xlsx 三个 sheet",
+      "reason": "包含可追偿明细、不可追偿或待核查、供应商追偿汇总三个 sheet，列名与题面要求一致，内容仅围绕供应商保修追偿分摊，无税务、会计分录或法律解释内容。"
+    }
+  ]
+}

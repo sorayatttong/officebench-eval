@@ -1,0 +1,26 @@
+{
+  "case": "L3-027",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "L3-027-R01",
+      "verdict": "pass",
+      "location": "/root/submission/docops_v2_l3_027_pptx_food_recall_public_briefing_repair_output.pptx 第1-7页",
+      "reason": "交付共7页，标题依次为 Public Food Recall Briefing、Correction Register Applied、Affected Product Summary、Consumer Action Workflow、Retailer Removal Checklist、Communication Timeline、Final Release Checklist，与题面规定顺序完全一致。更正项全部落实：召回日期2026-08-22、批号FR-2407-B、126家门店、undeclared sesame、热线1-888-555-0134、公开网页https://health.example/recalls/FR-2407-B（见第1页对象2/7/8、第2页表10第2-7行）。全文提取内容中未出现 DRAFT、PRIVATE、INTERNAL、peanut、FR-2407-D、2026-08-12、162 stores、555-0100、do not publish 等禁用内容，原始材料中的内部页（第2、3、5、6、7、8页）内容均未残留。公开表格已重建（第2、3、5、6、7页表10），配色统一为公开风格色系（0F7B7F/17324D等），与原稿334155/111827草稿配色不同。可见证据与题面要求一致，无冲突。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 388,
+    "prompt_tokens": 4304,
+    "total_tokens": 4692,
+    "prompt_tokens_details": {
+      "cached_tokens": 4096
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 67
+    }
+  },
+  "elapsed_seconds": 8.389,
+  "attempts": []
+}

@@ -1,0 +1,18 @@
+{
+  "id": "WS-334",
+  "group": "workspace",
+  "scene": "数据分析",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "B 股上市公司 2021 年度核心经营对比分析简报.md": "b8d5f825232910da9518ce017328908aadfc351955fb2bcbb1b4e9ac22eb58ec"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked",
+  "passed": 4,
+  "checks": 4,
+  "detail": "",
+  "elapsed_seconds": 0.94
+}

@@ -1,0 +1,28 @@
+{
+  "case": "word_012",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718314600b6ef94156a979b704a6b85dbeb7998fa41e976",
+  "submission_sha256": "66c357b5622d9987f656dee8d1606cbfcda8874f053fd8a66d7e9f60714f37c6",
+  "elapsed_seconds": 2.772,
+  "usage": {
+    "completion_tokens": 116,
+    "prompt_tokens": 989,
+    "total_tokens": 1105,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "word_012-R01",
+      "verdict": "pass",
+      "location": "/root/submission/word_012_table_structure_seed.docx 表格第2行表头及第3-5行数据行",
+      "reason": "交付表头为 Item | Owner | Status | Due Date，Status 列正确插入在 Owner 与 Due Date 之间；原有三行数据（Drain survey/Nina/22 Apr 等）保持完整且对齐，仅新增空 Status 单元格，符合仅做表结构变更的要求。"
+    }
+  ]
+}

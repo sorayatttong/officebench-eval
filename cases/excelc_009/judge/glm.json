@@ -1,0 +1,28 @@
+{
+  "case": "excelc_009",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967183230427d96eb03402f8d23bede142cc170f1214d0600",
+  "submission_sha256": "615e1627a6b77d79cb14cc49bd32636fe64a0b3ba4df3695aaec9e13f8b51c81",
+  "elapsed_seconds": 5.194,
+  "usage": {
+    "completion_tokens": 116,
+    "prompt_tokens": 1403,
+    "total_tokens": 1519,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "excelc_009-R01",
+      "verdict": "pass",
+      "location": "交付件 /root/submission/excelc_009_insert_owner_column_from_lookup_seed.xlsx，工作表 Plan!A1:C4",
+      "reason": "Plan 表已插入 Owner 列于 Milestone 与 Due Date 之间（B1=Owner，C1=Due Date），B2=Maya Chen、B3=Ravi Shah、B4=Elena Park 与 Owner Lookup 匹配，原数据未改动，符合题面要求。"
+    }
+  ]
+}

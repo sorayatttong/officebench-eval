@@ -1,0 +1,18 @@
+{
+  "id": "excelc_005",
+  "group": "docops",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/excelc_005_extract_credit_amount_and_highlight_source_seed.xlsx": "27eac3c6cd310696617a390418f7b9a5f976141773e4cc6d962be2b153c24551"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 1,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 4.132
+}

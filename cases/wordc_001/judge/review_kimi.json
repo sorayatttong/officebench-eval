@@ -1,0 +1,26 @@
+{
+  "case": "wordc_001",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "items": [
+    {
+      "id": "wordc_001-R01",
+      "verdict": "evidence_error",
+      "location": "题面 Single-Step Benchmark Instruction 与 Atomic Scope；原始材料 wordc_001_repair_hierarchy_and_standardize_styles_seed.docx 第4-16行；交付 /root/submission/wordc_001_repair_hierarchy_and_standardize_styles_seed.docx 第4-16行及第17-23行",
+      "reason": "层级修复有文本证据：交付第5行已将开头的 c. Isolation logic 改为 a. Isolation logic，第10-16行也在 2. Temporary bypass plan 下按 a. Isolation logic、b. Ventilation constraints、c. Access path 重排，并保留对应正文。但题面还要求 standardize same-level heading styles and body paragraph formatting across the report，现有交付提取仅显示第1-23行文字，未提供段落样式、字体、段落格式或标题级别等格式信息，无法据此确认同级标题样式及全篇正文格式已统一；也不能仅凭文字相同推定格式合格。需补充交付文档的段落样式与直接格式信息（至少覆盖第2-23行各级标题和正文）后才能判定。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 262,
+    "prompt_tokens": 1451,
+    "total_tokens": 1713,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "elapsed_seconds": 8.161,
+  "attempts": []
+}

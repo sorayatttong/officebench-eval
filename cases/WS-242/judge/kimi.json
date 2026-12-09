@@ -1,0 +1,76 @@
+{
+ "case": "WS-242",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "0217967156751649430d596286b260c96da43cf8b78006c538c9a",
+ "submission_sha256": "162bf5f8355f55b6eeb1190fe5c526a3579d6aed34f4c475a5acb743c21a1801",
+ "elapsed_seconds": 28.53,
+ "usage": {
+  "completion_tokens": 1051,
+  "prompt_tokens": 6109,
+  "total_tokens": 7160,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-242-J01",
+   "verdict": "pass",
+   "location": "流量指标对比.xlsx → 工作表“帖子流量指标”A5:A9、工作表“帖子互动指标”A5:A9、工作表“原始数据”A4:A8",
+   "reason": "题面要求包含分别对应 POST_1 至 POST_5 的5行帖子数据。“帖子流量指标”第5—9行依次为 POST_1、POST_2、POST_3、POST_4、POST_5，且每行均有平台、曝光、触达等数据；“帖子互动指标”和“原始数据”也完整列出同一组5个帖子。"
+  },
+  {
+   "id": "WS-242-J02",
+   "verdict": "pass",
+   "location": "流量指标对比.xlsx → “帖子流量指标”E9、F9；“帖子互动指标”F9",
+   "reason": "题面要求 POST_5 的 reach=164790000、impressions=299200000、saves=3000600。交付中 POST_5 行的曝光量 E9=299200000、触达量 F9=164790000，收藏 F9（“帖子互动指标”）=3000600，三项均与 post_5.json 一致。"
+  },
+  {
+   "id": "WS-242-J03",
+   "verdict": "pass",
+   "location": "流量指标对比.xlsx → “帖子流量指标”E4:H4及第5—9行；“帖子互动指标”C4:F4及第5—9行",
+   "reason": "题面要求数据表包含 reach、impressions、likes、comments、shares、saves、followers_gained 共7个流量指标列。“帖子流量指标”设有曝光量、触达量、新增粉丝三列，“帖子互动指标”设有点赞、评论、分享、收藏四列，合计覆盖全部7项，且5个帖子均有对应数值。"
+  },
+  {
+   "id": "WS-242-J04",
+   "verdict": "pass",
+   "location": "流量指标对比.xlsx → “帖子互动指标”F8；“帖子流量指标”H8",
+   "reason": "题面要求 POST_4 的 saves=1418600、followers_gained=345200。交付中 POST_4 行的收藏为1418600，新增粉丝为345200，均与 post_4.json 一致。"
+  },
+  {
+   "id": "WS-242-J05",
+   "verdict": "pass",
+   "location": "流量指标对比.xlsx → “帖子互动指标”C5:C9，尤其C6",
+   "reason": "题面要求 POST_2 的 likes=2135200且为所有帖子最高。C6=2135200；其余帖子点赞依次为 POST_1=1608100、POST_3=1304200、POST_4=1250100、POST_5=577900，均低于 POST_2，因此该值正确且确为最高。"
+  },
+  {
+   "id": "WS-242-J10",
+   "verdict": "pass",
+   "location": "流量指标对比.xlsx → 全部工作表及所提供的单元格读取结果",
+   "reason": "题面要求文件可正常打开并读取数据。交付提取结果完整呈现了“说明”“帖子流量指标”“帖子互动指标”“平台汇总”“图表对比”“原始数据”六张工作表，并能逐单元格读取文本、数值、公式和数字格式，未见文件损坏或读取失败证据，足以判定可正常读取。"
+  },
+  {
+   "id": "WS-242-J11",
+   "verdict": "fail",
+   "location": "流量指标对比.xlsx → “帖子流量指标”A4:J4；“帖子互动指标”A4:H4；“原始数据”A3:J3",
+   "reason": "题面明确要求数据表格列顺序为 post_id、reach、impressions、likes、comments、shares、saves、followers_gained。实际“帖子流量指标”顺序为帖子ID、平台、内容类型、发布日期、曝光量、触达量、触达效率、新增粉丝、点击率、投放活动，reach与impressions先后相反且中间插入其他列；“帖子互动指标”和“原始数据”也未采用指定顺序，因此不符合。"
+  },
+  {
+   "id": "WS-242-J12",
+   "verdict": "pass",
+   "location": "流量指标对比.xlsx → “帖子互动指标”E5、E9",
+   "reason": "题面要求 POST_1 的 shares=450440、POST_5 的 shares=449660。交付中“分享”列在 POST_1 行 E5=450440，在 POST_5 行 E9=449660，均正确。"
+  },
+  {
+   "id": "WS-242-J13",
+   "verdict": "pass",
+   "location": "流量指标对比.xlsx → “帖子互动指标”D7、D9",
+   "reason": "题面要求 POST_3 的 comments=820850、POST_5 的 comments=220150。交付中“评论”列在 POST_3 行 D7=820850，在 POST_5 行 D9=220150，均与原始材料一致。"
+  }
+ ]
+}

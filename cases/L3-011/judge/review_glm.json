@@ -1,0 +1,26 @@
+{
+  "case": "L3-011",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "L3-011-R01",
+      "verdict": "evidence_error",
+      "location": "交付件 /root/submission/docops_v2_l3_011_xlsx_service_recovery_closeout_output.xlsx 全文提取",
+      "reason": "可见内容基本符合题面：Legacy Dashboard 已被 Dashboard 取代（交付中无 Legacy Dashboard 工作表），Release Queue A1:T10 含九行及全部新增列，Priority/Owner/SLA Hours/Part Cost 映射正确（如 K5=P1、L2=Maya Chen、M2=24、P5=760），N 列年龄公式引用 Dashboard!$B$2，O 列含迟关闭的 TCK-1008 标记 Yes，Exception Review 含 5 行（含 TCK-1003 敏感行），Customer Notices 仅含 5 条可发布行且不含 TCK-1003，Dashboard B6:B11 为六项指标公式，源表 Raw Intake/SLA Policy/Owner Map/Part Catalog/Technician Roster 数值未变。但题面第 18-20 步要求的原生 Excel 表格（ListObject）、Release Queue!G2:G10 数据验证、冻结窗格、以及隐藏 Raw Intake/Scratch Notes/Archive 和工作表重排，在提供的内容提取中均无相应证据（提取仅含单元格值、填充色、条件格式范围和数字格式，未包含表格对象、数据验证、冻结窗格或工作表可见性/顺序信息），无法判定这些明确要求是否落实，故证据不足。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 563,
+    "prompt_tokens": 10405,
+    "total_tokens": 10968,
+    "prompt_tokens_details": {
+      "cached_tokens": 10304
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 221
+    }
+  },
+  "elapsed_seconds": 14.033,
+  "attempts": []
+}

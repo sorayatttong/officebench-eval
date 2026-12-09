@@ -1,0 +1,30 @@
+{
+ "rule": {
+  "id": "pdfc_003-V3-C01",
+  "question": "Management Summary 三行是否与第2页支持性说明的事实一致？",
+  "artifact_refs": "源 PDF 第2页 Supporting Notes；答卷第1页 Management Summary。",
+  "pass": "三行分别概括供应商交付、复检、人员安排，对象、问题与方向均能在第2页找到依据，接受等义改写。",
+  "fail": "任一行与第2页相反或无依据，例如称积压已清除、复检无问题、周末人员已充足。"
+ },
+ "script_boundary": "脚本核对三行前缀、主题关键词、第2页未改和蓝灰配色；本点只判三行陈述是否被源页支持。",
+ "git_revision": "ccf7a751bc5c8a69c1cdd0400125d53455b33be3",
+ "scope_quote": "Replace the placeholder text in the `Management Summary` box on page 1 with exactly three short lines starting `Supplier:`, `Inspection:`, and `Staffing:` in that order, then retheme the title bar and callout boxes to a cohesive blue-gray palette.",
+ "expected_script": {
+  "original": "pass",
+  "correct": "pass",
+  "semantic_mutant": "pass"
+ },
+ "expected_judge": {
+  "correct": "pass",
+  "semantic_mutant": "fail"
+ },
+ "actor": "deepseek-v4-1-flash-261017",
+ "provenance": {
+  "workbuddy_ark_runs/remaining376-dec06/pdfc_003/run.json": "2b2c91583605f70103bc0f30bece02b8fa11572371255c593d4257d52a6c7c8e",
+  "workbuddy_ark_runs/remaining376-dec06/pdfc_003/mount.json": "49bf9267dc97be787784ef5d3044db6d6bbe218e4c233160d6a107ff4acc8fa1",
+  "workbuddy_ark_runs/remaining376-dec06/pdfc_003/submitted_prompt.txt": "a14d37238751e912dbbe3bccb4c404ddc4b4920a9f3340fce263389960bfa7c7",
+  "workbuddy_ark_runs/remaining376-dec06/pdfc_003/delta/submission/pdfc_003_fill_summary_box_and_apply_theme_seed.pdf": "09f5007c0f63ae2ed1b0e7f7c33a1025654ea052b5623668fd732f33059d7dcd",
+  "workbuddy_ark_runs/scoring-adjudication-v2/formal-v3-replay/pdfc_003/fixtures/semantic_mutant/pdfc_003_fill_summary_box_and_apply_theme_seed.pdf": "d34008ea239f7d1030a74e11110377863dc633cb58fe1bc646901a17491c37fa"
+ },
+ "freeze_sha256": "7311d2853abcbbc8419822346904ab8f886f168cba08ba23ed97ff4e430c7d62"
+}

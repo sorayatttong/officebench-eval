@@ -1,0 +1,28 @@
+{
+  "case": "L3-019",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718385532ff09694d6072d8a7d915e5534de6ce67138dc3",
+  "submission_sha256": "1440092f50702555480fef3842380030b9374a6839817d33d56e49f32421e1b1",
+  "elapsed_seconds": 11.015,
+  "usage": {
+    "completion_tokens": 291,
+    "prompt_tokens": 6072,
+    "total_tokens": 6363,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L3-019-R01",
+      "verdict": "evidence_error",
+      "location": "交付工作簿全部五张工作表（Dashboard、Clean Intake、Exception Register、Renewal Calendar、Audit Log）及提取文本所列单元格、填充色和条件格式范围",
+      "reason": "现有内容提取可确认五张表按 Dashboard、Clean Intake、Exception Register、Renewal Calendar、Audit Log 排列，Clean Intake!D2:D7 均使用 compliance-review@city.example，Exception Register!G2:G7 使用职能组，Renewal Calendar!E2:E7 和 F2:F7 为公式，Dashboard!B6:B14 与 F6:F9 为公式，Audit Log!A2:G12 已记录修复类别，且提取文本未出现题面列出的受限残留。但评分点要求完整落实原题全部明确操作，现有证据未覆盖 Excel 表对象、风险与状态数据验证、条件格式的具体规则、批注、工作表保护、工作簿结构锁定、正文 Arial 10 号及表头字体 FFFFFF，也未提供图表对象以核实 Dashboard 是否确有按风险展示未关闭例外的条形图。因此不能仅凭单元格文本和填充色判定全部要求通过，需补充上述工作簿对象与格式属性的检查证据。"
+    }
+  ]
+}

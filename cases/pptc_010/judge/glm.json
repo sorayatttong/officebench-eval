@@ -1,0 +1,28 @@
+{
+  "case": "pptc_010",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718341149e2072246f9b346463aacd40678783357c758ec",
+  "submission_sha256": "00e7a991ca601b51c0c006846ab1e57dd37666cbf799bc2ecd29acc2b764c76d",
+  "elapsed_seconds": 4.448,
+  "usage": {
+    "completion_tokens": 104,
+    "prompt_tokens": 1259,
+    "total_tokens": 1363,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pptc_010-R01",
+      "verdict": "pass",
+      "location": "/root/submission/pptc_010_add_owner_column_from_notes_seed.pptx 第1页 表2",
+      "reason": "交付件在Slide 1的里程碑表新增Owner列（表头第1行末尾为Owner），并按备注面板填入Maya Chen、Ravi Shah、Elena Park，与原备注内容一致，其余内容未改动，符合题面要求。"
+    }
+  ]
+}

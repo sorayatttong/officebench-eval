@@ -1,0 +1,29 @@
+{
+  "task_id": "E2-026_deck_005",
+  "title": "更正季度服务简报封面",
+  "category": "pptx",
+  "checks": [
+    {
+      "name": "可读的交付文件",
+      "passed": true,
+      "detail": "edited.pptx"
+    },
+    {
+      "name": "幻灯片及对象结构保持",
+      "passed": true,
+      "detail": "页数、对象数及对象顺序"
+    },
+    {
+      "name": "目标修改正确",
+      "passed": true,
+      "detail": "text @ 第1页"
+    },
+    {
+      "name": "非目标内容保持",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "passed": true,
+  "score": 100
+}

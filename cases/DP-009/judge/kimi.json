@@ -1,0 +1,70 @@
+{
+  "case": "DP-009",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217967138168412ed1cec50adc32004fbc5d33f36667602e423c",
+  "submission_sha256": "e0f825ac22c88528609f6aeca65c8bfcb0384fa5ba9e1b24def96404904ce0fb",
+  "elapsed_seconds": 25.013,
+  "usage": {
+    "completion_tokens": 1123,
+    "prompt_tokens": 13147,
+    "total_tokens": 14270,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "expanded_clean_and_exception_populations_separated",
+      "verdict": "evidence_error",
+      "location": "output/报价表.xlsx 工作表“报价明细”A1:E81；input/报价内容.md 第8—87行",
+      "reason": "交付完整保留80条报价明细，未见缺价、排除服务、数量不清或需复核记录被混入干净结果；但源表第87行仅有“详细说明”截断这一题面明确要求原样保留的文本异常，不足以证明存在评分点所列各类异常总体，也无法据此要求另设异常状态或分区。现有证据未发现应分离而未分离的实际异常记录。"
+    },
+    {
+      "id": "expanded_status_reason_source_triplet_present",
+      "verdict": "evidence_error",
+      "location": "output/报价表.xlsx 工作表“报价明细”A1:E81及“类别汇总”A1:B6；input/报价内容.md 第6—87行",
+      "reason": "工作簿是源报价表的整理与分类求和，未显示排除、改价、医疗判断等需要解释的实质性决策；五类归属及小计可由“报价明细”的类别、编号和报价列追溯。评分点要求每项实质决策均有状态、理由、来源三件套，但题面未要求该三列，且材料中未提供需作此类决策的记录，不能据此直接判不通过，也不能确认存在已满足三件套要求的决策集合。"
+    },
+    {
+      "id": "artifact_contains_task_specific_evidence_not_placeholders",
+      "verdict": "pass",
+      "location": "output/报价表.xlsx 工作表“报价明细”A1:E81、“类别汇总”A1:B6；input/报价内容.md 第8—87行",
+      "reason": "“报价明细”填入HQ-001至HQ-080共80条具体服务记录，包含类别、服务项目、详细说明和报价，例如A2:E2为常规体检套餐(A档)及0.12万元，A81:E81为健康积分激励体系及7.2万元；“类别汇总”列出五类小计，内容具体且非表头、占位符或通用套话。"
+    },
+    {
+      "id": "detail_summary_semantic_consistency",
+      "verdict": "pass",
+      "location": "output/报价表.xlsx 工作表“报价明细”A2:E81与“类别汇总”A2:B6；input/报价内容.md 第8—87行",
+      "reason": "汇总类别与明细完全一致，顺序为一、二、三、四、五。按明细可核对范围逐类复算：HQ-001—016为11.13，HQ-017—032为23.92，HQ-033—048为85.50，HQ-049—064为150.20，HQ-065—080为104.80，分别等于B2:B6；未发现汇总与明细在类别、范围或金额上的矛盾。"
+    },
+    {
+      "id": "every_visible_quote_module_has_detail_rows",
+      "verdict": "pass",
+      "location": "output/报价表.xlsx 工作表“报价明细”A2:E81及“类别汇总”A2:B6",
+      "reason": "五个汇总模块均有对应明细而非只有小计：一、基础健康体检为第2—17行（HQ-001—016），二、职业健康监护为第18—33行（HQ-017—032），三、心理健康服务为第34—49行（HQ-033—048），四、健康数据平台与分析类为第50—65行（HQ-049—064），五、增值服务与运营保障类为第66—81行（HQ-065—080）。"
+    },
+    {
+      "id": "no_medical_or_policy_overreach",
+      "verdict": "pass",
+      "location": "output/报价表.xlsx 工作表“报价明细”A1:E81、“类别汇总”A1:B6；对照 input/报价内容.md 第8—87行",
+      "reason": "交付内容限于报价字段整理和五类金额求和，所示服务项目及说明来自源表，未新增医疗建议、保障承诺、法律结论或无关说明文字。"
+    },
+    {
+      "id": "source_text_anomalies_are_preserved_without_guessing",
+      "verdict": "pass",
+      "location": "output/报价表.xlsx 工作表“报价明细”D81；input/报价内容.md 第87行",
+      "reason": "源表末行详细说明止于“含小程序开发、礼品采购(年度预算5万内)、运营维”，交付D81逐字保留至“运营维”，没有补全为“运营维护”等推测内容，也未把截断文本解释成新的事实。"
+    },
+    {
+      "id": "expanded_summary_rollups_preserve_minor_but_material_exceptions",
+      "verdict": "evidence_error",
+      "location": "output/报价表.xlsx 工作表“类别汇总”A1:B6及“报价明细”D81；input/报价内容.md 第87行",
+      "reason": "唯一可直接核验的异常是HQ-080详细说明截断，题面明确要求原样保留且不要补全，交付已在D81保留；该文本截断不影响E81=7.2及第五类小计104.8的计算。材料未显示缺价、排除或需复核等会影响汇总解释的小额异常总体，因而无法确认存在被汇总隐藏的材料性异常，也不能仅因汇总页未重复标注截断说明就判失败。"
+    }
+  ]
+}

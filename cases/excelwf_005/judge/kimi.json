@@ -1,0 +1,28 @@
+{
+  "case": "excelwf_005",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "02179671849881276e706cca72a7c4abc35179fe35310d894a5d1",
+  "submission_sha256": "bb0f8beff304ef7d414f5dee4ae52066ca9c0758e2aa591bcc0e78af1e8bf496",
+  "elapsed_seconds": 7.732,
+  "usage": {
+    "completion_tokens": 190,
+    "prompt_tokens": 1140,
+    "total_tokens": 1330,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "excelwf_005-R01",
+      "verdict": "evidence_error",
+      "location": "交付件 /root/submission/excelwf_005_governance_workbook_release_seed.xlsx：提取文本中的 Governance、Dashboard、Archive 工作表及 Dashboard!A1:B3；现有提取未覆盖工作表隐藏状态、表对象、冻结窗格和批注",
+      "reason": "已提取内容可核对工作表显示顺序为 Governance、Dashboard、Archive，Dashboard!B2 为 =Governance!B2、B3 为 =Governance!B3，且三个原工作表均保留；但题面还明确要求 Archive 保持隐藏、将 Governance 区域转换为名为 GovernanceMetrics 的正式表、冻结 Dashboard 标题行，并在 Dashboard 标题单元格添加发布批注。交付提取未提供这些结构和属性，无法判定其余明确要求是否完成。"
+    }
+  ]
+}

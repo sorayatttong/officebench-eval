@@ -1,0 +1,28 @@
+{
+  "case": "E2-019",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "02179671826590282fbdb39865d08dcb106487b8dd17a6dbf7737",
+  "submission_sha256": "975a77dc4e8c9d8c7a3c3d3fa542e96b171c2457a3ebdcd49debccbc0b47e4e1",
+  "elapsed_seconds": 7.771,
+  "usage": {
+    "completion_tokens": 184,
+    "prompt_tokens": 24584,
+    "total_tokens": 24768,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-019-R01",
+      "verdict": "evidence_error",
+      "location": "edited.xlsx 的 Financial_Summary!B5（公式）；当前提取仅覆盖 Overview、XBRL 前 176 行及各表样式摘要，未显示 Financial_Summary 单元格内容或公式",
+      "reason": "题面要求 Financial_Summary!B5 在原公式基础上除以 1,000，并保留对 XBRL 的引用，且非目标单元格保持原样。交付件提取中缺少 Financial_Summary!B5 的原公式、修改后公式及计算结果，无法核实是否保留 XBRL 引用、是否正确除以 1,000，也无法检查非目标单元格是否未改。需补充 input.xlsx 与 edited.xlsx 的 Financial_Summary 表内容及 B5 公式。"
+    }
+  ]
+}

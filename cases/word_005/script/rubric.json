@@ -1,0 +1,30 @@
+{
+ "rule": {
+  "id": "word_005-V3-C01",
+  "question": "21 June 2026 是否为最终批准的关停日期、Ava Singh 是否为 vendor contact list 的最终负责人？",
+  "artifact_refs": "源 Word 会议纪要后段更正；答卷 final_answer.txt 全文。",
+  "pass": "21 June 2026 被明确表述为最终批准（final approved/confirmed）的关停日期，Ava Singh 为 vendor contact list 的最终 action owner。",
+  "fail": "把 21 June 2026 说成暂定、备选或提议日期，或把 Ava Singh 说成已被替换/前任负责人。"
+ },
+ "script_boundary": "脚本核对 21 June 2026、Ava Singh、shutdown 与 owner 词共现，并禁止干扰日期；本点只判最终状态与角色归属。",
+ "git_revision": "ccf7a751bc5c8a69c1cdd0400125d53455b33be3",
+ "scope_quote": "Extract the final approved shutdown date and the final action owner for the vendor contact list.",
+ "expected_script": {
+  "original": "pass",
+  "correct": "pass",
+  "semantic_mutant": "pass"
+ },
+ "expected_judge": {
+  "correct": "pass",
+  "semantic_mutant": "fail"
+ },
+ "actor": "deepseek-v4-1-flash-261017",
+ "provenance": {
+  "workbuddy_ark_runs/remaining376-dec06/word_005/run.json": "bf8d514917a9c5c06d7d31c49160fbd986ee459393054fe326a23c137d996f29",
+  "workbuddy_ark_runs/remaining376-dec06/word_005/mount.json": "48c1507fc21e2040e6b05d55c65a7fd1c48cf425d81be406dc57d8b71169f419",
+  "workbuddy_ark_runs/remaining376-dec06/word_005/submitted_prompt.txt": "65c36ffd02cae45b4b30940c5b51895fd6d7b98aee8a75f6c0143824a3993fb0",
+  "workbuddy_ark_runs/remaining376-dec06/word_005/delta/submission/final_answer.txt": "1ba0c4978018886b1e0511375fa030fb8f37086536d78035f197f41c66f3ef34",
+  "workbuddy_ark_runs/scoring-adjudication-v2/formal-v3-replay/word_005/fixtures/semantic_mutant/final_answer.txt": "1a70b87369db3e805cafdf0dbe02e3ee8c9b724c8c98ad08456924ee4e2d7551"
+ },
+ "freeze_sha256": "b789093ff8e4b010dc85252335cecfe758637d2b93c954ffc8722e86c109388e"
+}

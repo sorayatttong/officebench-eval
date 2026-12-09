@@ -1,0 +1,18 @@
+{
+  "id": "WS-092",
+  "group": "workspace",
+  "scene": "智能写作",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "公司企业文化建设工作方案.doc": "6e0c41e6e6156a9276da1f58cf5510fe0cf677d9512e9d97437c46c0fd2ed361"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked",
+  "passed": 1,
+  "checks": 1,
+  "detail": null,
+  "elapsed_seconds": 0.141
+}

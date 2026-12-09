@@ -1,0 +1,106 @@
+{
+ "role": "native_artifact_only",
+ "rubrics": [
+  {
+   "id": "WS-120-J01",
+   "check": "输出文件ScreenShot_summary.md是否包含了全部7张截图的内容描述？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-120-J02",
+   "check": "总结文档是否将7张截图正确分为AI Agent架构设计、CL-Bench论文、开发环境三个组？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-120-J03",
+   "check": "AI Agent架构部分是否提到了INPUT & ROUTING LAYER、TASK DISTRIBUTION LAYER、AGENT PARADIGM LAYER、OPERATION AGENT LAYER、VLM / LLM API LAYER共五个层级？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-120-J04",
+   "check": "AI Agent架构中TASK DISTRIBUTION LAYER是否列出了Question Answering、Spreadsheet Manipulation、Data Visualization三类任务？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-120-J05",
+   "check": "AGENT PARADIGM LAYER是否对比了Planning-Then-Execution和Reflection-Then-Action两种范式？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-120-J06",
+   "check": "是否说明了ScreenShot_2026-01-10_210325_653.png是Planning-Then-Execution流程的放大图？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-120-J07",
+   "check": "完整架构图中OPERATION AGENT LAYER是否包含Planning Agent、Execution Agent、Code Agent三个角色？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-120-J08",
+   "check": "CL-Bench论文部分是否正确指出论文标题为CL-BENCH: A Benchmark for Context Learning？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-120-J09",
+   "check": "CL-Bench论文摘要中是否提到模型平均仅解决17.2%的任务，GPT-5.1最佳成绩为23.7%？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-120-J10",
+   "check": "CL-Bench数据统计是否提到包含500个复杂上下文、1,899个任务和31,607个验证标准？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-120-J11",
+   "check": "CL-Bench分类部分是否提到将context分为四大类别，进一步划分为18个子类别？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-120-J12",
+   "check": "Category 1 Domain Knowledge Reasoning是否包含finance、healthcare、humanities等子领域？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-120-J13",
+   "check": "Category 2 Rule System Application是否包含game mechanics、programming syntax、legal regulations等子类别？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-120-J14",
+   "check": "是否指出论文作者团队来自Hunyuan Team, Tencent和Fudan University？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-120-J15",
+   "check": "开发环境组Chrome截图中当前用户是否为周煊赫？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-120-J16",
+   "check": "VS Code截图中正在运行哪个脚本，是否正确识别为download_arxiv.py？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-120-J17",
+   "check": "download_arxiv.py下载状态是否正确记录为已下载3972篇，失败221篇？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-120-J20",
+   "check": "是否统计出总截图数量为7张，其中2026-01-10有3张，2026-02-07有4张？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-120-J21",
+   "check": "总结文档是否使用markdown格式，包含标题、表格、分段等正确格式？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-120-J22",
+   "check": "是否总结出所有截图整体都围绕大语言模型/AI Agent研究方向？",
+   "category": "结果评估"
+  }
+ ],
+ "clipped": []
+}

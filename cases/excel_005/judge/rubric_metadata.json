@@ -1,0 +1,22 @@
+{
+ "role": "candidate",
+ "rubrics": [
+  {
+   "id": "excel_005-J01",
+   "dimension": "逻辑性",
+   "use": "语义补评候选｜试跑用，暂不纳入总分",
+   "artifact_refs": "final_answer.txt 的 Note/Why；源工作簿 Ops Summary 与 Monthly Data；需定位原件与交付证据",
+   "question": "是否满足以下可核实的内容要求：指出受反例推翻的是「只有某一个地区低于目标」的排他结论，并用遗漏地区的实际值和目标值说明为什么？",
+   "pass_criteria": [
+    "指出受反例推翻的是「只有某一个地区低于目标」的排他结论，并用遗漏地区的实际值和目标值说明为什么。"
+   ],
+   "fail_criteria": [
+    "只复述一个地区没达标；没有指出排他结论的反例；或把反例与原备注的关系说反。"
+   ],
+   "basis": [
+    "https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/atomic__excel_005_summary_conflict_reasoning_seed/instruction.md"
+   ]
+  }
+ ],
+ "clipped": []
+}

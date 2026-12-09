@@ -1,0 +1,28 @@
+{
+ "case": "L4-056",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "021796716238868bf9418e041ccb1b29ccbd159c75f6f53d0066e",
+ "submission_sha256": "c4e5dd0bc3a66ac602e717df8a080d3b044a1c739d422a1d2cc9fe16117e51d2",
+ "elapsed_seconds": 3.617,
+ "usage": {
+  "completion_tokens": 197,
+  "prompt_tokens": 3789,
+  "total_tokens": 3986,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 28
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "L4-056-J01",
+   "verdict": "pass",
+   "location": "deck 第2页表2（Timeline）与 memo 第29-33行；deck 第4页表2（Action Plan）与 memo 第34-37行；memo 第6-8行摘要",
+   "reason": "两份交付的时间线四行（09:05/09:18/09:42/10:15，S1→S2）与行动表三行（IR-21/22/23，状态Open/Watch/Open）完全一致；严重度路径均为'S1 through 09:42, then S2 through closeout'；摘要归因'Checkout latency was mitigated by payment failover'与消息地图批准措辞一致，未将推测改为已证实。"
+  }
+ ]
+}

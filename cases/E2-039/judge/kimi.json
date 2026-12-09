@@ -1,0 +1,28 @@
+{
+  "case": "E2-039",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718308510a5cf16cfa3c4ebff37e7c43914719d1a7114e6",
+  "submission_sha256": "0e8a62575106932d2f91ee6a843a6fb7702b1c37a71d25fb9b86b9408bb88228",
+  "elapsed_seconds": 6.35,
+  "usage": {
+    "completion_tokens": 171,
+    "prompt_tokens": 7309,
+    "total_tokens": 7480,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-039-R01",
+      "verdict": "pass",
+      "location": "edited.pptx 第1页对象4（封面标题文本框），并对照 input.pptx 第1页对象4及两份文件第1—15页全部对象文本",
+      "reason": "题面要求将封面标题“一线服务工单培训”改为“一线服务工单培训 2026 秋季”，其他内容不动。交付件第1页对象4已准确显示“一线服务工单培训 2026 秋季”，未留下旧标题措辞；第1页对象5—10及第2—15页各对象文本与原件一致，未见邻近文字、数值或其他保留内容被改变。所提供文本证据中也没有替换后文字被遮挡的迹象。"
+    }
+  ]
+}

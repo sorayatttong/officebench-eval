@@ -1,0 +1,18 @@
+{
+  "id": "WS-159",
+  "group": "workspace",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "event_plan_v2.xlsx": "1d7df3ddacb71e6c57a05470b32f2d33d44b22c353866f69f7cd94ab57301d98"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked",
+  "passed": 601,
+  "checks": 601,
+  "detail": "",
+  "elapsed_seconds": 0.219
+}

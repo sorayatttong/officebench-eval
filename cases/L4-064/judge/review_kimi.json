@@ -1,0 +1,26 @@
+{
+  "case": "L4-064",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "items": [
+    {
+      "id": "L4-064-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/docops_v2_l4_064_word_pdf_policy_exception_memo_public_appendix_memo.docx 全文（尤其第7–12行 Contents、第14–58行各节及表格）与 /root/submission/docops_v2_l4_064_word_pdf_policy_exception_memo_public_appendix_appendix.pdf 第1–2页；对照原题 Required Outputs、Required Edit、Preservation Requirements",
+      "reason": "内容层面可核实：备忘录第16、24–29、37、47–50行正确协调了四项例外状态及两个开放阻断项（EX-102、EX-131），PDF第1–2页仅发布EX-102、EX-118、EX-131，未见EX-144或内部法律策略、补偿控制细节，公开ID一致。但交付文件名不是原题Required Outputs明确指定的 docops_v2_l4_064_word_pdf_policy_exception_memo_public_appendix_input.docx 和 public_policy_exception_appendix.pdf；同时，纯文本提取无法确认第7–12行是否为真实TOC域、Appendix A前是否保留分节/分页符、第24–25行两个阻断段落是否高亮，以及PDF书签是否重建。需要DOCX的域代码、分节/分页及高亮信息和PDF书签信息，才能判断这些明确要求及文件名偏差对整体交付的影响。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 314,
+    "prompt_tokens": 3936,
+    "total_tokens": 4250,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "elapsed_seconds": 9.743,
+  "attempts": []
+}

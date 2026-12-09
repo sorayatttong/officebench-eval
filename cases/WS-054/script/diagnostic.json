@@ -1,0 +1,18 @@
+{
+  "id": "WS-054",
+  "group": "workspace",
+  "scene": "智能写作",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "成本质量季度汇总分析报告.doc": "98e0d97fbd2231675b85354058cfb584fe96383bcec6398a8a19a8654433ca5d"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked",
+  "passed": 17,
+  "checks": 17,
+  "detail": "",
+  "elapsed_seconds": 0.325
+}

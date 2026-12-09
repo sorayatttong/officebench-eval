@@ -1,0 +1,18 @@
+{
+  "id": "DP-014",
+  "group": "workbuddy",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "output/安全检查通报汇总.xlsx": "ae19d2de3a5176d91e14c0ad17712f6f7fb6e2086e0f0ef3384bd4fc22753ba5"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked",
+  "passed": 26,
+  "checks": 27,
+  "detail": "",
+  "elapsed_seconds": 2.348
+}

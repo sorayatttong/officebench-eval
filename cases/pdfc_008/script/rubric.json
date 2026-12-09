@@ -1,0 +1,30 @@
+{
+ "rule": {
+  "id": "pdfc_008-V3-C01",
+  "question": "封面 Permit、Supplier、Staffing 三行是否与源文档事实一致？",
+  "artifact_refs": "源 PDF Findings 页；答卷封面摘要框。",
+  "pass": "许可延迟、供应商积压、周末人员受限三项均与源文档一致，接受等义改写。",
+  "fail": "任一行与源文档矛盾或无依据，例如把已获批写成延迟（或反过来）而关键词仍命中。"
+ },
+ "script_boundary": "脚本核对四个页序、三行前缀与关键词；本点只判三行陈述是否被 Findings 页支持。",
+ "git_revision": "ccf7a751bc5c8a69c1cdd0400125d53455b33be3",
+ "scope_quote": "Reorder the pages to `Scope -> Findings -> Recommendations -> Appendix`, then fill the cover summary box with exactly three short lines starting `Permit:`, `Supplier:`, and `Staffing:` in that order.",
+ "expected_script": {
+  "original": "pass",
+  "correct": "pass",
+  "semantic_mutant": "pass"
+ },
+ "expected_judge": {
+  "correct": "pass",
+  "semantic_mutant": "fail"
+ },
+ "actor": "deepseek-v4-1-flash-261017",
+ "provenance": {
+  "workbuddy_ark_runs/remaining376-dec06/pdfc_008/run.json": "7da41bb270765650ad61b92334e0edd712181b1b79179aaaff05e91519c97bf9",
+  "workbuddy_ark_runs/remaining376-dec06/pdfc_008/mount.json": "f18c990fc47bcbb9f967a788b9a9e158beb4e1b62ff3496c2326d349cf0d83f7",
+  "workbuddy_ark_runs/remaining376-dec06/pdfc_008/submitted_prompt.txt": "2c7314137243a791dd060e33994fd958a14490dd2e4fa3ad02e4bb716fbf71e6",
+  "workbuddy_ark_runs/remaining376-dec06/pdfc_008/delta/submission/pdfc_008_reorder_pages_and_add_cover_summary_seed.pdf": "82bf6635a556348f240e0d6668308192a13ebcce1f4aeb7992d4be32175f53ef",
+  "workbuddy_ark_runs/scoring-adjudication-v2/formal-v3-replay/pdfc_008/fixtures/semantic_mutant/pdfc_008_reorder_pages_and_add_cover_summary_seed.pdf": "5105818712b2cb6f9f476ab7fe3e7a46f5ef6adba58b1ef832176c9eab8f25e6"
+ },
+ "freeze_sha256": "35d610e453dfae08372a7ee4ec9f2651b41355feac856a0d98475828bb944593"
+}

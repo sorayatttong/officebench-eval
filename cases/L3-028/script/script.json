@@ -1,0 +1,217 @@
+{
+ "repairs": [],
+ "script": "officebench_docops_native_v4.py",
+ "script_sha256": "059466857a9ccc720352ddf34cccd2878a2288f4de10af0c3b5470fdb7f60711",
+ "runs": {
+  "original": {
+   "baseline": {
+    "status": "pass",
+    "log": ".....                                                                    [100%]\n- generated xml file: <replay>/result.xml -\n5 passed in 2.18s\n",
+    "checks": [
+     {
+      "name": "test_output_exists_and_is_pptx",
+      "verdict": "pass",
+      "detail": ""
+     },
+     {
+      "name": "test_slide_order_size_required_content_and_privacy_cleanup",
+      "verdict": "pass",
+      "detail": ""
+     },
+     {
+      "name": "test_operational_tables_and_speaker_notes",
+      "verdict": "pass",
+      "detail": ""
+     },
+     {
+      "name": "test_theme_background_titles_accent_and_footer",
+      "verdict": "pass",
+      "detail": ""
+     },
+     {
+      "name": "test_source_artifact_was_not_modified",
+      "verdict": "pass",
+      "detail": ""
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 5 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "applied": {
+    "status": "pass",
+    "log": ".....                                                                    [100%]\n- generated xml file: <replay>/result.xml -\n5 passed in 2.18s\n",
+    "checks": [
+     {
+      "name": "test_output_exists_and_is_pptx",
+      "verdict": "pass",
+      "detail": ""
+     },
+     {
+      "name": "test_slide_order_size_required_content_and_privacy_cleanup",
+      "verdict": "pass",
+      "detail": ""
+     },
+     {
+      "name": "test_operational_tables_and_speaker_notes",
+      "verdict": "pass",
+      "detail": ""
+     },
+     {
+      "name": "test_theme_background_titles_accent_and_footer",
+      "verdict": "pass",
+      "detail": ""
+     },
+     {
+      "name": "test_source_artifact_was_not_modified",
+      "verdict": "pass",
+      "detail": ""
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 5 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "artifact": "workbuddy_ark_runs/remaining376-dec06/L3-028/delta/submission/docops_v2_l3_028_pptx_lab_safety_training_deck_remediation_output.pptx",
+   "artifact_sha256": "cebb23ece16080981de803340014d76ff4268bb72f852153e7d6e17e096948ce"
+  },
+  "semantic_mutant": {
+   "baseline": {
+    "status": "pass",
+    "log": ".....                                                                    [100%]\n- generated xml file: <replay>/result.xml -\n5 passed in 2.31s\n",
+    "checks": [
+     {
+      "name": "test_output_exists_and_is_pptx",
+      "verdict": "pass",
+      "detail": ""
+     },
+     {
+      "name": "test_slide_order_size_required_content_and_privacy_cleanup",
+      "verdict": "pass",
+      "detail": ""
+     },
+     {
+      "name": "test_operational_tables_and_speaker_notes",
+      "verdict": "pass",
+      "detail": ""
+     },
+     {
+      "name": "test_theme_background_titles_accent_and_footer",
+      "verdict": "pass",
+      "detail": ""
+     },
+     {
+      "name": "test_source_artifact_was_not_modified",
+      "verdict": "pass",
+      "detail": ""
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 5 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "applied": {
+    "status": "pass",
+    "log": ".....                                                                    [100%]\n- generated xml file: <replay>/result.xml -\n5 passed in 2.31s\n",
+    "checks": [
+     {
+      "name": "test_output_exists_and_is_pptx",
+      "verdict": "pass",
+      "detail": ""
+     },
+     {
+      "name": "test_slide_order_size_required_content_and_privacy_cleanup",
+      "verdict": "pass",
+      "detail": ""
+     },
+     {
+      "name": "test_operational_tables_and_speaker_notes",
+      "verdict": "pass",
+      "detail": ""
+     },
+     {
+      "name": "test_theme_background_titles_accent_and_footer",
+      "verdict": "pass",
+      "detail": ""
+     },
+     {
+      "name": "test_source_artifact_was_not_modified",
+      "verdict": "pass",
+      "detail": ""
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 5 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "artifact": "workbuddy_ark_runs/scoring-adjudication-v2/formal-v3-replay/L3-028/fixtures/semantic_mutant/docops_v2_l3_028_pptx_lab_safety_training_deck_remediation_output.pptx",
+   "artifact_sha256": "e054236a4b127f8c6e809e96b7bfe3b6320cb6b8f9ece59fd6f869c6bc9e889d"
+  },
+  "correct": {
+   "baseline": {
+    "status": "pass",
+    "log": ".....                                                                    [100%]\n- generated xml file: <replay>/result.xml -\n5 passed in 2.25s\n",
+    "checks": [
+     {
+      "name": "test_output_exists_and_is_pptx",
+      "verdict": "pass",
+      "detail": ""
+     },
+     {
+      "name": "test_slide_order_size_required_content_and_privacy_cleanup",
+      "verdict": "pass",
+      "detail": ""
+     },
+     {
+      "name": "test_operational_tables_and_speaker_notes",
+      "verdict": "pass",
+      "detail": ""
+     },
+     {
+      "name": "test_theme_background_titles_accent_and_footer",
+      "verdict": "pass",
+      "detail": ""
+     },
+     {
+      "name": "test_source_artifact_was_not_modified",
+      "verdict": "pass",
+      "detail": ""
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 5 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "applied": {
+    "status": "pass",
+    "log": ".....                                                                    [100%]\n- generated xml file: <replay>/result.xml -\n5 passed in 2.25s\n",
+    "checks": [
+     {
+      "name": "test_output_exists_and_is_pptx",
+      "verdict": "pass",
+      "detail": ""
+     },
+     {
+      "name": "test_slide_order_size_required_content_and_privacy_cleanup",
+      "verdict": "pass",
+      "detail": ""
+     },
+     {
+      "name": "test_operational_tables_and_speaker_notes",
+      "verdict": "pass",
+      "detail": ""
+     },
+     {
+      "name": "test_theme_background_titles_accent_and_footer",
+      "verdict": "pass",
+      "detail": ""
+     },
+     {
+      "name": "test_source_artifact_was_not_modified",
+      "verdict": "pass",
+      "detail": ""
+     }
+    ],
+    "native_assertion_bundle": true,
+    "detail": "原版验证器 5 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+   },
+   "artifact": "workbuddy_ark_runs/remaining376-dec06/L3-028/delta/submission/docops_v2_l3_028_pptx_lab_safety_training_deck_remediation_output.pptx",
+   "artifact_sha256": "cebb23ece16080981de803340014d76ff4268bb72f852153e7d6e17e096948ce"
+  }
+ }
+}

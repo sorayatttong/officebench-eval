@@ -1,0 +1,26 @@
+{
+  "case": "WS-037",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "WS-037-J14",
+      "verdict": "pass",
+      "location": "公司人力资源综合分析报告.docx/md 第七章7.1决策指标体系梳理表（md第445行、pdf第22页）；原始材料1人力资源决策分析大屏1.xlsx 数据!A21=离职180、A22=入职200",
+      "reason": "题面要求联动人力资源决策表分析人事流动。交付在7.1表中准确列出'晋升/转岗/平调/降职/奖励/处罚/离职/入职 60/100/50/20/20/10/180/200'，即入职200人、离职180人与源表A21、A22完全一致；净增长以'净增2.5%'表述（200-180=20人，20/800考勤基数=2.5%），数值与'净增长20人'等价且口径已在报告中说明（Q5人口基数800为考勤口径）。入职、离职人数及净增结果均准确无矛盾，判定通过。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 527,
+    "prompt_tokens": 109989,
+    "total_tokens": 110516,
+    "prompt_tokens_details": {
+      "cached_tokens": 109568
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 304
+    }
+  },
+  "elapsed_seconds": 9.903,
+  "attempts": []
+}

@@ -1,0 +1,32 @@
+{
+  "case": "WS-044",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "items": [
+    {
+      "id": "WS-044-J13",
+      "verdict": "evidence_error",
+      "location": "DevTask_Dashboard.html：已提供侧栏 data-target=\"stack\" 的“技术栈分布”导航，以及第1—496行的样式和任务概览、人员分配开头；id=\"stack\" 的模块正文位于未提供的截断部分",
+      "reason": "题面要求生成包含技术栈分布的HTML看板，评分点进一步要求模块标题为“💻 技术栈分布”且使用横向柱状图。现有交付只能确认存在“技术栈分布”导航，不能确认模块实际标题是否包含“💻”，也不能确认其图表类型；缺少id=\"stack\"的section及其图表生成代码，无法据此判定pass或fail。"
+    },
+    {
+      "id": "WS-044-J15",
+      "verdict": "evidence_error",
+      "location": "DevTask_Dashboard.html：已提供第1—496行，可见任务概览中的“优先级分布”和“当前进度分布”、人员分配中的“工作量构成”，以及技术栈分布、风险预警导航；技术栈、风险和复杂度相关正文及脚本在截断部分",
+      "reason": "评分点要求同时具有优先级、人员、技术栈、风险、复杂度5个图表。当前证据能确认优先级分布图和按人员展示的工作量构成图，但技术栈与风险仅有导航，尚不足以证明对应图表已经实现；已展示部分也未发现复杂度图表。需补充id=\"stack\"、id=\"risk\"的完整模块及全部图表渲染脚本，并全局核查复杂度图表，才能判定五项是否同时满足。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 373,
+    "prompt_tokens": 41798,
+    "total_tokens": 42171,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "elapsed_seconds": 13.512,
+  "attempts": []
+}

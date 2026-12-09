@@ -1,0 +1,52 @@
+{
+ "id": "excel_006",
+ "scene": "智能写作",
+ "status": "scored",
+ "rule_score": {
+  "passed": 1,
+  "total": 1,
+  "unit": "原脚本完整测试包（修正Scheduling 等义词）",
+  "invalid_checks": []
+ },
+ "judge_score": {
+  "passed": 1,
+  "points": 1,
+  "unresolved": 0,
+  "ids": [
+   "excel_006-V3-C01"
+  ],
+  "rules": [
+   {
+    "id": "excel_006-V3-C01",
+    "question": "事件状态有没有写反",
+    "artifact_refs": "源 Incident Log!D2:E7；交付 Executive Summary 第1列正文",
+    "pass": "Executive Summary 中对事件状态的陈述与 Incident Log 相容；只评状态是否被反转或编造，省略个别事件不因此失分。",
+    "fail": "把未签、未入库、未通知或人员不可用等写成已完成或可用，或者虚构已发生的整改或影响。"
+   }
+  ]
+ },
+ "final_score": {
+  "score": 100.0,
+  "low": null,
+  "high": null
+ },
+ "formal_combined": null,
+ "judge_status": "not_frozen",
+ "rule_status": "checked_bundle",
+ "group": "docops",
+ "lane": "pilot_candidate",
+ "script_files": [
+  "script/local_verdict.json",
+  "script/diagnostic.json",
+  "script/script.json",
+  "script/rubric.json",
+  "script/blind_map.json"
+ ],
+ "judge_files": [
+  "judge/kimi.json",
+  "judge/glm.json",
+  "judge/review_kimi.json",
+  "judge/review_glm.json",
+  "judge/rubric_metadata.json"
+ ]
+}

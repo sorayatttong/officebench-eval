@@ -1,0 +1,28 @@
+{
+  "status": "fail",
+  "log": ".FF.                                                                     [100%]\n=================================== FAILURES ===================================\n______________________________ test_deck_content _______________________________\n<replay>/tests/test_outputs.py:399: in test_deck_content\n    _assert_release_facts(deck_text, 'deck summary')\n<replay>/tests/test_outputs.py:334: in _assert_release_facts\n    assert not missing, f'{label}: missing {group_label} tokens {missing!r}'\nE   AssertionError: deck summary: missing pricing-launch exclusion tokens ['pricing launch email', 'delay']\nE   assert not ['pricing launch email', 'delay']\n_______________________ test_memo_content_and_structure ________________________\n<replay>/tests/test_outputs.py:416: in test_memo_content_and_structure\n    _assert_ordered_headings(doc, EXPECT['memo_heading_order'])\n<replay>/tests/test_outputs.py:263: in _assert_ordered_headings\n    assert _vopt_ordered_subset(expected, actual), f\"Unexpected memo headings: {actual!r}\"\nE   AssertionError: Unexpected memo headings: ['Incident Review Executive Memo', 'Executive Summary', 'Timeline', 'Actions and Owners', 'Decision Record', 'Communication', 'Customer Message', 'Release Status']\nE   assert False\nE    +  where False = _vopt_ordered_subset(['Incident Review Executive Memo', 'Executive Summary', 'Timeline', 'Decision Summary', 'Action Plan', 'Customer Message'], ['Incident Review Executive Memo', 'Executive Summary', 'Timeline', 'Actions and Owners', 'Decision Record', 'Communication', ...])\n- generated xml file: <replay>/result.xml -\n=========================== short test summary info ============================\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_deck_content\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_memo_content_and_structure\n2 failed, 2 passed in 2.47s\n",
+  "checks": [
+    {
+      "name": "test_outputs_exist",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_deck_content",
+      "verdict": "fail",
+      "detail": "AssertionError: deck summary: missing pricing-launch exclusion tokens ['pricing launch email', 'delay']\nassert not ['pricing launch email', 'delay']\n<replay>/tests/test_outputs.py:399: in test_deck_content\n    _assert_release_facts(deck_text, 'deck summary')\n<replay>/tests/test_outputs.py:334: in _assert_release_facts\n    assert not missing, f'{label}: missing {group_label} tokens {missing!r}'\nE   AssertionError: deck summary: missing pricing-launch exclusion tokens ['pricing launch email', 'delay']\nE   assert not ['pricing launch email', 'delay']"
+    },
+    {
+      "name": "test_memo_content_and_structure",
+      "verdict": "fail",
+      "detail": "AssertionError: Unexpected memo headings: ['Incident Review Executive Memo', 'Executive Summary', 'Timeline', 'Actions and Owners', 'Decision Record', 'Communication', 'Customer Message', 'Release Status']\nassert False\n +  where False = _vopt_ordered_subset(['Incident Review Executive Memo', 'Executive Summary', 'Timeline', 'Decision Summary', 'Action Plan', 'Customer Message'], ['Incident Review Executive Memo', 'Executive Summary', 'Timeline', 'Actions and Owners', 'Decision Record', 'Communication', ...])\n<replay>/tests/test_outputs.py:416: in test_memo_content_and_structure\n    _assert_ordered_headings(doc, EXPECT['memo_heading_order'])\n<replay>/tests/test_outputs.py:263: in _assert_ordered_headings\n    assert _vopt_ordered_subset(expected, actual), f\"Unexpected memo headings: {actual!r}\"\nE   AssertionError: Unexpected memo headings: ['Incident Review Executive Memo', 'Executive Summary', 'Timeline', 'Actions and Owners', 'Decision Record', 'Communication', 'Customer Message', 'Release Status']\nE   assert False\nE    +  where False = _vopt_ordered_subset(['Incident Review Executive Memo', 'Executive Summary', 'Timeline', 'Decision Summary', 'Action Plan', 'Customer Message'], ['Incident Review Executive Memo', 'Executive Summary', 'Timeline', 'Actions and Owners', 'Decision Record', 'Communication', ...])"
+    },
+    {
+      "name": "test_cross_output_consistency",
+      "verdict": "pass",
+      "detail": ""
+    }
+  ],
+  "native_assertion_bundle": true,
+  "detail": "原版验证器 4 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+}

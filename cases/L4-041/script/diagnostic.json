@@ -1,0 +1,20 @@
+{
+  "id": "L4-041",
+  "group": "docops",
+  "scene": "智能写作",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/docops_v2_l4_041_docx_pdf_xlsx_podcast_caption_delivery_packet_caption_packet.docx": "2b5451b44813f4bdbc2ec1584246f497e414c318578a3e5aae8f4c92e4d5a701",
+    "submission/docops_v2_l4_041_docx_pdf_xlsx_podcast_caption_delivery_packet_show_notes.pdf": "4c2e5b7bd93c9ffaf2aa2292ed43888c4be7fbd85bc674ca5c126b90bf22fdca",
+    "submission/docops_v2_l4_041_docx_pdf_xlsx_podcast_caption_delivery_packet_timing_qc.xlsx": "42bf83d1577079ade7543ca869312b95a10e8abb22df362cd9507531ffbae941"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 0,
+  "checks": 1,
+  "detail": "原版验证器 5 个测试入口；其中断言可能多条，遇首条失败即停止该入口。",
+  "elapsed_seconds": 3.908
+}

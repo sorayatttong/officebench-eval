@@ -1,0 +1,28 @@
+{
+  "case": "excelc_010",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718457118833b5625726f7c6da3e0b25f98b670c6276436",
+  "submission_sha256": "eab268e2b0a416eec521856a0049f3dd054c4545a56faac7e9b7efd44c99890a",
+  "elapsed_seconds": 2.543,
+  "usage": {
+    "completion_tokens": 131,
+    "prompt_tokens": 1356,
+    "total_tokens": 1487,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "excelc_010-R01",
+      "verdict": "pass",
+      "location": "Tracker!D1:D4 及 A2:D2、A4:D4 填充",
+      "reason": "D1新增 Risk Flag 列，D2:D4 使用公式 =IF(B2>=85,\"Critical\",\"\") 等，B2=92、B4=87 满足≥85；第2行与第4行整行（A至D）以 FFFFC7CE 实色填充高亮，第3行（81分）未高亮，符合题面要求。"
+    }
+  ]
+}

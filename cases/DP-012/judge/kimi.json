@@ -1,0 +1,94 @@
+{
+  "case": "DP-012",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796553467670b79d8748f7bc7d5b56cf6863add8bd06e8f05e",
+  "submission_sha256": "83b6945615629873e7a50d7c60ae6e381be4ff594962cee8cf4ce586fabb1379",
+  "elapsed_seconds": 56.119,
+  "usage": {
+    "completion_tokens": 2090,
+    "prompt_tokens": 15379,
+    "total_tokens": 17469,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "detail_summary_semantic_consistency",
+      "verdict": "pass",
+      "location": "output/events.xlsx 的 events、category_summary、unclassified_items 全表；output/news_event_summary.md 第6-26、28-47、49-119、121-145行",
+      "reason": "题面要求摘要与 workbook 的事件数量、分类统计、重复合并和排除原因一致。摘要总览9条事件及EV-001至EV-009的日期、类别、主体、核心事实与 events 第2-10行一致；分类统计2/3/1/3/0与 category_summary 第2-6行一致；17条排除及原因分布与 unclassified_items 第2-18行一致。摘要第118行关于PDF创建/修改时间的陈述虽无原始材料佐证，但不改变事件记录、数量或分类决定，未构成材料性矛盾。"
+    },
+    {
+      "id": "event_ids_and_source_counts_map_consistently_between_summary_and_workbook",
+      "verdict": "pass",
+      "location": "output/events.xlsx events!A2:I10；output/news_event_summary.md 第10-20、30-37、55-65、123-134行",
+      "reason": "题面要求记录 source_files、citation_anchors、merged_source_count，并在摘要中保持一致。摘要中的EV-001至EV-009均指向 workbook 相同事实；各事件来源数2、1、3、1、2、2、3、1、1与 events!I2:I10 一致，合计16。EV-006虽只列一个PDF文件，但正文和附件两个锚点计为2，摘要第47、62行明确解释了按来源锚点计数；来源备注也与各文件实际用途相符。"
+    },
+    {
+      "id": "event_summary_counts_reconcile_to_workbook",
+      "verdict": "pass",
+      "location": "output/events.xlsx events 第2-10行、category_summary 第2-6行、unclassified_items 第2-18行；output/news_event_summary.md 第8、30-47、74-113、140-144行",
+      "reason": "题面要求摘要中的事件数量、分类统计、重复合并和排除原因与 workbook 一致。摘要9条事件可由 events 的9个数据行核对，分类合计2+3+1+3+0=9，来源锚点合计4+7+1+4+0=16；排除合计17，其中窗口外2、背景或展望5、非财经1、页面噪声9，与 unclassified_items 的17行逐项对应，并提供文件级来源和理由，而非只有汇总数字。"
+    },
+    {
+      "id": "expanded_major_sections_are_not_contradictory",
+      "verdict": "pass",
+      "location": "output/events.xlsx 四个工作表全部数据区；output/news_event_summary.md“事件总览”“分类统计”“合并与排除说明”“来源备注”（第6-145行）",
+      "reason": "题面指定四个摘要小节并要求彼此一致。各主要部分对同一记录采用相同日期窗口、事件主体、类别和排除决定：例如EV-005与EV-009分别保留为04-10午间和04-11收盘事件，EV-007统一取公告落款日2026-04-11；重复报道只在事件锚点中留痕，不再列入排除表，摘要第113行对此有明确口径说明，未出现同一记录同时进入互斥类别的无解释冲突。"
+    },
+    {
+      "id": "expanded_summary_uses_same_scope_as_details",
+      "verdict": "pass",
+      "location": "output/events.xlsx events!B2:B10、unclassified_items!B2:E18；output/news_event_summary.md 第3-4、8、24-26、74-119、140-144行",
+      "reason": "题面目标窗口为2026-04-10至2026-04-11，并要求归档非事件和非目标项。摘要与明细均只将该窗口内事实列为事件；04-09供应链改造、04-08消费券提醒列为窗口外，04-12周末预览列为展望而非窗口内事件。摘要明确说明 merged_source_count 是锚点数、重复合并不进入 unclassified_items，因此其统计总体和包含范围均有清楚界定，与明细一致。"
+    },
+    {
+      "id": "policy_program_events_keep_program_subject_not_only_issuer",
+      "verdict": "pass",
+      "location": "output/events.xlsx events!E2:F2、E7:F7，entity_mentions!A2:C3、A19:C21；output/news_event_summary.md 第12、17、24、57、62、138行",
+      "reason": "题面要求主体别名归一和事件分类，规则要求政策事件保留政策主体信息。EV-001的规范主题为“渠道设备更新专项”，EV-006为“小微票据周转便利”，发布机构分别保留在核心事实和 entity_mentions 中，并未取代政策项目或工具成为事件身份；摘要也按两个政策项目分别叙述，没有合并成宽泛的机构级事件。"
+    },
+    {
+      "id": "artifact_contains_task_specific_evidence_not_placeholders",
+      "verdict": "pass",
+      "location": "output/events.xlsx events!A2:I10、entity_mentions!A2:F21、category_summary!A2:E6、unclassified_items!A2:E18；output/news_event_summary.md 第6-145行",
+      "reason": "题面要求完成具体事件抽取、归一、合并、过滤和来源引用。交付填入了星澈云服股份、星澄云服集团、北衡智造股份、渠道设备更新专项等具体主体，包含18.4%、6.8亿元、42.0亿元、51.6等事实指标，以及逐文件章节锚点、排除证据和日期判定说明；四个sheet和四个摘要小节均有实质内容，不是空表、占位符或通用模板。"
+    },
+    {
+      "id": "entity_aliases_do_not_merge_distinct_subjects",
+      "verdict": "pass",
+      "location": "output/events.xlsx entity_mentions!A5:B16、events!E3:F4；output/news_event_summary.md 第26、42、58-59、70、138行；依据 input/entity_dictionary.xlsx 第2-9行",
+      "reason": "题面要求按字典归一主体，字典明确星澄云服是近名干扰、不能并入星澈云服股份。交付将星澈云、星澈云服、星澈云服股份归为星澈云服股份，将星澄云服归为星澄云服集团，并分别形成EV-003经营快报和EV-002框架协议；北衡智能、北衡智造也有明确提及记录映射至北衡智造股份，别名决定有来源章节和归一说明支撑。"
+    },
+    {
+      "id": "entity_mentions_cover_material_subjects_with_type",
+      "verdict": "pass",
+      "location": "output/events.xlsx entity_mentions!A2:F21，events!E2:E10；output/news_event_summary.md 第26、138行",
+      "reason": "题面要求 entity_mentions 记录规范主体、别名和 entity_type。材料事件主体均有带类型的提及记录：政策项目为policy_program，发布机构为policy_issuer，公司为listed_company，宏观指标为macro_indicator，指数为market_index，样本资金利率为market_rate；这些记录附源文件、章节和提及顺序，可与事件行及引用相互核对，未遗漏材料事件主体或丢失类型语境。"
+    },
+    {
+      "id": "event_claims_are_source_bound",
+      "verdict": "pass",
+      "location": "output/events.xlsx events!G2:I10；output/news_event_summary.md 第47、53-65、123-136行",
+      "reason": "题面要求来源引用记录，并允许使用源文件、页面或章节标题和短snippet作为锚点。每条事件均列出真实输入文件路径、章节或附件表位置、定位片段及来源数；合并事件保留多处报道上下文，例如EV-003保留早新闻、快讯流和晚间摘编三处锚点，EV-007保留快讯及摘编两个章节的三处锚点，足以回溯到输入材料。"
+    },
+    {
+      "id": "event_date_and_publication_date_are_not_conflated",
+      "verdict": "pass",
+      "location": "output/events.xlsx events!B2:B10、H6:H8，unclassified_items!B6:E6、B10:E10、B13:E13，category_summary!E4；output/news_event_summary.md 第4、25、60-63、69、84-95、115-119行",
+      "reason": "题面明确不得把页面发布时间、导出时间、文件名日期或推荐模块当作事件日期。EV-007取公告正文落款日2026-04-11而非04-10页面发布日；04-11【更正】只用于确认EV-005的04-10午间事实，没有另造04-11事件；04-12预览和04-09、04-08材料均被排除。澜舟指数正文未给具体发布日，交付按规则回退到页面发布日期2026-04-10，并在 category_summary!E4 和摘要第43、60行明确说明，未将日期依据隐晦混用。"
+    },
+    {
+      "id": "event_identity_preserves_policy_program_vs_issuer_subject",
+      "verdict": "pass",
+      "location": "output/events.xlsx events!C2:F10、entity_mentions!A2:C21；output/news_event_summary.md 第12-20、41-45、57-65、138行",
+      "reason": "题面及规则要求按事件实质分类并保持规范主体。交付将渠道设备更新专项和小微票据周转便利作为政策事件主题，将合成发展改革办公室、合成金融服务局单列为policy_issuer；公司经营快报、框架协议和采购合同分别归于对应listed_company，澜舟物流景气指数、沪澜综合指数和样本资金利率保持各自指标或市场主题身份。事件行与提及表的类型语境共同防止机构、项目、公司和指数相互替代。"
+    }
+  ]
+}

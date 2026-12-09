@@ -1,0 +1,29 @@
+{
+  "task_id": "E2-023_kpi_fill",
+  "title": "Update the margin card color",
+  "category": "pptx",
+  "checks": [
+    {
+      "name": "可读的交付文件",
+      "passed": true,
+      "detail": "edited.pptx"
+    },
+    {
+      "name": "幻灯片及对象结构保持",
+      "passed": true,
+      "detail": "页数、对象数及对象顺序"
+    },
+    {
+      "name": "目标修改正确",
+      "passed": true,
+      "detail": "fill @ 第2页"
+    },
+    {
+      "name": "非目标内容保持",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "passed": true,
+  "score": 100
+}

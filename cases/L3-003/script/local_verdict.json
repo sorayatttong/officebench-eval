@@ -1,0 +1,38 @@
+{
+  "status": "fail",
+  "log": ".FF...                                                                   [100%]\n=================================== FAILURES ===================================\n____________ test_headings_required_text_tables_and_privacy_cleanup ____________\n<replay>/tests/test_outputs.py:199: in test_headings_required_text_tables_and_privacy_cleanup\n    assert not hits, f\"Forbidden visible phrases still present: {hits}\"\nE   AssertionError: Forbidden visible phrases still present: ['legal strategy', 'home address', 'personal phone', 'claimant name']\nE   assert not ['legal strategy', 'home address', 'personal phone', 'claimant name']\n_________ test_ooxml_comments_tracked_changes_and_hidden_text_removed __________\n<replay>/tests/test_outputs.py:209: in test_ooxml_comments_tracked_changes_and_hidden_text_removed\n    assert not hidden_hits, f\"Forbidden phrases remain in package XML: {hidden_hits}\"\nE   AssertionError: Forbidden phrases remain in package XML: ['legal strategy', 'home address', 'personal phone', 'claimant name']\nE   assert not ['legal strategy', 'home address', 'personal phone', 'claimant name']\n- generated xml file: <replay>/result.xml -\n=========================== short test summary info ============================\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_headings_required_text_tables_and_privacy_cleanup\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_ooxml_comments_tracked_changes_and_hidden_text_removed\n2 failed, 4 passed in 3.17s\n",
+  "checks": [
+    {
+      "name": "test_output_exists_and_is_docx",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_headings_required_text_tables_and_privacy_cleanup",
+      "verdict": "fail",
+      "detail": "AssertionError: Forbidden visible phrases still present: ['legal strategy', 'home address', 'personal phone', 'claimant name']\nassert not ['legal strategy', 'home address', 'personal phone', 'claimant name']\n<replay>/tests/test_outputs.py:199: in test_headings_required_text_tables_and_privacy_cleanup\n    assert not hits, f\"Forbidden visible phrases still present: {hits}\"\nE   AssertionError: Forbidden visible phrases still present: ['legal strategy', 'home address', 'personal phone', 'claimant name']\nE   assert not ['legal strategy', 'home address', 'personal phone', 'claimant name']"
+    },
+    {
+      "name": "test_ooxml_comments_tracked_changes_and_hidden_text_removed",
+      "verdict": "fail",
+      "detail": "AssertionError: Forbidden phrases remain in package XML: ['legal strategy', 'home address', 'personal phone', 'claimant name']\nassert not ['legal strategy', 'home address', 'personal phone', 'claimant name']\n<replay>/tests/test_outputs.py:209: in test_ooxml_comments_tracked_changes_and_hidden_text_removed\n    assert not hidden_hits, f\"Forbidden phrases remain in package XML: {hidden_hits}\"\nE   AssertionError: Forbidden phrases remain in package XML: ['legal strategy', 'home address', 'personal phone', 'claimant name']\nE   assert not ['legal strategy', 'home address', 'personal phone', 'claimant name']"
+    },
+    {
+      "name": "test_public_metadata_applied",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_style_layout_footer_and_page_breaks",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_source_artifact_was_not_modified",
+      "verdict": "pass",
+      "detail": ""
+    }
+  ],
+  "native_assertion_bundle": true,
+  "detail": "原版验证器 6 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+}

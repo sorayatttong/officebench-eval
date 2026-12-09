@@ -1,0 +1,142 @@
+{
+  "case": "DA-005",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "02179671390043114537b8110db3a4fe3c298b5fc7a850a59e599",
+  "submission_sha256": "71eb8f7f14406e2e96da8c4394dd7171537545d973ebd9179ccf1285dca1641b",
+  "elapsed_seconds": 41.46,
+  "usage": {
+    "completion_tokens": 2912,
+    "prompt_tokens": 40890,
+    "total_tokens": 43802,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 953
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "discriminator_no_silent_default_for_failed_fields",
+      "verdict": "pass",
+      "location": "execution_lifecycle!H2:L13; allocation_reconcile!K2:L14",
+      "reason": "零数量/零价格的行（LC-003、LC-006、LC-009）均在 lifecycle_diagnosis 中说明原因（成交撤销归零、撤单确认零成交、仅 ACK 未成交）；被替换分配 ALR-ZHE 标 OK_SUPERSEDED 并注明被 ALR-ZHE-R 覆盖，未用默认值掩盖问题。"
+    },
+    {
+      "id": "expanded_repeated_text_is_not_hiding_missing_reasoning",
+      "verdict": "pass",
+      "location": "allocation_reconcile!L2:L14; execution_lifecycle!L2:L13",
+      "reason": "重复的 'no supersession reference' 仅用于确实无替换引用的行，属共享上下文；各行的 lifecycle_diagnosis、evidence_note 均含记录特定的 exec id、价格、数量等具体证据。"
+    },
+    {
+      "id": "critical_blank_or_na_fields_are_explained",
+      "verdict": "pass",
+      "location": "execution_lifecycle!G7,G10; execution_lifecycle!L7,L10",
+      "reason": "LC-006、LC-009 的 exec_ids 为空，但 diagnosis 明确说明为零成交的撤单链/仅 ACK 状态，空值有可见解释，且未计入 clean 成交结果。"
+    },
+    {
+      "id": "discriminator_exception_categories_match_hard_checks",
+      "verdict": "pass",
+      "location": "exceptions!C2:C8",
+      "reason": "异常类别具体且互异：TRADE_CANCEL_LEFT_ORDER_STATE_INCONSISTENT、CONFIRMATION_FOR_CANCELLED_EXECUTION、SUPERSESSION_QTY_SHORTFALL、SUB_ALLOCATION_QTY_OVERAGE、ALLOCATION_BELOW/ABOVE_EXECUTION、STATEMENT_VS_ALLOCATION_SPLIT，覆盖撤销、替换链、分配与持仓失败模式。"
+    },
+    {
+      "id": "execution_cancel_correct_chains_preserve_superseded_events",
+      "verdict": "pass",
+      "location": "execution_lifecycle!L4,L5,L8,L9",
+      "reason": "LC-003 保留被撤销成交 EVB-NKF 及撤销事件 EVC-HCA 并解释经济量为 0；LC-004 保留更正前价格 1511.7→1509.4；LC-007 保留被拒绝撤单链；LC-008 保留被替换分配链，均说明对最终数量的贡献。"
+    },
+    {
+      "id": "expanded_conflicts_have_winner_and_loser_context",
+      "verdict": "pass",
+      "location": "allocation_reconcile!I9:L10; position_close!J8,J11",
+      "reason": "冲突行同时给出期望值与报告值（ALR-ZHE 650 vs ALR-ZHE-R 550；AC-6684 statement 5600 vs 分配口径 4180 vs 执行口径 5580），并说明采用口径及差异原因。"
+    },
+    {
+      "id": "expanded_major_sections_are_not_contradictory",
+      "verdict": "pass",
+      "location": "summary!A2:M11 与各明细 sheet",
+      "reason": "抽查一致：AC-4820 lifecycle_break=1 对应 LC-003，confirmation_break=1 对应 TDR-RAQ，exceptions=2 对应 EX-001/002；AC-8266 allocation_break=1 对应 ALR-ZHE-R，position_break=1 对应 AC-8266 行；AC-6684 position_break=1 对应 159915 行，exceptions=1 对应 EX-007；net_cash_impact 与 lifecycle cash_impact 汇总相符（如 AC-8266 192240+139113=331353）。"
+    },
+    {
+      "id": "expanded_zero_values_are_disambiguated",
+      "verdict": "pass",
+      "location": "execution_lifecycle!I4:K4,I7:K7,I10:K10; confirmation_reconcile!I9:K9",
+      "reason": "LC-003/LC-006/LC-009 的 0 值均由 final_state 与 diagnosis 说明为真实零成交；TDR-RAQ 的 execution_qty=0 与 qty_delta=300 明确表示撤销后无执行支持，未与缺失值混同。"
+    },
+    {
+      "id": "allocation_and_confirmation_breaks_are_not_marked_clean",
+      "verdict": "pass",
+      "location": "confirmation_reconcile!M9; allocation_reconcile!K5,K10; position_close!I5,I8,I11",
+      "reason": "TDR-RAQ 标 BREAK_CANCELLED_EXEC，ALR-QJC(AC-5178) 与 ALR-ZHE-R 标 BREAK，持仓 AC-5178/AC-8266/AC-6684 标对应 break_type，summary 中相应 break 计数非零，未将 break 计为 clean。"
+    },
+    {
+      "id": "allocation_confirmation_and_position_breaks_have_row_level_keys",
+      "verdict": "pass",
+      "location": "exceptions!F2:F8; confirmation_reconcile!N9; allocation_reconcile!A5,A10",
+      "reason": "各 break 行均含行级键：TDR-RAQ→EVB-NKF，ALR-QJC→AC-5178/EVT-DQW，ALR-ZHE-R→EVS-RQL，持仓 break 行含 account/symbol，summary break 计数可回溯到明细行。"
+    },
+    {
+      "id": "artifact_contains_task_specific_evidence_not_placeholders",
+      "verdict": "pass",
+      "location": "全部六个 sheet",
+      "reason": "内容高度任务特定：含具体 exec id（EVN-LTV、EVT-DQW 等）、价格数量（600@42.3、1000@42.52）、日期（2026-06-09/11/13）及来源引用，无占位符或通用样板。"
+    },
+    {
+      "id": "closeout_exception_rows_have_diagnosis_and_source_side",
+      "verdict": "pass",
+      "location": "exceptions!B2:G8",
+      "reason": "每条异常含 source_layer（execution_lifecycle/confirmation/allocation/position_close）、具体 primary_cause、affected_ids 与含金额和事件引用的 evidence_note，clean 行与 break 行分离。"
+    },
+    {
+      "id": "closeout_exceptions_reconcile_to_lifecycle_rows",
+      "verdict": "pass",
+      "location": "exceptions!F2:F8 对照 execution_lifecycle!A2:G13",
+      "reason": "EX-001 引用 LC-003/EVB-NKF/EVC-HCA，EX-004 引用 EVT-DQW（LC-002），EX-003 引用 EVS-RQL（LC-008），均可回溯到 lifecycle 行的 exec_ids；撤销/未匹配记录未混入正常行。"
+    },
+    {
+      "id": "exceptions_are_separated",
+      "verdict": "pass",
+      "location": "exceptions sheet; 各明细 status 列",
+      "reason": "exceptions 独立成表，明细中 break 行均有非 OK 状态（BREAK/BREAK_CANCELLED_EXEC/ALLOCATION_*_EXECUTION 等）及原因说明，与 clean 行区分。"
+    },
+    {
+      "id": "execution_position_close_balances_three_sources",
+      "verdict": "pass",
+      "location": "position_close!A2:J12",
+      "reason": "每行含 opening、execution_delta、allocation_delta、expected_closing、statement_closing、break_type、evidence_note；break 归因到具体层（如 AC-8266 归因 ALR-ZHE-R 替换短缺，AC-6684 归因分户重复计数）。"
+    },
+    {
+      "id": "execution_summary_is_by_account_portfolio_and_domain",
+      "verdict": "pass",
+      "location": "summary!A1:M11",
+      "reason": "按 account_id/portfolio_id 分行，含 lifecycle/confirmation/allocation/position 四域的 ok/break 计数及 exception 总数、net_delta_qty、net_cash_impact，可回溯明细。"
+    },
+    {
+      "id": "lifecycle_final_state_preserves_replacement_cancel_and_zero_quantity_semantics",
+      "verdict": "pass",
+      "location": "execution_lifecycle!H2:H13",
+      "reason": "final_state 区分 FILLED_MULTI_PARTIAL、FILLED_AFTER_REPLACE、TRADE_CANCELLED_ZERO_FILL、FILLED_PRICE_CORRECTED、CANCELLED_NO_FILL、FILLED_CANCEL_REJECTED、ACKED_NO_FILL 等，保留替换/撤销/更正/零数量语义。"
+    },
+    {
+      "id": "lifecycle_rows_keep_exec_ids_final_state_and_quantity_context",
+      "verdict": "pass",
+      "reason": "每行绑定 order_ids、exec_ids、side、symbol、executed_qty、avg_price、final_state 与 diagnosis；零成交链（LC-006/LC-009）与普通成交行可区分。",
+      "location": "execution_lifecycle!A2:L13"
+    },
+    {
+      "id": "lifecycle_rows_preserve_source_event_chain",
+      "verdict": "pass",
+      "location": "execution_lifecycle!F2:G13,L2:L13",
+      "reason": "行内保留订单链（OMS-VR;OMS-VRR、OMS-QL;OMS-QLC）、成交与撤销/更正事件（EVC-HCA、EVF-PXA 在 diagnosis 中），部分成交、撤销、更正均可审计。"
+    },
+    {
+      "id": "workbook_is_closeout_reconciliation",
+      "verdict": "pass",
+      "location": "output/execution_closeout_reconcile.xlsx 六个 sheet",
+      "reason": "工作簿含题目要求的六个 sheet 及全部指定列名，为结构化的执行收口对账交付物。"
+    }
+  ]
+}

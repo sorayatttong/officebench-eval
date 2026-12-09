@@ -1,0 +1,28 @@
+{
+  "case": "E2-021",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217967185209282ac1724e6f71a4fb7b16b6b0a2461ae8b011b6",
+  "submission_sha256": "57655398ae2932fb55fb70b36f3c531807a75e8b347f3dbf567565902c602bfd",
+  "elapsed_seconds": 5.179,
+  "usage": {
+    "completion_tokens": 165,
+    "prompt_tokens": 2099,
+    "total_tokens": 2264,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-021-R01",
+      "verdict": "pass",
+      "location": "edited.pptx 第1页对象1；对照 input.pptx 第1页对象1及第2—5页各对象、第3页对象2图1、第4页表2",
+      "reason": "题面要求仅将封面标题由「Q1 Business Review」改为「Q2 Business Review」，且不改变其他对象。交付件第1页对象1已准确显示「Q2 Business Review」，未留下旧措辞；第1页其余对象及第2—5页文字、表格、图表分类与数值均与原件一致，各页显式RGB统计也未变化，未见保留内容被改动的证据。"
+    }
+  ]
+}

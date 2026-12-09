@@ -1,0 +1,22 @@
+{
+ "role": "candidate_overlap",
+ "rubrics": [
+  {
+   "id": "L4-050-R01",
+   "dimension": "准确性",
+   "use": "原要求复核｜与脚本重合诊断",
+   "question": "交付物是否落实原题明确要求：Create produced_exhibit_binder.pdf, production_privilege_log.xlsx, and production_index_memo.docx. Produce only PROD-001 through PROD-004 with Bates ACME-000001 through ACME-000007 and document bookmarks; log PRIV-005 through PRIV-007 without revealing legal strategy; exclude NONRESP-008 and NONRESP-009; preserve workbook formulas/tables/validation/hidden sheets and Word TOC.；Cross-document, multi-output workflow with PDF Bates/bookmark operations, Excel privilege-log controls, Word production memo structure, and public/privileged boundary enforcement.；A .pdf exhibit binder, .xlsx production/privilege workbook, and .docx production memo saved to /root/submission.",
+   "pass_criteria": [
+    "在原题指定的对象和范围内完成明确要求的操作，结果与题面、原始材料一致。"
+   ],
+   "fail_criteria": [
+    "遗漏明确要求、改错对象或范围，或交付内容与原始材料冲突。"
+   ],
+   "basis": [
+    "Create produced_exhibit_binder.pdf, production_privilege_log.xlsx, and production_index_memo.docx. Produce only PROD-001 through PROD-004 with Bates ACME-000001 through ACME-000007 and document bookmarks; log PRIV-005 through PRIV-007 without revealing legal strategy; exclude NONRESP-008 and NONRESP-009; preserve workbook formulas/tables/validation/hidden sheets and Word TOC.；Cross-document, multi-output workflow with PDF Bates/bookmark operations, Excel privilege-log controls, Word production memo structure, and public/privileged boundary enforcement.；A .pdf exhibit binder, .xlsx production/privilege workbook, and .docx production memo saved to /root/submission."
+   ]
+  }
+ ],
+ "clipped": [],
+ "missing": []
+}

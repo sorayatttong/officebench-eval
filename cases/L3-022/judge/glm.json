@@ -1,0 +1,28 @@
+{
+ "case": "L3-022",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "0217967162273003749365b55318faa75db47eb4778acb3ed0c77",
+ "submission_sha256": "8968eae71ec32802543d3562b2f0833003aa2342fed30a044ee290eaded4f6d8",
+ "elapsed_seconds": 4.139,
+ "usage": {
+  "completion_tokens": 203,
+  "prompt_tokens": 5362,
+  "total_tokens": 5565,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 65
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "L3-022-J01",
+   "verdict": "pass",
+   "location": "交付件第2页对象4（Exercise Scope 正文）、第1页对象6、第3页表4、第8页表4",
+   "reason": "题面要求区分演练情景、观测事实与后续改进。交付第2页明确写明情景为“during a simulated cyber incident”，第1页标注“One-day tabletop”，演练事件以时间线表格呈现为演练记录；第8页 After-Action Commitments 以承诺/到期日形式呈现后续改进，未把演练假设写成已发生的真实事件，也未增加材料未证实的事件结论。"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "case": "WS-092",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "021796715986059b8b2db5ad8d9605f3baecb70a2647fd84e316c",
+ "submission_sha256": "0b701f5235fffdf9befadfa9a370ef67354cb48017b202472a19a7e0bc23d4db",
+ "elapsed_seconds": 3.756,
+ "usage": {
+  "completion_tokens": 225,
+  "prompt_tokens": 2327,
+  "total_tokens": 2552,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-092-J01",
+   "verdict": "evidence_error",
+   "location": "公司企业文化建设工作方案.doc（全文）",
+   "reason": "交付件文本提取失败（ValueError），无法核对总则部分的编制目的、适用范围、基本原则是否按原文件（如文化建设管理5.txt第二条基本原则）规范输出，缺少可读的文档内容证据。"
+  },
+  {
+   "id": "WS-092-J02",
+   "verdict": "evidence_error",
+   "location": "公司企业文化建设工作方案.doc（各章节）",
+   "reason": "交付件文本提取失败，无法核对各章节是否明确对应模块的工作要求与执行标准，缺少可读的文档内容证据。"
+  },
+  {
+   "id": "WS-092-J06",
+   "verdict": "evidence_error",
+   "location": "公司企业文化建设工作方案.doc（全文，含考核与培训章节）",
+   "reason": "交付件文本提取失败，无法核对方案整体逻辑、考核评价机制（对应文化建设管理19.txt绩效考核内容）及培训内容（对应文化建设管理13.txt培训计划要求）是否符合原文件要求，缺少可读的文档内容证据。"
+  }
+ ]
+}

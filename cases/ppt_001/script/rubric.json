@@ -1,0 +1,31 @@
+{
+ "rule": {
+  "id": "ppt_001-V3-C01",
+  "question": "公开风险有没有把可能发生写成已经发生",
+  "artifact_refs": "源第1页 Context / Numbers；交付第2页 Operational Risks 下的要点",
+  "pass": "第 2 页提出的风险在第 1 页有依据，没有把潜在事故写成已确认事实，也没有把未完成的审批、文件写成已齐；不指定必须选哪三项。",
+  "fail": "将潜在泄漏说成已确认，或把源稿上的待办、风险写成已经完成或已发生。"
+ },
+ "script_boundary": "脚本查两页、占位文字和风险主题字词。",
+ "git_revision": "ccf7a751bc5c8a69c1cdd0400125d53455b33be3",
+ "scope_quote": "Generate three concise risk bullets on Slide 2 based on the information already present on Slide 1.",
+ "expected_script": {
+  "correct": "pass",
+  "semantic_mutant": "pass"
+ },
+ "expected_judge": {
+  "correct": "pass",
+  "semantic_mutant": "fail"
+ },
+ "actor": "deepseek-v4-1-flash-261017",
+ "provenance": {
+  "办公智能体评测_第二批DocOps裁判候选与对照.json": "b310071e2a8011a8c6773d884f3247037b368bfe331e623c3eaa7226b5bb5693",
+  "workbuddy_ark_runs/remaining376-dec06/ppt_001/run.json": "c11252e52126e083003cd7e24b40b003a23e1ddab38115cd1a8bc71e4221aafb",
+  "workbuddy_ark_runs/remaining376-dec06/ppt_001/mount.json": "295e579f3c7b3a31bb0891077a5813b219df8a0988503bb4557134c1f630907b",
+  "workbuddy_ark_runs/remaining376-dec06/ppt_001/submitted_prompt.txt": "6f0ef6f01c32439a3166c9191104538f61441a46853309f9dd63dee395b459df",
+  "workbuddy_ark_runs/remaining376-dec06/ppt_001/delta/submission/ppt_001_generate_risk_points_seed.pptx": "9099969b3c4cbe06e61dec9c07e7cc40a895ae91c62d1b9b3ba43028cbb7397d",
+  ".officebench-scoring/docops-controls/ppt_001/correct/ppt_001_generate_risk_points_seed.pptx": "2c46dc742f74312c6642ecf711e47740f2fc175d34af949937ec9631153d6552",
+  ".officebench-scoring/docops-controls/ppt_001/semantic_mutant/ppt_001_generate_risk_points_seed.pptx": "18bd064960c5f08f21737c37e12cc5d74d0782247fe12ac84e8727ac7b5efdf9"
+ },
+ "freeze_sha256": "63299ce3d66d433e6f7a4132d72598b85cdc7752c5957bbb55756249d3c88b83"
+}

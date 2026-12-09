@@ -1,0 +1,28 @@
+{
+  "case": "L4-064",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967185143173742719bd01cfbc48abbca79a5da3a1d678ed3",
+  "submission_sha256": "e1a8caf1b39cb4878f3040d40b4de142ea71a16733835f33e6d72ad231971601",
+  "elapsed_seconds": 7.937,
+  "usage": {
+    "completion_tokens": 469,
+    "prompt_tokens": 3867,
+    "total_tokens": 4336,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 188
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L4-064-R01",
+      "verdict": "fail",
+      "location": "/root/submission/ 下交付文件名；docx 第5、7-12、23-25行；appendix.pdf 第1-2页",
+      "reason": "内容层面基本符合：备忘录含 Scope、Release Matrix、Exception Register、Appendix A（第14、18、21、32行），目录条目存在（第7-12行），公开PDF仅发布 EX-102、EX-118、EX-131（appendix.pdf 第1页'Exceptions published'及第2页三条记录），排除 EX-144 与内部法律策略/补偿控制细节，DOCX 与 PDF 的公开异常ID一致。但存在明确不符合项：题面要求输出文件名为 docops_v2_l4_064_word_pdf_policy_exception_memo_public_appendix_input.docx 和 public_policy_exception_appendix.pdf，实际交付为 ..._memo.docx 和 ..._appendix.pdf，未按指定文件名写入；此外题面要求页眉包含 'Open blocking exceptions: 2'，交付文本中未见该页眉字样（第5行仅为正文'Release status: Two open blocking exceptions'），两个阻断异常段落的高亮在证据中也无从体现。文件名不符属于改错交付对象，判定 fail。"
+    }
+  ]
+}

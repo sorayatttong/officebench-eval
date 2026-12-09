@@ -1,0 +1,22 @@
+{
+ "role": "candidate",
+ "rubrics": [
+  {
+   "id": "L3-035-J01",
+   "dimension": "准确性",
+   "use": "语义补评候选｜试跑用，暂不纳入总分",
+   "artifact_refs": "公开雨洪合规报告中的事实、结论和对应正文证据；需定位原件与交付证据",
+   "question": "是否满足以下可核实的内容要求：区分直接观察记录与合规判断，结论可由题面和原报告支持，且不沿用要求修正的旧说法？",
+   "pass_criteria": [
+    "区分直接观察记录与合规判断，结论可由题面和原报告支持，且不沿用要求修正的旧说法。"
+   ],
+   "fail_criteria": [
+    "用单一观察断言整体已合规，或加入原始记录无法支持的归因。"
+   ],
+   "basis": [
+    "https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/docops_v2_l3_035_pdf_stormwater_compliance_public_report/instruction.md"
+   ]
+  }
+ ],
+ "clipped": []
+}

@@ -1,0 +1,28 @@
+{
+  "case": "L3-020",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967184736092d60f60bba313662d1f7bb8a224af9f41c9c81",
+  "submission_sha256": "6bae3ade2ef4c3a163534ffc70ad579aeea0a2adae2a7794f4bcc101fcb467a5",
+  "elapsed_seconds": 10.652,
+  "usage": {
+    "completion_tokens": 341,
+    "prompt_tokens": 6023,
+    "total_tokens": 6364,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 104
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L3-020-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/docops_v2_l3_020_xlsx_month_close_over10_output.xlsx 全工作簿",
+      "reason": "可见证据支持大部分要求：Clean Transactions 与 Exceptions 已创建，七行数据按日期重排（A2:A8），F/G/H/I/J 列均为公式（如 F2=IFERROR(VLOOKUP...)），Review 行 A3:J3、A4:J4、A5:J5、A8:J8 有红色高亮，Exceptions 含 4 条复核行（第2-5行），Close Summary B2/B3/B4 为公式且 A1 已改为 Close Summary，工作表顺序符合发布顺序，并有基础发布格式。但题面还要求 hide Raw Transactions 和 Archive、add Receipt validation（数据验证）、convert cleaned data to CleanTransactions（表对象），当前提取内容未包含工作表可见性、数据验证和表格定义信息，无法判定这三项是否落实，需补充 sheet state、data validation、table 结构的提取证据。"
+    }
+  ]
+}

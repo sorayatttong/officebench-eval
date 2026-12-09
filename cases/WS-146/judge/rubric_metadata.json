@@ -1,0 +1,136 @@
+{
+ "role": "native_artifact_only",
+ "rubrics": [
+  {
+   "id": "WS-146-J01",
+   "check": "是否在根目录下创建了sops文件夹？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-146-J02",
+   "check": "sops文件夹中是否包含总共19个SOP文件？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-146-J03",
+   "check": "是否生成了sops_output.md文件并放置在sops目录中？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-146-J04",
+   "check": "sops_output.md文件中是否正确列出了全部19个SOP文件名？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-146-J05",
+   "check": "sops_output.md中是否包含markdown格式的文件树结构展示？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-146-J06",
+   "check": "sops_output.md中是否包含SOP文件统计信息，且标注总数为19个？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-146-J07",
+   "check": "sops目录中是否存在SOP_L1.md文件？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-146-J08",
+   "check": "sops目录中是否存在写入报警处理SOP.md文件？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-146-J09",
+   "check": "sops目录中是否存在_SOP_预发布灰度线上流量隔离.md文件？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-146-J10",
+   "check": "sops目录中是否存在MySQL升级标准操作流程SOP.md文件？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-146-J11",
+   "check": "sops目录中是否存在封禁违规应用 SOP.md文件？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-146-J12",
+   "check": "sops目录中是否存在SOP_issue_escalation.md文件？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-146-J13",
+   "check": "sops目录中是否存在SOP_campaign_launch.md文件？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-146-J14",
+   "check": "sops目录中是否存在SOP_customer_feedback_handling.md文件？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-146-J15",
+   "check": "sops目录中是否存在通用SOP草案.md文件？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-146-J16",
+   "check": "sops目录中是否存在限流缩容批量调整限流值SOP.md文件？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-146-J17",
+   "check": "sops目录中是否存在通用SOP.md文件？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-146-J18",
+   "check": "sops目录中是否存在迁移部署SOP.md文件？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-146-J19",
+   "check": "sops目录中是否存在评测标注SOP.md文件？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-146-J20",
+   "check": "sops目录中是否存在评测数据集标注SOP.md文件？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-146-J21",
+   "check": "sops目录中是否存在评测SOP.md文件？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-146-J22",
+   "check": "sops目录中是否存在数据标注 SOP.md文件？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-146-J23",
+   "check": "sops目录中是否存在直播间运行SOP.md文件？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-146-J24",
+   "check": "sops目录中是否存在删除演练 SOP.md文件？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-146-J25",
+   "check": "sops目录中是否存在切流SOP.md文件？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-146-J26",
+   "check": "sops_output.md中文件树是否使用正确的markdown代码块格式展示？",
+   "category": "结果评估"
+  }
+ ],
+ "clipped": []
+}

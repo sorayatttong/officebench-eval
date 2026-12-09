@@ -1,0 +1,28 @@
+{
+  "case": "L4-046",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718508322f5b3d0a7c8863bd3ab04f9ae7f041b105e83ea",
+  "submission_sha256": "2115331e160df97c745f7aa0325e8decbd4fc857ec3cc02f6ded6e04bed8d8c9",
+  "elapsed_seconds": 9.602,
+  "usage": {
+    "completion_tokens": 338,
+    "prompt_tokens": 3484,
+    "total_tokens": 3822,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L4-046-R01",
+      "verdict": "evidence_error",
+      "location": "题面 Required Outputs 要求 /root/submission/docops_v2_l4_046_pdf_word_campus_evacuation_signage_runbook_input.pdf 与 /root/submission/floor_marshal_drill_runbook.docx；实际提取范围为 /root/submission/docops_v2_l4_046_pdf_word_campus_evacuation_signage_runbook_packet.pdf 第1—4页，以及 /root/submission/docops_v2_l4_046_pdf_word_campus_evacuation_signage_runbook_document.docx 第1—86行。",
+      "reason": "现有内容显示 PDF 第1—4页仅含 Z-1A、Z-2B、Z-3C，DOCX 第20、29、36、64—73行保留全部区域、Z-4D、Radio 99 和内部说明，第34—37行有高风险演练控制内容；但仍无法判定原要求整体通过：两个交付文件均未使用题面指定文件名，且文本提取不能确认 PDF 书签、DOCX 横向页面、实时 TOC 域以及高风险说明的高亮格式。需补充 /root/submission 实际文件清单、PDF 书签结构，以及 DOCX 的页面设置、TOC 域代码和高亮/底纹属性；若实际仅有当前两个异名文件，则还构成明确文件名要求遗漏。"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "status": "partial",
+  "log": ".FFFF                                                                    [100%]\n=================================== FAILURES ===================================\n_______________ test_appeal_letter_structure_content_and_privacy _______________\n<replay>/tests/test_outputs.py:138: in test_appeal_letter_structure_content_and_privacy\n    assert _heading_order(doc) == EXPECT[\"doc_heading_order\"]\nE   AssertionError: assert ['Prior Autho... Action', ...] == ['Prior Autho... Action', ...]\nE     \nE     At index 0 diff: 'Prior Authorization Appeal' != 'Prior Authorization Appeal Letter'\nE     Use -v to get more diff\n___________________ test_workbook_structure_tables_controls ____________________\n<replay>/tests/test_outputs.py:151: in test_workbook_structure_tables_controls\n    assert wb.sheetnames == EXPECT[\"sheet_order\"]\nE   AssertionError: assert ['Summary', '..._Review', ...] == ['Appeal Summ... Review', ...]\nE     \nE     At index 0 diff: 'Summary' != 'Appeal Summary'\nE     Left contains 4 more items, first extra item: 'Raw_Clinical'\nE     Use -v to get more diff\n_______________________ test_workbook_values_and_privacy _______________________\n<replay>/tests/test_outputs.py:171: in test_workbook_values_and_privacy\n    assert _rows(wb[\"Appeal Summary\"], 1, 13, 4) == _expected_rows(EXPECT[\"summary_rows\"])\n/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/openpyxl/workbook/workbook.py:287: in __getitem__\n    raise KeyError(\"Worksheet {0} does not exist.\".format(key))\nE   KeyError: 'Worksheet Appeal Summary does not exist.'\n________________________ test_cross_output_consistency _________________________\n<replay>/tests/test_outputs.py:186: in test_cross_output_consistency\n    assert wb[\"Appeal Summary\"][\"B6\"].value == \"=B5+60\"\n/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/openpyxl/workbook/workbook.py:287: in __getitem__\n    raise KeyError(\"Worksheet {0} does not exist.\".format(key))\nE   KeyError: 'Worksheet Appeal Summary does not exist.'\n- generated xml file: <replay>/result.xml -\n=========================== short test summary info ============================\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_appeal_letter_structure_content_and_privacy\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_workbook_structure_tables_controls\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_workbook_values_and_privacy\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_cross_output_consistency\n4 failed, 1 passed in 2.96s\n",
+  "checks": [
+    {
+      "name": "test_outputs_exist",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_appeal_letter_structure_content_and_privacy",
+      "verdict": "fail",
+      "detail": "AssertionError: assert ['Prior Autho... Action', ...] == ['Prior Autho... Action', ...]\n  \n  At index 0 diff: 'Prior Authorization Appeal' != 'Prior Authorization Appeal Letter'\n  Use -v to get more diff\n<replay>/tests/test_outputs.py:138: in test_appeal_letter_structure_content_and_privacy\n    assert _heading_order(doc) == EXPECT[\"doc_heading_order\"]\nE   AssertionError: assert ['Prior Autho... Action', ...] == ['Prior Autho... Action', ...]\nE     \nE     At index 0 diff: 'Prior Authorization Appeal' != 'Prior Authorization Appeal Letter'\nE     Use -v to get more diff"
+    },
+    {
+      "name": "test_workbook_structure_tables_controls",
+      "verdict": "fail",
+      "detail": "AssertionError: assert ['Summary', '..._Review', ...] == ['Appeal Summ... Review', ...]\n  \n  At index 0 diff: 'Summary' != 'Appeal Summary'\n  Left contains 4 more items, first extra item: 'Raw_Clinical'\n  Use -v to get more diff\n<replay>/tests/test_outputs.py:151: in test_workbook_structure_tables_controls\n    assert wb.sheetnames == EXPECT[\"sheet_order\"]\nE   AssertionError: assert ['Summary', '..._Review', ...] == ['Appeal Summ... Review', ...]\nE     \nE     At index 0 diff: 'Summary' != 'Appeal Summary'\nE     Left contains 4 more items, first extra item: 'Raw_Clinical'\nE     Use -v to get more diff"
+    },
+    {
+      "name": "test_workbook_values_and_privacy",
+      "verdict": "verifier_error",
+      "detail": "KeyError: 'Worksheet Appeal Summary does not exist.'\n<replay>/tests/test_outputs.py:171: in test_workbook_values_and_privacy\n    assert _rows(wb[\"Appeal Summary\"], 1, 13, 4) == _expected_rows(EXPECT[\"summary_rows\"])\n/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/openpyxl/workbook/workbook.py:287: in __getitem__\n    raise KeyError(\"Worksheet {0} does not exist.\".format(key))\nE   KeyError: 'Worksheet Appeal Summary does not exist.'"
+    },
+    {
+      "name": "test_cross_output_consistency",
+      "verdict": "verifier_error",
+      "detail": "KeyError: 'Worksheet Appeal Summary does not exist.'\n<replay>/tests/test_outputs.py:186: in test_cross_output_consistency\n    assert wb[\"Appeal Summary\"][\"B6\"].value == \"=B5+60\"\n/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/openpyxl/workbook/workbook.py:287: in __getitem__\n    raise KeyError(\"Worksheet {0} does not exist.\".format(key))\nE   KeyError: 'Worksheet Appeal Summary does not exist.'"
+    }
+  ],
+  "detail": "部分原测试未完成；详见逐项日志。"
+}

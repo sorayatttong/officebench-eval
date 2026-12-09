@@ -1,0 +1,28 @@
+{
+  "case": "pdfxr_001",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718352834947f67a0e62911d843d72b83fab1f50f2a238d",
+  "submission_sha256": "121d80ae25f5b3f16b4b31774f68b5e84dc3d4ebfa2b9bdf66f9dc959722bcf4",
+  "elapsed_seconds": 6.64,
+  "usage": {
+    "completion_tokens": 243,
+    "prompt_tokens": 984,
+    "total_tokens": 1227,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pdfxr_001-R01",
+      "verdict": "evidence_error",
+      "location": "交付文件 /root/submission/pdfxr_001_board_packet_cover_appendix_refresh_and_bookmarks_seed.pdf 第1—4页；需进一步核查该 PDF 的书签/大纲（outline）对象",
+      "reason": "页面内容证据显示：第2页旧附录（Old Appendix）已删除，未增加额外页面；第1页 Meeting Date 为 January 13, 2025、Approved Motions 为 2、Appendix Pages 为 1，并含 Attendance: see Public Minutes；第4页 Finance Appendix 的两条说明与 finance_memo.docx 第1—2行一致，页面标题均保留。但题面明确要求重建 Agenda、Minutes、Finance Appendix、Attendance 四个顶层书签，现有文本提取未覆盖 PDF 书签/大纲，无法确认该书签要求是否完成，也缺少 Attendance 汇总行具体应取内容的可核对依据，因此不能判定整体通过。"
+    }
+  ]
+}

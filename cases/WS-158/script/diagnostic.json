@@ -1,0 +1,18 @@
+{
+  "id": "WS-158",
+  "group": "workspace",
+  "scene": "智能写作",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "运营团队工作计划.md": "3f4986a615cbcd6a0b435949c3e9810c0a7dce1b801535a38ccd2674b9d86ebc"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked",
+  "passed": 2,
+  "checks": 3,
+  "detail": null,
+  "elapsed_seconds": 0.019
+}

@@ -1,0 +1,28 @@
+{
+  "case": "pdfxr_005",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718753524b775ef38f1ee27b2e55af1b66efc6d95842eec",
+  "submission_sha256": "dcac33431db443803311e087d4c0cdfdfd74fb00a17c2c3da46fb67327ef46a0",
+  "elapsed_seconds": 8.514,
+  "usage": {
+    "completion_tokens": 250,
+    "prompt_tokens": 1102,
+    "total_tokens": 1352,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 36
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pdfxr_005-R01",
+      "verdict": "evidence_error",
+      "location": "交付件 /root/submission/pdfxr_005_closeout_binder_reorder_status_summary_and_tabs_seed.pdf 全文（第1–4页）",
+      "reason": "可核验部分均符合：页序为 Cover(第1页)、Certificates(第2页)、Warranty Notes(第3页)、O&M(第4页)，Superseded Divider 已删除；Cover 状态摘要填入 Certificates: 1、Warranties: 2、O&M Pages: 1，与 closeout_index.xlsx PacketValues!B2:B4 一致；Warranty Notes 三条与 warranty_note.docx 一致；Certificates 与 O&M 页文字保持原样。但题面明确要求重建导航（父书签 Binder 及四个按最终页序指向对应页的子书签），内容提取未提供任何书签/大纲信息，无法判定该项是否落实，故证据不足。"
+    }
+  ]
+}

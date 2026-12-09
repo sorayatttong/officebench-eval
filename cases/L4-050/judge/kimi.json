@@ -1,0 +1,28 @@
+{
+  "case": "L4-050",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "02179671840748129a69b00e37f9b7feeeb938de1ddf7325b243f",
+  "submission_sha256": "f2f439e36e02ebc1acde4ca9e6969f083c0dcc0a49c57b25905f19de0be0ada0",
+  "elapsed_seconds": 10.264,
+  "usage": {
+    "completion_tokens": 397,
+    "prompt_tokens": 9413,
+    "total_tokens": 9810,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L4-050-R01",
+      "verdict": "fail",
+      "location": "/root/submission 下的交付文件：docops_v2_l4_050_pdf_xlsx_docx_litigation_exhibit_production_privilege_log_exhibit_binder.pdf、docops_v2_l4_050_pdf_xlsx_docx_litigation_exhibit_production_privilege_log_privilege_log_workbook.xlsx、docops_v2_l4_050_pdf_xlsx_docx_litigation_exhibit_production_privilege_log_production_memo.docx；PDF 第1—7页；工作簿 Production Index、Privilege Log、Excluded Items、QC Summary、Review Rules、Attorney Notes；DOCX 第4—13段、第47—51段",
+      "reason": "原题明确要求将 produced_exhibit_binder.pdf、production_privilege_log.xlsx、production_index_memo.docx 三个文件写入 /root/submission，但交付件使用的是三个长文件名，未体现指定文件名，属于明确交付要求遗漏。内容方面，PDF 第1—7页仅包含 PROD-001 至 PROD-004，Bates 标签连续为 ACME-000001 至 ACME-000007；工作簿 Privilege Log 第5—7行记录 PRIV-005 至 PRIV-007，Excluded Items 第5—6行记录 NONRESP-008 和 NONRESP-009，DOCX 第47—51段也列出四份 produced exhibits。可是现有提取证据未显示 PDF 书签对象、工作簿数据验证、打印区域、隐藏工作表状态及 DOCX 真实 TOC 域，不能据此确认这些要求已落实；且文件名不符已足以判定本综合评分点不通过。"
+    }
+  ]
+}

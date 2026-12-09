@@ -1,0 +1,5 @@
+{
+  "status": "fail",
+  "log": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/var/folders/3y/8chyvg8x3jb80qq5nmc2tgwh0000gn/T/officebench-docops-693_4xd8/test_outputs.py\", line 487, in test_semantic_verifier\n    verify_word()\n  File \"/var/folders/3y/8chyvg8x3jb80qq5nmc2tgwh0000gn/T/officebench-docops-693_4xd8/test_outputs.py\", line 188, in verify_word\n    assert has_page_break_before(doc, heading), f'Missing page break before heading: {heading}'\nAssertionError: Missing page break before heading: Appendix A - Release Checklist\n",
+  "native_assertion_bundle": true
+}

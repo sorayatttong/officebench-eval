@@ -1,0 +1,28 @@
+{
+  "status": "fail",
+  "log": ".FF.                                                                     [100%]\n=================================== FAILURES ===================================\n______________ test_response_letter_structure_and_public_boundary ______________\n<replay>/tests/test_outputs.py:338: in test_response_letter_structure_and_public_boundary\n    _assert_response_table(doc)\n<replay>/tests/test_outputs.py:268: in _assert_response_table\n    assert any(variant in row for variant in _date_variants(due)), f'{oid}: missing due date {due}'\nE   AssertionError: OBS-04: missing due date 2026-09-05\nE   assert False\nE    +  where False = any(<generator object _assert_response_table.<locals>.<genexpr> at 0x11036e420>)\n_____________ test_tracker_workbook_structure_values_and_controls ______________\n<replay>/tests/test_outputs.py:392: in test_tracker_workbook_structure_values_and_controls\n    actual = _require_value(record, aliases, f'{evidence_id} {label}')\n<replay>/tests/test_outputs.py:227: in _require_value\n    assert value is not None, f'{context}: missing columns {aliases!r}; actual={list(record.keys())!r}'\nE   AssertionError: E-101A boundary: missing columns ['Boundary', 'Evidence Boundary']; actual=['evidenceid', 'observationid', 'evidence', 'releaseboundary', 'verificationstatus', 'lettertreatment']\nE   assert None is not None\n- generated xml file: <replay>/result.xml -\n=========================== short test summary info ============================\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_response_letter_structure_and_public_boundary\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_tracker_workbook_structure_values_and_controls\n2 failed, 2 passed in 1.85s\n",
+  "checks": [
+    {
+      "name": "test_outputs_exist",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_response_letter_structure_and_public_boundary",
+      "verdict": "fail",
+      "detail": "AssertionError: OBS-04: missing due date 2026-09-05\nassert False\n +  where False = any(<generator object _assert_response_table.<locals>.<genexpr> at 0x11036e420>)\n<replay>/tests/test_outputs.py:338: in test_response_letter_structure_and_public_boundary\n    _assert_response_table(doc)\n<replay>/tests/test_outputs.py:268: in _assert_response_table\n    assert any(variant in row for variant in _date_variants(due)), f'{oid}: missing due date {due}'\nE   AssertionError: OBS-04: missing due date 2026-09-05\nE   assert False\nE    +  where False = any(<generator object _assert_response_table.<locals>.<genexpr> at 0x11036e420>)"
+    },
+    {
+      "name": "test_tracker_workbook_structure_values_and_controls",
+      "verdict": "fail",
+      "detail": "AssertionError: E-101A boundary: missing columns ['Boundary', 'Evidence Boundary']; actual=['evidenceid', 'observationid', 'evidence', 'releaseboundary', 'verificationstatus', 'lettertreatment']\nassert None is not None\n<replay>/tests/test_outputs.py:392: in test_tracker_workbook_structure_values_and_controls\n    actual = _require_value(record, aliases, f'{evidence_id} {label}')\n<replay>/tests/test_outputs.py:227: in _require_value\n    assert value is not None, f'{context}: missing columns {aliases!r}; actual={list(record.keys())!r}'\nE   AssertionError: E-101A boundary: missing columns ['Boundary', 'Evidence Boundary']; actual=['evidenceid', 'observationid', 'evidence', 'releaseboundary', 'verificationstatus', 'lettertreatment']\nE   assert None is not None"
+    },
+    {
+      "name": "test_cross_output_observation_consistency",
+      "verdict": "pass",
+      "detail": ""
+    }
+  ],
+  "native_assertion_bundle": true,
+  "detail": "原版验证器 4 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+}

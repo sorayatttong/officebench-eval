@@ -1,0 +1,28 @@
+{
+  "case": "pptxr_004",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718462898a94a092d6e1517e56ac52cca715566be712ce2",
+  "submission_sha256": "1121b18d5b607f27389fa5e5dd45def6ad4158d74c5087914d9586c2e1cdff98",
+  "elapsed_seconds": 10.652,
+  "usage": {
+    "completion_tokens": 329,
+    "prompt_tokens": 2066,
+    "total_tokens": 2395,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pptxr_004-R01",
+      "verdict": "pass",
+      "location": "/root/submission/pptxr_004_handover_owner_matrix_from_closeout_logs_seed.pptx：第2页对象2—4、第3页表2、第4页、第5页、第6页；对照 handover_metrics.xlsx 的 Metrics!A2:B4、blocker_log.xlsx 的 Blockers!A2:C4、owner_note.docx 第1—2行及原PPT第4—5页",
+      "reason": "题面要求刷新交接指标、替换未完成事项表、通过复制锁定的参考矩阵页插入 Owner Escalations，并保持 Closing 与参考页顺序。交付第2页已按 Metrics 工作表填入 Open Items=6、Late Items=2、Completed=14；第3页表2已按 Blockers 工作表替换为 Startup Letter/Mia Torres/Late、Warranty Table/Ravi Shah/Open、O&M Signoff/Devin Park/Open 三行。第4页为 Owner Escalations，采用与参考页一致的三列表格及 A/B/C 行结构，显式RGB统计也与原参考页一致，符合 owner_note.docx 所要求的参考矩阵布局不变及位于 Closing 前。第5页为 Closing，第6页为 Layout Reference - Owner Matrix，顺序正确；参考页标题、表2内容和说明文字与原PPT第5页一致，未见遗漏、改错对象或与原始材料冲突。"
+    }
+  ]
+}

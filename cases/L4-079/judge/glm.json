@@ -1,0 +1,28 @@
+{
+ "case": "L4-079",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "021796716253244e475229d5cee955ec639fde26adb617be7afe4",
+ "submission_sha256": "56e5c41dfa9b6ce48d227ac8762a7a71c22e44705833537330ac12d7241b063e",
+ "elapsed_seconds": 4.05,
+ "usage": {
+  "completion_tokens": 199,
+  "prompt_tokens": 3194,
+  "total_tokens": 3393,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 42
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "L4-079-J01",
+   "verdict": "pass",
+   "location": "docx 第13、15-16、32、35-39行；xlsx Action Register!A2:G4",
+   "reason": "纪要第15行记 M-17 approved as amended（4-0-1），第16行记 M-18 deferred（3-1-1）且未称通过；第13/32行将 Priya Shah 记为 Remote 而非 Absent，Samir Patel 记为 Absent；A-18 在纪要第18/39行与 Excel E3 均保持 Watch，Word 与 Excel 三行行动数据完全一致，未沿用主席说明否定的状态。"
+  }
+ ]
+}

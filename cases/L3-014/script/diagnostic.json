@@ -1,0 +1,18 @@
+{
+  "id": "L3-014",
+  "group": "docops",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/docops_v2_l3_014_xlsx_disaster_housing_grant_public_release_output.xlsx": "0da32376b9e90ce5337eee929f46e0e9d9cd09cfb01c0d030d73c24241a4e8c7"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 0,
+  "checks": 1,
+  "detail": "原版验证器 7 个测试入口；其中断言可能多条，遇首条失败即停止该入口。",
+  "elapsed_seconds": 4.863
+}

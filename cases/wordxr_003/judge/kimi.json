@@ -1,0 +1,28 @@
+{
+  "case": "wordxr_003",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "02179671836256540d42680ebe1d66ebf48a14f17e8d4c74c6a1a",
+  "submission_sha256": "5228ec4df7bcb444f9817c5aa0c572bc21c4f1d03dd54cc428afef6ae0ded70d",
+  "elapsed_seconds": 11.643,
+  "usage": {
+    "completion_tokens": 342,
+    "prompt_tokens": 1435,
+    "total_tokens": 1777,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "wordxr_003-R01",
+      "verdict": "evidence_error",
+      "location": "交付件 /root/submission/wordxr_003_due_diligence_exhibit_index_sectioned_appendix_seed.docx 第14—24行；原始种子文档第14—22行；response_fields.xlsx 工作表 Fields 的 A5:B6；release_extract.pdf 第1页",
+      "reason": "文本证据可确认部分要求已落实：第18—20行填入 Customer=Northline Health、Due Date=2025-04-18、Response Version=Response Rev C；第21—24行按 exhibit_rows.docx 填入 A、B、C 三项及 Release/Release/Hold 状态；第15—16行加入“Exception Note: Exhibit C Held”及 Exhibit C 内部整改跟踪表处于 Hold、不在本客户附录发布的例外说明，内容与 release_extract.pdf 第1页一致。但现有提取未提供段落样式、分节、页眉页脚、域代码或高亮信息，无法核实题面明确要求的 exhibit-index hierarchy、内置 TOC field 保留、第15行是否为 Heading 2、附录是否仍在独立 section 且未并入正文、页眉是否为“Appendix B | Exhibit Index”且区别于正文、页脚是否为“Customer exhibit appendix only”，以及例外行是否高亮。需补充该 DOCX 的段落样式与大纲级别、TOC 域、sectPr/分节范围、各节页眉页脚文本及例外行高亮等结构证据，才能判定是否完整通过。"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "case": "pdfwf_003",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967184371744b8de4e4bcc885b4197a5e365ab4902c45b350",
+  "submission_sha256": "e46a23bcb19eb81ac95bda16c3332886b90bb259b51d55574f9c4fb2567fe078",
+  "elapsed_seconds": 4.019,
+  "usage": {
+    "completion_tokens": 214,
+    "prompt_tokens": 937,
+    "total_tokens": 1151,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 66
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pdfwf_003-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/pdfwf_003_policy_appendix_rebuild_seed.pdf 第1-5页",
+      "reason": "文本提取可确认：Draft: 前缀已全部移除，第6页 Obsolete Appendix 已删除，页面顺序为 Cover、Index、Policy A、Policy B、Appendix（第1-5页），Index 页保留，正文措辞未改动。但题面明确要求'add bookmarks for each live page'，提供的文本提取不包含 PDF 书签/大纲信息，无法验证是否已为5个活动页添加书签，故该项证据不足。"
+    }
+  ]
+}

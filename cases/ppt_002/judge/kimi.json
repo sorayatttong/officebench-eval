@@ -1,0 +1,28 @@
+{
+  "case": "ppt_002",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217967182736286a861da7d15ce34477456226ae15cbbaac0b4a",
+  "submission_sha256": "4e5a7ba22ad15ec7d9b24f3e820a70f7a253b901ac2c8d2b37286c7670c3cad7",
+  "elapsed_seconds": 6.335,
+  "usage": {
+    "completion_tokens": 159,
+    "prompt_tokens": 1792,
+    "total_tokens": 1951,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "ppt_002-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/ppt_002_alignment_layout_seed.pptx 第1页对象2-4",
+      "reason": "评分点要求判定三张工作流卡片是否在同一水平线上且间距均匀，但交付提取只包含第1页对象1-4的文本内容和显式RGB颜色统计，缺少对象2（Electrical）、对象3（Mechanical）、对象4（Controls）的位置坐标（top/left/width/height），也没有原始种子文件的对应坐标可作对比。无位置数据无法判定卡片是否水平对齐、间距是否均匀，故证据不足。需要提供交付文件与原始文件中第1页各形状的几何位置信息。"
+    }
+  ]
+}

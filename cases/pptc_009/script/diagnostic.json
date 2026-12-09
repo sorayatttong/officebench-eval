@@ -1,0 +1,18 @@
+{
+  "id": "pptc_009",
+  "group": "docops",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/pptc_009_reorder_and_theme_governance_deck_seed.pptx": "d6df9513b482a4fb8260ee6e0a30c4f2b0b61cc95943dd4f65c924a6e2a50f4a"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 1,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 3.549
+}

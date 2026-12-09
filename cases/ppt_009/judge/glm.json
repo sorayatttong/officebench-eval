@@ -1,0 +1,28 @@
+{
+ "case": "ppt_009",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "0217967161787094daa34aa74df22f3686beae06759c1e024ca22",
+ "submission_sha256": "f258aa1e37f40d0b6da77b354d9830dde61c324516697e3de47c8c1af13c3d4b",
+ "elapsed_seconds": 3.442,
+ "usage": {
+  "completion_tokens": 157,
+  "prompt_tokens": 1935,
+  "total_tokens": 2092,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "ppt_009-J01",
+   "verdict": "pass",
+   "location": "/root/submission/final_answer.txt 第4-13行、第25-31行、第44-50行",
+   "reason": "交付指出Slide 1的5天与Slide 2的2天两处看似冲突的延误陈述，解释二者分别基于原始基线与昨日重设的基线（第8-13行），并明确区分'不是事实矛盾而是口径/基线不一致'（第4-6行、第44-46行），同时引用Slide 3说明预算偏差与就绪度仍用原基线（第25-28行），与源PPT三页内容一致，未捏造基准。"
+  }
+ ]
+}

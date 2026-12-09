@@ -1,0 +1,18 @@
+{
+  "id": "WS-227",
+  "group": "workspace",
+  "scene": "智能写作",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "数据安全改进计划文档.docx": "e542e8e44d44f778b61aa1fee2bd0bfb23a97b954f52a37b4d01d86265e99da5"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked",
+  "passed": 11,
+  "checks": 11,
+  "detail": "",
+  "elapsed_seconds": 0.118
+}

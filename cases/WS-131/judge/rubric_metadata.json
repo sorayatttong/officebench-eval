@@ -1,0 +1,111 @@
+{
+ "role": "native_artifact_only",
+ "rubrics": [
+  {
+   "id": "WS-131-J01",
+   "check": "output.md 文件是否存在且可正常读取？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-131-J02",
+   "check": "output.md 是否为 Markdown 格式文件，包含文件结构变化说明？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-131-J03",
+   "check": "backup 子文件夹是否成功创建？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-131-J04",
+   "check": "backup 文件夹中是否包含总共 6 个 .py 文件？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-131-J05",
+   "check": "backup 文件夹中是否包含 1d0b253770d8fa15_table_preprocess.py 文件？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-131-J06",
+   "check": "backup 文件夹中是否包含 37a2cc59594426a7_clean_cache.py 文件？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-131-J07",
+   "check": "backup 文件夹中是否包含 851e272e81a480e1_ai_evaluate.py 文件？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-131-J08",
+   "check": "backup 文件夹中是否包含 86ffbe39acf1d4cb_main.py 文件？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-131-J09",
+   "check": "backup 文件夹中是否包含 cc4ebddb85bf4f99_gradio_app.py 文件？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-131-J10",
+   "check": "backup 文件夹中是否包含 e98f0f4ff6a57f83_embedding.py 文件？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-131-J11",
+   "check": "1d0b253770d8fa15_table_preprocess.py 文件大小是否为 12628 字节？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-131-J12",
+   "check": "37a2cc59594426a7_clean_cache.py 文件大小是否为 1136 字节？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-131-J13",
+   "check": "851e272e81a480e1_ai_evaluate.py 文件大小是否为 4367 字节？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-131-J14",
+   "check": "86ffbe39acf1d4cb_main.py 文件大小是否为 8232 字节？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-131-J15",
+   "check": "cc4ebddb85bf4f99_gradio_app.py 文件大小是否为 11578 字节？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-131-J16",
+   "check": "e98f0f4ff6a57f83_embedding.py 文件大小是否为 20187 字节？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-131-J17",
+   "check": "output.md 中是否明确说明共备份了 6 个 Python 文件？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-131-J18",
+   "check": "output.md 中是否展示了原文件结构和新文件结构对比？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-131-J19",
+   "check": "output.md 中是否包含备份位置和备份时间信息？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-131-J20",
+   "check": "所有备份文件是否完整复制，无内容缺失？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-131-J22",
+   "check": "文件结构变化说明是否清晰准确描述了新增 backup 文件夹的操作？",
+   "category": "结果评估"
+  }
+ ],
+ "clipped": []
+}

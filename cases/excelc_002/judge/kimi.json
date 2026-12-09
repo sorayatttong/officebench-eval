@@ -1,0 +1,28 @@
+{
+  "case": "excelc_002",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718456390b09dcf650d91aea2db09d4431755c2a746050a",
+  "submission_sha256": "4a965c3888be60abb4e155336f892fd858c555b666d09345e533ac64803611fd",
+  "elapsed_seconds": 2.779,
+  "usage": {
+    "completion_tokens": 278,
+    "prompt_tokens": 2143,
+    "total_tokens": 2421,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "excelc_002-R01",
+      "verdict": "pass",
+      "location": "Tracker!D1（表头）及 D2:D5（公式）；Tracker!A1:F1、Dashboard!A1、Weights!A1:B1（表头填充色）",
+      "reason": "交付件在 Tracker 工作表中插入 `Priority Score` 列于 C 列 `Days Late` 与 E 列 `Owner` 之间，D1 为“Priority Score”，D2:D5 均为 `=VLOOKUP($B2,Weights!$A$2:$B$5,2,FALSE)*IF($C2>0,2,1)` 形式的公式，即从 Weights 取严重度权重，当 Days Late>0 时乘 2、否则乘 1，符合题面公式要求；原 Owner 与 Due Date 顺移至 E、F 列，数据未冲突。表头填充由原灰色改为深藏青 rgb:001F3864（Tracker!A1:F1、Dashboard!A1、Weights!A1:B1），满足 navy-and-steel 主题的表头要求。工作表标签颜色属样式信息，内容提取未覆盖，但其余明确要求均已落实，证据足以判定通过。"
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+ "role": "native_artifact_only",
+ "rubrics": [
+  {
+   "id": "WS-139-J01",
+   "check": "行程安排.md文件中是否包含总共60条活动记录？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-139-J02",
+   "check": "行程安排.md是否采用表格形式展示日期和地点两列信息？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-139-J03",
+   "check": "行程安排.md表头是否包含\"日期\"和\"地点\"两列？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-139-J04",
+   "check": "是否正确提取了2024-02-1的两个活动：Virtual / City 28和Virtual / City 56？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-139-J05",
+   "check": "是否正确提取了2024-02-2的三个活动：Virtual / City 1、Virtual / City 57、Virtual / City 29？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-139-J06",
+   "check": "是否正确提取了2024-02-3的三个活动：Virtual / City 30、Virtual / City 58、Virtual / City 2？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-139-J07",
+   "check": "是否正确提取了2024-02-4的三个活动：Virtual / City 59、Virtual / City 3、Virtual / City 31？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-139-J08",
+   "check": "是否正确提取了2024-02-5的三个活动：Virtual / City 4、Virtual / City 32、Virtual / City 60？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-139-J09",
+   "check": "是否正确提取了2024-02-22的两个活动：Virtual / City 21和Virtual / City 49？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-139-J10",
+   "check": "所有地点信息是否保持\"Virtual / City XX\"格式，XX与event编号对应正确？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-139-J12",
+   "check": "行程安排.md是否包含标题文字\"公司日程计划表\"？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-139-J14",
+   "check": "2024-02-1这一天是否正好有2个活动安排？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-139-J15",
+   "check": "2024-02-2这一天是否正好有3个活动安排？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-139-J16",
+   "check": "2024-02-3这一天是否正好有3个活动安排？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-139-J17",
+   "check": "2024-02-4这一天是否正好有3个活动安排？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-139-J18",
+   "check": "2024-02-5这一天是否正好有3个活动安排？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-139-J19",
+   "check": "2024-02-9这一天是否正好有2个活动安排？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-139-J20",
+   "check": "最后一行记录是否为2024-02-9的Virtual / City 36？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-139-J21",
+   "check": "第一行数据记录是否为2024-02-1的Virtual / City 28？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-139-J22",
+   "check": "文件格式是否为标准markdown，可以直接打印阅读？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-139-J25",
+   "check": "2024-02-10至2024-02-28这区间中每个日期是否都正好包含2个活动安排？",
+   "category": "结果评估"
+  }
+ ],
+ "clipped": []
+}

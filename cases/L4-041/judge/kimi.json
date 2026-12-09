@@ -1,0 +1,28 @@
+{
+  "case": "L4-041",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718405558359db854caeb7990039c08834b9363f39e5632",
+  "submission_sha256": "8ad43f8436e28dbf14391cde87976ac5e1d4b6106b15d9b2882da80baf543f37",
+  "elapsed_seconds": 10.364,
+  "usage": {
+    "completion_tokens": 346,
+    "prompt_tokens": 13750,
+    "total_tokens": 14096,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L4-041-R01",
+      "verdict": "fail",
+      "location": "题面 Required Outputs 与 Required Work；交付目录 /root/submission 中的 docops_v2_l4_041_docx_pdf_xlsx_podcast_caption_delivery_packet_caption_packet.docx、docops_v2_l4_041_docx_pdf_xlsx_podcast_caption_delivery_packet_show_notes.pdf、docops_v2_l4_041_docx_pdf_xlsx_podcast_caption_delivery_packet_timing_qc.xlsx；另见 DOCX 第40-50行、PDF 第1页、XLSX 的 Cue Timing、Publish Manifest、QA Checks 与 Private Notes 工作表",
+      "reason": "交付内容本身基本落实了任务：DOCX 第41-50行提供10条 HH:MM:SS.mmm 时间码字幕且未使用原始说话人标签；PDF 第1页包含元数据、摘要、章节、访问说明和音乐署名；XLSX 包含字幕计时、章节、发布清单、QA公式及 Private Notes。但题面明确要求将 episode_07_caption_transcript_packet.docx、episode_07_public_show_notes.pdf、episode_07_timing_qc.xlsx 三个指定文件写入 /root/submission，实际三个交付文件均使用 docops_v2_l4_041_docx_pdf_xlsx_podcast_caption_delivery_packet_ 前缀，未按指定文件名交付。因此遗漏了明确的文件命名要求，不能判定通过。"
+    }
+  ]
+}

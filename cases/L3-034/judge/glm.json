@@ -1,0 +1,28 @@
+{
+  "case": "L3-034",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718396968402946030ad657addf9d55ed099bf216dbeba6",
+  "submission_sha256": "d3e3ad98b4f76b1fb7727a12043ee1e79094e1989ff6fa466d488a94dfcb87be",
+  "elapsed_seconds": 7.561,
+  "usage": {
+    "completion_tokens": 275,
+    "prompt_tokens": 3697,
+    "total_tokens": 3972,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 15
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L3-034-R01",
+      "verdict": "pass",
+      "location": "/root/submission/docops_v2_l3_034_pdf_permit_notice_packet_errata_repair_output.pdf 全文六页",
+      "reason": "交付件重建了题面要求的六页公共页面且顺序正确（第1页封面目录列出六个标题，第2-6页依次为 Corrected Errata Register、Applicant and Parcel Summary、Inspection Schedule、Fee and Condition Matrix、Public Posting Checklist）。全部明确更正均已落实：Greenville（第1页 Key Record Facts）、Arbor House Cooperative、P-2046-17B、412 Cedar Avenue、张贴日期 2026-08-14、听证 2026-09-18、检查 2026-08-29、费用 $1,850、条件数 7（第5页条件矩阵列出7条）。OCR 错词均以正确拼写出现（permit、public、address、inspection、receipt、condition，见第2页勘误表及各页正文）。每页页脚均有 'Public Permit Notice Repair Packet | 2026'。草稿、PRIVATE、scratch、重复页等禁止内容未出现在交付文本中。"
+    }
+  ]
+}

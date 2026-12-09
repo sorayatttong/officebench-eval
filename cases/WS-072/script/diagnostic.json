@@ -1,0 +1,18 @@
+{
+  "id": "WS-072",
+  "group": "workspace",
+  "scene": "智能写作",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "应急全流程操作手册.doc": "a1c70ecdd10c9f8fa30203ba43c54379f23b99d5c530d298c4cd0f6c24aff45c"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked",
+  "passed": 1,
+  "checks": 1,
+  "detail": null,
+  "elapsed_seconds": 0.153
+}

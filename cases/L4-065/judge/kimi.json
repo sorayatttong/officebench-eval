@@ -1,0 +1,28 @@
+{
+  "case": "L4-065",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217967184264018f5df55c078e9f0cf923961e89d651d1815ab2",
+  "submission_sha256": "e45c5a5ee624bbce815685619d356999c24569bb728b410ce972885ddce3df8a",
+  "elapsed_seconds": 9.575,
+  "usage": {
+    "completion_tokens": 417,
+    "prompt_tokens": 5408,
+    "total_tokens": 5825,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L4-065-R01",
+      "verdict": "fail",
+      "location": "题面 Required Outputs 指定 /root/submission/docops_v2_l4_065_word_ppt_shortlist_interview_package_style_input.docx 与 /root/submission/shortlist_interview_deck.pptx；实际交付为 /root/submission/docops_v2_l4_065_word_ppt_shortlist_interview_package_style_document.docx 和 /root/submission/docops_v2_l4_065_word_ppt_shortlist_interview_package_style_deck.pptx。Word 交付第8–16行、第34–47行、第60–81行；PPT 第3页表8、第4–5页表22、第6页表10及各页显式RGB记录。",
+      "reason": "两份交付均未按题面指定文件名保存，缺少要求的 input.docx 和 shortlist_interview_deck.pptx，属于明确输出要求未落实。就已提取内容看，角色与项目范围基本同步：Word 第60–63行及第76–81行列出 ROLE-01、ROLE-02、ROLE-03 和 PX-18、PX-24，PPT 第3页表8及第4–6页也一致，未见 PX-31；PPT 第3–6页使用原生表格，第6页保留标为 LOCKED 的 Interview grid，且各页显式RGB包含石墨色 263238 与铜色 C86F3A。Word 第8–16行有目录及域更新说明，第34–47行分设两张项目页，但内容提取未提供页边距、分节方向或页眉页脚的实际设置，无法据此确认这些版式要求；文件名不符已足以判定本项不通过。"
+    }
+  ]
+}

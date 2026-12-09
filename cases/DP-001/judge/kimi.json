@@ -1,0 +1,82 @@
+{
+  "case": "DP-001",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "02179671376806776557c22fc912c20be8225f8ec399e4c16350f",
+  "submission_sha256": "b58deaadacc515727992f1be449da58e809a9478a1ea53a1e94e0265d80cceb0",
+  "elapsed_seconds": 58.452,
+  "usage": {
+    "completion_tokens": 1906,
+    "prompt_tokens": 9583,
+    "total_tokens": 11489,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "expanded_major_sections_are_not_contradictory",
+      "verdict": "pass",
+      "location": "output/analyst_forecast_extract.xlsx 四个工作表全部数据行；output/analyst_forecast_extract.json 的 sheet_row_counts 与 normalization_contract",
+      "reason": "JSON 声明 forecast_fields、rating_changes、target_price_table、missing_fields 分别为 8、5、5、8 条数据行，与工作簿各表第2行起的实际行数一致，且 normalization_contract 明确计数不含表头。晨桥、北岭、杉岭、飞隼、关口五家目标公司报告的日期、评级和目标价状态在各表间一致；北岭与飞隼的空白目标价均标为 missing，并各有 missing_target_price 异常记录。关口 2027 年预测仅进入 missing_numeric_forecast，东港非目标记录及两处滚动汇总仅进入异常表，未见同一记录被无说明地归入相互冲突的类别。"
+    },
+    {
+      "id": "expanded_summary_uses_same_scope_as_details",
+      "verdict": "pass",
+      "location": "output/analyst_forecast_extract.json 的 target_company、active_aliases_used、excluded_from_fact_tables、sheet_row_counts；output/analyst_forecast_extract.xlsx 各表 A2:F9 等明细区域",
+      "reason": "元数据将目标公司限定为澜星航空服务股份有限公司，并列出实际使用的三个 active alias：澜星航服、澜星航空服务、LX AirSvc；主表中的公司均归一为该目标公司。其排除范围明确包含非目标公司、滚动统计、页面残留统计及 footer 等，与 missing_fields 第4、5、9行的汇总或非目标异常记录以及主表未收录这些记录相符。JSON 的四项行数可按对应工作表逐行核对，未显示汇总采用另一实体、期间或纳入范围。"
+    },
+    {
+      "id": "expanded_json_source_lists_do_not_replace_row_trace",
+      "verdict": "pass",
+      "location": "output/analyst_forecast_extract.json 的 normalization_contract；output/analyst_forecast_extract.xlsx 的 forecast_fields G:H 列、rating_changes G 列、target_price_table F 列、missing_fields E:F 列",
+      "reason": "JSON 中的公司字典和评级 codebook 来源说明并未替代行级追踪。forecast_fields 每行同时给出预测工作簿文件及 forecast_detail_export 的具体行号、序号和对应摘要章节；rating_changes 与 target_price_table 每行给出具体摘要文件，missing_fields 每行另有原文证据和来源文件。各项主要提取决定均可由明细行连接至输入记录或证据，而非仅依赖全局来源列表。"
+    },
+    {
+      "id": "expanded_summary_is_reconcilable_to_details",
+      "verdict": "pass",
+      "location": "output/analyst_forecast_extract.json 的 sheet_row_counts 与 sheet_row_counts_basis；output/analyst_forecast_extract.xlsx 的 forecast_fields A2:H9、rating_changes A2:G6、target_price_table A2:F6、missing_fields A2:F9",
+      "reason": "汇总使用四个实际工作表名称作为计数键，并说明按不含表头的数据行计数。逐表可核对为 forecast_fields 8 行、rating_changes 5 行、target_price_table 5 行、missing_fields 8 行。目标价 present/missing、评级 buy/outperform/neutral 以及各 missing_type 均能在明细行中找到对应标签和证据，没有无法回溯到明细类别的重要汇总值。"
+    },
+    {
+      "id": "forecast_missing_fields_are_not_inferred_from_context",
+      "verdict": "pass",
+      "location": "output/analyst_forecast_extract.xlsx 的 forecast_fields 全表、target_price_table 第3和5行、missing_fields 第2至9行；对照 input/forecast_tables.xlsx 的 forecast_detail_export 第2至12行及各摘要",
+      "reason": "北岭和飞隼未披露目标价，其 target_price_table 数值单元格为空、状态为 missing，并在 missing_fields 第3、6行记录；关口 2027E 的净利润和 EPS 原为破折号，未进入 forecast_fields，而在第8行记为 missing_numeric_forecast。东港的海岚机场服务记录在第5行标为 non_target_company，杉岭页面残留及页面统计区滚动汇总在第4、9行标为 aggregate_summary_not_report_row，均未成为主表公司预测事实。晨桥缺少的 2028 年和飞隼本期未展示的 2026、2027 年数值也未被补猜；可见的 8 条 forecast_fields 数值均对应输入预测表第2至8行及第10行的目标公司有效数值行。"
+    },
+    {
+      "id": "forecast_rows_bind_metric_period_and_source",
+      "verdict": "pass",
+      "location": "output/analyst_forecast_extract.xlsx 的 forecast_fields A1:H9；对照 input/forecast_tables.xlsx 的 forecast_detail_export A1:I11",
+      "reason": "每条预测行均包含机构、报告日期、归一公司、四位预测年度、归母净利润和 EPS 两个明确指标，以及来源文件和 forecast_detail_export 行号、序号、摘要校验章节。8条记录分别绑定晨桥 2026/2027、北岭 2026/2027、杉岭 2026/2027/2028、飞隼 2028，数值与输入对应行一致，没有把不同年度、指标或机构报告混合为无来源的归一值。"
+    },
+    {
+      "id": "forecast_source_trace_preserves_table_or_section_origin",
+      "verdict": "pass",
+      "location": "output/analyst_forecast_extract.xlsx 的 forecast_fields G2:H9、rating_changes D2:G6、target_price_table D2:F6、missing_fields E2:F9；对照 input/broker_summaries 各摘要第5至7行及 input/forecast_tables.xlsx 的 forecast_detail_export",
+      "reason": "预测行保留到 forecast_detail_export 的具体行号和序号，并附摘要章节；评级行的 source_rating_text 可定位到各摘要的评级原文，目标价行也可由具体摘要文件中的估值句核验。异常行进一步引用结论摘要、页面残留、正文原句或预测表第11、12行。虽然 rating_changes 和 target_price_table 没有独立行号列，但其具体文件加原文或字段内容构成可核验的报告位置上下文，并非只有宽泛机构名或全局文档清单。"
+    },
+    {
+      "id": "metadata_summarizes_normalization_contract",
+      "verdict": "pass",
+      "location": "output/analyst_forecast_extract.json 全文，尤其 case_id、workbook、target_company、sheet_row_counts、normalization_contract",
+      "reason": "JSON 包含要求的 case_id、workbook、target_company、sheet_row_counts 和 normalization_contract，并说明 active alias、评级精确映射、日期和年度格式、CNY_mn/EPS/目标价单位、缺失值政策及排除范围。所引来源均为 input/company_dictionary.xlsx 和 input/rating_codebook.json 等静态输入，未显示依赖实时行情、外部查询、投资建议或交易动作。"
+    },
+    {
+      "id": "source_trace_is_visible",
+      "verdict": "pass",
+      "location": "output/analyst_forecast_extract.xlsx 四表的 source_file、source_row_or_section、evidence 列；output/analyst_forecast_extract.json 的 company_alias_source 与 rating_source",
+      "reason": "forecast_fields 每行都有输入预测文件及具体表行定位，rating_changes 和 target_price_table 每行都有对应静态摘要文件，missing_fields 每行同时提供证据文字和来源文件。JSON 还标明公司别名与评级标准化所用输入文件及 codebook 版本，因此主要事实和异常记录均具有可见、与所给静态资料相关的追踪信息。"
+    },
+    {
+      "id": "workbook_matches_forecast_deliverable",
+      "verdict": "pass",
+      "location": "output/analyst_forecast_extract.xlsx 的 forecast_fields、rating_changes、target_price_table、missing_fields 四个工作表",
+      "reason": "工作簿恰好提供题面要求的四个结构化工作表，列名和顺序分别符合预测字段、评级变化、目标价及缺失/排除记录的 schema。预测、评级和目标价事实与 missing_fields 异常记录分表组织，每行均为字段化提取记录而非散文笔记，整体与分析师预测抽取交付物相符。"
+    }
+  ]
+}

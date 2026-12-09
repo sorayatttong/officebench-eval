@@ -1,0 +1,76 @@
+{
+  "status": "pass",
+  "checks": [
+    {
+      "rule": "S01",
+      "source": "ai_evaluate.py：静态 AST 的参数声明",
+      "evidence": "ST-Raptor运行指令与参数说明.md · ai_evaluate.py",
+      "expected": {
+        "出现": true,
+        "未声明开关": []
+      },
+      "actual": {
+        "出现": true,
+        "未声明开关": []
+      },
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "clean_cache.py：静态 AST 的参数声明",
+      "evidence": "ST-Raptor运行指令与参数说明.md · clean_cache.py",
+      "expected": {
+        "出现": true,
+        "未声明开关": []
+      },
+      "actual": {
+        "出现": true,
+        "未声明开关": []
+      },
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "embedding.py：静态 AST 的参数声明",
+      "evidence": "ST-Raptor运行指令与参数说明.md · embedding.py",
+      "expected": {
+        "出现": true,
+        "未声明开关": []
+      },
+      "actual": {
+        "出现": true,
+        "未声明开关": []
+      },
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "gradio_app.py：静态 AST 的参数声明",
+      "evidence": "ST-Raptor运行指令与参数说明.md · gradio_app.py",
+      "expected": {
+        "出现": true,
+        "未声明开关": []
+      },
+      "actual": {
+        "出现": true,
+        "未声明开关": []
+      },
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "table_preprocess.py：静态 AST 的参数声明",
+      "evidence": "ST-Raptor运行指令与参数说明.md · table_preprocess.py",
+      "expected": {
+        "出现": true,
+        "未声明开关": []
+      },
+      "actual": {
+        "出现": true,
+        "未声明开关": []
+      },
+      "verdict": "pass"
+    }
+  ],
+  "detail": null
+}

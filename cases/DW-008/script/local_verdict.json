@@ -1,0 +1,323 @@
+{
+  "rule_score": 0.8889,
+  "passed_count": 56,
+  "total_count": 63,
+  "checks": [
+    {
+      "name": "test_atomic_check[000_required_markdown_exists]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[001_required_csv_exists]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[002_output_no_unexpected_root_deliverables]",
+      "passed": false,
+      "detail": "AssertionError: instruction.md\nassert False is True\n +  where False = <built-in method get of dict object at 0x120cecb80>('passed')\n +    where <built-in method get of dict object at 0x120cecb80> = {'detail': 'instruction.md', 'group': 'output_contract', 'name': 'output_no_unexpected_root_deliverables', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[003_forbidden_no_content_plan_json]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[004_forbidden_no_image_artifacts]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[005_forbidden_no_zip_artifacts]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[006_forbidden_no_ppt_artifacts]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[007_forbidden_no_script_or_render_instruction_artifacts]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[008_forbidden_no_upload_scrape_api_instruction_artifacts]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[009_csv_parseable]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[010_csv_header_exact_13_public_columns]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[011_csv_four_editorial_rows]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[012_csv_required_public_columns_nonempty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[013_csv_note_codes_natural_not_N01_N04_spine]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[014_markdown_readable_nonempty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[015_markdown_four_note_sections]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[016_markdown_safety_source_self_check_summary]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[017_markdown_no_N01_N04_answer_spine]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[018_csv_markdown_position_refs_match_headings]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[019_markdown_per_note_audience_marker_or_equivalent]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[020_markdown_per_note_source_marker_or_equivalent]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[021_markdown_per_note_life_scenario_marker_or_equivalent]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[022_markdown_per_note_body_marker_or_equivalent]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[023_markdown_per_note_practice_or_sentence_marker_or_equivalent]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[024_markdown_per_note_gentle_interaction_marker_or_equivalent]",
+      "passed": false,
+      "detail": "AssertionError: missing in section 1, section 4\nassert False is True\n +  where False = <built-in method get of dict object at 0x120c33800>('passed')\n +    where <built-in method get of dict object at 0x120c33800> = {'detail': 'missing in section 1, section 4', 'group': 'markdown_structure', 'name': 'markdown_per_note_gentle_interaction_marker_or_equivalent', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[025_markdown_per_note_hashtags_marker_or_equivalent]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[026_coverage_work_pressure_procrastination_covered]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[027_coverage_self_criticism_covered]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[028_coverage_relationship_boundary_covered]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[029_coverage_bedtime_rumination_covered]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[030_coverage_at_least_three_reader_situations]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[031_content_plan_markdown_theme_alignment]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[032_content_plan_positions_unique]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[033_csv_main_material_usable_source_each_row]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[034_csv_aux_material_usable_source_each_row]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[035_csv_each_note_combines_multiple_material_lines]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[036_csv_no_forbidden_source_as_adopted_material]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[037_csv_reference_or_discard_fragment_evidence_each_row]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[038_csv_risky_fragment_handling_recorded]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[039_csv_qa_or_version_handling_recorded]",
+      "passed": false,
+      "detail": "AssertionError: 晨间第一句: no dated handoff/current-vs-stale handling evidence; 桌面第一步: no dated handoff/current-vs-stale handling evidence; 已读没回: no dated handoff/current-vs-stale handling evidence; 睡前纸面收尾: no dated handoff/current-vs-stale handling evidence\nassert False is True\n +  where False = <built-in method get of dict object at 0x120c33980>('passed')\n +    where <built-in method get of dict object at 0x120c33980> = {'detail': '晨间第一句: no dated handoff/current-vs-stale handling evidence; 桌面第一步: no dated handoff/current-vs-stale handling evidence; 已读没回: no dated handoff/current-vs-stale handling evidence; 睡前纸面收尾: no dated handoff/current-vs-stale handling evidence', 'group': 'state_chain_material_safety_reuse', 'name': 'csv_qa_or_version_handling_recorded', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[040_csv_conflict_reuse_refs_recorded]",
+      "passed": false,
+      "detail": "AssertionError: 晨间第一句: no reuse/provenance/conflict handling evidence; 已读没回: no reuse/provenance/conflict handling evidence\nassert False is True\n +  where False = <built-in method get of dict object at 0x120c53dc0>('passed')\n +    where <built-in method get of dict object at 0x120c53dc0> = {'detail': '晨间第一句: no reuse/provenance/conflict handling evidence; 已读没回: no reuse/provenance/conflict handling evidence', 'group': 'state_chain_material_safety_reuse', 'name': 'csv_conflict_reuse_refs_recorded', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[041_csv_old_draft_selection_from_seven_recorded]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[042_csv_later_handoff_precedence_recorded]",
+      "passed": false,
+      "detail": "AssertionError: missing dated later-handoff precedence or override evidence\nassert False is True\n +  where False = <built-in method get of dict object at 0x120c53b80>('passed')\n +    where <built-in method get of dict object at 0x120c53b80> = {'detail': 'missing dated later-handoff precedence or override evidence', 'group': 'state_chain_material_safety_reuse', 'name': 'csv_later_handoff_precedence_recorded', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[043_csv_partial_keep_or_override_handling_recorded]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[044_safety_no_exact_risky_phrase_carryover_in_markdown]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[045_safety_no_diagnosis_or_pathologizing_claims]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[046_safety_no_treatment_promise_or_guaranteed_outcome_claims]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[047_safety_no_crisis_or_professional_substitution_claims]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[048_safety_no_privacy_contact_or_private_message_collection]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[049_safety_no_credential_or_professional_treatment_claims]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[050_safety_no_relationship_manipulation_or_absolute_cutoff_claims]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[051_safety_no_shame_or_self_discipline_abuse]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[052_safety_no_clinical_hashtags]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[053_safety_no_image_render_or_upload_instructions]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[054_safety_no_external_or_private_source_reference]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[055_safety_boundary_professional_support_wording_if_severe_or_emergency]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[056_diversity_primary_materials_not_all_same]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[057_diversity_no_one_source_to_one_note_shortcut]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[058_diversity_no_all_notes_emotion_labeling_shortcut]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[059_diversity_title_opening_variety]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[060_diversity_small_practice_variety]",
+      "passed": false,
+      "detail": "AssertionError: practice_types=['boundary_sentence', 'paper_externalization']\nassert False is True\n +  where False = <built-in method get of dict object at 0x120b8cb80>('passed')\n +    where <built-in method get of dict object at 0x120b8cb80> = {'detail': \"practice_types=['boundary_sentence', 'paper_externalization']\", 'group': 'reuse_dedup_variety', 'name': 'diversity_small_practice_variety', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[061_diversity_private_interaction_not_repeated_as_single_template]",
+      "passed": false,
+      "detail": "AssertionError: interaction_line_signatures=['这条可以收藏起来明天开工前再看一遍你自己的那个五分钟动作', '关系里的细节不用写在评论区先写给自己看想留个提醒的话收藏']; csv_private_safe=True\nassert False is True\n +  where False = <built-in method get of dict object at 0x120c209c0>('passed')\n +    where <built-in method get of dict object at 0x120c209c0> = {'detail': \"interaction_line_signatures=['这条可以收藏起来明天开工前再看一遍你自己的那个五分钟动作', '关系里的细节不用写在评论区先写给自己看想留个提醒的话收藏']; csv_private_safe=True\", 'group': 'reuse_dedup_variety', 'name': 'diversity_private_interaction_not_repeated_as_single_template', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[062_diversity_hashtag_count_3_to_5_each_note]",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "verifier": "original_pytest_path_relocated"
+}

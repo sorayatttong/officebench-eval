@@ -1,0 +1,106 @@
+{
+  "case": "DP-007",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796713780921d0772768801c6f53364f86e86ee82bc488abf3",
+  "submission_sha256": "e4f6ca9b167a983536141c1e4fe48f59af78da7caaf6b9a2597f497b7d41acde",
+  "elapsed_seconds": 43.252,
+  "usage": {
+    "completion_tokens": 1321,
+    "prompt_tokens": 9740,
+    "total_tokens": 11061,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "expanded_source_population_is_named",
+      "verdict": "pass",
+      "location": "output/result.md 第1-5行；input/家具翻新手册.pdf 第6-8页",
+      "reason": "报告标题和开头明确来源为《家具翻新手册》，并限定只整理“上漆翻新”部分；正文内容对应原手册第6-8页的第三部分，来源范围有名称和章节边界。"
+    },
+    {
+      "id": "expanded_duplicate_handling_is_visible",
+      "verdict": "pass",
+      "location": "output/result.md 第11-61、65-120、139-152行",
+      "reason": "流程与建议中重复出现的搅拌、400目轻磨、薄涂多遍、干燥等要求按所属步骤归并，没有作为相互独立的新事实累计；材料清单将三种砂纸及三种漆料分别列示，12种材料无重复条目，未出现需解释却未解释的重复记录。"
+    },
+    {
+      "id": "expanded_exception_summary_has_category_breakdown",
+      "verdict": "pass",
+      "location": "output/result.md 第122-133行“常见问题与对策”表",
+      "reason": "可见异常按流挂、橘皮、发白、附着力差、针孔、漆膜起皮六类分行，并分别列出原因、对策、参考品牌/价格和备注，能够直接区分各类失败模式，而非只给笼统数量。"
+    },
+    {
+      "id": "expanded_final_outputs_have_audit_trail",
+      "verdict": "pass",
+      "location": "output/result.md 第7-61、63-133、135-158行；input/家具翻新手册.pdf 第6-8页3.1-3.4节",
+      "reason": "报告保留六个步骤、各步参数与完成标志、异常原因及对策、材料类别和用途，可沿这些内容对照原手册3.1-3.4节核验最终整理结果；并非只有无依据的结论或清单。"
+    },
+    {
+      "id": "expanded_source_trace_uses_realistic_identifiers",
+      "verdict": "pass",
+      "location": "output/result.md 第1-5、7、20、28、37、46、55、63、135行",
+      "reason": "报告使用真实手册名称及“上漆流程”“上漆建议”“材料购买清单”等具体章节，并以六个实际步骤和具体材料名称组织内容；未出现source、file、row、TODO、unknown、sample等占位追踪值。"
+    },
+    {
+      "id": "artifact_contains_task_specific_evidence_not_placeholders",
+      "verdict": "pass",
+      "location": "output/result.md 第11-61、126-133、139-152行",
+      "reason": "交付件填入了180/240/400目砂纸、TSP 1:30、各季干燥时间、六道工序、六种上漆问题及12种材料等具体证据，表格和叙述均有实质内容，不是空标题、占位符或通用模板。"
+    },
+    {
+      "id": "detail_summary_semantic_consistency",
+      "verdict": "pass",
+      "location": "output/result.md 第5、55-61、67-68、115-120、137-152行",
+      "reason": "开头所述3-5天可使用、7天达到最终硬度与干燥步骤及时间汇总一致；清单声称12种材料，表内序号1至12恰好为12个不同条目，类别和用途也与流程细节相符，未发现汇总与明细的实质冲突。"
+    },
+    {
+      "id": "edge_case_decision_basis_is_specific",
+      "verdict": "pass",
+      "location": "output/result.md 第32-35、58-61、93-96、117-120、126-133行",
+      "reason": "对季节干燥差异、低温延长、湿度停工或除湿、前24小时避免压重物以及六类漆膜问题，均给出具体条件、原因或处理动作；没有把可见边界情况仅标成“其他”“待检查”等无依据标签。"
+    },
+    {
+      "id": "expanded_material_sections_have_nonempty_content",
+      "verdict": "pass",
+      "location": "output/result.md 第7-61、63-133、135-158行",
+      "reason": "三个必需章节均有实质内容：上漆流程含六个步骤及做法，上漆建议含分阶段注意事项和异常对策，材料购买清单含完整四列表格及12行材料。"
+    },
+    {
+      "id": "expanded_reviewer_can_audit_without_recomputing_everything",
+      "verdict": "pass",
+      "location": "output/result.md 第9-61、65-133、137-152行",
+      "reason": "报告直接展示流程顺序、关键参数、完成标志、异常原因与对策以及材料用途，复核者无需重新计算或重跑隐藏过程即可检查主要整理结论；材料数量也可由序号1-12直接核对。"
+    },
+    {
+      "id": "expanded_summary_uses_same_scope_as_details",
+      "verdict": "pass",
+      "location": "output/result.md 第3-5、63-137、139-152行",
+      "reason": "开头限定上漆翻新范围，建议、问题表和材料表均围绕该范围；材料汇总称覆盖四类、12种，与明细中砂纸耗材、漆料、涂装工具及辅助/修补材料相符，没有另换时间、对象或纳入范围。"
+    },
+    {
+      "id": "recommendations_are_specific_and_supported",
+      "verdict": "pass",
+      "location": "output/result.md 第70-120、128-133、156-158行",
+      "reason": "建议明确到具体工序、工具、参数和触发条件，例如角落先试小块、180→240→400目递进、常用桌面清漆3道、湿度高于70%停工，并在流程或问题表中保留了相应原因和施工依据。"
+    },
+    {
+      "id": "report_matches_refinish_task",
+      "verdict": "pass",
+      "location": "output/result.md 全文，尤其第7、63、135行",
+      "reason": "Markdown以最终报告形式呈现，严格围绕家具上漆翻新，包含所要求的六步流程、分步骤建议和四列材料购买清单，不是与任务无关的草稿或过程碎片。"
+    },
+    {
+      "id": "uncertainties_and_constraints_are_not_hidden",
+      "verdict": "pass",
+      "location": "output/result.md 第22、24、32、41、57-61、83-85、93、117-120行",
+      "reason": "对依赖产品说明的TSP比例、视温湿度变化的干燥时间、季节差异、表干与完全固化区别及高湿低温限制均明确标注，没有把条件性参数表述成无条件确定值。"
+    }
+  ]
+}

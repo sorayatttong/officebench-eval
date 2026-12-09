@@ -1,0 +1,5 @@
+{
+  "status": "fail",
+  "log": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/var/folders/3y/8chyvg8x3jb80qq5nmc2tgwh0000gn/T/officebench-docops-2f3ufdy0/test_outputs.py\", line 38, in test_semantic_verifier\n    verify_task()\n  File \"/var/folders/3y/8chyvg8x3jb80qq5nmc2tgwh0000gn/T/officebench-docops-2f3ufdy0/test_outputs.py\", line 30, in verify_task\n    require_any_group(joined, [['schedule', 'shutdown', 'slip']], TASK_ID)\n  File \"/var/folders/3y/8chyvg8x3jb80qq5nmc2tgwh0000gn/T/officebench-docops-2f3ufdy0/verifier_utils.py\", line 49, in require_any_group\n    raise AssertionError(f'{label}: none of the accepted phrase groups were found: {groups}')\nAssertionError: excel_006: none of the accepted phrase groups were found: [['schedule', 'shutdown', 'slip']]\n",
+  "native_assertion_bundle": true
+}

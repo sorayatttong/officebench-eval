@@ -1,0 +1,28 @@
+{
+  "case": "L4-048",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718481486833b5625726f7c6da3e0b25f98b670c66e985d",
+  "submission_sha256": "b69da17503879928b5402f54e1400719c08ad69cf7f3468d124c00043c9546d6",
+  "elapsed_seconds": 8.832,
+  "usage": {
+    "completion_tokens": 265,
+    "prompt_tokens": 11102,
+    "total_tokens": 11367,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 71
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L4-048-R01",
+      "verdict": "fail",
+      "location": "/root/submission/ 下交付文件名",
+      "reason": "题面明确要求输出文件名为 payroll_garnishment_setup_memo.docx 和 garnishment_calculation_tracker.xlsx，但实际交付为 docops_v2_l4_048_pdf_docx_xlsx_payroll_garnishment_priority_packet_setup_memo.docx 和 docops_v2_l4_048_pdf_docx_xlsx_payroll_garnishment_priority_packet_calculation_tracker.xlsx，文件名与要求不符。此外，计算内容本身正确（可支配收入 $2,515.20、CS-22-1189 扣 $730.00、CG-7741 扣 $0.00，见 memo 第62/73/83行及 Calc_Tracker!H6/L6/U6），但文件命名属明确要求未落实。"
+    }
+  ]
+}

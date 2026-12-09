@@ -1,0 +1,28 @@
+{
+  "case": "E2-036",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718300776f5028489cb353b460b901382cc774869dd164d",
+  "submission_sha256": "b0e8d734ca993847632030a272d9acff8f6e9b2b606d8e9650197db3df33f2f8",
+  "elapsed_seconds": 8.072,
+  "usage": {
+    "completion_tokens": 149,
+    "prompt_tokens": 7035,
+    "total_tokens": 7184,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-036-R01",
+      "verdict": "pass",
+      "location": "edited.pptx 第1页对象4；对照 input.pptx 第1页对象4，并核对第1—14页其余对象、第4页表11及第6页对象9图1",
+      "reason": "题面要求将封面标题“申报期核对”改为“财务申报期核对”，其他内容不动。交付件第1页对象4已准确改为“财务申报期核对”，未留下旧标题；第1页邻近文字及其余各页文本、表格数值和图表数值均与原件一致，未见改错位置或改变保留内容。"
+    }
+  ]
+}

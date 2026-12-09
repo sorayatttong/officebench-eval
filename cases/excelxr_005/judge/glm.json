@@ -1,0 +1,28 @@
+{
+  "case": "excelxr_005",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "02179671835243496188f7c040816dd3fe5310871d7143ab7ecc9",
+  "submission_sha256": "2c935043b77ca085793507f0507761e3ae8870bb566b84f748d4931b95e82ba5",
+  "elapsed_seconds": 7.234,
+  "usage": {
+    "completion_tokens": 186,
+    "prompt_tokens": 2100,
+    "total_tokens": 2286,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "excelxr_005-R01",
+      "verdict": "pass",
+      "location": "Folder Import!A2:D7；Cover!B3:B5；Folder Template!A1:D2；Summary!B2:B4",
+      "reason": "Folder Import 六行层级标记（1.1、1.1.2、2.3、2.3.1、3.2、3.2.4）与 PDF 一致，文件夹标题与 PDF 匹配，负责团队按 team_map 前缀映射（1→Legal、2→Finance、3→Commercial），D 列均为 Missing；Cover B3=Northline DDQ Rev C、B4=Northline DDQ / External Share、B5=Missing 与 folder_note.docx 一致；Folder Template 保持原样，Summary 公式未被硬编码替换，Lookup 保留。"
+    }
+  ]
+}

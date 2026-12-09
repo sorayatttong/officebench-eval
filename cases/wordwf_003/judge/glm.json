@@ -1,0 +1,28 @@
+{
+  "case": "wordwf_003",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718749465e9364cfcb645e8222cc1f22dec5fb736d25a3f",
+  "submission_sha256": "d3d995fa888f8a3c3d3bf36b0b0280cb382281709692f4b0cb8a6543ad68d4c8",
+  "elapsed_seconds": 4.108,
+  "usage": {
+    "completion_tokens": 180,
+    "prompt_tokens": 1129,
+    "total_tokens": 1309,
+    "prompt_tokens_details": {
+      "cached_tokens": 1088
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 23
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "wordwf_003-R01",
+      "verdict": "pass",
+      "location": "/root/submission/wordwf_003_bilingual_report_publication_seed.docx 第1-18行",
+      "reason": "交付件已移除全部 Draft: 前缀（如第6-7行正文、第17-18行表格单元格），章节按 Abstract、Key Findings、Tables & Data、Conclusion 顺序恢复（第6、9、12、14行），第2-5行为刷新后的目录条目，表格值 Drafts|4、Finals|2 保持不变，Obsolete Draft Notes 草稿节及审阅备注已删除，正文措辞未改写，符合题面全部明确要求。"
+    }
+  ]
+}

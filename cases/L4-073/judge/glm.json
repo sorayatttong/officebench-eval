@@ -1,0 +1,28 @@
+{
+  "case": "L4-073",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "02179671848821487f3736e221e9b38891865435b80182aed668c",
+  "submission_sha256": "1b4bd60aa4645f164be86a515ce8a2b39bd56618a4d6350b92ca5f144b710fb5",
+  "elapsed_seconds": 7.673,
+  "usage": {
+    "completion_tokens": 347,
+    "prompt_tokens": 8618,
+    "total_tokens": 8965,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 84
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L4-073-R01",
+      "verdict": "fail",
+      "location": "/root/submission/docops_v2_l4_073_word_xlsx_disaster_grant_reimbursement_drawdown_reimbursement_request.docx 与 /root/submission/docops_v2_l4_073_word_xlsx_disaster_grant_reimbursement_drawdown_workbook.xlsx",
+      "reason": "题面明确要求输出文件名为 grant_reimbursement_request.docx 和 grant_reimbursement_workbook.xlsx 并保存到 /root/submission，但交付件使用了带长前缀的文件名（docops_v2_l4_073_..._reimbursement_request.docx / ..._workbook.xlsx），未按指定文件名交付。内容层面基本符合：DOCX 第16段请求 $43,912.50 联邦报销、$58,550.00 合格成本、$14,637.50 配套资金，含目录、合格成本表、排除说明、采购审查、证据边界与跨文件对账；工作簿含 Eligible Costs G9=SUM 公式、隐藏 Internal Strategy 与 Rules 表、条件格式等控制。但文件名不符合明确要求，按 fail_criteria 判 fail。"
+    }
+  ]
+}

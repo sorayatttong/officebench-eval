@@ -1,0 +1,28 @@
+{
+ "case": "L4-075",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "02179671625005368af59fd912c097e2e0554de8f6538dd86417c",
+ "submission_sha256": "8db3fb97e563dd88b015f3e51960fde943eb3e43d8dbd46ad7332c7f3d9015c7",
+ "elapsed_seconds": 10.429,
+ "usage": {
+  "completion_tokens": 427,
+  "prompt_tokens": 11296,
+  "total_tokens": 11723,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "L4-075-J01",
+   "verdict": "pass",
+   "location": "交付备忘录 /root/submission/docops_v2_l4_075_word_xlsx_leave_accommodation_case_file_determination_memo.docx 第5-6、12-18、20-22、36-40、58-79行；交付工作簿 /root/submission/docops_v2_l4_075_word_xlsx_leave_accommodation_case_file_case_tracker.xlsx 的 Case Summary!A21:D22、Leave Plan!A2:E14、Accommodations!A4:G9、Notice Controls!A4:H8、Rules!A4:E17、Medical Detail!A8:E9；对照 accommodation_options.xlsx 的 Accommodation Options!A2:D6、attendance_hours.xlsx 的 Attendance Hours!A2:C6、policy_handbook_excerpt.pdf 第1页及 medical_certification.pdf 第1页",
+   "reason": "两份交付均作出间歇性受保护休假每周最多8小时、连续8周、总计64小时的批准决定，并一致列明2026-07-22至2026-09-15的适用期间、10:00上班、周二/周四远程试用及人体工学设备等措施；远程安排在备忘录第39行和工作簿 Accommodations!C6 均为 Trial，未把讨论方案扩大为永久批准，完全取消升级职责也一致记为修改而非照准。五项通知控制及状态在两份文件中一致。未确认事项有明确保留：备忘录第37-38行说明证明书本身未注明日期、2026-06-24为案卷首次登记收件日且工作日仅排除周末，工作簿 Medical Detail!E8 同样标注该日期为假定登记日，Rules!C17 亦保留无节假日日历的条件。原始材料未给出这些程序日期，交付将其标为案卷时间线或程序规则而非伪造的原始认定事实，未发现两份交付对同一状态相互冲突。"
+  }
+ ]
+}

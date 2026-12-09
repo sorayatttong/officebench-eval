@@ -1,0 +1,18 @@
+{
+  "id": "WS-107",
+  "group": "workspace",
+  "scene": "数据分析",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "Global_Product_Strategy.md": "58a11ea4b4b9b6f2e74cfd2a1381c24f4acf54be79072d6c0e593ce49b52efca"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked",
+  "passed": 6,
+  "checks": 16,
+  "detail": "未识别 S02 的表格表示；等价版式需补证据",
+  "elapsed_seconds": 0.04
+}

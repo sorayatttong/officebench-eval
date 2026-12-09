@@ -1,0 +1,26 @@
+{
+  "case": "WS-175",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "items": [
+    {
+      "id": "WS-175-J02",
+      "verdict": "fail",
+      "location": "固定资产折旧台账 工作表第5-9行（A5:N9）；原始材料折旧明细_2024_1.csv至折旧明细_2024_5.csv 第2行",
+      "reason": "评分点要求台账包含“5条数据记录，对应1-5月共5个月份”。交付件确实含5条记录（FA-2023-001至FA-2023-005，位于第5-9行），但这些记录来自5个分片文件中的5个不同资产，原始材料无“1-5月月份”字段：每个CSV仅有表头和第2行一条资产记录，字段为资产编号、资产名称、购入日期、原值、本月折旧、累计折旧、净值、残值率，不含月份；且台账A2与编制说明A8均将期间定为“2024年度（2024-01-01至2024-12-31）”、M列按“月折旧额×12”列示全年计提额，并非按1-5月分月列示。故“5条记录”满足，但“对应1-5月共5个月份”不成立，判fail。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 267,
+    "prompt_tokens": 5268,
+    "total_tokens": 5535,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "elapsed_seconds": 2.938,
+  "attempts": []
+}

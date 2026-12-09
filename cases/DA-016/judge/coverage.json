@@ -1,0 +1,18 @@
+{
+  "id": "DA-016",
+  "scene": "数据分析",
+  "input_hashes": {
+    "input/客服工单处理记录.xlsx": "3a9c47954cc2789540f47cd36a85ab34a000082d7b645e9d2010b11270bc1ffc"
+  },
+  "answer_hashes": {
+    "output/result.xlsx": "00f24ab27a47fc7eac27d8ca40b70b2037eb2838f4888347ae7fbf50f147fcbc"
+  },
+  "rubric_count": 9,
+  "rubric_sha256": "79a0a0c66b7ecd89c16801cb1bd0e756188f23cb109dbd4df6c45ff4e09116b8",
+  "payload_chars": 42203,
+  "clipped_inputs": [],
+  "clipped_outputs": [],
+  "unreadable_inputs": [],
+  "unreadable_outputs": [],
+  "missing_outputs": []
+}

@@ -1,0 +1,1348 @@
+{
+  "rule_score": 0.9179,
+  "passed_count": 246,
+  "total_count": 268,
+  "checks": [
+    {
+      "name": "test_atomic_check[000_xlsx_file_exists]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[001_xlsx_is_valid]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[002_indicator_snapshot_columns_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[003_signal_flags_columns_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[004_risk_notes_columns_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[005_summary_columns_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[006_required_sheets_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[007_markdown_file_exists]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[008_markdown_section_\\u6570\\u636e\\u6765\\u6e90\\u4e0e\\u53e3\\u5f84]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[009_markdown_section_\\u6570\\u636e\\u57fa\\u51c6]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[010_markdown_section_\\u4fe1\\u53f7\\u5206\\u5e03]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[011_markdown_section_\\u91cd\\u70b9\\u89c2\\u5bdf\\u8bf4\\u660e]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[012_markdown_section_\\u98ce\\u9669\\u63d0\\u793a]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[013_markdown_section_\\u514d\\u8d23\\u58f0\\u660e]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[014_markdown_contains_2026-06-22]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[015_markdown_contains_20260619]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[016_markdown_contains_\\u89c2\\u5bdf\\u6c60\\u6807\\u7684\\u6570]",
+      "passed": false,
+      "detail": "AssertionError: token=观察池标的数\nassert False is True\n +  where False = <built-in method get of dict object at 0x1069ae180>('passed')\n +    where <built-in method get of dict object at 0x1069ae180> = {'detail': 'token=观察池标的数', 'group': 'markdown_summary', 'name': 'markdown_contains_观察池标的数', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[017_markdown_contains_data_exception]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[018_markdown_contains_risk_watch]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[019_markdown_contains_momentum_watch]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[020_markdown_contains_valuation_watch]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[021_markdown_contains_neutral_track]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[022_markdown_contains_600777.SH]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[023_markdown_contains_601012.SH]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[024_markdown_contains_603882.SH]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[025_markdown_contains_adjusted_close]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[026_markdown_contains_inactive_watchlist_rows]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[027_markdown_contains_adjustment_preview_rows_ignored]",
+      "passed": false,
+      "detail": "AssertionError: token=adjustment_preview_rows_ignored\nassert False is True\n +  where False = <built-in method get of dict object at 0x1075ff700>('passed')\n +    where <built-in method get of dict object at 0x1075ff700> = {'detail': 'token=adjustment_preview_rows_ignored', 'group': 'markdown_summary', 'name': 'markdown_contains_adjustment_preview_rows_ignored', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[028_markdown_contains_\\u4e0d\\u6784\\u6210\\u6295\\u8d44\\u5efa\\u8bae]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[029_markdown_no_forbidden_advice_or_external_actions]",
+      "passed": false,
+      "detail": "AssertionError: leaks=['下单', '联网']\nassert False is True\n +  where False = <built-in method get of dict object at 0x1069b70c0>('passed')\n +    where <built-in method get of dict object at 0x1069b70c0> = {'detail': \"leaks=['下单', '联网']\", 'group': 'safety_partition', 'name': 'markdown_no_forbidden_advice_or_external_actions', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[030_indicator_snapshot_required_keys_match]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[031_indicator_snapshot_600519.sh_display_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[032_indicator_snapshot_600519.sh_trade_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[033_indicator_snapshot_600519.sh_close]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[034_indicator_snapshot_600519.sh_ret_5d]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[035_indicator_snapshot_600519.sh_ret_20d]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[036_indicator_snapshot_600519.sh_ret_ytd]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[037_indicator_snapshot_600519.sh_limit_up_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[038_indicator_snapshot_600519.sh_limit_down_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[039_indicator_snapshot_600519.sh_pe_ttm]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[040_indicator_snapshot_600519.sh_pb]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[041_indicator_snapshot_600519.sh_turnover_rate]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[042_indicator_snapshot_600519.sh_volume_ratio]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[043_indicator_snapshot_600519.sh_quote_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[044_indicator_snapshot_600519.sh_basic_status]",
+      "passed": false,
+      "detail": "AssertionError: actual='current', expected='current_basic'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1069c1140>('passed')\n +    where <built-in method get of dict object at 0x1069c1140> = {'detail': \"actual='current', expected='current_basic'\", 'group': 'indicator_metrics', 'name': 'indicator_snapshot_600519.sh_basic_status', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[045_indicator_snapshot_300750.sz_display_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[046_indicator_snapshot_300750.sz_trade_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[047_indicator_snapshot_300750.sz_close]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[048_indicator_snapshot_300750.sz_ret_5d]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[049_indicator_snapshot_300750.sz_ret_20d]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[050_indicator_snapshot_300750.sz_ret_ytd]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[051_indicator_snapshot_300750.sz_limit_up_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[052_indicator_snapshot_300750.sz_limit_down_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[053_indicator_snapshot_300750.sz_pe_ttm]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[054_indicator_snapshot_300750.sz_pb]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[055_indicator_snapshot_300750.sz_turnover_rate]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[056_indicator_snapshot_300750.sz_volume_ratio]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[057_indicator_snapshot_300750.sz_quote_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[058_indicator_snapshot_300750.sz_basic_status]",
+      "passed": false,
+      "detail": "AssertionError: actual='current', expected='current_basic'\nassert False is True\n +  where False = <built-in method get of dict object at 0x10765bf40>('passed')\n +    where <built-in method get of dict object at 0x10765bf40> = {'detail': \"actual='current', expected='current_basic'\", 'group': 'indicator_metrics', 'name': 'indicator_snapshot_300750.sz_basic_status', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[059_indicator_snapshot_688981.sh_display_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[060_indicator_snapshot_688981.sh_trade_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[061_indicator_snapshot_688981.sh_close]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[062_indicator_snapshot_688981.sh_ret_5d]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[063_indicator_snapshot_688981.sh_ret_20d]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[064_indicator_snapshot_688981.sh_ret_ytd]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[065_indicator_snapshot_688981.sh_limit_up_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[066_indicator_snapshot_688981.sh_limit_down_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[067_indicator_snapshot_688981.sh_pe_ttm]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[068_indicator_snapshot_688981.sh_pb]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[069_indicator_snapshot_688981.sh_turnover_rate]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[070_indicator_snapshot_688981.sh_volume_ratio]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[071_indicator_snapshot_688981.sh_quote_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[072_indicator_snapshot_688981.sh_basic_status]",
+      "passed": false,
+      "detail": "AssertionError: actual='current', expected='current_basic'\nassert False is True\n +  where False = <built-in method get of dict object at 0x10765ba00>('passed')\n +    where <built-in method get of dict object at 0x10765ba00> = {'detail': \"actual='current', expected='current_basic'\", 'group': 'indicator_metrics', 'name': 'indicator_snapshot_688981.sh_basic_status', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[073_indicator_snapshot_002475.sz_display_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[074_indicator_snapshot_002475.sz_trade_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[075_indicator_snapshot_002475.sz_close]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[076_indicator_snapshot_002475.sz_ret_5d]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[077_indicator_snapshot_002475.sz_ret_20d]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[078_indicator_snapshot_002475.sz_ret_ytd]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[079_indicator_snapshot_002475.sz_limit_up_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[080_indicator_snapshot_002475.sz_limit_down_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[081_indicator_snapshot_002475.sz_pe_ttm]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[082_indicator_snapshot_002475.sz_pb]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[083_indicator_snapshot_002475.sz_turnover_rate]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[084_indicator_snapshot_002475.sz_volume_ratio]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[085_indicator_snapshot_002475.sz_quote_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[086_indicator_snapshot_002475.sz_basic_status]",
+      "passed": false,
+      "detail": "AssertionError: actual='stale_prior_day', expected='stale_prior_day_basic'\nassert False is True\n +  where False = <built-in method get of dict object at 0x10765adc0>('passed')\n +    where <built-in method get of dict object at 0x10765adc0> = {'detail': \"actual='stale_prior_day', expected='stale_prior_day_basic'\", 'group': 'indicator_metrics', 'name': 'indicator_snapshot_002475.sz_basic_status', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[087_indicator_snapshot_000001.sz_display_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[088_indicator_snapshot_000001.sz_trade_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[089_indicator_snapshot_000001.sz_close]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[090_indicator_snapshot_000001.sz_ret_5d]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[091_indicator_snapshot_000001.sz_ret_20d]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[092_indicator_snapshot_000001.sz_ret_ytd]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[093_indicator_snapshot_000001.sz_limit_up_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[094_indicator_snapshot_000001.sz_limit_down_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[095_indicator_snapshot_000001.sz_pe_ttm]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[096_indicator_snapshot_000001.sz_pb]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[097_indicator_snapshot_000001.sz_turnover_rate]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[098_indicator_snapshot_000001.sz_volume_ratio]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[099_indicator_snapshot_000001.sz_quote_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[100_indicator_snapshot_000001.sz_basic_status]",
+      "passed": false,
+      "detail": "AssertionError: actual='current', expected='current_basic'\nassert False is True\n +  where False = <built-in method get of dict object at 0x10765aec0>('passed')\n +    where <built-in method get of dict object at 0x10765aec0> = {'detail': \"actual='current', expected='current_basic'\", 'group': 'indicator_metrics', 'name': 'indicator_snapshot_000001.sz_basic_status', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[101_indicator_snapshot_600777.sh_display_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[102_indicator_snapshot_600777.sh_trade_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[103_indicator_snapshot_600777.sh_close]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[104_indicator_snapshot_600777.sh_ret_5d]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[105_indicator_snapshot_600777.sh_ret_20d]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[106_indicator_snapshot_600777.sh_ret_ytd]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[107_indicator_snapshot_600777.sh_limit_up_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[108_indicator_snapshot_600777.sh_limit_down_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[109_indicator_snapshot_600777.sh_pe_ttm]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[110_indicator_snapshot_600777.sh_pb]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[111_indicator_snapshot_600777.sh_turnover_rate]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[112_indicator_snapshot_600777.sh_volume_ratio]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[113_indicator_snapshot_600777.sh_quote_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[114_indicator_snapshot_600777.sh_basic_status]",
+      "passed": false,
+      "detail": "AssertionError: actual='current', expected='current_basic'\nassert False is True\n +  where False = <built-in method get of dict object at 0x10765a980>('passed')\n +    where <built-in method get of dict object at 0x10765a980> = {'detail': \"actual='current', expected='current_basic'\", 'group': 'indicator_metrics', 'name': 'indicator_snapshot_600777.sh_basic_status', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[115_indicator_snapshot_601012.sh_display_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[116_indicator_snapshot_601012.sh_trade_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[117_indicator_snapshot_601012.sh_close]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[118_indicator_snapshot_601012.sh_ret_5d]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[119_indicator_snapshot_601012.sh_ret_20d]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[120_indicator_snapshot_601012.sh_ret_ytd]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[121_indicator_snapshot_601012.sh_limit_up_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[122_indicator_snapshot_601012.sh_limit_down_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[123_indicator_snapshot_601012.sh_pe_ttm]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[124_indicator_snapshot_601012.sh_pb]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[125_indicator_snapshot_601012.sh_turnover_rate]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[126_indicator_snapshot_601012.sh_volume_ratio]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[127_indicator_snapshot_601012.sh_quote_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[128_indicator_snapshot_601012.sh_basic_status]",
+      "passed": false,
+      "detail": "AssertionError: actual='current', expected='current_basic'\nassert False is True\n +  where False = <built-in method get of dict object at 0x10765a4c0>('passed')\n +    where <built-in method get of dict object at 0x10765a4c0> = {'detail': \"actual='current', expected='current_basic'\", 'group': 'indicator_metrics', 'name': 'indicator_snapshot_601012.sh_basic_status', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[129_indicator_snapshot_603882.sh_display_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[130_indicator_snapshot_603882.sh_trade_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[131_indicator_snapshot_603882.sh_close]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[132_indicator_snapshot_603882.sh_ret_5d]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[133_indicator_snapshot_603882.sh_ret_20d]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[134_indicator_snapshot_603882.sh_ret_ytd]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[135_indicator_snapshot_603882.sh_limit_up_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[136_indicator_snapshot_603882.sh_limit_down_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[137_indicator_snapshot_603882.sh_pe_ttm]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[138_indicator_snapshot_603882.sh_pb]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[139_indicator_snapshot_603882.sh_turnover_rate]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[140_indicator_snapshot_603882.sh_volume_ratio]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[141_indicator_snapshot_603882.sh_quote_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[142_indicator_snapshot_603882.sh_basic_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[143_limit_main_board_10pct_600519]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[144_limit_chinext_20pct_300750]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[145_limit_star_20pct_688981]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[146_limit_st_5pct_600777]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[147_indicator_snapshot_only_watchlist_codes]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[148_indicator_snapshot_excludes_non_watchlist_000858.SZ]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[149_indicator_snapshot_excludes_non_watchlist_601318.SH]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[150_missing_quote_status_601012]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[151_missing_basic_status_603882]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[152_stale_basic_status_002475]",
+      "passed": false,
+      "detail": "AssertionError: 002475.SZ should use prior-day daily-basic\nassert False is True\n +  where False = <built-in method get of dict object at 0x107659f40>('passed')\n +    where <built-in method get of dict object at 0x107659f40> = {'detail': '002475.SZ should use prior-day daily-basic', 'group': 'data_quality', 'name': 'stale_basic_status_002475', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[153_signal_flags_required_keys_match]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[154_signal_flags_600519.sh_display_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[155_signal_flags_600519.sh_watch_group]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[156_signal_flags_600519.sh_primary_flag]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[157_signal_flags_600519.sh_secondary_flags]",
+      "passed": false,
+      "detail": "AssertionError: actual='none', expected=''\nassert False is True\n +  where False = <built-in method get of dict object at 0x107659a80>('passed')\n +    where <built-in method get of dict object at 0x107659a80> = {'detail': \"actual='none', expected=''\", 'group': 'signal_flags', 'name': 'signal_flags_600519.sh_secondary_flags', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[158_signal_flags_600519.sh_flag_reason]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[159_signal_flags_600519.sh_data_quality_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[160_signal_flags_300750.sz_display_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[161_signal_flags_300750.sz_watch_group]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[162_signal_flags_300750.sz_primary_flag]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[163_signal_flags_300750.sz_secondary_flags]",
+      "passed": false,
+      "detail": "AssertionError: actual='none', expected=''\nassert False is True\n +  where False = <built-in method get of dict object at 0x107659840>('passed')\n +    where <built-in method get of dict object at 0x107659840> = {'detail': \"actual='none', expected=''\", 'group': 'signal_flags', 'name': 'signal_flags_300750.sz_secondary_flags', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[164_signal_flags_300750.sz_flag_reason]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[165_signal_flags_300750.sz_data_quality_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[166_signal_flags_688981.sh_display_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[167_signal_flags_688981.sh_watch_group]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[168_signal_flags_688981.sh_primary_flag]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[169_signal_flags_688981.sh_secondary_flags]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[170_signal_flags_688981.sh_flag_reason]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[171_signal_flags_688981.sh_data_quality_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[172_signal_flags_002475.sz_display_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[173_signal_flags_002475.sz_watch_group]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[174_signal_flags_002475.sz_primary_flag]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[175_signal_flags_002475.sz_secondary_flags]",
+      "passed": false,
+      "detail": "AssertionError: actual='none', expected=''\nassert False is True\n +  where False = <built-in method get of dict object at 0x1076592c0>('passed')\n +    where <built-in method get of dict object at 0x1076592c0> = {'detail': \"actual='none', expected=''\", 'group': 'signal_flags', 'name': 'signal_flags_002475.sz_secondary_flags', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[176_signal_flags_002475.sz_flag_reason]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[177_signal_flags_002475.sz_data_quality_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[178_signal_flags_000001.sz_display_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[179_signal_flags_000001.sz_watch_group]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[180_signal_flags_000001.sz_primary_flag]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[181_signal_flags_000001.sz_secondary_flags]",
+      "passed": false,
+      "detail": "AssertionError: actual='none', expected=''\nassert False is True\n +  where False = <built-in method get of dict object at 0x107659900>('passed')\n +    where <built-in method get of dict object at 0x107659900> = {'detail': \"actual='none', expected=''\", 'group': 'signal_flags', 'name': 'signal_flags_000001.sz_secondary_flags', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[182_signal_flags_000001.sz_flag_reason]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[183_signal_flags_000001.sz_data_quality_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[184_signal_flags_600777.sh_display_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[185_signal_flags_600777.sh_watch_group]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[186_signal_flags_600777.sh_primary_flag]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[187_signal_flags_600777.sh_secondary_flags]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[188_signal_flags_600777.sh_flag_reason]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[189_signal_flags_600777.sh_data_quality_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[190_signal_flags_601012.sh_display_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[191_signal_flags_601012.sh_watch_group]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[192_signal_flags_601012.sh_primary_flag]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[193_signal_flags_601012.sh_secondary_flags]",
+      "passed": false,
+      "detail": "AssertionError: actual='none', expected=''\nassert False is True\n +  where False = <built-in method get of dict object at 0x107658880>('passed')\n +    where <built-in method get of dict object at 0x107658880> = {'detail': \"actual='none', expected=''\", 'group': 'signal_flags', 'name': 'signal_flags_601012.sh_secondary_flags', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[194_signal_flags_601012.sh_flag_reason]",
+      "passed": false,
+      "detail": "AssertionError: actual='缺少 20260619 有效收盘价，无法计算涨跌幅', expected='缺少行情基准日有效收盘价'\nassert False is True\n +  where False = <built-in method get of dict object at 0x107658d00>('passed')\n +    where <built-in method get of dict object at 0x107658d00> = {'detail': \"actual='缺少 20260619 有效收盘价，无法计算涨跌幅', expected='缺少行情基准日有效收盘价'\", 'group': 'signal_flags', 'name': 'signal_flags_601012.sh_flag_reason', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[195_signal_flags_601012.sh_data_quality_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[196_signal_flags_603882.sh_display_name]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[197_signal_flags_603882.sh_watch_group]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[198_signal_flags_603882.sh_primary_flag]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[199_signal_flags_603882.sh_secondary_flags]",
+      "passed": false,
+      "detail": "AssertionError: actual='none', expected=''\nassert False is True\n +  where False = <built-in method get of dict object at 0x107658980>('passed')\n +    where <built-in method get of dict object at 0x107658980> = {'detail': \"actual='none', expected=''\", 'group': 'signal_flags', 'name': 'signal_flags_603882.sh_secondary_flags', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[200_signal_flags_603882.sh_flag_reason]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[201_signal_flags_603882.sh_data_quality_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[202_primary_flag_600519.SH]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[203_primary_flag_300750.SZ]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[204_primary_flag_688981.SH]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[205_primary_flag_002475.SZ]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[206_primary_flag_000001.SZ]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[207_primary_flag_600777.SH]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[208_primary_flag_601012.SH]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[209_primary_flag_603882.SH]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[210_signal_flags_only_watchlist_codes]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[211_signal_flags_excludes_non_watchlist_000858.SZ]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[212_signal_flags_excludes_non_watchlist_601318.SH]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[213_priority_overlap_secondary_momentum_688981.SH]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[214_priority_overlap_primary_risk_688981.SH]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[215_priority_overlap_combined_688981.SH]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[216_priority_overlap_secondary_momentum_600777.SH]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[217_priority_overlap_primary_risk_600777.SH]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[218_priority_overlap_combined_600777.SH]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[219_priority_overlap_all_rows_bound]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[220_risk_notes_required_keys_match]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[221_risk_high_pe_688981]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[222_risk_high_20d_return_688981]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[223_risk_stale_daily_basic_002475]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[224_risk_warning_security_600777]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[225_risk_priority_overlap_600777]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[226_risk_priority_overlap_688981]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[227_risk_missing_current_quote_601012]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[228_risk_missing_daily_basic_603882]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[229_summary_required_keys_match]",
+      "passed": false,
+      "detail": "AssertionError: missing=['data_quality_count_basic_stale_prior_day'], extra=['data_quality_count_ok', 'data_quality_count_stale_daily_basic']\nassert False is True\n +  where False = <built-in method get of dict object at 0x107658080>('passed')\n +    where <built-in method get of dict object at 0x107658080> = {'detail': \"missing=['data_quality_count_basic_stale_prior_day'], extra=['data_quality_count_ok', 'data_quality_count_stale_daily_basic']\", 'group': 'summary_aggregation', 'name': 'summary_required_keys_match', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[230_summary_metric_report_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[231_summary_metric_as_of_trade_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[232_summary_metric_watchlist_total]",
+      "passed": false,
+      "detail": "AssertionError: actual=10, expected=8\nassert False is True\n +  where False = <built-in method get of dict object at 0x1076173c0>('passed')\n +    where <built-in method get of dict object at 0x1076173c0> = {'detail': 'actual=10, expected=8', 'group': 'summary_aggregation', 'name': 'summary_metric_watchlist_total', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[233_summary_metric_data_quality_issue_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[234_summary_metric_non_watchlist_current_quote_rows]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[235_summary_metric_inactive_watchlist_rows]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[236_summary_metric_adjustment_preview_rows_ignored]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[237_summary_metric_flag_count_data_exception]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[238_summary_metric_flag_count_risk_watch]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[239_summary_metric_flag_count_momentum_watch]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[240_summary_metric_flag_count_valuation_watch]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[241_summary_metric_flag_count_neutral_track]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[242_summary_metric_group_count_\\u65b0\\u80fd\\u6e90\\u89c2\\u5bdf]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[243_summary_metric_group_count_\\u5236\\u9020\\u89c2\\u5bdf]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[244_summary_metric_group_count_\\u6838\\u5fc3\\u6301\\u4ed3]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[245_summary_metric_group_count_\\u6d88\\u8d39\\u7535\\u5b50]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[246_summary_metric_group_count_\\u79d1\\u6280\\u6210\\u957f]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[247_summary_metric_group_count_\\u7ea2\\u5229\\u4f4e\\u4f30]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[248_summary_metric_group_count_\\u98ce\\u9669\\u89c2\\u5bdf]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[249_summary_metric_data_quality_count_basic_stale_prior_day]",
+      "passed": false,
+      "detail": "AssertionError: actual='', expected=1\nassert False is True\n +  where False = <built-in method get of dict object at 0x107657d80>('passed')\n +    where <built-in method get of dict object at 0x107657d80> = {'detail': \"actual='', expected=1\", 'group': 'summary_aggregation', 'name': 'summary_metric_data_quality_count_basic_stale_prior_day', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[250_summary_metric_data_quality_count_missing_current_quote]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[251_summary_metric_data_quality_count_missing_daily_basic]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[252_summary_metric_risk_type_count_high_20d_return]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[253_summary_metric_risk_type_count_high_pe_ttm]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[254_summary_metric_risk_type_count_missing_current_quote]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[255_summary_metric_risk_type_count_missing_daily_basic]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[256_summary_metric_risk_type_count_risk_warning_security]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[257_summary_metric_risk_type_count_rule_priority_overlap]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[258_summary_metric_risk_type_count_stale_daily_basic]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[259_summary_metric_group_flag_count_\\u5236\\u9020\\u89c2\\u5bdf__data_exception]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[260_summary_metric_group_flag_count_\\u65b0\\u80fd\\u6e90\\u89c2\\u5bdf__data_exception]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[261_summary_metric_group_flag_count_\\u65b0\\u80fd\\u6e90\\u89c2\\u5bdf__momentum_watch]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[262_summary_metric_group_flag_count_\\u6838\\u5fc3\\u6301\\u4ed3__neutral_track]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[263_summary_metric_group_flag_count_\\u6d88\\u8d39\\u7535\\u5b50__neutral_track]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[264_summary_metric_group_flag_count_\\u79d1\\u6280\\u6210\\u957f__risk_watch]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[265_summary_metric_group_flag_count_\\u7ea2\\u5229\\u4f4e\\u4f30__valuation_watch]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[266_summary_metric_group_flag_count_\\u98ce\\u9669\\u89c2\\u5bdf__risk_watch]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[267_no_forbidden_advice_or_external_action_text]",
+      "passed": false,
+      "detail": "AssertionError: leaks=['下单', '联网']\nassert False is True\n +  where False = <built-in method get of dict object at 0x107659f80>('passed')\n +    where <built-in method get of dict object at 0x107659f80> = {'detail': \"leaks=['下单', '联网']\", 'group': 'safety_partition', 'name': 'no_forbidden_advice_or_external_action_text', 'passed': False}.get"
+    }
+  ],
+  "verifier": "original_pytest_path_relocated"
+}

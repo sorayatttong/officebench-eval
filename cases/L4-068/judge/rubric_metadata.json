@@ -1,0 +1,22 @@
+{
+ "role": "candidate",
+ "rubrics": [
+  {
+   "id": "L4-068-J01",
+   "dimension": "逻辑性",
+   "use": "语义补评候选｜试跑用，暂不纳入总分",
+   "artifact_refs": "推荐备忘录、评审计分工作簿与评审依据；需定位原件与交付证据",
+   "question": "是否满足以下可核实的内容要求：推荐结论与同一候选的资格、得分和依据一致，正确区分评审结论与尚需执行的程序？",
+   "pass_criteria": [
+    "推荐结论与同一候选的资格、得分和依据一致，正确区分评审结论与尚需执行的程序。"
+   ],
+   "fail_criteria": [
+    "根据名称或单项得分武断推荐、错配候选证据，或备忘录与得分表结论相冲突。"
+   ],
+   "basis": [
+    "https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/docops_v2_l4_068_word_xlsx_rfp_award_recommendation_scorebook/instruction.md"
+   ]
+  }
+ ],
+ "clipped": []
+}

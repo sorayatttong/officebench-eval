@@ -1,0 +1,26 @@
+{
+  "case": "L3-035",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "L3-035-J01",
+      "verdict": "fail",
+      "location": "交付件第4页 Outfall Monitoring Results 表格第1行及 Key points 第2条",
+      "reason": "题面要求修正 E. coli 410→140 且结论须由修正后数据支持。交付第4页表格中 Outfall 07 的 E. coli 结果已改为 140，阈值 235，但 Status 仍写 'Exceeds threshold'，Key points 也称 'Outfall 07 is reported as exceeding the E. coli threshold'。140 低于 235，该合规判断与修正后的观察记录矛盾，属于沿用旧说法（原第5页 410 超标的结论）而未依据修正值重新判断，符合 fail 标准。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 263,
+    "prompt_tokens": 4138,
+    "total_tokens": 4401,
+    "prompt_tokens_details": {
+      "cached_tokens": 4032
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 95
+    }
+  },
+  "elapsed_seconds": 5.422,
+  "attempts": []
+}

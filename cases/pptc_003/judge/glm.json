@@ -1,0 +1,28 @@
+{
+  "case": "pptc_003",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967183367652f7309b89ef4aa83d5a6323dac40bcde125bdc",
+  "submission_sha256": "18e235b0dc6d28d4c1ac934fcfbcde468c3d5552f6fc3edf350f6e51a86a49d8",
+  "elapsed_seconds": 3.946,
+  "usage": {
+    "completion_tokens": 247,
+    "prompt_tokens": 1225,
+    "total_tokens": 1472,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 71
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pptc_003-R01",
+      "verdict": "pass",
+      "location": "/root/submission/pptc_003_delay_conflict_reason_and_emphasize_seed.pptx 第2页 对象2",
+      "reason": "题面要求对比第1页更新后的发射日期（25 July）并仅强调第2页不一致的条目。第2页中不一致条目为“Critical: Launch remains on track for 18 July.”。交付件文本与原件完全一致，未改动内容；第2页显式RGB统计由原件的{'444444':3}变为{'444444':2,'C00000':1}，即恰有一行文字颜色由444444改为红色C00000，符合仅对不一致行进行视觉强调且其余行不变的要求。"
+    }
+  ]
+}

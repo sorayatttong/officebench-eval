@@ -1,0 +1,26 @@
+{
+  "case": "L3-021",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "items": [
+    {
+      "id": "L3-021-R01",
+      "verdict": "evidence_error",
+      "location": "交付文件 /root/submission/docops_v2_l3_021_pptx_shelter_accessibility_public_remediation_output.pptx 第1—8页文本及显式RGB摘要；已核对八页标题、第1—2页18/14计数、第6页热线与网址文本、各页页脚和颜色摘要",
+      "reason": "可见文本已体现八页顺序、18个庇护所和14个轮椅无障碍庇护所、公共热线1-800-555-0148、公共网址、2026-07-20日期及逐页页脚，颜色摘要也出现题面要求的背景色、标题色、强调色和表头色；但原题还明确要求每页关键视觉具有有意义的替代文字、第6页网址和邮箱分别具有真实超链接及mailto超链接、不得残留失效或内部链接、清除隐藏及页外私密内容、每页保留简洁公共演讲者备注、标题使用Aptos Display粗体。现有提取没有形状替代文字、超链接目标、隐藏或页外对象、演讲者备注、字体与粗体、背景及形状填充归属等信息，无法据此判定完整工作流通过或失败。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 277,
+    "prompt_tokens": 3933,
+    "total_tokens": 4210,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "elapsed_seconds": 7.747,
+  "attempts": []
+}

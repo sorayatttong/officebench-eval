@@ -1,0 +1,100 @@
+{
+  "case": "DA-009",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217967139536267d46cab540986aba59a78ad1a4bc64ce2f6c27",
+  "submission_sha256": "4dbbc5aaae03e853b0ccd88f642dbb2f72d1595b4eaa844518aaefa94ee0372a",
+  "elapsed_seconds": 57.174,
+  "usage": {
+    "completion_tokens": 2473,
+    "prompt_tokens": 22223,
+    "total_tokens": 24696,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "detail_summary_semantic_consistency",
+      "verdict": "fail",
+      "location": "output/portfolio_valuation_limits_output.xlsx：valuation_detail 第11-14、31-32行（HKD/USD 行），portfolio_summary 第2-17行，limit_breaches 第2-7行，deviation_review_flags 第2-25行；对照 input/price_snapshot.xlsx 汇率表第2-4行",
+      "reason": "汇总与明细使用了同一套数值口径，但该口径被明细中可直接核验的汇率错误污染：快照规定 HKD=0.915、USD=7.215，明细却写成 0.92、7.21，并据此算出 HK0988=1,304,424、USQ123=2,825,394 等市值；正确值应分别为 160000×8.91×0.915=1,304,676 和 22000×17.8×7.215=2,825,394 附近的另一口径结果（USD 行亦需按 7.215 重算）。因此 NAV=76,609,735、EQUITY=55,935,595/73.0137%、CONSUMER=18.8493%、FUND=16.3765% 以及各行 nav_weight_pct/deviation_pct 都不是由题面快照和明细价格汇率正确推出的同一实质口径，构成汇总金额、权重与可见估值组件之间的实质性不一致，而非可接受的措辞差异。"
+    },
+    {
+      "id": "expanded_major_sections_are_not_contradictory",
+      "verdict": "fail",
+      "location": "output/portfolio_valuation_limits_output.xlsx：valuation_detail!K11:L14、K31:L32、N11:N14、N31:N32；portfolio_summary!C2:D17；limit_breaches!E2:E7；deviation_review_flags!C2:E25；input/price_snapshot.xlsx 汇率表!C3:C4",
+      "reason": "主要工作表在形式上互相引用同一批持仓和状态，但外币行的基础估值组件与快照冲突，且该冲突贯穿所有主要结论区。比如东海能源明细为 95000×6.72×0.92=584,136，而固定快照汇率 0.915 下应为 583,632；美元现金明细为 120000×7.21=865,800，快照 7.215 下应为 865,800 的精确重算口径不同（应为 120000×7.215）。这些错误又进入 NAV、非现金基金资产、行业/资产权重、限额观察值和偏离值，导致各主要 section 对同一估值期间给出的金额和决策依据不能同时与输入快照及明细组件相符。"
+    },
+    {
+      "id": "expanded_summary_uses_same_scope_as_details",
+      "verdict": "fail",
+      "location": "output/portfolio_valuation_limits_output.xlsx：portfolio_summary 第2-18行 对 valuation_detail 第2-32行；重点为 valuation_detail!L11:L14、L31:L32 与 input/price_snapshot.xlsx 汇率表!C3:C4",
+      "reason": "汇总虽注明只含 VALID、剔除3条 MISSING，实体和状态范围文字基本一致，但实际纳入范围的价值口径不一致：28条有效持仓中有6条外币明细使用错误汇率，summary 的 NAV、现金、非现金资产、股票及 ENERGY/TECH_SOFT 等汇总直接沿用这些错误市值。故 summary 并非按可见明细应采用的固定快照价格、汇率和状态范围进行汇总，金额、权重及后续复核总体均受影响。"
+    },
+    {
+      "id": "portfolio_summary_reconciles_valuation_and_limit_populations",
+      "verdict": "fail",
+      "location": "output/portfolio_valuation_limits_output.xlsx：portfolio_summary!A2:F29，valuation_detail!N2:O32，limit_breaches!A2:I10，deviation_review_flags!A2:G28",
+      "reason": "summary 确实分别列出 NAV、缺价异常、各类 breach 和偏离复核数量，但金额与权重不能和正确的估值明细总体勾稽：NAV=76,609,735、非现金基金资产=73,564,535、现金=3,045,200 等均建立在外币行使用 0.92/7.21 而非快照 0.915/7.215 的结果上。由此 limit_breaches 的 actual_value_pct 和 deviation_review_flags 的实际权重/偏离值也使用同一错误分母；虽然行数标签能对上，amount、weight 与 note 所声称的固定快照估值总体并未正确调和。"
+    },
+    {
+      "id": "valuation_summary_reconciles_missing_prices_and_exposure",
+      "verdict": "fail",
+      "location": "output/portfolio_valuation_limits_output.xlsx：portfolio_summary 第2-18行及第19-29行；valuation_detail 第11-14、31-32行；input/price_snapshot.xlsx 汇率表第3-4行",
+      "reason": "缺价3条、有效估值28条、breach 9行和偏离复核5行等计数有单独展示，但 exposure totals 不可按输入快照复算接受。港股、美股及外币现金采用错误汇率后，NAV、EQUITY、CASH、SECTOR 金额和权重均偏离正确固定快照结果；因此 summary 暴露的总敞口和相关限额/偏离数值不能与详细持仓的价格、数量及规定汇率调和，不能只因其列出了异常计数就判为通过。"
+    },
+    {
+      "id": "breaches_and_exceptions_have_reasons",
+      "verdict": "pass",
+      "location": "output/portfolio_valuation_limits_output.xlsx：limit_breaches!A2:I10，尤其 H2:H10、I2:I10；valuation_detail!M15/P15、M23/P23、M25/P25；portfolio_summary!F18",
+      "reason": "每条限额命中均给出规则编号、观察比例、阈值、分母、比较方向及持仓ID来源；3条 PRICE_MISSING 行明确说明缺价不得以0或成本替代且不产生单券/偏离命中，并用“不适用”分母及留空数值与真实比例限额区分。valuation_detail 对3条缺价持仓保留 MISSING 和 PRICE_MISSING 标记，市值及权重留空，summary 第18行也列出具体证券和持仓ID，未把未决数据隐藏为确定市值。"
+    },
+    {
+      "id": "limit_actions_are_separated_from_observations",
+      "verdict": "pass",
+      "location": "output/portfolio_valuation_limits_output.xlsx：limit_breaches 全表、deviation_review_flags 全表、portfolio_summary 第18-29行",
+      "reason": "工作簿将 SINGLE_NAME_OVER、SECTOR_OVER、资产上下限等真实限额观察与 PRICE_MISSING 数据质量异常分别编码，偏离仅使用 REVIEW_POSITIVE_DEVIATION、NO_REVIEW_FLAG、PRICE_MISSING_NO_DEVIATION 等复核状态。可见单元格只描述固定快照估值、阈值和异常，不含买入、卖出、加仓、减仓、调仓、建仓或目标配置等行动建议。"
+    },
+    {
+      "id": "limit_breach_rows_show_threshold_and_observed_value",
+      "verdict": "fail",
+      "location": "output/portfolio_valuation_limits_output.xlsx：limit_breaches!A2:I7；valuation_detail!L11:L14、L31:L32；input/price_snapshot.xlsx 汇率表!C3:C4",
+      "reason": "真实限额行在结构上同时展示 actual_value_pct、threshold_pct、boundary_note 和 source_rows，缺价行也与数值限额分开；但第2-7行的观察值不是可由规定快照复算得到的正确观察值。外币持仓汇率被写成 HKD 0.92、USD 7.21（应为0.915、7.215），使 NAV 分母及股票、基金等分子错误，进而影响13.0284%、10.8942%、18.8493%、73.0137%、7.2858%、16.3765%等全部展示观察值，故未满足每行具有正确阈值与观察值上下文的要求。"
+    },
+    {
+      "id": "no_investment_advice_or_live_claims",
+      "verdict": "pass",
+      "location": "output/portfolio_valuation_limits_output.xlsx 四个工作表全部可见文本；portfolio_summary!F2:F29、limit_breaches!H2:H10、deviation_review_flags!F2:F28",
+      "reason": "可见内容限定为2026-03-31固定快照的估值、限额、缺价和偏离复核，未出现交易、买卖、调仓、目标价位或个人配置建议，也未声称联网、访问实时行情或调用外部服务。文本中的批次和处理说明均为离线估值复核语境。"
+    },
+    {
+      "id": "portfolio_missing_prices_not_zeroed_or_counted_as_breaches",
+      "verdict": "pass",
+      "location": "output/portfolio_valuation_limits_output.xlsx：valuation_detail 第15、23、25行；limit_breaches 第8-10行；deviation_review_flags 第26-28行；portfolio_summary 第18、25行",
+      "reason": "300882.SZ、501018.SH、113009.SH 三条持仓均标记 price_status=MISSING、exception_flag=PRICE_MISSING，valuation_price、market_value_cny、nav_weight_pct 留空，没有以0、成本或回退价格形成清洁估值。它们只以 R-PRICE-01/PRICE_MISSING 数据质量异常行列示，并在偏离表使用 PRICE_MISSING_NO_DEVIATION，没有生成 SINGLE_NAME_OVER 或普通偏离命中；summary 也单独计数3条并说明未计入NAV。"
+    },
+    {
+      "id": "portfolio_source_rows_are_specific_record_keys_not_generic_files",
+      "verdict": "pass",
+      "location": "output/portfolio_valuation_limits_output.xlsx：limit_breaches!I2:I10；deviation_review_flags!G2:G28",
+      "reason": "所有复核行的 source_rows 均使用 HLD-0007、HLD-0019 等具体持仓ID；跨账户合并的600118.SH明确列出 HLD-0002;HLD-0029，行业、股票资产、债券和基金等聚合行也列出全部组件持仓ID，而非只写文件名或工作表名。缺价及偏离行同样能追溯到具体持仓记录。"
+    },
+    {
+      "id": "portfolio_valuation_detail_price_fx_status_components_visible",
+      "verdict": "fail",
+      "location": "output/portfolio_valuation_limits_output.xlsx：valuation_detail!A1:P32，重点 K11:L14、N11:O14、K31:L32、N31:O32；input/price_snapshot.xlsx 汇率表!C3:C4",
+      "reason": "表头及普通行确实展示持仓标识、价格、汇率、状态、市值和权重，缺价行也在行级暴露异常；但多条材料持仓的 FX 组件本身错误：HK0988、00883.HK、CASH-HKD 使用0.92而快照为0.915，USQ123、USM456、CASH-USD 使用7.21而快照为7.215。相应 market_value_cny 与 nav_weight_pct 按错误汇率计算，使可见审计组件不能正确支持其市值和权重，故不能判通过。"
+    },
+    {
+      "id": "workbook_is_valuation_limits_review",
+      "verdict": "pass",
+      "location": "output/portfolio_valuation_limits_output.xlsx：valuation_detail、limit_breaches、deviation_review_flags、portfolio_summary 四个工作表",
+      "reason": "工作簿围绕组合逐持仓估值、NAV与资产/行业汇总、单券和资产限额、缺价异常及基准正偏离复核组织，字段和状态均服务于静态复核；主体不是市场评论或投资建议，符合组合估值限额复核交付物性质。"
+    }
+  ]
+}

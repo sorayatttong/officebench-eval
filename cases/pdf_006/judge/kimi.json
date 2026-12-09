@@ -1,0 +1,28 @@
+{
+ "case": "pdf_006",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "02179671618989252e41e2783ec5c4cff790c8cff2820f64a0fd4",
+ "submission_sha256": "1257e19fecfaee5126e24e8be2c63dbe5f9ce4adac1fb7a9fbbef2a7bfab9322",
+ "elapsed_seconds": 7.098,
+ "usage": {
+  "completion_tokens": 271,
+  "prompt_tokens": 1788,
+  "total_tokens": 2059,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "pdf_006-J01",
+   "verdict": "pass",
+   "location": "交付件 /root/submission/pdf_006_management_summary_generation_seed.pdf 第1页 Management Summary 段（'This week's findings fall into three themes...' 至 '...align labeling conventions across queues.'）；对照源 PDF 第2页 Page 2 - Raw Findings 四条要点",
+   "reason": "满足题面'The summary must mention all three themes'及评分点要求：交付以'First/Second/Third'归纳三类问题，文件质量主题下写明 Site North 三个缺陷追溯到同一 outdated mapping file，且 vendor resend 修正 record counts 却改动两个 header labels 使先前 validation results 存疑，覆盖过时映射/表头不一致；审批主题写明两区域 controllers 按时完成检查但 sign-off 因 packet routed to an outdated approver list 而 stalled，与源材料因果一致；工单主题写明 similar exceptions 在 APAC 与 EMEA queues 被不同标记、support teams 需 reclassify，对应跨队列标签不一致。各项问题与成因均归到相应主题，未把材料未证实的因果写成事实，末尾 priority actions 为合理建议，不属于只罗列关键词或错配成因的情形。"
+  }
+ ]
+}

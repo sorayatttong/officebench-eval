@@ -1,0 +1,28 @@
+{
+  "case": "excelxr_005",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "02179671835128985f36e5500b1e72470cfcfcd79be288a532b02",
+  "submission_sha256": "2c935043b77ca085793507f0507761e3ae8870bb566b84f748d4931b95e82ba5",
+  "elapsed_seconds": 12.544,
+  "usage": {
+    "completion_tokens": 356,
+    "prompt_tokens": 2106,
+    "total_tokens": 2462,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "excelxr_005-R01",
+      "verdict": "pass",
+      "location": "/root/submission/excelxr_005_due_diligence_folder_import_numbering_and_owners_seed.xlsx：Folder Import!A2:D7、Cover!B3:B5、Folder Template!A1:D2、Summary!B2:B4、Lookup!A1:A4",
+      "reason": "题面要求按请求清单填写 Folder Import 的层级标记、文件夹标题、负责团队及 Missing 状态，并填写 Cover 启动元数据，同时保持 Folder Template 不变和 Summary 公式。交付件 Folder Import!A2:D7 的六行标记 1.1、1.1.2、2.3、2.3.1、3.2、3.2.4 与 diligence_request_extract.pdf 第1页一致，标题分别为 Corporate Records、Legacy Charter、Insurance Certificates、Broker Certificates、Commercial Contracts、Material Contracts；负责团队按 team_map.xlsx 的 Team Map!A2:B4 前缀映射填为 Legal、Legal、Finance、Finance、Commercial、Commercial，D2:D7 均为 Missing。Cover!B3=Northline DDQ Rev C、B4=Northline DDQ / External Share、B5=Missing，与 folder_note.docx 第1—3行一致。Folder Template!A1:D2 与种子文件相同；Summary!B2:B4 仍保留 COUNTA/COUNTIF 公式，未硬编码；Lookup 工作表亦保留。指定输出路径下存在修订后的 .xlsx 交付件，未发现遗漏、错改范围或与原始材料冲突。"
+    }
+  ]
+}

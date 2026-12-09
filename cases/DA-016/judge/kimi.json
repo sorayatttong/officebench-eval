@@ -1,0 +1,76 @@
+{
+  "case": "DA-016",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796714025115b07cf2d4a8878f476632fa0759076466ab34c1",
+  "submission_sha256": "f4c9aef5647d1bc92077f79a218c9d5a07ded5499256b1daa5e685445df70cd6",
+  "elapsed_seconds": 32.226,
+  "usage": {
+    "completion_tokens": 958,
+    "prompt_tokens": 21079,
+    "total_tokens": 22037,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "expanded_duplicate_handling_is_visible",
+      "verdict": "pass",
+      "location": "output/result.xlsx「说明」A7:B11；「按日明细」C3:D30",
+      "reason": "说明表明确同一客服同日多条记录按不同工单逐条累加，并记载原始560条、无重复工单号；按日明细保留所属周次和每日20条的计数，可核对560条记录均被保留，未见把潜在重复记录无说明地当作独立最终事实。"
+    },
+    {
+      "id": "all_week_buckets_are_visible",
+      "verdict": "pass",
+      "location": "output/result.xlsx「按周汇总」A3:C6，A7",
+      "reason": "第1周至第4周分别列出，起止日期依次为2026-04-06至04-12、04-13至04-19、04-20至04-26、04-27至05-03；合计行另行展示，没有取代四个周级行。"
+    },
+    {
+      "id": "artifact_contains_task_specific_evidence_not_placeholders",
+      "verdict": "pass",
+      "location": "output/result.xlsx「按周汇总」A2:G7；「按日明细」A2:G30；「说明」A3:B11",
+      "reason": "工作簿填有客服工单周汇总的四周计划量、实际解决量、完成率、未完成量，以及28天的日期、星期、工单条数和日汇总；说明还包含来源文件、560条记录、日期范围和解析口径，属于具体任务证据而非空表或占位文字。"
+    },
+    {
+      "id": "deliverable_has_no_process_noise",
+      "verdict": "pass",
+      "location": "output/result.xlsx全部三个工作表：「按周汇总」「按日明细」「说明」",
+      "reason": "交付内容为周汇总、日明细和业务口径说明；说明围绕数据来源、日期解析、周边界及指标计算展开，未见调试输出、无关日志或助手自我叙述，周汇总表也未被无关内容遮蔽。"
+    },
+    {
+      "id": "week_and_metric_labels_are_clear",
+      "verdict": "pass",
+      "location": "output/result.xlsx「按周汇总」A1:G2、B3:C6；「说明」A6:B9",
+      "reason": "标题注明每周一至周日，表头明确列出周次、周起始日（周一）、周结束日（周日）、计划处理量、实际解决量、完成率（%）和未完成量；说明进一步界定自然周及完成率计算方式。"
+    },
+    {
+      "id": "weekly_rows_preserve_plan_actual_rate_alignment",
+      "verdict": "pass",
+      "location": "output/result.xlsx「按周汇总」A3:F6；「说明」A9:B9",
+      "reason": "每个周次同一行均列计划处理量、实际解决量和完成率，例如第1周为9420、6852、72.74，第2周为9214、7214、78.29；说明明确完成率为实际解决量除以计划处理量乘100，且这些行内比率与所列数值一致。"
+    },
+    {
+      "id": "weekly_summary_avoids_process_or_markdown_artifacts",
+      "verdict": "pass",
+      "location": "output/result.xlsx「按周汇总」A1:G7及「说明」A1:B11",
+      "reason": "工作表内容为可直接审阅的单元格标签、日期和数值，未见Markdown项目符号、代码围栏、调试日志或助手过程文字；说明内容均与周汇总业务口径和指标相关。"
+    },
+    {
+      "id": "workbook_is_weekly_ticket_summary",
+      "verdict": "pass",
+      "location": "output/result.xlsx「按周汇总」A1:G7；「按日明细」A1:G30",
+      "reason": "主表标题为客服工单处理周汇总，按四个自然周组织计划处理量、实际解决量、完成率及未完成量，并附逐日汇总明细，整体符合客服工单周汇总交付。"
+    },
+    {
+      "id": "expanded_summary_is_reconcilable_to_details",
+      "verdict": "pass",
+      "location": "output/result.xlsx「按周汇总」A3:G7与「按日明细」C3:G30；「说明」B4、B11",
+      "reason": "日明细以所属周次连接周汇总，28天每天20条，共560条，与说明的原始记录数一致；可核对的日计划量、实际量分别逐周相加得到9420/6852、9214/7214、9803/7310、9433/7269，总计37870/28645，与周表及合计行一致，日未完成量也可由同一行计划减实际复核。"
+    }
+  ]
+}

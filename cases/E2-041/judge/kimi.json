@@ -1,0 +1,28 @@
+{
+  "case": "E2-041",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217967183115349a5685e33c81ebc7a325510351e9b158f36fe5",
+  "submission_sha256": "fb1133cc261750742845f2659dee3ab37ce1c95cc246e9d9231a83f71053a2a8",
+  "elapsed_seconds": 7.299,
+  "usage": {
+    "completion_tokens": 168,
+    "prompt_tokens": 903,
+    "total_tokens": 1071,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-041-R01",
+      "verdict": "pass",
+      "location": "edited.docx 第 1 张表第 1 行第 3 列（提取文本第 9 行）；数据行见第 10–12 行",
+      "reason": "题面要求仅将表中的“Net sales”改为“Net sales (GBP)”并保留正文和数据行。交付件第 9 行显示“Month | Gross sales (GBP) | Net sales (GBP)”，目标表头已准确修改；第 10–12 行的月份及金额与 input.docx 一致，第 1–8 行非目标文字亦保留，未见改错列、表或改动数据行的情况。"
+    }
+  ]
+}

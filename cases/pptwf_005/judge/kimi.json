@@ -1,0 +1,28 @@
+{
+  "case": "pptwf_005",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "02179671844404393ca468b957265c3bbb97253c37f7dc7d0f3b1",
+  "submission_sha256": "389cfa74035c0e27d5e434fc6694a53808175262b078e35d48a324188e031034",
+  "elapsed_seconds": 6.503,
+  "usage": {
+    "completion_tokens": 283,
+    "prompt_tokens": 1573,
+    "total_tokens": 1856,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pptwf_005-R01",
+      "verdict": "pass",
+      "location": "/root/submission/pptwf_005_team_sync_deck_caption_cleanup_seed.pptx 第1—6页（各页对象2、对象3；第6页对象4）",
+      "reason": "交付件已落实原题“Remove visible Draft: prefixes, delete the Old Roadmap Draft slide, restore the live slide order from Team Sync through the locked reference slide, and do not modify the locked reference slide”的要求：第1—5页标题及正文中的显式“Draft:”前缀均已移除，且保留其余原文，例如第4页对象3仍为“Draft caption one / Draft caption two / Draft caption three”，未被误删或改写；原始材料第7页“Old Roadmap Draft”及其正文已删除；现场页顺序恢复为第1页 Team Sync、第2页 Agenda、第3页 Roadmap、第4页 Caption Cleanup、第5页 Closing、第6页 Layout Reference - Caption。锁定参考页由原始第1页移至交付第6页，其对象2—4文字及显式RGB记录（1F4E79、444444）与原始材料一致，未见修改证据。交付路径和.pptx格式亦符合指定输出要求。"
+    }
+  ]
+}

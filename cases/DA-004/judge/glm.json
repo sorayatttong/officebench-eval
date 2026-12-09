@@ -1,0 +1,88 @@
+{
+  "case": "DA-004",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967138737681bf4585e48db892caa0c2994c3199374aa6fac",
+  "submission_sha256": "ed88fbb7a7b44469810c530c5007803f95753b377c097f8242d5d5e254129f3c",
+  "elapsed_seconds": 53.224,
+  "usage": {
+    "completion_tokens": 4392,
+    "prompt_tokens": 41744,
+    "total_tokens": 46136,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 3370
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "expanded_exception_summary_has_category_breakdown",
+      "verdict": "pass",
+      "location": "output/result.xlsx 三个工作表",
+      "reason": "异常/拆分记录按三个工作表（出库盘亏、效期预警、其他）分组，且每行保留 DRUG_CLASS、EXPIRY_ALERT_MONTHS、VENDOR、CHANNEL 等字段，审阅者可据此判断各行进入该分组的原因类型（负库存、效期+分类、供应商含国药/华润、渠道集采等）。"
+    },
+    {
+      "id": "expanded_source_population_is_named",
+      "verdict": "pass",
+      "location": "output/result.xlsx 各表 A 列 RECORD_ID",
+      "reason": "所有行均带源记录号 RX-2026xx-20001~20300，与 input/药品出入库明细.xlsx 的 RECORD_ID 一一对应，源数据范围明确有界（300 条记录全部落入三个表：60+200+40=300）。"
+    },
+    {
+      "id": "expanded_summary_is_reconcilable_to_details",
+      "verdict": "pass",
+      "location": "output/result.xlsx 出库盘亏(60行)、效期预警(200行)、其他(40行)",
+      "reason": "本交付为纯明细拆分，无汇总数字需要核对；三表行数合计 300 与源表 300 条数据行一致，各表行均可通过 RECORD_ID 回溯到源表具体行。"
+    },
+    {
+      "id": "artifact_contains_task_specific_evidence_not_placeholders",
+      "verdict": "pass",
+      "location": "output/result.xlsx 全部单元格",
+      "reason": "内容为真实的药品出入库记录（药品名、批号、库存变动量、供应商、日期等），如出库盘亏!A2=RX-202602-20001、甲硝唑片、-316，无占位符或模板文字。"
+    },
+    {
+      "id": "categories_and_exceptions_visible",
+      "verdict": "pass",
+      "location": "output/result.xlsx 工作表名与分表行",
+      "reason": "三个工作表分别对应出库盘亏（STOCK_CHANGE≤0，如 E2=-316）、效期预警（如效期预警!A2 行 F2=2、C2=B01 满足规则）、其他（剩余行），拆分依据通过保留的原始字段可见。"
+    },
+    {
+      "id": "deliverable_is_clean_table",
+      "verdict": "pass",
+      "location": "output/result.xlsx 三个工作表",
+      "reason": "每个表均为带表头（RECORD_ID~RECORD_DATE）的规整数据表，仅有表头行着色，无调试输出、注释或过程性文字。"
+    },
+    {
+      "id": "expanded_canonical_labels_or_mapping_exist",
+      "verdict": "pass",
+      "location": "output/result.xlsx 各表 C/G/H 列",
+      "reason": "分类码、供应商、渠道等标签直接沿用源表原始取值（如 C 列 A01/NAB/NX3、H 列 集采/集采直供），未引入不一致的同义标签。"
+    },
+    {
+      "id": "priority_bucket_rule_basis_is_visible",
+      "verdict": "pass",
+      "location": "output/result.xlsx 效期预警表 F/C/G/H 列",
+      "reason": "效期预警表每行保留 EXPIRY_ALERT_MONTHS、DRUG_CLASS、VENDOR、CHANNEL，可核验入表依据；抽查如 A2 行(F2=2,C2=B01)、A4 行(G4=华润医药商业)、A5 行(H5=集采) 均符合规则，被排除的相似行（如其他表 A2 行 F2=0 但渠道为集采直供、分类 F02、供应商甘李药业）也可从可见列解释。"
+    },
+    {
+      "id": "residual_inventory_bucket_is_not_treated_as_unexplained_exception",
+      "verdict": "pass",
+      "location": "output/result.xlsx 工作表「其他」",
+      "reason": "第三表命名为「其他」而非异常/待审，且保留全部原始字段；抽查其 40 行（如 A4 行 F4=9、A7 行 F7=12）均不满足出库盘亏或效期预警规则，可审计。"
+    },
+    {
+      "id": "workbook_is_inventory_split",
+      "verdict": "pass",
+      "location": "output/result.xlsx 整体",
+      "reason": "工作簿为药品出入库明细的三向拆分数据表，含药品名、批号、库存变动、仓库、日期等库存字段，结构为数据输出而非文字说明。"
+    },
+    {
+      "id": "expanded_zero_values_are_disambiguated",
+      "verdict": "pass",
+      "location": "output/result.xlsx 各表 F 列 EXPIRY_ALERT_MONTHS",
+      "reason": "出现的 0 值均在 EXPIRY_ALERT_MONTHS 列，为源表中的真实测量值（如源表行63 F=0），语义明确且与拆分规则一致使用（0<3 视为满足效期条件）；STOCK_CHANGE 列无 0 值，不存在零与缺失混淆的情况。"
+    }
+  ]
+}

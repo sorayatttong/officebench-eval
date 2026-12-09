@@ -1,0 +1,106 @@
+{
+ "case": "WS-300",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "021796715746531946cfb140b96a874358f5d78c70e7114ac8482",
+ "submission_sha256": "84ce78690e5541db0cfe6c3a3c28034de1cd30bab5f07ef54f7f28df7d17e49d",
+ "elapsed_seconds": 41.682,
+ "usage": {
+  "completion_tokens": 2828,
+  "prompt_tokens": 56971,
+  "total_tokens": 59799,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1577
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-300-J01",
+   "verdict": "pass",
+   "location": "权限配置表.csv 行2-256（P001-P255）",
+   "reason": "CSV 含 admin/operation/designer/service/stock 五个角色的功能权限（P001-P135）与文件权限（P136-P255）完整配置，覆盖全部模块。"
+  },
+  {
+   "id": "WS-300-J02",
+   "verdict": "pass",
+   "location": "权限配置表.csv P003/P030/P057/P084/P111（ACTIVITY_APPLY 行）",
+   "reason": "活动报名：admin P003=allow、operation P030=allow，designer P057=deny、service P084=deny、stock P111=deny，仅管理员和运营可写，符合要求。"
+  },
+  {
+   "id": "WS-300-J03",
+   "verdict": "pass",
+   "location": "权限配置表.csv P016/P043/P070/P097/P124（MATERIAL_EDIT 行）",
+   "reason": "素材编辑：admin P016=allow、designer P070=allow，operation P043=deny、service P097=deny、stock P124=deny，仅管理员与美工可写，其余角色不可写。"
+  },
+  {
+   "id": "WS-300-J04",
+   "verdict": "fail",
+   "location": "权限配置表.csv P020/P047/P074/P101/P128（INVENTORY_VIEW 行）",
+   "reason": "库存查看：admin P020=allow、operation P047=allow、stock P128=allow、designer P074=deny 符合，但客服 P101 配置为 conditional（仅可售库存数量、价格脱敏），并非题目要求的 false，与评分点不符。"
+  },
+  {
+   "id": "WS-300-J05",
+   "verdict": "pass",
+   "location": "权限配置说明书.md 第二章（行52-63）角色定义表",
+   "reason": "第二章给出 admin/operation/designer/service/stock 五角色的角色ID、部门与职责定位说明，并描述完整活动执行链。"
+  },
+  {
+   "id": "WS-300-J06",
+   "verdict": "pass",
+   "location": "权限配置说明书.md 第四章 4.1-4.5（行109-217）",
+   "reason": "包含活动配置（4.1）、商品上下架（4.2）、价格修改（4.3）、素材编辑（4.4）、数据查看（4.5）五张完整权限矩阵，覆盖题目要求的四个模块及以上。"
+  },
+  {
+   "id": "WS-300-J07",
+   "verdict": "pass",
+   "location": "权限配置说明书.md 4.1 矩阵及要点（行115-134）",
+   "reason": "矩阵显示活动报名仅 admin 与 operation 为✅，其余角色❌；要点明确'运营可报名（OP20260401001 成功），但审核权仅归管理员'，报名与审核分离表述清晰。"
+  },
+  {
+   "id": "WS-300-J08",
+   "verdict": "pass",
+   "location": "权限配置说明书.md 4.3 矩阵及要点（行160-176）",
+   "reason": "价格修改矩阵中客服、仓储的售价查看/价格修改/成本价查看均为❌；要点明确'客服禁止任何修改，仓储禁止价格查看甚至不能读取售价'，并对应 OP20260401005 被拒记录。"
+  },
+  {
+   "id": "WS-300-J09",
+   "verdict": "pass",
+   "location": "权限配置说明书.md 4.4 矩阵及要点（行181-193）",
+   "reason": "要点明确'素材域独占于美工：上传、编辑、页面装修均为设计部敏感权限，运营只读以跟踪交付进度'；矩阵中美工四项全✅，运营/客服仅素材查看✅，仓储全❌（管理员保留全量权限，与评分点 J03 口径一致）。"
+  },
+  {
+   "id": "WS-300-J10",
+   "verdict": "pass",
+   "location": "权限配置说明书.md 第五章（行231-261）",
+   "reason": "包含 F1-F8 八级文件目录的分级授权规则表（级别、目录、路径、说明）及五角色读/写/下载权限矩阵，并有边界说明。"
+  },
+  {
+   "id": "WS-300-J11",
+   "verdict": "pass",
+   "location": "权限校验规则.json roles 节与 permissions 数组（P001 起）",
+   "reason": "JSON 定义了 admin/operation/designer/service/stock 五角色（roles 节含名称、部门、描述），permissions 数组按 rule_id 逐条覆盖五角色全部动作，与 CSV 对应。"
+  },
+  {
+   "id": "WS-300-J12",
+   "verdict": "evidence_error",
+   "location": "权限校验规则.json（原文共4732行，仅提供前1198行）",
+   "reason": "可见部分未出现 sensitive_operations 键，活动报名的限制通过 permissions（P003/P030 allow，其余 deny）与 rules R009 实现；但 JSON 被截断，无法确认后段是否存在 sensitive_operations.activity_apply 数组，需提供完整 JSON 文件。"
+  },
+  {
+   "id": "WS-300-J13",
+   "verdict": "evidence_error",
+   "location": "权限校验规则.json（原文共4732行，仅提供前1198行）",
+   "reason": "可见部分未出现 sensitive_operations 键，数据导出限制通过 permissions（仅 P021 admin allow，其余角色 deny）与 rules R005 实现；JSON 截断导致无法确认是否存在 sensitive_operations.data_export 数组，需完整文件。"
+  },
+  {
+   "id": "WS-300-J14",
+   "verdict": "pass",
+   "location": "权限校验规则.json system.default_policy、evaluation（unknown_role/unknown_action/fail_closed）及 rules R001",
+   "reason": "default_policy 四项全为 false，evaluation 配置 unknown_role=deny、unknown_action=deny、fail_closed=true，R001'默认拒绝'优先级100，实质满足默认禁止原则（未使用字面 default_deny 键，但语义等价且明确）。"
+  }
+ ]
+}

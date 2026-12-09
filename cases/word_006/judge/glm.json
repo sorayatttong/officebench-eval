@@ -1,0 +1,28 @@
+{
+  "case": "word_006",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718302359cd9ac3abd2c47e334a510ad7678f857e54c1fa",
+  "submission_sha256": "cab39947d20992b0cb8a3e26d7083ab9dbad6b0a7a558046ddbf3c507a46de38",
+  "elapsed_seconds": 3.457,
+  "usage": {
+    "completion_tokens": 133,
+    "prompt_tokens": 1258,
+    "total_tokens": 1391,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 20
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "word_006-R01",
+      "verdict": "pass",
+      "location": "/root/submission/word_006_section_reorder_seed.docx 第1-11行",
+      "reason": "交付件章节顺序为 Executive Summary（第1行）→ Findings（第4行）→ Next Steps（第7行）→ Appendix Materials（第10行），符合题面要求的逻辑顺序；各节正文与原文完全一致，仅做重排，未改动内容，且保存为 .docx 到指定路径。"
+    }
+  ]
+}

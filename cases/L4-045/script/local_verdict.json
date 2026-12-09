@@ -1,0 +1,28 @@
+{
+  "status": "fail",
+  "log": "..F.                                                                     [100%]\n=================================== FAILURES ===================================\n______________________ test_internal_docx_allergen_sheet _______________________\n<replay>/tests/test_outputs.py:314: in test_internal_docx_allergen_sheet\n    _assert_semantic_headings(doc)\n<replay>/tests/test_outputs.py:249: in _assert_semantic_headings\n    assert 'kitchen' in all_heading_text and 'allergen' in all_heading_text, f'Missing kitchen allergen heading: {_headings(doc)!r}'\nE   AssertionError: Missing kitchen allergen heading: ['1. Scope and Source', '2. Kitchen Control Register', '3. High-Risk Controls', '4. Cross-Contact Notes', '5. Risk Key', '6. Sign-off']\nE   assert ('kitchen' in '1. scope and source 2. kitchen control register 3. high-risk controls 4. cross-contact notes 5. risk key 6. sign-off' and 'allergen' in '1. scope and source 2. kitchen control register 3. high-risk controls 4. cross-contact notes 5. risk key 6. sign-off')\n- generated xml file: <replay>/result.xml -\n=========================== short test summary info ============================\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_internal_docx_allergen_sheet\n1 failed, 3 passed in 2.26s\n",
+  "checks": [
+    {
+      "name": "test_outputs_exist",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_public_pdf_menu_board",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_internal_docx_allergen_sheet",
+      "verdict": "fail",
+      "detail": "AssertionError: Missing kitchen allergen heading: ['1. Scope and Source', '2. Kitchen Control Register', '3. High-Risk Controls', '4. Cross-Contact Notes', '5. Risk Key', '6. Sign-off']\nassert ('kitchen' in '1. scope and source 2. kitchen control register 3. high-risk controls 4. cross-contact notes 5. risk key 6. sign-off' and 'allergen' in '1. scope and source 2. kitchen control register 3. high-risk controls 4. cross-contact notes 5. risk key 6. sign-off')\n<replay>/tests/test_outputs.py:314: in test_internal_docx_allergen_sheet\n    _assert_semantic_headings(doc)\n<replay>/tests/test_outputs.py:249: in _assert_semantic_headings\n    assert 'kitchen' in all_heading_text and 'allergen' in all_heading_text, f'Missing kitchen allergen heading: {_headings(doc)!r}'\nE   AssertionError: Missing kitchen allergen heading: ['1. Scope and Source', '2. Kitchen Control Register', '3. High-Risk Controls', '4. Cross-Contact Notes', '5. Risk Key', '6. Sign-off']\nE   assert ('kitchen' in '1. scope and source 2. kitchen control register 3. high-risk controls 4. cross-contact notes 5. risk key 6. sign-off' and 'allergen' in '1. scope and source 2. kitchen control register 3. high-risk controls 4. cross-contact notes 5. risk key 6. sign-off')"
+    },
+    {
+      "name": "test_cross_output_public_internal_boundary",
+      "verdict": "pass",
+      "detail": ""
+    }
+  ],
+  "native_assertion_bundle": true,
+  "detail": "原版验证器 4 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+}

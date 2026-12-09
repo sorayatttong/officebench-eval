@@ -1,0 +1,28 @@
+{
+ "case": "L3-001",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "021796716008493274564af00b8ed8c9fdfc012f2496079a10edf",
+ "submission_sha256": "26f90b5b1121ec60a046362b630b15a6af07a65df3425b3511a23d1968afea8b",
+ "elapsed_seconds": 4.614,
+ "usage": {
+  "completion_tokens": 277,
+  "prompt_tokens": 2948,
+  "total_tokens": 3225,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 47
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "L3-001-J01",
+   "verdict": "pass",
+   "location": "交付件全文：标题块（第2行）、修订登记表（第33-40行）、元数据表（第49-57行）、修订历史（第62-65行）、分发培训表（第67-71行）、退役清单（第73-78行）、发布声明（第24行）",
+   "reason": "文号QMS-PR-007、版本4.2、生效日期2026-08-01在各处（标题块、修订登记C-01/C-02/C-03、元数据表、修订历史4.2条目、发布声明）叙述一致；培训截止2026-08-15仅归属培训动作（元数据表第55行、分发培训表Training Due列、工作流第4/6步），旧版退役日期2026-08-05仅归属退役动作（元数据表第57行、退役清单Due Date列、第22行），未出现将培训截止写成退役时间或版本/日期不一致的情况。"
+  }
+ ]
+}

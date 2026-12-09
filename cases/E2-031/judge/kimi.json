@@ -1,0 +1,28 @@
+{
+  "case": "E2-031",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718291012618be72f3907769bd1896ffa0351d575ef332b",
+  "submission_sha256": "5f05590a91977bc7cb6c9b7d5c58bca6fa5eaa8c81969f83a5048cdebb6249a1",
+  "elapsed_seconds": 8.805,
+  "usage": {
+    "completion_tokens": 219,
+    "prompt_tokens": 7373,
+    "total_tokens": 7592,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-031-R01",
+      "verdict": "pass",
+      "location": "edited.pptx 第3页对象6；对照 input.pptx 第3页对象6，并核查第3页对象4、5、7—10及其余各页",
+      "reason": "题面要求将第3页原文本框中的“到港延误 <15 分钟计为准点。”替换为“到港延误少于 15 分钟计为准点。”，并保留邻近内容、原文本框和版式。交付件第3页对象6已准确显示目标文字，未留下旧措辞；同对象第二行“取消航班不具备可比较的到港延误。”保持不变，第3页对象8的“延误阈值 15 分钟\n<15 计准点”也未改动，阈值含义不变。提取内容显示对象编号、数量及其余页面文字、表格、图表数据与原件一致，第3页显式RGB统计亦一致，未见改变保留内容的证据。"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "status": "fail",
+  "checks": [
+    {
+      "rule": "S01",
+      "source": "空调管理规定2 第2行，夏季",
+      "evidence": "空调使用规范专项巡检工作手册.doc：制冷开启温度",
+      "expected": "> 30°c",
+      "actual": [
+        "> 30°c"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "空调管理规定2 第2行",
+      "evidence": "空调使用规范专项巡检工作手册.doc：制冷设定温度",
+      "expected": ">= 24°c",
+      "actual": [
+        "< 24°c",
+        ">= 24°c"
+      ],
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "空调管理规定2 第4行",
+      "evidence": "空调使用规范专项巡检工作手册.doc：下班前关机",
+      "expected": "= 15分钟",
+      "actual": [
+        "= 15分钟"
+      ],
+      "verdict": "pass"
+    }
+  ],
+  "detail": null
+}

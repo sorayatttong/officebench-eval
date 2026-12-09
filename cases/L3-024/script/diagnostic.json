@@ -1,0 +1,18 @@
+{
+  "id": "L3-024",
+  "group": "docops",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/docops_v2_l3_024_pptx_hospital_evacuation_public_briefing_output.pptx": "c704b47854a9a9f1e3d83ad982af5af74f31f20c24769623950a4a2fc536dbf0"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 1,
+  "checks": 1,
+  "detail": "原版验证器 6 个测试入口；其中断言可能多条，遇首条失败即停止该入口。",
+  "elapsed_seconds": 3.551
+}

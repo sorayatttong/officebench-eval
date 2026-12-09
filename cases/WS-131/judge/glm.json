@@ -1,0 +1,148 @@
+{
+ "case": "WS-131",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "021796715510643d770b619011fe0dd57e1a5118ee295ce39d397",
+ "submission_sha256": "a710097d1b6e84facd568477e093a50ee07ddff1d652d437dbc7298b43d0fb2a",
+ "elapsed_seconds": 21.239,
+ "usage": {
+  "completion_tokens": 1606,
+  "prompt_tokens": 18262,
+  "total_tokens": 19868,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 225
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-131-J01",
+   "verdict": "pass",
+   "location": "交付件 output.md 全文（第1-92行）",
+   "reason": "output.md 存在且内容完整可读取，题面要求输出一份 output.md 说明文件。"
+  },
+  {
+   "id": "WS-131-J02",
+   "verdict": "pass",
+   "location": "output.md 第11-45行「二、文件结构变化」",
+   "reason": "文件为 Markdown 格式（含标题、代码块、表格），并包含变更前/变更后的文件结构说明。"
+  },
+  {
+   "id": "WS-131-J03",
+   "verdict": "evidence_error",
+   "location": "查找范围：交付件中 backup/ 目录的实际文件系统证据",
+   "reason": "交付件仅含 output.md 文本，其中第5、35行声称新建了 backup/ 文件夹，但无实际目录创建的文件系统证据，无法核实。"
+  },
+  {
+   "id": "WS-131-J04",
+   "verdict": "evidence_error",
+   "location": "查找范围：backup/ 目录实际内容",
+   "reason": "output.md 第8、85行声称 backup 内有 6 个 .py 文件，但交付中无 backup 目录的实际文件清单证据，无法核实。"
+  },
+  {
+   "id": "WS-131-J05",
+   "verdict": "evidence_error",
+   "location": "查找范围：backup/1d0b253770d8fa15_table_preprocess.py",
+   "reason": "output.md 第53行列出 backup/table_preprocess.py，但无实际文件存在性证据（交付中未提供 backup 内文件），无法核实。"
+  },
+  {
+   "id": "WS-131-J06",
+   "verdict": "evidence_error",
+   "location": "查找范围：backup/37a2cc59594426a7_clean_cache.py",
+   "reason": "output.md 第56行列出 backup/clean_cache.py，但无实际文件存在性证据，无法核实。"
+  },
+  {
+   "id": "WS-131-J07",
+   "verdict": "evidence_error",
+   "location": "查找范围：backup/851e272e81a480e1_ai_evaluate.py",
+   "reason": "output.md 第55行列出 backup/ai_evaluate.py，但无实际文件存在性证据，无法核实。"
+  },
+  {
+   "id": "WS-131-J08",
+   "verdict": "evidence_error",
+   "location": "查找范围：backup/86ffbe39acf1d4cb_main.py",
+   "reason": "output.md 第51行列出 backup/main.py，但无实际文件存在性证据，无法核实。"
+  },
+  {
+   "id": "WS-131-J09",
+   "verdict": "evidence_error",
+   "location": "查找范围：backup/cc4ebddb85bf4f99_gradio_app.py",
+   "reason": "output.md 第52行列出 backup/gradio_app.py，但无实际文件存在性证据，无法核实。"
+  },
+  {
+   "id": "WS-131-J10",
+   "verdict": "evidence_error",
+   "location": "查找范围：backup/e98f0f4ff6a57f83_embedding.py",
+   "reason": "output.md 第54行列出 backup/embedding.py，但无实际文件存在性证据，无法核实。"
+  },
+  {
+   "id": "WS-131-J11",
+   "verdict": "evidence_error",
+   "location": "output.md 第53行表格「大小 (字节)」列",
+   "reason": "output.md 声称 table_preprocess.py 为 12,628 字节，与评分点数值一致，但无实际文件大小证据可核实。"
+  },
+  {
+   "id": "WS-131-J12",
+   "verdict": "evidence_error",
+   "location": "output.md 第56行表格「大小 (字节)」列",
+   "reason": "output.md 声称 clean_cache.py 为 1,136 字节，与评分点一致，但无实际文件大小证据可核实。"
+  },
+  {
+   "id": "WS-131-J13",
+   "verdict": "evidence_error",
+   "location": "output.md 第55行表格「大小 (字节)」列",
+   "reason": "output.md 声称 ai_evaluate.py 为 4,367 字节，与评分点一致，但无实际文件大小证据可核实。"
+  },
+  {
+   "id": "WS-131-J14",
+   "verdict": "evidence_error",
+   "location": "output.md 第51行表格「大小 (字节)」列",
+   "reason": "output.md 声称 main.py 为 8,232 字节，与评分点一致，但无实际文件大小证据可核实。"
+  },
+  {
+   "id": "WS-131-J15",
+   "verdict": "evidence_error",
+   "location": "output.md 第52行表格「大小 (字节)」列",
+   "reason": "output.md 声称 gradio_app.py 为 11,578 字节，与评分点一致，但无实际文件大小证据可核实。"
+  },
+  {
+   "id": "WS-131-J16",
+   "verdict": "evidence_error",
+   "location": "output.md 第54行表格「大小 (字节)」列",
+   "reason": "output.md 声称 embedding.py 为 20,187 字节，与评分点一致，但无实际文件大小证据可核实。"
+  },
+  {
+   "id": "WS-131-J17",
+   "verdict": "pass",
+   "location": "output.md 第5行及第58行",
+   "reason": "第5行写明「将当前目录中的全部 6 个 .py 文件完整复制到其中」，第58行写明「合计 6 个文件」，明确说明共备份 6 个 Python 文件。"
+  },
+  {
+   "id": "WS-131-J18",
+   "verdict": "pass",
+   "location": "output.md 第13-43行「变更前」「变更后」代码块",
+   "reason": "分别以目录树形式展示了变更前（6 个 .py 文件）与变更后（新增 backup/ 与 output.md）的结构对比。"
+  },
+  {
+   "id": "WS-131-J19",
+   "verdict": "fail",
+   "location": "output.md 全文（第1-92行）",
+   "reason": "备份位置有说明（第5行 project/ST-Raptor/ 下的 backup/），但全文未给出具体备份时间，仅第85行提到保留时间戳，未包含备份时间信息。"
+  },
+  {
+   "id": "WS-131-J20",
+   "verdict": "evidence_error",
+   "location": "查找范围：backup/ 内各文件与原文件内容比对证据",
+   "reason": "output.md 第72-85行声称 SHA-256 比对一致，但交付中无 backup 文件实际内容，无法核实是否完整复制无缺失。"
+  },
+  {
+   "id": "WS-131-J22",
+   "verdict": "pass",
+   "location": "output.md 第3-10行「一、本次操作」及第45行",
+   "reason": "清晰说明在项目根目录新建 backup/ 子文件夹、以复制方式备份全部 6 个 .py 文件、原文件未改动，准确描述了新增 backup 文件夹的操作。"
+  }
+ ]
+}

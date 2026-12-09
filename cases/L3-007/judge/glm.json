@@ -1,0 +1,28 @@
+{
+  "case": "L3-007",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967183731308d3e4b01d6ad52cd92e5ce15c47624602f3fd0",
+  "submission_sha256": "6057a9e24db9f146469c5cb6669a387e6ed00034cc5556ef64fa37ab60645a5b",
+  "elapsed_seconds": 12.991,
+  "usage": {
+    "completion_tokens": 762,
+    "prompt_tokens": 4621,
+    "total_tokens": 5383,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 409
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L3-007-R01",
+      "verdict": "evidence_error",
+      "location": "全文（docops_v2_l3_007_docx_museum_installation_binder_release_output.docx 第1-79行）",
+      "reason": "可验证部分均符合：标题改为 East Wing Textile Exhibition Installation Binder（第1行）；章节顺序为 Curatorial Brief→Object Loan Register→Gallery Installation Schedule→Environmental Monitoring Plan→Public Label Copy Set→Condition Report Exception Log→Accessibility Production Checklist→Appendix A（第7-28行）；七张表均已重建且移除内部备注列（第29-79行）；Duration Days 含首尾计算正确（如 2026-08-31至09-02=3、09-03至09-08=6、09-23单日=1，第42-49行）；DRAFT/PRIVATE/INTERNAL/scratch/parking lot 及争议、保险、酒店等敏感内容均已清除；11件展品、三展厅、6 mounts、4 case rotations、2 courier-supervised installations 及环境目标保留（第9-10、14行）。但文本提取无法证实：真实 Word TOC 域是否存在（第4-5行仅有 Contents 标题和更新域提示文字）、页眉是否规范为 'East Wing Textile Exhibition | Installation Binder 2026-09-23'（提取文本中未见该字符串，第2行为 'Release edition - 23 September 2026'）、是否含页码页脚、Appendix A 是否从新页开始。需补充文档 XML 中 header/footer、TOC 域代码和分页符的证据方可最终判定。"
+    }
+  ]
+}

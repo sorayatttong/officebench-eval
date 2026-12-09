@@ -1,0 +1,28 @@
+{
+  "case": "L3-014",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718375136f2bc763de04867cc2f13d375222e0d80b4f33f",
+  "submission_sha256": "d67045c40582bade6b134cc0af08c42e6c92387aa535c0f34114d5c3252b0a20",
+  "elapsed_seconds": 17.378,
+  "usage": {
+    "completion_tokens": 427,
+    "prompt_tokens": 10124,
+    "total_tokens": 10551,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L3-014-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/docops_v2_l3_014_xlsx_disaster_housing_grant_public_release_output.xlsx；已覆盖五张工作表的单元格内容、公式、部分填充色、数字格式及条件格式范围，但未覆盖图表对象、冻结窗格、字体、表头文字样式、工作表与工作簿保护、实际选项卡颜色及源文件状态",
+      "reason": "现有证据能确认多项核心要求：交付件按 Funding Dashboard、Eligibility Register、County Rollup、Appeal Queue、Publication Controls 排列；Eligibility Register!A2:I13 为12条唯一申请，H-107保留2026-05-21记录，H-104县为North Fork、H-109类别为Major、H-112收入为Low；J2:L13含合格金额、优先级和复核状态公式，County Rollup!B2:F5及Funding Dashboard!B4:B8引用公开登记表，Appeal Queue!A2:A4为H-103、H-105、H-109，公开单元格未见姓名、电话或私密备注。可是原题还要求Funding Dashboard包含以County Rollup!A2:A5和C2:C5为数据的条形图、各表指定冻结窗格、Aptos 11号正文字体、白色粗体表头、Funding Dashboard与Publication Controls保护、工作簿结构保护及元数据选项卡颜色；交付提取没有这些对象或属性的实际信息，Publication Controls!A21:D26仅是控制说明，不能替代真实设置。条件格式也只给出K2:K13、J2:J13范围，未给出规则类型、阈值和公式，无法确认分别为优先级至少70和合格金额大于0。另无源工作簿未被原地修改及输出文件实际格式的验证信息。因此不能据现有材料判定整个明确工作流程均已落实，需补充上述对象和属性的实际检查结果。"
+    }
+  ]
+}

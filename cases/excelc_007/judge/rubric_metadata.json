@@ -1,0 +1,22 @@
+{
+ "role": "candidate",
+ "rubrics": [
+  {
+   "id": "excelc_007-J01",
+   "dimension": "准确性",
+   "use": "语义补评候选｜试跑用，暂不纳入总分",
+   "artifact_refs": "工作簿新增的审阅说明；仍保留的工作表；需定位原件与交付证据",
+   "question": "是否满足以下可核实的内容要求：审阅说明准确反映交付范围，不依赖已移除的归档页来支持当前结论？",
+   "pass_criteria": [
+    "审阅说明准确反映交付范围，不依赖已移除的归档页来支持当前结论。"
+   ],
+   "fail_criteria": [
+    "文字仍把旧归档说成当前材料，或承诺工作簿没有的内容。"
+   ],
+   "basis": [
+    "https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/composite_same_type__excelc_007_delete_archive_and_generate_cover_note_seed/instruction.md"
+   ]
+  }
+ ],
+ "clipped": []
+}

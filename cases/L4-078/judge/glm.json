@@ -1,0 +1,28 @@
+{
+ "case": "L4-078",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "0217967161720062a8a12ba4ff96db35a2adc2caf7562c3fd4208",
+ "submission_sha256": "e4ad91760c1f55eba36f988404aa3327103f82105130b74299c0bfd007a83d8a",
+ "elapsed_seconds": 4.007,
+ "usage": {
+  "completion_tokens": 245,
+  "prompt_tokens": 10550,
+  "total_tokens": 10795,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 38
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "L4-078-J01",
+   "verdict": "pass",
+   "location": "revised_manuscript.docx 第5/7/9/11/13-17行；audit_workbook.xlsx 的 Citation_Map!A2:K6、Reference_List!A2:F6、Crossref_Map!A4:K7、Checks!A2:F11",
+   "reason": "稿件引文[1]-[5]与 Citation_Map/Reference_List 中同一 Ref Key（NGUYEN2022→[1]…OSEI2022→[5]）及参考文献文本逐条一致；稿件第9行 Figure 1/Table 1 与 Crossref_Map FIG-03/TAB-02 的 Final Callout 一致，Supplementary Figure S1 已删除且 Crossref_Map SUPP-FIG-S1 标 Remove；Checks 表以 Pass/Review 区分已修复与待核对事项，未见标为已修复而稿件仍指向错误目标的情形。"
+  }
+ ]
+}

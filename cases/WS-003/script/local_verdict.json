@@ -1,0 +1,97 @@
+{
+  "status": "pass",
+  "checks": [
+    {
+      "rule": "S01",
+      "source": "package.json／pom.xml／35 份依赖报告 Java 段",
+      "evidence": "project_dependencies_unique_list.md 名称列 express",
+      "expected": 1,
+      "actual": [
+        "Express"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "package.json／pom.xml／35 份依赖报告 Java 段",
+      "evidence": "project_dependencies_unique_list.md 名称列 pg",
+      "expected": 1,
+      "actual": [
+        "node-postgres (pg)"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "package.json／pom.xml／35 份依赖报告 Java 段",
+      "evidence": "project_dependencies_unique_list.md 名称列 redis",
+      "expected": 1,
+      "actual": [
+        "node-redis (`redis`)"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "package.json／pom.xml／35 份依赖报告 Java 段",
+      "evidence": "project_dependencies_unique_list.md 名称列 pino",
+      "expected": 1,
+      "actual": [
+        "Pino"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "package.json／pom.xml／35 份依赖报告 Java 段",
+      "evidence": "project_dependencies_unique_list.md 名称列 joi",
+      "expected": 1,
+      "actual": [
+        "Joi"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "package.json／pom.xml／35 份依赖报告 Java 段",
+      "evidence": "project_dependencies_unique_list.md 名称列 Spring Boot",
+      "expected": 1,
+      "actual": [
+        "Spring Boot"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "package.json／pom.xml／35 份依赖报告 Java 段",
+      "evidence": "project_dependencies_unique_list.md 名称列 Spring Cloud",
+      "expected": 1,
+      "actual": [
+        "Spring Cloud"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "package.json／pom.xml／35 份依赖报告 Java 段",
+      "evidence": "project_dependencies_unique_list.md 名称列 Hibernate",
+      "expected": 1,
+      "actual": [
+        "Hibernate"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "package.json／pom.xml／35 份依赖报告 Java 段",
+      "evidence": "project_dependencies_unique_list.md 名称列 Jackson",
+      "expected": 1,
+      "actual": [
+        "Jackson"
+      ],
+      "verdict": "pass"
+    }
+  ],
+  "unevaluated": [],
+  "detail": ""
+}

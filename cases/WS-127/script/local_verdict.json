@@ -1,0 +1,137 @@
+{
+  "status": "pass",
+  "checks": [
+    {
+      "rule": "S01",
+      "source": [
+        "parsing.py:3 bs4"
+      ],
+      "evidence": "requirement.txt:[29]",
+      "expected": "beautifulsoup4",
+      "actual": "beautifulsoup4",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": [
+        "utils.py:6 click"
+      ],
+      "evidence": "requirement.txt:[34]",
+      "expected": "click",
+      "actual": "click",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": [
+        "web_network.py:3 flask"
+      ],
+      "evidence": "requirement.txt:[40]",
+      "expected": "flask",
+      "actual": "flask",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": [
+        "utils.py:5 loguru"
+      ],
+      "evidence": "requirement.txt:[33]",
+      "expected": "loguru",
+      "actual": "loguru",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": [
+        "visualization.py:3 matplotlib"
+      ],
+      "evidence": "requirement.txt:[37]",
+      "expected": "matplotlib",
+      "actual": "matplotlib",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": [
+        "data_process.py:3 numpy"
+      ],
+      "evidence": "requirement.txt:[15]",
+      "expected": "numpy",
+      "actual": "numpy",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": [
+        "data_process.py:4 pandas"
+      ],
+      "evidence": "requirement.txt:[16]",
+      "expected": "pandas",
+      "actual": "pandas",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": [
+        "image.py:3 PIL"
+      ],
+      "evidence": "requirement.txt:[22]",
+      "expected": "pillow",
+      "actual": "pillow",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": [
+        "web_network.py:4 requests"
+      ],
+      "evidence": "requirement.txt:[41]",
+      "expected": "requests",
+      "actual": "requests",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": [
+        "machine_learning.py:3 sklearn",
+        "machine_learning.py:4 sklearn",
+        "machine_learning.py:5 sklearn"
+      ],
+      "evidence": "requirement.txt:[25]",
+      "expected": "scikit-learn",
+      "actual": "scikit-learn",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": [
+        "database.py:3 sqlalchemy"
+      ],
+      "evidence": "requirement.txt:[19]",
+      "expected": "sqlalchemy",
+      "actual": "sqlalchemy",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": [
+        "machine_learning.py:6 torch"
+      ],
+      "evidence": "requirement.txt:[26]",
+      "expected": "torch",
+      "actual": "torch",
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": [
+        "utils.py:4 tqdm"
+      ],
+      "evidence": "requirement.txt:[32]",
+      "expected": "tqdm",
+      "actual": "tqdm",
+      "verdict": "pass"
+    }
+  ]
+}

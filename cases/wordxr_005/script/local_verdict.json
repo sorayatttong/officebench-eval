@@ -1,0 +1,5 @@
+{
+  "status": "fail",
+  "log": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/var/folders/3y/8chyvg8x3jb80qq5nmc2tgwh0000gn/T/officebench-docops-cs_3z3dm/test_outputs.py\", line 454, in test_semantic_verifier\n    verify_word()\n  File \"/var/folders/3y/8chyvg8x3jb80qq5nmc2tgwh0000gn/T/officebench-docops-cs_3z3dm/test_outputs.py\", line 140, in verify_word\n    assert actual == [tuple(item) for item in EXPECT['heading_sequence']], (\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Unexpected heading sequence: [('Turnover Summary', 'Heading 1'), ('Owner Preconditions', 'Heading 1'), ('Exception Watch', 'Heading 1'), ('Appendix D | Warranty and O&M Index', 'Heading 1')]\n",
+  "native_assertion_bundle": true
+}

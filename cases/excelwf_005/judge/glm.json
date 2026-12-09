@@ -1,0 +1,28 @@
+{
+  "case": "excelwf_005",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967184991751bf4585e48db892caa0c2994c3199374a0c8ca",
+  "submission_sha256": "bb0f8beff304ef7d414f5dee4ae52066ca9c0758e2aa591bcc0e78af1e8bf496",
+  "elapsed_seconds": 6.767,
+  "usage": {
+    "completion_tokens": 249,
+    "prompt_tokens": 1135,
+    "total_tokens": 1384,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 58
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "excelwf_005-R01",
+      "verdict": "evidence_error",
+      "location": "交付件 /root/submission/excelwf_005_governance_workbook_release_seed.xlsx 全工作簿",
+      "reason": "可验证部分已满足：工作表顺序为 Governance、Dashboard、Archive；Draft: 前缀已移除（Governance!A2:A3、Dashboard!A2:A3）；Dashboard!B2/B3 已修复为公式 =Governance!B2、=Governance!B3。但题面还要求 keep Archive hidden、将 Governance 区域转换为名为 GovernanceMetrics 的正式表格、冻结 Dashboard 表头行、在 Dashboard 标题单元格添加发布批注，这些属性（隐藏状态、表格定义、冻结窗格、单元格批注）在提供的内容提取中均无信息，无法判定，需要补充工作簿结构/属性层面的证据。"
+    }
+  ]
+}

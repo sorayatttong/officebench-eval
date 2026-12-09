@@ -1,0 +1,28 @@
+{
+  "case": "E2-038",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967183054518e176da3b05ba6e67d04a3c716a002517ae727",
+  "submission_sha256": "335052d79a0ec7a85f5a2b4ebaafe3140274c5f7eff0f4f857ff60556c4351e7",
+  "elapsed_seconds": 5.491,
+  "usage": {
+    "completion_tokens": 122,
+    "prompt_tokens": 7587,
+    "total_tokens": 7709,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 18
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-038-R01",
+      "verdict": "pass",
+      "location": "edited.pptx 第1页 对象4",
+      "reason": "题面要求将封面标题“实施计划”改为“项目实施计划”，其他内容不动。交付件第1页对象4已由“实施计划”改为“项目实施计划”，其余对象（如对象6“2027 年度实施计划”等）及第2-14页内容与原件一致，未见改动。"
+    }
+  ]
+}

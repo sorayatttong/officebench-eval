@@ -1,0 +1,24 @@
+{
+  "id": "DA-006",
+  "scene": "数据分析",
+  "input_hashes": {
+    "input/indicator_methodology.md": "52804004381a6351fb611ced6fd9823294ef0f61489c7d9f8c784066a29ca534",
+    "input/market_status.xlsx": "bd004bfb4d82875a5b5d4b88d96a8db6bafc31eac36323d47b6743597eaf7101",
+    "input/review_policy_memo.md": "867a654882d92aa64a340441dcd5b6c01322971d79f354b9e3d628154347f178",
+    "input/strategy_review_bars.csv": "8d2f6af765fefbd3fce11cff75f20125286585b529a6db9fe4f831990e01f7e9",
+    "input/trading_calendar.csv": "9f56fa5ff7f96942a8ac99a0a704570ab2966538e3f45452ee507fc863d97723"
+  },
+  "answer_hashes": {
+    "output/indicator_window_rules.xlsx": "db4e6b6cd17d304ee3f00370cfb1f9c33a634e64a480b3ad6edb61df83e9a587"
+  },
+  "rubric_count": 22,
+  "rubric_sha256": "0bf1dc49f96704f2b57be7102a2e0acc169d02a9f3e2b3660e5cf1af79b5b5c8",
+  "payload_chars": 127031,
+  "clipped_inputs": [
+    "input/strategy_review_bars.csv"
+  ],
+  "clipped_outputs": [],
+  "unreadable_inputs": [],
+  "unreadable_outputs": [],
+  "missing_outputs": []
+}

@@ -1,0 +1,28 @@
+{
+  "case": "L3-010",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217967184639587e51cc0b12bcea53e8635276e1c9d87680e3bb",
+  "submission_sha256": "b1c437de1ab6388afdfa2431fe14a04c011239d4d557f10d85438324f4707bef",
+  "elapsed_seconds": 33.127,
+  "usage": {
+    "completion_tokens": 321,
+    "prompt_tokens": 1628,
+    "total_tokens": 1949,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L3-010-R01",
+      "verdict": "evidence_error",
+      "location": "匿名交付文件 /root/submission/docops_v2_l3_010_docx_policy_exception_cascade_output.docx；已提供第1—31行文本，其中第2—7行为目录文本，第8、10、14、18、22行为五个政策章节，第13、17行为两个表名，第26—31行为表格文本；未提供页眉页脚、字段代码、段落样式、分页符、字符高亮及原生表格结构。",
+      "reason": "题面要求同时完成真实TOC域、删除手工目录占位和Draft字样、按Scope/Controls/Exceptions/Appendix A - Definitions/Appendix B - Evidence排序、建立两个非标题章节的原生表格、高亮MFA例外段落、两个附录另页开始、设置指定页眉及含Page且无confidential/draft字样的页脚，并保存为指定路径的.docx。现有文本可核对五个章节顺序及两张表的指定内容，且未显示Draft或confidential字样；但无法据此确认目录是否为真实TOC域、Release Matrix和Exception Register是否为非标题段落及其表格是否为原生表、MFA段落是否高亮、附录是否分页、页眉页脚是否合规，也无法核验实际文件格式和路径。需补充该DOCX的document.xml、styles.xml、页眉页脚XML及分页/高亮/字段信息，或相应的结构化检查证据。"
+    }
+  ]
+}

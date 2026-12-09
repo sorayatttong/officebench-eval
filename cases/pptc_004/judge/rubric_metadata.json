@@ -1,0 +1,22 @@
+{
+ "role": "candidate",
+ "rubrics": [
+  {
+   "id": "pptc_004-J01",
+   "dimension": "逻辑性",
+   "use": "语义补评候选｜试跑用，暂不纳入总分",
+   "artifact_refs": "里程碑页的状态栏和支持要点；源里程碑事实；需定位原件与交付证据",
+   "question": "是否满足以下可核实的内容要求：执行要点与新增状态和对应里程碑匹配，不把需要关注的状态写成已完成？",
+   "pass_criteria": [
+    "执行要点与新增状态和对应里程碑匹配，不把需要关注的状态写成已完成。"
+   ],
+   "fail_criteria": [
+    "讲错里程碑、将某行状态错配给另一行，或补造交付期限。"
+   ],
+   "basis": [
+    "https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/composite_same_type__pptc_004_expand_table_and_polish_draft_slide_seed/instruction.md"
+   ]
+  }
+ ],
+ "clipped": []
+}

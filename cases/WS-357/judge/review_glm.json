@@ -1,0 +1,26 @@
+{
+  "case": "WS-357",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "WS-357-J09",
+      "verdict": "pass",
+      "location": "管理系统优化项目进度汇总表.csv 第1行表头及第2-6行数据",
+      "reason": "题面要求汇总表包含项目编号、项目名称、负责人、预算(元)、当前进度、项目总时长(天)、关键里程碑共7列。交付表头第1行包含：项目编号、项目名称、项目负责人、项目预算（元）、当前进度（%）、总工期（天），以及关键里程碑拆分为启动会日期、方案评审日期、上线部署日期三列，均与原始材料一致（如PROJ-001预算203819、总工期140=19+45+61+15、进度0%），7项要求全部覆盖，判定通过。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 232,
+    "prompt_tokens": 1975,
+    "total_tokens": 2207,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 65
+    }
+  },
+  "elapsed_seconds": 6.893,
+  "attempts": []
+}

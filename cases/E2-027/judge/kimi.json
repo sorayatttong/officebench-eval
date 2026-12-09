@@ -1,0 +1,28 @@
+{
+  "case": "E2-027",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718283836fbcc013cde10a689f8f390ac862f8b04494986",
+  "submission_sha256": "9101dbad1b503211fa05717c3b7953b7c2fb1540b77bc7832f1a1c96bdf15500",
+  "elapsed_seconds": 6.224,
+  "usage": {
+    "completion_tokens": 135,
+    "prompt_tokens": 6671,
+    "total_tokens": 6806,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-027-R01",
+      "verdict": "pass",
+      "location": "edited.pptx 第1页对象4；对照 input.pptx 第1页对象4及第1—12页全部对象",
+      "reason": "题面要求将封面标题“服务工单培训”改为“一线服务工单培训”，其他内容不动。交付件第1页对象4已准确改为“一线服务工单培训”，未留下旧措辞；第1页其余对象及第2—12页文字均与原件一致，各页显式RGB统计也未变化，未发现保留内容被改动。"
+    }
+  ]
+}

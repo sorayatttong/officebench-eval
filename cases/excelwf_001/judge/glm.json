@@ -1,0 +1,28 @@
+{
+  "case": "excelwf_001",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "02179671849365187f3736e221e9b38891865435b80182ac877e3",
+  "submission_sha256": "9db4e38d24ee27a14bebfc6bd360b2b655f903e7fe37396ef8628b0ba355d90f",
+  "elapsed_seconds": 11.022,
+  "usage": {
+    "completion_tokens": 309,
+    "prompt_tokens": 1579,
+    "total_tokens": 1888,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 83
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "excelwf_001-R01",
+      "verdict": "evidence_error",
+      "location": "交付件 /root/submission/excelwf_001_monthly_close_workbook_finalize_seed.xlsx 全工作簿",
+      "reason": "可验证部分已落实：Issue Log!D2/D3 为公式 =IF($C2=\"Open\",1,0)、=IF($C3=\"Open\",1,0)（非硬编码）；Draft: 前缀已全部移除；工作表顺序为 Summary、Issue Log、Monthly Close、Archive，Issue Log 行有高亮填充 FFFFF2CC。但提取内容未包含：①Issue Log 是否已转为名为 CloseIssues 的正式表格（tableParts/表名）；②C2:C3 是否有状态数据验证下拉且仅限活动状态单元格；③Summary 是否有 release-review 批注；④表头行是否冻结、Archive 是否隐藏。这些均为题面明确要求，现有证据无法判定，需补充表格定义、数据验证、批注、冻结窗格及工作表隐藏状态的证据。"
+    }
+  ]
+}

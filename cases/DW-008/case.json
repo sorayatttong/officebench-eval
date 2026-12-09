@@ -1,0 +1,48 @@
+{
+ "id": "DW-008",
+ "scene": "智能写作",
+ "status": "interval",
+ "rule_score": {
+  "passed": 56,
+  "total": 63,
+  "pct": 88.9,
+  "invalid_checks": []
+ },
+ "judge_score": {
+  "points": 8,
+  "passed": 7,
+  "unresolved": 1,
+  "score": 17.5,
+  "low": 17.5,
+  "high": 20.0,
+  "ids": [
+   "body_integrated_conflict_resolution_specificity",
+   "plan_to_markdown_editorial_coherence_quality",
+   "unsafe_risk_transformation_quality",
+   "reader_facing_vs_meta_self_certification_balance",
+   "practice_specificity_and_non_interchangeability",
+   "body_micro_detail_actionability",
+   "note_benefit_loop_coherence",
+   "pack_current_handoff_selection_balance"
+  ]
+ },
+ "final_score": {
+  "score": null,
+  "low": 88.6,
+  "high": 91.1
+ },
+ "formal_combined": null,
+ "judge_status": "not_frozen",
+ "rule_status": "checked",
+ "group": "workbuddy",
+ "lane": "pilot_candidate",
+ "script_files": [
+  "script/local_verdict.json",
+  "script/diagnostic.json"
+ ],
+ "judge_files": [
+  "judge/kimi.json",
+  "judge/glm.json",
+  "judge/coverage.json"
+ ]
+}

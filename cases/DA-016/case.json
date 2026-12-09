@@ -1,0 +1,49 @@
+{
+ "id": "DA-016",
+ "scene": "数据分析",
+ "status": "scored",
+ "rule_score": {
+  "passed": 2,
+  "total": 15,
+  "pct": 13.3,
+  "invalid_checks": []
+ },
+ "judge_score": {
+  "points": 9,
+  "passed": 9,
+  "unresolved": 0,
+  "score": 20.0,
+  "low": 20.0,
+  "high": 20.0,
+  "ids": [
+   "expanded_duplicate_handling_is_visible",
+   "all_week_buckets_are_visible",
+   "artifact_contains_task_specific_evidence_not_placeholders",
+   "deliverable_has_no_process_noise",
+   "week_and_metric_labels_are_clear",
+   "weekly_rows_preserve_plan_actual_rate_alignment",
+   "weekly_summary_avoids_process_or_markdown_artifacts",
+   "workbook_is_weekly_ticket_summary",
+   "expanded_summary_is_reconcilable_to_details"
+  ]
+ },
+ "final_score": {
+  "score": 30.7,
+  "low": null,
+  "high": null
+ },
+ "formal_combined": null,
+ "judge_status": "not_frozen",
+ "rule_status": "checked",
+ "group": "workbuddy",
+ "lane": "pilot_candidate",
+ "script_files": [
+  "script/local_verdict.json",
+  "script/diagnostic.json"
+ ],
+ "judge_files": [
+  "judge/kimi.json",
+  "judge/glm.json",
+  "judge/coverage.json"
+ ]
+}

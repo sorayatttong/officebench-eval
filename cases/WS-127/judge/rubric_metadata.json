@@ -1,0 +1,91 @@
+{
+ "role": "native_artifact_only",
+ "rubrics": [
+  {
+   "id": "WS-127-J01",
+   "check": "requirement.txt文件是否成功生成且不为空？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-127-J02",
+   "check": "requirement.txt中是否包含beautifulsoup4依赖？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-127-J03",
+   "check": "requirement.txt中是否包含click依赖？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-127-J04",
+   "check": "requirement.txt中是否包含flask依赖？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-127-J05",
+   "check": "requirement.txt中是否包含loguru依赖？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-127-J06",
+   "check": "requirement.txt中是否包含matplotlib依赖？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-127-J07",
+   "check": "requirement.txt中是否包含numpy依赖？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-127-J08",
+   "check": "requirement.txt中是否包含pandas依赖？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-127-J09",
+   "check": "requirement.txt中是否包含Pillow依赖？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-127-J10",
+   "check": "requirement.txt中是否包含requests依赖？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-127-J11",
+   "check": "requirement.txt中是否包含scikit-learn依赖？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-127-J12",
+   "check": "requirement.txt中是否包含sqlalchemy依赖？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-127-J13",
+   "check": "requirement.txt中是否包含torch依赖？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-127-J14",
+   "check": "requirement.txt中是否包含tqdm依赖？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-127-J15",
+   "check": "requirement.txt中是否总共包含13个第三方依赖包？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-127-J20",
+   "check": "是否没有包含Python标准库（如time）作为依赖？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-127-J21",
+   "check": "输出文件中是否没有重复的依赖包？",
+   "category": "结果评估"
+  }
+ ],
+ "clipped": []
+}

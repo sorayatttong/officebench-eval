@@ -1,0 +1,18 @@
+{
+  "id": "pdf_001",
+  "group": "docops",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/final_answer.txt": "391af21d19ac2786a5e0ce0be320019888e4dd618453a2b9d9c958fb07b0fbd6"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 1,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 3.517
+}

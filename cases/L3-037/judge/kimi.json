@@ -1,0 +1,28 @@
+{
+ "case": "L3-037",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "021796716154772512ed3a70d67442f5607912a998d4736688c32",
+ "submission_sha256": "287133aa4f44b2959a95691dfcd73772329cb6b9e65b0c4361594913e804185d",
+ "elapsed_seconds": 6.423,
+ "usage": {
+  "completion_tokens": 294,
+  "prompt_tokens": 2932,
+  "total_tokens": 3226,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "L3-037-J01",
+   "verdict": "pass",
+   "location": "交付件 docops_v2_l3_037_pdf_bus_detour_notice_layout_repair_output.pdf：第2页“CORRECTION RECORD”“DETOUR DESCRIPTION”“SHUTTLE SERVICE”；第3页“Stop Closure and Shuttle Matrix”及“CLOSURE AT A GLANCE”；第4页“Rider Communication Timeline”表格及“CLOSURE MESSAGE, FROM 2026-10-03”“REOPENING MESSAGE, 2026-10-17”",
+   "reason": "三处均采用 Route 12，关闭起始为 2026-10-03、预计恢复目标为 2026-10-17，并统一为9个关闭站点、接驳每15分钟一班。第2页明确将 reopening target 与 closure begins 分列；第3页写“Reopening target: 2026-10-17, weather permitting”；第4页时间线区分 2026-10-03 启动绕行与 2026-10-17 恢复服务，未把预计恢复写成保证，也未混淆关闭站数与班次。原始材料第1—3页含 Route 21、2026-10-13、2026-10-27、7 stops、30 minutes 等草稿口径，交付三处未沿用这些不同版本。"
+  }
+ ]
+}

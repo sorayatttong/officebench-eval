@@ -1,0 +1,32 @@
+{
+  "status": "partial",
+  "log": ".FFFF                                                                    [100%]\n=================================== FAILURES ===================================\n________ test_docx_reimbursement_request_structure_amounts_and_boundary ________\n<replay>/tests/test_outputs.py:206: in test_docx_reimbursement_request_structure_amounts_and_boundary\n    assert _doc_heading_order(doc) == EXPECT['doc_heading_order']\nE   AssertionError: assert ['Grant Reimb...Content', ...] == ['Grant Reimb...conciliation']\nE     \nE     At index 1 diff: '1. Request Summary' != 'Executive Summary'\nE     Left contains 3 more items, first extra item: '6. Evidence Boundary'\nE     Use -v to get more diff\n________________ test_workbook_structure_controls_and_formulas _________________\n<replay>/tests/test_outputs.py:221: in test_workbook_structure_controls_and_formulas\n    assert wb.sheetnames == EXPECT['sheet_order']\nE   AssertionError: assert ['Drawdown Su... 'Rules', ...] == ['Reimburseme...rrative', ...]\nE     \nE     At index 0 diff: 'Drawdown Summary' != 'Reimbursement Summary'\nE     Right contains one more item: 'Rules'\nE     Use -v to get more diff\n____________ test_workbook_values_public_private_boundary_and_match ____________\n<replay>/tests/test_outputs.py:243: in test_workbook_values_public_private_boundary_and_match\n    cost_rows = [_row_values(wb['Cost Detail'], row, 7) for row in range(2, 10)]\n<replay>/tests/test_outputs.py:243: in <listcomp>\n    cost_rows = [_row_values(wb['Cost Detail'], row, 7) for row in range(2, 10)]\n/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/openpyxl/workbook/workbook.py:287: in __getitem__\n    raise KeyError(\"Worksheet {0} does not exist.\".format(key))\nE   KeyError: 'Worksheet Cost Detail does not exist.'\n_________________ test_cross_output_reimbursement_consistency __________________\n<replay>/tests/test_outputs.py:264: in test_cross_output_reimbursement_consistency\n    assert wb['Reimbursement Summary']['B3'].value == '=B2*0.75'\n/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/openpyxl/workbook/workbook.py:287: in __getitem__\n    raise KeyError(\"Worksheet {0} does not exist.\".format(key))\nE   KeyError: 'Worksheet Reimbursement Summary does not exist.'\n- generated xml file: <replay>/result.xml -\n=========================== short test summary info ============================\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_docx_reimbursement_request_structure_amounts_and_boundary\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_workbook_structure_controls_and_formulas\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_workbook_values_public_private_boundary_and_match\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_cross_output_reimbursement_consistency\n4 failed, 1 passed in 2.95s\n",
+  "checks": [
+    {
+      "name": "test_outputs_exist",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_docx_reimbursement_request_structure_amounts_and_boundary",
+      "verdict": "fail",
+      "detail": "AssertionError: assert ['Grant Reimb...Content', ...] == ['Grant Reimb...conciliation']\n  \n  At index 1 diff: '1. Request Summary' != 'Executive Summary'\n  Left contains 3 more items, first extra item: '6. Evidence Boundary'\n  Use -v to get more diff\n<replay>/tests/test_outputs.py:206: in test_docx_reimbursement_request_structure_amounts_and_boundary\n    assert _doc_heading_order(doc) == EXPECT['doc_heading_order']\nE   AssertionError: assert ['Grant Reimb...Content', ...] == ['Grant Reimb...conciliation']\nE     \nE     At index 1 diff: '1. Request Summary' != 'Executive Summary'\nE     Left contains 3 more items, first extra item: '6. Evidence Boundary'\nE     Use -v to get more diff"
+    },
+    {
+      "name": "test_workbook_structure_controls_and_formulas",
+      "verdict": "fail",
+      "detail": "AssertionError: assert ['Drawdown Su... 'Rules', ...] == ['Reimburseme...rrative', ...]\n  \n  At index 0 diff: 'Drawdown Summary' != 'Reimbursement Summary'\n  Right contains one more item: 'Rules'\n  Use -v to get more diff\n<replay>/tests/test_outputs.py:221: in test_workbook_structure_controls_and_formulas\n    assert wb.sheetnames == EXPECT['sheet_order']\nE   AssertionError: assert ['Drawdown Su... 'Rules', ...] == ['Reimburseme...rrative', ...]\nE     \nE     At index 0 diff: 'Drawdown Summary' != 'Reimbursement Summary'\nE     Right contains one more item: 'Rules'\nE     Use -v to get more diff"
+    },
+    {
+      "name": "test_workbook_values_public_private_boundary_and_match",
+      "verdict": "verifier_error",
+      "detail": "KeyError: 'Worksheet Cost Detail does not exist.'\n<replay>/tests/test_outputs.py:243: in test_workbook_values_public_private_boundary_and_match\n    cost_rows = [_row_values(wb['Cost Detail'], row, 7) for row in range(2, 10)]\n<replay>/tests/test_outputs.py:243: in <listcomp>\n    cost_rows = [_row_values(wb['Cost Detail'], row, 7) for row in range(2, 10)]\n/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/openpyxl/workbook/workbook.py:287: in __getitem__\n    raise KeyError(\"Worksheet {0} does not exist.\".format(key))\nE   KeyError: 'Worksheet Cost Detail does not exist.'"
+    },
+    {
+      "name": "test_cross_output_reimbursement_consistency",
+      "verdict": "verifier_error",
+      "detail": "KeyError: 'Worksheet Reimbursement Summary does not exist.'\n<replay>/tests/test_outputs.py:264: in test_cross_output_reimbursement_consistency\n    assert wb['Reimbursement Summary']['B3'].value == '=B2*0.75'\n/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/openpyxl/workbook/workbook.py:287: in __getitem__\n    raise KeyError(\"Worksheet {0} does not exist.\".format(key))\nE   KeyError: 'Worksheet Reimbursement Summary does not exist.'"
+    }
+  ],
+  "detail": "部分原测试未完成；详见逐项日志。"
+}

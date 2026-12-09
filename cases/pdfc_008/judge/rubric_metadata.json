@@ -1,0 +1,22 @@
+{
+ "role": "candidate",
+ "rubrics": [
+  {
+   "id": "pdfc_008-J01",
+   "dimension": "逻辑性",
+   "use": "语义补评候选｜试跑用，暂不纳入总分",
+   "artifact_refs": "重排后开篇的管理摘要；后续报告页；需定位原件与交付证据",
+   "question": "是否满足以下可核实的内容要求：摘要抓住报告正文的主旨，读者看到的范围和后文一致？",
+   "pass_criteria": [
+    "摘要抓住报告正文的主旨，读者看到的范围和后文一致。"
+   ],
+   "fail_criteria": [
+    "把被移到后面的局部内容当成全报告结论，或摘要与正文相冲突。"
+   ],
+   "basis": [
+    "https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/composite_same_type__pdfc_008_reorder_pages_and_add_cover_summary_seed/instruction.md"
+   ]
+  }
+ ],
+ "clipped": []
+}

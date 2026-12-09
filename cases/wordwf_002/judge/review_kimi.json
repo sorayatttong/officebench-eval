@@ -1,0 +1,26 @@
+{
+  "case": "wordwf_002",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "items": [
+    {
+      "id": "wordwf_002-R01",
+      "verdict": "evidence_error",
+      "location": "交付文件 /root/submission/wordwf_002_policy_manual_resection_and_numbering_seed.docx 第1—21行；原始材料同名文件第1—22行",
+      "reason": "文本证据可确认交付已移除可见 Draft: 前缀，保留 Policy Scope、Safety Procedures、Incident Reporting、Appendix A - Forms 等原始标题及正文措辞，表格 Reference | Purpose、A-1 | Incident log、A-2 | Supervisor review 的可见值未变，并已删除 Obsolete Draft Notes 及草稿说明；交付第2—5行也呈现了更新后的目录文字。但原题明确要求以真实 Word 目录域替换占位目录，并使 Appendix A - Forms 从新页开始，同时规范化页眉页脚。当前纯文本提取没有 DOCX 域代码、分页符或分节符、页面起始位置及页眉页脚信息，无法确认这些明确要求的结构与版式操作是否完成，因此不能仅据目录文字和段落顺序判定全部通过。需补充该 DOCX 的目录域代码、Appendix A 前的分页或分节属性及页眉页脚内容证据。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 269,
+    "prompt_tokens": 1295,
+    "total_tokens": 1564,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "elapsed_seconds": 11.498,
+  "attempts": []
+}

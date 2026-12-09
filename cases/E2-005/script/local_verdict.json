@@ -1,0 +1,29 @@
+{
+  "task_id": "E2-005_order_city",
+  "title": "Correct an order city",
+  "category": "xlsx",
+  "checks": [
+    {
+      "name": "可读的交付文件",
+      "passed": true,
+      "detail": "edited.xlsx"
+    },
+    {
+      "name": "工作簿结构保持",
+      "passed": true,
+      "detail": "工作表、隐藏项、合并区域、冻结窗格及原生图表数量"
+    },
+    {
+      "name": "目标修改正确且类型适当",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "非目标单元格保持",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "passed": true,
+  "score": 100
+}

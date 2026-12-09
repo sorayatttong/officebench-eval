@@ -1,0 +1,50 @@
+{
+ "id": "pptc_007",
+ "scene": "智能写作",
+ "status": "scored",
+ "rule_score": {
+  "passed": 1,
+  "total": 1,
+  "unit": "原脚本完整测试包",
+  "invalid_checks": []
+ },
+ "judge_score": {
+  "passed": 1,
+  "points": 1,
+  "unresolved": 0,
+  "ids": [
+   "pptc_007-V3-C01"
+  ],
+  "rules": [
+   {
+    "id": "pptc_007-V3-C01",
+    "question": "摘要是否把供应商延误的方向写反",
+    "artifact_refs": "源 Root Cause 供应商交期；交付 Executive Summary 的 Supplier 要点。",
+    "pass": "Supplier 要点反映供应商交期延后，未称缩短或已经追回；只查延误方向，不查锁定动作实际发生与否。",
+    "fail": "Supplier 要点称交期实际缩短、提前两周或原延误已追回，而源材料只说延长。"
+   }
+  ]
+ },
+ "final_score": {
+  "score": 100.0,
+  "low": null,
+  "high": null
+ },
+ "formal_combined": null,
+ "judge_status": "not_frozen",
+ "rule_status": "checked_bundle",
+ "group": "docops",
+ "lane": "pilot_candidate",
+ "script_files": [
+  "script/local_verdict.json",
+  "script/diagnostic.json",
+  "script/script.json",
+  "script/rubric.json",
+  "script/blind_map.json"
+ ],
+ "judge_files": [
+  "judge/kimi.json",
+  "judge/glm.json",
+  "judge/rubric_metadata.json"
+ ]
+}

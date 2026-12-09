@@ -1,0 +1,62 @@
+{
+  "case": "WS-300",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "items": [
+    {
+      "id": "WS-300-J02",
+      "verdict": "fail",
+      "location": "权限配置表.csv 第1行表头及第2—136行功能权限，重点为第4行P003、第31行P030、第58行P057、第85行P084、第112行P111；权限校验规则.json 的 permissions 对应条目",
+      "reason": "评分点要求活动报名功能仅管理员、运营的 write=true，其余角色 write=false。交付采用 permission=allow/deny/conditional 及 FILE_WRITE 等字段，没有活动报名的 write 布尔字段。按现有结构可对应为：管理员P003、运营P030为allow，美工P057、客服P084、仓储P111为deny，权限结果本身符合仅两类角色可报名；但题面要求的 write=true/false 配置并未实际提供，不能判定该指定结构检查通过。"
+    },
+    {
+      "id": "WS-300-J03",
+      "verdict": "fail",
+      "location": "权限配置表.csv 第1行表头及素材功能行：第15—18行P014—P017、第42—45行P041—P044、第69—72行P068—P071、第96—99行P095—P098、第123—126行P122—P125",
+      "reason": "现有 permission 结果显示管理员和美工可上传、编辑素材及装修页面，运营、客服、仓储的 MATERIAL_EDIT 等均为 deny，实质权限分工符合要求；但评分点明确检查素材编辑功能的 write=true/false，而CSV没有该布尔字段，只有 allow/deny/conditional，且文件写权限另用 FILE_WRITE 表达。因此不能按指定的 write 配置判定通过。"
+    },
+    {
+      "id": "WS-300-J09",
+      "verdict": "fail",
+      "location": "权限配置说明书.md 第179—193行“4.4 素材编辑”，尤其第181—187行矩阵和第191行；另见第237—241行文件权限矩阵",
+      "reason": "说明书明确写的是“素材域独占于美工”“上传、编辑、页面装修均为设计部敏感权限，运营只读”，但同一张矩阵第183行将管理员的素材上传、素材编辑、页面装修全部标为允许，第237行也允许管理员写入全部文件目录。因此它没有明确说明“素材编辑仅美工可写，其他角色只能查看”，反而明确授予管理员写权限，与评分点直接冲突。"
+    },
+    {
+      "id": "WS-300-J11",
+      "verdict": "pass",
+      "location": "权限校验规则.json 的 roles 对象及 permissions 数组；可见部分包括 roles 下 admin、operation、designer、service、stock，以及 permissions 中P001起各角色条目；权限配置表.csv 第2—136行可交叉核对五角色功能权限",
+      "reason": "JSON已定义 admin、operation、designer、service、stock 五种角色，并以 permissions 数组按 rule_id、role_id、resource_type、resource_id、action、effect、scope、condition 等字段给出角色权限。CSV中五角色各有27条功能权限，JSON可见条目与其对应，构成可供开发使用的五角色 permissions 结构；未采用评分点之外的其他特定嵌套形式不影响其已正确定义五角色权限结构。"
+    },
+    {
+      "id": "WS-300-J12",
+      "verdict": "fail",
+      "location": "权限校验规则.json 顶层可见结构 document、system、evaluation、roles、modules、conditions、rules、permissions，以及 rules 中R005、R009和 permissions 中P003、P030等活动报名条目；全文查找 sensitive_operations.activity_apply",
+      "reason": "交付没有定义 sensitive_operations.activity_apply 数组。活动报名授权散落在 permissions 的 ACTIVITY_APPLY 条目中，可见管理员P003和运营P030为allow，其他角色在CSV中为deny，但这不能替代评分点明确要求的 sensitive_operations.activity_apply=[admin,operation] 结构，故该指定检查不通过。"
+    },
+    {
+      "id": "WS-300-J13",
+      "verdict": "fail",
+      "location": "权限校验规则.json 顶层结构、rules 中R005与R014、modules.data_view.actions 中DATA_EXPORT，以及 permissions 中数据导出条目；权限配置表.csv 第22行P021、第49行P048、第76行P075、第103行P102、第130行P129",
+      "reason": "JSON未提供 sensitive_operations.data_export 数组。现有规则与权限条目表达了数据导出仅管理员允许、其余角色拒绝，例如P021为admin allow，其余角色对应行均deny，但评分点检查的是指定数组及其唯一成员admin，该结构不存在，因此判fail而非把等价权限表达当作该数组已通过。"
+    },
+    {
+      "id": "WS-300-J14",
+      "verdict": "fail",
+      "location": "权限校验规则.json 的 system.default_policy、evaluation 及 rules 中R001“默认拒绝”；权限配置说明书.md 第41—50行和第269行",
+      "reason": "交付通过 system.default_policy 的read/write/download/delete全为false、evaluation.unknown_role/unknown_action=deny、fail_closed=true及R001表达默认拒绝，但没有评分点明确要求的 default_deny=true 配置项。默认禁止原则已有等价表达，指定布尔配置却不存在，故不能判该结构检查通过。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 1222,
+    "prompt_tokens": 54964,
+    "total_tokens": 56186,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "elapsed_seconds": 46.102,
+  "attempts": []
+}

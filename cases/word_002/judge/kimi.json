@@ -1,0 +1,28 @@
+{
+  "case": "word_002",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718294600a8a665f6a6beb22eee245e41a4a7ede16f5c16",
+  "submission_sha256": "81ae27c53927e49dbfcdd526c63bb09fe583ec82ccaa013381caf7eb2f8c04a2",
+  "elapsed_seconds": 6.104,
+  "usage": {
+    "completion_tokens": 170,
+    "prompt_tokens": 1562,
+    "total_tokens": 1732,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "word_002-R01",
+      "verdict": "pass",
+      "location": "交付文件 /root/submission/word_002_resume_blank_first_page_seed.docx 第1-16行；对照原始材料 word_002_resume_blank_first_page_seed.docx 第1-20行",
+      "reason": "题面要求“Delete the blank first page while keeping the rest of the resume content intact”，并限定仅删除多余空白首页、输出无空白首页的 .docx。原始材料第1-4行为空白、第5行才开始“Candidate Profile”；交付件第1行直接以“Candidate Profile”开头，且第1-16行与原始材料第5-20行逐项一致，保留了全部简历内容，未见遗漏、改错对象或额外内容冲突。"
+    }
+  ]
+}

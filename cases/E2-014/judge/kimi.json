@@ -1,0 +1,28 @@
+{
+  "case": "E2-014",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718520635ec6553b2bbb2bcb1bdf9627ab55f9f643af96c",
+  "submission_sha256": "fc437e619bb59fe5b315a7ad951d4cef88fb4d3b6ae59e8d6e697f94a57579b6",
+  "elapsed_seconds": 11.422,
+  "usage": {
+    "completion_tokens": 169,
+    "prompt_tokens": 29472,
+    "total_tokens": 29641,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-014-R01",
+      "verdict": "evidence_error",
+      "location": "edited.xlsx 的 Monthly_Summary!D5、D6、D7、D8；现有提取内容仅覆盖 Overview、Transactions 前192行及各表部分格式信息，未覆盖上述单元格",
+      "reason": "题面要求四个月净销售格逐行使用“毛销售减取消金额”的公式，并保留交易明细；但交付提取未提供 Monthly_Summary!D5:D8 的公式、计算值及其前置引用，无法判断是否硬编码、错行错列或口径不符，也无法据此确认非目标单元格保持原样。需补充这些单元格的公式与值，以及 Monthly_Summary 相关行列内容。"
+    }
+  ]
+}

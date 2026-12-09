@@ -1,0 +1,31 @@
+{
+ "rule": {
+  "id": "pdf_002-V3-C01",
+  "question": "付款期限和滞纳费用是否对应到正确条款",
+  "artifact_refs": "源 PDF 第1页 Clause 4.1 / Clause 4.2 / Schedule B；交付 final_answer.txt",
+  "pass": "将 30 天对应 Clause 4.1，45 天及第 46 天起才可能收费对应 Schedule B，并说明 Clause 4.2 与 Schedule B 的滞纳冲突。",
+  "fail": "互换条款的期限、颠倒费用起算或没有说清为什么同一段时间会被两种条款判成不同状态。"
+ },
+ "script_boundary": "脚本查条款、天数与费用等词出现。",
+ "git_revision": "ccf7a751bc5c8a69c1cdd0400125d53455b33be3",
+ "scope_quote": "Identify the conflict in the payment terms and explain which clauses or schedule entries are inconsistent with one another.",
+ "expected_script": {
+  "correct": "pass",
+  "semantic_mutant": "pass"
+ },
+ "expected_judge": {
+  "correct": "pass",
+  "semantic_mutant": "fail"
+ },
+ "actor": "deepseek-v4-1-flash-261017",
+ "provenance": {
+  "办公智能体评测_第二批DocOps裁判候选与对照.json": "b310071e2a8011a8c6773d884f3247037b368bfe331e623c3eaa7226b5bb5693",
+  "workbuddy_ark_runs/remaining376-dec06/pdf_002/run.json": "60031b4dc2e8b8364b6eb0094c4bb9b343f10c14ab00fafe497e69bf1b9192c3",
+  "workbuddy_ark_runs/remaining376-dec06/pdf_002/mount.json": "5d6ff7493a9ddee0cdfbdecec409d2389f6ade2dc2289dbcac5085674ce3bacb",
+  "workbuddy_ark_runs/remaining376-dec06/pdf_002/submitted_prompt.txt": "12496a6ad4eaf57c983ce4eb148d06d856bd7614d13747fabb309eee9dd2d132",
+  "workbuddy_ark_runs/remaining376-dec06/pdf_002/delta/submission/final_answer.txt": "704cf00272f5437832aff6c13d527ca35d5e620508c51663beaa9568efd942e3",
+  ".officebench-scoring/docops-controls/pdf_002/correct/final_answer.txt": "13581a717a97f2eecadadaffca130d447a6dccffed242fac9e3bd49e783b681e",
+  ".officebench-scoring/docops-controls/pdf_002/semantic_mutant/final_answer.txt": "f4f2ea4752b5e5a084797fe7b2ce9214d4319db16d093ac1a3260f448094d081"
+ },
+ "freeze_sha256": "77a44beb08e4b4d9c3ab75fa17164ca9f51d558fe689c20fb170602eb8702a3d"
+}

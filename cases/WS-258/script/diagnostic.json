@@ -1,0 +1,18 @@
+{
+  "id": "WS-258",
+  "group": "workspace",
+  "scene": "数据分析",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "2021 年 1-2 月员工收支结算汇总报告.xlsx": "e44b5a79a5f53126364dc7b445cb31c72f7c31d2b8ca70a4b3425d93ac7bc164"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked",
+  "passed": 33,
+  "checks": 33,
+  "detail": "",
+  "elapsed_seconds": 0.054
+}

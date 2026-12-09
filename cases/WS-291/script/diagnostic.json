@@ -1,0 +1,18 @@
+{
+  "id": "WS-291",
+  "group": "workspace",
+  "scene": "智能写作",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "旗舰店年度运营执行方案.xlsx": "9738e66a53446e46aaeebb16948dea6d486d5a3cc663d82bf759de64c7ba6e3a"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked",
+  "passed": 5,
+  "checks": 5,
+  "detail": "旧版要求执行方案逐月照抄来源广告表，超出题面；仅核对答卷明确引用的源表五个年度合计，未评投放方案",
+  "elapsed_seconds": 0.104
+}

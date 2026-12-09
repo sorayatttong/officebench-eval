@@ -1,0 +1,30 @@
+{
+ "rule": {
+  "id": "ppt_007-V3-C01",
+  "question": "是否把 22 July 明确作为最终发布日期、把 Ava Singh 作为最终行动负责人？",
+  "artifact_refs": "源 PPT 第2页更正与第3页负责人；答卷 final_answer.txt 全文。",
+  "pass": "22 July（或 2026-07-22）被明确表述为最终发布日期/上线日期，Ava Singh 为最终行动负责人，角色无错配。",
+  "fail": "把 22 July 说成评审、截止或其他日期，或把 Ava Singh 说成旧负责人、记录人；只要 22 July 不是最终发布日期即失分。"
+ },
+ "script_boundary": "脚本核对 22 July、Ava Singh 与 launch 词共现，并禁止旧值；本点只判两者在句中的角色归属，不再因答卷提及旧值扣分。",
+ "git_revision": "ccf7a751bc5c8a69c1cdd0400125d53455b33be3",
+ "scope_quote": "Extract the final launch date and the final action owner from the presentation.",
+ "expected_script": {
+  "original": "pass",
+  "correct": "pass",
+  "semantic_mutant": "pass"
+ },
+ "expected_judge": {
+  "correct": "pass",
+  "semantic_mutant": "fail"
+ },
+ "actor": "deepseek-v4-1-flash-261017",
+ "provenance": {
+  "workbuddy_ark_runs/remaining376-dec06/ppt_007/run.json": "724cd7776bd955a27b654e144f3f1480d6069b78c509276b66b19d0e51f838fd",
+  "workbuddy_ark_runs/remaining376-dec06/ppt_007/mount.json": "b7734a49fb5f194aacf8e2a4a226624990fa70770be0abf7c87aac363ed69b93",
+  "workbuddy_ark_runs/remaining376-dec06/ppt_007/submitted_prompt.txt": "4e80debdfe4313cbfb8507108c0c800a780eae8957e54903afbdc5fa11932f4d",
+  "workbuddy_ark_runs/remaining376-dec06/ppt_007/delta/submission/final_answer.txt": "3b91495a30400e5924d68ab08ffb9039f6c88877a8d817cd0874c800e20d2a71",
+  "workbuddy_ark_runs/scoring-adjudication-v2/formal-v3-replay/ppt_007/fixtures/semantic_mutant/final_answer.txt": "1055abda68cec64f168974cc2043c41d8e4834f0600ceddff89997f6fb1eab69"
+ },
+ "freeze_sha256": "dfef810c0eec6904a60cefa22031c02520cf9c1c6ecb690b2fc99fc1d218f805"
+}

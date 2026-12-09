@@ -1,0 +1,28 @@
+{
+  "case": "E2-041",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967183128274734107e4eb0a0b12bf77ca328af2198f352fc",
+  "submission_sha256": "fb1133cc261750742845f2659dee3ab37ce1c95cc246e9d9231a83f71053a2a8",
+  "elapsed_seconds": 2.267,
+  "usage": {
+    "completion_tokens": 84,
+    "prompt_tokens": 892,
+    "total_tokens": 976,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-041-R01",
+      "verdict": "pass",
+      "location": "edited.docx 第9行（表头行）第3列",
+      "reason": "表头由'Net sales'改为'Net sales (GBP)'，其余文字（第1-8行）及数据行（第10-12行）与原件完全一致，表结构未变。"
+    }
+  ]
+}

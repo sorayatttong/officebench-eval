@@ -1,0 +1,28 @@
+{
+  "case": "pptwf_004",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217967184431914ab1b857f955f8c19d0609a2b480a31e473aaa",
+  "submission_sha256": "174030687927ccce202d390416004757d342c29a0f1036b460b26baf65b6bf53",
+  "elapsed_seconds": 5.459,
+  "usage": {
+    "completion_tokens": 252,
+    "prompt_tokens": 1573,
+    "total_tokens": 1825,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pptwf_004-R01",
+      "verdict": "pass",
+      "location": "/root/submission/pptwf_004_program_review_publication_seed.pptx：第1—6页；对照原始材料第1—7页",
+      "reason": "题面要求移除可见的“Draft:”前缀、删除“Superseded Summary”页、恢复从“Program Review”到锁定参考页的实况页顺序，并保持锁定参考页不变。交付第1—5页依次为“Program Review”“Summary”“Risk Slide”“Timeline”“Closing”，标题及正文均已去除“Draft:”前缀，其余实况文字与原始材料一致；原始第7页“Superseded Summary”已删除。原始第1页锁定参考页在交付中移至第6页，其“Layout Reference - Callout”“Reference slide for the structured callout.”及“LOCKED LAYOUT FOOTER - use this spacing and style”均保留，且该页显式RGB仍为{'1F4E79': 1, '444444': 1}，与原始材料一致。交付为指定路径的修订.pptx，完成了题面限定的编辑与结构调整。"
+    }
+  ]
+}

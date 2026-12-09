@@ -1,0 +1,161 @@
+{
+  "status": "pass",
+  "checks": [
+    {
+      "rule": "S01",
+      "source": "年报表 A14:B17（元）",
+      "evidence": "凯马B2021年度经营深度分析报告.md.md 营业收入 本期值；表块/行 [(4, 2)]",
+      "expected": "3987968708.00",
+      "actual": [
+        "39.88亿元"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "年报表 A14:B17（元）",
+      "evidence": "凯马B2021年度经营深度分析报告.md.md 归母净利润 本期值；表块/行 [(4, 3)]",
+      "expected": "-178151998.89",
+      "actual": [
+        "-1.78亿元"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "年报表 A14:B17（元）",
+      "evidence": "凯马B2021年度经营深度分析报告.md.md 扣非净利润 本期值；表块/行 [(4, 4)]",
+      "expected": "-189395760.79",
+      "actual": [
+        "-1.89亿元"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "年报表 A14:B17（元）",
+      "evidence": "凯马B2021年度经营深度分析报告.md.md 经营现金流净额 本期值；表块/行 [(4, 5)]",
+      "expected": "-250821628.62",
+      "actual": [
+        "-2.51亿元"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "年报表 A14:B17（元）",
+      "evidence": "凯马B2021年度经营深度分析报告.md.md 原件键覆盖",
+      "expected": 4,
+      "actual": 4,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "年报表 A29:B31（元）",
+      "evidence": "凯马B2021年度经营深度分析报告.md.md 载货汽车 营业收入（元）；表块/行 [(2, 2)]",
+      "expected": "3109348651.67",
+      "actual": [
+        "3109348651.67"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "年报表 A29:B31（元）",
+      "evidence": "凯马B2021年度经营深度分析报告.md.md 内燃机 营业收入（元）；表块/行 [(2, 3)]",
+      "expected": "717639209.59",
+      "actual": [
+        "717639209.59"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "年报表 A29:B31（元）",
+      "evidence": "凯马B2021年度经营深度分析报告.md.md 贸易及其他 营业收入（元）；表块/行 [(2, 4)]",
+      "expected": "24629123.42",
+      "actual": [
+        "24629123.42"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S02",
+      "source": "年报表 A29:B31（元）",
+      "evidence": "凯马B2021年度经营深度分析报告.md.md 原件键覆盖",
+      "expected": 3,
+      "actual": 3,
+      "verdict": "pass"
+    },
+    {
+      "rule": "S03",
+      "source": "年报表 A35:E36",
+      "evidence": "凯马B2021年度经营深度分析报告.md.md 载货汽车 产量；表块/行 [(3, 2)]",
+      "expected": 69619,
+      "actual": [
+        "69619"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S03",
+      "source": "年报表 A35:E36",
+      "evidence": "凯马B2021年度经营深度分析报告.md.md 载货汽车 销量；表块/行 [(3, 2)]",
+      "expected": 68729,
+      "actual": [
+        "68729"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S03",
+      "source": "年报表 A35:E36",
+      "evidence": "凯马B2021年度经营深度分析报告.md.md 载货汽车 库存；表块/行 [(3, 2)]",
+      "expected": 4783,
+      "actual": [
+        "4783"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S03",
+      "source": "年报表 A35:E36",
+      "evidence": "凯马B2021年度经营深度分析报告.md.md 内燃机 产量；表块/行 [(3, 3)]",
+      "expected": 265839,
+      "actual": [
+        "265839"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S03",
+      "source": "年报表 A35:E36",
+      "evidence": "凯马B2021年度经营深度分析报告.md.md 内燃机 销量；表块/行 [(3, 3)]",
+      "expected": 253277,
+      "actual": [
+        "253277"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S03",
+      "source": "年报表 A35:E36",
+      "evidence": "凯马B2021年度经营深度分析报告.md.md 内燃机 库存；表块/行 [(3, 3)]",
+      "expected": 56129,
+      "actual": [
+        "56129"
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S03",
+      "source": "年报表 A35:E36",
+      "evidence": "凯马B2021年度经营深度分析报告.md.md 原件键覆盖",
+      "expected": 2,
+      "actual": 2,
+      "verdict": "pass"
+    }
+  ],
+  "unevaluated": [],
+  "detail": ""
+}

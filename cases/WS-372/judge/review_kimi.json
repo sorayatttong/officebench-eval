@@ -1,0 +1,32 @@
+{
+  "case": "WS-372",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "items": [
+    {
+      "id": "WS-372-J17",
+      "verdict": "evidence_error",
+      "location": "交付件仅含 Renaming_Log.txt；temp_pending 目录及其文件清单未提供，日志第39行记载 临时单据_25.txt -> 待处理_TEMP-202602-25.txt",
+      "reason": "题面要求按状态重命名并移入 temp_pending。原始材料中 临时单据_25.txt 第6行状态为“待处理”，故正确名称应为“待处理_TEMP-202602-25.txt”，而检查点是“待审批_TEMP-202602-25.txt”。日志第39行也记录为“待处理_TEMP-202602-25.txt”，但日志是否与实际目录一致无从核实：交付中未包含 temp_pending 目录的目录列表或文件存在性证据，无法确认该文件是否实际存在，也无法确认是否存在名为“待审批_TEMP-202602-25.txt”的文件，因此证据不足。"
+    },
+    {
+      "id": "WS-372-J20",
+      "verdict": "pass",
+      "location": "匿名交付 / Renaming_Log.txt 全文（第1–49行）",
+      "reason": "Renaming_Log.txt 已提供完整内容，共49行，结构完整（含标题、明细表、统计、异常记录），文本内容可正常读取、无乱码；其中含中文字符（如“待审批”“待处理”），符合 UTF-8 编码的正常呈现特征，可判定该日志文件可正常读取且编码为 UTF-8。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 324,
+    "prompt_tokens": 3241,
+    "total_tokens": 3565,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "elapsed_seconds": 3.436,
+  "attempts": []
+}

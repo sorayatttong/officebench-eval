@@ -1,0 +1,156 @@
+{
+  "role": "native",
+  "rubrics": [
+    {
+      "id": "contract_rows_preserve_file_identity_and_status",
+      "question": "Do extracted contract rows preserve source file identity and extraction status for audit?",
+      "artifact_refs": [
+        "contract_workbook"
+      ],
+      "pass_criteria": [
+        "Each material contract row identifies the source contract, file, document id, or equivalent trace key.",
+        "Parsed, duplicate, missing-field, and failed records are distinguishable by status, sheet, or reason."
+      ],
+      "fail_criteria": [
+        "Contract values are listed without source file identity.",
+        "Failed or duplicate files cannot be distinguished from clean extracted contracts."
+      ]
+    },
+    {
+      "id": "expanded_row_level_evidence_keys_present",
+      "question": "Do material rows or records include row-level evidence keys for audit?",
+      "artifact_refs": [
+        "contract_workbook"
+      ],
+      "pass_criteria": [
+        "Material rows include source identifiers such as contract file, clause, table row, page section, filename.",
+        "Evidence keys are attached to the row or record they support, not only to a global note."
+      ],
+      "fail_criteria": [
+        "Material rows lack source identifiers or use only generic source labels.",
+        "Evidence is summarized globally while row-level decisions have no trace."
+      ]
+    },
+    {
+      "id": "expanded_final_outputs_have_audit_trail",
+      "question": "Do final outputs retain an audit trail from source to decision?",
+      "artifact_refs": [
+        "contract_workbook"
+      ],
+      "pass_criteria": [
+        "A reviewer can follow source evidence to normalized/intermediate fields and then to final decision.",
+        "The audit trail is visible within the submitted artifact evidence."
+      ],
+      "fail_criteria": [
+        "Final outputs skip source or intermediate context.",
+        "The path from source to decision is not reconstructable."
+      ]
+    },
+    {
+      "id": "expanded_source_granularity_is_sufficient",
+      "question": "Is source trace granular enough to distinguish the supporting input evidence for material records?",
+      "artifact_refs": [
+        "contract_workbook"
+      ],
+      "pass_criteria": [
+        "Material records include concrete source locations such as file, row, section, sheet/range, document id, record id, date, entity-period key, or another unique locator.",
+        "The locator is specific enough to distinguish among multiple candidate sources or records used by the artifact."
+      ],
+      "fail_criteria": [
+        "Source trace only names a broad folder, dataset family, generic document type, or vague source for records that need distinct support.",
+        "Multiple material records share the same generic trace even though the artifact gives no other unique locator to distinguish their supporting input evidence."
+      ]
+    },
+    {
+      "id": "artifact_contains_task_specific_evidence_not_placeholders",
+      "question": "Does the artifact contain task-specific evidence and populated content rather than mostly headers, placeholders, or generic boilerplate?",
+      "artifact_refs": [
+        "contract_workbook"
+      ],
+      "pass_criteria": [
+        "Visible cells, fields, sections, or records mention task-specific entities, dates, metrics, rules, statuses, or source identifiers beyond the required headings.",
+        "Important narrative, reason, evidence, or note fields are populated with meaningful task-specific content rather than repeated boilerplate."
+      ],
+      "fail_criteria": [
+        "The artifact mainly consists of headings, empty tables, placeholder values, TODO markers, or generic prose that could fit almost any task.",
+        "The available artifact evidence is too sparse to confirm task-specific completion."
+      ]
+    },
+    {
+      "id": "contract_amounts_preserve_currency_and_clause_context",
+      "question": "Do monetary amounts preserve currency, amount type, and clause context where visible?",
+      "artifact_refs": [
+        "contract_workbook"
+      ],
+      "pass_criteria": [
+        "Amount fields remain tied to the source contract and indicate whether they are total amount, monthly amount, cap, fee, or another term when that distinction is visible.",
+        "Currency or unit context is preserved or clearly implied by the workbook headers."
+      ],
+      "fail_criteria": [
+        "Monetary values appear as bare numbers without contract, currency, or amount-type context.",
+        "Different amount types are collapsed into one clean value with no note."
+      ]
+    },
+    {
+      "id": "contract_terms_keep_amount_date_and_party_context",
+      "question": "Are amounts, dates, parties, and payment terms kept in their contract context rather than flattened into unsupported values?",
+      "artifact_refs": [
+        "contract_workbook"
+      ],
+      "pass_criteria": [
+        "Extracted monetary amounts, effective dates, renewal dates, parties, or payment terms remain tied to the same contract row or note.",
+        "Missing or ambiguous terms are left qualified instead of filled with unsupported guesses."
+      ],
+      "fail_criteria": [
+        "Values from different contracts or term types appear conflated in one row.",
+        "Critical terms are present as clean values while their source context or ambiguity is not visible."
+      ]
+    },
+    {
+      "id": "corrupt_or_duplicate_contracts_do_not_leak_into_clean_rows",
+      "question": "Are corrupt, duplicate, or failed contract files prevented from leaking into clean extracted rows?",
+      "artifact_refs": [
+        "contract_workbook"
+      ],
+      "pass_criteria": [
+        "Failed or corrupt files are visible in an exception area with reason or status.",
+        "Duplicate contracts are either removed from clean rows or marked with deduplication context."
+      ],
+      "fail_criteria": [
+        "Corrupt, duplicate, or failed files appear as normal contract rows without exception status.",
+        "Exception rows lack enough source file identity to audit why they were excluded."
+      ]
+    },
+    {
+      "id": "detail_summary_semantic_consistency",
+      "question": "If the artifact contains summaries, rollups, metadata, or narrative conclusions, are they semantically consistent with the detailed records visible in the artifact?",
+      "artifact_refs": [
+        "contract_workbook"
+      ],
+      "pass_criteria": [
+        "Summary, rollup, metadata, or narrative sections use the same material scope, entities, status labels, and decision categories that appear in detailed records.",
+        "Minor wording differences are acceptable when row counts, core categories, and material decisions remain aligned."
+      ],
+      "fail_criteria": [
+        "A summary or narrative makes a material claim about counts, statuses, categories, findings, or scope that is contradicted by detailed artifact evidence.",
+        "Different sheets, sections, or artifacts assign materially incompatible decision labels to the same record without explanation."
+      ]
+    },
+    {
+      "id": "duplicate_and_exception_handling_visible",
+      "question": "Are duplicate contracts and parse failures handled transparently?",
+      "artifact_refs": [
+        "contract_workbook"
+      ],
+      "pass_criteria": [
+        "The artifact visibly avoids duplicate contract rows or marks deduplication context.",
+        "Parse failures or missing-field files appear in an exception area with reasons."
+      ],
+      "fail_criteria": [
+        "Duplicate or failed files are mixed into the main table without status.",
+        "Exception reasons are absent."
+      ]
+    }
+  ],
+  "excluded_workspace_process_points": false
+}

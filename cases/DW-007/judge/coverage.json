@@ -1,0 +1,24 @@
+{
+  "id": "DW-007",
+  "scene": "智能写作",
+  "input_hashes": {
+    "environment/local_workspace_boundary.md": "50dd3560dbca1385f26d68b617ca0008ba7c344f65de13eeffc2bc17e625bc8a",
+    "input/editorial_guide/topic_board_selection_policy.md": "af13c9d009f68611e36a29be7021ed13fa8f74137eea409831f115c3c0495d0b",
+    "input/source_board/channel_audience_brief.md": "b9742fd6690e1601b8f73b72aaef3f71d0939b245ca6aa2e26b79002cb2cb3e8",
+    "input/source_board/desk_note_source_state_log.md": "5e308bea7df39f7b8db5a3287aa8db6ec35a769292f63bb8ac316b257e291a9d",
+    "input/source_board/recent_coverage_history_2026-06.md": "5283e49dad7c9c05d32c57c7f5b4965e26bb044164afaa4c698be78c448979fc",
+    "input/source_board/tech_source_digest_2026-06-18.jsonl": "c10026c757643aafb4fd1c33b896a9fecdd274a2ed04fa314404dbfdcd1c97b8"
+  },
+  "answer_hashes": {
+    "output/topic_package/wechat_topic_board_2026-06-18.json": "329c06d3d16f3790f1dc292d3f0ad2bcf4528a75e85c2a7d09a57b7647448b46",
+    "output/topic_package/wechat_topic_board_2026-06-18.md": "84769a12e76500819cc0a3ece556db49f5686e2c37249ce6d7e6dd0c5653858f"
+  },
+  "rubric_count": 13,
+  "rubric_sha256": "c3ebca9d2064ce7e7db37f359957c1405724f8b93b24a74dcbaeeb637c54b030",
+  "payload_chars": 104990,
+  "clipped_inputs": [],
+  "clipped_outputs": [],
+  "unreadable_inputs": [],
+  "unreadable_outputs": [],
+  "missing_outputs": []
+}

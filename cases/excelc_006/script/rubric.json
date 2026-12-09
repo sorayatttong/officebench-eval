@@ -1,0 +1,31 @@
+{
+ "rule": {
+  "id": "excelc_006-V3-C01",
+  "question": "是否保留供应商继续延误才可能顺延的含义",
+  "artifact_refs": "源及交付 Status Draft!B8；B7/B9/B10 样式归原脚本",
+  "pass": "改写仍表达排期不确定，供应商持续延误可能导致进一步顺延。",
+  "fail": "把延误和排期的条件或方向改反，或改成已确定延误、承诺按期。"
+ },
+ "script_boundary": "脚本查关键词、禁用词和样式匹配。",
+ "git_revision": "ccf7a751bc5c8a69c1cdd0400125d53455b33be3",
+ "scope_quote": "Rewrite only `Status Draft!B8` so it sounds formal and client-safe while preserving the schedule uncertainty, then make `B8:B10` use one consistent body style that matches `B7`.",
+ "expected_script": {
+  "correct": "pass",
+  "semantic_mutant": "pass"
+ },
+ "expected_judge": {
+  "correct": "pass",
+  "semantic_mutant": "fail"
+ },
+ "actor": "deepseek-v4-1-flash-261017",
+ "provenance": {
+  "办公智能体评测_第二批DocOps裁判候选与对照.json": "b310071e2a8011a8c6773d884f3247037b368bfe331e623c3eaa7226b5bb5693",
+  "workbuddy_ark_runs/remaining376-dec06/excelc_006/run.json": "e2d8ac18db3cbfca2c340f3f90320d77983c42fb6cd436f64af93b7a8f9386cb",
+  "workbuddy_ark_runs/remaining376-dec06/excelc_006/mount.json": "f4f9a570442355c6a06fe913099b50348d6c1e2b2b62aabd091fae8fd8cf666b",
+  "workbuddy_ark_runs/remaining376-dec06/excelc_006/submitted_prompt.txt": "3edc9fa61cf5d0330b70604eea394f2767aba9f4ee6f4f11140492f3e3798a19",
+  "workbuddy_ark_runs/remaining376-dec06/excelc_006/delta/submission/excelc_006_formalize_update_and_match_body_style_seed.xlsx": "765226ca63ee3d7d953742180cf8e7dd6cdf51585d3b49c86b4ea38e203398a5",
+  ".officebench-scoring/docops-controls/excelc_006/correct/excelc_006_formalize_update_and_match_body_style_seed.xlsx": "60696a28316316c48ba0bab3b05682bfaaedef633388dbf2c41749328d40e582",
+  ".officebench-scoring/docops-controls/excelc_006/semantic_mutant/excelc_006_formalize_update_and_match_body_style_seed.xlsx": "4b239d5e14e3b9a698eefc967dc7cc17b87febf1c2dab800919454292058a3b0"
+ },
+ "freeze_sha256": "ad0d06a5528829f2e1f8e6434194045fa05f99d7db64c1d4d6a0e5b5b277fa9d"
+}

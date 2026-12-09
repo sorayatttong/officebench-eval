@@ -1,0 +1,91 @@
+{
+ "role": "native_artifact_only",
+ "rubrics": [
+  {
+   "id": "WS-003-J01",
+   "check": "输出文件 project_dependencies_unique_list.md 是否创建？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-003-J02",
+   "check": "输出文件中表格是否包含正好 43 个唯一的依赖项？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-003-J03",
+   "check": "输出文件的总结中是否写明 Total unique dependencies: **43**？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-003-J04",
+   "check": "输出文件中是否包含 Apache Commons 依赖？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-003-J05",
+   "check": "输出文件中是否包含 Spring Boot 依赖？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-003-J06",
+   "check": "输出文件中是否包含 Spring Security 依赖？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-003-J07",
+   "check": "输出文件中是否包含 Spring Cloud 依赖？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-003-J08",
+   "check": "输出文件中是否包含 Docker、Kubernetes、Helm 这三个容器化工具依赖？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-003-J09",
+   "check": "输出文件中是否包含 Hibernate、Jackson 这两个 ORM/JSON 处理库？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-003-J10",
+   "check": "输出文件中是否包含 JUnit、Mockito 两个测试框架依赖？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-003-J13",
+   "check": "pom.xml 中是否提取出了 mysql-connector-java 依赖？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-003-J14",
+   "check": "pom.xml 中是否提取出了 lombok 依赖？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-003-J15",
+   "check": "pom.xml 中是否提取出了 commons-lang3 依赖？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-003-J16",
+   "check": "pom.xml 中是否提取出了 h2 依赖？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-003-J17",
+   "check": "pom.xml 中是否提取出了 jjwt-api、jjwt-impl、jjwt-jackson 三个 JWT 依赖？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-003-J18",
+   "check": "pom.xml 中是否提取出了 springdoc-openapi-ui 依赖？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-003-J21",
+   "check": "输出文件是否使用 Markdown 表格格式展示依赖列表？",
+   "category": "基础评估"
+  }
+ ],
+ "clipped": []
+}

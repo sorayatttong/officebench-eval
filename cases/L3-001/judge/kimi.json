@@ -1,0 +1,28 @@
+{
+ "case": "L3-001",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "021796716005955883864491a6b5ce3e32f094db66727431d1ecd",
+ "submission_sha256": "26f90b5b1121ec60a046362b630b15a6af07a65df3425b3511a23d1968afea8b",
+ "elapsed_seconds": 9.495,
+ "usage": {
+  "completion_tokens": 384,
+  "prompt_tokens": 2959,
+  "total_tokens": 3343,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "L3-001-J01",
+   "verdict": "pass",
+   "location": "交付文件 /root/submission/docops_v2_l3_001_docx_controlled_document_release_repair_output.docx：标题块第2行；Correction Register Applied 表第33—40行；Controlled Document Metadata 表第49—57行；Revision History 表第61—65行；Distribution and Training Workflow 第13—20行及分发培训表第66—71行；Obsolete Copy Retirement Checklist 第22行及清单第72—79行；Final Release Appendix 第24行",
+   "reason": "题面要求文号为 QMS-PR-007、版本为 4.2、生效日期为 2026-08-01，并将培训期限 2026-08-15 和旧版退役日期 2026-08-05 分别用于正确动作。交付的标题块、修订登记、元数据表、4.2 版修订记录及最终发布声明均一致使用上述文号、版本和生效日期；分发培训表及流程第16、18行将 2026-08-15 明确用于培训完成期限和跟踪，旧版退役清单第22行及第73—79行将 2026-08-05 明确用于各退役步骤。修订历史中的 2025-02-03、2025-11-14、2026-07-01 分别属于既往版本记录，签署表中的 2026-07-30、2026-07-31 分别属于重建和批准日期，均不构成当前版本或日期冲突，也未发现把培训截止写成旧版退役时间的情形。"
+  }
+ ]
+}

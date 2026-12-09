@@ -1,0 +1,28 @@
+{
+ "case": "L4-066",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "021796716243522d834e9561d4e0ec1726929f79edd562a8adb45",
+ "submission_sha256": "e469fece11df77469f7f1d916e7b36d2438b05bef89a9e0fc415424091220d47",
+ "elapsed_seconds": 3.957,
+ "usage": {
+  "completion_tokens": 157,
+  "prompt_tokens": 2795,
+  "total_tokens": 2952,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 15
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "L4-066-J01",
+   "verdict": "pass",
+   "location": "docx 段落11-17、22-25；workbook Budget!A4:C8",
+   "reason": "叙述中 P-01 $185,000、P-02 $96,000、P-03 $42,000、合计 $323,000 与工作簿 Budget 表 C4-C6 及 C8=SUM(C4:C6) 完全一致，类别（Staffing/Core、Van/Capital、Evaluation/Subaward）也对应；叙述表述为预算请求（budget request），未将金额说成已获批或已落实资金。"
+  }
+ ]
+}

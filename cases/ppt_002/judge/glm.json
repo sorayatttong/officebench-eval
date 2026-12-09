@@ -1,0 +1,28 @@
+{
+  "case": "ppt_002",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718274474fbcc013cde10a689f8f390ac862f8b04cd4af0",
+  "submission_sha256": "4e5a7ba22ad15ec7d9b24f3e820a70f7a253b901ac2c8d2b37286c7670c3cad7",
+  "elapsed_seconds": 6.432,
+  "usage": {
+    "completion_tokens": 147,
+    "prompt_tokens": 1281,
+    "total_tokens": 1428,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 20
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "ppt_002-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/ppt_002_alignment_layout_seed.pptx 第1页 对象2-4（Electrical/Mechanical/Controls 三张卡片）",
+      "reason": "题面要求三张卡片水平对齐且间距均匀，但提供的提取内容仅含文本与颜色信息，与原始材料完全一致，未包含任何形状位置（left/top/width/height）或间距数据，无法判定对齐与均匀分布是否已落实；需补充交付件中各形状的坐标信息。"
+    }
+  ]
+}

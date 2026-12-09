@@ -1,0 +1,28 @@
+{
+  "case": "excel_013",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217967182394876b0a1eddf4bd1f76946157a932bdcd1760bdbf",
+  "submission_sha256": "654467e67b7d5f1b098530bc2442a486db4db74c53a51c3a166f9951ec01e482",
+  "elapsed_seconds": 5.251,
+  "usage": {
+    "completion_tokens": 148,
+    "prompt_tokens": 1500,
+    "total_tokens": 1648,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "excel_013-R01",
+      "verdict": "pass",
+      "location": "/root/submission/excel_013_workbook_reorder_seed.xlsx，工作表顺序及各表 A1、A3",
+      "reason": "题面要求将工作表重排为 Instructions -> Lookup -> Detail_Q1 -> Detail_Q2 -> Summary，且仅执行工作表重排。交付件的工作表依次为 Instructions、Lookup、Detail_Q1、Detail_Q2、Summary，与要求完全一致；各表 A1、A3 内容与原始材料对应工作表一致，未见内容被改动。"
+    }
+  ]
+}

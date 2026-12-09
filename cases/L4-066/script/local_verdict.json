@@ -1,0 +1,28 @@
+{
+  "status": "fail",
+  "log": ".FFF                                                                     [100%]\n=================================== FAILURES ===================================\n________________ test_word_format_structure_and_public_boundary ________________\n<replay>/tests/test_outputs.py:291: in test_word_format_structure_and_public_boundary\n    _assert_heading_sequence(doc)\n<replay>/tests/test_outputs.py:244: in _assert_heading_sequence\n    assert pos == len(expected), f\"Missing or out-of-order required headings: {_headings(doc)!r}\"\nE   AssertionError: Missing or out-of-order required headings: ['Foundation Grant Narrative', 'Budget Narrative', 'P-01 — Community Clinic Staffing', 'P-02 — Mobile Health Van', 'P-03 — Evaluation Partner', 'Budget Summary', 'Formatting Exception']\nE   assert 0 == 5\nE    +  where 5 = len(['grantnarrativeformatpackage', 'projectsummary', 'budgetnarrative', 'funderformatcompliance', 'appendixinternalexclusions'])\n________________________ test_workbook_format_controls _________________________\n<replay>/tests/test_outputs.py:305: in test_workbook_format_controls\n    assert sheet in wb.sheetnames, f'Missing sheet: {sheet}'\nE   AssertionError: Missing sheet: Budget Summary\nE   assert 'Budget Summary' in ['Budget', 'Rules']\nE    +  where ['Budget', 'Rules'] = <openpyxl.workbook.workbook.Workbook object at 0x10d299510>.sheetnames\n____________________ test_cross_output_public_budget_lines _____________________\n<replay>/tests/test_outputs.py:348: in test_cross_output_public_budget_lines\n    assert 'Budget Summary' in wb.sheetnames, f\"Missing sheet: Budget Summary; actual={wb.sheetnames!r}\"\nE   AssertionError: Missing sheet: Budget Summary; actual=['Budget', 'Rules']\nE   assert 'Budget Summary' in ['Budget', 'Rules']\nE    +  where ['Budget', 'Rules'] = <openpyxl.workbook.workbook.Workbook object at 0x10bfeaa50>.sheetnames\n- generated xml file: <replay>/result.xml -\n=========================== short test summary info ============================\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_word_format_structure_and_public_boundary\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_workbook_format_controls\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_cross_output_public_budget_lines\n3 failed, 1 passed in 2.06s\n",
+  "checks": [
+    {
+      "name": "test_outputs_exist",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_word_format_structure_and_public_boundary",
+      "verdict": "fail",
+      "detail": "AssertionError: Missing or out-of-order required headings: ['Foundation Grant Narrative', 'Budget Narrative', 'P-01 — Community Clinic Staffing', 'P-02 — Mobile Health Van', 'P-03 — Evaluation Partner', 'Budget Summary', 'Formatting Exception']\nassert 0 == 5\n +  where 5 = len(['grantnarrativeformatpackage', 'projectsummary', 'budgetnarrative', 'funderformatcompliance', 'appendixinternalexclusions'])\n<replay>/tests/test_outputs.py:291: in test_word_format_structure_and_public_boundary\n    _assert_heading_sequence(doc)\n<replay>/tests/test_outputs.py:244: in _assert_heading_sequence\n    assert pos == len(expected), f\"Missing or out-of-order required headings: {_headings(doc)!r}\"\nE   AssertionError: Missing or out-of-order required headings: ['Foundation Grant Narrative', 'Budget Narrative', 'P-01 — Community Clinic Staffing', 'P-02 — Mobile Health Van', 'P-03 — Evaluation Partner', 'Budget Summary', 'Formatting Exception']\nE   assert 0 == 5\nE    +  where 5 = len(['grantnarrativeformatpackage', 'projectsummary', 'budgetnarrative', 'funderformatcompliance', 'appendixinternalexclusions'])"
+    },
+    {
+      "name": "test_workbook_format_controls",
+      "verdict": "fail",
+      "detail": "AssertionError: Missing sheet: Budget Summary\nassert 'Budget Summary' in ['Budget', 'Rules']\n +  where ['Budget', 'Rules'] = <openpyxl.workbook.workbook.Workbook object at 0x10d299510>.sheetnames\n<replay>/tests/test_outputs.py:305: in test_workbook_format_controls\n    assert sheet in wb.sheetnames, f'Missing sheet: {sheet}'\nE   AssertionError: Missing sheet: Budget Summary\nE   assert 'Budget Summary' in ['Budget', 'Rules']\nE    +  where ['Budget', 'Rules'] = <openpyxl.workbook.workbook.Workbook object at 0x10d299510>.sheetnames"
+    },
+    {
+      "name": "test_cross_output_public_budget_lines",
+      "verdict": "fail",
+      "detail": "AssertionError: Missing sheet: Budget Summary; actual=['Budget', 'Rules']\nassert 'Budget Summary' in ['Budget', 'Rules']\n +  where ['Budget', 'Rules'] = <openpyxl.workbook.workbook.Workbook object at 0x10bfeaa50>.sheetnames\n<replay>/tests/test_outputs.py:348: in test_cross_output_public_budget_lines\n    assert 'Budget Summary' in wb.sheetnames, f\"Missing sheet: Budget Summary; actual={wb.sheetnames!r}\"\nE   AssertionError: Missing sheet: Budget Summary; actual=['Budget', 'Rules']\nE   assert 'Budget Summary' in ['Budget', 'Rules']\nE    +  where ['Budget', 'Rules'] = <openpyxl.workbook.workbook.Workbook object at 0x10bfeaa50>.sheetnames"
+    }
+  ],
+  "native_assertion_bundle": true,
+  "detail": "原版验证器 4 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+}

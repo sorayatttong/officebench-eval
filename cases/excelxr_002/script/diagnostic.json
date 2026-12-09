@@ -1,0 +1,18 @@
+{
+  "id": "excelxr_002",
+  "group": "docops",
+  "scene": "数据分析",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/excelxr_002_submittal_log_revision_and_late_days_seed.xlsx": "c5c46c404fbad0c3b413ebe56d05c829a9d2f7b69b1691e042022b7eb125b118"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 0,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 3.902
+}

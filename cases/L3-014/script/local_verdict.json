@@ -1,0 +1,43 @@
+{
+  "status": "fail",
+  "log": ".FF....                                                                  [100%]\n=================================== FAILURES ===================================\n_____________ test_sheets_order_tabs_and_private_material_removed ______________\n<replay>/tests/test_outputs.py:240: in test_sheets_order_tabs_and_private_material_removed\n    assert not hits, f\"Forbidden phrases still present: {hits}\"\nE   AssertionError: Forbidden phrases still present: ['applicant name']\nE   assert not ['applicant name']\n__________________ test_public_tables_and_dashboard_formulas ___________________\n<replay>/tests/test_outputs.py:249: in test_public_tables_and_dashboard_formulas\n    assert_publication_controls(wb[\"Publication Controls\"])\n<replay>/tests/test_outputs.py:213: in assert_publication_controls\n    assert normalize_text(term) in text, f\"Publication Controls missing corrected fact {term}\"\nE   AssertionError: Publication Controls missing corrected fact North Fork\nE   assert 'north fork' in 'control value release status public release release version 1.0 release basis corrected public eligibility register u...gibility register 2e75b6 a2 no county rollup 548235 a2 no appeal queue c55a11 a2 no publication controls 7f7f7f a2 yes'\nE    +  where 'north fork' = normalize_text('North Fork')\n- generated xml file: <replay>/result.xml -\n=========================== short test summary info ============================\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_sheets_order_tabs_and_private_material_removed\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_public_tables_and_dashboard_formulas\n2 failed, 5 passed in 2.36s\n",
+  "checks": [
+    {
+      "name": "test_output_exists_and_is_xlsx",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_sheets_order_tabs_and_private_material_removed",
+      "verdict": "fail",
+      "detail": "AssertionError: Forbidden phrases still present: ['applicant name']\nassert not ['applicant name']\n<replay>/tests/test_outputs.py:240: in test_sheets_order_tabs_and_private_material_removed\n    assert not hits, f\"Forbidden phrases still present: {hits}\"\nE   AssertionError: Forbidden phrases still present: ['applicant name']\nE   assert not ['applicant name']"
+    },
+    {
+      "name": "test_public_tables_and_dashboard_formulas",
+      "verdict": "fail",
+      "detail": "AssertionError: Publication Controls missing corrected fact North Fork\nassert 'north fork' in 'control value release status public release release version 1.0 release basis corrected public eligibility register u...gibility register 2e75b6 a2 no county rollup 548235 a2 no appeal queue c55a11 a2 no publication controls 7f7f7f a2 yes'\n +  where 'north fork' = normalize_text('North Fork')\n<replay>/tests/test_outputs.py:249: in test_public_tables_and_dashboard_formulas\n    assert_publication_controls(wb[\"Publication Controls\"])\n<replay>/tests/test_outputs.py:213: in assert_publication_controls\n    assert normalize_text(term) in text, f\"Publication Controls missing corrected fact {term}\"\nE   AssertionError: Publication Controls missing corrected fact North Fork\nE   assert 'north fork' in 'control value release status public release release version 1.0 release basis corrected public eligibility register u...gibility register 2e75b6 a2 no county rollup 548235 a2 no appeal queue c55a11 a2 no publication controls 7f7f7f a2 yes'\nE    +  where 'north fork' = normalize_text('North Fork')"
+    },
+    {
+      "name": "test_excel_tables_formats_freeze_and_conditional_formatting",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_dashboard_chart_references_county_rollup",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_protection_applied",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_source_artifact_was_not_modified",
+      "verdict": "pass",
+      "detail": ""
+    }
+  ],
+  "native_assertion_bundle": true,
+  "detail": "原版验证器 7 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+}

@@ -1,0 +1,26 @@
+{
+  "case": "WS-386",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "items": [
+    {
+      "id": "WS-386-J05",
+      "verdict": "pass",
+      "location": "决策确认表.xlsx：「决策确认表」A4:Q10、「风险登记」A4:L7、「数字复核」A4:G18、「不可验证清单」A4:F9、「元数据一致性」A4:D8及「说明与来源」A4:E11；对照原始文件D1_上午场_转写稿.txt、D2_下午场_转写稿.txt、会议录音元数据.json及四份业务表",
+      "reason": "题面要求每项结论标来源，本评分点要求决策确认表中的结论溯源到具体原始文件名。工作簿在「说明与来源」A5:E11将S1—S7逐一对应到D1_上午场_转写稿.txt、D2_下午场_转写稿.txt、会议录音元数据.json、DAU行为日志_2025Q4-2026Q1.xlsx、NPS问卷数据_2026-02.xlsx、企业客户CRM_2026Q1.xlsx、竞品监控周报_W01-W12.xlsx，并说明用途。主表第5—10行对DEC-01—06均在H列给出S1/S2/S3的具体行号或JSON路径，M列再以S4—S7标明旁证；风险登记第5—7行、数字复核第5—18行、不可验证清单第5—9行及元数据一致性第5—8行同样以来源编号加工作表、行号、时间戳或JSON路径定位，可经来源索引回溯到具体原始文件。对无原文的DEC-02—05及未挂载资料也明确标为待补或不可验证，而非伪造来源，故满足该评分点。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 390,
+    "prompt_tokens": 55260,
+    "total_tokens": 55650,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "elapsed_seconds": 20.029,
+  "attempts": []
+}

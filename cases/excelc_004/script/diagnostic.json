@@ -1,0 +1,18 @@
+{
+  "id": "excelc_004",
+  "group": "docops",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/excelc_004_outline_and_print_ready_program_plan_seed.xlsx": "7b29076cbd5b6592d4e59528ddf868c927841b29e01365764faba512b249eb94"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 1,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 4.065
+}

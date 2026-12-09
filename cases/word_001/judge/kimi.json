@@ -1,0 +1,28 @@
+{
+  "case": "word_001",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718292492a5cf16cfa3c4ebff37e7c43914719d1ad44a1f",
+  "submission_sha256": "a5509a262632c58fd7c78c97a333038904577043176c80346248c93c830ce858",
+  "elapsed_seconds": 10.674,
+  "usage": {
+    "completion_tokens": 228,
+    "prompt_tokens": 3442,
+    "total_tokens": 3670,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "word_001-R01",
+      "verdict": "evidence_error",
+      "location": "交付件 /root/submission/word_001_engineering_report_toc_hierarchy_seed.docx：目录第12–24行、正文标题第26–54行；对照原始材料同名文件第12–54行。",
+      "reason": "文本证据可确认第2节下的小节已由“c. Isolation logic”改为“a. Isolation logic”（正文第41行），对应手工目录项也已同步修改（第19行），且正文“B.Retrofit Scope”已修为“B. Retrofit Scope”（第46行）。但原题还要求修复标题层级，使文档采用一致的多级标题结构；现有提取内容只有逐行文本，没有各段落的样式、真实大纲级别或多级列表层级信息，无法判断“A./I./1./a.”及“B./I./II.”等标题是否已形成一致的实际层级。因此缺少交付件各标题段落的样式与大纲层级证据，不能判定整项通过。"
+    }
+  ]
+}

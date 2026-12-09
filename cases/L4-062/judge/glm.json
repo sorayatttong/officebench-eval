@@ -1,0 +1,28 @@
+{
+  "case": "L4-062",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967184253310114e034f883ccf13d4281913e83891ef76a6d",
+  "submission_sha256": "1a5c7a05c1a728f2ca912ea5f9969e3ab293c53e2622d9eba8917e95b0562752",
+  "elapsed_seconds": 6.346,
+  "usage": {
+    "completion_tokens": 348,
+    "prompt_tokens": 16360,
+    "total_tokens": 16708,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 99
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L4-062-R01",
+      "verdict": "fail",
+      "location": "/root/submission/docops_v2_l4_062_pptx_xlsx_theater_foh_rebrand_accessibility_signage_deck.pptx 与 /root/submission/docops_v2_l4_062_pptx_xlsx_theater_foh_rebrand_accessibility_source_trace.xlsx",
+      "reason": "内容层面基本达标：七页牌示采用 102A43/F2C94C/F7F1E1 配色（各页显式RGB统计），第2页表11含完整场次时间表，第3-6页覆盖无障碍入口、服务、演出提示与最终公告，工作簿含公式（Deck Trace!L4、Source Inventory!D5、QA Checks 各行）、隐藏 Private Notes 表记录 VIP/人手/酒店等私有内容且未出现在牌示中。但题面明确要求输出文件名为 aurora_foh_signage_deck.pptx 和 foh_signage_source_trace.xlsx，交付文件名与要求不符（使用了 docops_v2_... 前缀命名），属于未按题面指定名称交付。"
+    }
+  ]
+}

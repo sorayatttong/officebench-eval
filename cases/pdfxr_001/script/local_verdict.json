@@ -1,0 +1,5 @@
+{
+  "status": "fail",
+  "log": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/var/folders/3y/8chyvg8x3jb80qq5nmc2tgwh0000gn/T/officebench-docops-v1erl4o7/test_outputs.py\", line 386, in test_semantic_verifier\n    verify_pdf()\n  File \"/var/folders/3y/8chyvg8x3jb80qq5nmc2tgwh0000gn/T/officebench-docops-v1erl4o7/test_outputs.py\", line 351, in verify_pdf\n    assert titles == EXPECT['page_titles_order'], f'Unexpected page order: {titles!r}'\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Unexpected page order: ['Cover', 'Public Minutes', 'Public Agenda', 'Finance Appendix']\n",
+  "native_assertion_bundle": true
+}

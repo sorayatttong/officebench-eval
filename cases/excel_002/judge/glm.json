@@ -1,0 +1,28 @@
+{
+  "case": "excel_002",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967184553317b192e47e1b94fbcbdac870031f0f19d6a116e",
+  "submission_sha256": "1bd90239d76e6768d587e0596c55245e85522528e805c739d347d0b16e26d2fd",
+  "elapsed_seconds": 6.215,
+  "usage": {
+    "completion_tokens": 323,
+    "prompt_tokens": 2156,
+    "total_tokens": 2479,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 122
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "excel_002-R01",
+      "verdict": "pass",
+      "location": "Selector!B4",
+      "reason": "交付件在 Selector!B4 写入公式：用 MATCH($B$1,'Monthly Data'!$B:$B,0) 定位年份行（2025→第5行），用 MATCH($B$2, INDEX('Monthly Data'!$A:$AA,...,0),0) 定位产品列（Gamma→P列），再以 OFFSET 取该产品6个月区间（P6:U6），用 LOOKUP(2,1/(区间<>\"\"),区间) 返回最后一个非空值。按数据 P6=13、R6=15、T6=18，结果为18，符合“返回所选年份与产品最后非空月值”的要求；仅修改了 Selector 结果单元格，Monthly Data 数据与原文件一致，输出路径与格式（.xlsx）符合要求。"
+    }
+  ]
+}

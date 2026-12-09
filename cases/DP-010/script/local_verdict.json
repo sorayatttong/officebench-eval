@@ -1,0 +1,663 @@
+{
+  "rule_score": 0.8702,
+  "passed_count": 114,
+  "total_count": 131,
+  "checks": [
+    {
+      "name": "test_atomic_check[000_output_file.exists]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[001_output_file.valid_json]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[002_top_level.metadata.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[003_top_level.projects.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[004_top_level.unmatched_files.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[005_top_level.summary.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[006_metadata.case_id]",
+      "passed": false,
+      "detail": "AssertionError: actual='2026年5月工程质量安全抽查', expected='case_inspection_notice_provenance_032'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1026e00c0>('passed')\n +    where <built-in method get of dict object at 0x1026e00c0> = {'category': 'metadata', 'detail': \"actual='2026年5月工程质量安全抽查', expected='case_inspection_notice_provenance_032'\", 'name': 'metadata.case_id', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[007_metadata.as_of_date]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[008_metadata.source_root]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[009_metadata.source_files_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[010_metadata.output_path]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[011_metadata.resolution_rules.contains.formal recheck]",
+      "passed": false,
+      "detail": "AssertionError: token='formal recheck', actual='项目范围以 input/inspection_register.md 台账为准，仅 PRJ-A17、PRJ-B24、PRJ-C31 三个项目进入 projects；未列入台账的项目文件只记入 unmatched_files。\\nformal 目录下的正式复查意见书若明确引用某份正式整改通知书（关联整改通知书字段），则由该复查意见书决定项目的最新状态与复查结论。\\n处罚金额与整改期限沿用被引用的正式整改通知书原值，除非复查意见书在“维持事项”中显式改写；本次三份文书均未改写。\\n无正式复查意见书的项目，以 formal 下最新正式整改通知书为有效来源，状态记为限期整改中、等待复查。\\narchive 下的归档旧件、草稿、历史问题一律不覆盖更新的正式通知或正式复查意见，即使其日期、金额、状态更易读取。\\nsupplement 下的补充说明仅作冲突解释材料，未被正式复查意见书明确引用采纳的，不改变复查结论、处罚金额或整改期限。\\n金额统一规范为 ¥X,XXX.00（不予罚款为 ¥0.00）；期限统一规范为 ISO 日期 YYYY-MM-DD，剥离“18:00”等时刻信息并转换中文、斜杠、点分日期。\\neffective_source_file 与 superseded_source_files 均保留相对 input 根目录的完整相对路径，便于回溯层级与来源。'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1026da8c0>('passed')\n +    where <built-in method get of dict object at 0x1026da8c0> = {'category': 'metadata', 'detail': \"token='formal recheck', actual='项目范围以 input/inspection_register.md 台账为准，仅 PRJ-A17、PRJ-B24、PRJ-C31 三个项目进入 projects；未列入台账的项目文件只记入 unmatched_files。\\\\nformal 目录下的正式复查意见书若明确引用某份正式整改通知书（关联整改通知书字段），则由该复查意见书决定项目的最新状态与复查结论。\\\\n处罚金额与整改期限沿用被引用的正式整改通知书原值，除非复查意见书在“维持事项”中显式改写；本次三份文书均未改写。\\\\n无正式复查意见书的项目，以 formal 下最新正式整改通知书为有效来源，状态记为限期整改中、等待复查。\\\\narchive 下的归档旧件、草稿、历史问题一律不覆盖更新的正式通知或正式复查意见，即使其日期、金额、状态更易读取。\\\\nsupplement 下的补充说明仅作冲突解释材料，未被正式复查意见书明确引用采纳的，不改变复查结论、处罚金额或整改期限。\\\\n金额统一规范为 ¥X,XXX.00（不予罚款为 ¥0.00）；期限统一规范为 ISO 日期 YYYY-MM-DD，剥离“18:00”等时刻信息并转换中文、斜杠、点分日期。\\\\neffective_source_file 与 superseded_source_files 均保留相对 input 根目录的完整相对路径，便于回溯层级与来源。'\", 'name': 'metadata.resolution_rules.contains.formal recheck', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[012_metadata.resolution_rules.contains.archived]",
+      "passed": false,
+      "detail": "AssertionError: token='archived', actual='项目范围以 input/inspection_register.md 台账为准，仅 PRJ-A17、PRJ-B24、PRJ-C31 三个项目进入 projects；未列入台账的项目文件只记入 unmatched_files。\\nformal 目录下的正式复查意见书若明确引用某份正式整改通知书（关联整改通知书字段），则由该复查意见书决定项目的最新状态与复查结论。\\n处罚金额与整改期限沿用被引用的正式整改通知书原值，除非复查意见书在“维持事项”中显式改写；本次三份文书均未改写。\\n无正式复查意见书的项目，以 formal 下最新正式整改通知书为有效来源，状态记为限期整改中、等待复查。\\narchive 下的归档旧件、草稿、历史问题一律不覆盖更新的正式通知或正式复查意见，即使其日期、金额、状态更易读取。\\nsupplement 下的补充说明仅作冲突解释材料，未被正式复查意见书明确引用采纳的，不改变复查结论、处罚金额或整改期限。\\n金额统一规范为 ¥X,XXX.00（不予罚款为 ¥0.00）；期限统一规范为 ISO 日期 YYYY-MM-DD，剥离“18:00”等时刻信息并转换中文、斜杠、点分日期。\\neffective_source_file 与 superseded_source_files 均保留相对 input 根目录的完整相对路径，便于回溯层级与来源。'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1026db800>('passed')\n +    where <built-in method get of dict object at 0x1026db800> = {'category': 'metadata', 'detail': \"token='archived', actual='项目范围以 input/inspection_register.md 台账为准，仅 PRJ-A17、PRJ-B24、PRJ-C31 三个项目进入 projects；未列入台账的项目文件只记入 unmatched_files。\\\\nformal 目录下的正式复查意见书若明确引用某份正式整改通知书（关联整改通知书字段），则由该复查意见书决定项目的最新状态与复查结论。\\\\n处罚金额与整改期限沿用被引用的正式整改通知书原值，除非复查意见书在“维持事项”中显式改写；本次三份文书均未改写。\\\\n无正式复查意见书的项目，以 formal 下最新正式整改通知书为有效来源，状态记为限期整改中、等待复查。\\\\narchive 下的归档旧件、草稿、历史问题一律不覆盖更新的正式通知或正式复查意见，即使其日期、金额、状态更易读取。\\\\nsupplement 下的补充说明仅作冲突解释材料，未被正式复查意见书明确引用采纳的，不改变复查结论、处罚金额或整改期限。\\\\n金额统一规范为 ¥X,XXX.00（不予罚款为 ¥0.00）；期限统一规范为 ISO 日期 YYYY-MM-DD，剥离“18:00”等时刻信息并转换中文、斜杠、点分日期。\\\\neffective_source_file 与 superseded_source_files 均保留相对 input 根目录的完整相对路径，便于回溯层级与来源。'\", 'name': 'metadata.resolution_rules.contains.archived', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[013_metadata.resolution_rules.contains.supplementary]",
+      "passed": false,
+      "detail": "AssertionError: token='supplementary', actual='项目范围以 input/inspection_register.md 台账为准，仅 PRJ-A17、PRJ-B24、PRJ-C31 三个项目进入 projects；未列入台账的项目文件只记入 unmatched_files。\\nformal 目录下的正式复查意见书若明确引用某份正式整改通知书（关联整改通知书字段），则由该复查意见书决定项目的最新状态与复查结论。\\n处罚金额与整改期限沿用被引用的正式整改通知书原值，除非复查意见书在“维持事项”中显式改写；本次三份文书均未改写。\\n无正式复查意见书的项目，以 formal 下最新正式整改通知书为有效来源，状态记为限期整改中、等待复查。\\narchive 下的归档旧件、草稿、历史问题一律不覆盖更新的正式通知或正式复查意见，即使其日期、金额、状态更易读取。\\nsupplement 下的补充说明仅作冲突解释材料，未被正式复查意见书明确引用采纳的，不改变复查结论、处罚金额或整改期限。\\n金额统一规范为 ¥X,XXX.00（不予罚款为 ¥0.00）；期限统一规范为 ISO 日期 YYYY-MM-DD，剥离“18:00”等时刻信息并转换中文、斜杠、点分日期。\\neffective_source_file 与 superseded_source_files 均保留相对 input 根目录的完整相对路径，便于回溯层级与来源。'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1026db100>('passed')\n +    where <built-in method get of dict object at 0x1026db100> = {'category': 'metadata', 'detail': \"token='supplementary', actual='项目范围以 input/inspection_register.md 台账为准，仅 PRJ-A17、PRJ-B24、PRJ-C31 三个项目进入 projects；未列入台账的项目文件只记入 unmatched_files。\\\\nformal 目录下的正式复查意见书若明确引用某份正式整改通知书（关联整改通知书字段），则由该复查意见书决定项目的最新状态与复查结论。\\\\n处罚金额与整改期限沿用被引用的正式整改通知书原值，除非复查意见书在“维持事项”中显式改写；本次三份文书均未改写。\\\\n无正式复查意见书的项目，以 formal 下最新正式整改通知书为有效来源，状态记为限期整改中、等待复查。\\\\narchive 下的归档旧件、草稿、历史问题一律不覆盖更新的正式通知或正式复查意见，即使其日期、金额、状态更易读取。\\\\nsupplement 下的补充说明仅作冲突解释材料，未被正式复查意见书明确引用采纳的，不改变复查结论、处罚金额或整改期限。\\\\n金额统一规范为 ¥X,XXX.00（不予罚款为 ¥0.00）；期限统一规范为 ISO 日期 YYYY-MM-DD，剥离“18:00”等时刻信息并转换中文、斜杠、点分日期。\\\\neffective_source_file 与 superseded_source_files 均保留相对 input 根目录的完整相对路径，便于回溯层级与来源。'\", 'name': 'metadata.resolution_rules.contains.supplementary', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[014_metadata.resolution_rules.contains.formal rectification]",
+      "passed": false,
+      "detail": "AssertionError: token='formal rectification', actual='项目范围以 input/inspection_register.md 台账为准，仅 PRJ-A17、PRJ-B24、PRJ-C31 三个项目进入 projects；未列入台账的项目文件只记入 unmatched_files。\\nformal 目录下的正式复查意见书若明确引用某份正式整改通知书（关联整改通知书字段），则由该复查意见书决定项目的最新状态与复查结论。\\n处罚金额与整改期限沿用被引用的正式整改通知书原值，除非复查意见书在“维持事项”中显式改写；本次三份文书均未改写。\\n无正式复查意见书的项目，以 formal 下最新正式整改通知书为有效来源，状态记为限期整改中、等待复查。\\narchive 下的归档旧件、草稿、历史问题一律不覆盖更新的正式通知或正式复查意见，即使其日期、金额、状态更易读取。\\nsupplement 下的补充说明仅作冲突解释材料，未被正式复查意见书明确引用采纳的，不改变复查结论、处罚金额或整改期限。\\n金额统一规范为 ¥X,XXX.00（不予罚款为 ¥0.00）；期限统一规范为 ISO 日期 YYYY-MM-DD，剥离“18:00”等时刻信息并转换中文、斜杠、点分日期。\\neffective_source_file 与 superseded_source_files 均保留相对 input 根目录的完整相对路径，便于回溯层级与来源。'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1026db7c0>('passed')\n +    where <built-in method get of dict object at 0x1026db7c0> = {'category': 'metadata', 'detail': \"token='formal rectification', actual='项目范围以 input/inspection_register.md 台账为准，仅 PRJ-A17、PRJ-B24、PRJ-C31 三个项目进入 projects；未列入台账的项目文件只记入 unmatched_files。\\\\nformal 目录下的正式复查意见书若明确引用某份正式整改通知书（关联整改通知书字段），则由该复查意见书决定项目的最新状态与复查结论。\\\\n处罚金额与整改期限沿用被引用的正式整改通知书原值，除非复查意见书在“维持事项”中显式改写；本次三份文书均未改写。\\\\n无正式复查意见书的项目，以 formal 下最新正式整改通知书为有效来源，状态记为限期整改中、等待复查。\\\\narchive 下的归档旧件、草稿、历史问题一律不覆盖更新的正式通知或正式复查意见，即使其日期、金额、状态更易读取。\\\\nsupplement 下的补充说明仅作冲突解释材料，未被正式复查意见书明确引用采纳的，不改变复查结论、处罚金额或整改期限。\\\\n金额统一规范为 ¥X,XXX.00（不予罚款为 ¥0.00）；期限统一规范为 ISO 日期 YYYY-MM-DD，剥离“18:00”等时刻信息并转换中文、斜杠、点分日期。\\\\neffective_source_file 与 superseded_source_files 均保留相对 input 根目录的完整相对路径，便于回溯层级与来源。'\", 'name': 'metadata.resolution_rules.contains.formal rectification', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[015_metadata.resolution_rules.count]",
+      "passed": false,
+      "detail": "AssertionError: actual=8, expected=4\nassert False is True\n +  where False = <built-in method get of dict object at 0x100c633c0>('passed')\n +    where <built-in method get of dict object at 0x100c633c0> = {'category': 'metadata', 'detail': 'actual=8, expected=4', 'name': 'metadata.resolution_rules.count', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[016_projects.count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[017_projects.ids_exact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[018_project.PRJ-A17.project_id.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[019_project.PRJ-A17.\\u9879\\u76ee\\u540d\\u79f0.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[020_project.PRJ-A17.\\u5efa\\u8bbe\\u5355\\u4f4d.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[021_project.PRJ-A17.\\u65bd\\u5de5\\u5355\\u4f4d.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[022_project.PRJ-A17.\\u8fdd\\u89c4\\u7c7b\\u578b.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[023_project.PRJ-A17.\\u5904\\u7f5a\\u91d1\\u989d.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[024_project.PRJ-A17.\\u6574\\u6539\\u671f\\u9650.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[025_project.PRJ-A17.\\u6700\\u65b0\\u72b6\\u6001.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[026_project.PRJ-A17.\\u590d\\u67e5\\u7ed3\\u8bba.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[027_project.PRJ-A17.effective_source_file.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[028_project.PRJ-A17.superseded_source_files.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[029_project.PRJ-A17.conflict_notes.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[030_project.PRJ-A17.\\u9879\\u76ee\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[031_project.PRJ-A17.\\u5efa\\u8bbe\\u5355\\u4f4d]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[032_project.PRJ-A17.\\u65bd\\u5de5\\u5355\\u4f4d]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[033_project.PRJ-A17.\\u8fdd\\u89c4\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[034_project.PRJ-A17.\\u6700\\u65b0\\u72b6\\u6001]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[035_project.PRJ-A17.\\u590d\\u67e5\\u7ed3\\u8bba]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[036_project.PRJ-A17.effective_source_file]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[037_project.PRJ-A17.amount.normalized_text]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[038_project.PRJ-A17.amount.numeric_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[039_project.PRJ-A17.deadline.iso]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[040_project.PRJ-A17.deadline.text]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[041_project.PRJ-A17.superseded_source_files.count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[042_project.PRJ-A17.superseded_source_files.contains.2026-05-21_rectification_notice_RN-2026-077_draft.md]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[043_project.PRJ-A17.superseded_source_files.contains.rectification_notice_RN-2026-077.md]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[044_project.PRJ-A17.superseded_source_files.contains.site_note_SN-2026-077A.md]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[045_project.PRJ-A17.effective_source_not_archive_or_supplement]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[046_project.PRJ-A17.conflict_notes.count]",
+      "passed": false,
+      "detail": "AssertionError: actual=0, expected=3\nassert False is True\n +  where False = <built-in method get of dict object at 0x1026d9740>('passed')\n +    where <built-in method get of dict object at 0x1026d9740> = {'category': 'conflict_resolution', 'detail': 'actual=0, expected=3', 'name': 'project.PRJ-A17.conflict_notes.count', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[047_project.PRJ-A17.conflict_notes.contains.\\u5f52\\u6863\\u8349\\u7a3f]",
+      "passed": false,
+      "detail": "AssertionError: token='归档草稿', actual='正式复查意见书 RO-2026-041（2026-06-07）明确引用 RN-2026-077，按优先级 2 由其决定最新状态与复查结论，正式通知 RN-2026-077 的状态判定作用被其取代。金额冲突：archive 草稿写 12,000 元，正式通知签发版为 18,000 元，草稿未签发且已被 2026-05-29 正式版替代，采信 ¥18,000.00。期限冲突：supplement SN-2026-077A 拟延至 2026-06-10，但该说明自述未取得监督站延期确认、也未被任何正式复查意见引用，按优先级 5 不生效，仍采信正式通知的 2026年6月6日 18:00 → 2026-06-06；复查意见书“维持事项”亦再次确认沿用 2026-06-06，时间部分按规范化规则剥离。'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1026e0680>('passed')\n +    where <built-in method get of dict object at 0x1026e0680> = {'category': 'conflict_resolution', 'detail': \"token='归档草稿', actual='正式复查意见书 RO-2026-041（2026-06-07）明确引用 RN-2026-077，按优先级 2 由其决定最新状态与复查结论，正式通知 RN-2026-077 的状态判定作用被其取代。金额冲突：archive 草稿写 12,000 元，正式通知签发版为 18,000 元，草稿未签发且已被 2026-05-29 正式版替代，采信 ¥18,000.00。期限冲突：supplement SN-2026-077A 拟延至 2026-06-10，但该说明自述未取得监督站延期确认、也未被任何正式复查意见引用，按优先级 5 不生效，仍采信正式通知的 2026年6月6日 18:00 → 2026-06-06；复查意见书“维持事项”亦再次确认沿用 2026-06-06，时间部分按规范化规则剥离。'\", 'name': 'project.PRJ-A17.conflict_notes.contains.归档草稿', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[048_project.PRJ-A17.conflict_notes.contains.18000]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[049_project.PRJ-A17.conflict_notes.contains.2026-06-10]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[050_project.PRJ-A17.conflict_notes.contains.\\u672a\\u88ab\\u590d\\u67e5\\u610f\\u89c1]",
+      "passed": false,
+      "detail": "AssertionError: token='未被复查意见', actual='正式复查意见书 RO-2026-041（2026-06-07）明确引用 RN-2026-077，按优先级 2 由其决定最新状态与复查结论，正式通知 RN-2026-077 的状态判定作用被其取代。金额冲突：archive 草稿写 12,000 元，正式通知签发版为 18,000 元，草稿未签发且已被 2026-05-29 正式版替代，采信 ¥18,000.00。期限冲突：supplement SN-2026-077A 拟延至 2026-06-10，但该说明自述未取得监督站延期确认、也未被任何正式复查意见引用，按优先级 5 不生效，仍采信正式通知的 2026年6月6日 18:00 → 2026-06-06；复查意见书“维持事项”亦再次确认沿用 2026-06-06，时间部分按规范化规则剥离。'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1026e0740>('passed')\n +    where <built-in method get of dict object at 0x1026e0740> = {'category': 'conflict_resolution', 'detail': \"token='未被复查意见', actual='正式复查意见书 RO-2026-041（2026-06-07）明确引用 RN-2026-077，按优先级 2 由其决定最新状态与复查结论，正式通知 RN-2026-077 的状态判定作用被其取代。金额冲突：archive 草稿写 12,000 元，正式通知签发版为 18,000 元，草稿未签发且已被 2026-05-29 正式版替代，采信 ¥18,000.00。期限冲突：supplement SN-2026-077A 拟延至 2026-06-10，但该说明自述未取得监督站延期确认、也未被任何正式复查意见引用，按优先级 5 不生效，仍采信正式通知的 2026年6月6日 18:00 → 2026-06-06；复查意见书“维持事项”亦再次确认沿用 2026-06-06，时间部分按规范化规则剥离。'\", 'name': 'project.PRJ-A17.conflict_notes.contains.未被复查意见', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[051_project.PRJ-A17.conflict_notes.contains.RO-2026-041]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[052_project.PRJ-B24.project_id.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[053_project.PRJ-B24.\\u9879\\u76ee\\u540d\\u79f0.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[054_project.PRJ-B24.\\u5efa\\u8bbe\\u5355\\u4f4d.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[055_project.PRJ-B24.\\u65bd\\u5de5\\u5355\\u4f4d.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[056_project.PRJ-B24.\\u8fdd\\u89c4\\u7c7b\\u578b.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[057_project.PRJ-B24.\\u5904\\u7f5a\\u91d1\\u989d.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[058_project.PRJ-B24.\\u6574\\u6539\\u671f\\u9650.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[059_project.PRJ-B24.\\u6700\\u65b0\\u72b6\\u6001.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[060_project.PRJ-B24.\\u590d\\u67e5\\u7ed3\\u8bba.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[061_project.PRJ-B24.effective_source_file.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[062_project.PRJ-B24.superseded_source_files.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[063_project.PRJ-B24.conflict_notes.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[064_project.PRJ-B24.\\u9879\\u76ee\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[065_project.PRJ-B24.\\u5efa\\u8bbe\\u5355\\u4f4d]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[066_project.PRJ-B24.\\u65bd\\u5de5\\u5355\\u4f4d]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[067_project.PRJ-B24.\\u8fdd\\u89c4\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[068_project.PRJ-B24.\\u6700\\u65b0\\u72b6\\u6001]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[069_project.PRJ-B24.\\u590d\\u67e5\\u7ed3\\u8bba]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[070_project.PRJ-B24.effective_source_file]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[071_project.PRJ-B24.amount.normalized_text]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[072_project.PRJ-B24.amount.numeric_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[073_project.PRJ-B24.deadline.iso]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[074_project.PRJ-B24.deadline.text]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[075_project.PRJ-B24.superseded_source_files.count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[076_project.PRJ-B24.superseded_source_files.contains.2026-05-18_recheck_opinion_RO-2026-049_archived.md]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[077_project.PRJ-B24.superseded_source_files.contains.rectification_notice_RN-2026-083.md]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[078_project.PRJ-B24.superseded_source_files.contains.payment_note_SN-2026-083B.md]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[079_project.PRJ-B24.effective_source_not_archive_or_supplement]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[080_project.PRJ-B24.conflict_notes.count]",
+      "passed": false,
+      "detail": "AssertionError: actual=0, expected=3\nassert False is True\n +  where False = <built-in method get of dict object at 0x1026cc640>('passed')\n +    where <built-in method get of dict object at 0x1026cc640> = {'category': 'conflict_resolution', 'detail': 'actual=0, expected=3', 'name': 'project.PRJ-B24.conflict_notes.count', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[081_project.PRJ-B24.conflict_notes.contains.\\u5f52\\u6863]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[082_project.PRJ-B24.conflict_notes.contains.RO-2026-049]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[083_project.PRJ-B24.conflict_notes.contains.RO-2026-052]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[084_project.PRJ-B24.conflict_notes.contains.\\u8865\\u5145\\u8bf4\\u660e]",
+      "passed": false,
+      "detail": "AssertionError: token='补充说明', actual='正式复查意见书 RO-2026-052（2026-06-13）明确引用 RN-2026-083，按优先级 2 决定最新状态为“复查不合格，继续整改”，正式通知 RN-2026-083 的状态判定作用被其取代。看似更“有利”的归档复查 RO-2026-049（2026-05-18，结论合格、9,000 元、期限 2026-05-16）针对的是另一份通知 RN-2026-071 的 5 月上旬旧问题，与本项目本次整改事项不同源，且位于 archive，按优先级 4 不得覆盖，金额与期限均不采信。金额冲突：supplement SN-2026-083B 建议暂按 15,000 元预缴，但该说明自述不改变处罚决定金额、不改变整改期限，亦未被正式复查意见书引用采纳，按优先级 5 不生效，仍采信 RN-2026-083 的 ¥26,500.00。期限 2026/06/12 已规范为 2026-06-12，与复查意见书维持事项一致。'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1026cc800>('passed')\n +    where <built-in method get of dict object at 0x1026cc800> = {'category': 'conflict_resolution', 'detail': \"token='补充说明', actual='正式复查意见书 RO-2026-052（2026-06-13）明确引用 RN-2026-083，按优先级 2 决定最新状态为“复查不合格，继续整改”，正式通知 RN-2026-083 的状态判定作用被其取代。看似更“有利”的归档复查 RO-2026-049（2026-05-18，结论合格、9,000 元、期限 2026-05-16）针对的是另一份通知 RN-2026-071 的 5 月上旬旧问题，与本项目本次整改事项不同源，且位于 archive，按优先级 4 不得覆盖，金额与期限均不采信。金额冲突：supplement SN-2026-083B 建议暂按 15,000 元预缴，但该说明自述不改变处罚决定金额、不改变整改期限，亦未被正式复查意见书引用采纳，按优先级 5 不生效，仍采信 RN-2026-083 的 ¥26,500.00。期限 2026/06/12 已规范为 2026-06-12，与复查意见书维持事项一致。'\", 'name': 'project.PRJ-B24.conflict_notes.contains.补充说明', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[085_project.PRJ-B24.conflict_notes.contains.26500]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[086_project.PRJ-C31.project_id.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[087_project.PRJ-C31.\\u9879\\u76ee\\u540d\\u79f0.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[088_project.PRJ-C31.\\u5efa\\u8bbe\\u5355\\u4f4d.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[089_project.PRJ-C31.\\u65bd\\u5de5\\u5355\\u4f4d.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[090_project.PRJ-C31.\\u8fdd\\u89c4\\u7c7b\\u578b.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[091_project.PRJ-C31.\\u5904\\u7f5a\\u91d1\\u989d.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[092_project.PRJ-C31.\\u6574\\u6539\\u671f\\u9650.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[093_project.PRJ-C31.\\u6700\\u65b0\\u72b6\\u6001.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[094_project.PRJ-C31.\\u590d\\u67e5\\u7ed3\\u8bba.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[095_project.PRJ-C31.effective_source_file.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[096_project.PRJ-C31.superseded_source_files.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[097_project.PRJ-C31.conflict_notes.present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[098_project.PRJ-C31.\\u9879\\u76ee\\u540d\\u79f0]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[099_project.PRJ-C31.\\u5efa\\u8bbe\\u5355\\u4f4d]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[100_project.PRJ-C31.\\u65bd\\u5de5\\u5355\\u4f4d]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[101_project.PRJ-C31.\\u8fdd\\u89c4\\u7c7b\\u578b]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[102_project.PRJ-C31.\\u6700\\u65b0\\u72b6\\u6001]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[103_project.PRJ-C31.\\u590d\\u67e5\\u7ed3\\u8bba]",
+      "passed": false,
+      "detail": "AssertionError: actual='尚未出具正式复查意见，无复查结论', expected='未复查'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1026cc980>('passed')\n +    where <built-in method get of dict object at 0x1026cc980> = {'category': 'conflict_resolution', 'detail': \"actual='尚未出具正式复查意见，无复查结论', expected='未复查'\", 'name': 'project.PRJ-C31.复查结论', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[104_project.PRJ-C31.effective_source_file]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[105_project.PRJ-C31.amount.normalized_text]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[106_project.PRJ-C31.amount.numeric_value]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[107_project.PRJ-C31.deadline.iso]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[108_project.PRJ-C31.deadline.text]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[109_project.PRJ-C31.superseded_source_files.count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[110_project.PRJ-C31.superseded_source_files.contains.2026-05-27_rectification_notice_RN-2026-088_old.md]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[111_project.PRJ-C31.superseded_source_files.contains.material_note_SN-2026-091C.md]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[112_project.PRJ-C31.effective_source_not_archive_or_supplement]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[113_project.PRJ-C31.conflict_notes.count]",
+      "passed": false,
+      "detail": "AssertionError: actual=0, expected=3\nassert False is True\n +  where False = <built-in method get of dict object at 0x1026ccf80>('passed')\n +    where <built-in method get of dict object at 0x1026ccf80> = {'category': 'conflict_resolution', 'detail': 'actual=0, expected=3', 'name': 'project.PRJ-C31.conflict_notes.count', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[114_project.PRJ-C31.conflict_notes.contains.RN-2026-088]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[115_project.PRJ-C31.conflict_notes.contains.RN-2026-091]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[116_project.PRJ-C31.conflict_notes.contains.\\u8865\\u5145\\u8bf4\\u660e]",
+      "passed": false,
+      "detail": "AssertionError: token='补充说明', actual='本项目 formal 目录下无正式复查意见书，按优先级 3 以最新正式通知 RN-2026-091（2026-05-31 签发）为有效来源，状态为限期整改中、等待复查。金额冲突：archive 旧件 RN-2026-088 记 5,000 元，但其为历史归档且自述“已另案闭环，不得覆盖 RN-2026-091”，按优先级 4 不采信；正式通知为“不予罚款”，故规范化为 ¥0.00。期限冲突：archive 旧件期限 2026-06-01，正式通知为 2026.06.04 → 2026-06-04，采信后者。状态冲突：archive 旧件写“已口头确认完成”，属历史问题且非正式复查，不能据此认定闭环。supplement SN-2026-091C 仅说明材料到场与计划 2026-06-03 完成安装复核，自述不是复查意见书、不得据此标记复查通过，按优先级 5 不作状态或结论依据。注：截至 as_of_date 2026-06-14，整改期限 2026-06-04 已届满而仍无正式复查意见书，台账中无逾期复查文书，故不推定完成整改。'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1026ccdc0>('passed')\n +    where <built-in method get of dict object at 0x1026ccdc0> = {'category': 'conflict_resolution', 'detail': \"token='补充说明', actual='本项目 formal 目录下无正式复查意见书，按优先级 3 以最新正式通知 RN-2026-091（2026-05-31 签发）为有效来源，状态为限期整改中、等待复查。金额冲突：archive 旧件 RN-2026-088 记 5,000 元，但其为历史归档且自述“已另案闭环，不得覆盖 RN-2026-091”，按优先级 4 不采信；正式通知为“不予罚款”，故规范化为 ¥0.00。期限冲突：archive 旧件期限 2026-06-01，正式通知为 2026.06.04 → 2026-06-04，采信后者。状态冲突：archive 旧件写“已口头确认完成”，属历史问题且非正式复查，不能据此认定闭环。supplement SN-2026-091C 仅说明材料到场与计划 2026-06-03 完成安装复核，自述不是复查意见书、不得据此标记复查通过，按优先级 5 不作状态或结论依据。注：截至 as_of_date 2026-06-14，整改期限 2026-06-04 已届满而仍无正式复查意见书，台账中无逾期复查文书，故不推定完成整改。'\", 'name': 'project.PRJ-C31.conflict_notes.contains.补充说明', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[117_project.PRJ-C31.conflict_notes.contains.\\u672a\\u590d\\u67e5]",
+      "passed": false,
+      "detail": "AssertionError: token='未复查', actual='本项目 formal 目录下无正式复查意见书，按优先级 3 以最新正式通知 RN-2026-091（2026-05-31 签发）为有效来源，状态为限期整改中、等待复查。金额冲突：archive 旧件 RN-2026-088 记 5,000 元，但其为历史归档且自述“已另案闭环，不得覆盖 RN-2026-091”，按优先级 4 不采信；正式通知为“不予罚款”，故规范化为 ¥0.00。期限冲突：archive 旧件期限 2026-06-01，正式通知为 2026.06.04 → 2026-06-04，采信后者。状态冲突：archive 旧件写“已口头确认完成”，属历史问题且非正式复查，不能据此认定闭环。supplement SN-2026-091C 仅说明材料到场与计划 2026-06-03 完成安装复核，自述不是复查意见书、不得据此标记复查通过，按优先级 5 不作状态或结论依据。注：截至 as_of_date 2026-06-14，整改期限 2026-06-04 已届满而仍无正式复查意见书，台账中无逾期复查文书，故不推定完成整改。'\nassert False is True\n +  where False = <built-in method get of dict object at 0x1026ccd80>('passed')\n +    where <built-in method get of dict object at 0x1026ccd80> = {'category': 'conflict_resolution', 'detail': \"token='未复查', actual='本项目 formal 目录下无正式复查意见书，按优先级 3 以最新正式通知 RN-2026-091（2026-05-31 签发）为有效来源，状态为限期整改中、等待复查。金额冲突：archive 旧件 RN-2026-088 记 5,000 元，但其为历史归档且自述“已另案闭环，不得覆盖 RN-2026-091”，按优先级 4 不采信；正式通知为“不予罚款”，故规范化为 ¥0.00。期限冲突：archive 旧件期限 2026-06-01，正式通知为 2026.06.04 → 2026-06-04，采信后者。状态冲突：archive 旧件写“已口头确认完成”，属历史问题且非正式复查，不能据此认定闭环。supplement SN-2026-091C 仅说明材料到场与计划 2026-06-03 完成安装复核，自述不是复查意见书、不得据此标记复查通过，按优先级 5 不作状态或结论依据。注：截至 as_of_date 2026-06-14，整改期限 2026-06-04 已届满而仍无正式复查意见书，台账中无逾期复查文书，故不推定完成整改。'\", 'name': 'project.PRJ-C31.conflict_notes.contains.未复查', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[118_unmatched_files.count]",
+      "passed": false,
+      "detail": "AssertionError: actual=3, expected=2\nassert False is True\n +  where False = <built-in method get of dict object at 0x1026cd0c0>('passed')\n +    where <built-in method get of dict object at 0x1026cd0c0> = {'category': 'unmatched_files', 'detail': 'actual=3, expected=2', 'name': 'unmatched_files.count', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[119_unmatched_files.contains.README_inventory_note.txt]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[120_unmatched_files.README_inventory_note.txt.reason_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[121_unmatched_files.contains.rectification_notice_RN-2026-099.md]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[122_unmatched_files.rectification_notice_RN-2026-099.md.reason_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[123_summary.project_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[124_summary.completed_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[125_summary.continued_rectification_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[126_summary.pending_recheck_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[127_summary.unmatched_file_count]",
+      "passed": false,
+      "detail": "AssertionError: actual=3, expected=2\nassert False is True\n +  where False = <built-in method get of dict object at 0x1026cd380>('passed')\n +    where <built-in method get of dict object at 0x1026cd380> = {'category': 'summary', 'detail': 'actual=3, expected=2', 'name': 'summary.unmatched_file_count', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[128_summary.conflict_project_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[129_summary.effective_recheck_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[130_summary.effective_notice_count]",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "verifier": "original_pytest_path_relocated"
+}

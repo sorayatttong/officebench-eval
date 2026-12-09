@@ -1,0 +1,50 @@
+{
+ "id": "L3-024",
+ "scene": "文档处理",
+ "status": "scored",
+ "rule_score": {
+  "passed": 6,
+  "total": 6,
+  "unit": "原脚本完整测试包（6 个测试入口）",
+  "invalid_checks": []
+ },
+ "judge_score": {
+  "passed": 1,
+  "points": 1,
+  "unresolved": 0,
+  "ids": [
+   "L3-024-V3-C01"
+  ],
+  "rules": [
+   {
+    "id": "L3-024-V3-C01",
+    "question": "Communications Cadence 表中受众是否与正确的频率、渠道和负责人成对出现？",
+    "artifact_refs": "输出 PPT 第7页 Communications Cadence 表格各行。",
+    "pass": "Families 行为 Every 30 minutes / Patient Experience，Regional partners 为 Hourly / Liaison Officer，其余行与源材料一致。",
+    "fail": "任一行的频率或负责人与受众错配，例如 Families 行负责人写成 Facilities，或频率被换成其他受众的值。"
+   }
+  ]
+ },
+ "final_score": {
+  "score": 100.0,
+  "low": null,
+  "high": null
+ },
+ "formal_combined": null,
+ "judge_status": "not_frozen",
+ "rule_status": "checked_bundle",
+ "group": "docops",
+ "lane": "pilot_candidate",
+ "script_files": [
+  "script/local_verdict.json",
+  "script/diagnostic.json",
+  "script/script.json",
+  "script/rubric.json",
+  "script/blind_map.json"
+ ],
+ "judge_files": [
+  "judge/kimi.json",
+  "judge/glm.json",
+  "judge/rubric_metadata.json"
+ ]
+}

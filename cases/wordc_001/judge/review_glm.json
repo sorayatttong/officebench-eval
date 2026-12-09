@@ -1,0 +1,26 @@
+{
+  "case": "wordc_001",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "wordc_001-R01",
+      "verdict": "evidence_error",
+      "location": "交付件 /root/submission/wordc_001_repair_hierarchy_and_standardize_styles_seed.docx 第10-16行",
+      "reason": "层级修复可从文本验证：交付第10-16行显示“2. Temporary bypass plan”下子节已重排为 a. Isolation logic、b. Ventilation constraints、c. Access path，与题面“restarts at a. Isolation logic”一致。但题面同时明确要求“standardize same-level heading styles and body paragraph formatting”，而提供的文本提取不含样式/段落格式信息，无法验证同级标题样式与正文段落格式是否已统一，故整体证据不足。缺少：交付文档的段落样式名、字体/字号/间距等格式信息。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 359,
+    "prompt_tokens": 1434,
+    "total_tokens": 1793,
+    "prompt_tokens_details": {
+      "cached_tokens": 1344
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 182
+    }
+  },
+  "elapsed_seconds": 8.385,
+  "attempts": []
+}

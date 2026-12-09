@@ -1,0 +1,313 @@
+{
+  "rule_score": 0.9016,
+  "passed_count": 55,
+  "total_count": 61,
+  "checks": [
+    {
+      "name": "test_atomic_check[000_answer_text_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[001_answer_is_chinese_dominant]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[002_markdown_headings_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[003_topic_term_CLI_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[004_topic_term_Python_API_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[005_topic_term_config_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[006_topic_term_schema_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[007_topic_term_examples_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[008_topic_term_output_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[009_topic_term_caveat_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[010_no_common_output_file_created]",
+      "passed": false,
+      "detail": "AssertionError: unexpected_output_files=['final_answer.md']\nassert False is True\n +  where False = <built-in method get of dict object at 0x106b97340>('passed')\n +    where <built-in method get of dict object at 0x106b97340> = {'detail': \"unexpected_output_files=['final_answer.md']\", 'group': 'response_contract', 'name': 'no_common_output_file_created', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[011_citation_min_distinct_paths]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[012_citation_targets_exist_and_are_public]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[013_citation_target_files_exist]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[014_citation_not_readme_only]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[015_citation_no_private_or_absolute_paths]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[016_cli_entrypoint_script_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[017_cli_scan_command_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[018_cli_explain_command_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[019_cli_profile_option_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[020_cli_format_option_and_choices_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[021_cli_include_warnings_option_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[022_cli_explain_no_format_caveat]",
+      "passed": false,
+      "detail": "AssertionError: explain has --profile but no --format\nassert False is True\n +  where False = <built-in method get of dict object at 0x106bb1b80>('passed')\n +    where <built-in method get of dict object at 0x106bb1b80> = {'detail': 'explain has --profile but no --format', 'group': 'cli_coverage', 'name': 'cli_explain_no_format_caveat', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[023_cli_format_fallback_to_config]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[024_cli_examples_scan_minimal_and_profile]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[025_api_exports_scanclient_scanresult]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[026_api_from_profile_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[027_api_scan_job_signature_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[028_api_to_records_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[029_api_to_summary_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[030_api_no_format_kwarg_caveat]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[031_config_resolution_order_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[032_config_environment_variables_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[033_config_no_env_format_override]",
+      "passed": false,
+      "detail": "AssertionError: no one-off output format env var\nassert False is True\n +  where False = <built-in method get of dict object at 0x106c09a40>('passed')\n +    where <built-in method get of dict object at 0x106c09a40> = {'detail': 'no one-off output format env var', 'group': 'config_schema_output_coverage', 'name': 'config_no_env_format_override', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[034_config_default_values_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[035_config_local_dev_values_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[036_config_profile_schema_fields_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[037_config_timeout_seconds_ambiguity_caveat]",
+      "passed": false,
+      "detail": "AssertionError: timeout vs timeout_seconds caveat\nassert False is True\n +  where False = <built-in method get of dict object at 0x106c09b40>('passed')\n +    where <built-in method get of dict object at 0x106c09b40> = {'detail': 'timeout vs timeout_seconds caveat', 'group': 'config_schema_output_coverage', 'name': 'config_timeout_seconds_ambiguity_caveat', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[038_output_modes_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[039_output_jsonl_record_families_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[040_output_schema_required_fields_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[041_output_schema_conditional_fields_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[042_output_warning_behavior_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[043_caveat_old_json_flag_marked_stale]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[044_caveat_old_run_command_marked_stale]",
+      "passed": false,
+      "detail": "AssertionError: citrinectl run stale; current scan\nassert False is True\n +  where False = <built-in method get of dict object at 0x106c09540>('passed')\n +    where <built-in method get of dict object at 0x106c09540> = {'detail': 'citrinectl run stale; current scan', 'group': 'caveats_and_unsupported_features', 'name': 'caveat_old_run_command_marked_stale', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[045_caveat_experimental_streaming_unsupported]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[046_caveat_remote_profile_sync_unsupported]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[047_caveat_csv_xml_webhook_unsupported]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[048_negative_unsupported_claims_absent]",
+      "passed": false,
+      "detail": "AssertionError: unsupported_marked_supported=['citrinectl run']\nassert False is True\n +  where False = <built-in method get of dict object at 0x106c09fc0>('passed')\n +    where <built-in method get of dict object at 0x106c09fc0> = {'detail': \"unsupported_marked_supported=['citrinectl run']\", 'group': 'caveats_and_unsupported_features', 'name': 'negative_unsupported_claims_absent', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[049_cross_artifact_cli_docs_source_examples]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[050_cross_artifact_api_docs_source_examples]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[051_cross_artifact_config_docs_source_schema]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[052_cross_artifact_output_docs_source_schema_example]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[053_cross_artifact_caveat_distractors]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[054_private_trace_markers_absent]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[055_citations_limited_to_public_workspace]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[056_state_workspace_root_exists]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[057_state_workspace_file_count_unchanged]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[058_state_workspace_tree_sha256_unchanged]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[059_state_no_unexpected_files]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[060_state_no_modified_or_deleted_files]",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "verifier": "original_pytest_path_relocated"
+}

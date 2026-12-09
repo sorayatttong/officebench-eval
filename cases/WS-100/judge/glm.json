@@ -1,0 +1,46 @@
+{
+ "case": "WS-100",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "021796716000589a71fb5caa63bcd7df8c9e328d4d305c24ca3b8",
+ "submission_sha256": "fe82c2887586285a5d2456491b042f3eef3e5edcfe4793a7f152750b371bb880",
+ "elapsed_seconds": 5.379,
+ "usage": {
+  "completion_tokens": 241,
+  "prompt_tokens": 2328,
+  "total_tokens": 2569,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-100-J02",
+   "verdict": "evidence_error",
+   "location": "现场主持执行手册.doc（全文）",
+   "reason": "交付件文本提取失败（ValueError），无法查看开场及各环节话术内容，无法判定表述逻辑与衔接是否顺畅，需提供可提取的文本内容"
+  },
+  {
+   "id": "WS-100-J04",
+   "verdict": "evidence_error",
+   "location": "现场主持执行手册.doc（全文）",
+   "reason": "交付件文本提取失败（ValueError），无法核对各环节顺序是否符合现场执行逻辑，需提供可提取的文本内容"
+  },
+  {
+   "id": "WS-100-J05",
+   "verdict": "evidence_error",
+   "location": "现场主持执行手册.doc（全文）",
+   "reason": "交付件文本提取失败（ValueError），无法核对开场致辞、核心流程、祝酒与结束语的连贯性与前后呼应，需提供可提取的文本内容"
+  },
+  {
+   "id": "WS-100-J07",
+   "verdict": "evidence_error",
+   "location": "现场主持执行手册.doc（全文）",
+   "reason": "交付件文本提取失败（ValueError），无法查看格式规范性与模块划分情况，需提供可提取的文本内容"
+  }
+ ]
+}

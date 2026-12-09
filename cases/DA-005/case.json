@@ -1,0 +1,60 @@
+{
+ "id": "DA-005",
+ "scene": "数据分析",
+ "status": "interval",
+ "rule_score": {
+  "passed": 560,
+  "total": 611,
+  "pct": 91.7,
+  "invalid_checks": []
+ },
+ "judge_score": {
+  "points": 20,
+  "passed": 18,
+  "unresolved": 2,
+  "score": 18.0,
+  "low": 18.0,
+  "high": 20.0,
+  "ids": [
+   "discriminator_no_silent_default_for_failed_fields",
+   "expanded_repeated_text_is_not_hiding_missing_reasoning",
+   "critical_blank_or_na_fields_are_explained",
+   "discriminator_exception_categories_match_hard_checks",
+   "execution_cancel_correct_chains_preserve_superseded_events",
+   "expanded_conflicts_have_winner_and_loser_context",
+   "expanded_major_sections_are_not_contradictory",
+   "expanded_zero_values_are_disambiguated",
+   "allocation_and_confirmation_breaks_are_not_marked_clean",
+   "allocation_confirmation_and_position_breaks_have_row_level_keys",
+   "artifact_contains_task_specific_evidence_not_placeholders",
+   "closeout_exception_rows_have_diagnosis_and_source_side",
+   "closeout_exceptions_reconcile_to_lifecycle_rows",
+   "exceptions_are_separated",
+   "execution_position_close_balances_three_sources",
+   "execution_summary_is_by_account_portfolio_and_domain",
+   "lifecycle_final_state_preserves_replacement_cancel_and_zero_quantity_semantics",
+   "lifecycle_rows_keep_exec_ids_final_state_and_quantity_context",
+   "lifecycle_rows_preserve_source_event_chain",
+   "workbook_is_closeout_reconciliation"
+  ]
+ },
+ "final_score": {
+  "score": null,
+  "low": 91.3,
+  "high": 93.3
+ },
+ "formal_combined": null,
+ "judge_status": "not_frozen",
+ "rule_status": "checked",
+ "group": "workbuddy",
+ "lane": "pilot_candidate",
+ "script_files": [
+  "script/local_verdict.json",
+  "script/diagnostic.json"
+ ],
+ "judge_files": [
+  "judge/kimi.json",
+  "judge/glm.json",
+  "judge/coverage.json"
+ ]
+}

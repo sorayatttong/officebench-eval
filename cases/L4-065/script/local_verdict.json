@@ -1,0 +1,28 @@
+{
+  "status": "fail",
+  "log": ".FF.                                                                     [100%]\n=================================== FAILURES ===================================\n____________________ test_word_package_format_and_boundary _____________________\n<replay>/tests/test_outputs.py:334: in test_word_package_format_and_boundary\n    _assert_heading_sequence(doc)\n<replay>/tests/test_outputs.py:224: in _assert_heading_sequence\n    assert pos == len(expected), f\"Missing or out-of-order required headings: {_headings(doc)!r}\"\nE   AssertionError: Missing or out-of-order required headings: ['Team', 'Interview Agenda', 'Publication Boundary', 'Project Sheets', 'PX-18  ·  Civic Library Renewal', 'PX-24  ·  Harbor Resilience Center']\nE   assert 1 == 5\nE    +  where 5 = len(['shortlistinterviewleavebehind', 'interviewstoryline', 'coreteamroles', 'landscapeprojectsheets', 'closeoutandhandoff'])\n__________________ test_ppt_interview_deck_format_and_tables ___________________\n<replay>/tests/test_outputs.py:352: in test_ppt_interview_deck_format_and_tables\n    _assert_slide_sequence(prs)\n<replay>/tests/test_outputs.py:307: in _assert_slide_sequence\n    assert _has_terms(text, terms), f'Missing PPT slide terms {terms!r}'\nE   AssertionError: Missing PPT slide terms ['shortlist', 'interview', 'deck']\nE   assert False\nE    +  where False = _has_terms('SHORTLIST INTERVIEW PACK\\nShortlist Interview\\nCivic Library Renewal · Harbor Resilience Center\\nThree roles in the r...he locked session grid.\\nROLES\\nROLE-01 · ROLE-02 · ROLE-03\\nPROJECTS\\nPX-18 · PX-24\\nSESSION\\n45 minutes · 5 segments', ['shortlist', 'interview', 'deck'])\n- generated xml file: <replay>/result.xml -\n=========================== short test summary info ============================\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_word_package_format_and_boundary\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_ppt_interview_deck_format_and_tables\n2 failed, 2 passed in 2.20s\n",
+  "checks": [
+    {
+      "name": "test_outputs_exist",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_word_package_format_and_boundary",
+      "verdict": "fail",
+      "detail": "AssertionError: Missing or out-of-order required headings: ['Team', 'Interview Agenda', 'Publication Boundary', 'Project Sheets', 'PX-18  ·  Civic Library Renewal', 'PX-24  ·  Harbor Resilience Center']\nassert 1 == 5\n +  where 5 = len(['shortlistinterviewleavebehind', 'interviewstoryline', 'coreteamroles', 'landscapeprojectsheets', 'closeoutandhandoff'])\n<replay>/tests/test_outputs.py:334: in test_word_package_format_and_boundary\n    _assert_heading_sequence(doc)\n<replay>/tests/test_outputs.py:224: in _assert_heading_sequence\n    assert pos == len(expected), f\"Missing or out-of-order required headings: {_headings(doc)!r}\"\nE   AssertionError: Missing or out-of-order required headings: ['Team', 'Interview Agenda', 'Publication Boundary', 'Project Sheets', 'PX-18  ·  Civic Library Renewal', 'PX-24  ·  Harbor Resilience Center']\nE   assert 1 == 5\nE    +  where 5 = len(['shortlistinterviewleavebehind', 'interviewstoryline', 'coreteamroles', 'landscapeprojectsheets', 'closeoutandhandoff'])"
+    },
+    {
+      "name": "test_ppt_interview_deck_format_and_tables",
+      "verdict": "fail",
+      "detail": "AssertionError: Missing PPT slide terms ['shortlist', 'interview', 'deck']\nassert False\n +  where False = _has_terms('SHORTLIST INTERVIEW PACK\\nShortlist Interview\\nCivic Library Renewal · Harbor Resilience Center\\nThree roles in the r...he locked session grid.\\nROLES\\nROLE-01 · ROLE-02 · ROLE-03\\nPROJECTS\\nPX-18 · PX-24\\nSESSION\\n45 minutes · 5 segments', ['shortlist', 'interview', 'deck'])\n<replay>/tests/test_outputs.py:352: in test_ppt_interview_deck_format_and_tables\n    _assert_slide_sequence(prs)\n<replay>/tests/test_outputs.py:307: in _assert_slide_sequence\n    assert _has_terms(text, terms), f'Missing PPT slide terms {terms!r}'\nE   AssertionError: Missing PPT slide terms ['shortlist', 'interview', 'deck']\nE   assert False\nE    +  where False = _has_terms('SHORTLIST INTERVIEW PACK\\nShortlist Interview\\nCivic Library Renewal · Harbor Resilience Center\\nThree roles in the r...he locked session grid.\\nROLES\\nROLE-01 · ROLE-02 · ROLE-03\\nPROJECTS\\nPX-18 · PX-24\\nSESSION\\n45 minutes · 5 segments', ['shortlist', 'interview', 'deck'])"
+    },
+    {
+      "name": "test_cross_output_role_project_consistency",
+      "verdict": "pass",
+      "detail": ""
+    }
+  ],
+  "native_assertion_bundle": true,
+  "detail": "原版验证器 4 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+}

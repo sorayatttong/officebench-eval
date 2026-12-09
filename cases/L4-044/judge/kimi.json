@@ -1,0 +1,28 @@
+{
+  "case": "L4-044",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718406859b3954f28f435bddee30da27ebc9f6d6e457a0e",
+  "submission_sha256": "65e5a2ed27cf919b0b8aee165ef08c1f91d3da3c5c210af752e76c1ab257fdaa",
+  "elapsed_seconds": 12.904,
+  "usage": {
+    "completion_tokens": 411,
+    "prompt_tokens": 4130,
+    "total_tokens": 4541,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L4-044-R01",
+      "verdict": "pass",
+      "location": "/root/submission/docops_v2_l4_044_excel_vendor_onboarding_tracker_from_policy_pack_output.xlsx：Cover!B4；Vendor Tracker!A2:J7（重点E2:I4、E6:I7、J2:J4、J6:J7及第4、7行填充）；Tracker Template!A1:J2；Summary!B3:B8；Rules!A1:C5；Vendor Tracker条件格式范围A2:J7",
+      "reason": "题面要求依据三份支持材料仅补齐必填供应商行、保持Delta Foods可选行不变、设置发布状态、使用实时发布标记公式、高亮Partial/Missing行并保留工作簿原生结构。交付中Cover!B4已为“Ready for Release”；Vendor Tracker第2、3、4、6、7行的负责人、状态、证据编号、来源页和复核说明分别与vendor_owner_directory.docx第5—9段、vendor_evidence_policy_packet.pdf第1页及evidence_index.xlsx的Evidence Index!A2:C6一致，第5行Delta Foods与输入完全一致。J2:J4、J6:J7均为按Required?/Status判断Ready/Watch/Hold的实时IF公式，Summary!B3:B8保留原COUNTIF公式，Tracker Template内容未变，Rules内容仍在。第4行Cedar Pay（Partial）整行填充FFFFF2CC，第7行Finch Retail（Missing）整行填充FFF4CCCC，且原A2:J7条件格式范围保留。隐藏状态、status_choices定义名称、F2:F7数据验证及A1:J7原生表范围未在内容提取中逐项展开，但现有工作表、公式、范围和格式证据均无遗漏或冲突，不足以据此判失败。"
+    }
+  ]
+}

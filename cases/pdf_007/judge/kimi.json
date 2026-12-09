@@ -1,0 +1,28 @@
+{
+  "case": "pdf_007",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718254645d7474cfa702fd7fc3234b385bd39455fd96fbc",
+  "submission_sha256": "7008c3700607ebedf369bb168167ae8aa3b792990d9ff846eaef3ece575a5666",
+  "elapsed_seconds": 8.321,
+  "usage": {
+    "completion_tokens": 213,
+    "prompt_tokens": 1377,
+    "total_tokens": 1590,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pdf_007-R01",
+      "verdict": "evidence_error",
+      "location": "题面 Single-Step Benchmark Instruction、Atomic Scope 与 Expected Output Type；原始材料及匿名交付 /root/submission/pdf_007_body_style_consistency_seed.pdf 第1页全部文本",
+      "reason": "题面要求将第1页正文段落统一为一种正文样式，同时保持标题和各节标签不变，且仅处理格式一致性。现有提取结果只能确认交付文件保留了 Operations Brief、Update A–D 及各段文字，并出现 Update C、Update D 的换行位置变化；无法据此确认各正文段落的字体、字号、字重、斜体、颜色、行距等样式是否已经统一，也无法确认标题和 Update A–D 标签的样式未被改动。由于本项核心正是视觉格式而非文字内容，缺少源文件与交付文件的逐段文字样式属性或覆盖这些属性的页面渲染证据，不能判定通过或失败。"
+    }
+  ]
+}

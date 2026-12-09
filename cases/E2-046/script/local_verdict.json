@@ -1,0 +1,29 @@
+{
+  "task_id": "E2-046_doc_046_title",
+  "title": "Specify the planning horizon in the title",
+  "category": "docx",
+  "checks": [
+    {
+      "name": "可读的交付文件",
+      "passed": true,
+      "detail": "edited.docx"
+    },
+    {
+      "name": "文档结构保持",
+      "passed": true,
+      "detail": "段落、表格和行列数"
+    },
+    {
+      "name": "目标修改正确",
+      "passed": true,
+      "detail": "paragraph"
+    },
+    {
+      "name": "非目标内容保持",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "passed": true,
+  "score": 100
+}

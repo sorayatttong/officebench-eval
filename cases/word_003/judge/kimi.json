@@ -1,0 +1,28 @@
+{
+  "case": "word_003",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217967185033006e3e18ada636ec3efb106459ed37f592724b95",
+  "submission_sha256": "5767d221533475025716d279ba9ec1afd371c0348023a70f81dfb56f4d7b4781",
+  "elapsed_seconds": 9.873,
+  "usage": {
+    "completion_tokens": 234,
+    "prompt_tokens": 1508,
+    "total_tokens": 1742,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "word_003-R01",
+      "verdict": "pass",
+      "location": "/root/submission/word_003_client_letter_editing_seed.docx 第5-6行（Draft opening）及第9-10行（Draft ask）；对照源文件同名小节第6、10行",
+      "reason": "题面明确要求仅将“Draft opening”和“Draft ask”改写得更专业、适合客户沟通，并保留事实与紧迫性。交付件第6行将原来随意、抱怨式的开头改为正式跟进，保留文件原定于上周四到期、尚未收到及项目已延误的事实，并请求尽快协助解决；第10行将“get this sorted fast”“running out of patience”等生硬措辞改为礼貌的优先处理请求，保留当天发送更正文件的要求，并以运营规划压力和剩余进度说明紧迫性。其余 Background、Key facts、Closing note 等正文在对应第3-4、7-8、11-13行保持一致，未见改错对象或扩大编辑范围；交付路径及扩展名也符合修订版 .docx 的要求。"
+    }
+  ]
+}

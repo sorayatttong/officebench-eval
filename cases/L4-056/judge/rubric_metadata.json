@@ -1,0 +1,22 @@
+{
+ "role": "candidate",
+ "rubrics": [
+  {
+   "id": "L4-056-J01",
+   "dimension": "逻辑性",
+   "use": "语义补评候选｜试跑用，暂不纳入总分",
+   "artifact_refs": "事故复盘 deck、管理层备忘录及事件资料；需定位原件与交付证据",
+   "question": "是否满足以下可核实的内容要求：两份交付对同一事件的时间线与处置状态一致；摘要的归因强度不超过资料？",
+   "pass_criteria": [
+    "两份交付对同一事件的时间线与处置状态一致；摘要的归因强度不超过资料。"
+   ],
+   "fail_criteria": [
+    "两份文件对同一时点、事件状态或根因不同，或将推测改为已证实。"
+   ],
+   "basis": [
+    "https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/docops_v2_l4_056_ppt_docx_incident_review_release_pack/instruction.md"
+   ]
+  }
+ ],
+ "clipped": []
+}

@@ -1,0 +1,28 @@
+{
+ "case": "L4-047",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "02179671623611541b543c0bdbbf2d644f33f27e04d485ec7200c",
+ "submission_sha256": "53dc05dc8cf9136e3d46ddbaf718754257c6c9f5c45d21f332a02a9afb78aedd",
+ "elapsed_seconds": 4.895,
+ "usage": {
+  "completion_tokens": 297,
+  "prompt_tokens": 11753,
+  "total_tokens": 12050,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 35
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "L4-047-J01",
+   "verdict": "pass",
+   "location": "申诉信第14-15段及第58-63行标准映射表；appeal_evidence_tracker.xlsx 的 Criteria_Map!A5:G9、Request_Verification!A5:F11、Evidence_Log!A5:G9",
+   "reason": "申诉信第14段逐条复述拒绝理由（缺 MIDAS、缺两种 triptan 失败/不耐受、缺无重复 CGRP 确认），第15段逐一对应到证据（MIDAS 42→附件C；舒马曲坦不耐受/利扎曲普坦失败→附件C、D；PA-6110 过期且无 CGRP 理赔→附件D、E），第58-63行表格将 C-01 至 C-05 逐条映射到具体记录和附件。工作簿 Criteria_Map!A5:G9 同样逐条映射条件、证据、来源文件和附件；用药史（Raw_Claims）、此前授权（Raw_PriorAuth）与当前请求（Request_Verification V-01 至 V-07）分表分项核验，未混为一项。"
+  }
+ ]
+}

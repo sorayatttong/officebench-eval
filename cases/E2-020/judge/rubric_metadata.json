@@ -1,0 +1,23 @@
+{
+ "role": "duplicate_rule_diagnostic_only",
+ "rubrics": [
+  {
+   "id": "E2-020-R01",
+   "dimension": "准确性",
+   "use": "原要求复核｜不重复计分",
+   "artifact_refs": "input.xlsx（原件）↔ edited.xlsx（交付件）：Assumptions!B5（值）",
+   "question": "Assumptions!B5（值）的值是否按原指令更正且保留原有关联？",
+   "pass_criteria": [
+    "只更新列出的目标格，单位和值与题面一致；题面点名的既有公式、引用与非目标记录保持。"
+   ],
+   "fail_criteria": [
+    "改错记录、目标格有遗漏、值或单位不符，或改变题面要求保留的公式、引用或原数据。"
+   ],
+   "basis": [
+    "项目位于加州，采用 2024 年 6 月已发布的住宅电价 33.24 美分/kWh。请更新 Assumptions 中这一项，保留成本估算公式和原始州数据。"
+   ]
+  }
+ ],
+ "clipped": [],
+ "missing": []
+}

@@ -1,0 +1,73 @@
+{
+ "role": "native_artifact_only",
+ "rubrics": [
+  {
+   "id": "WS-038-J01",
+   "check": "analysis_structure_results.xlsx 的总体概览表中，在职员工总数是否为57人，平均年龄是否为31.84岁，平均工龄是否为5.23年？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-038-J02",
+   "check": "analysis_structure_results.xlsx 的学历分布表中，本科学历人数是否为44人，占比是否为77.19%，大专学历人数是否为12人，占比是否为21.05%？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-038-J03",
+   "check": "analysis_structure_results.xlsx 的部门分布表中，研发部人数是否为25人，占比是否为43.86%？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-038-J04",
+   "check": "analysis_structure_results.xlsx 的性别分布表中，男性员工是否为48人，占比84.21%，女性员工是否为9人，占比15.79%？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-038-J06",
+   "check": "analysis_resignation_results.xlsx 的离职总体统计表中，年度总离职人数是否为50人，年度整体离职率是否为87.72%？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-038-J07",
+   "check": "analysis_resignation_results.xlsx 的离职原因分布表中，试用期不合格占比是否为45.0%（18人），个人辞职占比是否为42.5%（17人）？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-038-J08",
+   "check": "analysis_resignation_results.xlsx 的部门离职率表中，研发部、工程部、技术部离职人数是否均为0？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-038-J09",
+   "check": "analysis_cost_results.xlsx 的成本总体统计表中，月度总成本是否为554569.00元，人均月度成本是否为9729.28元？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-038-J11",
+   "check": "analysis_cost_results.xlsx 的部门人均成本表中，销售部人均月度成本是否为9732.69元，财务部人均月度成本是否为9704.96元？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-038-J13",
+   "check": "人力资源多维度交叉分析报告-4c77910118.pdf 是否包含人员结构分析、离职相关分析、人力资源成本分析三个核心部分？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-038-J14",
+   "check": "人力资源多维度交叉分析报告-4c77910118.pdf 是否在人员结构分析中包含年龄分布、学历分布、工龄分布、部门分布的数据统计？",
+   "category": "基础评估"
+  },
+  {
+   "id": "WS-038-J17",
+   "check": "人力资源多维度交叉分析报告-4c77910118.pdf 是否包含针对人员结构、离职管控、成本管控三个方面的针对性优化建议？",
+   "category": "结果评估"
+  },
+  {
+   "id": "WS-038-J18",
+   "check": "人力资源多维度交叉分析报告-4c77910118.pdf 是否包含综合分析结论，结论是否基于数据分析得出？",
+   "category": "结果评估"
+  }
+ ],
+ "clipped": [
+  "12人力资源员工信息管理系统.xlsx"
+ ]
+}

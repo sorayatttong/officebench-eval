@@ -1,0 +1,28 @@
+{
+  "case": "excel_012",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718238986807aee62071c6276565fb8410c8c5179f6a43e",
+  "submission_sha256": "bade9aad368ad01c529940d1bb71df0ae2d3fad387b2f58a70a74382af54bed9",
+  "elapsed_seconds": 4.201,
+  "usage": {
+    "completion_tokens": 113,
+    "prompt_tokens": 1348,
+    "total_tokens": 1461,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "excel_012-R01",
+      "verdict": "pass",
+      "location": "/root/submission/excel_012_archive_sheet_delete_seed.xlsx 工作表列表",
+      "reason": "交付件仅含 Summary、Data_Current、Notes 三个工作表，Archive_2024_DO_NOT_USE 已删除；其余工作表内容（如 Summary A1=Q2 Planning Book、Data_Current A1=Data Current、Notes A1=Notes）与原始材料一致，符合仅删除指定工作表且其余不变的要求。"
+    }
+  ]
+}

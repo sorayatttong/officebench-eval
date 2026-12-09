@@ -1,0 +1,19 @@
+{
+  "id": "L4-064",
+  "group": "docops",
+  "scene": "智能写作",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/docops_v2_l4_064_word_pdf_policy_exception_memo_public_appendix_memo.docx": "506296b81d838059e42e2c54950bbee1fca401d2f8c765f763daccb946f6c47b",
+    "submission/docops_v2_l4_064_word_pdf_policy_exception_memo_public_appendix_appendix.pdf": "b9272e5ba0f2561e8c037c888846e81b1e7a98a82863cba35a6b38cb4de59c7c"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 0,
+  "checks": 1,
+  "detail": "原版验证器 4 个测试入口；其中断言可能多条，遇首条失败即停止该入口。",
+  "elapsed_seconds": 2.644
+}

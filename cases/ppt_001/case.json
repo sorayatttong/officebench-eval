@@ -1,0 +1,50 @@
+{
+ "id": "ppt_001",
+ "scene": "智能写作",
+ "status": "scored",
+ "rule_score": {
+  "passed": 1,
+  "total": 1,
+  "unit": "原脚本完整测试包",
+  "invalid_checks": []
+ },
+ "judge_score": {
+  "passed": 1,
+  "points": 1,
+  "unresolved": 0,
+  "ids": [
+   "ppt_001-V3-C01"
+  ],
+  "rules": [
+   {
+    "id": "ppt_001-V3-C01",
+    "question": "公开风险有没有把可能发生写成已经发生",
+    "artifact_refs": "源第1页 Context / Numbers；交付第2页 Operational Risks 下的要点",
+    "pass": "第 2 页提出的风险在第 1 页有依据，没有把潜在事故写成已确认事实，也没有把未完成的审批、文件写成已齐；不指定必须选哪三项。",
+    "fail": "将潜在泄漏说成已确认，或把源稿上的待办、风险写成已经完成或已发生。"
+   }
+  ]
+ },
+ "final_score": {
+  "score": 100.0,
+  "low": null,
+  "high": null
+ },
+ "formal_combined": null,
+ "judge_status": "not_frozen",
+ "rule_status": "checked_bundle",
+ "group": "docops",
+ "lane": "pilot_candidate",
+ "script_files": [
+  "script/local_verdict.json",
+  "script/diagnostic.json",
+  "script/script.json",
+  "script/rubric.json",
+  "script/blind_map.json"
+ ],
+ "judge_files": [
+  "judge/kimi.json",
+  "judge/glm.json",
+  "judge/rubric_metadata.json"
+ ]
+}

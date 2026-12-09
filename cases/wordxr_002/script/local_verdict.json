@@ -1,0 +1,5 @@
+{
+  "status": "fail",
+  "log": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/var/folders/3y/8chyvg8x3jb80qq5nmc2tgwh0000gn/T/officebench-docops-1gb94p8g/test_outputs.py\", line 382, in test_semantic_verifier\n    verify_word()\n  File \"/var/folders/3y/8chyvg8x3jb80qq5nmc2tgwh0000gn/T/officebench-docops-1gb94p8g/test_outputs.py\", line 245, in verify_word\n    assert_contains_all(actual, spec.get('required_all', []), f\"heading {spec['heading']}\")\n  File \"/var/folders/3y/8chyvg8x3jb80qq5nmc2tgwh0000gn/T/officebench-docops-1gb94p8g/test_outputs.py\", line 65, in assert_contains_all\n    assert not missing, f'{label}: missing required anchors: {missing}'\nAssertionError: heading Votes: missing required anchors: ['Telehealth FAQ', 'Accepted', 'March agenda']\n",
+  "native_assertion_bundle": true
+}

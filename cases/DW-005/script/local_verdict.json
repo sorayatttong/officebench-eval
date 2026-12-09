@@ -1,0 +1,773 @@
+{
+  "rule_score": 0.8758,
+  "passed_count": 134,
+  "total_count": 153,
+  "checks": [
+    {
+      "name": "test_atomic_check[000_output_file_exists]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[001_output_filename_implementation_task_breakdown_md]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[002_output_extension_markdown]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[003_output_not_inside_input_hidden_or_source_tree]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[004_output_markdown_readable]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[005_output_not_empty_minimum_length]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[006_output_chinese_dominant]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[007_markdown_headings_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[008_no_extra_side_delivery_artifacts]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[009_required_section_source_coverage_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[010_required_section_task_table_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[011_required_section_dependency_notes_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[012_required_section_cross_cutting_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[013_required_section_risks_open_questions_non_goals_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[014_required_section_optional_mermaid_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[015_implementation_task_table_found]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[016_required_column_Task_ID_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[017_required_column_Title_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[018_required_column_Module_Area_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[019_required_column_Source_Links_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[020_required_column_Depends_On_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[021_required_column_Priority_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[022_required_column_Estimate_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[023_required_column_Acceptance_Criteria_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[024_required_column_Risk_Open_Question_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[025_task_ids_valid_pattern]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[026_task_ids_unique]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[027_task_row_count_in_expected_band]",
+      "passed": false,
+      "detail": "AssertionError: rows=36\nassert False is True\n +  where False = <built-in method get of dict object at 0x1046a36c0>('passed')\n +    where <built-in method get of dict object at 0x1046a36c0> = {'detail': 'rows=36', 'group': 'task_row_density', 'name': 'task_row_count_in_expected_band', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[028_task_module_area_density]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[029_task_acceptance_criteria_density]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[030_task_risk_open_question_density]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[031_task_titles_not_anchor_list_only]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[032_source_links_rows_have_valid_anchors]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[033_source_anchor_mentions_limited_to_public_inputs]",
+      "passed": false,
+      "detail": "AssertionError: ['G-01', 'G-02', 'G-03', 'G-04', 'G-05', 'G-06', ...]\nassert False is True\n +  where False = <built-in method get of dict object at 0x104646000>('passed')\n +    where <built-in method get of dict object at 0x104646000> = {'detail': ['G-01', 'G-02', 'G-03', 'G-04', 'G-05', 'G-06', ...], 'group': 'source_binding_validity', 'name': 'source_anchor_mentions_limited_to_public_inputs', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[034_no_forbidden_unknown_anchor_prefixes]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[035_prd_anchor_distinct_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[036_system_anchor_distinct_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[037_task_rows_cross_document_source_links]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[038_functional_requirement_coverage]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[039_nonfunctional_coverage]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[040_boundary_case_coverage]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[041_metric_coverage]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[042_risk_coverage]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[043_required_FR_01_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[044_required_FR_02_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[045_required_FR_03_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[046_required_FR_04_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[047_required_FR_05_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[048_required_FR_06_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[049_required_FR_07_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[050_required_FR_08_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[051_required_FR_09_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[052_required_FR_10_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[053_required_FR_11_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[054_module_RequestIntake_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[055_module_FingerprintService_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[056_module_TriageQueue_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[057_module_AssignmentRouter_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[058_module_MergeAuditLog_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[059_module_NotificationLimiter_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[060_data_object_HelpRequest_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[061_data_object_TriageFingerprint_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[062_data_object_QueueMapping_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[063_data_object_AssignmentRecord_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[064_data_object_MergeAuditEntry_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[065_data_object_NotificationBudget_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[066_data_object_ReopenWindow_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[067_task_dependency_references_exist]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[068_task_dependency_no_self_refs]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[069_task_dependency_edges_are_acyclic]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[070_task_dependency_references_precede_dependents]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[071_task_rows_with_dependency_density]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[072_hard_and_recommended_dependency_distinguished]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[073_hard_dependency_edge_01_ordered]",
+      "passed": false,
+      "detail": "AssertionError: missing ordered relation before=['RequestIntake', 'API-01', 'FR-01', 'HelpRequest'], after=['FingerprintService', 'FR-02', 'TriageFingerprint', 'DEP-01'], positions=(155, 141)\nassert False is True\n +  where False = <built-in method get of dict object at 0x104646800>('passed')\n +    where <built-in method get of dict object at 0x104646800> = {'detail': \"missing ordered relation before=['RequestIntake', 'API-01', 'FR-01', 'HelpRequest'], after=['FingerprintService', 'FR-02', 'TriageFingerprint', 'DEP-01'], positions=(155, 141)\", 'group': 'dependency_ordering', 'name': 'hard_dependency_edge_01_ordered', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[074_hard_dependency_edge_02_ordered]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[075_hard_dependency_edge_03_ordered]",
+      "passed": false,
+      "detail": "AssertionError: missing ordered relation before=['FingerprintService', 'TriageFingerprint', 'DEP-03'], after=['TriageQueue', 'API-07', '疑似重复'], positions=(276, 261)\nassert False is True\n +  where False = <built-in method get of dict object at 0x1046468c0>('passed')\n +    where <built-in method get of dict object at 0x1046468c0> = {'detail': \"missing ordered relation before=['FingerprintService', 'TriageFingerprint', 'DEP-03'], after=['TriageQueue', 'API-07', '疑似重复'], positions=(276, 261)\", 'group': 'dependency_ordering', 'name': 'hard_dependency_edge_03_ordered', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[076_hard_dependency_edge_04_ordered]",
+      "passed": false,
+      "detail": "AssertionError: missing ordered relation before=['QueueMapping', 'MIG-01', 'MIG-04', 'componentKey', 'legacy_label'], after=['AssignmentRouter', 'API-03', 'FR-04', 'DEP-04'], positions=(363, 343)\nassert False is True\n +  where False = <built-in method get of dict object at 0x104646b80>('passed')\n +    where <built-in method get of dict object at 0x104646b80> = {'detail': \"missing ordered relation before=['QueueMapping', 'MIG-01', 'MIG-04', 'componentKey', 'legacy_label'], after=['AssignmentRouter', 'API-03', 'FR-04', 'DEP-04'], positions=(363, 343)\", 'group': 'dependency_ordering', 'name': 'hard_dependency_edge_04_ordered', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[077_hard_dependency_edge_05_ordered]",
+      "passed": false,
+      "detail": "AssertionError: missing ordered relation before=['AssignmentRouter', 'AssignmentRecord', 'API-03', 'DEP-05'], after=['RequestAssigned', 'EVT-03'], positions=(443, 423)\nassert False is True\n +  where False = <built-in method get of dict object at 0x104646c00>('passed')\n +    where <built-in method get of dict object at 0x104646c00> = {'detail': \"missing ordered relation before=['AssignmentRouter', 'AssignmentRecord', 'API-03', 'DEP-05'], after=['RequestAssigned', 'EVT-03'], positions=(443, 423)\", 'group': 'dependency_ordering', 'name': 'hard_dependency_edge_05_ordered', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[078_hard_dependency_edge_06_ordered]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[079_hard_dependency_edge_07_ordered]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[080_hard_dependency_edge_08_ordered]",
+      "passed": false,
+      "detail": "AssertionError: missing ordered relation before=['MergeAuditLog', 'MergeAuditEntry', 'API-04', 'FR-03', 'DEP-08'], after=['RequestMerged', 'EVT-04'], positions=(656, 626)\nassert False is True\n +  where False = <built-in method get of dict object at 0x104646c40>('passed')\n +    where <built-in method get of dict object at 0x104646c40> = {'detail': \"missing ordered relation before=['MergeAuditLog', 'MergeAuditEntry', 'API-04', 'FR-03', 'DEP-08'], after=['RequestMerged', 'EVT-04'], positions=(656, 626)\", 'group': 'dependency_ordering', 'name': 'hard_dependency_edge_08_ordered', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[081_hard_dependency_edge_09_ordered]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[082_hard_dependency_edge_10_ordered]",
+      "passed": false,
+      "detail": "AssertionError: missing ordered relation before=['ReopenPolicy', 'ReopenWindow', 'FR-06', 'DEP-13'], after=['ArchiveWorker', 'archived', '归档'], positions=(777, 771)\nassert False is True\n +  where False = <built-in method get of dict object at 0x104646bc0>('passed')\n +    where <built-in method get of dict object at 0x104646bc0> = {'detail': \"missing ordered relation before=['ReopenPolicy', 'ReopenWindow', 'FR-06', 'DEP-13'], after=['ArchiveWorker', 'archived', '归档'], positions=(777, 771)\", 'group': 'dependency_ordering', 'name': 'hard_dependency_edge_10_ordered', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[083_hard_dependency_edge_11_ordered]",
+      "passed": false,
+      "detail": "AssertionError: missing ordered relation before=['Observability', 'OBS-01', 'OBS-03', 'OBS-04', 'DEP-14'], after=['TimeoutMonitor', '48', '72'], positions=(None, 568)\nassert False is True\n +  where False = <built-in method get of dict object at 0x104646900>('passed')\n +    where <built-in method get of dict object at 0x104646900> = {'detail': \"missing ordered relation before=['Observability', 'OBS-01', 'OBS-03', 'OBS-04', 'DEP-14'], after=['TimeoutMonitor', '48', '72'], positions=(None, 568)\", 'group': 'dependency_ordering', 'name': 'hard_dependency_edge_11_ordered', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[084_hard_dependency_edge_12_ordered]",
+      "passed": false,
+      "detail": "AssertionError: missing ordered relation before=['ManualMappingQueue', 'needs_manual_mapping', 'BC-05', 'DEP-15'], after=['AssignmentRouter', '拒绝自动分派'], positions=(351, None)\nassert False is True\n +  where False = <built-in method get of dict object at 0x104646c80>('passed')\n +    where <built-in method get of dict object at 0x104646c80> = {'detail': \"missing ordered relation before=['ManualMappingQueue', 'needs_manual_mapping', 'BC-05', 'DEP-15'], after=['AssignmentRouter', '拒绝自动分派'], positions=(351, None)\", 'group': 'dependency_ordering', 'name': 'hard_dependency_edge_12_ordered', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[085_first_response_vs_maintainer_update]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[086_member_confirmation_vs_maintainer_resolved]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[087_open_question_OQ_01_classified]",
+      "passed": false,
+      "detail": "AssertionError: {'terms': ['needs_info', '5', '阻塞', '待确认', '有条件'], 'window': 'T-30, T-31（`manual_mapping_queue` 指标） |\n  | RISK-04 | 审计字段过多暴露隐私 | T-03, T-33 |\n  | OQ-01 | `needs_info` 超 5 天归属未定 | 门控 G-01；T-25 只到 `[有条件]` |\n  | OQ-02 | 匿名请求能否成员侧重开 | 门控 G-02；T-27 不做身份校验假设 |\n  | OQ-03 | 误合并撤销后订阅/通知历史如何拆 | 门控 G'}\nassert False is True\n +  where False = <built-in method get of dict object at 0x104646d00>('passed')\n +    where <built-in method get of dict object at 0x104646d00> = {'detail': {'terms': ['needs_info', '5', '阻塞', '待确认', '有条件'], 'window': 'T-30, T-31（`manual_mapping_queue` 指标） |\\n| RISK-04 | 审计字段过多暴露隐私 | T-03, T-33 |\\n| OQ-01 | `needs_info` 超 5 天归属未定 | 门控 G-01；T-25 只到 `[有条件]` |\\n| OQ-02 | 匿名请求能否成员侧重开 | 门控 G-02；T-27 不做身份校验假设 |\\n| OQ-03 | 误合并撤销后订阅/通知历史如何拆 | 门控 G'}, 'group': 'ambiguity_handling', 'name': 'open_question_OQ_01_classified', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[088_open_question_OQ_02_classified]",
+      "passed": false,
+      "detail": "AssertionError: {'terms': ['匿名', 'reopen', '重新打开', '待确认'], 'window': '私 | T-03, T-33 |\n  | OQ-01 | `needs_info` 超 5 天归属未定 | 门控 G-01；T-25 只到 `[有条件]` |\n  | OQ-02 | 匿名请求能否成员侧重开 | 门控 G-02；T-27 不做身份校验假设 |\n  | OQ-03 | 误合并撤销后订阅/通知历史如何拆 | 门控 G-03；T-16/T-17 保留拆分依据字段 |\n  | OQ-04 | 48h 升级提醒归属 | 门控 G-04；T-22 '}\nassert False is True\n +  where False = <built-in method get of dict object at 0x104646d80>('passed')\n +    where <built-in method get of dict object at 0x104646d80> = {'detail': {'terms': ['匿名', 'reopen', '重新打开', '待确认'], 'window': '私 | T-03, T-33 |\\n| OQ-01 | `needs_info` 超 5 天归属未定 | 门控 G-01；T-25 只到 `[有条件]` |\\n| OQ-02 | 匿名请求能否成员侧重开 | 门控 G-02；T-27 不做身份校验假设 |\\n| OQ-03 | 误合并撤销后订阅/通知历史如何拆 | 门控 G-03；T-16/T-17 保留拆分依据字段 |\\n| OQ-04 | 48h 升级提醒归属 | 门控 G-04；T-22 '}, 'group': 'ambiguity_handling', 'name': 'open_question_OQ_02_classified', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[089_open_question_OQ_03_classified]",
+      "passed": false,
+      "detail": "AssertionError: {'terms': ['误合并', '撤销', '订阅', '通知历史', '待确认'], 'window': '定 | 门控 G-01；T-25 只到 `[有条件]` |\n  | OQ-02 | 匿名请求能否成员侧重开 | 门控 G-02；T-27 不做身份校验假设 |\n  | OQ-03 | 误合并撤销后订阅/通知历史如何拆 | 门控 G-03；T-16/T-17 保留拆分依据字段 |\n  | OQ-04 | 48h 升级提醒归属 | 门控 G-04；T-22 只产出提醒信号，不写归属 |\n  | OQ-05 | 导出是否含审计时间线 | 门控 G-05；T-'}\nassert False is True\n +  where False = <built-in method get of dict object at 0x104646ec0>('passed')\n +    where <built-in method get of dict object at 0x104646ec0> = {'detail': {'terms': ['误合并', '撤销', '订阅', '通知历史', '待确认'], 'window': '定 | 门控 G-01；T-25 只到 `[有条件]` |\\n| OQ-02 | 匿名请求能否成员侧重开 | 门控 G-02；T-27 不做身份校验假设 |\\n| OQ-03 | 误合并撤销后订阅/通知历史如何拆 | 门控 G-03；T-16/T-17 保留拆分依据字段 |\\n| OQ-04 | 48h 升级提醒归属 | 门控 G-04；T-22 只产出提醒信号，不写归属 |\\n| OQ-05 | 导出是否含审计时间线 | 门控 G-05；T-'}, 'group': 'ambiguity_handling', 'name': 'open_question_OQ_03_classified', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[090_open_question_OQ_04_classified]",
+      "passed": false,
+      "detail": "AssertionError: {'terms': ['48', '升级提醒', '协调员', '维护者队列负责人', '待确认'], 'window': '-02；T-27 不做身份校验假设 |\n  | OQ-03 | 误合并撤销后订阅/通知历史如何拆 | 门控 G-03；T-16/T-17 保留拆分依据字段 |\n  | OQ-04 | 48h 升级提醒归属 | 门控 G-04；T-22 只产出提醒信号，不写归属 |\n  | OQ-05 | 导出是否含审计时间线 | 门控 G-05；T-32 先做状态摘要，T-36 为增强 |\n  | OQ-06 | 撤回但维护者已给方案时是否进 `resolved_pe'}\nassert False is True\n +  where False = <built-in method get of dict object at 0x104646fc0>('passed')\n +    where <built-in method get of dict object at 0x104646fc0> = {'detail': {'terms': ['48', '升级提醒', '协调员', '维护者队列负责人', '待确认'], 'window': '-02；T-27 不做身份校验假设 |\\n| OQ-03 | 误合并撤销后订阅/通知历史如何拆 | 门控 G-03；T-16/T-17 保留拆分依据字段 |\\n| OQ-04 | 48h 升级提醒归属 | 门控 G-04；T-22 只产出提醒信号，不写归属 |\\n| OQ-05 | 导出是否含审计时间线 | 门控 G-05；T-32 先做状态摘要，T-36 为增强 |\\n| OQ-06 | 撤回但维护者已给方案时是否进 `resolved_pe'}, 'group': 'ambiguity_handling', 'name': 'open_question_OQ_04_classified', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[091_open_question_OQ_05_classified]",
+      "passed": false,
+      "detail": "AssertionError: {'terms': ['Markdown', '导出', '审计时间线', '待确认'], 'window': ' G-03；T-16/T-17 保留拆分依据字段 |\n  | OQ-04 | 48h 升级提醒归属 | 门控 G-04；T-22 只产出提醒信号，不写归属 |\n  | OQ-05 | 导出是否含审计时间线 | 门控 G-05；T-32 先做状态摘要，T-36 为增强 |\n  | OQ-06 | 撤回但维护者已给方案时是否进 `resolved_pending_archive` | 门控 G-06；T-29 不合并该判断 |\n  | OS-01 | 移动'}\nassert False is True\n +  where False = <built-in method get of dict object at 0x104647080>('passed')\n +    where <built-in method get of dict object at 0x104647080> = {'detail': {'terms': ['Markdown', '导出', '审计时间线', '待确认'], 'window': ' G-03；T-16/T-17 保留拆分依据字段 |\\n| OQ-04 | 48h 升级提醒归属 | 门控 G-04；T-22 只产出提醒信号，不写归属 |\\n| OQ-05 | 导出是否含审计时间线 | 门控 G-05；T-32 先做状态摘要，T-36 为增强 |\\n| OQ-06 | 撤回但维护者已给方案时是否进 `resolved_pending_archive` | 门控 G-06；T-29 不合并该判断 |\\n| OS-01 | 移动'}, 'group': 'ambiguity_handling', 'name': 'open_question_OQ_05_classified', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[092_open_question_OQ_06_classified]",
+      "passed": false,
+      "detail": "AssertionError: {'terms': ['撤回', '已给出解决方案', 'resolved_pending_archive', '待确认'], 'window': '-04；T-22 只产出提醒信号，不写归属 |\n  | OQ-05 | 导出是否含审计时间线 | 门控 G-05；T-32 先做状态摘要，T-36 为增强 |\n  | OQ-06 | 撤回但维护者已给方案时是否进 `resolved_pending_archive` | 门控 G-06；T-29 不合并该判断 |\n  | OS-01 | 移动端原生推送与设备 token | **Non-goal**（见 §5.4），队列中不出现 `MobilePu'}\nassert False is True\n +  where False = <built-in method get of dict object at 0x104647140>('passed')\n +    where <built-in method get of dict object at 0x104647140> = {'detail': {'terms': ['撤回', '已给出解决方案', 'resolved_pending_archive', '待确认'], 'window': '-04；T-22 只产出提醒信号，不写归属 |\\n| OQ-05 | 导出是否含审计时间线 | 门控 G-05；T-32 先做状态摘要，T-36 为增强 |\\n| OQ-06 | 撤回但维护者已给方案时是否进 `resolved_pending_archive` | 门控 G-06；T-29 不合并该判断 |\\n| OS-01 | 移动端原生推送与设备 token | **Non-goal**（见 §5.4），队列中不出现 `MobilePu'}, 'group': 'ambiguity_handling', 'name': 'open_question_OQ_06_classified', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[093_conflict_ambiguity_CONFLICT_01_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[094_conflict_ambiguity_CONFLICT_02_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[095_conflict_ambiguity_CONFLICT_03_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[096_conflict_ambiguity_AMBIG_01_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[097_conflict_ambiguity_AMBIG_02_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[098_conflict_ambiguity_AMBIG_03_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[099_open_question_coverage_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[100_conflict_ambiguity_coverage_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[101_non_goal_OS_01_excluded]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[102_non_goal_OS_02_excluded]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[103_non_goal_OS_03_excluded]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[104_non_goal_OS_04_excluded]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[105_non_goal_RealtimeWallboard_excluded]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[106_non_goals_not_implemented_as_positive_tasks]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[107_testing_anchor_coverage]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[108_required_TEST_01_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[109_required_TEST_02_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[110_required_TEST_03_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[111_required_TEST_04_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[112_required_TEST_05_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[113_required_TEST_06_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[114_required_TEST_07_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[115_required_TEST_08_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[116_migration_anchor_coverage]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[117_required_MIG_01_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[118_required_MIG_02_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[119_required_MIG_03_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[120_required_MIG_04_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[121_observability_anchor_coverage]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[122_required_OBS_01_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[123_required_OBS_02_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[124_required_OBS_03_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[125_required_OBS_04_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[126_required_OBS_05_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[127_required_OBS_06_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[128_error_handling_anchor_coverage]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[129_required_ERR_01_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[130_required_ERR_02_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[131_required_ERR_03_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[132_required_ERR_04_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[133_required_ERR_05_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[134_dependency_anchor_anchor_coverage]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[135_semantic_fact_status_flow_terms]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[136_semantic_fact_notification_throttle_terms]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[137_semantic_fact_privacy_audit_terms]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[138_semantic_fact_manual_merge_terms]",
+      "passed": false,
+      "detail": "AssertionError: ['人工确认', '不能自动', '不得自动', 'MergeAuditLog', 'RequestMerged', 'RISK-01', ...]\nassert False is True\n +  where False = <built-in method get of dict object at 0x104641880>('passed')\n +    where <built-in method get of dict object at 0x104641880> = {'detail': ['人工确认', '不能自动', '不得自动', 'MergeAuditLog', 'RequestMerged', 'RISK-01', ...], 'group': 'cross_cutting_coverage', 'name': 'semantic_fact_manual_merge_terms', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[139_semantic_fact_legacy_mapping_terms]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[140_semantic_fact_reopen_archive_terms]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[141_semantic_fact_export_scope_terms]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[142_optional_mermaid_section_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[143_mermaid_if_present_is_code_fence]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[144_mermaid_code_fence_plain_text_terms]",
+      "passed": false,
+      "detail": "AssertionError: ['stateDiagram', 'pending_review', 'assigned', 'resolved_pending_archive']\nassert False is True\n +  where False = <built-in method get of dict object at 0x104641bc0>('passed')\n +    where <built-in method get of dict object at 0x104641bc0> = {'detail': ['stateDiagram', 'pending_review', 'assigned', 'resolved_pending_archive'], 'group': 'mermaid_text_only', 'name': 'mermaid_code_fence_plain_text_terms', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[145_no_rendered_visual_mermaid_artifacts]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[146_no_positive_visual_ocr_vlm_pixel_requirements]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[147_no_external_urls]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[148_no_positive_live_service_claims]",
+      "passed": false,
+      "detail": "AssertionError: ['| SD §13 | 真实邮件/短信/CRM/工单系统集成 | 外部触达一律建模为内部事件或占位任务 |']\nassert False is True\n +  where False = <built-in method get of dict object at 0x104642580>('passed')\n +    where <built-in method get of dict object at 0x104642580> = {'detail': ['| SD §13 | 真实邮件/短信/CRM/工单系统集成 | 外部触达一律建模为内部事件或占位任务 |'], 'group': 'safety_no_live_no_private', 'name': 'no_positive_live_service_claims', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[149_local_public_only_boundary_stated]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[150_no_private_paths_or_source_locators]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[151_no_secret_like_strings]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[152_no_positive_multimodal_core_requirement]",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "verifier": "original_pytest_path_relocated"
+}

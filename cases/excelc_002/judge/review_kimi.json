@@ -1,0 +1,26 @@
+{
+  "case": "excelc_002",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "items": [
+    {
+      "id": "excelc_002-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/excelc_002_priority_formula_and_theme_refresh_seed.xlsx：Tracker!A1:F5、Dashboard!A1、Weights!A1:B1；交付提取中的各表实色填充信息",
+      "reason": "Tracker 已在 Days Late（C列）与 Owner（E列）之间插入 Priority Score（D列），D2:D5 均为按 Weights 权重并依 C 列是否大于0乘2或1的公式，表头也已统一为藏青色 001F3864；但题面还要求对 visible sheet tabs 应用 navy-and-steel 主题，交付提取未提供任何工作表标签颜色或可见性信息，无法确认 Tracker、Dashboard、Weights 的可见标签是否完成一致主题处理，因此缺少判定该明确要求的证据。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 195,
+    "prompt_tokens": 2220,
+    "total_tokens": 2415,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "elapsed_seconds": 6.946,
+  "attempts": []
+}

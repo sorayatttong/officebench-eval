@@ -1,0 +1,28 @@
+{
+  "case": "L3-021",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718386933a92b4afba7ed5745e150097919eafbc6fe8ce2",
+  "submission_sha256": "8f58aa8a4fe119321db28cdba32f6b55b21acbf10deb1c8d8544dcd9164bba68",
+  "elapsed_seconds": 7.236,
+  "usage": {
+    "completion_tokens": 252,
+    "prompt_tokens": 3858,
+    "total_tokens": 4110,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L3-021-R01",
+      "verdict": "fail",
+      "location": "交付文件 /root/submission/docops_v2_l3_021_pptx_shelter_accessibility_public_remediation_output.pptx：第1—8页正文、表格及显式RGB信息；对照原题“Required Accessibility and Link Features”“Required Style Migration”",
+      "reason": "交付件已按指定顺序重建8页，并落实18处庇护所、14处轮椅无障碍、公共热线1-800-555-0148、公共网址及2026-07-20等修正，页脚和主要配色也有相应证据。但提取内容未提供任何关键视觉的实际替代文本，第6页对象5和对象7仅显示网址、邮箱文字，未提供指向 https://city.example/shelters/public 的超链接及指向 accessibility@city.example 的 mailto: 超链接证据；同时没有每页演讲者备注内容，也没有标题字体为 Aptos Display 且加粗的证据。因此无法确认原题明确要求的替代文本、链接修复、备注清理和完整字体样式迁移均已落实，不能判定整个指定范围已完成。"
+    }
+  ]
+}

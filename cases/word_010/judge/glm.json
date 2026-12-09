@@ -1,0 +1,28 @@
+{
+  "case": "word_010",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718309789f9c14257dc53941c7842a2e8d7c148043a9e8e",
+  "submission_sha256": "b3c59f3db9370d21ebda11613354e3f757036ea33a526a3872d345ef4a7fdff9",
+  "elapsed_seconds": 4.793,
+  "usage": {
+    "completion_tokens": 124,
+    "prompt_tokens": 970,
+    "total_tokens": 1094,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 26
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "word_010-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/word_010_image_layout_seed.docx 第3行（表格行）",
+      "reason": "文本提取仅显示交付件与原文相同的表格行“ |  | ”，无法看到三张图片的实际位置、尺寸、对齐与间距是否被调整为一行整齐排列；缺少图片布局/版式信息，无法判定布局调整是否完成。"
+    }
+  ]
+}

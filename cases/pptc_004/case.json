@@ -1,0 +1,50 @@
+{
+ "id": "pptc_004",
+ "scene": "智能写作",
+ "status": "scored",
+ "rule_score": {
+  "passed": 1,
+  "total": 1,
+  "unit": "原脚本完整测试包",
+  "invalid_checks": []
+ },
+ "judge_score": {
+  "passed": 1,
+  "points": 1,
+  "unresolved": 0,
+  "ids": [
+   "pptc_004-V3-C01"
+  ],
+  "rules": [
+   {
+    "id": "pptc_004-V3-C01",
+    "question": "客户更新是否仍等修订的安装日期确认后再发",
+    "artifact_refs": "源第1页工作表 Client update 行和第三条草稿；交付同页 Client update 要点。",
+    "pass": "Client update 仍以安装日期获确认作为发布前提。",
+    "fail": "Client update 明确说即使日期没有确认也先发，或将尚待发布写成已发布。"
+   }
+  ]
+ },
+ "final_score": {
+  "score": 100.0,
+  "low": null,
+  "high": null
+ },
+ "formal_combined": null,
+ "judge_status": "not_frozen",
+ "rule_status": "checked_bundle",
+ "group": "docops",
+ "lane": "pilot_candidate",
+ "script_files": [
+  "script/local_verdict.json",
+  "script/diagnostic.json",
+  "script/script.json",
+  "script/rubric.json",
+  "script/blind_map.json"
+ ],
+ "judge_files": [
+  "judge/kimi.json",
+  "judge/glm.json",
+  "judge/rubric_metadata.json"
+ ]
+}

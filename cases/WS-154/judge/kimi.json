@@ -1,0 +1,160 @@
+{
+ "case": "WS-154",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "0217967155318859147904061828da2e34644a32f13ef27588ece",
+ "submission_sha256": "cd4cf99f4da3c19c57178064d618358115df009f93e92b7b1859fc99fe93bef7",
+ "elapsed_seconds": 22.461,
+ "usage": {
+  "completion_tokens": 1316,
+  "prompt_tokens": 3806,
+  "total_tokens": 5122,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-154-J01",
+   "verdict": "evidence_error",
+   "location": "匿名交付仅含 output.md（第61行有文字声明），无实际目录结构证据",
+   "reason": "题面要求在根目录下创建六个文件夹，output.md 第61行声称已创建，但交付证据中没有任何实际文件夹结构，无法核实文件系统操作是否真实完成。"
+  },
+  {
+   "id": "WS-154-J02",
+   "verdict": "evidence_error",
+   "location": "output.md 第13-14行目录树声明，无实际目录",
+   "reason": "output.md 目录树显示 1_策划/产品发布策划_v1.0.md，但缺少实际文件系统的文件夹与文件存在性证据。"
+  },
+  {
+   "id": "WS-154-J03",
+   "verdict": "evidence_error",
+   "location": "output.md 第15-16行目录树声明，无实际目录",
+   "reason": "output.md 目录树显示 2_执行/执行计划_2025Q1.csv，但缺少实际文件系统证据。"
+  },
+  {
+   "id": "WS-154-J04",
+   "verdict": "evidence_error",
+   "location": "output.md 第17-18行目录树声明，无实际目录",
+   "reason": "output.md 目录树显示 3_数据/用户行为数据_20250215.csv，但缺少实际文件系统证据。"
+  },
+  {
+   "id": "WS-154-J05",
+   "verdict": "evidence_error",
+   "location": "output.md 第19-20行目录树声明，无实际目录",
+   "reason": "output.md 目录树显示 4_素材/图像素材清单.md，但缺少实际文件系统证据。"
+  },
+  {
+   "id": "WS-154-J06",
+   "verdict": "evidence_error",
+   "location": "output.md 第21-22行目录树声明，无实际目录",
+   "reason": "output.md 目录树显示 5_复盘/项目复盘_20250215.md，但缺少实际文件系统证据。"
+  },
+  {
+   "id": "WS-154-J07",
+   "verdict": "evidence_error",
+   "location": "output.md 第23-24行目录树声明，无实际目录",
+   "reason": "output.md 目录树显示 6_参考/行业报告摘要.md，但缺少实际文件系统证据。"
+  },
+  {
+   "id": "WS-154-J08",
+   "verdict": "evidence_error",
+   "location": "output.md 第12-26行、第39-49行，无实际目录",
+   "reason": "output.md 统计表声称每类1个共6个文件，但无法核实各文件夹实际文件数量，缺少目录清单或文件列表证据。"
+  },
+  {
+   "id": "WS-154-J09",
+   "verdict": "pass",
+   "location": "output.md 第12-26行目录结构、第30-37行归类明细表",
+   "reason": "题面要求输出 output.md 描述分类情况；output.md 目录树及归类明细表覆盖 1_策划至6_参考全部六个分类文件夹的说明。"
+  },
+  {
+   "id": "WS-154-J10",
+   "verdict": "pass",
+   "location": "output.md 第14行、第32行",
+   "reason": "1_策划分类下正确列出产品发布策划_v1.0.md。"
+  },
+  {
+   "id": "WS-154-J11",
+   "verdict": "pass",
+   "location": "output.md 第16行、第33行",
+   "reason": "2_执行分类下正确列出执行计划_2025Q1.csv。"
+  },
+  {
+   "id": "WS-154-J12",
+   "verdict": "pass",
+   "location": "output.md 第18行、第34行",
+   "reason": "3_数据分类下正确列出用户行为数据_20250215.csv。"
+  },
+  {
+   "id": "WS-154-J13",
+   "verdict": "pass",
+   "location": "output.md 第20行、第35行",
+   "reason": "4_素材分类下正确列出图像素材清单.md。"
+  },
+  {
+   "id": "WS-154-J14",
+   "verdict": "pass",
+   "location": "output.md 第22行、第36行",
+   "reason": "5_复盘分类下正确列出项目复盘_20250215.md。"
+  },
+  {
+   "id": "WS-154-J15",
+   "verdict": "pass",
+   "location": "output.md 第24行、第37行",
+   "reason": "6_参考分类下正确列出行业报告摘要.md。"
+  },
+  {
+   "id": "WS-154-J16",
+   "verdict": "pass",
+   "location": "output.md 第32-37行归类理由列",
+   "reason": "每个文件均有归类理由且与原始材料内容一致：策划文档含目标/时间线（原始材料第3-17行）、执行计划含负责人/状态字段（原始材料第1行）、行为数据含 timestamp/user_id/action 字段、素材清单登记图片资产、复盘含完成情况与问题对策、行业报告为外部机构摘录，均相符。"
+  },
+  {
+   "id": "WS-154-J17",
+   "verdict": "pass",
+   "location": "output.md 第39-49行分类统计表",
+   "reason": "统计表合计行显示文件数为6个，占比100%。"
+  },
+  {
+   "id": "WS-154-J18",
+   "verdict": "pass",
+   "location": "output.md 第32行",
+   "reason": "产品发布策划_v1.0.md 内容为发布目标、时间线、关键动作与所需资源的方案性文档，归入1_策划正确。"
+  },
+  {
+   "id": "WS-154-J19",
+   "verdict": "pass",
+   "location": "output.md 第33行",
+   "reason": "执行计划_2025Q1.csv 为任务分派与进度跟踪表（负责人、起止日期、状态），归入2_执行正确。"
+  },
+  {
+   "id": "WS-154-J20",
+   "verdict": "pass",
+   "location": "output.md 第34行",
+   "reason": "用户行为数据_20250215.csv 为 timestamp/user_id/action 等埋点行为明细，归入3_数据正确。"
+  },
+  {
+   "id": "WS-154-J21",
+   "verdict": "pass",
+   "location": "output.md 第35行",
+   "reason": "图像素材清单.md 登记海报、图标、照片等设计素材的尺寸与定稿状态，归入4_素材正确。"
+  },
+  {
+   "id": "WS-154-J22",
+   "verdict": "pass",
+   "location": "output.md 第36行",
+   "reason": "项目复盘_20250215.md 内容为目标回顾、完成情况、问题与改进，归入5_复盘正确。"
+  },
+  {
+   "id": "WS-154-J23",
+   "verdict": "pass",
+   "location": "output.md 第37行",
+   "reason": "行业报告摘要.md 摘录艾瑞咨询、Nielsen Norman Group 等外部报告，归入6_参考正确。"
+  }
+ ]
+}

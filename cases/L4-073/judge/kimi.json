@@ -1,0 +1,28 @@
+{
+  "case": "L4-073",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217967184854707d051a5e3144c4e0e28e20e35f01da1bb92ce2",
+  "submission_sha256": "1b4bd60aa4645f164be86a515ce8a2b39bd56618a4d6350b92ca5f144b710fb5",
+  "elapsed_seconds": 11.496,
+  "usage": {
+    "completion_tokens": 348,
+    "prompt_tokens": 8452,
+    "total_tokens": 8800,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L4-073-R01",
+      "verdict": "fail",
+      "location": "/root/submission/docops_v2_l4_073_word_xlsx_disaster_grant_reimbursement_drawdown_reimbursement_request.docx 与 /root/submission/docops_v2_l4_073_word_xlsx_disaster_grant_reimbursement_drawdown_workbook.xlsx；DOCX 第16、22、47-49、52-54、61、66、80-84行；XLSX 工作表 Drawdown Summary、Eligible Costs、Match Detail、Reconciliation、Rules、Internal Strategy",
+      "reason": "题面明确要求将 grant_reimbursement_request.docx 和 grant_reimbursement_workbook.xlsx 写入 /root/submission，但实际交付文件名分别为 docops_v2_l4_073_word_xlsx_disaster_grant_reimbursement_drawdown_reimbursement_request.docx 和 docops_v2_l4_073_word_xlsx_disaster_grant_reimbursement_drawdown_workbook.xlsx，未按指定文件名交付。金额与范围本身相符：DOCX 第16、47-49、52-54、61行列明合格成本 $58,550.00、联邦申请 $43,912.50、配套 $14,637.50，第56-60行仅含五类合格成本，第63-66行配套合计 $14,637.50；XLSX 的 Eligible Costs、Match Detail、Reconciliation 及 Rules、Internal Strategy 等工作表也有对应内容。但指定文件名这一明确交付要求未落实，故不能判为通过。"
+    }
+  ]
+}

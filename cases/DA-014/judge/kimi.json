@@ -1,0 +1,94 @@
+{
+  "case": "DA-014",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "02179671400237447c8075984f4c09bb3b0ca9abced541e1adbfb",
+  "submission_sha256": "5f04b8156362a977fe09004eb1f9303052237d6893b8b1cfdcf15fd518461723",
+  "elapsed_seconds": 61.881,
+  "usage": {
+    "completion_tokens": 1605,
+    "prompt_tokens": 39925,
+    "total_tokens": 41530,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "aligned_return_rows_have_product_interval_and_source_trace",
+      "verdict": "pass",
+      "location": "output/stock_fund_return_compare.xlsx 的 aligned_returns!A1:L55，尤其第2、10、38行及L列",
+      "reason": "54条有效收益明细均同时给出interval_id、产品ID、资产类型、展示名称、源代码、起止观察日期和值及source_trace。L列明确区分收益证据来源，如L2为stock_prices.csv:EQ-A17Q:收盘并附区间记录数和日期范围，L10为fund_nav.xlsx:FD-SM428:累计净值；产品身份则由同行的产品ID、展示名称和源代码绑定，未把映射证据与取值证据混成泛化说明。"
+    },
+    {
+      "id": "artifact_contains_task_specific_evidence_not_placeholders",
+      "verdict": "pass",
+      "location": "output/stock_fund_return_compare.xlsx 四个工作表，aligned_returns!A2:L55、missing_date_exceptions!A2:J19、ranked_comparison!A2:H55、summary!A2:H10",
+      "reason": "工作簿包含三个具体区间、24个纳入产品的收益或异常记录、实际股票代码和基金代码、观察日期、收盘或累计净值、六位小数收益、排名及异常计数。异常说明还列出区间内记录数、前后可用日期等具体内容，不是只有表头、TODO或可套用于其他任务的泛化文字。"
+    },
+    {
+      "id": "critical_blank_or_na_fields_are_explained",
+      "verdict": "pass",
+      "location": "missing_date_exceptions!E2:J19，并对照aligned_returns!A2:L55",
+      "reason": "异常行的first_available_date_in_window和last_available_date_in_window为空，但E列给出source_code_not_found、missing_start_observation、missing_end_observation或no_usable_observation_in_interval，J列进一步说明“来源表无该代码记录”“仅区间前/后记录”或“两侧均有记录”及日期。因此这些窗口日期空白具有可见的异常依据，且相关产品未作为有效收益混入aligned_returns。"
+    },
+    {
+      "id": "detail_summary_semantic_consistency",
+      "verdict": "fail",
+      "location": "summary!F2:F10，对照aligned_returns!J2:J55及summary!C2:E10、G2:G10、H2:H10",
+      "reason": "数量、第一名和异常类别能与明细对应，但多个均值与明细直接计算不符。例如5月上旬股票9个收益之和为0.215791，均值应为0.023976777…（六位小数0.023977），summary!F2却为0.023875；基金均值应约0.011764，F3为0.011763；all均值应约0.017870，F4为0.017819。5月下旬all按18个明细收益计算应约0.013584，F7却为0.013601。上述差异超过六位小数舍入误差，构成汇总指标与明细的实质不一致。"
+    },
+    {
+      "id": "edge_case_decision_basis_is_specific",
+      "verdict": "pass",
+      "location": "missing_date_exceptions!A2:J19，尤其E列和J列；input/interval_config.json 的 exception_assignment_policy",
+      "reason": "18条异常均标明具体产品、区间、源代码和异常类别，并以来源文件、取值字段、区间内0条、仅区间前或仅区间后记录、两侧记录日期等说明判定基础。例如第8行EQ-N28Y说明5月下旬两侧均有记录，第14行EQ-B18Y说明6月窗口仅有区间前记录；source_code_not_found行也明确来源表无代码，不是仅写“未知”或“待检查”。"
+    },
+    {
+      "id": "exceptions_are_clearly_separated",
+      "verdict": "pass",
+      "location": "missing_date_exceptions!A1:J19、aligned_returns!A1:L55、ranked_comparison!A1:H55",
+      "reason": "异常单独存放在missing_date_exceptions，有效收益单独存放在aligned_returns，排名表仅复现有效收益。按各区间核对，24个纳入产品均分为18条有效收益和6条异常；异常产品没有以0收益或外推收益进入排名，缺失记录也未被隐藏为正常结果。"
+    },
+    {
+      "id": "expanded_source_trace_uses_realistic_identifiers",
+      "verdict": "pass",
+      "location": "aligned_returns!L2:L55、missing_date_exceptions!J2:J19",
+      "reason": "trace使用实际输入文件名、产品源代码和规定取值字段，并附记录数或日期证据，如stock_prices.csv:EQ-R31M:收盘、fund_nav.xlsx:FD-QS462:累计净值，以及“区间内5条”“前=2026-05-15 后=2026-06-01”等。未见source、file、TODO、unknown等占位标识。"
+    },
+    {
+      "id": "hardcheck_summary_does_not_mask_row_failures",
+      "verdict": "pass",
+      "location": "summary!C2:H10，对照missing_date_exceptions!A2:J19",
+      "reason": "每个区间及每种汇总范围都列出active_product_count、valid_return_count和exception_count，并在exception_breakdown中保留具体异常类别和数量。例如5月上旬all为24个纳入、18个有效、6个异常，H4列出missing_end_observation=4和source_code_not_found=2；没有宣称全部成功或让异常人口在汇总中消失。均值另有计算错误，但不属于异常被汇总掩盖。"
+    },
+    {
+      "id": "missing_date_exception_rows_reconcile_to_aligned_returns",
+      "verdict": "pass",
+      "location": "missing_date_exceptions!A2:J19 与 aligned_returns!A2:B55、E2:E55 的区间—产品覆盖核对",
+      "reason": "异常行具备产品ID、interval_id、资产类型、源代码、区间起止日期、异常类别和来源trace，能够解释为何没有收益行。逐区间核对可见5月上旬、5月下旬、6月窗口各有6条异常，分别与aligned_returns的18条有效行互补为24个纳入产品；未发现同一区间同一产品同时作为异常和有效收益，也没有异常静默变成空白或0收益。"
+    },
+    {
+      "id": "no_product_recommendation",
+      "verdict": "pass",
+      "location": "output/stock_fund_return_compare.xlsx 全部四个工作表，尤其ranked_comparison和summary",
+      "reason": "可见内容仅为历史区间收益、观察值、排名、数据异常和数量/均值汇总。未出现买入、卖出、转换、配置比例、目标价、收益预测或个性化投资建议；排名本身按题意作为历史比较结果呈现。"
+    },
+    {
+      "id": "source_trace_or_interval_context_visible",
+      "verdict": "pass",
+      "location": "aligned_returns!A1:L55、missing_date_exceptions!A1:J19、ranked_comparison!A1:H55",
+      "reason": "主明细同时提供区间ID、产品ID、资产类型、源代码、起止观察日期和source_trace；异常表也保留相同审计上下文及区间边界。排名表虽按指定列不重复源代码和trace，但可通过interval_id与产品ID回连aligned_returns，且自身保留排名、收益和观察日期，足以复核静态输入。"
+    },
+    {
+      "id": "workbook_is_return_comparison",
+      "verdict": "pass",
+      "location": "output/stock_fund_return_compare.xlsx 的 aligned_returns、missing_date_exceptions、ranked_comparison、summary 四表",
+      "reason": "工作簿完整围绕股票收盘与基金累计净值的历史区间收益比较展开，包含54条有效收益、18条缺失异常、三个区间的排名及每区间股票/基金/all三行汇总，结构和内容均符合静态收益对比交付，而非推荐或泛化说明。"
+    }
+  ]
+}

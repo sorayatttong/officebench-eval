@@ -1,0 +1,18 @@
+{
+  "id": "wordc_001",
+  "group": "docops",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/wordc_001_repair_hierarchy_and_standardize_styles_seed.docx": "620a7d68ad9853815849f60b3ce37f84a44bf57b41db1c01282572071095adf2"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 1,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 3.954
+}

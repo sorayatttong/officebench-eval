@@ -1,0 +1,88 @@
+{
+ "case": "WS-072",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "021796715950137ff4b9c68174f3077bc610683236ee9617b5dd3",
+ "submission_sha256": "ed967a3e529b5e01b05e27d8dc7c77d5f60043e6df6e1968ab45e4faedc17925",
+ "elapsed_seconds": 9.941,
+ "usage": {
+  "completion_tokens": 583,
+  "prompt_tokens": 3024,
+  "total_tokens": 3607,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-072-J01",
+   "verdict": "evidence_error",
+   "location": "应急全流程操作手册.doc（全文）",
+   "reason": "交付件文本提取失败（ValueError），无法核对是否包含4种预警启动触发场景，需提供可提取的文本内容"
+  },
+  {
+   "id": "WS-072-J02",
+   "verdict": "evidence_error",
+   "location": "应急全流程操作手册.doc（全文）",
+   "reason": "交付件文本提取失败，无法核对预警解除条款，需提供可提取的文本内容"
+  },
+  {
+   "id": "WS-072-J04",
+   "verdict": "evidence_error",
+   "location": "应急全流程操作手册.doc（全文）",
+   "reason": "交付件文本提取失败，无法核对分级报告流程，需提供可提取的文本内容"
+  },
+  {
+   "id": "WS-072-J05",
+   "verdict": "evidence_error",
+   "location": "应急全流程操作手册.doc（全文）",
+   "reason": "交付件文本提取失败，无法核对报告时限要求，需提供可提取的文本内容"
+  },
+  {
+   "id": "WS-072-J06",
+   "verdict": "evidence_error",
+   "location": "应急全流程操作手册.doc 附件应急联络电话清单",
+   "reason": "交付件文本提取失败，无法核对三类电话是否齐全，需提供可提取的文本内容"
+  },
+  {
+   "id": "WS-072-J07",
+   "verdict": "evidence_error",
+   "location": "应急全流程操作手册.doc（全文）",
+   "reason": "交付件文本提取失败，无法核对报告责任人及电话，需提供可提取的文本内容"
+  },
+  {
+   "id": "WS-072-J08",
+   "verdict": "evidence_error",
+   "location": "应急全流程操作手册.doc（全文）",
+   "reason": "交付件文本提取失败，无法核对后期处置6项核心工作，需提供可提取的文本内容"
+  },
+  {
+   "id": "WS-072-J12",
+   "verdict": "evidence_error",
+   "location": "应急全流程操作手册.doc（全文）",
+   "reason": "交付件文本提取失败，无法核对四大类保障措施，需提供可提取的文本内容"
+  },
+  {
+   "id": "WS-072-J14",
+   "verdict": "evidence_error",
+   "location": "应急全流程操作手册.doc（全文）",
+   "reason": "交付件文本提取失败，无法核对五个应急小组表述，需提供可提取的文本内容"
+  },
+  {
+   "id": "WS-072-J18",
+   "verdict": "evidence_error",
+   "location": "应急全流程操作手册.doc 末尾附件",
+   "reason": "交付件文本提取失败，无法核对末尾应急联络电话清单附件及表格格式，需提供可提取的文本内容"
+  },
+  {
+   "id": "WS-072-J19",
+   "verdict": "evidence_error",
+   "location": "应急全流程操作手册.doc（全文）",
+   "reason": "交付件文本提取失败，无法评估格式排版与标题层级，需提供可提取的文本内容"
+  }
+ ]
+}

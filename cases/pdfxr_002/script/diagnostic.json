@@ -1,0 +1,18 @@
+{
+  "id": "pdfxr_002",
+  "group": "docops",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/pdfxr_002_resubmittal_package_selective_replace_preserve_approved_pages_seed.pdf": "72ba6fd7a31fa5221d6081bd03e0b76b1bb58558a52f42e3c4bc9d61a1144653"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 1,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 3.269
+}

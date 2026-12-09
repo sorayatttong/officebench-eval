@@ -1,0 +1,28 @@
+{
+  "case": "pptc_008",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718340134418dc372c31e32e536f515bc41512c86b50e08",
+  "submission_sha256": "28745bd55f1f80c26c8af49ef6bf9014e3f96f6e9de7aaec743d1ef300af1520",
+  "elapsed_seconds": 6.446,
+  "usage": {
+    "completion_tokens": 175,
+    "prompt_tokens": 1209,
+    "total_tokens": 1384,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 14
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pptc_008-R01",
+      "verdict": "fail",
+      "location": "/root/submission/pptc_008_fix_outline_and_align_cards_seed.pptx 第1页 对象2-5",
+      "reason": "交付件第1页内容与原始材料逐字一致：对象2仍为'Permits / Reviewer queue still slow. / Materials / Vendor lead time remains elevated.'，即Materials的说明行仍错误地嵌在Permits下，项目符号层级未修复；对象3-5的卡片文本与颜色统计也与原件完全相同，无任何对齐修复的证据。题面要求修复项目符号层级并将三张工作流卡片对齐成一行，交付未体现任何修改，判定为未落实明确要求。"
+    }
+  ]
+}

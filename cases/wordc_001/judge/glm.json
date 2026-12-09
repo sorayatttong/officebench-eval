@@ -1,0 +1,28 @@
+{
+  "case": "wordc_001",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718344240600632cde03e2cf85ca25a1fd03fe18abe8391",
+  "submission_sha256": "91dab758e83c40e5fb54dd7205231a44787653e861614a62287eee2637f0f77b",
+  "elapsed_seconds": 5.298,
+  "usage": {
+    "completion_tokens": 144,
+    "prompt_tokens": 1353,
+    "total_tokens": 1497,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 31
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "wordc_001-R01",
+      "verdict": "pass",
+      "location": "/root/submission/wordc_001_repair_hierarchy_and_standardize_styles_seed.docx 第10-16行",
+      "reason": "交付件中 `2. Temporary bypass plan` 下的子节已重排为 a. Isolation logic、b. Ventilation constraints、c. Access path，与题面要求一致；其余标题与正文内容保持原样，未改动无关内容，符合仅做层级修复与样式统一的范围要求。"
+    }
+  ]
+}

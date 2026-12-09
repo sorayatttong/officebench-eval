@@ -1,0 +1,28 @@
+{
+ "case": "L3-035",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "02179671623426391c2d2a5c8b87d41c215ad6a031283035586db",
+ "submission_sha256": "16d978da7a12b147425613e99a458b7554b88d8adc0ae0f11c993c45788811f9",
+ "elapsed_seconds": 8.027,
+ "usage": {
+  "completion_tokens": 271,
+  "prompt_tokens": 5632,
+  "total_tokens": 5903,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "L3-035-J01",
+   "verdict": "pass",
+   "location": "/root/submission/docops_v2_l3_035_pdf_stormwater_compliance_public_report_output.pdf 第4页 Outfall Monitoring Results 表、第5页 Corrective Action Register 表、第7页 Green Infrastructure Inventory 表、全文及第1页封面",
+   "reason": "交付中所有更正均已落实且未沿用旧说法：第4页为 'Outfall 07 | E. coli | 140'（非 Outfal 07/410），第5页 CA-001 到期日为 2026-08-25（非 2026-09-01），第7页 Green roof area 为 18,800 sq ft（非 18,000），全文许可年为 2026（如第1页 'Permit Year 2026'、页脚每页 'Riverbend Public Stormwater Report | Permit Year 2026'）。结论均有原报告数据支持（如第2页 'Corrective actions closed | 5 of 6'、'8 active outfalls' 与原PDF第3页一致），并区分了直接观察数据表与合规判断说明（各页 Key points），未出现原始记录无法支持的归因。"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+  "case": "L4-071",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718485203b3954f28f435bddee30da27ebc9f6d6e688b26",
+  "submission_sha256": "2413fcc07df7be5a3f93e9ceeb528ab538da1bfd3081b75d5b5d29acb744cee6",
+  "elapsed_seconds": 6.406,
+  "usage": {
+    "completion_tokens": 320,
+    "prompt_tokens": 6503,
+    "total_tokens": 6823,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 94
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L4-071-R01",
+      "verdict": "fail",
+      "location": "/root/submission/docops_v2_l4_071_word_xlsx_security_incident_notification_clock_incident_memo.docx 与 /root/submission/docops_v2_071_word_xlsx_security_incident_notification_clock_notification_tracker.xlsx（实际交付文件名）",
+      "reason": "题面明确要求输出文件名为 incident_notification_memo.docx 和 breach_notification_tracker.xlsx 并保存到 /root/submission，但实际交付文件名均为带 docops_v2_l4_071_... 前缀的名称，未按指定文件名交付，属于改错交付对象。此外，memo 第16、25、37行及 Reconciliation 表 C3 引用的 tracker 文件名也非题面指定名称。内容层面（发现时间 2026-06-12 09:15、五项工作项、仅公开确认数据、隐藏 Privileged Strategy/Rules 表、公式与定义名）基本符合要求，但文件名不符构成明确要求遗漏。"
+    }
+  ]
+}

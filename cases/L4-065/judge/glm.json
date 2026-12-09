@@ -1,0 +1,28 @@
+{
+  "case": "L4-065",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "02179671842703564679ac7d60129ae9e4930c44bc9a1c462f4ef",
+  "submission_sha256": "e45c5a5ee624bbce815685619d356999c24569bb728b410ce972885ddce3df8a",
+  "elapsed_seconds": 7.181,
+  "usage": {
+    "completion_tokens": 363,
+    "prompt_tokens": 5429,
+    "total_tokens": 5792,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 110
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L4-065-R01",
+      "verdict": "fail",
+      "location": "/root/submission/docops_v2_l4_065_word_ppt_shortlist_interview_package_style_document.docx（文件名）",
+      "reason": "题面明确要求Word输出文件名为 docops_v2_l4_065_word_ppt_shortlist_interview_package_style_input.docx，但交付文件名为 ..._style_document.docx，与指定文件名不符。其余内容基本达标：Word含实时TOC（第16行说明可更新域）、横排项目页（第35-36行'One project per landscape page'）、角色表（第60-63行）与项目表（第76-81行）仅含ROLE-01/02/03与PX-18/PX-24，无PX-31；PPT共7页，第6页为锁定参考网格（'LOCKED'，表10），第3/4/5页使用原生表格，配色含石墨#263238与铜色#C86F3A，角色与项目ID跨文档一致。但输出文件名未按题面指定，属明确要求未落实。"
+    }
+  ]
+}

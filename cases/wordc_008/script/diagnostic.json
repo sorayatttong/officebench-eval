@@ -1,0 +1,18 @@
+{
+  "id": "wordc_008",
+  "group": "docops",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/wordc_008_reorder_sections_and_apply_blue_heading_theme_seed.docx": "d70426e1a4f6825cda03d463278912b5c0a66ae7587982f67c497081e7dc464d"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 1,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 3.314
+}

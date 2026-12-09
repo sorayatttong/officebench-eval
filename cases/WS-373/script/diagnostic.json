@@ -1,0 +1,18 @@
+{
+  "id": "WS-373",
+  "group": "workspace",
+  "scene": "数据分析",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "Logistics_Dept_Summary.md": "f17fb96d578403e64193b49d963dec70f569734abb0c880cdd4c9a25144a7be6"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked",
+  "passed": 4,
+  "checks": 5,
+  "detail": "",
+  "elapsed_seconds": 0.082
+}

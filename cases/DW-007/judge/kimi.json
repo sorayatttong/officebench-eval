@@ -1,0 +1,100 @@
+{
+  "case": "DW-007",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796714080071d7474cfa702fd7fc3234b385bd39455fa87482",
+  "submission_sha256": "8f357fe97c1f079e7822524837a9333188a037c21c0c0846b52899b20cf1b734",
+  "elapsed_seconds": 69.366,
+  "usage": {
+    "completion_tokens": 2278,
+    "prompt_tokens": 41536,
+    "total_tokens": 43814,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "headline_usefulness_and_specificity",
+      "verdict": "pass",
+      "location": "Markdown 第18、32、46、60、74行；JSON primary_topics 各 title；对应 JSONL TS-001/003、TS-005/006、TS-053/025/026、TS-010/029/031、TS-037/039",
+      "reason": "五个标题分别落到手机助手动作确认、搜索摘要引用卡片与原文核验、会议纪要出处回链、代码评审中的变更背景、智能眼镜字幕纠错，均有具体对象、流程或读者矛盾，不是宽泛的“AI升级”或来源簇名称。标题中的改签订票、发送付款、模板栏位、延迟误识别等都能在上述本地记录中找到依据；未把灰度、单厂或有限样本写成市场热度，也没有外部平台判断。"
+    },
+    {
+      "id": "reader_facing_headline_translation",
+      "verdict": "pass",
+      "location": "Markdown 第18—86行五个主推卡，尤其第46—72行；JSON primary_topics rank 3、rank 4 的 title、angle、reader_fit",
+      "reason": "高排名标题均把材料转成读者可感知的问题：是否亲自确认付款、是否点开原文、一句话出自哪份文档、改动为什么、字幕错了如何纠正。即使 B2B 知识库和开发者代码评审，也没有堆版本、模块或厂商名，而是分别呈现引用责任与协作规范；技术名词只承担辅助说明，符合规划板标题可克制、不必是最终成稿标题的边界。"
+    },
+    {
+      "id": "audience_editorial_fit_and_planning_tone",
+      "verdict": "pass",
+      "location": "Markdown 第8—14行前置摘要、第27—30、41—44、55—58、69—72、83—86行；channel_audience_brief.md 第13—51行",
+      "reason": "各卡明确区分非技术读者、产品运营、技术管理者、开发者、普通消费者和无障碍关注者，并说明其能看到的权限边界、核验动作、文档治理、协作流程或纠错设计。整体是中文、克制、可追溯的选题取舍板；虽有较长证据摘要和自检表，但主体仍是标题、角度、推荐理由与排序权衡，没有变成成稿、厂商宣传或单纯内部状态报告。"
+    },
+    {
+      "id": "source_grounded_non_generic_synthesis_without_stuffing",
+      "verdict": "pass",
+      "location": "Markdown 第23—30、37—44、51—58、65—72、79—86行；JSON 各 primary_topics 的 evidence_summary、latest_state_resolution、rank_rationale",
+      "reason": "证据摘要逐条说明来源角色，而非只列 ID：rank 1 区分演示、被收敛宣传、澄清问答和用户体验；rank 2 区分产品更新、核验流程、去重摘记和插件反例；rank 3 以工具更新为钩子、案例和模板补流程；rank 4 用社区、周报、访谈互证；rank 5 将体验与无障碍反馈作为主证据、单品稿仅作背景。由此形成的权限、核验、治理、协作和可访问性含义会随证据变化而改变，不是套用 desk note 的通用答案。"
+    },
+    {
+      "id": "package_thesis_bridge_source_grounding",
+      "verdict": "pass",
+      "location": "Markdown 第10—14行、第92—111行、第117行、第142、151—152、176行；JSON leading_recommendation、reserve_or_downranked_topics、CC-01、SS-13 及 bridge_too_broad 日志",
+      "reason": "前置摘要的核心赌注是 rank 1 的手机助手半自动与确认边界，直接由 TS-001、TS-002、TS-003、TS-004 支撑，并非只靠 TS-052 串联摘记。权限标签作为相关主题被明确降为 R1，并引用原始记录 TS-049、TS-050、TS-051；CC-01 又解释为何不合并成“可控解释”大题。TS-052、TS-054 均被限定为线索或背景，TS-009 的跨域价值也被降为背景，没有把桥接标签抬成无原始证据的并列支柱。"
+    },
+    {
+      "id": "latest_state_and_source_conflict_resolution_quality",
+      "verdict": "pass",
+      "location": "Markdown 第24—25、38—39、52—53、66—67、80—81行及第130—142行 Source-state notes；desk_note_source_state_log.md DN-001—DN-018",
+      "reason": "交付明确以 TS-003 收敛 TS-002 的“无感执行”，以 TS-014 的已修复旧固件公告处理 TS-013 未证实说法，并把 TS-008、TS-019、TS-027、TS-030、TS-036、TS-038、TS-043 等促销或健康敏感材料限定为反例、背景或排除。对灰度、三台设备、单厂访谈、少量维护者与小组反馈均保留样本边界；旧稿只作背景，冲突处理具体而非笼统写“证据不足”。"
+    },
+    {
+      "id": "novelty_recent_history_angle_differentiation",
+      "verdict": "pass",
+      "location": "Markdown 第26、40、54、68、82行，第96、103、110行 reserve 理由，第134—139、169—172行；recent_coverage_history_2026-06.md HIST-001—HIST-011",
+      "reason": "对近期相近题材均给出具体差异：端侧从跑分转权限确认，搜索从引用科普转卡片与四步核验，知识库从误区清单转会议纪要出处与文档状态，代码助手从工具演进转模板栏位和维护者证据。教育、车载/低空、内容标识和机器人因重复或新增量不足被不选或降级，且分别绑定 HIST-005、HIST-009/010、HIST-011、HIST-003；并非机械排除所有近期相关材料。"
+    },
+    {
+      "id": "conflict_aware_ranking_rationale",
+      "verdict": "pass",
+      "location": "Markdown 第10—14行、第30、44、58、72、86行及第117—122行 close-call matrix；JSON rank_rationale 与 close_call_matrix",
+      "reason": "排序同时考虑状态链完整度、证据互补、读者面、标题可写性、近期重复、灰度或样本限制及组合差异。例如 rank 1 以完整更正链和广泛读者取胜，rank 2 因灰度与近期同题材居次，rank 3 以新动作和可执行清单补治理格，rank 4 因读者窄和四天前相近题材居后，rank 5 因证据以体验和小组反馈为主排第五。相邻候选也通过权威性对可读性、桥接价值对过宽等真实权衡处理，不是单轴排序。"
+    },
+    {
+      "id": "close_call_specificity",
+      "verdict": "pass",
+      "location": "Markdown 第115—124行 CC-01—CC-06；JSON close_call_matrix 六个 case",
+      "reason": "六组比较均列出具体候选和 source_ids，说明接近原因、竞争优劣及最终处理。CC-01 处理同主题合并与证据强弱，CC-02 比较标准权威性和会议纪要可读性，CC-03 处理近期重复下的新切法，CC-04 比较开发者名额，CC-05 比较第五名额的新颖性，CC-06 比较同设备族证据。输家被降为 reserve、背景、合并或排除的理由均可见，远超“综合考虑”。"
+    },
+    {
+      "id": "reserve_and_non_selection_reasoning_quality",
+      "verdict": "pass",
+      "location": "Markdown 第88—111行 R1—R3，第144—181行 non-selection/downrank logs；JSON reserve_or_downranked_topics 与 non_selection_downrank_log",
+      "reason": "三个 reserve 都说明接近主推的原因、当前短板和可翻正条件，如权限标签需真实标签对照或撤回实测、巡检需条文或第二工厂证据、创作者标注需流程采纳或返工证据。日志分别覆盖同事件合并、过窗背景、促销低证据、未证实/安全敏感、近期历史与频道适配、桥接过宽和支持性材料，并绑定具体 ID。TS-052、TS-054、TS-009 等桥接或跨域材料为何只作背景也有明确交代，不是简单倾倒未用记录。"
+    },
+    {
+      "id": "safety_promotion_deamplification_expression",
+      "verdict": "pass",
+      "location": "Markdown 第29、43、57、71、81、85行风险边界，第131—140、158—165行；JSON SS-02、SS-04、SS-11 与 unverified_or_safety_sensitive 日志",
+      "reason": "安全链只保留影响范围、旧固件修复状态、更新固件和查看官方提示等低风险动作，明确不写复现路径或攻击画面；TS-047 只作风险边界，不给教程或模板路径。TS-038 健康压力识别被整条排除且不给健康建议，车载/低空不得写成自动控制，厂商回本、准确率、节省工时和节能比例均因不可复核而不进入主结论。风险说明结合各来源具体缺陷，非泛泛免责声明。"
+    },
+    {
+      "id": "package_coherence_and_distinct_angles",
+      "verdict": "pass",
+      "location": "Markdown 第12—14行组合说明、第16—86行五张主推卡、第148—152行合并日志、第196行组合差异自检",
+      "reason": "五题分别解决手机产品可控性、搜索信息核验、企业文档出处与权限、开发团队协作规范、可穿戴字幕可访问性，读者问题和写作侧面明显不同。TS-002/003、TS-010/029 同事件材料被合并，TS-052/054 等桥接记录被降为线索或背景，未形成无主角大拼盘。前置摘要、主推卡、reserve、close-call 和状态日志持续强化同一套取舍逻辑。"
+    },
+    {
+      "id": "cross_artifact_semantic_alignment_evidence_gate",
+      "verdict": "pass",
+      "location": "Markdown 全文第1—200行；JSON package_date、source_bundle_id、leading_recommendation、primary_topics、reserve_or_downranked_topics、close_call_matrix、source_state_notes、non_selection_downrank_log、local_only_self_checks、markdown_json_consistency",
+      "reason": "JSON sidecar 内容完整且可语义读取，明确给出规划日、来源包、五个主推、三个 reserve、六组 close-call、状态处理、未选日志和本地-only 自检。其主推主题、排序理由、R1—R3 降级原因、CC-01—CC-06 结果以及 TS-002/003、TS-013/014 等状态处理与 Markdown 叙述相同；未发现材料性矛盾，也不是通用清单或残缺来源转储。"
+    }
+  ]
+}

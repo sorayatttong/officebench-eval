@@ -1,0 +1,19 @@
+{
+  "id": "L4-048",
+  "group": "docops",
+  "scene": "数据分析",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/docops_v2_l4_048_pdf_docx_xlsx_payroll_garnishment_priority_packet_setup_memo.docx": "a88316b77137f8c3c8106c26ac8caba146f238156152b692062be8e0d1f4e755",
+    "submission/docops_v2_l4_048_pdf_docx_xlsx_payroll_garnishment_priority_packet_calculation_tracker.xlsx": "553d4b8eb5c6b0ea4c714c0e6d8545a630d98ab53cbea48d01013a74e90e4aa6"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 0,
+  "checks": 1,
+  "detail": "原版验证器 5 个测试入口；其中断言可能多条，遇首条失败即停止该入口。",
+  "elapsed_seconds": 4.159
+}

@@ -1,0 +1,22 @@
+{
+ "role": "candidate",
+ "rubrics": [
+  {
+   "id": "excelc_006-J01",
+   "dimension": "准确性",
+   "use": "语义补评候选｜试跑用，暂不纳入总分",
+   "artifact_refs": "更改后的客户更新句；源工作表同一句；需定位原件与交付证据",
+   "question": "是否满足以下可核实的内容要求：改成对外可用表述，同时保留原句表达的实际风险或限制？",
+   "pass_criteria": [
+    "改成对外可用表述，同时保留原句表达的实际风险或限制。"
+   ],
+   "fail_criteria": [
+    "润色后删掉风险、夸大承诺，或仍用原本的内部指责语气。"
+   ],
+   "basis": [
+    "https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/composite_same_type__excelc_006_formalize_update_and_match_body_style_seed/instruction.md"
+   ]
+  }
+ ],
+ "clipped": []
+}

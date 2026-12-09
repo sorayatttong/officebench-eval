@@ -1,0 +1,26 @@
+{
+  "case": "L3-008",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "items": [
+    {
+      "id": "L3-008-R01",
+      "verdict": "evidence_error",
+      "location": "查找范围：交付文件 /root/submission/docops_v2_l3_008_docx_mobility_board_packet_release_output.docx 第1—90行及第4—12行目录；题面要求的真实 Word TOC 域、页眉、页码页脚和 Appendix A 新页设置未包含在当前文本提取中。",
+      "reason": "现有提取可核对主要公开内容与表格数据：第14、19、21、23、26、28、30、37行按指定顺序列出各节，第40—90行保留七类表格数据，第58—64行差异计算及合计正确，且未见题面要求排除的内部备注。但本评分点还要求保留真实 Word TOC 域、规范页眉“Northbank Mobility Pilot | Public Board Packet 2026-11-04”、页码页脚，以及将 Appendix A 移到新页。当前仅有第4—12行的目录文字和第38行“begins on a new page”的声明，无法确认 TOC 域代码、页眉页脚 XML、页码域或分页符/段前分页属性；也不能据此判定这些结构必然缺失。因此缺少上述 DOCX 结构与版式证据，不能对完整工作流作通过或失败判定。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 314,
+    "prompt_tokens": 4877,
+    "total_tokens": 5191,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "elapsed_seconds": 12.884,
+  "attempts": []
+}

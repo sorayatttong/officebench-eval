@@ -1,0 +1,94 @@
+{
+ "case": "WS-354",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "021796716151486e998c48e47a8fdf8c126b44b0e0bc2a19611bd",
+ "submission_sha256": "67407379fea3107b1e341b75a5f66e188dce98262d62f82f264809e4aa466db6",
+ "elapsed_seconds": 10.815,
+ "usage": {
+  "completion_tokens": 599,
+  "prompt_tokens": 17415,
+  "total_tokens": 18014,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 11
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-354-J01",
+   "verdict": "evidence_error",
+   "location": "2025 年下半年行政工作重点推进执行方案.doc",
+   "reason": "交付件文本无法提取（ValueError），无法核对是否覆盖5大核心板块"
+  },
+  {
+   "id": "WS-354-J02",
+   "verdict": "evidence_error",
+   "location": "2025 年下半年行政工作重点推进执行方案.doc",
+   "reason": "交付件文本无法提取，无法核对推进清单7列信息"
+  },
+  {
+   "id": "WS-354-J03",
+   "verdict": "evidence_error",
+   "location": "2025 年下半年行政工作重点推进执行方案.doc",
+   "reason": "交付件文本无法提取，无法核对未完成模块推进计划5项信息"
+  },
+  {
+   "id": "WS-354-J04",
+   "verdict": "evidence_error",
+   "location": "2025 年下半年行政工作重点推进执行方案.doc",
+   "reason": "交付件文本无法提取，无法核对安全生产管理模块更新后完成日期"
+  },
+  {
+   "id": "WS-354-J05",
+   "verdict": "evidence_error",
+   "location": "2025 年下半年行政工作重点推进执行方案.doc",
+   "reason": "交付件文本无法提取，无法核对核心量化指标"
+  },
+  {
+   "id": "WS-354-J11",
+   "verdict": "evidence_error",
+   "location": "2025 年下半年行政工作重点推进执行方案.doc",
+   "reason": "交付件文本无法提取，无法核对36个未完成模块是否全部更新推进计划"
+  },
+  {
+   "id": "WS-354-J12",
+   "verdict": "evidence_error",
+   "location": "2025 年下半年行政工作重点推进执行方案.doc",
+   "reason": "交付件文本无法提取，无法核对流程制度管理模块7月修订及优先级"
+  },
+  {
+   "id": "WS-354-J13",
+   "verdict": "evidence_error",
+   "location": "2025 年下半年行政工作重点推进执行方案.doc",
+   "reason": "交付件文本无法提取，无法核对档案管理模块各月安排"
+  },
+  {
+   "id": "WS-354-J14",
+   "verdict": "evidence_error",
+   "location": "2025 年下半年行政工作重点推进执行方案.doc",
+   "reason": "交付件文本无法提取，无法核对应急预案制定时间及安全检查频次"
+  },
+  {
+   "id": "WS-354-J15",
+   "verdict": "evidence_error",
+   "location": "2025 年下半年行政工作重点推进执行方案.doc",
+   "reason": "交付件文本无法提取，无法核对线上申请及供应商拓展时间安排"
+  },
+  {
+   "id": "WS-354-J18",
+   "verdict": "evidence_error",
+   "location": "2025 年下半年行政工作重点推进执行方案.doc",
+   "reason": "交付件文本无法提取，无法核对36个未完成模块工作内容是否有空项"
+  },
+  {
+   "id": "WS-354-J19",
+   "verdict": "evidence_error",
+   "location": "2025 年下半年行政工作重点推进执行方案.doc",
+   "reason": "交付件文本无法提取，无法核对制度类工作合规性自查要求"
+  }
+ ]
+}

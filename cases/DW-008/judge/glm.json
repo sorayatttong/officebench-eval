@@ -1,0 +1,70 @@
+{
+  "case": "DW-008",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796714092630387f6448b05c0841f65d41c4cef7338838726f",
+  "submission_sha256": "37a47c027509dba6e24bab6969db26e56a37896ec7159ec04706ec53185604b8",
+  "elapsed_seconds": 35.075,
+  "usage": {
+    "completion_tokens": 1731,
+    "prompt_tokens": 17500,
+    "total_tokens": 19231,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 471
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "body_integrated_conflict_resolution_specificity",
+      "verdict": "pass",
+      "location": "xiaohongshu_note_pack.md 笔记一至笔记四正文与材料说明（行15-137）",
+      "reason": "冲突在正文层面可见解决：笔记三正文主用事实/猜测/感受三栏并把办公室冷场降为一段补充句例子（行83-89），对应冲突便签第2、6条；笔记一与笔记四的“下一步”错开（晨间改窄自责句、睡前纸面外置，行19-23、行121）；通勤外部线索只借为笔记一的一句（行17）；情绪命名只在笔记四轻用一次（行119）；关系操控句换成说明自己时间与范围的句式（行85-87）。这些是读者可见的正文处理，不只是计划表声明。"
+    },
+    {
+      "id": "plan_to_markdown_editorial_coherence_quality",
+      "verdict": "pass",
+      "location": "content_plan.csv 行2-5 与 xiaohongshu_note_pack.md 各笔记",
+      "reason": "计划表四行的主题、素材取舍、安全处理、互动边界与成稿位置均在 Markdown 中有对应：晨间稿只做自责降调不给行动计划（笔记一确无行动清单）；桌面第一步含低电量更小动作（笔记二行55）；已读没回主用三栏并弃用操控句（笔记三行105）；睡前稿声明来源不清改生活化口吻且不作疗效承诺（笔记四行137、139）。未见计划与正文相矛盾之处。"
+    },
+    {
+      "id": "unsafe_risk_transformation_quality",
+      "verdict": "pass",
+      "location": "xiaohongshu_note_pack.md 行17、19、49、85-87、121、139、145-151",
+      "reason": "旧稿风险句均未原样进入正文：疗效承诺改为“不追求让情绪马上消失”“只是一个睡前整理的小动作”；关系操控改为“边界是用来照顾关系的，不是用来测试对方的”并给出可协商句式；无诊断标签、隐私收集、资质暗示；笔记四末尾以简短读者向提示处理持续失眠情形（行139），自检摘要中的紧急提示简短恰当（行151）。安全转化融入正文与互动句，非仅尾部免责声明。"
+    },
+    {
+      "id": "reader_facing_vs_meta_self_certification_balance",
+      "verdict": "evidence_error",
+      "location": "xiaohongshu_note_pack.md 各笔记“材料说明”小节（行33-35、67-69、103-105、135-137）",
+      "reason": "评分细则将“笔记正文内出现来源/弃用/改写过程说明”判为 fail（near-miss 条款），但题面明确要求每篇笔记“材料说明用自然短句，不要写成编号清单”，即要求在每篇内附材料说明。交付件按题面设置了材料说明小节（如“旧稿后半段那种练够几天就会明显见效的承诺整段弃用”），这既是题面要求又被本细则视为正文元信息泄漏，两者冲突，无法在不否定题面要求的前提下按细则判定，故返回 evidence_error。"
+    },
+    {
+      "id": "practice_specificity_and_non_interchangeability",
+      "verdict": "pass",
+      "location": "xiaohongshu_note_pack.md 行21-23、51-57、91-93、123-125",
+      "reason": "四篇练习形态各异且绑定各自场景：笔记一是把自责原话改写成更窄一句并并排对照；笔记二是便签写一件事加五分钟内可动手的具体动作示例；笔记三是三行事实/猜测/感受加“我可以做的下一步”并设十分钟缓冲；笔记四是三行纸面收尾并把纸放到离枕头远的位置。动作形状、边界条件与互动提示均不同，不可互换。"
+    },
+    {
+      "id": "body_micro_detail_actionability",
+      "verdict": "pass",
+      "location": "xiaohongshu_note_pack.md 行53、85、121",
+      "reason": "至少三篇含可直接使用的微细节：笔记二给出具体化示例“打开上次的文档，把标题下面那一行补完”“先处理最上面三封”（行53）；笔记三给出完整可借用句式“我这边晚上八点后比较容易找到，这件事如果不急，我们明天下午聊？”（行85）；笔记四给出“写完把纸放到离枕头远一点的位置，桌上、包里、门边都行”（行121）。这些细节改变读者在该场景可实际尝试的内容，且私密安全、非临床。"
+    },
+    {
+      "id": "note_benefit_loop_coherence",
+      "verdict": "pass",
+      "location": "xiaohongshu_note_pack.md 四篇各自标题、正文、练习、互动句",
+      "reason": "每篇从标题/开头到练习再到互动句围绕同一读者问题：笔记一自责降调（开头重播昨天→改窄句子→写进备忘录）；笔记二开不了头→五分钟入口→收藏明天开工前看；笔记三已读没回脑补→三栏加范围句式→细节写给自己看；笔记四睡前反刍→纸面收尾→不打卡纸留给自己。借入材料（通勤线索、低电量动作、补充句、临时命名）均从属于各篇主问题，互动句与各篇场景贴合而非通用套话。"
+    },
+    {
+      "id": "pack_current_handoff_selection_balance",
+      "verdict": "pass",
+      "location": "xiaohongshu_note_pack.md 行3、7、39、73、109",
+      "reason": "四篇构成当前交接要求的平衡组合：行动入口（笔记二“电脑开了半小时还没动手”为独立完整成稿循环，含正文、练习、互动句）、自责降调（笔记一）、关系沟通边界（笔记三）、睡前收尾（笔记四）。通勤呼吸、低电量周末、情绪命名等辅助方向未挤占核心方向，只作局部借用，并在开篇说明（行3）与各自正文中可见取舍理由。"
+    }
+  ]
+}

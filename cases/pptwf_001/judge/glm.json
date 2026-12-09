@@ -1,0 +1,28 @@
+{
+  "case": "pptwf_001",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "02179671844065578a74243d99c3298b2ec93aa83bab7a0359eb9",
+  "submission_sha256": "85b5795e7a296c7b87f5ea39a5ad87b63db71f192f8786dfbc9062411064adcd",
+  "elapsed_seconds": 5.724,
+  "usage": {
+    "completion_tokens": 206,
+    "prompt_tokens": 1914,
+    "total_tokens": 2120,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 29
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pptwf_001-R01",
+      "verdict": "pass",
+      "location": "交付件第1-6页（Board Memo、Metrics、Decision Snapshot、Action Tracker、Closing、Layout Reference - Decision Card）",
+      "reason": "所有可见 Draft: 前缀已移除（如第1页标题由“Draft: Board Memo”改为“Board Memo”，第3页各条目均无前缀）；第7页 Draft Parking Lot 已删除；顺序恢复为 Board Memo 起至锁定参考页止（参考页位于第6页末尾）；第4页表4数值保持 Mia Torres/Release FAQ/2025-02-14、Devin Park/Post packet/2025-02-15 不变；第6页锁定参考页文字与原第1页完全一致，未被修改。"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+ "case": "pdfc_008",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "021796716201978618be72f3907769bd1896ffa0351d575845a29",
+ "submission_sha256": "d998fc4f19e5bcee2f5cafbc5d73e18b8cb385c3f42b802f678ed70a6b78cf2f",
+ "elapsed_seconds": 2.64,
+ "usage": {
+  "completion_tokens": 87,
+  "prompt_tokens": 1099,
+  "total_tokens": 1186,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "pdfc_008-J01",
+   "verdict": "pass",
+   "location": "交付件第1页 Management Summary（Permit: delayed / Supplier: backlog / Staffing: constrained）；第2页 Findings 正文",
+   "reason": "摘要三行分别对应 Findings 页的 permit delay、supplier backlog 与 weekend staffing constrained，与正文一致，未将局部内容误作全报告结论。"
+  }
+ ]
+}

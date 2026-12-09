@@ -1,0 +1,100 @@
+{
+ "case": "WS-038",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "0217967155665051883cd0e543057f1d760ca21bba67f3c6580f8",
+ "submission_sha256": "5c5fb65d975259fe486da220c210c501be195aa99226517917e50b4b4d78ec4f",
+ "elapsed_seconds": 26.096,
+ "usage": {
+  "completion_tokens": 1521,
+  "prompt_tokens": 78153,
+  "total_tokens": 79674,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 339
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-038-J01",
+   "verdict": "fail",
+   "location": "analysis_structure_results.xlsx 工作表01_总览指标 B4、B8、B10",
+   "reason": "题面要求核对在职总数57人、平均年龄31.84岁、平均工龄5.23年。交付中B4=57、B8=31.84相符，但B10平均工龄=2.91年，与评分点要求的5.23年不符。"
+  },
+  {
+   "id": "WS-038-J02",
+   "verdict": "pass",
+   "location": "analysis_structure_results.xlsx 工作表03_学历结构 B6、C6、B7、C7",
+   "reason": "本科B6=44人、C6=0.7719（77.19%），大专B7=12人、C7=0.2105（21.05%），与评分点一致。"
+  },
+  {
+   "id": "WS-038-J03",
+   "verdict": "pass",
+   "location": "analysis_structure_results.xlsx 工作表04_部门与岗位结构 A5、B5、C5",
+   "reason": "研发部B5=25人、C5=0.4386（43.86%），与评分点一致。"
+  },
+  {
+   "id": "WS-038-J04",
+   "verdict": "pass",
+   "location": "analysis_structure_results.xlsx 工作表06_性别与政治面貌 B4、C4、B5、C5",
+   "reason": "男B4=48人、C4=0.8421（84.21%），女B5=9人、C5=0.1579（15.79%），与评分点一致。"
+  },
+  {
+   "id": "WS-038-J06",
+   "verdict": "fail",
+   "location": "analysis_resignation_results.xlsx 工作表01_年度离职趋势 B9、D8",
+   "reason": "题面要求核对年度总离职50人、整体离职率87.72%。交付中离职合计B9=40人，2020年离职率D8=0.3178（31.8%），与评分点数值不符。"
+  },
+  {
+   "id": "WS-038-J07",
+   "verdict": "pass",
+   "location": "analysis_resignation_results.xlsx 工作表04_离职原因分类 B4、C4、B5、C5",
+   "reason": "试用期不合格B4=18人、C4=0.45（45.0%），个人辞职B5=17人、C5=0.425（42.5%），与评分点一致。"
+  },
+  {
+   "id": "WS-038-J08",
+   "verdict": "fail",
+   "location": "analysis_resignation_results.xlsx 工作表03_离职人员部门与岗位分布 B5、B6、B7",
+   "reason": "题面要求研发部、工程部、技术部离职人数均为0。交付中研发部B5=18人、工程部B6=4人、技术部B7=11人，均不为0，与评分点不符。"
+  },
+  {
+   "id": "WS-038-J09",
+   "verdict": "pass",
+   "location": "analysis_cost_results.xlsx 工作表01_月度成本总表 J13、L13",
+   "reason": "10月成本合计J13=554569元，人均成本L13=9729.28元，与评分点一致。"
+  },
+  {
+   "id": "WS-038-J11",
+   "verdict": "fail",
+   "location": "analysis_cost_results.xlsx 工作表05_部门成本分摊 G8、G10",
+   "reason": "题面要求销售部人均月度成本9732.69元、财务部9704.96元。交付中销售部G8=9705.15元、财务部G10=9091.62元，与评分点数值不符。"
+  },
+  {
+   "id": "WS-038-J13",
+   "verdict": "pass",
+   "location": "人力资源多维度交叉分析报告-4c77910118.pdf 第6-21页（三、四、五章）",
+   "reason": "报告含'三、人员结构分析'（第6页起）、'四、离职相关分析'（第10页起）、'五、人力资源成本分析'（第15页起）三个核心部分，符合要求。"
+  },
+  {
+   "id": "WS-038-J14",
+   "verdict": "pass",
+   "location": "人力资源多维度交叉分析报告-4c77910118.pdf 第6-9页 表3-1、3-2、3-3、3-4",
+   "reason": "人员结构分析章含表3-1年龄结构、表3-2学历结构、表3-3部门人员结构明细、表3-4工龄结构，四类分布统计齐备。"
+  },
+  {
+   "id": "WS-038-J17",
+   "verdict": "pass",
+   "location": "人力资源多维度交叉分析报告-4c77910118.pdf 第22页 7.2对策建议 表7-1",
+   "reason": "表7-1针对结构（招聘配额重构、职级体系改革）、离职管控（18个月留存计划、试用期管理规范化、合同续签）、成本管控（培训预算提升、成本核算颗粒度下沉）均给出针对性建议及量化目标。"
+  },
+  {
+   "id": "WS-038-J18",
+   "verdict": "pass",
+   "location": "人力资源多维度交叉分析报告-4c77910118.pdf 第23页 八、结论",
+   "reason": "结论章提出'结构失衡—高流动—成本刚性'循环的综合判断，并引用离职率31.8%、契合度51.6%、职级集中86%等前文数据分析结果，结论基于数据得出。"
+  }
+ ]
+}

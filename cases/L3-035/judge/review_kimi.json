@@ -1,0 +1,26 @@
+{
+  "case": "L3-035",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "items": [
+    {
+      "id": "L3-035-J01",
+      "verdict": "fail",
+      "location": "原件第2页Correction Log、第5页Outfall Monitoring Results；交付/root/submission/docops_v2_l3_035_pdf_stormwater_compliance_public_report_output.pdf第4页监测表及Key points，第2页Executive Compliance Summary",
+      "reason": "题面明确要求将“E. coli 410”修正为“E. coli 140”，原件第5页同时记录公共阈值为235。交付第4页虽把结果改为140，却仍保留“Exceeds threshold”，并在Key points中断言“Outfall 07 is reported as exceeding the E. coli threshold”。140低于235，该结论与修正后的直接观察记录矛盾，属于沿用要求修正的旧说法，且交付未解释这一不一致。第2页“Substantial compliance”等总体判断本身有原件第3页支持，但不能消除第4页这一事实与合规判断冲突，因此不满足评分点。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 237,
+    "prompt_tokens": 4124,
+    "total_tokens": 4361,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "elapsed_seconds": 7.316,
+  "attempts": []
+}

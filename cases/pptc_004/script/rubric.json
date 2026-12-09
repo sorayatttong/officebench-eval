@@ -1,0 +1,31 @@
+{
+ "rule": {
+  "id": "pptc_004-V3-C01",
+  "question": "客户更新是否仍等修订的安装日期确认后再发",
+  "artifact_refs": "源第1页工作表 Client update 行和第三条草稿；交付同页 Client update 要点。",
+  "pass": "Client update 仍以安装日期获确认作为发布前提。",
+  "fail": "Client update 明确说即使日期没有确认也先发，或将尚待发布写成已发布。"
+ },
+ "script_boundary": "脚本查表格、要点标签及依赖词出现。",
+ "git_revision": "ccf7a751bc5c8a69c1cdd0400125d53455b33be3",
+ "scope_quote": "Insert a new `Status` column between `Milestone` and `Due Date` in the table on Slide 1, then rewrite the three draft bullets on that slide into exactly three labeled bullets starting `Vendor status:`, `Install date:`, and `Client update:` in that order.",
+ "expected_script": {
+  "correct": "pass",
+  "semantic_mutant": "pass"
+ },
+ "expected_judge": {
+  "correct": "pass",
+  "semantic_mutant": "fail"
+ },
+ "actor": "deepseek-v4-1-flash-261017",
+ "provenance": {
+  "officebench_formal_v3_controls.py": "dacfd9ca597de85382c985479b3690eb313eb4d26569b4f88a9531ea5ca26cf7",
+  "workbuddy_ark_runs/remaining376-dec06/pptc_004/run.json": "3cc109198efdf372ccb544a832000c394df4ccb175e13908d018ad4a93ab0bbc",
+  "workbuddy_ark_runs/remaining376-dec06/pptc_004/mount.json": "72560020a1b458c44c187d4afc689f61b3d52b74b3ad1a6385e9ad60b3229947",
+  "workbuddy_ark_runs/remaining376-dec06/pptc_004/submitted_prompt.txt": "29a5015f336848d1072c8d5bb5f3c17cfa74b5d4a463403591dd34b01d996caf",
+  "workbuddy_ark_runs/remaining376-dec06/pptc_004/delta/submission/pptc_004_expand_table_and_polish_draft_slide_seed.pptx": "d05a9122419d5dc569bd8139feaa13c5068423140ef0a8d4a7ef3c49f0185c5d",
+  "workbuddy_ark_runs/scoring-adjudication-v2/formal-v3-replay/pptc_004/fixtures/correct/pptc_004_expand_table_and_polish_draft_slide_seed.pptx": "d390239a979c332c3ac12e53e4443782dfc2f8691df86d26d74bb7b6de30a044",
+  "workbuddy_ark_runs/scoring-adjudication-v2/formal-v3-replay/pptc_004/fixtures/semantic_mutant/pptc_004_expand_table_and_polish_draft_slide_seed.pptx": "eabf6162c079bca94b1178180cd62fffa0b8a7f35c08539187167965e2249e0e"
+ },
+ "freeze_sha256": "8fe17eaf5cf0cdb3949bfab7edcb56d69e6ab1a60bd70192444f47cfa980356e"
+}

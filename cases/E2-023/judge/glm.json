@@ -1,0 +1,28 @@
+{
+  "case": "E2-023",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "0217967182755946bc656bbd49cfaee971fadc31892ba5b92df22",
+  "submission_sha256": "a0990c0039704477c736bb86fe60d43e95acef4fa6840b3aa279bc5d1d280dba",
+  "elapsed_seconds": 3.804,
+  "usage": {
+    "completion_tokens": 190,
+    "prompt_tokens": 2091,
+    "total_tokens": 2281,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 37
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-023-R01",
+      "verdict": "pass",
+      "location": "edited.pptx 第2页 对象4（Margin 38%）卡片；第2页显式RGB统计",
+      "reason": "题面要求仅将第2页Margin卡片填充色改为#DFF3E4。对比原件与交付件第2页RGB统计：原件中FFF2CC出现1次，交付件中该色消失并新增DFF3E4出现1次，其余颜色及计数完全一致，说明仅一张卡片填充色被替换为指定色；第2页对象1-8文字内容与原件逐条一致，其他页颜色统计无变化，未见文字或布局改动。"
+    }
+  ]
+}

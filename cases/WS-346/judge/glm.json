@@ -1,0 +1,106 @@
+{
+ "case": "WS-346",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "021796715817386685dd688fda9066453388d2a04a134efabc54d",
+ "submission_sha256": "be17d73fd430505861c5931dd2d3c228ff51b7fbffdd92e4081ff5546b5cc3b9",
+ "elapsed_seconds": 17.975,
+ "usage": {
+  "completion_tokens": 1419,
+  "prompt_tokens": 36880,
+  "total_tokens": 38299,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 580
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-346-J01",
+   "verdict": "pass",
+   "location": "固定资产全流程管理闭环表格.csv 第2-4行（序号1-3）",
+   "reason": "包含资产01（XZ**04）、资产06（XZ**09）、资产12（XZ**15）三项报废资产，环节均为报废申请待审批"
+  },
+  {
+   "id": "WS-346-J02",
+   "verdict": "pass",
+   "location": "CSV 第3行（序号2）申请部门/已证实字段列",
+   "reason": "资产01标注部门销售部、数量5、单价420.00、总价2100.00，与要求一致"
+  },
+  {
+   "id": "WS-346-J03",
+   "verdict": "fail",
+   "location": "CSV 第2-4行",
+   "reason": "三行均未填写报废原因，原因及状况列为待核，未统一填写\"达到使用年限，性能无法满足办公需求\""
+  },
+  {
+   "id": "WS-346-J04",
+   "verdict": "fail",
+   "location": "CSV 第2-4行 申请部门列",
+   "reason": "申请部门列均填\"待核（台账未登记使用部门）\"或\"待核\"，未填写销售部、生产部、综合部（部门信息仅出现在已证实字段中）"
+  },
+  {
+   "id": "WS-346-J05",
+   "verdict": "fail",
+   "location": "CSV 第2-4行 申请日期列",
+   "reason": "申请日期均为\"待核\"，未填写2026-04-07，且基准日为2025-04-03"
+  },
+  {
+   "id": "WS-346-J06",
+   "verdict": "pass",
+   "location": "CSV 第23-27行（序号22-26）",
+   "reason": "包含物品1至物品5共5项过期提醒信息"
+  },
+  {
+   "id": "WS-346-J07",
+   "verdict": "pass",
+   "location": "CSV 第23行（序号22）过期日/备注列",
+   "reason": "物品1标注过期日2024-11-07，备注\"已过期147天（过期日2024-11-07）\"并给出立即封存处置动作，满足已过期提醒要求"
+  },
+  {
+   "id": "WS-346-J08",
+   "verdict": "pass",
+   "location": "CSV 第24-27行（序号23-26）备注列",
+   "reason": "物品2-5均标注日期字段空白、过期日无法确定、不能认定是否过期，并列出需补录的入库日期与生产日期，语义与要求一致"
+  },
+  {
+   "id": "WS-346-J09",
+   "verdict": "fail",
+   "location": "CSV 第6-9行（台账待更新环节）",
+   "reason": "未显示报废资产更新后数量为3的统计，各资产行闭环状态均为未闭环，无更新后数量汇总"
+  },
+  {
+   "id": "WS-346-J10",
+   "verdict": "fail",
+   "location": "CSV 全表",
+   "reason": "未计算报废资产更新后总净值4767元（2100+372+2295），表中无该汇总数据"
+  },
+  {
+   "id": "WS-346-J12",
+   "verdict": "pass",
+   "location": "CSV 全部数据行",
+   "reason": "各行列数一致、无空字段，无法证实的字段均以\"待核\"及具体说明填充而非留空"
+  },
+  {
+   "id": "WS-346-J14",
+   "verdict": "pass",
+   "location": "CSV 第23-27行 存放地点列",
+   "reason": "物品1-5分别标注1号至5号货架，存放位置明确"
+  },
+  {
+   "id": "WS-346-J15",
+   "verdict": "pass",
+   "location": "CSV 环节列（报废申请待审批/台账待更新/过期提醒）",
+   "reason": "同时覆盖报废申请流程（含签批流转与下一步动作）和过期物品汇总提醒两项任务，无遗漏"
+  },
+  {
+   "id": "WS-346-J16",
+   "verdict": "pass",
+   "location": "固定资产全流程管理闭环表格.csv 全文",
+   "reason": "文件为CSV格式，首行表头与各数据行字段分隔一致，引号转义规范，可直接用Excel打开"
+  }
+ ]
+}

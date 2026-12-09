@@ -1,0 +1,28 @@
+{
+  "case": "L4-060",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217967184221259353385fe630b7f14ffad7effd7fdaecda3071",
+  "submission_sha256": "47aeb3da93bb9560417cbb28c093e72060db0178eddb3b4e3b3b7cc07c465dd2",
+  "elapsed_seconds": 10.465,
+  "usage": {
+    "completion_tokens": 400,
+    "prompt_tokens": 4680,
+    "total_tokens": 5080,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "L4-060-R01",
+      "verdict": "evidence_error",
+      "location": "查找范围：/root/submission 下题面指定文件 docops_v2_l4_060_ppt_xlsx_conference_digital_signage_runofshow_input.pptx、digital_signage_run_of_show.xlsx，以及匿名交付中的 docops_v2_l4_060_ppt_xlsx_conference_digital_signage_runofshow_deck.pptx、docops_v2_l4_060_ppt_xlsx_conference_digital_signage_runofshow_workbook.xlsx；重点为 PPTX 第1—5页、工作簿 Run of Show!A2:J6 与 Screen Checks、Rules 工作表。",
+      "reason": "内容证据部分符合要求：匿名 PPTX 第1页为封面，第2—4页仅展示 SIG-01、SIG-02、SIG-03，第5页为 Locked Screen-Safe Reference，提取文本未见 OPS-99、VIP、green room 或 radio；匿名工作簿 Run of Show!A6:J6 保留 OPS-99，H6=Do Not Publish，并有公式及条件格式范围。但无法据此判定完整交付通过：实际交付文件名与题面要求的两个指定文件名均不一致，且未提供指定路径下文件是否另以要求名称存在的证据；同时，原题明确要求保留的 native table、print area、freeze panes、data validation、defined names 及 Rules 工作表实际隐藏状态均未在提取结果中体现。现有单元格公式中出现 PublicSlots、PublicSlotCount 名称，Rules 文本自称 hidden sheet，但均不足以证明相应原生结构或隐藏属性实际存在。需补充指定输出目录的真实文件清单，以及工作簿表对象、打印区域、冻结窗格、数据验证、定义名称和工作表隐藏状态的结构化检查结果。"
+    }
+  ]
+}

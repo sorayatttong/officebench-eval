@@ -1,0 +1,28 @@
+{
+  "case": "excelxr_002",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718458388b71a54db2718758900f1b5b7cc45ea6511ca4e",
+  "submission_sha256": "dd40c9743a405b8de3d2e2034389bb5c9087de1dea9f6e4d4590665f674c8e36",
+  "elapsed_seconds": 13.87,
+  "usage": {
+    "completion_tokens": 252,
+    "prompt_tokens": 4608,
+    "total_tokens": 4860,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "excelxr_002-R01",
+      "verdict": "fail",
+      "location": "/root/submission/excelxr_002_submittal_log_revision_and_late_days_seed.xlsx 工作表 Returned Sheets 第2-4行",
+      "reason": "Returned Sheets 行更新与 Late Days 列（H列紧随 Due Date 后，公式=IF($I2=\"\",0,MAX(0,$I2-$G2))）及 resubmit date（I2、I4）均已落实，模板、Dashboard 公式等非目标结构保留。但题面要求'highlight rejected rows in the requested color'且补充说明'highlighted late rows are required'，交付却将 Returned Sheets 的 A2:J2、A3:J3、A4:J4 三行全部填为 FFFFC7CE 红色高亮（见 Returned Sheets!A2…J2、A3…J3、A4…J4 填充记录），其中第3行 Status=Open、第4行 Status=Complete 并非 rejected/late 行，高亮范围与要求不符；仅 RS-01（Late）应被高亮。"
+    }
+  ]
+}

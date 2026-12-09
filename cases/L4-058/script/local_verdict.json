@@ -1,0 +1,28 @@
+{
+  "status": "fail",
+  "log": ".F..                                                                     [100%]\n=================================== FAILURES ===================================\n_________________________ test_deck_content_and_order __________________________\n<replay>/tests/test_outputs.py:362: in test_deck_content_and_order\n    _assert_expected_rows_by_header(\n<replay>/tests/test_outputs.py:258: in _assert_expected_rows_by_header\n    assert _vopt_norm_text(actual_value) == _vopt_norm_text(expected[field]), (\nE   AssertionError: Renewal Risk Table Northstar Bank status: expected 'Watch', found ''; row={'account': 'Northstar Bank', 'arr': '$2.10M', 'renewal window': '2026-08-15', 'risk': 'Watch', 'owner': 'Priya Shah'}\nE   assert '' == 'Watch'\nE     \nE     - Watch\n- generated xml file: <replay>/result.xml -\n=========================== short test summary info ============================\nFAILED ../../../../../../../..<replay>/tests/test_outputs.py::test_deck_content_and_order\n1 failed, 3 passed in 2.10s\n",
+  "checks": [
+    {
+      "name": "test_outputs_exist",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_deck_content_and_order",
+      "verdict": "fail",
+      "detail": "AssertionError: Renewal Risk Table Northstar Bank status: expected 'Watch', found ''; row={'account': 'Northstar Bank', 'arr': '$2.10M', 'renewal window': '2026-08-15', 'risk': 'Watch', 'owner': 'Priya Shah'}\nassert '' == 'Watch'\n  \n  - Watch\n<replay>/tests/test_outputs.py:362: in test_deck_content_and_order\n    _assert_expected_rows_by_header(\n<replay>/tests/test_outputs.py:258: in _assert_expected_rows_by_header\n    assert _vopt_norm_text(actual_value) == _vopt_norm_text(expected[field]), (\nE   AssertionError: Renewal Risk Table Northstar Bank status: expected 'Watch', found ''; row={'account': 'Northstar Bank', 'arr': '$2.10M', 'renewal window': '2026-08-15', 'risk': 'Watch', 'owner': 'Priya Shah'}\nE   assert '' == 'Watch'\nE     \nE     - Watch"
+    },
+    {
+      "name": "test_register_workbook_structure_and_values",
+      "verdict": "pass",
+      "detail": ""
+    },
+    {
+      "name": "test_cross_output_consistency",
+      "verdict": "pass",
+      "detail": ""
+    }
+  ],
+  "native_assertion_bundle": true,
+  "detail": "原版验证器 4 个测试入口；其中断言可能多条，遇首条失败即停止该入口。"
+}

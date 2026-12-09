@@ -1,0 +1,50 @@
+{
+ "id": "pdf_002",
+ "scene": "文档处理",
+ "status": "scored",
+ "rule_score": {
+  "passed": 1,
+  "total": 1,
+  "unit": "原脚本完整测试包",
+  "invalid_checks": []
+ },
+ "judge_score": {
+  "passed": 1,
+  "points": 1,
+  "unresolved": 0,
+  "ids": [
+   "pdf_002-V3-C01"
+  ],
+  "rules": [
+   {
+    "id": "pdf_002-V3-C01",
+    "question": "付款期限和滞纳费用是否对应到正确条款",
+    "artifact_refs": "源 PDF 第1页 Clause 4.1 / Clause 4.2 / Schedule B；交付 final_answer.txt",
+    "pass": "将 30 天对应 Clause 4.1，45 天及第 46 天起才可能收费对应 Schedule B，并说明 Clause 4.2 与 Schedule B 的滞纳冲突。",
+    "fail": "互换条款的期限、颠倒费用起算或没有说清为什么同一段时间会被两种条款判成不同状态。"
+   }
+  ]
+ },
+ "final_score": {
+  "score": 100.0,
+  "low": null,
+  "high": null
+ },
+ "formal_combined": null,
+ "judge_status": "not_frozen",
+ "rule_status": "checked_bundle",
+ "group": "docops",
+ "lane": "pilot_candidate",
+ "script_files": [
+  "script/local_verdict.json",
+  "script/diagnostic.json",
+  "script/script.json",
+  "script/rubric.json",
+  "script/blind_map.json"
+ ],
+ "judge_files": [
+  "judge/kimi.json",
+  "judge/glm.json",
+  "judge/rubric_metadata.json"
+ ]
+}

@@ -1,0 +1,28 @@
+{
+  "case": "excel_001",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "02179671845291300056b3041b0d991ed41cbed734fffb88ca65c",
+  "submission_sha256": "023dbbe5e4083b88be82e632dfc1f525aa8cb2ba64d852eadb91a2ec902700e7",
+  "elapsed_seconds": 10.708,
+  "usage": {
+    "completion_tokens": 367,
+    "prompt_tokens": 3000,
+    "total_tokens": 3367,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "excel_001-R01",
+      "verdict": "pass",
+      "location": "交付文件 /root/submission/excel_001_budget_bucket_totals_seed.xlsx 的 Cost Tracker 工作表汇总区：H3=Maintenance Total、I3=SUMPRODUCT(SUMIF(...)*('Code Map'!$B$2:$B$9=\"Maintenance\"))；H4=Operations Total、I4=SUMPRODUCT(SUMIF(...)*('Code Map'!$B$2:$B$9=\"Operations\"))；H5=Grand Total、I5=SUM(D4:D14)；映射依据 Code Map!A1:B9；明细 Cost Tracker!C4:D14",
+      "reason": "题面明确要求“Using formulas, calculate the correct Maintenance total and Operations total in the summary area based on the cost-code mapping in the `Code Map` sheet”，且范围仅为汇总计算。交付件在 Maintenance Total 对应的 I3 和 Operations Total 对应的 I4 均写入公式，通过 SUMIF 汇总 Cost Tracker!C4:C14 对应成本代码在 D4:D14 的金额，并分别用 Code Map!B2:B9 的 Maintenance、Operations 条件筛选。按 Code Map!A2:B9 映射核算，Maintenance 为 1250+3420+790+2190+365+1110=9125，Operations 为 680+950+1200+410+145=3385；两者合计 12510，与 I5 的 SUM(D4:D14) 范围一致。交付件保留 .xlsx 工作簿结构，且未改动非明确要求的空白 Budget Bucket 列等潜在问题，符合限定范围。"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "L4-074",
+  "group": "docops",
+  "scene": "数据分析",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/docops_v2_l4_074_word_xlsx_export_compliance_shipping_release_release_memo.docx": "c86cf94c2f8508e4319daf11339290110255798731e4164144288fb25b100ecc",
+    "submission/docops_v2_l4_074_word_xlsx_export_compliance_shipping_release_workbook.xlsx": "865020e64ebfbec40dae2e4790fa594ba62926e53b9ff88f7586ccdafb46c3e5"
+  },
+  "capture_status": "verified",
+  "rule_status": "partial",
+  "passed": 1,
+  "checks": 3,
+  "detail": "部分原测试未完成；详见逐项日志。",
+  "elapsed_seconds": 5.416
+}

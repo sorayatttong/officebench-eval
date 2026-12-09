@@ -1,0 +1,22 @@
+{
+ "role": "candidate_overlap",
+ "rubrics": [
+  {
+   "id": "excelc_005-R01",
+   "dimension": "准确性",
+   "use": "原要求复核｜与脚本重合诊断",
+   "question": "交付物是否落实原题明确要求：Fill `Summary!B3` with the final approved customer credit amount for `CR-1184` when the shipment date is after `2026-04-18`, then highlight the supporting decision row on `Requests`.；Only the targeted extracted amount and supporting-row highlight are explicitly requested.；A revised .xlsx workbook with the extracted amount in `Summary!B3` and the correct source row highlighted.",
+   "pass_criteria": [
+    "在原题指定的对象和范围内完成明确要求的操作，结果与题面、原始材料一致。"
+   ],
+   "fail_criteria": [
+    "遗漏明确要求、改错对象或范围，或交付内容与原始材料冲突。"
+   ],
+   "basis": [
+    "Fill `Summary!B3` with the final approved customer credit amount for `CR-1184` when the shipment date is after `2026-04-18`, then highlight the supporting decision row on `Requests`.；Only the targeted extracted amount and supporting-row highlight are explicitly requested.；A revised .xlsx workbook with the extracted amount in `Summary!B3` and the correct source row highlighted."
+   ]
+  }
+ ],
+ "clipped": [],
+ "missing": []
+}

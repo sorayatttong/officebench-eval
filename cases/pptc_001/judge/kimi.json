@@ -1,0 +1,28 @@
+{
+  "case": "pptc_001",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "0217967183338733156a3d5251ec5fd1a9edbd2c8e75a9cf34820",
+  "submission_sha256": "c40b93c615296690c37aeb4297c51057ff8329006bcf65dd96ff1a1f3f6b197c",
+  "elapsed_seconds": 10.88,
+  "usage": {
+    "completion_tokens": 323,
+    "prompt_tokens": 1512,
+    "total_tokens": 1835,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pptc_001-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/pptc_001_retheme_restyle_and_realign_seed.pptx 第1—3页；现有提取仅覆盖对象文字及显式RGB，缺少主题配色、字体样式和形状坐标信息",
+      "reason": "题面要求“Apply a unified navy professional theme across the deck, make slide titles and card/body text stylistically consistent, and align the three workstream cards on Slide 2 onto one even horizontal line with equal spacing”，且范围包括全稿主题、样式一致性和第2页卡片对齐。交付件第1页对象3“Program Update”、第2页对象3“Workstreams”及对象4—6的三张工作流卡片、第3页对象3“Closeout Risks”等文字与原始材料相符，未显示改错文字对象；但三页显式RGB均为{}，这既不能证明已采用藏青色专业主题，也不能证明未采用（颜色可能由主题或样式继承）。同时没有各页标题与卡片/正文的字体、字号、字重、颜色等可比较信息，也没有第2页对象4“Permits”、对象5“Materials”、对象6“Startup”的卡片边界坐标、尺寸和间距，无法判断是否同一水平线且等距。需补充全稿实际生效的主题/背景及文字样式，以及第2页三张卡片的x、y、宽、高或间距数据后才能判定。"
+    }
+  ]
+}

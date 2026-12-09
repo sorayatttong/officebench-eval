@@ -1,0 +1,28 @@
+{
+ "case": "wordxr_001",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "0217967162168924bf1de078d3c9f56d53aa0b4387efdeb421492",
+ "submission_sha256": "3c9bc10e73111c0016ac70dd3b9150d13feb32d36526f84f22019937de77de76",
+ "elapsed_seconds": 6.71,
+ "usage": {
+  "completion_tokens": 184,
+  "prompt_tokens": 1254,
+  "total_tokens": 1438,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 76
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "wordxr_001-J01",
+   "verdict": "fail",
+   "location": "交付件 Exception Watch 小节第12行；Attendance 表第15-21行",
+   "reason": "Attendance 表（第19-21行）与 posting_fields.xlsx、attendance_rows.docx 一致，参会信息放置正确；但 Exception Watch 小节第12行填写为“No exceptions reported.”，原始材料（published_agenda_notes.pdf）中并无此结论，属于新增无来源结论，符合 fail 判据。"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "case": "pptc_007",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "021796716208304c03100eb43b2c5f2b8bc80f756d3dfef8025c2",
+ "submission_sha256": "33423e52b2af198de62292a6b6aaa59716f3ff28a8dff03f786f7f520e94e59e",
+ "elapsed_seconds": 3.148,
+ "usage": {
+  "completion_tokens": 180,
+  "prompt_tokens": 1313,
+  "total_tokens": 1493,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "pptc_007-J01",
+   "verdict": "pass",
+   "location": "交付件 /root/submission/pptc_007_insert_summary_slide_and_generate_bullets_seed.pptx 第1页对象2（三条摘要要点），对照第2页Root Cause、第3页Actions",
+   "reason": "摘要三条要点分别对应源正文：'Lead time slipped two weeks; sequence locked by Tuesday'对应第2页'Vendor lead time extended by two weeks'与第3页'Lock revised vendor sequence by Tuesday'；'Backlog grew after repeat holds'对应第2页'Inspection backlog grew after repeat holds'；'Weekend crew absorbs cable-tray recovery'对应第3页'Shift cable-tray recovery to weekend crew'。均为可定位信息的实质概括，无凭空添加的原因、量化或决策。"
+  }
+ ]
+}

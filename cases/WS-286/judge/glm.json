@@ -1,0 +1,112 @@
+{
+ "case": "WS-286",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "021796716257296bf277bdde116f95f5c369aa8ee5eb9d6d5b4d6",
+ "submission_sha256": "2c1f2382a8c18806fa0c367782389a6f70d1ad6142bc4d33e7ee3ecb3b51dd18",
+ "elapsed_seconds": 29.057,
+ "usage": {
+  "completion_tokens": 2109,
+  "prompt_tokens": 18448,
+  "total_tokens": 20557,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 793
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-286-J01",
+   "verdict": "fail",
+   "location": "EntityIntegrationTest_Suite.txt FILE 1/6 BaseEntityIntegrationTest.java（行122-475）",
+   "reason": "基类存在且含 MockMvc 注入（行138-139）与 BASE_PATH 常量（行124），但未定义评分点要求的 generateTestId、getRequestWithHeaders、assertResponseTime 方法（实际为 uniqueName、requestGet/requestPost 等、execute），通用 CRUD 方法命名为 createEntity/fetchEntity/fetchAll/updateEntity/deleteEntity，与要求的方法名不符。"
+  },
+  {
+   "id": "WS-286-J02",
+   "verdict": "pass",
+   "location": "EntityIntegrationTest_Suite.txt 行10-16、35 及各 '===== FILE n/6 =====' 分节",
+   "reason": "文件以 FILE 1/6~FILE 6/6 切分，包含 1 个抽象基类 BaseEntityIntegrationTest 与 5 个子类（HappyPath/BoundaryValue/Exception/Concurrency/DataConsistency），共 6 个完整 Java 类。"
+  },
+  {
+   "id": "WS-286-J03",
+   "verdict": "fail",
+   "location": "EntityIntegrationTest_Suite.txt 行148-174",
+   "reason": "基类仅定义抽象方法 testDimension()（行149），setupTestData/cleanupTestData 两个抽象方法不存在；隔离逻辑以具体的 openIsolationScope/closeIsolationScope 实现，未为子类预留该扩展接口。"
+  },
+  {
+   "id": "WS-286-J04",
+   "verdict": "fail",
+   "location": "EntityIntegrationTest_Suite.txt 行218-263",
+   "reason": "不存在 getRequestWithHeaders 方法；请求头通过 requestGet/requestPost/jsonBody 等注入 X-Request-Id 与 Content-Type，但 GET/DELETE 请求（行218-224、238-244）未添加 Content-Type，且未通过评分点指定方法实现。"
+  },
+  {
+   "id": "WS-286-J05",
+   "verdict": "fail",
+   "location": "EntityIntegrationTest_Suite.txt 行129、269-274",
+   "reason": "不存在 assertResponseTime 方法，也无 ≤500ms 的响应时间断言；仅有 REQUEST_TIMEOUT=5s 的 assertTimeoutPreemptively 超时保护，与要求不符。"
+  },
+  {
+   "id": "WS-286-J06",
+   "verdict": "fail",
+   "location": "EntityIntegrationTest_Suite.txt FILE 2/6（行478-604）",
+   "reason": "交付中不存在名为 IntegrationTest_1 的类；正向流程由 EntityHappyPathIntegrationTest 承担（含 6 个正向用例，数量达标），但类名与评分点要求的 IntegrationTest_1 不一致。"
+  },
+  {
+   "id": "WS-286-J07",
+   "verdict": "fail",
+   "location": "EntityIntegrationTest_Suite.txt FILE 3/6 及 测试重构说明.txt 5.2 节（行133-148）",
+   "reason": "不存在 IntegrationTest_2 类；边界值类覆盖空名称、最大/超长名称、超大ID（Long.MAX_VALUE）等，但未见'ID为0'与'特殊字符'边界用例（特殊字符在异常类第12条），6 个指定用例未全部覆盖。"
+  },
+  {
+   "id": "WS-286-J08",
+   "verdict": "fail",
+   "location": "测试重构说明.txt 5.3 节（行150-166）",
+   "reason": "不存在 IntegrationTest_3 类；异常类覆盖不存在ID、无效JSON、缺必填字段、更新/删除不存在、错误Content-Type(415)等，但'非法状态'在边界值类（5.2第5条）、'重复删除'与'缺Content-Type'无对应用例，7 个指定用例未全部覆盖。"
+  },
+  {
+   "id": "WS-286-J10",
+   "verdict": "pass",
+   "location": "测试重构说明.txt 第六节 6.1（行194-209）",
+   "reason": "以树形图清晰展示 BaseEntityIntegrationTest 与 5 个子类的一对五继承关系，并标注各子类覆写 testDimension() 的维度。"
+  },
+  {
+   "id": "WS-286-J11",
+   "verdict": "pass",
+   "location": "测试重构说明.txt 第五节（行119-192）",
+   "reason": "5.1~5.5 分别明确每个测试类的职责定位并列出完整用例清单（含方法名与覆盖说明）。"
+  },
+  {
+   "id": "WS-286-J12",
+   "verdict": "fail",
+   "location": "测试重构说明.txt 4.2~4.4 节（行76-106）",
+   "reason": "数据隔离、超时断言、请求头校验三项以分节文字描述，未以表格形式列出；文档中唯一的表格是 6.2 调用矩阵，不含该三项优化点。"
+  },
+  {
+   "id": "WS-286-J14",
+   "verdict": "fail",
+   "location": "测试重构说明.txt 5.5 节第8条（行190）",
+   "reason": "collectionSizeTracksCreatedRows 仅描述'新增3条集合恰好增加3条'，未体现'删除后总数恢复原值'的验证。"
+  },
+  {
+   "id": "WS-286-J16",
+   "verdict": "pass",
+   "location": "EntityIntegrationTest_Suite.txt 行362-421",
+   "reason": "createEntity/fetchEntity/fetchAll/updateEntity/deleteEntity 均经由 execute()（行269-274，内含 assertTimeoutPreemptively 时间断言）执行，每个通用 CRUD 方法都带时间断言保护。"
+  },
+  {
+   "id": "WS-286-J17",
+   "verdict": "fail",
+   "location": "测试重构说明.txt 第二节、第三节（行17-65）",
+   "reason": "记录了5份完全重复代码的问题（行20-30），但未记录'重构后代码量减少约60%'；相反第三节写明重构后代码量从295行增至1244行。"
+  },
+  {
+   "id": "WS-286-J18",
+   "verdict": "evidence_error",
+   "location": "EntityIntegrationTest_Suite.txt 全文（原1321行，仅提供前614行）",
+   "reason": "材料被截断，仅能看到基类与部分子类的导包；FILE 3/6 之后各文件的 import 与语法无法核验，说明文档虽声称编译通过但属自述，证据不足以判定全部代码可编译。"
+  }
+ ]
+}

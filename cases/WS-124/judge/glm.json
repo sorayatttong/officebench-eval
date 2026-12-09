@@ -1,0 +1,100 @@
+{
+ "case": "WS-124",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "02179671551062188a480d877f824556f2559e19636edcdff56b2",
+ "submission_sha256": "011773e733f9813ad3d2714687e87f0d04728a1497c6399a0839a7b29d0b531d",
+ "elapsed_seconds": 7.686,
+ "usage": {
+  "completion_tokens": 626,
+  "prompt_tokens": 8377,
+  "total_tokens": 9003,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 25
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-124-J01",
+   "verdict": "fail",
+   "location": "output.txt 第1行",
+   "reason": "output.txt仅包含摘要正文，未包含论文标题 \"CL-BENCH: A BENCHMARK FOR CONTEXT LEARNING\""
+  },
+  {
+   "id": "WS-124-J02",
+   "verdict": "fail",
+   "location": "output.txt 第1行",
+   "reason": "output.txt中未包含ABSTRACT章节标题，仅有摘要正文"
+  },
+  {
+   "id": "WS-124-J03",
+   "verdict": "pass",
+   "location": "output.txt 第1行开头",
+   "reason": "摘要以 \"Current language models (LMs) excel at reasoning over prompts using pre-trained knowledge\" 开头，与原文一致"
+  },
+  {
+   "id": "WS-124-J04",
+   "verdict": "pass",
+   "location": "output.txt 第1行",
+   "reason": "包含 \"500 complex contexts, 1,899 tasks, and 31,607 verification rubrics\""
+  },
+  {
+   "id": "WS-124-J05",
+   "verdict": "pass",
+   "location": "output.txt 第1行",
+   "reason": "包含 \"models solve only 17.2% of tasks on average\""
+  },
+  {
+   "id": "WS-124-J06",
+   "verdict": "pass",
+   "location": "output.txt 第1行",
+   "reason": "包含 \"the best-performing model, GPT-5.1, solves only 23.7%\""
+  },
+  {
+   "id": "WS-124-J07",
+   "verdict": "pass",
+   "location": "output.txt 第1行结尾",
+   "reason": "结尾为 \"CL-bench represents a step towards building LMs with this fundamental capability, making them more intelligent and advancing their deployment in real-world scenarios\""
+  },
+  {
+   "id": "WS-124-J10",
+   "verdict": "pass",
+   "location": "output.txt 第1行",
+   "reason": "摘要正文与CL-Bench.pdf第1页ABSTRACT逐句一致，无遗漏关键信息"
+  },
+  {
+   "id": "WS-124-J11",
+   "verdict": "pass",
+   "location": "output.txt 第1行",
+   "reason": "包含 \"We term this capability context learning, a crucial ability that humans naturally possess but has been largely overlooked\""
+  },
+  {
+   "id": "WS-124-J12",
+   "verdict": "pass",
+   "location": "output.txt 第1行",
+   "reason": "包含 \"learn from the context, ranging from new domain-specific knowledge, rule systems, and complex procedures to laws derived from empirical data, all of which are absent from pre-training\""
+  },
+  {
+   "id": "WS-124-J15",
+   "verdict": "pass",
+   "location": "output.txt",
+   "reason": "交付为output.txt文件，内容为提取的摘要文本"
+  },
+  {
+   "id": "WS-124-J16",
+   "verdict": "pass",
+   "location": "output.txt 第1行",
+   "reason": "包含 \"This goes far beyond long-context tasks that primarily test retrieval or reading comprehension, and in-context learning tasks...\""
+  },
+  {
+   "id": "WS-124-J17",
+   "verdict": "pass",
+   "location": "output.txt 第1行",
+   "reason": "包含 \"all crafted by experienced domain experts\"，说明由经验丰富的领域专家设计"
+  }
+ ]
+}

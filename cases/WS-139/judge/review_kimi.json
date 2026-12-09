@@ -1,0 +1,26 @@
+{
+  "case": "WS-139",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "items": [
+    {
+      "id": "WS-139-J21",
+      "verdict": "pass",
+      "location": "行程安排.md 第7行（表格首条数据记录）；对照 event_plan_28.md 第5-6行",
+      "reason": "题面要求按日期-地点简要呈现每日地点。交付首条数据记录为“2024-02-01 | 周四 | Virtual / City 28、Virtual / City 56”，其中首个地点正是2024-02-1的Virtual / City 28，与event_plan_28.md的Date和Location一致；交付第38行也已说明日期统一补零，因此2024-02-01即原材料的2024-02-1。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 152,
+    "prompt_tokens": 34531,
+    "total_tokens": 34683,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "elapsed_seconds": 7.773,
+  "attempts": []
+}

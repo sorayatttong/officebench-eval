@@ -1,0 +1,28 @@
+{
+  "case": "pdf_003",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "02179671825024315b00b15f7b15a122bee0bef9a710758840ade",
+  "submission_sha256": "4047ac69c069df04af855c86056f3926a42b29df844fda241d3db5f92aab504a",
+  "elapsed_seconds": 3.589,
+  "usage": {
+    "completion_tokens": 163,
+    "prompt_tokens": 1289,
+    "total_tokens": 1452,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 17
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "pdf_003-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/pdf_003_budget_lines_highlighting_seed.pdf 第1页全文",
+      "reason": "题面要求对金额严格大于$10,000的行（Line 02 $10,050、Line 04 $12,400）进行视觉高亮。交付件文本内容与原件一致，但文本提取无法反映高亮/标注等视觉强调信息，无法确认Line 02与Line 04是否被高亮、以及$9,900和$10,000行是否未被高亮。需要页面渲染图或PDF注释/高亮对象信息才能判定。"
+    }
+  ]
+}

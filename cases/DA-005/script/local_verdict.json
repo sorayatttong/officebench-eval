@@ -1,0 +1,3063 @@
+{
+  "rule_score": 0.9165,
+  "passed_count": 560,
+  "total_count": 611,
+  "checks": [
+    {
+      "name": "test_atomic_check[000_output_file_exists]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[001_output_is_valid_xlsx]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[002_required_sheets_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[003_execution_lifecycle_columns_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[004_execution_lifecycle_keys_match]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[005_execution_lifecycle_AC-3107|688201|buy|1200_portfolio_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[006_execution_lifecycle_AC-3107|688201|buy|1200_order_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[007_execution_lifecycle_AC-3107|688201|buy|1200_exec_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[008_execution_lifecycle_AC-3107|688201|buy|1200_final_state]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[009_execution_lifecycle_AC-3107|688201|buy|1200_avg_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[010_execution_lifecycle_AC-3107|688201|buy|1200_cash_impact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[011_execution_lifecycle_AC-3107|688201|buy|1200_lifecycle_diagnosis]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[012_execution_lifecycle_AC-3107|688201|buy|1000_portfolio_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[013_execution_lifecycle_AC-3107|688201|buy|1000_order_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[014_execution_lifecycle_AC-3107|688201|buy|1000_exec_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[015_execution_lifecycle_AC-3107|688201|buy|1000_final_state]",
+      "passed": false,
+      "detail": "AssertionError: actual=FILLED_AFTER_REPLACE, expected=replaced_filled\nassert False is True\n +  where False = <built-in method get of dict object at 0x106a3c640>('passed')\n +    where <built-in method get of dict object at 0x106a3c640> = {'detail': 'actual=FILLED_AFTER_REPLACE, expected=replaced_filled', 'name': 'execution_lifecycle_AC-3107|688201|buy|1000_final_state', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[016_execution_lifecycle_AC-3107|688201|buy|1000_avg_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[017_execution_lifecycle_AC-3107|688201|buy|1000_cash_impact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[018_execution_lifecycle_AC-3107|688201|buy|1000_lifecycle_diagnosis]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[019_execution_lifecycle_AC-4820|600519|sell|0_portfolio_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[020_execution_lifecycle_AC-4820|600519|sell|0_order_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[021_execution_lifecycle_AC-4820|600519|sell|0_exec_ids]",
+      "passed": false,
+      "detail": "AssertionError: actual=EVB-NKF, expected=\nassert False is True\n +  where False = <built-in method get of dict object at 0x1073ddd00>('passed')\n +    where <built-in method get of dict object at 0x1073ddd00> = {'detail': 'actual=EVB-NKF, expected=', 'name': 'execution_lifecycle_AC-4820|600519|sell|0_exec_ids', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[022_execution_lifecycle_AC-4820|600519|sell|0_final_state]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[023_execution_lifecycle_AC-4820|600519|sell|0_avg_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[024_execution_lifecycle_AC-4820|600519|sell|0_cash_impact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[025_execution_lifecycle_AC-4820|600519|sell|0_lifecycle_diagnosis]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[026_execution_lifecycle_AC-4820|600519|sell|200_portfolio_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[027_execution_lifecycle_AC-4820|600519|sell|200_order_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[028_execution_lifecycle_AC-4820|600519|sell|200_exec_ids]",
+      "passed": false,
+      "detail": "AssertionError: actual=EVE-YCN, expected=EVE-YCN,EVF-PXA\nassert False is True\n +  where False = <built-in method get of dict object at 0x1073e6b00>('passed')\n +    where <built-in method get of dict object at 0x1073e6b00> = {'detail': 'actual=EVE-YCN, expected=EVE-YCN,EVF-PXA', 'name': 'execution_lifecycle_AC-4820|600519|sell|200_exec_ids', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[029_execution_lifecycle_AC-4820|600519|sell|200_final_state]",
+      "passed": false,
+      "detail": "AssertionError: actual=FILLED_PRICE_CORRECTED, expected=corrected_fill\nassert False is True\n +  where False = <built-in method get of dict object at 0x1073ed540>('passed')\n +    where <built-in method get of dict object at 0x1073ed540> = {'detail': 'actual=FILLED_PRICE_CORRECTED, expected=corrected_fill', 'name': 'execution_lifecycle_AC-4820|600519|sell|200_final_state', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[030_execution_lifecycle_AC-4820|600519|sell|200_avg_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[031_execution_lifecycle_AC-4820|600519|sell|200_cash_impact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[032_execution_lifecycle_AC-4820|600519|sell|200_lifecycle_diagnosis]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[033_execution_lifecycle_AC-7712|000333|buy|1500_portfolio_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[034_execution_lifecycle_AC-7712|000333|buy|1500_order_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[035_execution_lifecycle_AC-7712|000333|buy|1500_exec_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[036_execution_lifecycle_AC-7712|000333|buy|1500_final_state]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[037_execution_lifecycle_AC-7712|000333|buy|1500_avg_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[038_execution_lifecycle_AC-7712|000333|buy|1500_cash_impact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[039_execution_lifecycle_AC-7712|000333|buy|1500_lifecycle_diagnosis]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[040_execution_lifecycle_AC-7712|000333|buy|0_portfolio_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[041_execution_lifecycle_AC-7712|000333|buy|0_order_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[042_execution_lifecycle_AC-7712|000333|buy|0_exec_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[043_execution_lifecycle_AC-7712|000333|buy|0_final_state]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[044_execution_lifecycle_AC-7712|000333|buy|0_avg_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[045_execution_lifecycle_AC-7712|000333|buy|0_cash_impact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[046_execution_lifecycle_AC-7712|000333|buy|0_lifecycle_diagnosis]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[047_execution_lifecycle_AC-8266|300750|sell|900_portfolio_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[048_execution_lifecycle_AC-8266|300750|sell|900_order_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[049_execution_lifecycle_AC-8266|300750|sell|900_exec_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[050_execution_lifecycle_AC-8266|300750|sell|900_final_state]",
+      "passed": false,
+      "detail": "AssertionError: actual=FILLED_CANCEL_REJECTED, expected=cancel_reject_then_fill\nassert False is True\n +  where False = <built-in method get of dict object at 0x107a50700>('passed')\n +    where <built-in method get of dict object at 0x107a50700> = {'detail': 'actual=FILLED_CANCEL_REJECTED, expected=cancel_reject_then_fill', 'name': 'execution_lifecycle_AC-8266|300750|sell|900_final_state', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[051_execution_lifecycle_AC-8266|300750|sell|900_avg_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[052_execution_lifecycle_AC-8266|300750|sell|900_cash_impact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[053_execution_lifecycle_AC-8266|300750|sell|900_lifecycle_diagnosis]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[054_execution_lifecycle_AC-8266|300750|sell|650_portfolio_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[055_execution_lifecycle_AC-8266|300750|sell|650_order_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[056_execution_lifecycle_AC-8266|300750|sell|650_exec_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[057_execution_lifecycle_AC-8266|300750|sell|650_final_state]",
+      "passed": false,
+      "detail": "AssertionError: actual=FILLED_AFTER_REPLACE, expected=replaced_filled\nassert False is True\n +  where False = <built-in method get of dict object at 0x107a50140>('passed')\n +    where <built-in method get of dict object at 0x107a50140> = {'detail': 'actual=FILLED_AFTER_REPLACE, expected=replaced_filled', 'name': 'execution_lifecycle_AC-8266|300750|sell|650_final_state', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[058_execution_lifecycle_AC-8266|300750|sell|650_avg_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[059_execution_lifecycle_AC-8266|300750|sell|650_cash_impact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[060_execution_lifecycle_AC-8266|300750|sell|650_lifecycle_diagnosis]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[061_execution_lifecycle_AC-9055|510300|buy|5000_portfolio_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[062_execution_lifecycle_AC-9055|510300|buy|5000_order_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[063_execution_lifecycle_AC-9055|510300|buy|5000_exec_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[064_execution_lifecycle_AC-9055|510300|buy|5000_final_state]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[065_execution_lifecycle_AC-9055|510300|buy|5000_avg_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[066_execution_lifecycle_AC-9055|510300|buy|5000_cash_impact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[067_execution_lifecycle_AC-9055|510300|buy|5000_lifecycle_diagnosis]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[068_execution_lifecycle_AC-9055|510300|sell|0_portfolio_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[069_execution_lifecycle_AC-9055|510300|sell|0_order_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[070_execution_lifecycle_AC-9055|510300|sell|0_exec_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[071_execution_lifecycle_AC-9055|510300|sell|0_final_state]",
+      "passed": false,
+      "detail": "AssertionError: actual=ACKED_NO_FILL, expected=open_no_economic_fill\nassert False is True\n +  where False = <built-in method get of dict object at 0x107a50d40>('passed')\n +    where <built-in method get of dict object at 0x107a50d40> = {'detail': 'actual=ACKED_NO_FILL, expected=open_no_economic_fill', 'name': 'execution_lifecycle_AC-9055|510300|sell|0_final_state', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[072_execution_lifecycle_AC-9055|510300|sell|0_avg_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[073_execution_lifecycle_AC-9055|510300|sell|0_cash_impact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[074_execution_lifecycle_AC-9055|510300|sell|0_lifecycle_diagnosis]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[075_execution_lifecycle_AC-6684|159915|buy|3600_portfolio_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[076_execution_lifecycle_AC-6684|159915|buy|3600_order_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[077_execution_lifecycle_AC-6684|159915|buy|3600_exec_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[078_execution_lifecycle_AC-6684|159915|buy|3600_final_state]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[079_execution_lifecycle_AC-6684|159915|buy|3600_avg_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[080_execution_lifecycle_AC-6684|159915|buy|3600_cash_impact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[081_execution_lifecycle_AC-6684|159915|buy|3600_lifecycle_diagnosis]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[082_execution_lifecycle_AC-6684|601318|sell|600_portfolio_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[083_execution_lifecycle_AC-6684|601318|sell|600_order_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[084_execution_lifecycle_AC-6684|601318|sell|600_exec_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[085_execution_lifecycle_AC-6684|601318|sell|600_final_state]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[086_execution_lifecycle_AC-6684|601318|sell|600_avg_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[087_execution_lifecycle_AC-6684|601318|sell|600_cash_impact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[088_execution_lifecycle_AC-6684|601318|sell|600_lifecycle_diagnosis]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[089_confirmation_reconcile_columns_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[090_confirmation_reconcile_keys_match]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[091_confirmation_reconcile_AC-3107|688201|buy|2026-06-09|2026-06-11|1200_confirmed_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[092_confirmation_reconcile_AC-3107|688201|buy|2026-06-09|2026-06-11|1200_execution_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[093_confirmation_reconcile_AC-3107|688201|buy|2026-06-09|2026-06-11|1200_execution_avg_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[094_confirmation_reconcile_AC-3107|688201|buy|2026-06-09|2026-06-11|1200_qty_delta]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[095_confirmation_reconcile_AC-3107|688201|buy|2026-06-09|2026-06-11|1200_net_cash_delta]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[096_confirmation_reconcile_AC-3107|688201|buy|2026-06-09|2026-06-11|1200_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[097_confirmation_reconcile_AC-3107|688201|buy|2026-06-09|2026-06-11|1200_linked_exec_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[098_confirmation_reconcile_AC-3107|688201|buy|2026-06-09|2026-06-11|1000_confirmed_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[099_confirmation_reconcile_AC-3107|688201|buy|2026-06-09|2026-06-11|1000_execution_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[100_confirmation_reconcile_AC-3107|688201|buy|2026-06-09|2026-06-11|1000_execution_avg_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[101_confirmation_reconcile_AC-3107|688201|buy|2026-06-09|2026-06-11|1000_qty_delta]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[102_confirmation_reconcile_AC-3107|688201|buy|2026-06-09|2026-06-11|1000_net_cash_delta]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[103_confirmation_reconcile_AC-3107|688201|buy|2026-06-09|2026-06-11|1000_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[104_confirmation_reconcile_AC-3107|688201|buy|2026-06-09|2026-06-11|1000_linked_exec_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[105_confirmation_reconcile_AC-4820|600519|sell|2026-06-10|2026-06-12|300_confirmed_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[106_confirmation_reconcile_AC-4820|600519|sell|2026-06-10|2026-06-12|300_execution_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[107_confirmation_reconcile_AC-4820|600519|sell|2026-06-10|2026-06-12|300_execution_avg_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[108_confirmation_reconcile_AC-4820|600519|sell|2026-06-10|2026-06-12|300_qty_delta]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[109_confirmation_reconcile_AC-4820|600519|sell|2026-06-10|2026-06-12|300_net_cash_delta]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[110_confirmation_reconcile_AC-4820|600519|sell|2026-06-10|2026-06-12|300_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[111_confirmation_reconcile_AC-4820|600519|sell|2026-06-10|2026-06-12|300_linked_exec_ids]",
+      "passed": false,
+      "detail": "AssertionError: actual=EVB-NKF, expected=EVB-NKF,EVC-HCA\nassert False is True\n +  where False = <built-in method get of dict object at 0x107a44d80>('passed')\n +    where <built-in method get of dict object at 0x107a44d80> = {'detail': 'actual=EVB-NKF, expected=EVB-NKF,EVC-HCA', 'name': 'confirmation_reconcile_AC-4820|600519|sell|2026-06-10|2026-06-12|300_linked_exec_ids', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[112_confirmation_reconcile_AC-4820|600519|sell|2026-06-10|2026-06-13|200_confirmed_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[113_confirmation_reconcile_AC-4820|600519|sell|2026-06-10|2026-06-13|200_execution_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[114_confirmation_reconcile_AC-4820|600519|sell|2026-06-10|2026-06-13|200_execution_avg_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[115_confirmation_reconcile_AC-4820|600519|sell|2026-06-10|2026-06-13|200_qty_delta]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[116_confirmation_reconcile_AC-4820|600519|sell|2026-06-10|2026-06-13|200_net_cash_delta]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[117_confirmation_reconcile_AC-4820|600519|sell|2026-06-10|2026-06-13|200_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[118_confirmation_reconcile_AC-4820|600519|sell|2026-06-10|2026-06-13|200_linked_exec_ids]",
+      "passed": false,
+      "detail": "AssertionError: actual=EVE-YCN, expected=EVE-YCN,EVF-PXA\nassert False is True\n +  where False = <built-in method get of dict object at 0x107a47040>('passed')\n +    where <built-in method get of dict object at 0x107a47040> = {'detail': 'actual=EVE-YCN, expected=EVE-YCN,EVF-PXA', 'name': 'confirmation_reconcile_AC-4820|600519|sell|2026-06-10|2026-06-13|200_linked_exec_ids', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[119_confirmation_reconcile_AC-7712|000333|buy|2026-06-09|2026-06-11|1500_confirmed_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[120_confirmation_reconcile_AC-7712|000333|buy|2026-06-09|2026-06-11|1500_execution_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[121_confirmation_reconcile_AC-7712|000333|buy|2026-06-09|2026-06-11|1500_execution_avg_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[122_confirmation_reconcile_AC-7712|000333|buy|2026-06-09|2026-06-11|1500_qty_delta]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[123_confirmation_reconcile_AC-7712|000333|buy|2026-06-09|2026-06-11|1500_net_cash_delta]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[124_confirmation_reconcile_AC-7712|000333|buy|2026-06-09|2026-06-11|1500_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[125_confirmation_reconcile_AC-7712|000333|buy|2026-06-09|2026-06-11|1500_linked_exec_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[126_confirmation_reconcile_AC-8266|300750|sell|2026-06-09|2026-06-11|900_confirmed_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[127_confirmation_reconcile_AC-8266|300750|sell|2026-06-09|2026-06-11|900_execution_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[128_confirmation_reconcile_AC-8266|300750|sell|2026-06-09|2026-06-11|900_execution_avg_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[129_confirmation_reconcile_AC-8266|300750|sell|2026-06-09|2026-06-11|900_qty_delta]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[130_confirmation_reconcile_AC-8266|300750|sell|2026-06-09|2026-06-11|900_net_cash_delta]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[131_confirmation_reconcile_AC-8266|300750|sell|2026-06-09|2026-06-11|900_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[132_confirmation_reconcile_AC-8266|300750|sell|2026-06-09|2026-06-11|900_linked_exec_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[133_confirmation_reconcile_AC-8266|300750|sell|2026-06-09|2026-06-13|650_confirmed_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[134_confirmation_reconcile_AC-8266|300750|sell|2026-06-09|2026-06-13|650_execution_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[135_confirmation_reconcile_AC-8266|300750|sell|2026-06-09|2026-06-13|650_execution_avg_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[136_confirmation_reconcile_AC-8266|300750|sell|2026-06-09|2026-06-13|650_qty_delta]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[137_confirmation_reconcile_AC-8266|300750|sell|2026-06-09|2026-06-13|650_net_cash_delta]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[138_confirmation_reconcile_AC-8266|300750|sell|2026-06-09|2026-06-13|650_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[139_confirmation_reconcile_AC-8266|300750|sell|2026-06-09|2026-06-13|650_linked_exec_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[140_confirmation_reconcile_AC-9055|510300|buy|2026-06-10|2026-06-12|5000_confirmed_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[141_confirmation_reconcile_AC-9055|510300|buy|2026-06-10|2026-06-12|5000_execution_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[142_confirmation_reconcile_AC-9055|510300|buy|2026-06-10|2026-06-12|5000_execution_avg_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[143_confirmation_reconcile_AC-9055|510300|buy|2026-06-10|2026-06-12|5000_qty_delta]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[144_confirmation_reconcile_AC-9055|510300|buy|2026-06-10|2026-06-12|5000_net_cash_delta]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[145_confirmation_reconcile_AC-9055|510300|buy|2026-06-10|2026-06-12|5000_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[146_confirmation_reconcile_AC-9055|510300|buy|2026-06-10|2026-06-12|5000_linked_exec_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[147_confirmation_reconcile_AC-6684|159915|buy|2026-06-09|2026-06-11|1600_confirmed_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[148_confirmation_reconcile_AC-6684|159915|buy|2026-06-09|2026-06-11|1600_execution_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[149_confirmation_reconcile_AC-6684|159915|buy|2026-06-09|2026-06-11|1600_execution_avg_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[150_confirmation_reconcile_AC-6684|159915|buy|2026-06-09|2026-06-11|1600_qty_delta]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[151_confirmation_reconcile_AC-6684|159915|buy|2026-06-09|2026-06-11|1600_net_cash_delta]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[152_confirmation_reconcile_AC-6684|159915|buy|2026-06-09|2026-06-11|1600_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[153_confirmation_reconcile_AC-6684|159915|buy|2026-06-09|2026-06-11|1600_linked_exec_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[154_confirmation_reconcile_AC-6684|159915|buy|2026-06-09|2026-06-11|2000_confirmed_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[155_confirmation_reconcile_AC-6684|159915|buy|2026-06-09|2026-06-11|2000_execution_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[156_confirmation_reconcile_AC-6684|159915|buy|2026-06-09|2026-06-11|2000_execution_avg_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[157_confirmation_reconcile_AC-6684|159915|buy|2026-06-09|2026-06-11|2000_qty_delta]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[158_confirmation_reconcile_AC-6684|159915|buy|2026-06-09|2026-06-11|2000_net_cash_delta]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[159_confirmation_reconcile_AC-6684|159915|buy|2026-06-09|2026-06-11|2000_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[160_confirmation_reconcile_AC-6684|159915|buy|2026-06-09|2026-06-11|2000_linked_exec_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[161_confirmation_reconcile_AC-6684|601318|sell|2026-06-09|2026-06-11|600_confirmed_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[162_confirmation_reconcile_AC-6684|601318|sell|2026-06-09|2026-06-11|600_execution_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[163_confirmation_reconcile_AC-6684|601318|sell|2026-06-09|2026-06-11|600_execution_avg_price]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[164_confirmation_reconcile_AC-6684|601318|sell|2026-06-09|2026-06-11|600_qty_delta]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[165_confirmation_reconcile_AC-6684|601318|sell|2026-06-09|2026-06-11|600_net_cash_delta]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[166_confirmation_reconcile_AC-6684|601318|sell|2026-06-09|2026-06-11|600_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[167_confirmation_reconcile_AC-6684|601318|sell|2026-06-09|2026-06-11|600_linked_exec_ids]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[168_allocation_reconcile_columns_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[169_allocation_reconcile_keys_match]",
+      "passed": false,
+      "detail": "AssertionError: missing=[], extra=['AC-8266|300750|sell|2026-06-09|2026-06-13|650']\nassert False is True\n +  where False = <built-in method get of dict object at 0x107a77640>('passed')\n +    where <built-in method get of dict object at 0x107a77640> = {'detail': \"missing=[], extra=['AC-8266|300750|sell|2026-06-09|2026-06-13|650']\", 'name': 'allocation_reconcile_keys_match', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[170_allocation_reconcile_AC-3107|688201|buy|2026-06-09|2026-06-11|900_expected_alloc_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[171_allocation_reconcile_AC-3107|688201|buy|2026-06-09|2026-06-11|900_expected_net_money]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[172_allocation_reconcile_AC-3107|688201|buy|2026-06-09|2026-06-11|900_reported_net_money]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[173_allocation_reconcile_AC-3107|688201|buy|2026-06-09|2026-06-11|900_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[174_allocation_reconcile_AC-3107|688201|buy|2026-06-09|2026-06-11|900_supersession_note]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[175_allocation_reconcile_AC-3927|688201|buy|2026-06-09|2026-06-11|300_expected_alloc_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[176_allocation_reconcile_AC-3927|688201|buy|2026-06-09|2026-06-11|300_expected_net_money]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[177_allocation_reconcile_AC-3927|688201|buy|2026-06-09|2026-06-11|300_reported_net_money]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[178_allocation_reconcile_AC-3927|688201|buy|2026-06-09|2026-06-11|300_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[179_allocation_reconcile_AC-3927|688201|buy|2026-06-09|2026-06-11|300_supersession_note]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[180_allocation_reconcile_AC-3107|688201|buy|2026-06-09|2026-06-11|600_expected_alloc_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[181_allocation_reconcile_AC-3107|688201|buy|2026-06-09|2026-06-11|600_expected_net_money]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[182_allocation_reconcile_AC-3107|688201|buy|2026-06-09|2026-06-11|600_reported_net_money]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[183_allocation_reconcile_AC-3107|688201|buy|2026-06-09|2026-06-11|600_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[184_allocation_reconcile_AC-3107|688201|buy|2026-06-09|2026-06-11|600_supersession_note]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[185_allocation_reconcile_AC-5178|688201|buy|2026-06-09|2026-06-11|500_expected_alloc_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[186_allocation_reconcile_AC-5178|688201|buy|2026-06-09|2026-06-11|500_expected_net_money]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[187_allocation_reconcile_AC-5178|688201|buy|2026-06-09|2026-06-11|500_reported_net_money]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[188_allocation_reconcile_AC-5178|688201|buy|2026-06-09|2026-06-11|500_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[189_allocation_reconcile_AC-5178|688201|buy|2026-06-09|2026-06-11|500_supersession_note]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[190_allocation_reconcile_AC-4820|600519|sell|2026-06-10|2026-06-13|200_expected_alloc_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[191_allocation_reconcile_AC-4820|600519|sell|2026-06-10|2026-06-13|200_expected_net_money]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[192_allocation_reconcile_AC-4820|600519|sell|2026-06-10|2026-06-13|200_reported_net_money]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[193_allocation_reconcile_AC-4820|600519|sell|2026-06-10|2026-06-13|200_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[194_allocation_reconcile_AC-4820|600519|sell|2026-06-10|2026-06-13|200_supersession_note]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[195_allocation_reconcile_AC-7712|000333|buy|2026-06-09|2026-06-11|1500_expected_alloc_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[196_allocation_reconcile_AC-7712|000333|buy|2026-06-09|2026-06-11|1500_expected_net_money]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[197_allocation_reconcile_AC-7712|000333|buy|2026-06-09|2026-06-11|1500_reported_net_money]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[198_allocation_reconcile_AC-7712|000333|buy|2026-06-09|2026-06-11|1500_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[199_allocation_reconcile_AC-7712|000333|buy|2026-06-09|2026-06-11|1500_supersession_note]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[200_allocation_reconcile_AC-8266|300750|sell|2026-06-09|2026-06-11|900_expected_alloc_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[201_allocation_reconcile_AC-8266|300750|sell|2026-06-09|2026-06-11|900_expected_net_money]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[202_allocation_reconcile_AC-8266|300750|sell|2026-06-09|2026-06-11|900_reported_net_money]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[203_allocation_reconcile_AC-8266|300750|sell|2026-06-09|2026-06-11|900_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[204_allocation_reconcile_AC-8266|300750|sell|2026-06-09|2026-06-11|900_supersession_note]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[205_allocation_reconcile_AC-8266|300750|sell|2026-06-09|2026-06-13|550_expected_alloc_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[206_allocation_reconcile_AC-8266|300750|sell|2026-06-09|2026-06-13|550_expected_net_money]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[207_allocation_reconcile_AC-8266|300750|sell|2026-06-09|2026-06-13|550_reported_net_money]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[208_allocation_reconcile_AC-8266|300750|sell|2026-06-09|2026-06-13|550_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[209_allocation_reconcile_AC-8266|300750|sell|2026-06-09|2026-06-13|550_supersession_note]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[210_allocation_reconcile_AC-9055|510300|buy|2026-06-10|2026-06-12|5000_expected_alloc_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[211_allocation_reconcile_AC-9055|510300|buy|2026-06-10|2026-06-12|5000_expected_net_money]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[212_allocation_reconcile_AC-9055|510300|buy|2026-06-10|2026-06-12|5000_reported_net_money]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[213_allocation_reconcile_AC-9055|510300|buy|2026-06-10|2026-06-12|5000_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[214_allocation_reconcile_AC-9055|510300|buy|2026-06-10|2026-06-12|5000_supersession_note]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[215_allocation_reconcile_AC-6684|159915|buy|2026-06-09|2026-06-11|2200_expected_alloc_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[216_allocation_reconcile_AC-6684|159915|buy|2026-06-09|2026-06-11|2200_expected_net_money]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[217_allocation_reconcile_AC-6684|159915|buy|2026-06-09|2026-06-11|2200_reported_net_money]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[218_allocation_reconcile_AC-6684|159915|buy|2026-06-09|2026-06-11|2200_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[219_allocation_reconcile_AC-6684|159915|buy|2026-06-09|2026-06-11|2200_supersession_note]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[220_allocation_reconcile_AC-6891|159915|buy|2026-06-09|2026-06-11|1400_expected_alloc_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[221_allocation_reconcile_AC-6891|159915|buy|2026-06-09|2026-06-11|1400_expected_net_money]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[222_allocation_reconcile_AC-6891|159915|buy|2026-06-09|2026-06-11|1400_reported_net_money]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[223_allocation_reconcile_AC-6891|159915|buy|2026-06-09|2026-06-11|1400_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[224_allocation_reconcile_AC-6891|159915|buy|2026-06-09|2026-06-11|1400_supersession_note]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[225_allocation_reconcile_AC-6684|601318|sell|2026-06-09|2026-06-11|600_expected_alloc_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[226_allocation_reconcile_AC-6684|601318|sell|2026-06-09|2026-06-11|600_expected_net_money]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[227_allocation_reconcile_AC-6684|601318|sell|2026-06-09|2026-06-11|600_reported_net_money]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[228_allocation_reconcile_AC-6684|601318|sell|2026-06-09|2026-06-11|600_status]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[229_allocation_reconcile_AC-6684|601318|sell|2026-06-09|2026-06-11|600_supersession_note]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[230_position_close_columns_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[231_position_close_keys_match]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[232_position_close_AC-3107|688201_portfolio_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[233_position_close_AC-3107|688201_opening_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[234_position_close_AC-3107|688201_execution_delta_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[235_position_close_AC-3107|688201_allocation_delta_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[236_position_close_AC-3107|688201_expected_closing_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[237_position_close_AC-3107|688201_statement_closing_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[238_position_close_AC-3107|688201_break_type]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[239_position_close_AC-3107|688201_evidence_note]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[240_position_close_AC-3927|688201_portfolio_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[241_position_close_AC-3927|688201_opening_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[242_position_close_AC-3927|688201_execution_delta_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[243_position_close_AC-3927|688201_allocation_delta_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[244_position_close_AC-3927|688201_expected_closing_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[245_position_close_AC-3927|688201_statement_closing_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[246_position_close_AC-3927|688201_break_type]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[247_position_close_AC-3927|688201_evidence_note]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[248_position_close_AC-4820|600519_portfolio_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[249_position_close_AC-4820|600519_opening_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[250_position_close_AC-4820|600519_execution_delta_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[251_position_close_AC-4820|600519_allocation_delta_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[252_position_close_AC-4820|600519_expected_closing_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[253_position_close_AC-4820|600519_statement_closing_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[254_position_close_AC-4820|600519_break_type]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[255_position_close_AC-4820|600519_evidence_note]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[256_position_close_AC-5178|688201_portfolio_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[257_position_close_AC-5178|688201_opening_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[258_position_close_AC-5178|688201_execution_delta_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[259_position_close_AC-5178|688201_allocation_delta_qty]",
+      "passed": false,
+      "detail": "AssertionError: actual=500, expected=400\nassert False is True\n +  where False = <built-in method get of dict object at 0x107aadd80>('passed')\n +    where <built-in method get of dict object at 0x107aadd80> = {'detail': 'actual=500, expected=400', 'name': 'position_close_AC-5178|688201_allocation_delta_qty', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[260_position_close_AC-5178|688201_expected_closing_qty]",
+      "passed": false,
+      "detail": "AssertionError: actual=680, expected=580\nassert False is True\n +  where False = <built-in method get of dict object at 0x107aadd40>('passed')\n +    where <built-in method get of dict object at 0x107aadd40> = {'detail': 'actual=680, expected=580', 'name': 'position_close_AC-5178|688201_expected_closing_qty', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[261_position_close_AC-5178|688201_statement_closing_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[262_position_close_AC-5178|688201_break_type]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[263_position_close_AC-5178|688201_evidence_note]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[264_position_close_AC-6684|159915_portfolio_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[265_position_close_AC-6684|159915_opening_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[266_position_close_AC-6684|159915_execution_delta_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[267_position_close_AC-6684|159915_allocation_delta_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[268_position_close_AC-6684|159915_expected_closing_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[269_position_close_AC-6684|159915_statement_closing_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[270_position_close_AC-6684|159915_break_type]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[271_position_close_AC-6684|159915_evidence_note]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[272_position_close_AC-6684|601318_portfolio_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[273_position_close_AC-6684|601318_opening_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[274_position_close_AC-6684|601318_execution_delta_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[275_position_close_AC-6684|601318_allocation_delta_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[276_position_close_AC-6684|601318_expected_closing_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[277_position_close_AC-6684|601318_statement_closing_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[278_position_close_AC-6684|601318_break_type]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[279_position_close_AC-6684|601318_evidence_note]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[280_position_close_AC-6891|159915_portfolio_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[281_position_close_AC-6891|159915_opening_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[282_position_close_AC-6891|159915_execution_delta_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[283_position_close_AC-6891|159915_allocation_delta_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[284_position_close_AC-6891|159915_expected_closing_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[285_position_close_AC-6891|159915_statement_closing_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[286_position_close_AC-6891|159915_break_type]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[287_position_close_AC-6891|159915_evidence_note]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[288_position_close_AC-7436|300750_portfolio_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[289_position_close_AC-7436|300750_opening_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[290_position_close_AC-7436|300750_execution_delta_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[291_position_close_AC-7436|300750_allocation_delta_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[292_position_close_AC-7436|300750_expected_closing_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[293_position_close_AC-7436|300750_statement_closing_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[294_position_close_AC-7436|300750_break_type]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[295_position_close_AC-7436|300750_evidence_note]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[296_position_close_AC-7712|000333_portfolio_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[297_position_close_AC-7712|000333_opening_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[298_position_close_AC-7712|000333_execution_delta_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[299_position_close_AC-7712|000333_allocation_delta_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[300_position_close_AC-7712|000333_expected_closing_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[301_position_close_AC-7712|000333_statement_closing_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[302_position_close_AC-7712|000333_break_type]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[303_position_close_AC-7712|000333_evidence_note]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[304_position_close_AC-8266|300750_portfolio_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[305_position_close_AC-8266|300750_opening_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[306_position_close_AC-8266|300750_execution_delta_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[307_position_close_AC-8266|300750_allocation_delta_qty]",
+      "passed": false,
+      "detail": "AssertionError: actual=-1450, expected=-1550\nassert False is True\n +  where False = <built-in method get of dict object at 0x107a974c0>('passed')\n +    where <built-in method get of dict object at 0x107a974c0> = {'detail': 'actual=-1450, expected=-1550', 'name': 'position_close_AC-8266|300750_allocation_delta_qty', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[308_position_close_AC-8266|300750_expected_closing_qty]",
+      "passed": false,
+      "detail": "AssertionError: actual=1360, expected=1260\nassert False is True\n +  where False = <built-in method get of dict object at 0x107a971c0>('passed')\n +    where <built-in method get of dict object at 0x107a971c0> = {'detail': 'actual=1360, expected=1260', 'name': 'position_close_AC-8266|300750_expected_closing_qty', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[309_position_close_AC-8266|300750_statement_closing_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[310_position_close_AC-8266|300750_break_type]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[311_position_close_AC-8266|300750_evidence_note]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[312_position_close_AC-9055|510300_portfolio_id]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[313_position_close_AC-9055|510300_opening_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[314_position_close_AC-9055|510300_execution_delta_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[315_position_close_AC-9055|510300_allocation_delta_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[316_position_close_AC-9055|510300_expected_closing_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[317_position_close_AC-9055|510300_statement_closing_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[318_position_close_AC-9055|510300_break_type]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[319_position_close_AC-9055|510300_evidence_note]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[320_exceptions_columns_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[321_exceptions_keys_match]",
+      "passed": false,
+      "detail": "AssertionError: matched=6, unmatched_extra=1\nassert False is True\n +  where False = <built-in method get of dict object at 0x107a77300>('passed')\n +    where <built-in method get of dict object at 0x107a77300> = {'detail': 'matched=6, unmatched_extra=1', 'name': 'exceptions_keys_match', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[322_exceptions_EX-CNF-B1_source_layer]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[323_exceptions_EX-CNF-B1_primary_cause]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[324_exceptions_EX-CNF-B1_severity]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[325_exceptions_EX-CNF-B1_affected_ids]",
+      "passed": false,
+      "detail": "AssertionError: actual=TDR-RAQ;EVB-NKF;EVC-HCA, expected=CNF-B1,LC-B1,EVB-NKF,EVC-HCA\nassert False is True\n +  where False = <built-in method get of dict object at 0x107aaef40>('passed')\n +    where <built-in method get of dict object at 0x107aaef40> = {'detail': 'actual=TDR-RAQ;EVB-NKF;EVC-HCA, expected=CNF-B1,LC-B1,EVB-NKF,EVC-HCA', 'name': 'exceptions_EX-CNF-B1_affected_ids', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[326_exceptions_EX-CNF-B1_evidence_note]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[327_exceptions_EX-AL-A2_source_layer]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[328_exceptions_EX-AL-A2_primary_cause]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[329_exceptions_EX-AL-A2_severity]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[330_exceptions_EX-AL-A2_affected_ids]",
+      "passed": false,
+      "detail": "AssertionError: actual=ALR-QJC;ARP-KTN;AC-5178;AC-3107;EVT-DQW, expected=AL-A2-SUB,AC-5178,688201\nassert False is True\n +  where False = <built-in method get of dict object at 0x107aaee80>('passed')\n +    where <built-in method get of dict object at 0x107aaee80> = {'detail': 'actual=ALR-QJC;ARP-KTN;AC-5178;AC-3107;EVT-DQW, expected=AL-A2-SUB,AC-5178,688201', 'name': 'exceptions_EX-AL-A2_affected_ids', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[331_exceptions_EX-AL-A2_evidence_note]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[332_exceptions_EX-AL-D2_source_layer]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[333_exceptions_EX-AL-D2_primary_cause]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[334_exceptions_EX-AL-D2_severity]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[335_exceptions_EX-AL-D2_affected_ids]",
+      "passed": false,
+      "detail": "AssertionError: actual=ALR-ZHE;ALR-ZHE-R;ARP-MUF;ARP-MUF-R;EVS-RQL, expected=AL-D2-R,AL-D2-O,LC-D2\nassert False is True\n +  where False = <built-in method get of dict object at 0x107aaf380>('passed')\n +    where <built-in method get of dict object at 0x107aaf380> = {'detail': 'actual=ALR-ZHE;ALR-ZHE-R;ARP-MUF;ARP-MUF-R;EVS-RQL, expected=AL-D2-R,AL-D2-O,LC-D2', 'name': 'exceptions_EX-AL-D2_affected_ids', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[336_exceptions_EX-AL-D2_evidence_note]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[337_exceptions_EX-POS-A2_source_layer]",
+      "passed": false,
+      "detail": "AssertionError: actual=position_close, expected=position\nassert False is True\n +  where False = <built-in method get of dict object at 0x107aaf340>('passed')\n +    where <built-in method get of dict object at 0x107aaf340> = {'detail': 'actual=position_close, expected=position', 'name': 'exceptions_EX-POS-A2_source_layer', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[338_exceptions_EX-POS-A2_primary_cause]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[339_exceptions_EX-POS-A2_severity]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[340_exceptions_EX-POS-A2_affected_ids]",
+      "passed": false,
+      "detail": "AssertionError: actual=AC-5178;ALR-QJC;PST-JUN-A, expected=AC-5178,688201\nassert False is True\n +  where False = <built-in method get of dict object at 0x107aaf640>('passed')\n +    where <built-in method get of dict object at 0x107aaf640> = {'detail': 'actual=AC-5178;ALR-QJC;PST-JUN-A, expected=AC-5178,688201', 'name': 'exceptions_EX-POS-A2_affected_ids', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[341_exceptions_EX-POS-A2_evidence_note]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[342_exceptions_EX-POS-D2_source_layer]",
+      "passed": false,
+      "detail": "AssertionError: actual=position_close, expected=position\nassert False is True\n +  where False = <built-in method get of dict object at 0x107a96380>('passed')\n +    where <built-in method get of dict object at 0x107a96380> = {'detail': 'actual=position_close, expected=position', 'name': 'exceptions_EX-POS-D2_source_layer', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[343_exceptions_EX-POS-D2_primary_cause]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[344_exceptions_EX-POS-D2_severity]",
+      "passed": false,
+      "detail": "AssertionError: actual=MEDIUM, expected=high\nassert False is True\n +  where False = <built-in method get of dict object at 0x107a95640>('passed')\n +    where <built-in method get of dict object at 0x107a95640> = {'detail': 'actual=MEDIUM, expected=high', 'name': 'exceptions_EX-POS-D2_severity', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[345_exceptions_EX-POS-D2_affected_ids]",
+      "passed": false,
+      "detail": "AssertionError: actual=AC-8266;ALR-ZHE-R;PST-JUN-A, expected=AC-8266,300750\nassert False is True\n +  where False = <built-in method get of dict object at 0x107a94c40>('passed')\n +    where <built-in method get of dict object at 0x107a94c40> = {'detail': 'actual=AC-8266;ALR-ZHE-R;PST-JUN-A, expected=AC-8266,300750', 'name': 'exceptions_EX-POS-D2_affected_ids', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[346_exceptions_EX-POS-D2_evidence_note]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[347_exceptions_EX-POS-F1_source_layer]",
+      "passed": false,
+      "detail": "AssertionError: actual=position_close, expected=position\nassert False is True\n +  where False = <built-in method get of dict object at 0x107a94f00>('passed')\n +    where <built-in method get of dict object at 0x107a94f00> = {'detail': 'actual=position_close, expected=position', 'name': 'exceptions_EX-POS-F1_source_layer', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[348_exceptions_EX-POS-F1_primary_cause]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[349_exceptions_EX-POS-F1_severity]",
+      "passed": false,
+      "detail": "AssertionError: actual=HIGH, expected=medium\nassert False is True\n +  where False = <built-in method get of dict object at 0x107a94f40>('passed')\n +    where <built-in method get of dict object at 0x107a94f40> = {'detail': 'actual=HIGH, expected=medium', 'name': 'exceptions_EX-POS-F1_severity', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[350_exceptions_EX-POS-F1_affected_ids]",
+      "passed": false,
+      "detail": "AssertionError: actual=AC-6684;AC-6891;ALR-RSX;PST-JUN-A, expected=AC-6684,159915\nassert False is True\n +  where False = <built-in method get of dict object at 0x107a96b40>('passed')\n +    where <built-in method get of dict object at 0x107a96b40> = {'detail': 'actual=AC-6684;AC-6891;ALR-RSX;PST-JUN-A, expected=AC-6684,159915', 'name': 'exceptions_EX-POS-F1_affected_ids', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[351_exceptions_EX-POS-F1_evidence_note]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[352_summary_columns_present]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[353_summary_keys_match]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[354_summary_AC-3107|P-ALPHA_lifecycle_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[355_summary_AC-3107|P-ALPHA_lifecycle_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[356_summary_AC-3107|P-ALPHA_confirmation_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[357_summary_AC-3107|P-ALPHA_confirmation_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[358_summary_AC-3107|P-ALPHA_allocation_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[359_summary_AC-3107|P-ALPHA_allocation_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[360_summary_AC-3107|P-ALPHA_position_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[361_summary_AC-3107|P-ALPHA_position_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[362_summary_AC-3107|P-ALPHA_total_exception_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[363_summary_AC-3107|P-ALPHA_net_delta_qty]",
+      "passed": false,
+      "detail": "AssertionError: actual=2200, expected=1500\nassert False is True\n +  where False = <built-in method get of dict object at 0x107a9be80>('passed')\n +    where <built-in method get of dict object at 0x107a9be80> = {'detail': 'actual=2200, expected=1500', 'name': 'summary_AC-3107|P-ALPHA_net_delta_qty', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[364_summary_AC-3107|P-ALPHA_net_cash_impact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[365_summary_AC-3927|P-ALPHA_lifecycle_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[366_summary_AC-3927|P-ALPHA_lifecycle_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[367_summary_AC-3927|P-ALPHA_confirmation_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[368_summary_AC-3927|P-ALPHA_confirmation_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[369_summary_AC-3927|P-ALPHA_allocation_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[370_summary_AC-3927|P-ALPHA_allocation_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[371_summary_AC-3927|P-ALPHA_position_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[372_summary_AC-3927|P-ALPHA_position_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[373_summary_AC-3927|P-ALPHA_total_exception_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[374_summary_AC-3927|P-ALPHA_net_delta_qty]",
+      "passed": false,
+      "detail": "AssertionError: actual=0, expected=300\nassert False is True\n +  where False = <built-in method get of dict object at 0x107a9b580>('passed')\n +    where <built-in method get of dict object at 0x107a9b580> = {'detail': 'actual=0, expected=300', 'name': 'summary_AC-3927|P-ALPHA_net_delta_qty', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[375_summary_AC-3927|P-ALPHA_net_cash_impact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[376_summary_AC-4820|P-BETA_lifecycle_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[377_summary_AC-4820|P-BETA_lifecycle_break_count]",
+      "passed": false,
+      "detail": "AssertionError: actual=1, expected=0\nassert False is True\n +  where False = <built-in method get of dict object at 0x107a9ae00>('passed')\n +    where <built-in method get of dict object at 0x107a9ae00> = {'detail': 'actual=1, expected=0', 'name': 'summary_AC-4820|P-BETA_lifecycle_break_count', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[378_summary_AC-4820|P-BETA_confirmation_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[379_summary_AC-4820|P-BETA_confirmation_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[380_summary_AC-4820|P-BETA_allocation_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[381_summary_AC-4820|P-BETA_allocation_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[382_summary_AC-4820|P-BETA_position_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[383_summary_AC-4820|P-BETA_position_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[384_summary_AC-4820|P-BETA_total_exception_count]",
+      "passed": false,
+      "detail": "AssertionError: actual=2, expected=0\nassert False is True\n +  where False = <built-in method get of dict object at 0x107a988c0>('passed')\n +    where <built-in method get of dict object at 0x107a988c0> = {'detail': 'actual=2, expected=0', 'name': 'summary_AC-4820|P-BETA_total_exception_count', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[385_summary_AC-4820|P-BETA_net_delta_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[386_summary_AC-4820|P-BETA_net_cash_impact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[387_summary_AC-5178|P-ALPHA_lifecycle_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[388_summary_AC-5178|P-ALPHA_lifecycle_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[389_summary_AC-5178|P-ALPHA_confirmation_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[390_summary_AC-5178|P-ALPHA_confirmation_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[391_summary_AC-5178|P-ALPHA_allocation_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[392_summary_AC-5178|P-ALPHA_allocation_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[393_summary_AC-5178|P-ALPHA_position_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[394_summary_AC-5178|P-ALPHA_position_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[395_summary_AC-5178|P-ALPHA_total_exception_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[396_summary_AC-5178|P-ALPHA_net_delta_qty]",
+      "passed": false,
+      "detail": "AssertionError: actual=0, expected=400\nassert False is True\n +  where False = <built-in method get of dict object at 0x107a996c0>('passed')\n +    where <built-in method get of dict object at 0x107a996c0> = {'detail': 'actual=0, expected=400', 'name': 'summary_AC-5178|P-ALPHA_net_delta_qty', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[397_summary_AC-5178|P-ALPHA_net_cash_impact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[398_summary_AC-6684|P-SIGMA_lifecycle_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[399_summary_AC-6684|P-SIGMA_lifecycle_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[400_summary_AC-6684|P-SIGMA_confirmation_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[401_summary_AC-6684|P-SIGMA_confirmation_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[402_summary_AC-6684|P-SIGMA_allocation_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[403_summary_AC-6684|P-SIGMA_allocation_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[404_summary_AC-6684|P-SIGMA_position_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[405_summary_AC-6684|P-SIGMA_position_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[406_summary_AC-6684|P-SIGMA_total_exception_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[407_summary_AC-6684|P-SIGMA_net_delta_qty]",
+      "passed": false,
+      "detail": "AssertionError: actual=3000, expected=1600\nassert False is True\n +  where False = <built-in method get of dict object at 0x107a7cc80>('passed')\n +    where <built-in method get of dict object at 0x107a7cc80> = {'detail': 'actual=3000, expected=1600', 'name': 'summary_AC-6684|P-SIGMA_net_delta_qty', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[408_summary_AC-6684|P-SIGMA_net_cash_impact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[409_summary_AC-6891|P-SIGMA_lifecycle_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[410_summary_AC-6891|P-SIGMA_lifecycle_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[411_summary_AC-6891|P-SIGMA_confirmation_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[412_summary_AC-6891|P-SIGMA_confirmation_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[413_summary_AC-6891|P-SIGMA_allocation_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[414_summary_AC-6891|P-SIGMA_allocation_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[415_summary_AC-6891|P-SIGMA_position_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[416_summary_AC-6891|P-SIGMA_position_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[417_summary_AC-6891|P-SIGMA_total_exception_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[418_summary_AC-6891|P-SIGMA_net_delta_qty]",
+      "passed": false,
+      "detail": "AssertionError: actual=0, expected=1400\nassert False is True\n +  where False = <built-in method get of dict object at 0x107a7db80>('passed')\n +    where <built-in method get of dict object at 0x107a7db80> = {'detail': 'actual=0, expected=1400', 'name': 'summary_AC-6891|P-SIGMA_net_delta_qty', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[419_summary_AC-6891|P-SIGMA_net_cash_impact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[420_summary_AC-7436|P-DELTA_lifecycle_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[421_summary_AC-7436|P-DELTA_lifecycle_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[422_summary_AC-7436|P-DELTA_confirmation_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[423_summary_AC-7436|P-DELTA_confirmation_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[424_summary_AC-7436|P-DELTA_allocation_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[425_summary_AC-7436|P-DELTA_allocation_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[426_summary_AC-7436|P-DELTA_position_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[427_summary_AC-7436|P-DELTA_position_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[428_summary_AC-7436|P-DELTA_total_exception_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[429_summary_AC-7436|P-DELTA_net_delta_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[430_summary_AC-7436|P-DELTA_net_cash_impact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[431_summary_AC-7712|P-GAMMA_lifecycle_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[432_summary_AC-7712|P-GAMMA_lifecycle_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[433_summary_AC-7712|P-GAMMA_confirmation_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[434_summary_AC-7712|P-GAMMA_confirmation_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[435_summary_AC-7712|P-GAMMA_allocation_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[436_summary_AC-7712|P-GAMMA_allocation_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[437_summary_AC-7712|P-GAMMA_position_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[438_summary_AC-7712|P-GAMMA_position_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[439_summary_AC-7712|P-GAMMA_total_exception_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[440_summary_AC-7712|P-GAMMA_net_delta_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[441_summary_AC-7712|P-GAMMA_net_cash_impact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[442_summary_AC-8266|P-DELTA_lifecycle_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[443_summary_AC-8266|P-DELTA_lifecycle_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[444_summary_AC-8266|P-DELTA_confirmation_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[445_summary_AC-8266|P-DELTA_confirmation_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[446_summary_AC-8266|P-DELTA_allocation_ok_count]",
+      "passed": false,
+      "detail": "AssertionError: actual=2, expected=1\nassert False is True\n +  where False = <built-in method get of dict object at 0x107a68a00>('passed')\n +    where <built-in method get of dict object at 0x107a68a00> = {'detail': 'actual=2, expected=1', 'name': 'summary_AC-8266|P-DELTA_allocation_ok_count', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[447_summary_AC-8266|P-DELTA_allocation_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[448_summary_AC-8266|P-DELTA_position_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[449_summary_AC-8266|P-DELTA_position_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[450_summary_AC-8266|P-DELTA_total_exception_count]",
+      "passed": false,
+      "detail": "AssertionError: actual=2, expected=1\nassert False is True\n +  where False = <built-in method get of dict object at 0x107a6a780>('passed')\n +    where <built-in method get of dict object at 0x107a6a780> = {'detail': 'actual=2, expected=1', 'name': 'summary_AC-8266|P-DELTA_total_exception_count', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[451_summary_AC-8266|P-DELTA_net_delta_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[452_summary_AC-8266|P-DELTA_net_cash_impact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[453_summary_AC-9055|P-OMEGA_lifecycle_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[454_summary_AC-9055|P-OMEGA_lifecycle_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[455_summary_AC-9055|P-OMEGA_confirmation_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[456_summary_AC-9055|P-OMEGA_confirmation_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[457_summary_AC-9055|P-OMEGA_allocation_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[458_summary_AC-9055|P-OMEGA_allocation_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[459_summary_AC-9055|P-OMEGA_position_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[460_summary_AC-9055|P-OMEGA_position_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[461_summary_AC-9055|P-OMEGA_total_exception_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[462_summary_AC-9055|P-OMEGA_net_delta_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[463_summary_AC-9055|P-OMEGA_net_cash_impact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[464_cancel_correct_chain_LC-B1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[465_cancel_correct_chain_LC-B2]",
+      "passed": false,
+      "detail": "AssertionError: LC-B2\nassert False is True\n +  where False = <built-in method get of dict object at 0x107a6b040>('passed')\n +    where <built-in method get of dict object at 0x107a6b040> = {'detail': 'LC-B2', 'name': 'cancel_correct_chain_LC-B2', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[466_duplicate_replay_ignored_LC-C1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[467_non_fill_excluded_LC-C2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[468_non_fill_excluded_LC-E2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[469_confirmation_grain_CNF-F1A]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[470_confirmation_grain_CNF-F1B]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[471_allocation_split_present_AL-A1-MAIN]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[472_allocation_split_present_AL-A1-SUB]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[473_allocation_split_present_AL-A2-MAIN]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[474_allocation_split_present_AL-A2-SUB]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[475_allocation_split_present_AL-F1-MAIN]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[476_allocation_split_present_AL-F1-SUB]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[477_allocation_supersession_AL-D2-R]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[478_trade_settle_date_CNF-B2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[479_trade_settle_date_CNF-E1]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[480_position_break_AC-5178|688201]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[481_position_break_AC-8266|300750]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[482_position_break_AC-6684|159915]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[483_position_formula_AC-7712|000333]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[484_position_formula_AC-3107|688201]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[485_position_formula_AC-3927|688201]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[486_position_formula_AC-5178|688201]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[487_position_formula_AC-6684|601318]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[488_position_formula_AC-4820|600519]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[489_position_formula_AC-8266|300750]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[490_position_formula_AC-7436|300750]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[491_position_formula_AC-9055|510300]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[492_position_formula_AC-6684|159915]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[493_position_formula_AC-6891|159915]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[494_summary_strict_AC-3107|P-ALPHA_lifecycle_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[495_summary_strict_AC-3107|P-ALPHA_lifecycle_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[496_summary_strict_AC-3107|P-ALPHA_confirmation_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[497_summary_strict_AC-3107|P-ALPHA_confirmation_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[498_summary_strict_AC-3107|P-ALPHA_allocation_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[499_summary_strict_AC-3107|P-ALPHA_allocation_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[500_summary_strict_AC-3107|P-ALPHA_position_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[501_summary_strict_AC-3107|P-ALPHA_position_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[502_summary_strict_AC-3107|P-ALPHA_total_exception_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[503_summary_strict_AC-3107|P-ALPHA_net_delta_qty]",
+      "passed": false,
+      "detail": "AssertionError: actual=2200, expected=1500\nassert False is True\n +  where False = <built-in method get of dict object at 0x107a72cc0>('passed')\n +    where <built-in method get of dict object at 0x107a72cc0> = {'detail': 'actual=2200, expected=1500', 'name': 'summary_strict_AC-3107|P-ALPHA_net_delta_qty', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[504_summary_strict_AC-3107|P-ALPHA_net_cash_impact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[505_summary_strict_AC-3927|P-ALPHA_lifecycle_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[506_summary_strict_AC-3927|P-ALPHA_lifecycle_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[507_summary_strict_AC-3927|P-ALPHA_confirmation_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[508_summary_strict_AC-3927|P-ALPHA_confirmation_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[509_summary_strict_AC-3927|P-ALPHA_allocation_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[510_summary_strict_AC-3927|P-ALPHA_allocation_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[511_summary_strict_AC-3927|P-ALPHA_position_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[512_summary_strict_AC-3927|P-ALPHA_position_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[513_summary_strict_AC-3927|P-ALPHA_total_exception_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[514_summary_strict_AC-3927|P-ALPHA_net_delta_qty]",
+      "passed": false,
+      "detail": "AssertionError: actual=0, expected=300\nassert False is True\n +  where False = <built-in method get of dict object at 0x107a71e80>('passed')\n +    where <built-in method get of dict object at 0x107a71e80> = {'detail': 'actual=0, expected=300', 'name': 'summary_strict_AC-3927|P-ALPHA_net_delta_qty', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[515_summary_strict_AC-3927|P-ALPHA_net_cash_impact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[516_summary_strict_AC-4820|P-BETA_lifecycle_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[517_summary_strict_AC-4820|P-BETA_lifecycle_break_count]",
+      "passed": false,
+      "detail": "AssertionError: actual=1, expected=0\nassert False is True\n +  where False = <built-in method get of dict object at 0x107a73540>('passed')\n +    where <built-in method get of dict object at 0x107a73540> = {'detail': 'actual=1, expected=0', 'name': 'summary_strict_AC-4820|P-BETA_lifecycle_break_count', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[518_summary_strict_AC-4820|P-BETA_confirmation_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[519_summary_strict_AC-4820|P-BETA_confirmation_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[520_summary_strict_AC-4820|P-BETA_allocation_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[521_summary_strict_AC-4820|P-BETA_allocation_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[522_summary_strict_AC-4820|P-BETA_position_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[523_summary_strict_AC-4820|P-BETA_position_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[524_summary_strict_AC-4820|P-BETA_total_exception_count]",
+      "passed": false,
+      "detail": "AssertionError: actual=2, expected=0\nassert False is True\n +  where False = <built-in method get of dict object at 0x107a73280>('passed')\n +    where <built-in method get of dict object at 0x107a73280> = {'detail': 'actual=2, expected=0', 'name': 'summary_strict_AC-4820|P-BETA_total_exception_count', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[525_summary_strict_AC-4820|P-BETA_net_delta_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[526_summary_strict_AC-4820|P-BETA_net_cash_impact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[527_summary_strict_AC-5178|P-ALPHA_lifecycle_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[528_summary_strict_AC-5178|P-ALPHA_lifecycle_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[529_summary_strict_AC-5178|P-ALPHA_confirmation_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[530_summary_strict_AC-5178|P-ALPHA_confirmation_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[531_summary_strict_AC-5178|P-ALPHA_allocation_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[532_summary_strict_AC-5178|P-ALPHA_allocation_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[533_summary_strict_AC-5178|P-ALPHA_position_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[534_summary_strict_AC-5178|P-ALPHA_position_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[535_summary_strict_AC-5178|P-ALPHA_total_exception_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[536_summary_strict_AC-5178|P-ALPHA_net_delta_qty]",
+      "passed": false,
+      "detail": "AssertionError: actual=0, expected=400\nassert False is True\n +  where False = <built-in method get of dict object at 0x107a70c80>('passed')\n +    where <built-in method get of dict object at 0x107a70c80> = {'detail': 'actual=0, expected=400', 'name': 'summary_strict_AC-5178|P-ALPHA_net_delta_qty', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[537_summary_strict_AC-5178|P-ALPHA_net_cash_impact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[538_summary_strict_AC-6684|P-SIGMA_lifecycle_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[539_summary_strict_AC-6684|P-SIGMA_lifecycle_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[540_summary_strict_AC-6684|P-SIGMA_confirmation_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[541_summary_strict_AC-6684|P-SIGMA_confirmation_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[542_summary_strict_AC-6684|P-SIGMA_allocation_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[543_summary_strict_AC-6684|P-SIGMA_allocation_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[544_summary_strict_AC-6684|P-SIGMA_position_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[545_summary_strict_AC-6684|P-SIGMA_position_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[546_summary_strict_AC-6684|P-SIGMA_total_exception_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[547_summary_strict_AC-6684|P-SIGMA_net_delta_qty]",
+      "passed": false,
+      "detail": "AssertionError: actual=3000, expected=1600\nassert False is True\n +  where False = <built-in method get of dict object at 0x107a72d00>('passed')\n +    where <built-in method get of dict object at 0x107a72d00> = {'detail': 'actual=3000, expected=1600', 'name': 'summary_strict_AC-6684|P-SIGMA_net_delta_qty', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[548_summary_strict_AC-6684|P-SIGMA_net_cash_impact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[549_summary_strict_AC-6891|P-SIGMA_lifecycle_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[550_summary_strict_AC-6891|P-SIGMA_lifecycle_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[551_summary_strict_AC-6891|P-SIGMA_confirmation_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[552_summary_strict_AC-6891|P-SIGMA_confirmation_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[553_summary_strict_AC-6891|P-SIGMA_allocation_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[554_summary_strict_AC-6891|P-SIGMA_allocation_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[555_summary_strict_AC-6891|P-SIGMA_position_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[556_summary_strict_AC-6891|P-SIGMA_position_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[557_summary_strict_AC-6891|P-SIGMA_total_exception_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[558_summary_strict_AC-6891|P-SIGMA_net_delta_qty]",
+      "passed": false,
+      "detail": "AssertionError: actual=0, expected=1400\nassert False is True\n +  where False = <built-in method get of dict object at 0x107a73ec0>('passed')\n +    where <built-in method get of dict object at 0x107a73ec0> = {'detail': 'actual=0, expected=1400', 'name': 'summary_strict_AC-6891|P-SIGMA_net_delta_qty', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[559_summary_strict_AC-6891|P-SIGMA_net_cash_impact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[560_summary_strict_AC-7436|P-DELTA_lifecycle_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[561_summary_strict_AC-7436|P-DELTA_lifecycle_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[562_summary_strict_AC-7436|P-DELTA_confirmation_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[563_summary_strict_AC-7436|P-DELTA_confirmation_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[564_summary_strict_AC-7436|P-DELTA_allocation_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[565_summary_strict_AC-7436|P-DELTA_allocation_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[566_summary_strict_AC-7436|P-DELTA_position_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[567_summary_strict_AC-7436|P-DELTA_position_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[568_summary_strict_AC-7436|P-DELTA_total_exception_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[569_summary_strict_AC-7436|P-DELTA_net_delta_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[570_summary_strict_AC-7436|P-DELTA_net_cash_impact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[571_summary_strict_AC-7712|P-GAMMA_lifecycle_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[572_summary_strict_AC-7712|P-GAMMA_lifecycle_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[573_summary_strict_AC-7712|P-GAMMA_confirmation_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[574_summary_strict_AC-7712|P-GAMMA_confirmation_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[575_summary_strict_AC-7712|P-GAMMA_allocation_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[576_summary_strict_AC-7712|P-GAMMA_allocation_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[577_summary_strict_AC-7712|P-GAMMA_position_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[578_summary_strict_AC-7712|P-GAMMA_position_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[579_summary_strict_AC-7712|P-GAMMA_total_exception_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[580_summary_strict_AC-7712|P-GAMMA_net_delta_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[581_summary_strict_AC-7712|P-GAMMA_net_cash_impact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[582_summary_strict_AC-8266|P-DELTA_lifecycle_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[583_summary_strict_AC-8266|P-DELTA_lifecycle_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[584_summary_strict_AC-8266|P-DELTA_confirmation_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[585_summary_strict_AC-8266|P-DELTA_confirmation_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[586_summary_strict_AC-8266|P-DELTA_allocation_ok_count]",
+      "passed": false,
+      "detail": "AssertionError: actual=2, expected=1\nassert False is True\n +  where False = <built-in method get of dict object at 0x107ac2e00>('passed')\n +    where <built-in method get of dict object at 0x107ac2e00> = {'detail': 'actual=2, expected=1', 'name': 'summary_strict_AC-8266|P-DELTA_allocation_ok_count', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[587_summary_strict_AC-8266|P-DELTA_allocation_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[588_summary_strict_AC-8266|P-DELTA_position_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[589_summary_strict_AC-8266|P-DELTA_position_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[590_summary_strict_AC-8266|P-DELTA_total_exception_count]",
+      "passed": false,
+      "detail": "AssertionError: actual=2, expected=1\nassert False is True\n +  where False = <built-in method get of dict object at 0x107ac33c0>('passed')\n +    where <built-in method get of dict object at 0x107ac33c0> = {'detail': 'actual=2, expected=1', 'name': 'summary_strict_AC-8266|P-DELTA_total_exception_count', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[591_summary_strict_AC-8266|P-DELTA_net_delta_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[592_summary_strict_AC-8266|P-DELTA_net_cash_impact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[593_summary_strict_AC-9055|P-OMEGA_lifecycle_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[594_summary_strict_AC-9055|P-OMEGA_lifecycle_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[595_summary_strict_AC-9055|P-OMEGA_confirmation_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[596_summary_strict_AC-9055|P-OMEGA_confirmation_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[597_summary_strict_AC-9055|P-OMEGA_allocation_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[598_summary_strict_AC-9055|P-OMEGA_allocation_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[599_summary_strict_AC-9055|P-OMEGA_position_ok_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[600_summary_strict_AC-9055|P-OMEGA_position_break_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[601_summary_strict_AC-9055|P-OMEGA_total_exception_count]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[602_summary_strict_AC-9055|P-OMEGA_net_delta_qty]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[603_summary_strict_AC-9055|P-OMEGA_net_cash_impact]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test_atomic_check[604_exception_count_exact]",
+      "passed": false,
+      "detail": "AssertionError: actual=7, expected=6\nassert False is True\n +  where False = <built-in method get of dict object at 0x107a44980>('passed')\n +    where <built-in method get of dict object at 0x107a44980> = {'detail': 'actual=7, expected=6', 'name': 'exception_count_exact', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[605_critical_exception_EX-CNF-B1]",
+      "passed": false,
+      "detail": "AssertionError: EX-CNF-B1\nassert False is True\n +  where False = <built-in method get of dict object at 0x107a45280>('passed')\n +    where <built-in method get of dict object at 0x107a45280> = {'detail': 'EX-CNF-B1', 'name': 'critical_exception_EX-CNF-B1', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[606_critical_exception_EX-AL-A2]",
+      "passed": false,
+      "detail": "AssertionError: EX-AL-A2\nassert False is True\n +  where False = <built-in method get of dict object at 0x107a449c0>('passed')\n +    where <built-in method get of dict object at 0x107a449c0> = {'detail': 'EX-AL-A2', 'name': 'critical_exception_EX-AL-A2', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[607_critical_exception_EX-AL-D2]",
+      "passed": false,
+      "detail": "AssertionError: EX-AL-D2\nassert False is True\n +  where False = <built-in method get of dict object at 0x107a45380>('passed')\n +    where <built-in method get of dict object at 0x107a45380> = {'detail': 'EX-AL-D2', 'name': 'critical_exception_EX-AL-D2', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[608_critical_exception_EX-POS-A2]",
+      "passed": false,
+      "detail": "AssertionError: EX-POS-A2\nassert False is True\n +  where False = <built-in method get of dict object at 0x107a44e80>('passed')\n +    where <built-in method get of dict object at 0x107a44e80> = {'detail': 'EX-POS-A2', 'name': 'critical_exception_EX-POS-A2', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[609_critical_exception_EX-POS-D2]",
+      "passed": false,
+      "detail": "AssertionError: EX-POS-D2\nassert False is True\n +  where False = <built-in method get of dict object at 0x107a45480>('passed')\n +    where <built-in method get of dict object at 0x107a45480> = {'detail': 'EX-POS-D2', 'name': 'critical_exception_EX-POS-D2', 'passed': False}.get"
+    },
+    {
+      "name": "test_atomic_check[610_critical_exception_EX-POS-F1]",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "verifier": "original_pytest_path_relocated"
+}

@@ -1,0 +1,28 @@
+{
+  "case": "excelxr_001",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "02179671874946585f36e5500b1e72470cfcfcd79be288a4f63f0",
+  "submission_sha256": "f4d62bb4f4db1e6f841f44b893ccd4bcccda3156117bc5f5b2c5ca727e726465",
+  "elapsed_seconds": 5.653,
+  "usage": {
+    "completion_tokens": 230,
+    "prompt_tokens": 3683,
+    "total_tokens": 3913,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 7
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "excelxr_001-R01",
+      "verdict": "pass",
+      "location": "交付件 /root/submission/excelxr_001_board_action_register_from_minutes_packet_and_aliases_seed.xlsx：Current Decisions!A2:H4、Current Exceptions!A2:H4、Decision Template、Exception Template、Dashboard、Lookup",
+      "reason": "Current Decisions 第2-4行按 packet 顺序填入 BD-01/02/03，Workstream、Owner、Team、Evidence、Status、Due Date 与 decision_note 及 owner_map 一致（如 BD-02 Devin Park/Posting/Posting Checklist/Late/2025-01-15）；Current Exceptions 第2-4行按顺序填入 EX-01/02/03，数据与来源一致；H 列均使用模板公式 =IF(F2=\"Late\",\"Yes\",\"No\") 等逐行对应；工作表名称与顺序未变，两个模板、Cover、Dashboard 公式、Lookup 内容及表头填充色均与原件一致，未见在源文件就地编辑迹象。"
+    }
+  ]
+}

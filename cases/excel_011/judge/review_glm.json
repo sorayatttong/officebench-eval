@@ -1,0 +1,26 @@
+{
+  "case": "excel_011",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "excel_011-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/excel_011_theme_transfer_seed.xlsx；Pipeline/Risks/Staffing 各表 A1:C1、A3:C3",
+      "reason": "交付中三个工作表的节标题行 A3:C3 已统一为深蓝 rgb:FF2E4A66，标题行 A1:C1 统一为钢灰 rgb:FFE8EDF1，内容与原始材料逐格一致，跨表主题一致性有证据支持。但题面明确要求包含 tab colors（工作表标签颜色），现有提取信息未包含任何工作表标签颜色数据，无法判定该明确要求是否落实，故证据不足；需补充各工作表 tabColor 的提取结果。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 275,
+    "prompt_tokens": 2027,
+    "total_tokens": 2302,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 108
+    }
+  },
+  "elapsed_seconds": 6.453,
+  "attempts": []
+}

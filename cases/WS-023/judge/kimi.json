@@ -1,0 +1,118 @@
+{
+ "case": "WS-023",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "0217967158885901fabb13063b3e354601db29cbe6491e1c4f857",
+ "submission_sha256": "5ce821759f31d4d96f964fc7d2b8e1af5961fd1b5a5449a8a111d6d984269d5c",
+ "elapsed_seconds": 48.329,
+ "usage": {
+  "completion_tokens": 1845,
+  "prompt_tokens": 20990,
+  "total_tokens": 22835,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-023-J01",
+   "verdict": "evidence_error",
+   "location": "匿名交付仅见 Inventory_Optimization_Report.txt 全文，未见文件系统目录清单",
+   "reason": "题面要求文件生成并存放在 /预算管理/库存优化/ 目录下；现有证据能确认交付件文件名为 Inventory_Optimization_Report.txt，但没有输出目录或实际保存路径信息，无法确认是否位于指定目录。"
+  },
+  {
+   "id": "WS-023-J02",
+   "verdict": "fail",
+   "location": "Inventory_Optimization_Report.txt 第41-63行“逐条盘点差异重算”及第75-88行“重算结果总体统计”",
+   "reason": "题面补充要求统一按“实盘−账面”重算，因此负差异应为物品1、物品2、物品5、物品9、物品11、物品12，共6个；交付第82行也明确统计为盘亏6条。评分点所列按原记录差异得出的8个物品（含物品4、物品7、物品8、物品13、物品14）与重算口径冲突，交付未按该口径列出，不能判为通过。"
+  },
+  {
+   "id": "WS-023-J03",
+   "verdict": "fail",
+   "location": "Inventory_Optimization_Report.txt 第46-59行逐条重算表、第82行盘盈/盘亏统计、第171-179行方向性判断",
+   "reason": "按题面补充的“实盘−账面”口径，正差异实际为物品3、物品4、物品7、物品8、物品10、物品13、物品14、物品15，共8个；交付第82行明确写“盘盈8条/盘亏6条”，第171行写“盘盈8条+1286件”。评分点要求的6个物品沿用原记录差异口径，与重算结果不符。"
+  },
+  {
+   "id": "WS-023-J04",
+   "verdict": "pass",
+   "location": "Inventory_Optimization_Report.txt 第322-353行“附录A 2024年出入库日志全量明细”",
+   "reason": "题面要求关联出入库日志；交付附录A完整列出20条记录，第348行明确“入库20条、出库0条”，第352行明确时间范围为2024-01-04至2024-02-27，并统计2024年1月11条、2024年2月9条，满足1—2月共20条的统计要求。"
+  },
+  {
+   "id": "WS-023-J06",
+   "verdict": "fail",
+   "location": "Inventory_Optimization_Report.txt 第147-150行R6、第291行P1-10、第371-376行采购单状态表",
+   "reason": "评分点要求待审批采购单明确统计为27张；交付依据采购单.txt实际状态统计为29张，第147行、第291行及第373行均写“待审批29张”，金额¥1,133,000，并非27张。"
+  },
+  {
+   "id": "WS-023-J07",
+   "verdict": "fail",
+   "location": "Inventory_Optimization_Report.txt 第371-376行“按状态分布”表",
+   "reason": "评分点要求已批准采购单具体为6张；交付第374行明确统计“已批准7张，¥189,000”，且未在该表中列出具体单号或说明其中仅6张，数量不符合要求。"
+  },
+  {
+   "id": "WS-023-J08",
+   "verdict": "fail",
+   "location": "Inventory_Optimization_Report.txt 第149行R6、第375行采购单状态表",
+   "reason": "交付明确统计已入库3张，与采购单.txt中#1004、#1001、#1002三张相符；但报告仅写“已入库3张”，未列出评分点要求的三个具体采购单号，未完整满足“明确统计为3张（采购单#1004、#1001、#1002）”的交付内容。"
+  },
+  {
+   "id": "WS-023-J09",
+   "verdict": "fail",
+   "location": "Inventory_Optimization_Report.txt 第163-167行R9、第302行P2-16、第412-416行附录C、第434-435行附录D",
+   "reason": "评分点要求列出2024年2月至12月各月库存变化金额及每月具体数值；交付仅概括2—12月约¥7.0M、给出约¥7,016,916的均值及2.18倍口径比较，并说明缺1月数据，没有逐月列出11个月的具体金额。"
+  },
+  {
+   "id": "WS-023-J10",
+   "verdict": "fail",
+   "location": "Inventory_Optimization_Report.txt 第302行P2-16、第415行C17及全文库存变化相关表述",
+   "reason": "评分点要求2024年2月库存变化金额明确标注为¥7,025,491；交付未出现该具体月度数值，只写2—12月约¥7.0M及约¥7,016,916等概括值，不能替代2月的明确金额。"
+  },
+  {
+   "id": "WS-023-J14",
+   "verdict": "pass",
+   "location": "Inventory_Optimization_Report.txt 第270-304行“九、改进建议”",
+   "reason": "题面要求提出改进建议；交付提供P0-1至P0-6共6条、P1-7至P1-13共7条、P2-14至P2-18共5条，合计18条，每条均有具体措施，多数还列交付物或验收指标，超过至少10条且内容明确的要求。"
+  },
+  {
+   "id": "WS-023-J15",
+   "verdict": "fail",
+   "location": "Inventory_Optimization_Report.txt 第273-304行全部改进建议，尤其第300行P2-14",
+   "reason": "评分点要求建立安全库存预警机制并描述预警内容；交付P2-14仅针对盘点绝对差异和相对偏差设置复盘阈值，其他建议涉及出库、SKU、审批、供应商和对账，没有安全库存上下限、库存预警线或补货预警机制。"
+  },
+  {
+   "id": "WS-023-J16",
+   "verdict": "fail",
+   "location": "Inventory_Optimization_Report.txt 第290-293行P1-9至P1-12",
+   "reason": "交付P1-10提出清理29张待审批采购单并逐张补批、撤销或转正式订单，属于采购审批积压治理；但评分点还要求提到分级审批或电子审批等流程优化措施，报告未提出审批权限分级、电子审批流或类似措施。"
+  },
+  {
+   "id": "WS-023-J17",
+   "verdict": "pass",
+   "location": "Inventory_Optimization_Report.txt 第279行P0-3、第300行P2-14、第301行P2-15、第303行P2-17",
+   "reason": "评分点要求复盘机制或循环盘点建议并说明频率或方式；交付要求A级6条立即逐条复盘并留存底稿照片，规定差异达到阈值自动生成复盘单、A级必须复盘附证，并提出每月三方对账、盘点人轮换和交叉复核，复盘方式与月度节奏明确。"
+  },
+  {
+   "id": "WS-023-J18",
+   "verdict": "fail",
+   "location": "Inventory_Optimization_Report.txt 第292行P1-11、第386-389行附录B",
+   "reason": "交付虽识别供应商清单现有5家，并提出建立“供应商N↔SUP-00N”映射、补齐12个无档案编号主体资料，但评分点要求对现有5家供应商的管理措施；报告没有针对这5家的评级、绩效、准入退出、考核或分级管理等具体措施，仅编码映射和补档案不足以满足。"
+  },
+  {
+   "id": "WS-023-J19",
+   "verdict": "fail",
+   "location": "Inventory_Optimization_Report.txt 第100-118行“异常分级”及第270-304行“改进建议”",
+   "reason": "报告第五节的A/B/C级是按盘点相对偏差进行异常分级，并非库存商品ABC分类管理；全部建议中也没有周转率计算、周转天数分析，或按金额/消耗量进行ABC分类的标准与分析方法，不符合评分点。"
+  },
+  {
+   "id": "WS-023-J20",
+   "verdict": "fail",
+   "location": "Inventory_Optimization_Report.txt 第273-304行P0/P1/P2建议及第307-319行“十、落实节奏”",
+   "reason": "交付有30天、60天、90天三个实施阶段，可视为分阶段计划；但未明确划分为“第一阶段紧急整改、第二阶段系统建设、第三阶段持续优化”，其实际命名为P0立即执行、P1主数据与流程治理、P2长效机制，阶段名称及第二阶段重点与评分点指定结构不完全一致。"
+  }
+ ]
+}

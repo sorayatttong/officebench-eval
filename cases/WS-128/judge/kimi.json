@@ -1,0 +1,118 @@
+{
+ "case": "WS-128",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "0217967160154558f32d4667543c5e47ac6ffa77f14f9c56538cc",
+ "submission_sha256": "cbd5d51b16004d9c5798edf70535d8d131e01a92fd2dbafa3874cbe42d24fba2",
+ "elapsed_seconds": 37.852,
+ "usage": {
+  "completion_tokens": 1813,
+  "prompt_tokens": 27024,
+  "total_tokens": 28837,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-128-J01",
+   "verdict": "pass",
+   "location": "ST-Raptor运行指令与参数说明.md 第3行、第9-17行及第4-8节",
+   "reason": "题面要求覆盖5个.py文件。第3行明确列出全部5个脚本，第4节说明table_preprocess.py，第5节说明clean_cache.py，第6节说明embedding.py，第7节说明gradio_app.py，第8节说明ai_evaluate.py。"
+  },
+  {
+   "id": "WS-128-J02",
+   "verdict": "pass",
+   "location": "ST-Raptor运行指令与参数说明.md 第176-189、337-347、372-385、472-485、576-600行",
+   "reason": "题面要求为每个.py文件提供终端指令模版。table_preprocess.py、clean_cache.py、embedding.py、gradio_app.py、ai_evaluate.py分别在对应小节给出bash代码块；ai_evaluate.py还明确说明无入口块并给出python -c及驱动脚本调用方式。"
+  },
+  {
+   "id": "WS-128-J03",
+   "verdict": "pass",
+   "location": "ST-Raptor运行指令与参数说明.md 第16、483-491行",
+   "reason": "题面要求列出gradio_app.py的server_name、server_port、share默认值。第490行代码写明server_name=\"0.0.0.0\"、server_port=7860、share=False，第16行也写明监听0.0.0.0:7860。"
+  },
+  {
+   "id": "WS-128-J04",
+   "verdict": "pass",
+   "location": "ST-Raptor运行指令与参数说明.md 第477-493行",
+   "reason": "题面要求默认访问地址及退出自动清理缓存。第477行给出http://localhost:7860，第493行说明注册SIGINT/SIGTERM和atexit钩子，退出时都会调用clear_all()；第521行进一步说明clear_all会清空cache等目录。"
+  },
+  {
+   "id": "WS-128-J05",
+   "verdict": "pass",
+   "location": "ST-Raptor运行指令与参数说明.md 第207-229行",
+   "reason": "题面要求excel2tree列出file、pkl_dir、convert_pkl、json_dir、convert_json、str_dir、convert_str、embedding_dir、convert_embedding共9个参数及说明。第210-212行签名完整包含这些参数，第217-225行逐项给出类型、默认值和说明，另附structured、log、vlm_cache。"
+  },
+  {
+   "id": "WS-128-J06",
+   "verdict": "pass",
+   "location": "ST-Raptor运行指令与参数说明.md 第191-203行",
+   "reason": "题面要求指出通过修改源码main()中的dataset_dir指定数据集路径。第191行写明main()中写死内容“要用就直接改这里”，第194行列出dataset_dir='/home/zirui/SemiTableQA/data/wikitq-st-demo/'，第195-199行说明table_dir等由它拼接，第203行说明该作者本机路径直接运行的后果。"
+  },
+  {
+   "id": "WS-128-J07",
+   "verdict": "pass",
+   "location": "ST-Raptor运行指令与参数说明.md 第13、172-174、219-225行",
+   "reason": "题面要求说明每个xlsx输出pkl、json、txt、embedding.json四类文件。第174行明确“一次产出四类中间文件”，第13行具体列出<名>.pkl、<名>.json、<名>.txt、<名>.embedding.json，第219-225行再次说明各产物命名。"
+  },
+  {
+   "id": "WS-128-J08",
+   "verdict": "pass",
+   "location": "ST-Raptor运行指令与参数说明.md 第398-418行",
+   "reason": "题面要求说明EmbeddingModel的one_to_many_semilarity、topk_match、top1_match参数要求。第409-412行说明前者value、value_list、embedding_cache_file及返回值；第413-417行说明topk_match的entities、table、k、embedding_cache_file；第418行说明top1_match沿用这些参数但无k并展平返回。"
+  },
+  {
+   "id": "WS-128-J09",
+   "verdict": "pass",
+   "location": "ST-Raptor运行指令与参数说明.md 第409-412、457-460行",
+   "reason": "题面要求指出value_list和embedding_cache_file必须指定其中一个。第410行明确写“与embedding_cache_file二选一”，第459行再次说明候选来源二选一及同时提供时以缓存为准；该说明与embedding.py中one_to_many_semilarity的源码docstring一致。"
+  },
+  {
+   "id": "WS-128-J10",
+   "verdict": "pass",
+   "location": "ST-Raptor运行指令与参数说明.md 第331-361行",
+   "reason": "题面要求说明默认清理CACHE_DIR及可取消注释清理其他缓存。第335行说明main()固定作用于utils.constants.CACHE_DIR，第354行指出HTML_CACHE_DIR、IMAGE_CACHE_DIR、EXCEL_CACHE_DIR三行被注释、需要时取消注释，第360-361行还给出直接清理这些目录的命令。"
+  },
+  {
+   "id": "WS-128-J11",
+   "verdict": "pass",
+   "location": "ST-Raptor运行指令与参数说明.md 第602-607行",
+   "reason": "题面要求说明evaluate的input_file为JSONL、output_dir为输出目录。第606行明确input_file是“输入jsonl，一行一个JSON对象”，第607行明确output_dir是输出目录并说明创建方式、输出文件名和追加记录行为。"
+  },
+  {
+   "id": "WS-128-J12",
+   "verdict": "pass",
+   "location": "ST-Raptor运行指令与参数说明.md 第570-574、645-656行",
+   "reason": "题面要求列出Accuracy、BLEU、ROUGE-1/2/L、METEOR五类评估指标。第574行完整列出这些指标，第650-655行按Accuracy、METEOR、ROUGE-1、ROUGE-2、ROUGE-L、BLEU给出输出格式，与ai_evaluate.py源码打印内容一致。"
+  },
+  {
+   "id": "WS-128-J14",
+   "verdict": "evidence_error",
+   "location": "ST-Raptor运行指令与参数说明.md 已提供第1-664行；重点查找第75-168行通用指令、第331-385行清理与预处理、第466-485行启动问答，以及截断的第665-837行",
+   "reason": "题面要求给出“清理缓存→预处理表格→启动交互式问答”的完整顺序。已见内容分别提供三种操作及通用运行方式，但第75-168行通用流程未按该顺序串成完整流程，第203行还提示直接预处理可能空跑；材料在第664行截断，无法排除后续缺失段落包含该完整顺序，需补交第665-837行。"
+  },
+  {
+   "id": "WS-128-J15",
+   "verdict": "evidence_error",
+   "location": "ST-Raptor运行指令与参数说明.md 第1-664行及未提供的第665-837行",
+   "reason": "题面要求标准Markdown并包含标题、目录和代码块。已见内容有一级至四级标题、表格、分隔线及大量bash/python代码块，但前664行未见目录；由于原文共837行且末尾被截断，不能确认后续是否有目录，需补交完整文件以判定目录要求。"
+  },
+  {
+   "id": "WS-128-J16",
+   "verdict": "fail",
+   "location": "ST-Raptor运行指令与参数说明.md 第170-327、331-362、366-462、466-566、570-664行",
+   "reason": "题面要求每个文件说明均包含功能描述、指令模版、参数列表、使用示例四部分。table_preprocess.py、embedding.py、gradio_app.py、ai_evaluate.py均有独立示例小节，但clean_cache.py第5节仅有5.1作用、5.2入口指令模版、5.3完整参数列表、5.4注意事项，没有独立使用示例部分；其第346行函数调用属于指令模版，不能补足四部分结构要求。"
+  },
+  {
+   "id": "WS-128-J17",
+   "verdict": "pass",
+   "location": "ST-Raptor运行指令与参数说明.md 第48-58行及各脚本入口指令代码块",
+   "reason": "题面要求正确指出所有脚本需在ST-Raptor项目根目录运行。第48行标题为“必须在项目根目录执行”，第50-58行解释相对当前工作目录路径并要求统一cd <项目根目录>；第79-81、178-180、339-343、374-378、474-478、580-584行均以cd /path/to/ST-Raptor开始，覆盖全部脚本。"
+  }
+ ]
+}

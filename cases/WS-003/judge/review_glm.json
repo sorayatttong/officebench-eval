@@ -1,0 +1,26 @@
+{
+  "case": "WS-003",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "WS-003-J17",
+      "verdict": "pass",
+      "location": "project_dependencies_unique_list.md 第38行（表1.1第15项）及第67行（按来源提取明细表 pom.xml 行）",
+      "reason": "题面要求从相关文件提取主要库/框架名称并去重。交付第38行明确列出「jjwt-api、jjwt-impl、jjwt-jackson 三个构件合并为一条」（JJWT 0.11.5），第67行提取明细中亦逐一列出这三个 artifactId，说明三个 JWT 依赖均已被识别提取，合并为单条符合题目去重要求。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 206,
+    "prompt_tokens": 18516,
+    "total_tokens": 18722,
+    "prompt_tokens_details": {
+      "cached_tokens": 17408
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 66
+    }
+  },
+  "elapsed_seconds": 4.623,
+  "attempts": []
+}

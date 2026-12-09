@@ -1,0 +1,26 @@
+{
+  "case": "wordwf_002",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "wordwf_002-R01",
+      "verdict": "evidence_error",
+      "location": "/root/submission/wordwf_002_policy_manual_resection_and_numbering_seed.docx 第1-21行",
+      "reason": "文本层面可见：Draft: 前缀已全部移除（第1、7-18、19-21行），Obsolete Draft Notes 草稿节已删除，标题 Policy Scope/Safety Procedures/Incident Reporting/Appendix A - Forms 与原文一致，表格值 A-1 | Incident log、A-2 | Supervisor review 保留（第19-21行），TOC 占位符已替换为带页码的目录（第2-5行，Appendix 显示第3页，暗示另起一页）。但内容提取无法证明目录是真实的 Word TOC 域（而非静态文本），也无法直接确认 Appendix A - Forms 前存在分页符/分节符；需文档 XML 中的 fldSimple/instrText TOC 域代码及分页符证据才能最终判定。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 477,
+    "prompt_tokens": 1288,
+    "total_tokens": 1765,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 250
+    }
+  },
+  "elapsed_seconds": 11.679,
+  "attempts": []
+}

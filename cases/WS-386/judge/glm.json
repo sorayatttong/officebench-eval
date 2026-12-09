@@ -1,0 +1,153 @@
+{
+ "case": "WS-386",
+ "requested_model": "glm-5-4-261123",
+ "model": "glm-5-4-261123",
+ "request_id": "0217967159209212f9349bea7dcfdfeb5ceeba9779d3babc481ae",
+ "submission_sha256": "bb0d544eacf4e160b362f28da2a1b3c643169b855ff03b469154ab9d5ba32b40",
+ "elapsed_seconds": 38.899,
+ "usage": {
+  "completion_tokens": 2935,
+  "prompt_tokens": 56411,
+  "total_tokens": 59346,
+  "prompt_tokens_details": {
+   "cached_tokens": 56384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 879
+  }
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "error": "ValueError: missing, duplicated, or unexpected rubric IDs"
+  }
+ ],
+ "items": [
+  {
+   "id": "WS-386-J01",
+   "verdict": "pass",
+   "location": "决策确认表.xlsx → 工作表「决策确认表」B5:B10、C5:D5",
+   "reason": "题面要求含DEC-01至DEC-06共6项且DEC-01为战略方向确定。表中B5–B10依次为DEC-01~06，C5/D5为「战略方向：垂直 AI 深耕 K12 数理化」「放弃泛内容铺量，聚焦 K12 数理化三科做到极致」，与要求一致。"
+  },
+  {
+   "id": "WS-386-J02",
+   "verdict": "fail",
+   "location": "决策确认表.xlsx → 工作表「风险登记」B5:B7、C6",
+   "reason": "要求RISK-02为「B端客户流失主因是缺失AI功能，若不快速上线将加剧流失」。交付中RISK-02登记为「定价与价值感失衡」（C6），B端流失内容被归入RISK-03「竞品功能完整度领先导致企业客户流失」，与评分点指定的RISK-02内容不符。"
+  },
+  {
+   "id": "WS-386-J03",
+   "verdict": "fail",
+   "location": "决策确认表.xlsx → 全部6个工作表；「说明与来源」B14",
+   "reason": "要求包含8项OKR修订（O1-O4及KR）。交付中无任何OKR条目，「说明与来源」B14明确「可核实 OKR 条目 0」，未包含8项OKR修订。"
+  },
+  {
+   "id": "WS-386-J04",
+   "verdict": "fail",
+   "location": "决策确认表.xlsx → 「风险登记」E6、L6、E7、L7",
+   "reason": "要求每行决策/风险/OKR均标注提出人和来源会话。决策表有提出人/场合列，但风险登记中RISK-02、RISK-03无提出人（L6「触发人未能确认」、I7「无 [RISK-TRIGGER] 原文」），且OKR行完全缺失，不满足「每一行」要求。"
+  },
+  {
+   "id": "WS-386-J05",
+   "verdict": "pass",
+   "location": "决策确认表.xlsx → 「说明与来源」A5:E11；各表「原文定位/来源」列",
+   "reason": "要求每个结论溯源到具体原始文件名。「说明与来源」将S1–S7映射到真实文件名（如S1=D1_上午场_转写稿.txt），决策表H列、风险登记F列、数字复核D/E列均给出文件编号+行号/单元格定位，可回溯至原始文件。"
+  },
+  {
+   "id": "WS-386-J06",
+   "verdict": "pass",
+   "location": "文件关系图谱.json → nodes 数组（S1–S7、OUT-PPT/OUT-XLSX/OUT-JSON）",
+   "reason": "要求图谱包含10个节点（7源文件+3输出）。nodes中含S1–S7共7个源文件节点及OUT-PPT、OUT-XLSX、OUT-JSON 3个交付物节点，该10个节点均存在（另有场次、缺失件等扩展节点，不构成缺失）。"
+  },
+  {
+   "id": "WS-386-J08",
+   "verdict": "fail",
+   "location": "文件关系图谱.json → 顶层键 schema/scope/legend/nodes/edges/unresolved/stats",
+   "reason": "要求traceability部分为RISK-01~03各列出溯源原始文件。JSON中不存在名为traceability的部分；风险溯源仅散见于edges（如S1→RISK-01 raises），未按评分点要求以traceability结构逐条列出。"
+  },
+  {
+   "id": "WS-386-J09",
+   "verdict": "fail",
+   "location": "文件关系图谱.json → 全文；stats.verifiable_okr_items",
+   "reason": "要求traceability为每项OKR修订列出溯源来源。JSON无traceability部分，也无任何OKR修订节点或边，stats中verifiable_okr_items=0，OKR溯源完全缺失。"
+  },
+  {
+   "id": "WS-386-J10",
+   "verdict": "fail",
+   "location": "文件关系图谱.json → stats 对象",
+   "reason": "要求summary部分记录conclusions含decisions:6, risks:3, okr_revisions:8。JSON无summary/conclusions结构，stats中为decisions:6、risks:3、verifiable_okr_items:0，无okr_revisions:8。"
+  },
+  {
+   "id": "WS-386-J11",
+   "verdict": "pass",
+   "location": "战略转型决策报告.pptx 第1–9页（页脚「2 / 9」至「9 / 9」）",
+   "reason": "要求PPT正好9页。交付件页码标记从第1页封面到「9 / 9」结束，共9页，符合要求。"
+  },
+  {
+   "id": "WS-386-J12",
+   "verdict": "fail",
+   "location": "战略转型决策报告.pptx 第1页 对象4",
+   "reason": "要求封面标题为「智学2026-2028 战略转型决策报告」。实际封面标题为「战略转型决策报告」，缺少「智学2026-2028」字样，与指定标题不符。"
+  },
+  {
+   "id": "WS-386-J13",
+   "verdict": "fail",
+   "location": "战略转型决策报告.pptx 第4页（DECISION REGISTER）",
+   "reason": "要求第4页完整列出3项风险预警。第4页内容为六项决策登记表（表6），3项风险（RISK-01~03）列在第6页RISK REGISTER，第4页未列出风险预警。"
+  },
+  {
+   "id": "WS-386-J14",
+   "verdict": "fail",
+   "location": "战略转型决策报告.pptx 第5页 对象8–11、对象51②",
+   "reason": "要求第5页包含43%难题退出率及「比竞品高18个百分点」的关键发现。第5页含43%退出率，但对象51②明确写「『比竞品高 18 个百分点』无出处，不得进入对外材料」，未将其作为关键发现呈现。"
+  },
+  {
+   "id": "WS-386-J15",
+   "verdict": "fail",
+   "location": "战略转型决策报告.pptx 第5页 对象14–17；第7页 表21 第2行",
+   "reason": "要求第5页包含147条「AI答疑不好用」与156条定价反馈。第5页呈现的是「312条 无答疑/解析不清」，147条在第7页被判定为「不支持」的更正项，第5页未按评分点包含147条与156条的表述。"
+  },
+  {
+   "id": "WS-386-J16",
+   "verdict": "fail",
+   "location": "战略转型决策报告.pptx 第6页（RISK REGISTER）",
+   "reason": "要求第6页分析B端214家客户增速23%且流失主因为AI功能缺失。第6页为风险登记表，仅在RISK-03中提及「可见流失4家」；214家/23%增速分析出现在第5页（对象20–23），第6页未包含该分析。"
+  },
+  {
+   "id": "WS-386-J17",
+   "verdict": "fail",
+   "location": "战略转型决策报告.pptx 第6页 对象16–18",
+   "reason": "要求第6页指出猿辅导AI月活突破300万且B端BD达80人。第6页RISK-03仅引用S7 W02/W08（BD人力），全页未出现「AI月活突破300万」；该数据仅见于决策确认表DEC-06支撑证据，第6页不满足。"
+  },
+  {
+   "id": "WS-386-J18",
+   "verdict": "fail",
+   "location": "战略转型决策报告.pptx 第7页（FACT CHECK 表21）",
+   "reason": "要求第7页列出全部8项OKR修订并含OKR-01-KR3（43%降至25%以下）。第7页为14项口头数字复核表，无任何OKR修订内容，交付整体OKR条目为0。"
+  },
+  {
+   "id": "WS-386-J19",
+   "verdict": "fail",
+   "location": "战略转型决策报告.pptx 第7页",
+   "reason": "要求第7页说明O3修订为「AI研发投入翻倍」。第7页为数字复核表，无O3或研发投入翻倍的任何表述，全交付件亦无此内容。"
+  },
+  {
+   "id": "WS-386-J21",
+   "verdict": "fail",
+   "location": "战略转型决策报告.pptx 第9页 对象8、对象10",
+   "reason": "要求第9页总结6决策+3风险+8项OKR修订总产出。第9页对象8明确「OKR：可核实条目 0」，一句话结论仅提DEC-01/RISK-01/DEC-05，未给出含8项OKR修订的总产出。"
+  },
+  {
+   "id": "WS-386-J22",
+   "verdict": "fail",
+   "location": "战略转型决策报告.pptx 第9页 对象1–13",
+   "reason": "要求第9页说明所有结论可通过文件关系图谱追溯至原始数据字段。第9页为确认路径、补件清单与OKR声明，全文未提及文件关系图谱或其追溯作用的表述。"
+  },
+  {
+   "id": "WS-386-J25",
+   "verdict": "fail",
+   "location": "战略转型决策报告.pptx 第3页（EVIDENCE BASE）",
+   "reason": "要求第3页核心战略决策说明DEC-06为成立竞品快速响应小组、张远牵头。第3页为证据基线与缺件清单，无DEC-06内容；DEC-06（张远牵头）出现在第4页表6第7行，不在第3页。"
+  }
+ ]
+}

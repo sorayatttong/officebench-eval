@@ -1,0 +1,18 @@
+{
+  "id": "pdf_011",
+  "group": "docops",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/pdf_011_outline_hierarchy_seed.pdf": "9a551d0c8bf9883775cd0f15ef51fded1ccc731ef85b35b105bf191bc283a3b4"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 1,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 3.254
+}

@@ -1,0 +1,46 @@
+{
+  "status": "fail",
+  "checks": [
+    {
+      "rule": "S01",
+      "source": "bug_file1.py · CPython ast.parse 首个语法错误位置",
+      "evidence": "bug report.txt bug_file1.py",
+      "expected": 2,
+      "actual": [
+        5
+      ],
+      "verdict": "fail"
+    },
+    {
+      "rule": "S01",
+      "source": "bug_file2.py · CPython ast.parse 首个语法错误位置",
+      "evidence": "bug report.txt bug_file2.py",
+      "expected": 5,
+      "actual": [
+        5
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "bug_file3.py · CPython ast.parse 首个语法错误位置",
+      "evidence": "bug report.txt bug_file3.py",
+      "expected": 5,
+      "actual": [
+        5
+      ],
+      "verdict": "pass"
+    },
+    {
+      "rule": "S01",
+      "source": "bug_file4.py · CPython ast.parse 首个语法错误位置",
+      "evidence": "bug report.txt bug_file4.py",
+      "expected": 6,
+      "actual": [
+        6
+      ],
+      "verdict": "pass"
+    }
+  ],
+  "detail": null
+}

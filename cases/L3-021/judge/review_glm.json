@@ -1,0 +1,26 @@
+{
+  "case": "L3-021",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "items": [
+    {
+      "id": "L3-021-R01",
+      "verdict": "pass",
+      "location": "交付件 /root/submission/docops_v2_l3_021_pptx_shelter_accessibility_public_remediation_output.pptx 全部8页",
+      "reason": "可核验的明确要求均已落实：八页标题顺序与题面完全一致（第1-8页对象1依次为 Emergency Shelter Public Briefing、Corrected Shelter Network、Accessibility Map、Transit Access Updates、Service Animal and Medical Equipment、Hotline and Web Links、Update Log、Accessibility Checklist）；修正备忘全部应用——第1页对象2显示 18 public shelters / 14 wheelchair accessible，第2页表4 Total 行为 18/14，第6页对象3为 1-800-555-0148，对象5为 https://city.example/shelters/public，对象7为 accessibility@city.example，第1页与第7页更新日期为 2026-07-20；原始材料中的 DRAFT/PRIVATE/INTERNAL、个人电话 555-0199、内部链接 internal.example、EOC 内容在第1-9页对应内部页均未出现在交付中；样式方面第1页含 102A43 与 F59E0B，第2-8页均含 F7FBFF、102A43、F59E0B，表格页含 0B5CAD 表头填充，每页均有页脚 Public Shelter Accessibility Briefing | 2026。超链接目标与 alt text 属性在文本提取中不可直接核验，但第6页链接文本与第8页检查清单声明与题面一致，无任何与题面或原始材料冲突的证据。"
+    }
+  ],
+  "usage": {
+    "completion_tokens": 769,
+    "prompt_tokens": 3926,
+    "total_tokens": 4695,
+    "prompt_tokens_details": {
+      "cached_tokens": 3840
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 402
+    }
+  },
+  "elapsed_seconds": 14.165,
+  "attempts": []
+}

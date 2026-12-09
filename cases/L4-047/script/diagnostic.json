@@ -1,0 +1,19 @@
+{
+  "id": "L4-047",
+  "group": "docops",
+  "scene": "智能写作",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/docops_v2_l4_047_pdf_docx_xlsx_prior_auth_denial_appeal_packet_appeal_letter.docx": "e62241f10c989b9c22c11a27175ccce66c7a7ced93e642e87769cc814230257c",
+    "submission/docops_v2_l4_047_pdf_docx_xlsx_prior_auth_denial_appeal_packet_evidence_tracker.xlsx": "e159372803cd8014e4d7bffa16af9a099484b44a04d492080109fedaab8bf8cd"
+  },
+  "capture_status": "verified",
+  "rule_status": "partial",
+  "passed": 1,
+  "checks": 3,
+  "detail": "部分原测试未完成；详见逐项日志。",
+  "elapsed_seconds": 5.186
+}

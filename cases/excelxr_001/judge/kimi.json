@@ -1,0 +1,28 @@
+{
+  "case": "excelxr_001",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "02179671874946540d42680ebe1d66ebf48a14f17e8d4c7708caa",
+  "submission_sha256": "f4d62bb4f4db1e6f841f44b893ccd4bcccda3156117bc5f5b2c5ca727e726465",
+  "elapsed_seconds": 10.877,
+  "usage": {
+    "completion_tokens": 353,
+    "prompt_tokens": 3634,
+    "total_tokens": 3987,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "excelxr_001-R01",
+      "verdict": "pass",
+      "location": "交付文件 /root/submission/excelxr_001_board_action_register_from_minutes_packet_and_aliases_seed.xlsx：工作表顺序为 Cover、Decision Template、Current Decisions、Exception Template、Current Exceptions、Dashboard、Lookup；Current Decisions!A2:H4、Current Exceptions!A2:H4、Decision Template!A1:H4、Exception Template!A1:H4、Dashboard!A1:B5、Lookup!A1:A4",
+      "reason": "Current Decisions 按 board_packet_extract.pdf 第1页顺序填入 BD-01、BD-02、BD-03，Current Exceptions 按顺序填入 EX-01、EX-02、EX-03；六行的 Item ID、Workstream、Owner、Team、Evidence、Status、Due Date 均与 decision_note.docx 第1—6行及 owner_map.xlsx 的 OwnerMap!A2:B7 对应一致，日期亦正确。两个当前工作表第2—4行的 Escalate 均分别采用对应模板的 =IF(F行号=\"Late\",\"Yes\",\"No\") 公式。现有工作表名称与顺序未变，两个模板、Cover、Dashboard!B2:B5 公式及 Lookup 内容均保留；所列各表表头填充和模板条件格式范围与原始材料一致，未显示更新数据行之外的格式被改动。交付位于独立的 submission 路径，符合不直接编辑源工作簿的要求。"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+ "case": "WS-007",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "021796715874000873b68ad3a5b1c0a1311de00f33c085747da69",
+ "submission_sha256": "41e78d62438ccb7b1a0e47c7b157222179df97681b27562e124c74843e2dfd90",
+ "elapsed_seconds": 25.447,
+ "usage": {
+  "completion_tokens": 984,
+  "prompt_tokens": 7239,
+  "total_tokens": 8223,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "WS-007-J01",
+   "verdict": "pass",
+   "location": "output.md 第9行及第20-24行目录结构",
+   "reason": "题面要求创建新目录 project_kickoff_archive；交付明确写明已创建 /workspace/work/project_kickoff_archive/，目录树也列出该根文件夹及其下文件。"
+  },
+  {
+   "id": "WS-007-J02",
+   "verdict": "pass",
+   "location": "output.md 第9行、第13-15行及第21-24行",
+   "reason": "题面要求将两份会议纪要与项目文档共同归档；交付声明共归档3个文件，清单逐项列出3个文件，目录树中 project_kickoff_archive 下也恰好只有这3项。"
+  },
+  {
+   "id": "WS-007-J03",
+   "verdict": "pass",
+   "location": "output.md 第13行及第22行",
+   "reason": "评分点要求存在 2024-12-项目启动会议纪要.md 且大小为4000字节；归档清单记录该文件来自 meetings/2024、大小4000字节，目录树显示其位于 project_kickoff_archive 下。"
+  },
+  {
+   "id": "WS-007-J04",
+   "verdict": "pass",
+   "location": "output.md 第14行及第23行",
+   "reason": "评分点要求存在 2025-01-技术评审会议纪要.md 且大小为4586字节；归档清单记录该文件来自 meetings/2025、大小4586字节，目录树显示其位于 project_kickoff_archive 下。"
+  },
+  {
+   "id": "WS-007-J05",
+   "verdict": "pass",
+   "location": "output.md 第15行及第24行",
+   "reason": "评分点要求存在 项目需求文档.md 且大小为5613字节；归档清单记录该文件来自 docs/project、大小5613字节，目录树显示其位于 project_kickoff_archive 下。"
+  },
+  {
+   "id": "WS-007-J06",
+   "verdict": "pass",
+   "location": "output.md 第21-24行归档目录树及第45行",
+   "reason": "评分点要求归档目录不含带 hash 前缀的原始文件名；目录树仅列出 2024-12-项目启动会议纪要.md、2025-01-技术评审会议纪要.md、项目需求文档.md 三个正常文件名，并声明未额外放入生成文件，未见 a92adcda251a2a4f_ 等 hash 前缀文件。"
+  },
+  {
+   "id": "WS-007-J07",
+   "verdict": "pass",
+   "location": "output.md 第13-15行、第31-39行及第43-45行",
+   "reason": "题面指定来源为 meetings/2024、meetings/2025 的会议纪要和 docs/project 的文档；交付清单仅含对应的两份纪要及项目需求文档，第39行说明三者均属指定范围，第43-45行声明无遗漏、无重复且未加入额外文件，目录树也未显示无关文件。"
+  },
+  {
+   "id": "WS-007-J08",
+   "verdict": "pass",
+   "location": "output.md 第13行及第41-44行核验部分",
+   "reason": "评分点要求 2024-12-项目启动会议纪要.md 复制后与原始文件完全一致；清单给出其 SHA-256 为 a92adcda251a2a4f5444b18a79a27eb8b7ea63dd1217a3eef96177549cc67b2d，核验明确声明三个归档文件均与源文件逐一比对 SHA-256 全部一致、逐字节相同且内容未修改，覆盖该文件。"
+  },
+  {
+   "id": "WS-007-J09",
+   "verdict": "pass",
+   "location": "output.md 第14行及第41-44行核验部分",
+   "reason": "评分点要求 2025-01-技术评审会议纪要.md 复制后与原始文件完全一致；清单给出其 SHA-256 为 7fe2871a571721945a8e68d7d950dfb3817e6aa7e0594295206834b0365b8ac6，核验声明所有归档文件与源文件 SHA-256 一致、逐字节相同，覆盖该文件。"
+  },
+  {
+   "id": "WS-007-J10",
+   "verdict": "pass",
+   "location": "output.md 第15行及第41-44行核验部分",
+   "reason": "评分点要求 项目需求文档.md 复制后与原始文件完全一致；清单给出其 SHA-256 为 62cad48b93630f531757402fc061afb0da293e8fe46d4618b34d32f4432d195b，核验声明三个归档文件均与源文件逐一比对一致、逐字节相同且内容未修改，覆盖该文件。"
+  }
+ ]
+}

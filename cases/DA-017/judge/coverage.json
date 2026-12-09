@@ -1,0 +1,27 @@
+{
+  "id": "DA-017",
+  "scene": "数据分析",
+  "input_hashes": {
+    "input/account_aliases.csv": "522850fe3341f91332fd6dcc959e3f6d71218263d5731a17910fd9c567d9d176",
+    "input/accounting_rules.md": "12c80737d1403064b9ea157e44d865518a62f34238b45a3c1416cfea3f6d72a9",
+    "input/broker_statement.xlsx": "b7fa4d4e9aff359c0c7a6b0cefeba6c262c557d777679db8a34d9ba5657f3622",
+    "input/cash_ledger.csv": "727184132ecd8ce2adbae3856e798febed98c7fe94d4c9dae19a6340fc8665d4",
+    "input/closing_prices.csv": "74e40362640df4dc54537ba54137f9f598fa3a1bc8ec9d1c2d05d4dfa75fa402",
+    "input/corporate_actions.xlsx": "744eaeceabc11d938e4e5d59b9b4e971d891564512a0514ac97898dc775b4d74",
+    "input/initial_positions.xlsx": "65bef12660648d28bd7187f4e0730b5aafc63e159ee0a50a09c152b3e58b2931",
+    "input/order_history.csv": "93896dc29b0c29a3c7379cecb85a525b5c446b3e2c96d5a6c08978bc3fb91e9a",
+    "input/security_balance_changes.xlsx": "c67d421984a455ecece314a8eaef43165b11d042794ca9b9edd431538d5982bd",
+    "input/trade_fills.xlsx": "776ea359ff37e424e8338d7e5a5f06fbc9ca68e77a1a64d31ddee7b4aacb4608"
+  },
+  "answer_hashes": {
+    "output/trade_pnl_review.xlsx": "696024bba395bbe9f647ac0bd249cc6d1f6a2b2f8d63cd9fed7dfdc1c5b3f95f"
+  },
+  "rubric_count": 10,
+  "rubric_sha256": "265915424951f7a88788da2ece893f6d12059233dd4fdca85112a2fc8d0af9a1",
+  "payload_chars": 69701,
+  "clipped_inputs": [],
+  "clipped_outputs": [],
+  "unreadable_inputs": [],
+  "unreadable_outputs": [],
+  "missing_outputs": []
+}

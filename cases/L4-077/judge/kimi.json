@@ -1,0 +1,28 @@
+{
+ "case": "L4-077",
+ "requested_model": "kimi-k3-1-pro-261024",
+ "model": "kimi-k3-1-pro-261024",
+ "request_id": "021796716162310cb7351d9044201d9f0a73472d4e357ae200a17",
+ "submission_sha256": "0250cd51b73a6fae3df4d8c19a1b7eac264f8d30ae93964209a677fc7cc4d2ba",
+ "elapsed_seconds": 16.135,
+ "usage": {
+  "completion_tokens": 408,
+  "prompt_tokens": 6362,
+  "total_tokens": 6770,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "attempts": [],
+ "items": [
+  {
+   "id": "L4-077-J01",
+   "verdict": "evidence_error",
+   "location": "已检查清洁稿 /root/submission/docops_v2_l4_077_word_xlsx_contract_redline_obligation_change_clean_doc.docx 第1-13行、修订稿 /root/submission/docops_v2_l4_077_word_xlsx_contract_redline_obligation_change_redline_doc.docx 第1-13行及日志 /root/submission/docops_v2_l4_077_word_xlsx_contract_redline_obligation_change_change_log.xlsx 的 Change Log!A3:K11、Obligations!A3:M14；另需检查清洁稿与修订稿的完整 WordprocessingML 修订记录及最终文本",
+   "reason": "清洁稿与日志能够对应六项实质更新：Priority 1响应为两小时、证据包按月且第五个营业日提交、服务抵扣为6%、自定义数据提取排除、通知邮箱及升级负责人；Change Log 还将 CHG-008 单独记为标题中删除“Current Draft”的措辞/状态调整，未将其作为实质义务列入 Obligations。Obligations 的 Source Change 列也能链接至 Change Log 的 CHG-001 至 CHG-007。但现有修订稿提取文本只有未修订的骨架，例如第5行“Priority 1 response time: .”、第7行“Supplier will provide a ”、第9行“Service credit is  of monthly SaaS fees”，第11及13行也为空，无法据此确认 w:ins/w:del 的实际插入、删除内容及其接受修订后的最终含义。题面明确要求实际 tracked insertions/deletions，评分点又要求修订稿变更结论与清洁稿一致；因此缺少修订稿 XML 或同时呈现删除文本与插入文本的提取证据，不能可靠判定是否遗漏、错列或冲突。"
+  }
+ ]
+}

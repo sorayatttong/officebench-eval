@@ -1,0 +1,28 @@
+{
+  "case": "E2-040",
+  "requested_model": "glm-5-4-261123",
+  "model": "glm-5-4-261123",
+  "request_id": "021796718310474e5c7cbf117eaa6e6a43617eb55d43d56cbbe1a",
+  "submission_sha256": "14ad22a65667e6c96f797245ed40d553106c7d14c4661477c7f8a1c949417e79",
+  "elapsed_seconds": 4.093,
+  "usage": {
+    "completion_tokens": 102,
+    "prompt_tokens": 6829,
+    "total_tokens": 6931,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-040-R01",
+      "verdict": "pass",
+      "location": "edited.pptx 第1页 对象4",
+      "reason": "第1页对象4已由「采购委员会续约例会」改为「采购委员会续约例会 2026 年 9 月」，与题面要求一致；第1页其余对象（对象5-10）及第2-13页全部内容与原件逐项一致，无其他改动。"
+    }
+  ]
+}

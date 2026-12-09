@@ -1,0 +1,28 @@
+{
+  "case": "E2-009",
+  "requested_model": "kimi-k3-1-pro-261024",
+  "model": "kimi-k3-1-pro-261024",
+  "request_id": "021796718240665035772df07ab2d666278dcdeb9c281b233586d",
+  "submission_sha256": "8e3f9b0bbe9a4f680f22bd20aaaebaddc228d42089228dbb867ee2836aa17a22",
+  "elapsed_seconds": 6.039,
+  "usage": {
+    "completion_tokens": 184,
+    "prompt_tokens": 2711,
+    "total_tokens": 2895,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "attempts": [],
+  "items": [
+    {
+      "id": "E2-009-R01",
+      "verdict": "pass",
+      "location": "edited.xlsx 的 Data 工作表 E4（第4行 SO-103）；对照 input.xlsx 的 Data!E4、Data!G2:G11 及 Summary!B2/B4",
+      "reason": "题面要求仅将订单 SO-103 的 Units 改为44，并保留既有公式、引用及非目标记录。交付件 Data!A4 仍为 SO-103，Data!E4 已由70改为44，且无数值单位附加；Data!G4 仍为 =E4*F4，其余订单行及 Summary!B2=SUM(Data!G2:G11)、Summary!B4=Data!G2/Assumptions!B3 均保持，未见其他数据改动。"
+    }
+  ]
+}

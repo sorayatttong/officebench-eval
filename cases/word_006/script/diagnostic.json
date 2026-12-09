@@ -1,0 +1,18 @@
+{
+  "id": "word_006",
+  "group": "docops",
+  "scene": "文档处理",
+  "lane": "pilot_candidate",
+  "combined_80_20": null,
+  "judge_status": "not_frozen",
+  "count_scope": "local_diagnostic_only",
+  "submission_sha256": {
+    "submission/word_006_section_reorder_seed.docx": "67612d4ce2c254c2b7538b7f60aabe8fee679366a310ad951da3a2f500e399ce"
+  },
+  "capture_status": "verified",
+  "rule_status": "checked_bundle",
+  "passed": 1,
+  "checks": 1,
+  "detail": "",
+  "elapsed_seconds": 3.459
+}
