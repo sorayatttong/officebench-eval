@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ScanResultRecord",
+  "type": "object",
+  "required": ["record_type", "job_id", "status"],
+  "properties": {
+    "record_type": {
+      "type": "string",
+      "enum": ["summary", "warning", "metric"]
+    },
+    "job_id": {"type": "string", "minLength": 1},
+    "status": {
+      "type": "string",
+      "enum": ["ok", "warning", "blocked"]
+    },
+    "message": {"type": "string"},
+    "metrics": {
+      "type": "object",
+      "additionalProperties": {"type": "number"}
+    }
+  },
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {"properties": {"record_type": {"const": "metric"}}},
+      "then": {"required": ["metrics"]}
+    },
+    {
+      "if": {"properties": {"record_type": {"enum": ["summary", "warning"]}}},
+      "then": {"required": ["message"]}
+    }
+  ]
+}

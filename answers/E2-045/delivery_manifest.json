@@ -1,0 +1,1 @@
+{"mount_count": 1, "observed_input_hashes": {"input.docx": "15bf92220f74b460bf2d8bf5d317eeea3146d1b44914bdefba42bbb3b0104462"}, "deleted": [], "unsupported": [], "actual_paths": {"edited.docx": "edited.docx"}, "changed": {"edited.docx": "5826a87410518f69c304321e9b258785e600f02bdcabb11f1b9a680ed5f6df48"}}

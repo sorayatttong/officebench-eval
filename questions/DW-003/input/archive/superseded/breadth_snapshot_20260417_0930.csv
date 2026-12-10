@@ -1,0 +1,4 @@
+source_id,snapshot_time,segment,metric_name,metric_value,unit,row_status,note
+SRC-NB-0930,2026-04-17T09:30:00+08:00,north_board_morning_only,sample_index_change_pct,1.84,percent,superseded,工作稿旧涨幅来源；不覆盖收盘。
+SRC-WIDTH-0930,2026-04-17T09:30:00+08:00,mixed_morning_sample,advancing_ratio,71.00,percent,superseded,早盘混合分母；被工作底稿和更正卡替代。
+SRC-NB-0930-NOTE,2026-04-17T09:30:00+08:00,north_board_morning_only,desk_note,早盘情绪较强，午后回落,text,context_only,只能解释旧稿错因。

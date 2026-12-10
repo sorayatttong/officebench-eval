@@ -1,0 +1,51 @@
+@inproceedings{FaithfulnessofCOT,
+  author    = {Turpin, Miles and Michael, Julian and Perez, Ethan and Bowman, Samuel},
+  title     = {Language Models Don\textquotesingle t Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting},
+  booktitle = {Advances in Neural Information Processing Systems},
+  editor    = {A. Oh and T. Naumann and A. Globerson and K. Saenko and M. Hardt and S. Levine},
+  volume    = {36},
+  year      = {2023},
+  pages     = {74952--74965},
+  publisher = {Curran Associates, Inc.},
+  url       = {https://proceedings.neurips.cc/paper_files/paper/2023/file/ed3fea9033a80fea1376299fa7863f4a-Paper-Conference.pdf}
+}
+
+@article{hsieh2023distillstepbystep,
+  author  = {Hsieh, Cheng-Yu and others},
+  title   = {Distilling Step-by-Step! Outperforming Larger Language Models with Less Training Data and Smaller Model Sizes},
+  journal = {arXiv preprint arXiv:2305.02301},
+  year    = {2023}
+}
+
+@inproceedings{bae2023earlyexit,
+  author    = {Bae, Seunghoon and others},
+  title     = {Fast and Robust Early-Exiting Framework for Autoregressive Language Models with Randomness},
+  booktitle = {EMNLP},
+  year      = {2023}
+}
+
+@misc{zeng2025asap,
+  author        = {Zeng, Wenhao and Wang, Yaoning and Hu, Chao and Shi, Yuling and Wan, Chengcheng and Zhang, Hongyu and Gu, Xiaodong},
+  title         = {Efficient Code Reasoning via First-Token Surprisal},
+  year          = {2025},
+  eprint        = {2508.05988},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AI}
+}
+
+@misc{shen2025codi,
+  author        = {Shen, Zhenyi and Yan, Hanqi and Zhang, Linhai and Hu, Zhanghao and Du, Yali and He, Yulan},
+  title         = {CODI: Compressing Chain-of-Thought into Continuous Space via Self-Distillation},
+  year          = {2025},
+  eprint        = {2502.21074},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL}
+}
+
+@inproceedings{wang2022selfconsistency,
+  author    = {Wang, Xuezhi and Wei, Jason and Schuurmans, Dale and Le, Quoc and Chi, Ed and Narang, Sharan and Chowdhery, Aakanksha and Zhou, Denny},
+  title     = {Self-Consistency Improves Chain of Thought Reasoning in Language Models},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2023},
+  note      = {arXiv:2203.11171}
+}

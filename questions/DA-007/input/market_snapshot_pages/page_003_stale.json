@@ -1,0 +1,38 @@
+{
+  "data": {
+    "config": [
+      {
+        "fieldName": "CHANGE_RATE",
+        "label": "涨跌幅",
+        "unit": "%"
+      }
+    ],
+    "count": 126,
+    "currentpage": 3,
+    "data": [
+      {
+        "CHANGE_RATE": 6.11,
+        "DATA_VENDOR_ROW_ID": "hist-92aa",
+        "EXCHANGE": "SZ",
+        "MAX_TRADE_DATE": "2026-06-17",
+        "PE_TTM": 37.0,
+        "SECURITY_CODE": "000731",
+        "SECURITY_NAME_ABBR": "南岭材料",
+        "VOLUME_RATIO": 1.92
+      },
+      {
+        "CHANGE_RATE": 4.88,
+        "DATA_VENDOR_ROW_ID": "hist-10fe",
+        "EXCHANGE": "SH",
+        "MAX_TRADE_DATE": "2026-06-17",
+        "PE_TTM": 30.0,
+        "SECURITY_CODE": "605518",
+        "SECURITY_NAME_ABBR": "海洲设备",
+        "VOLUME_RATIO": 1.7
+      }
+    ],
+    "nextpage": false
+  },
+  "file_note": "盘后留存副本，供复盘留档",
+  "success": true
+}

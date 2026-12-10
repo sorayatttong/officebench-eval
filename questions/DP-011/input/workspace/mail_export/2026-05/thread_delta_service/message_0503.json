@@ -1,0 +1,12 @@
+{
+  "message_id": "msg-20260503-delta-01",
+  "thread_id": "thread_delta_service",
+  "sent_local": "2026-05-03 10:11",
+  "subject": "Delta service packet plus failed binary note",
+  "body_excerpt": "服务包的文本层导出成功，另一个图片版附件没有进入本次资料包。失败说明只记录导出缺口，不能替代原始文档。",
+  "attachment_refs": [
+    "attachments/service_packet_textlayer.pdf",
+    "attachments/meeting_reference.md",
+    "attachments/failed_binary_notice_0503.txt"
+  ]
+}

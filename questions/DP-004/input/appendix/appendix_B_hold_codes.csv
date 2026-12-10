@@ -1,0 +1,23 @@
+code,meaning,gate,source
+H1,轻微偏差,夜班QA可登记复核意见,training/training_release_matrix.csv
+H2,重复或中度偏差,QA负责人+法规联络,notices/regulatory_notice_RC-2026-22.md
+H3,严重偏差,QA负责人+法规联络,notices/regulatory_notice_RC-2026-22.md
+TEMP-BREAK-12,断点超过12分钟,立即QA隔离,notices/regulatory_notice_RC-2026-22.md
+OBS,观察项(非偏差，仅记录提醒),无放行限制,controlled/base_PROC-CC-036_rev3.md
+INFO,信息记录项,无放行限制,controlled/base_PROC-CC-036_rev3.md
+MAINT,维护期暂停状态,维护工程师签字,controlled/base_SOP-LOG-009_rev2.md
+AUDIT,审计中冻结状态,QA负责人 + 审计员双签,controlled/base_PROC-QA-014_rev3.md
+NW-AREA-LOCK,西北医药库区域锁定,西北仓负责人(不适用于华南),site/signed_site_appendix_NW-2026-03.md
+HC-NIGHT-LOCK,华中冷链分库夜班锁定,华中夜班QA(不适用于华南),site/signed_site_appendix_HC-2026-05.md
+TEMP-BREAK-30-LEGACY,断点超过30分钟(已被12分钟取代),立即QA隔离,archive/base_PROC-CC-036_rev2_archived.md
+TEMP-BREAK-20-LEGACY,断点超过20分钟(已被12分钟取代),立即QA隔离,notices/regulatory_notice_RC-2026-17.md
+TEMP-OK,温度记录正常(2°C-8°C 范围内全程),无放行限制,notices/regulatory_notice_RC-2026-22.md
+TEMP-RISK-WARN,温度边缘记录(接近阈值但未越界),QA 复核员批注后放行,notices/regulatory_notice_RC-2026-22.md
+DEV-MINOR,轻微偏差(无需 CAPA),QA 复核员审核后放行,controlled/base_SOP-QA-014_rev3.md
+DEV-MAJOR,重大偏差(需 CAPA),QA 负责人 + 法规联络双批准,controlled/base_SOP-QA-014_rev3.md
+DEV-CRITICAL,严重偏差(影响产品质量),立即停止流转 + 质量负责人决策,controlled/base_SOP-QA-014_rev3.md
+DOC-INCOMPLETE,文件不完整状态,退回收货员补全,controlled/base_PROC-CC-036_rev3.md
+DOC-COMPLETE,文件完整状态,进入 QA 复核流程,controlled/base_PROC-CC-036_rev3.md
+RECV-PENDING,接收待复核状态,QA 复核员复核中,controlled/base_PROC-CC-036_rev3.md
+RECV-COMPLETED,接收已完成状态,可进入下一流程节点,controlled/base_PROC-CC-036_rev3.md
+ARCHIVE-LOCKED,归档锁定状态(只读),受控文件管理员授权,archive/base_PROC-CC-036_rev2_archived.md

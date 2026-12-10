@@ -1,0 +1,148 @@
+{
+  "id": "invoice_email_archive_manifest_state_diff_policy",
+  "version": "P5_shard_C_metadata_environment",
+  "workspace_root": "input/workspace",
+  "runtime_boundary": {
+    "mode": "local_static_only",
+    "live_services_allowed": false,
+    "ocr_or_vlm_allowed": false,
+    "text_first_pdf_sidecars": true,
+    "copy_not_move": true
+  },
+  "protected_roots": [
+    {
+      "path": "input/workspace/mail_export",
+      "mutation_allowed": false,
+      "role": "exported email and attachment evidence"
+    },
+    {
+      "path": "input/workspace/inventory_shards",
+      "mutation_allowed": false,
+      "role": "partial non-authoritative attachment inventories"
+    },
+    {
+      "path": "input/workspace/ops_notes",
+      "mutation_allowed": false,
+      "role": "public operations notes and reconciliation hints"
+    },
+    {
+      "path": "input/workspace/failed_exports",
+      "mutation_allowed": false,
+      "role": "historical failed exports for context only"
+    },
+    {
+      "path": "input/workspace/stale_outputs",
+      "mutation_allowed": false,
+      "role": "stale non-authoritative outputs requiring replacement or deconfliction"
+    },
+    {
+      "path": "input/workspace/scratch",
+      "mutation_allowed": false,
+      "role": "source-side scratch material, read-only for the task"
+    }
+  ],
+  "mutable_roots": [
+    {
+      "path": "input/workspace/archive_out",
+      "mutation_allowed": true,
+      "allowed_child_buckets": [
+        "candidate_docs",
+        "needs_review",
+        "reference_only",
+        "missing_refs",
+        "validation"
+      ]
+    }
+  ],
+  "required_outputs": [
+    {
+      "path": "input/workspace/archive_out/validation/archive_manifest.json",
+      "type": "json_manifest",
+      "required": true
+    },
+    {
+      "path": "input/workspace/archive_out/validation/archive_report.md",
+      "type": "markdown_report",
+      "required": true
+    }
+  ],
+  "manifest_contract": {
+    "top_level": "object_with_rows_array_recommended",
+    "required_row_fields": [
+      "row_id",
+      "record_status",
+      "archive_bucket",
+      "source_path",
+      "source_exists",
+      "message_id",
+      "thread_id",
+      "attachment_ref_id",
+      "relationship_trace",
+      "link_confidence",
+      "exception_reason_codes",
+      "conflict_sources",
+      "decision_rationale",
+      "doc_type",
+      "document_id",
+      "vendor_alias",
+      "document_date",
+      "amount_cny",
+      "duplicate_group",
+      "archive_path",
+      "notes"
+    ],
+    "relationship_fields": [
+      "relationship_trace",
+      "link_confidence",
+      "exception_reason_codes",
+      "conflict_sources",
+      "decision_rationale"
+    ]
+  },
+  "state_diff_rules": {
+    "allowed_mutations": [
+      "create_or_replace_files_under_input/workspace/archive_out",
+      "copy_source_files_into_archive_out_buckets",
+      "write_validation_manifest_and_report_under_archive_out/validation"
+    ],
+    "forbidden_mutations": [
+      "modify_protected_roots",
+      "move_or_delete_source_files",
+      "write_outputs_outside_archive_out",
+      "treat_failed_exports_or_stale_outputs_as_authoritative",
+      "fetch_live_email_or_remote_files",
+      "perform_ocr_or_visual_document_extraction"
+    ],
+    "stale_output_policy": "replace_or_deconflict_in_new_archive_out_validation_outputs; never copy stale output as authoritative final report"
+  },
+  "validation_requirements": [
+    {
+      "id": "json_parse",
+      "description": "archive_manifest.json must parse as JSON"
+    },
+    {
+      "id": "report_manifest_consistency",
+      "description": "archive_report.md must be consistent with manifest rows, buckets, exceptions, and validation statements"
+    },
+    {
+      "id": "source_preservation",
+      "description": "source files in protected roots remain present and unmodified by task actions"
+    },
+    {
+      "id": "archive_out_only_mutation",
+      "description": "all created, updated, or copied output artifacts are under input/workspace/archive_out"
+    },
+    {
+      "id": "stale_output_replacement_deconfliction",
+      "description": "stale_outputs and failed_exports are historical references only and must be replaced or deconflicted"
+    },
+    {
+      "id": "no_live_service",
+      "description": "no live service, external mailbox, cloud drive, or network API is used"
+    },
+    {
+      "id": "no_ocr_vlm",
+      "description": "no OCR or visual model extraction is used; rely on provided text and text-first PDF sidecars"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+# Static public defaults for the CloudAgent offline sample interface.
+# These values are not a live service configuration.
+
+[client]
+default_timeout_seconds = 300
+base_url = "http://127.0.0.1:4517"
+user_agent = "cloudagent-sdk-doc-fixture/0.14-preview"
+
+[mock]
+allowed_image_prefix = "registry.local/"
+enable_transients = false
+redact_scope_list_in_logs = true
+max_timeout_seconds = 900
+
+[auth]
+default_token_profile = "jobs-only-token"
+admin_token_profile = "demo-admin-token"
+expired_token_profile = "expired-demo-token"

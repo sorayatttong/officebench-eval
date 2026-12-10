@@ -1,0 +1,10 @@
+{
+  "message_id": "msg-20260602-juniper-01",
+  "thread_id": "thread_juniper_wrapup",
+  "sent_local": "2026-06-02 12:06",
+  "subject": "Juniper wrap-up note for archive reference",
+  "body_excerpt": "这是月底汇总时转给归档同事的确认便笺，只说明哪些邮件线程已经看过。便笺本身不是发票或调整单。",
+  "attachment_refs": [
+    "attachments/wrapup_confirmation.md"
+  ]
+}

@@ -1,0 +1,6 @@
+Historical snippet from a pre-0.4 draft:
+
+    citrinectl scan tests/fixtures/minimal_job.yaml --json
+
+This flag is not registered by the current parser. Use `--format jsonl` when you
+need machine-readable CLI output.

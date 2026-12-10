@@ -1,0 +1,52 @@
+Inconsistency in the delay reporting
+-----------------------------------
+
+The two delay figures — **5 days** on Slide 1 and **"only 2 days"** on Slide 2 — are
+not a contradiction of facts; they are the same situation measured against two
+different baselines, and the deck never says which baseline each number uses.
+
+* Slide 1 ("Current delay: 5 days") measures slippage against the **original,
+  approved baseline**.
+* Slide 2 ("only 2 days because three activities were rebaselined yesterday")
+  measures slippage against a baseline that was **re-cut yesterday**, after the
+  slippage had already occurred. The 3-day gap is exactly the slip that was
+  absorbed into the new plan.
+
+Why the slides do not fully agree
+---------------------------------
+
+1. **Rebaselining is a change of yardstick, not of performance.** Moving three
+   activities' dates does not recover any time on the ground; it sets the
+   comparison point to "today" so that past slippage stops counting. Presenting
+   the 5-to-2 drop as delivery improvement mistakes an accounting reset for
+   recovery, while in reality the work is finishing on the same dates it was
+   always heading toward.
+
+2. **The deck mixes baselines across KPIs.** Slide 3 confirms that "budget
+   variance and readiness still use the original baseline, not the rebaselined
+   one." So within one KPI set, delay is quoted on the new baseline (2 days)
+   while budget variance (+8%) and readiness (amber) are quoted on the old one.
+   The three metrics are therefore not on a common footing and cannot be read
+   together: an apparent schedule improvement sits beside an unchanged cost
+   overrun and an unchanged amber readiness rating.
+
+3. **The metrics are logically inconsistent, not merely unaligned.** If the
+   three-day slip had genuinely been eliminated, the cost and readiness effects
+   of that slip would have moved with it. Because +8% variance and amber
+   readiness are still original-baseline figures, they still carry the cost and
+   commitment impact of the full 5-day slip. Quoting "2 days" alongside them
+   understates the real position against the plan the steering committee
+   approved, and the true delay versus the sanctioned baseline remains 5 days.
+
+Bottom line
+-----------
+
+Slide 1's 5 days and Slide 2's 2 days can both be numerically correct, but they
+answer different questions: 5 days versus the approved plan, 2 days versus a
+plan reissued after the slip occurred. The deck is inconsistent because it
+presents the rebaselined figure as if it were comparable to the original-baseline
+budget and readiness metrics, letting a baseline reset read as a schedule
+recovery. The defensible statement is that delay is **5 days against the
+original baseline (2 days against the rebaselined one)**, and all three KPIs
+should be restated on a single, explicitly labelled baseline before any
+conclusion about recovery is drawn.

@@ -1,0 +1,55 @@
+%PDF-1.4
+% Mail export text-layer PDF record
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 485 >>
+stream
+BT
+/F1 10 Tf
+72 742 Td
+(packet_a_textlayer.pdf) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Body supplier: Cedar Booth Services) Tj
+0 -14 Td
+(Body document heading: invoice for booth reset and late pickup) Tj
+0 -14 Td
+(Document number: CBS-2604-12) Tj
+0 -14 Td
+(Show label: Spring trade table, aisle C) Tj
+0 -14 Td
+(Service date printed: 2026-04-10) Tj
+0 -14 Td
+(Amount printed: 2,310.40 USD) Tj
+0 -14 Td
+(Upload/display title: Cedar quote packet A) Tj
+0 -14 Td
+(Footer export date: 2026-04-12) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000045 00000 n 
+0000000094 00000 n 
+0000000151 00000 n 
+0000000277 00000 n 
+0000000347 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+882
+%%EOF

@@ -1,0 +1,1 @@
+{"mount_count": 1, "observed_input_hashes": {"input/客服工单处理记录.xlsx": "3a9c47954cc2789540f47cd36a85ab34a000082d7b645e9d2010b11270bc1ffc"}, "deleted": [], "unsupported": [], "actual_paths": {"output/result.xlsx": "output/result.xlsx"}, "changed": {"output/result.xlsx": "00f24ab27a47fc7eac27d8ca40b70b2037eb2838f4888347ae7fbf50f147fcbc"}}

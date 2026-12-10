@@ -1,0 +1,18 @@
+CloudAgent SDK local example run notes
+Run label: local-doc-sample-2026-06-18
+Operator note: local sample run transcript; no live services were contacted.
+
+[quickstart]
+command: npm run example:quickstart -- --fixture-only
+env: CLOUDAGENT_MOCK_URL=http://127.0.0.1:4517 CLOUDAGENT_TOKEN_PROFILE=jobs-only-token
+result: failed before report publish
+detail: response property lookup used job_id; local response sample exposes jobId
+
+[retry_runner]
+command: npm run example:retry-runner -- --fixture-only
+env: MOCK_ENABLE_TRANSIENTS=false CLOUDAGENT_TOKEN_PROFILE=jobs-only-token
+result: skipped
+detail: transient behavior disabled by default config; runner health may also require a profile with runner:read
+
+[setup]
+note: one local startup attempt reported EADDRINUSE on 127.0.0.1:4517. The fixture-only validation continued from files and did not call a live endpoint.

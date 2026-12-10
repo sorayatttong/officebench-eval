@@ -1,0 +1,6 @@
+Final approved shutdown date: 21 June 2026 (starting at 22:00 local time)
+Final action owner for the vendor contact list: Ava Singh
+
+Basis:
+- The 14 June 2026 initial proposal was superseded (vendor cannot mobilize), and the 18 June 2026 operations slot was only tentative; 28 June 2026 is explicitly a speculative fallback to ignore.
+- The owner was first written as Karl and reassigned during the call to Ava Singh.

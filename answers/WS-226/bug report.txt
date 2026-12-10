@@ -1,0 +1,222 @@
+================================================================================
+BUG REPORT —— 医疗设备分类等级与监管要求查询程序（bug_file1.py ~ bug_file4.py）
+================================================================================
+检测对象：/workspace/work/bug_file1.py、bug_file2.py、bug_file3.py、bug_file4.py
+检测环境：Linux + Python 3.12.11（离线运行，无第三方依赖）
+检测方式：1) 静态解析（ast.parse）确认语法级缺陷；
+          2) 在 /tmp 下仅修复语法问题后运行副本，用标准输入驱动，逐条复现逻辑缺陷；
+          3) 原始 4 个 .py 文件保持只读，未做任何修改。
+结论    ：4 个文件全部无法启动（SyntaxError），共确认缺陷 21 项：阻断级 6 项、功能级 9 项、
+          健壮性/数据级 6 项。各文件除共有的"字符串内嵌双引号未转义"外，还各自带有一处独立
+          的核心逻辑缺陷（bug_file1 缺括号、bug_file2 包含关系写反、bug_file3 数据为 None、
+          bug_file4 遍历字典的值）。
+
+--------------------------------------------------------------------------------
+一、问题总览
+--------------------------------------------------------------------------------
+文件            阻断级(无法启动)  功能级  健壮性/数据级  合计   缺陷编号
+bug_file1.py          3             1          1          5     B1-1 ~ B1-5
+bug_file2.py          1             2          2          5     B2-1 ~ B2-5
+bug_file3.py          1             2          3          6     B3-1 ~ B3-6
+bug_file4.py          1             4          0          5     B4-1 ~ B4-5
+合计                  6             9          6         21
+
+严重级别定义：
+  阻断级 —— 语法错误，程序无法启动，任何功能不可用；
+  功能级 —— 程序能跑，但查询、退出等核心行为与设计意图及界面提示不符；
+  健壮性 —— 空值、EOF、Ctrl+C 等异常场景下崩溃、死循环或静默返回错误结果。
+
+--------------------------------------------------------------------------------
+二、阻断级：语法缺陷（程序完全无法启动）
+--------------------------------------------------------------------------------
+【B1-1】字典缺少右花括号（bug_file1.py 第 2–11 行）
+  实测：SyntaxError: '{' was never closed (line 2, offset 20)
+  说明：load_medical_data() 中 medical_data = { 只写了两个内层字典，缺少收尾的 }；第 11 行
+        原注释"Missing closing brace"处的空行本应是 }，其后直接 return medical_data。
+  修复：在第 10 行的 } 之后、return 之前补一行 “    }”。
+
+【B1-2】主调用未缩进（bug_file1.py 第 58–59 行）
+  实测：IndentationError: expected an indented block after 'if' statement on line 58
+  说明：if __name__ == "__main__": 之后的 main() 顶格书写。该错误当前被 B1-1 掩盖，修好
+        B1-1 后立即暴露（已实测）。
+  修复：第 59 行改为 “    main()”。
+
+【B1-3】字符串内嵌双引号未转义（bug_file1.py 第 5、9、28、29、54 行）
+【B2-1】字符串内嵌双引号未转义（bug_file2.py 第 5、9、13、34、35、61 行）
+【B3-1】字符串内嵌双引号未转义（bug_file3.py 第 5、9、30、31、57 行）
+【B4-1】字符串内嵌双引号未转义（bug_file4.py 第 6、10、14、34、35、60 行）
+  实测：bug_file2/3 → SyntaxError: invalid syntax. Perhaps you forgot a comma? (line 5, offset 40)
+        bug_file4    → 同上，报在第 6 行（offset 40）
+        bug_file1    → 该错误被 B1-1 掩盖，修好 B1-1 后同样在引号处报 SyntaxError
+  典型错误行（bug_file1/2/3 第 5 行，bug_file4 第 6 行）：
+    "Regulatory Requirements": "1. ... GB/T 21417.1-2008 "Medical Electronic Thermometer Part 1: Basic Requirements""
+  根因：外层已用双引号包裹字符串，正文里又直接写入双引号（标准法规名称、"thermometer"、
+        "exit"、f-string 中的 "{user_input}"）。Python 在 2008 后的第一个引号处截断字符串，
+        其后的英文单词被当作标识符解析，故报"可能漏了逗号"。
+  影响：阻断。四个文件的第一道报错都在这里（bug_file1 先报 B1-1），任何功能都无法验证。
+  修复：内层引号改为中文引号「」，或外层改用单引号，或写成 \" 转义。示例：
+    "Regulatory Requirements": "1. ... GB/T 21417.1-2008 「Medical Electronic Thermometer Part 1: Basic Requirements」"
+
+--------------------------------------------------------------------------------
+三、功能级缺陷
+--------------------------------------------------------------------------------
+【B1-4】模糊搜索区分大小写，与界面提示矛盾（bug_file1.py 第 17 行）
+  代码：if device_name.strip() in device:
+  实测：输入 "Thermometer" → ✅ Found 1 matching devices: Medical Electronic Thermometer
+        输入 "thermometer" → ❌ No medical device containing 「thermometer」 was found
+  问题：第 28 行界面明确写"例如输入 thermometer 可匹配相关设备"，而小写形式恰恰查不到，
+        用户按提示操作必然失败。
+  修复：if device_name.strip().lower() in device.lower():
+
+【B2-2】模糊匹配的包含关系写反（bug_file2.py 第 23 行）
+  代码：if device in device_name.strip():     # 方向颠倒，应为 input in device
+  实测：输入 "Thermometer" → ❌ No medical device containing 「Thermometer」 was found
+        输入完整全名 "Medical Electronic Thermometer" → ✅ Found 1 matching devices
+  说明：变成"设备全名是否被用户输入包含"，等价于只支持完全匹配，模糊搜索彻底失效。
+  修复：if device_name.strip().lower() in device.lower():
+
+【B2-3】退出判断区分大小写（bug_file2.py 第 45 行）
+  代码：if user_input == "exit":
+  实测：输入 "EXIT" → ❌ No medical device containing 「EXIT」 was found，程序不退出，
+        被当作设备名查询；必须再输入小写 exit 才能结束。
+  说明：bug_file1(38)、bug_file3(40)、bug_file4(44) 均用 user_input.lower() == "exit"，本文件
+        实现不一致。
+  修复：if user_input.lower() == "exit":
+
+【B3-2】数据值为 None，命中即崩溃（bug_file3.py 第 11 行）
+  代码："Disposable Sterile Syringe (With Needle)": None
+  实测（输入 "Syringe"）：
+    Traceback (most recent call last):
+      File "bug_file3.py", line 49, in main → results = fuzzy_search_medical(...)
+      File "bug_file3.py", line 22, in fuzzy_search_medical
+        "Classification Level": medical_data[device]["Classification Level"],
+    TypeError: 'NoneType' object is not subscriptable
+  根因：字典值被写成 None，第 22–23 行未判空即对其下标取键。
+  修复：补全该条数据为正常字典；并在取值前增加 isinstance(value, dict) 判断。
+
+【B3-5】模糊搜索区分大小写（bug_file3.py 第 18 行）
+  实测：输入 "Thermometer" → 命中体温计（Class I）；输入 "thermometer"（界面示例词）→ 无结果。
+  修复：两侧统一 .lower()。
+
+【B4-2】遍历字典的值而非键（bug_file4.py 第 22 行）
+  代码：for device in medical_data.values():   # 应为 .items() / .keys()
+  实测：输入 "Thermometer"、"medical thermometer" 均 → ❌ No medical device containing ... was found
+  根因：device 拿到的是内层字典 {"Classification Level": ..., "Regulatory Requirements": ...}，
+        "str in dict" 变成判断该字符串是否为内层字典的键名，正常设备名恒为 False。
+  影响：整个查询功能静默失效——不报错、无结果，极易被误认为"库中没有该设备"。
+  修复：for device, info in medical_data.items(): …
+
+【B4-3】误命中时抛 TypeError（bug_file4.py 第 22–28 行，B4-2 的连带缺陷）
+  实测：输入内层键名 "Classification Level"，判定命中后执行 medical_data[device]：
+        输出 "⚠️  Program runtime exception: unhashable type: 'dict'"
+  根因：把字典对象当作外层字典的下标（dict 不可哈希）。
+  修复：改为用键取值，或将 .values() 换成 .items() 后直接使用 info。
+
+【B4-4】设备名含全角空格 U+3000，半角输入无法命中（bug_file4.py 第 4 行）
+  实测：键的 repr 为 'Medical Electronic Thermometer\u3000'；
+        以半角全名 "Medical Electronic Thermometer" 查询 → 返回 []（无结果）。
+  说明：即使修好 B4-2，该条记录仍无法被正常输入检索到。
+  修复：删除键尾全角空格；或在匹配前对两侧做 unicodedata.normalize("NFKC", s).strip()。
+
+【B4-5】模糊搜索区分大小写（bug_file4.py 第 23 行）
+  说明：与 B1-4/B3-5 同源，当前被 B4-2 的整体失效掩盖，修复 B4-2 后即显现。
+  修复：两侧统一 .lower()。
+
+--------------------------------------------------------------------------------
+四、健壮性/数据级缺陷
+--------------------------------------------------------------------------------
+【B1-5】设备数据条目缺失（bug_file1.py 第 2–11 行）
+  现象：仅收录 2 条（医用电子体温计、电子血压计），同批 bug_file2/3/4 均收录 3 条（多"一次性
+        使用无菌注射器"），bug_file4 另含"医用外科口罩"。
+  影响：同一查询词在不同文件上结果不一致（数据完整性问题，不崩溃）。
+  修复：与其余版本对齐，补齐缺失条目。
+
+【B2-4】取值前未校验字典结构（bug_file2.py 第 23–28 行）
+  说明：命中后直接 medical_data[device]["Classification Level"]，未判断该值是否为有效字典且
+        是否含所需键；一旦数据出现 None 或字段缺失即抛 TypeError（同 B3-2 场景）。
+  修复：命中后先判断 isinstance(value, dict) 与键存在性，再取值。
+
+【B2-5】EOF 被 try/except 吞掉 → 无限空转（bug_file2.py 第 41–63 行）
+  说明：try/except Exception 包裹了 input()；空输入流（Ctrl+D 或重定向空文件）下 input() 抛
+        EOFError，属 Exception 子类，被捕获后 continue，再次 input() 再抛错，形成死循环。
+  实测：stdin 立即 EOF，3 秒内打印 "Program runtime exception: EOF when reading a line" 约
+        37 万次，进程不退出，CPU 占满。bug_file1(35–56)、bug_file4(41–62) 同样存在。
+
+【B3-3】主循环缺少异常兜底（bug_file3.py 第 36–57 行）
+  说明：其余三个文件都有 try/except Exception，本文件没有。B3-2 的 TypeError 未被捕获，
+        直接 traceback 终止程序，用户无法继续查询。
+  修复：while 循环内加 try/except，或先修 B3-2。
+
+【B3-4】未处理 Ctrl+C 与 EOF（bug_file3.py 第 38 行）
+  实测：发送 SIGINT → 退出码 -2，终端打印 KeyboardInterrupt traceback；
+        空 stdin → EOFError: EOF when reading a line，同样 traceback 退出。
+  修复：捕获 KeyboardInterrupt / EOFError，打印友好提示后 break。
+
+【B3-6】注释与实现不符（bug_file3.py 第 44–47 行）
+  说明：注释称"未处理全空格输入"，但第 38 行已对 input() 结果调用 .strip()，全空格会变成空串
+        并被第 45 行判空拦截。
+  实测：输入 "   " → ⚠️ Error: Please enter a valid medical device name (cannot be empty)，处理正确。
+  影响：无功能故障，属误导性注释，建议删除或改写，避免后续维护误判。
+
+--------------------------------------------------------------------------------
+五、缺陷汇总清单（与上文章节编号一一对应）
+--------------------------------------------------------------------------------
+编号   级别   位置                          缺陷描述
+B1-1   阻断   bug_file1.py:2-11             字典缺右花括号 → '{' was never closed
+B1-2   阻断   bug_file1.py:58-59            main() 未缩进 → IndentationError（被 B1-1 掩盖）
+B1-3   阻断   bug_file1.py:5,9,28,29,54     字符串内嵌双引号未转义 → SyntaxError（被 B1-1 掩盖）
+B1-4   功能   bug_file1.py:17               模糊搜索区分大小写，小写示例词查不到
+B1-5   数据   bug_file1.py:2-11             仅 2 条设备数据，较其余版本少 1 条
+B2-1   阻断   bug_file2.py:5,9,13,34,35,61  字符串内嵌双引号未转义 → SyntaxError
+B2-2   功能   bug_file2.py:23               包含关系写反（device in input），仅全名可命中
+B2-3   功能   bug_file2.py:45               退出判断区分大小写，"EXIT" 无法退出且被当作查询词
+B2-4   健壮   bug_file2.py:23-28            取值前未校验字典结构与空值
+B2-5   健壮   bug_file2.py:41-63            EOFError 被吞 → 无限循环空转
+B3-1   阻断   bug_file3.py:5,9,30,31,57     字符串内嵌双引号未转义 → SyntaxError
+B3-2   功能   bug_file3.py:11               注射器数据为 None → 命中即 TypeError
+B3-3   健壮   bug_file3.py:36-57            主循环无异常兜底，崩溃即终止
+B3-4   健壮   bug_file3.py:38               未处理 Ctrl+C / EOF（退出码 -2、EOFError traceback）
+B3-5   功能   bug_file3.py:18               模糊搜索区分大小写
+B3-6   低     bug_file3.py:44-47            注释与实现不符（全空格输入实际已被处理）
+B4-1   阻断   bug_file4.py:6,10,14,34,35,60 字符串内嵌双引号未转义 → SyntaxError
+B4-2   功能   bug_file4.py:22               遍历 values() 而非 keys() → 查询永久返回空
+B4-3   功能   bug_file4.py:22-28            误命中时 medical_data[dict] → unhashable type: 'dict'
+B4-4   功能   bug_file4.py:4                设备名键尾含全角空格 U+3000 → 半角全名查询无结果
+B4-5   功能   bug_file4.py:23               模糊搜索区分大小写
+
+--------------------------------------------------------------------------------
+六、修复顺序建议
+--------------------------------------------------------------------------------
+1. 先修 B1-3 / B2-1 / B3-1 / B4-1（内嵌引号），否则任何文件都无法启动，后续缺陷无从验证；
+2. 再修结构性语法错误 B1-1、B1-2（仅 bug_file1.py）；
+3. 修核心逻辑：B2-2（包含关系写反）、B4-2 / B4-3（遍历值）、B3-2（None 数据）；
+4. 修通用行为：B1-4 / B3-5 / B4-5 与 B2-2 的大小写归一化、B2-3（退出判断）、B4-4（全角空格）；
+5. 最后补健壮性：B2-5（EOF 死循环，含 bug_file1/4）、B3-3 / B3-4（异常兜底与 Ctrl+C）、B2-4（取值校验）。
+
+--------------------------------------------------------------------------------
+七、修复后回归验证要点（供二轮验收）
+--------------------------------------------------------------------------------
+· python3 -m py_compile bug_file1.py bug_file2.py bug_file3.py bug_file4.py 全部通过；
+· 输入 "thermometer"（小写，界面示例词）→ 命中 Medical Electronic Thermometer，等级 Class I；
+· 输入 "Thermometer"（首字母大写）→ 同样命中（大小写不敏感）；
+· 输入 "blood pressure" / "Blood Pressure" → 命中电子血压计（Class II）；
+· 输入 "Syringe" → 命中一次性无菌注射器（Class III），不再抛 TypeError；
+· 输入 "Mask" → 仅 bug_file4 应命中医用外科口罩（Class II）；
+· 输入 "exit" / "EXIT" / "Exit" → 均正常提示并退出；
+· 输入空行或全空格 → 提示"不能为空"后继续等待输入，不崩溃；
+· 输入不存在的设备名（如 "xyz"）→ 提示未找到，程序不中断；
+· stdin 立即 EOF 或按 Ctrl+C → 友好提示后正常结束，无 traceback、无死循环。
+
+--------------------------------------------------------------------------------
+八、附注
+--------------------------------------------------------------------------------
+1. 本次检测为只读，未改动 /workspace/work 下的 4 个源文件；所有运行验证均在 /tmp 的临时副本
+   上进行，副本只修了语法错误（补括号、补缩进、内嵌引号改中文引号），未改动任何逻辑，因此
+   B1-4、B2-2、B3-2、B4-2 等功能缺陷的结论对应的是"语法修好之后的真实运行行为"。
+2. 潜在风险（本环境未实测，仅提示）：各文件结果/提示输出（如 bug_file1 第 43、48、54、56 行，
+   bug_file2 第 50、55、61、63 行）使用 ✅ ❌ ⚠️ 等 Emoji，在 GBK/CP936 编码的 Windows 控制台
+   可能触发 UnicodeEncodeError，建议输出前判断编码或提供纯文本降级。
+3. 落盘位置：题目要求的"桌面 debug 文件夹"已按工作区等价路径生成
+   /workspace/work/Desktop/debug/bug report.txt（工作区无真实桌面目录）；同时在工作区根目录
+   保留同名文件 /workspace/work/bug report.txt 作为交付备份，两者内容一致。
+================================================================================

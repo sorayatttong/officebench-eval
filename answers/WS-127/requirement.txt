@@ -1,0 +1,41 @@
+# requirement.txt
+# 项目依赖清单：汇总 python 目录下各 .py 文件实际 import 的第三方库
+#
+# 扫描文件（共 8 个）：
+#   data_process.py / database.py / image.py / machine_learning.py /
+#   parsing.py / utils.py / visualization.py / web_network.py
+# 说明：题面提到 10 个 .py 文件，但工作区内实际只有上述 8 个，本清单按实际存在的文件汇总。
+#
+# 运行环境：Python 3.8+
+# 安装方式：pip install -r requirement.txt
+# 版本说明：各库仅使用基础 API，未锁定版本；如需可复现环境，安装后执行
+#           pip freeze > requirement.lock.txt
+
+# ---------- 数据处理 ----------  # data_process.py
+numpy
+pandas
+
+# ---------- 数据库 ----------  # database.py（使用 SQLite 内存库，无需额外驱动）
+SQLAlchemy
+
+# ---------- 图像处理 ----------  # image.py
+Pillow
+
+# ---------- 机器学习 ----------  # machine_learning.py
+scikit-learn
+torch
+
+# ---------- HTML 解析 ----------  # parsing.py
+beautifulsoup4
+
+# ---------- 命令行 / 进度条 / 日志 ----------  # utils.py
+tqdm
+loguru
+click
+
+# ---------- 数据可视化 ----------  # visualization.py
+matplotlib
+
+# ---------- Web 框架 / 网络请求 ----------  # web_network.py
+Flask
+requests

@@ -1,0 +1,28 @@
+{
+  "analysis_id": "FACTOR_REPLAY_2025Q3_RANKIC",
+  "benchmark": "SYN_BENCH_300",
+  "factor_direction": "larger_is_better",
+  "ic_method": "rank_spearman",
+  "include_new_listing_days_min": 60,
+  "include_st_flag": false,
+  "industry_classification": "industry_lvl1",
+  "output_scope": [
+    "rank_ic",
+    "topn",
+    "exclusion",
+    "summary"
+  ],
+  "preprocess_policy": {
+    "missing_factor": "report_quality_only",
+    "neutralize": "none_for_task",
+    "standardize": "none_for_task",
+    "winsorize": "none_for_task"
+  },
+  "quantile_group_count": 5,
+  "rebalance_frequency": "month_end",
+  "return_horizons": [
+    20
+  ],
+  "signal_lag_days": 1,
+  "universe_name": "synthetic_cn_equity_research_pool"
+}

@@ -1,0 +1,3 @@
+{"record_type":"summary","job_id":"minimal_job","status":"ok","message":"2 checks completed"}
+{"record_type":"metric","job_id":"minimal_job","status":"ok","metrics":{"duration_seconds":3.7,"checked_items":2}}
+{"record_type":"warning","job_id":"minimal_job","status":"warning","message":"optional field owner was not set"}

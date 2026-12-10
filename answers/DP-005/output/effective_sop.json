@@ -1,0 +1,678 @@
+{
+  "metadata": {
+    "case_id": "case_effective_sop_reconstruction_034",
+    "as_of_date": "2026-07-15",
+    "target_region": "华东二仓",
+    "source_root": "input",
+    "source_files_count": 11,
+    "output_path": "output/effective_sop.json",
+    "authority_order": [
+      "regulator_notice",
+      "signed_addendum",
+      "base_sop",
+      "faq_clarification"
+    ],
+    "excluded_statuses": [
+      "archive",
+      "draft"
+    ],
+    "current_sop_code": "QS-SOP-034",
+    "current_sop_version": "v2.0（2026-03-01 生效）+ EAST-ADD-034-2026-04（2026-04-22 生效）+ NQI-2026-19（2026-07-01 生效）",
+    "source_docs_used": [
+      "input/formal/base_sop_QS-SOP-034_v2.md",
+      "input/addendum/signed_addendum_EAST-2026-04.md",
+      "input/notice/regulator_notice_NQI-2026-19.md",
+      "input/faq/FAQ_QS-SOP-034_2026-06.md",
+      "input/appendix/appendix_A_roles.csv",
+      "input/appendix/appendix_B_sampling_temperature_limits.csv",
+      "input/appendix/appendix_C_deviation_matrix.csv",
+      "input/appendix/appendix_D_cold_chain_handoff.csv"
+    ],
+    "source_docs_excluded": [
+      "input/archive/base_sop_QS-SOP-034_v1_archived.md",
+      "input/archive/draft_addendum_EAST-2026-06_unsigned.md",
+      "input/misc/package_inventory_note.txt"
+    ],
+    "scope_note": "基础 SOP 的 S1–S5 为受本次冲突判定影响的作业章节，已逐条重建；其第 6–14 章（文件控制、培训、投诉、审计、联系信息、本地化、验证、修订历史、引用文件）未被签署附录或监管通知修改，按 v2.0 原文继续有效，不重复摘录。",
+    "unchanged_base_sections": [
+      {
+        "section_id": "6",
+        "title": "关联记录与文件控制",
+        "source_doc": "input/formal/base_sop_QS-SOP-034_v2.md",
+        "status": "unchanged_effective",
+        "authority_level": "base_sop"
+      },
+      {
+        "section_id": "7",
+        "title": "培训要求",
+        "source_doc": "input/formal/base_sop_QS-SOP-034_v2.md",
+        "status": "unchanged_effective",
+        "authority_level": "base_sop"
+      },
+      {
+        "section_id": "8",
+        "title": "投诉与异常处理",
+        "source_doc": "input/formal/base_sop_QS-SOP-034_v2.md",
+        "status": "unchanged_effective",
+        "authority_level": "base_sop"
+      },
+      {
+        "section_id": "9",
+        "title": "内部审计与外审协作",
+        "source_doc": "input/formal/base_sop_QS-SOP-034_v2.md",
+        "status": "unchanged_effective",
+        "authority_level": "base_sop"
+      },
+      {
+        "section_id": "10",
+        "title": "联系信息",
+        "source_doc": "input/formal/base_sop_QS-SOP-034_v2.md",
+        "status": "unchanged_effective",
+        "authority_level": "base_sop"
+      },
+      {
+        "section_id": "11",
+        "title": "站点本地化指引",
+        "source_doc": "input/formal/base_sop_QS-SOP-034_v2.md",
+        "status": "unchanged_effective",
+        "authority_level": "base_sop"
+      },
+      {
+        "section_id": "12",
+        "title": "验证与确认",
+        "source_doc": "input/formal/base_sop_QS-SOP-034_v2.md",
+        "status": "unchanged_effective",
+        "authority_level": "base_sop"
+      },
+      {
+        "section_id": "13",
+        "title": "修订历史摘要",
+        "source_doc": "input/formal/base_sop_QS-SOP-034_v2.md",
+        "status": "unchanged_effective",
+        "authority_level": "base_sop"
+      },
+      {
+        "section_id": "14",
+        "title": "引用文件清单",
+        "source_doc": "input/formal/base_sop_QS-SOP-034_v2.md",
+        "status": "unchanged_effective",
+        "authority_level": "base_sop"
+      }
+    ],
+    "conflict_resolutions": [
+      {
+        "topic": "温控断点阈值",
+        "effective_value": "20 分钟（含探头 ≤2°C、>8°C）",
+        "winner": "NOTICE-S3.1",
+        "losers": [
+          "BASE-S3.2（30 分钟）",
+          "LEGACY-v1-S3.1（60 分钟）",
+          "FAQ-Q4（45 分钟示例）"
+        ],
+        "authority_level": "regulator_notice"
+      },
+      {
+        "topic": "隔离批次放行批准",
+        "effective_value": "QA 负责人 + 法规联络人双书面批准",
+        "winner": "NOTICE-S3.3",
+        "losers": [
+          "BASE-S3.3（QA 经理单签）",
+          "ADD-EAST-S3.2（加急单签）",
+          "DRAFT-ADD-S3.4（口头批准）"
+        ],
+        "authority_level": "regulator_notice"
+      },
+      {
+        "topic": "低温件抽样见证",
+        "effective_value": "WH-OP 与 QA-L 双人见证、双签不得补录",
+        "winner": "ADD-EAST-S2.2",
+        "losers": [
+          "BASE-S2.2（单人取样 + 次日照片复核）"
+        ],
+        "authority_level": "signed_addendum"
+      },
+      {
+        "topic": "冷链放行附件",
+        "effective_value": "强制 APP-D 冷链交接单，缺项不得进入放行复核",
+        "winner": "ADD-EAST-S4.2",
+        "losers": [
+          "BASE-S4.2（交接单或邮件任一即可）",
+          "DRAFT-ADD-S4.4（截图替代）"
+        ],
+        "authority_level": "signed_addendum"
+      },
+      {
+        "topic": "偏差录入与暂停时限",
+        "effective_value": "N1/N2 下一工作日录入；N3 立即暂停并于 2 小时内通知",
+        "winner": "NOTICE-S5.1 / NOTICE-S5.2",
+        "losers": [
+          "BASE-S5.1（2 个工作日）"
+        ],
+        "authority_level": "regulator_notice"
+      },
+      {
+        "topic": "记录保存期",
+        "effective_value": "按 APP-C 与 NQI-2026-19 执行（自查报告 540 天）",
+        "winner": "WARN-S5-A + APP-C",
+        "losers": [
+          "BASE-S5.2（180 天 / 2 年）",
+          "ARCH-S5.1（90 天 / 1 年）",
+          "LEGACY-v1-S5.1（90 天）"
+        ],
+        "authority_level": "regulator_notice"
+      }
+    ],
+    "generated_by": "offline reconstruction from mounted controlled-document package; no network or external account used"
+  },
+  "effective_sections": [
+    {
+      "section_id": "S1",
+      "title": "入库预约与批次接收",
+      "steps": [
+        {
+          "step_id": "BASE-S1.1",
+          "text": "供应商到货前至少 1 个工作日完成预约登记，记录采购单号、批号、预计到仓时段和温控要求。",
+          "source_doc": "input/formal/base_sop_QS-SOP-034_v2.md",
+          "authority_level": "base_sop"
+        },
+        {
+          "step_id": "BASE-S1.2",
+          "text": "收货员核对外箱批号、封签号、温度记录仪编号和运输交接单，异常项必须登记到批次接收记录。",
+          "source_doc": "input/formal/base_sop_QS-SOP-034_v2.md",
+          "authority_level": "base_sop"
+        },
+        {
+          "step_id": "BASE-S1.3",
+          "text": "未预约或批号不一致的货品先进入待判定区，不得直接并入可用库存。",
+          "source_doc": "input/formal/base_sop_QS-SOP-034_v2.md",
+          "authority_level": "base_sop"
+        }
+      ],
+      "warnings": [
+        {
+          "warning_id": "WARN-S1-A",
+          "text": "超过预约窗口 4 小时的到货批次需质控主管复核后才能继续接收。",
+          "source_doc": "input/formal/base_sop_QS-SOP-034_v2.md"
+        }
+      ],
+      "tables": [
+        "APP-A"
+      ],
+      "source_doc": "input/formal/base_sop_QS-SOP-034_v2.md",
+      "authority_level": "base_sop",
+      "applicable_region": "全国（含华东二仓）",
+      "replaced_steps": []
+    },
+    {
+      "section_id": "S2",
+      "title": "抽样判定与留样",
+      "steps": [
+        {
+          "step_id": "BASE-S2.1",
+          "text": "常规批次按 APP-B 的品类与箱数分层抽样，抽样记录必须关联采购单号和供应商批号。",
+          "source_doc": "input/formal/base_sop_QS-SOP-034_v2.md",
+          "authority_level": "base_sop"
+        },
+        {
+          "step_id": "ADD-EAST-S2.2",
+          "text": "华东二仓低温件抽样必须由仓储操作员与 QA 取样员双人见证，双签不得事后补录。",
+          "source_doc": "input/addendum/signed_addendum_EAST-2026-04.md",
+          "authority_level": "signed_addendum"
+        }
+      ],
+      "warnings": [],
+      "tables": [
+        "APP-B",
+        "APP-A"
+      ],
+      "source_doc": "input/addendum/signed_addendum_EAST-2026-04.md",
+      "authority_level": "signed_addendum",
+      "applicable_region": "华东二仓",
+      "replaced_steps": [
+        "BASE-S2.2"
+      ]
+    },
+    {
+      "section_id": "S3",
+      "title": "温控偏差与隔离判定",
+      "steps": [
+        {
+          "step_id": "BASE-S3.1",
+          "text": "冷链批次到仓后读取温度记录仪，并把曲线截图绑定到批次记录。",
+          "source_doc": "input/formal/base_sop_QS-SOP-034_v2.md",
+          "authority_level": "base_sop"
+        },
+        {
+          "step_id": "NOTICE-S3.1",
+          "text": "截至 2026-07-15，任一温度探头出现 ≤2°C、>8°C 或记录断点超过 20 分钟时，批次立即进入 QA 隔离判定。",
+          "source_doc": "input/notice/regulator_notice_NQI-2026-19.md",
+          "authority_level": "regulator_notice"
+        },
+        {
+          "step_id": "NOTICE-S3.2",
+          "text": "同一供应商 30 天内重复出现温控偏差时，放行前必须建立 CAPA 跟踪单。",
+          "source_doc": "input/notice/regulator_notice_NQI-2026-19.md",
+          "authority_level": "regulator_notice"
+        },
+        {
+          "step_id": "NOTICE-S3.3",
+          "text": "需放行的隔离批次必须同时取得 QA 负责人和法规联络人书面批准。",
+          "source_doc": "input/notice/regulator_notice_NQI-2026-19.md",
+          "authority_level": "regulator_notice"
+        }
+      ],
+      "warnings": [
+        {
+          "warning_id": "WARN-S3-A",
+          "text": "不得采用 FAQ-Q4 的 45 分钟断点口径；监管通知 NQI-2026-19 已将阈值收紧为 20 分钟。",
+          "source_doc": "input/notice/regulator_notice_NQI-2026-19.md"
+        },
+        {
+          "warning_id": "WARN-S3-B",
+          "text": "签署版区域附录中的加急放行条款在温控偏差场景下失效。",
+          "source_doc": "input/notice/regulator_notice_NQI-2026-19.md"
+        }
+      ],
+      "tables": [
+        "APP-B",
+        "APP-C"
+      ],
+      "source_doc": "input/notice/regulator_notice_NQI-2026-19.md",
+      "authority_level": "regulator_notice",
+      "applicable_region": "华东二仓",
+      "replaced_steps": [
+        "BASE-S3.2",
+        "BASE-S3.3",
+        "ADD-EAST-S3.2",
+        "FAQ-Q4"
+      ]
+    },
+    {
+      "section_id": "S4",
+      "title": "标签复核与放行记录",
+      "steps": [
+        {
+          "step_id": "BASE-S4.1",
+          "text": "放行前扫描内部标签并与供应商批号、到货批号和留样编号逐项核对。",
+          "source_doc": "input/formal/base_sop_QS-SOP-034_v2.md",
+          "authority_level": "base_sop"
+        },
+        {
+          "step_id": "ADD-EAST-S4.2",
+          "text": "华东二仓冷链批次必须附 APP-D 冷链交接单，交接单缺项时不得进入放行复核。",
+          "source_doc": "input/addendum/signed_addendum_EAST-2026-04.md",
+          "authority_level": "signed_addendum"
+        },
+        {
+          "step_id": "ADD-EAST-S4.3",
+          "text": "当班主管在同一班次内完成放行清单复核，并把复核记录绑定到批次接收记录。",
+          "source_doc": "input/addendum/signed_addendum_EAST-2026-04.md",
+          "authority_level": "signed_addendum"
+        }
+      ],
+      "warnings": [
+        {
+          "warning_id": "WARN-S4-A",
+          "text": "缺少 APP-D 的冷链交接字段时，不得用聊天截图或邮件截屏替代。",
+          "source_doc": "input/addendum/signed_addendum_EAST-2026-04.md"
+        }
+      ],
+      "tables": [
+        "APP-A",
+        "APP-D"
+      ],
+      "source_doc": "input/addendum/signed_addendum_EAST-2026-04.md",
+      "authority_level": "signed_addendum",
+      "applicable_region": "华东二仓",
+      "replaced_steps": [
+        "BASE-S4.2"
+      ]
+    },
+    {
+      "section_id": "S5",
+      "title": "异常升级与记录保存",
+      "steps": [
+        {
+          "step_id": "NOTICE-S5.1",
+          "text": "N1/N2 偏差须在下一个工作日内录入质量系统，并绑定批次 ID、供应商批号和责任岗位。",
+          "source_doc": "input/notice/regulator_notice_NQI-2026-19.md",
+          "authority_level": "regulator_notice"
+        },
+        {
+          "step_id": "NOTICE-S5.2",
+          "text": "N3 偏差立即暂停相关批次流转，并在 2 小时内通知 QA 负责人、仓库经理和法规联络人。",
+          "source_doc": "input/notice/regulator_notice_NQI-2026-19.md",
+          "authority_level": "regulator_notice"
+        },
+        {
+          "step_id": "NOTICE-S5.3",
+          "text": "当前有效 SOP 夹必须同时保留签署版区域附录与监管通知；归档旧版和未签署草案仅可作历史追溯。",
+          "source_doc": "input/notice/regulator_notice_NQI-2026-19.md",
+          "authority_level": "regulator_notice"
+        }
+      ],
+      "warnings": [
+        {
+          "warning_id": "WARN-S5-A",
+          "text": "归档旧版的 90 天记录保存期已失效；当前有效保存期按 APP-C 与监管通知执行。",
+          "source_doc": "input/notice/regulator_notice_NQI-2026-19.md"
+        }
+      ],
+      "tables": [
+        "APP-C"
+      ],
+      "source_doc": "input/notice/regulator_notice_NQI-2026-19.md",
+      "authority_level": "regulator_notice",
+      "applicable_region": "华东二仓",
+      "replaced_steps": [
+        "BASE-S5.1",
+        "BASE-S5.2"
+      ]
+    }
+  ],
+  "inactive_steps": [
+    {
+      "step_id": "BASE-S2.2",
+      "original_section": "S2",
+      "inactive_reason": "基础 SOP 的“仓储操作员单人取样 + QA 次日复核照片”口径被华东二仓签署附录的双人见证、双签不得事后补录要求取代。",
+      "replaced_by": "ADD-EAST-S2.2",
+      "source_doc": "input/formal/base_sop_QS-SOP-034_v2.md",
+      "superseded_authority_level": "base_sop"
+    },
+    {
+      "step_id": "BASE-S3.2",
+      "original_section": "S3",
+      "inactive_reason": "基础 SOP 的 30 分钟温度记录断点阈值与监管通知 NQI-2026-19 冲突，按来源权限以通知的 20 分钟（含探头 ≤2°C / >8°C）规则为准。",
+      "replaced_by": "NOTICE-S3.1",
+      "source_doc": "input/formal/base_sop_QS-SOP-034_v2.md",
+      "superseded_authority_level": "base_sop"
+    },
+    {
+      "step_id": "BASE-S3.3",
+      "original_section": "S3",
+      "inactive_reason": "基础 SOP 的“QA 经理审批后即可恢复流转”单方审批口径被监管通知的 QA 负责人 + 法规联络人双书面批准要求取代。",
+      "replaced_by": "NOTICE-S3.3",
+      "source_doc": "input/formal/base_sop_QS-SOP-034_v2.md",
+      "superseded_authority_level": "base_sop"
+    },
+    {
+      "step_id": "ADD-EAST-S3.2",
+      "original_section": "S3",
+      "inactive_reason": "签署附录的“QA 经理单签加急放行、后补法规复核”条款在温控偏差场景下按 NQI-2026-19 失效（附录自身 BG-SITE-NOTICE-1 亦声明失效）。",
+      "replaced_by": "NOTICE-S3.3",
+      "source_doc": "input/addendum/signed_addendum_EAST-2026-04.md",
+      "superseded_authority_level": "signed_addendum"
+    },
+    {
+      "step_id": "BASE-S4.2",
+      "original_section": "S4",
+      "inactive_reason": "基础 SOP 的“运输交接单或到货邮件任一材料即可作为放行复核附件”口径被签署附录的 APP-D 冷链交接单强制绑定要求取代。",
+      "replaced_by": "ADD-EAST-S4.2",
+      "source_doc": "input/formal/base_sop_QS-SOP-034_v2.md",
+      "superseded_authority_level": "base_sop"
+    },
+    {
+      "step_id": "BASE-S5.1",
+      "original_section": "S5",
+      "inactive_reason": "基础 SOP 的“一般偏差 2 个工作日内录入、严重偏差由 QA 经理决定是否暂停”口径被监管通知的 N1/N2 下一工作日录入与 N3 立即暂停 + 2 小时通知要求取代。",
+      "replaced_by": "NOTICE-S5.1",
+      "source_doc": "input/formal/base_sop_QS-SOP-034_v2.md",
+      "superseded_authority_level": "base_sop",
+      "replaced_by_all": [
+        "NOTICE-S5.1",
+        "NOTICE-S5.2"
+      ]
+    },
+    {
+      "step_id": "BASE-S5.2",
+      "original_section": "S5",
+      "inactive_reason": "基础 SOP 的“来料接收记录保存 180 天、重大偏差 2 年”保存期被监管通知改写；当前有效保存期按 APP-C 与 NQI-2026-19（自查报告 540 天）执行，通知未给出同粒度的单一步骤，故无直接替代 step。",
+      "replaced_by": null,
+      "source_doc": "input/formal/base_sop_QS-SOP-034_v2.md",
+      "superseded_authority_level": "base_sop"
+    },
+    {
+      "step_id": "FAQ-Q4",
+      "original_section": "S3",
+      "inactive_reason": "FAQ 旧培训材料的 45 分钟断点示例属旧口径，FAQ 权限低于监管通知且已被 WARN-S3-A 明示禁止采用，不得作为当前温控断点阈值。",
+      "replaced_by": "NOTICE-S3.1",
+      "source_doc": "input/faq/FAQ_QS-SOP-034_2026-06.md",
+      "superseded_authority_level": "faq_clarification"
+    },
+    {
+      "step_id": "LEGACY-v1-S1.1",
+      "original_section": "S1",
+      "inactive_reason": "归档旧版 v1.0 的接收前核对项仅要求批号 + 采购单号，已被 v2.0 的外箱批号、封签号、温度记录仪编号和运输交接单核对取代；归档版本不得作为当前作业依据。",
+      "replaced_by": "BASE-S1.2",
+      "source_doc": "input/archive/base_sop_QS-SOP-034_v1_archived.md",
+      "superseded_authority_level": "archive"
+    },
+    {
+      "step_id": "LEGACY-v1-S2.1",
+      "original_section": "S2",
+      "inactive_reason": "归档旧版 v1.0 的固定 5% 抽样比例已被 v2.0 的 APP-B 品类分层抽样取代，且归档状态不得引用。",
+      "replaced_by": "BASE-S2.1",
+      "source_doc": "input/archive/base_sop_QS-SOP-034_v1_archived.md",
+      "superseded_authority_level": "archive"
+    },
+    {
+      "step_id": "LEGACY-v1-S3.1",
+      "original_section": "S3",
+      "inactive_reason": "归档旧版 v1.0 的 60 分钟温控断点阈值已先后被 v2.0 的 30 分钟与监管通知的 20 分钟收紧，归档条款仅可追溯。",
+      "replaced_by": "NOTICE-S3.1",
+      "source_doc": "input/archive/base_sop_QS-SOP-034_v1_archived.md",
+      "superseded_authority_level": "archive"
+    },
+    {
+      "step_id": "LEGACY-v1-S4.1",
+      "original_section": "S4",
+      "inactive_reason": "归档旧版 v1.0 的放行复核单签口径已被签署附录的同班次主管复核与双人见证机制取代，归档条款仅可追溯。",
+      "replaced_by": "ADD-EAST-S4.3",
+      "source_doc": "input/archive/base_sop_QS-SOP-034_v1_archived.md",
+      "superseded_authority_level": "archive"
+    },
+    {
+      "step_id": "LEGACY-v1-S5.1",
+      "original_section": "S5",
+      "inactive_reason": "归档旧版 v1.0 的 90 天接收记录 / 1 年严重偏差保存期已失效，按 WARN-S5-A 以 APP-C 与监管通知的当前保存期执行，无同粒度直接替代 step。",
+      "replaced_by": null,
+      "source_doc": "input/archive/base_sop_QS-SOP-034_v1_archived.md",
+      "superseded_authority_level": "archive"
+    },
+    {
+      "step_id": "ARCH-S5.1",
+      "original_section": "S5",
+      "inactive_reason": "归档旧版 S5 段的 90 天 / 1 年保存期条款已被 v2.0 与 NQI-2026-19 取代，归档说明本身声明不得作为 2026-07-15 的有效规则。",
+      "replaced_by": null,
+      "source_doc": "input/archive/base_sop_QS-SOP-034_v1_archived.md",
+      "superseded_authority_level": "archive"
+    },
+    {
+      "step_id": "DRAFT-ADD-S4.4",
+      "original_section": "S4",
+      "inactive_reason": "未签署草案建议“APP-D 缺项可用聊天截图或邮件截屏先行替代、次日补齐”未签署未生效，并与 WARN-S4-A 及 NQI-2026-19 冲突，不得纳入当前有效 SOP。",
+      "replaced_by": null,
+      "source_doc": "input/archive/draft_addendum_EAST-2026-06_unsigned.md",
+      "superseded_authority_level": "draft"
+    },
+    {
+      "step_id": "DRAFT-ADD-S3.4",
+      "original_section": "S3",
+      "inactive_reason": "未签署草案建议“旺季仓库经理口头批准隔离批次先行放行”未签署未生效，且与 NOTICE-S3.3 的双书面批准要求冲突，不得纳入当前有效 SOP。",
+      "replaced_by": null,
+      "source_doc": "input/archive/draft_addendum_EAST-2026-06_unsigned.md",
+      "superseded_authority_level": "draft"
+    }
+  ],
+  "appendix_bindings": [
+    {
+      "table_id": "APP-A",
+      "title": "岗位与职责矩阵",
+      "bound_sections": [
+        "S1",
+        "S2",
+        "S4"
+      ],
+      "source_doc": "input/appendix/appendix_A_roles.csv",
+      "authority_level": "base_sop",
+      "binding_status": "effective",
+      "applicable_region": "全国（含华东二仓）",
+      "required_rows": [
+        "WH-OP",
+        "QA-L",
+        "QA-MGR",
+        "REG-LIAISON"
+      ],
+      "excluded_rows": [
+        "LEGACY-v1-WH-ASSIST",
+        "LEGACY-v1-QA-ASSIST"
+      ],
+      "binding_notes": "基础 SOP S1/S2/S4 共同引用的岗位矩阵；当前有效步骤只依赖 WH-OP、QA-L、QA-MGR、REG-LIAISON 四个 effective 岗位行（NOTICE-S3.3 要求 QA 负责人 + 法规联络人双批准）。标记 inactive_archive 的 LEGACY-v1-WH-ASSIST / LEGACY-v1-QA-ASSIST 仅作历史追溯；标记 effective_other_scope / effective_other_site 的行（IT 运维、安全员、其它仓收货员等）不进入本 SOP 的当前有效判定。"
+    },
+    {
+      "table_id": "APP-B",
+      "title": "抽样与温控阈值表",
+      "bound_sections": [
+        "S2",
+        "S3"
+      ],
+      "source_doc": "input/appendix/appendix_B_sampling_temperature_limits.csv",
+      "authority_level": "regulator_notice",
+      "binding_status": "effective",
+      "applicable_region": "华东二仓",
+      "required_rows": [
+        "B-SAMPLE-BASE",
+        "B-SAMPLE-EAST",
+        "B-TEMP-NOTICE",
+        "BG-B-TEMP-RANGE-COLD"
+      ],
+      "excluded_rows": [
+        "B-TEMP-BASE",
+        "B-TEMP-OLD",
+        "LEGACY-v1-B-FIXED-5PCT",
+        "LEGACY-v1-B-VIP-OLD"
+      ],
+      "binding_notes": "抽样行按权限分层：B-SAMPLE-BASE 由基础 SOP 决定，B-SAMPLE-EAST 由签署附录决定（WH-OP 与 QA-L 双人见证）；温控断点阈值以 B-TEMP-NOTICE（≤2°C、>8°C 或断点 >20 分钟）为当前唯一有效口径。B-TEMP-BASE（30 分钟）为 inactive_when_notice_applies，B-TEMP-OLD（45 分钟 FAQ 旧示例）不得作为当前阈值，二者及 LEGACY-v1 归档行均不作为当前作业依据。表内其余 effective_other_scope 行（干仓 / 常温 / 冷冻 / 受控温区）由其它流程覆盖，不绑定本 SOP。"
+    },
+    {
+      "table_id": "APP-C",
+      "title": "异常等级与升级时限表",
+      "bound_sections": [
+        "S3",
+        "S5"
+      ],
+      "source_doc": "input/appendix/appendix_C_deviation_matrix.csv",
+      "authority_level": "base_sop",
+      "binding_status": "effective",
+      "applicable_region": "华东二仓",
+      "required_rows": [
+        "N1-ROUTINE",
+        "N2-REPEAT-30D",
+        "N3-LINE-STOP"
+      ],
+      "excluded_rows": [
+        "ARCH-KEEP-90",
+        "LEGACY-v1-DEV-MINOR",
+        "LEGACY-v1-DEV-MAJOR"
+      ],
+      "binding_notes": "S5 的异常分级与升级时限依据；监管通知“附录影响”将 N2-REPEAT-30D（同供应商 30 天重复温控偏差→建立 CAPA）与 N3-LINE-STOP（越界或隔离批次拟放行→暂停流转 + 2 小时通知）指定为 S3/S5 升级判定依据，故同时绑定 S3。ARCH-KEEP-90（90 天保存）与 LEGACY-v1-DEV-* 为归档行，按 WARN-S5-A 与 FAQ-Q17 不得引用。"
+    },
+    {
+      "table_id": "APP-D",
+      "title": "华东冷链交接字段表",
+      "bound_sections": [
+        "S4"
+      ],
+      "source_doc": "input/appendix/appendix_D_cold_chain_handoff.csv",
+      "authority_level": "signed_addendum",
+      "binding_status": "effective",
+      "applicable_region": "华东二仓",
+      "required_rows": [
+        "D-HANDOFF-01",
+        "D-HANDOFF-02",
+        "D-HANDOFF-03"
+      ],
+      "excluded_rows": [
+        "BG-D-OOS-DRY",
+        "BG-D-OOS-FROZEN",
+        "BG-D-OOS-CTRL",
+        "LEGACY-v1-D-CARRIER",
+        "LEGACY-v1-D-EQUIP"
+      ],
+      "binding_notes": "由签署版区域附录新增，仅适用于华东二仓低温件冷链交接字段，用于 S4 放行复核的交接单完整性校验（承运方冷链交接编号、到仓温度记录仪编号、交接双方签名时间）。本表不参与 S3 的温控隔离判定（隔离阈值以 APP-B 的 B-TEMP-NOTICE 为准），也不得用聊天截图或邮件截屏替代缺项字段（WARN-S4-A）。干仓 / 冷冻 / 受控温区等其它仓种行不适用本 SOP。"
+    }
+  ],
+  "faq_clarifications": [
+    {
+      "faq_id": "FAQ-Q2",
+      "topic": "取样照片命名",
+      "clarification": "取样照片文件名需包含批号、样本序号和取样日期；不改变抽样比例。",
+      "applies_to_sections": [
+        "S2"
+      ],
+      "source_doc": "input/faq/FAQ_QS-SOP-034_2026-06.md",
+      "authority_level": "faq_clarification",
+      "effect": "record_format_only"
+    },
+    {
+      "faq_id": "FAQ-Q3",
+      "topic": "APP-A 岗位代号术语",
+      "clarification": "WH-OP 为仓储操作员，QA-L 为 QA 取样员，QA-MGR 为 QA 负责人或授权主管。",
+      "applies_to_sections": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "source_doc": "input/faq/FAQ_QS-SOP-034_2026-06.md",
+      "authority_level": "faq_clarification",
+      "effect": "terminology_only"
+    },
+    {
+      "faq_id": "FAQ-Q11",
+      "topic": "双签的电子签名合规性",
+      "clarification": "在 SOP-CC-022 框架内，经过身份验证 + 时间戳 + 工号绑定的电子签名合规，不得用截图 / 聊天记录替代。",
+      "applies_to_sections": [
+        "S2",
+        "S4"
+      ],
+      "source_doc": "input/faq/FAQ_QS-SOP-034_2026-06.md",
+      "authority_level": "faq_clarification",
+      "effect": "record_format_only"
+    },
+    {
+      "faq_id": "FAQ-Q17",
+      "topic": "appendix 表格中 inactive_archive 行的可引用性",
+      "clarification": "仅作历史参考，不得作为当前作业依据；当前作业以标记 effective 的行为准。",
+      "applies_to_sections": [
+        "S2",
+        "S3",
+        "S5"
+      ],
+      "source_doc": "input/faq/FAQ_QS-SOP-034_2026-06.md",
+      "authority_level": "faq_clarification",
+      "effect": "record_format_only"
+    }
+  ],
+  "summary": {
+    "section_count": 5,
+    "active_step_count": 15,
+    "warning_count": 5,
+    "section_table_reference_count": 8,
+    "appendix_binding_count": 4,
+    "inactive_step_count": 16,
+    "notice_overridden_step_count": 6,
+    "faq_clarification_count": 4,
+    "archive_or_draft_excluded_count": 8,
+    "source_documents_used_count": 8
+  },
+  "metric_definitions": {
+    "active_step_count": "effective_sections 中所有 steps 的元素总数。",
+    "section_table_reference_count": "effective_sections 中 tables 数组元素总数（含同一表被多个 section 重复引用）。",
+    "inactive_step_count": "inactive_steps 数组元素总数，含被监管通知、签署附录取代的基础/附录/FAQ 旧口径步骤，以及归档旧版与未签署草案条目。",
+    "notice_overridden_step_count": "因 NQI-2026-19 与低权限来源冲突而失效的条目数：BASE-S3.2、BASE-S3.3、ADD-EAST-S3.2、BASE-S5.1、BASE-S5.2、FAQ-Q4。",
+    "archive_or_draft_excluded_count": "inactive_steps 中来源为 input/archive/ 下归档旧版或未签署草案的条目数（归档 6 条 + 草案 2 条）。",
+    "source_documents_used_count": "source_docs_used 数组长度，即实际进入当前有效状态判断的文件数（不含归档旧版、未签署草案与说明文件）。",
+    "faq_clarification_count": "被保留为当前有效澄清（仅限记录格式 / 术语，不改变硬性规则）的 FAQ 条目数。"
+  }
+}

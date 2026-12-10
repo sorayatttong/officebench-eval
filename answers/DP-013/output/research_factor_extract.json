@@ -1,0 +1,650 @@
+{
+  "citation_map": {
+    "factor_mentions:FM-01:canonical_company_id": {
+      "source_document": "company_industry_dictionary.xlsx",
+      "section_or_table": "companies",
+      "snippet_anchor": "C001 星河电子股份有限公司"
+    },
+    "factor_mentions:FM-01:direction": {
+      "source_document": "research_report_morning.pdf",
+      "section_or_table": "表1：因子暴露摘要",
+      "snippet_anchor": "海外库存压力 负向"
+    },
+    "factor_mentions:FM-01:effective_source_time": {
+      "source_document": "research_report_morning.pdf",
+      "section_or_table": "表1：因子暴露摘要",
+      "snippet_anchor": "2026-04-18 08:35"
+    },
+    "factor_mentions:FM-01:evidence_text": {
+      "source_document": "research_report_morning.pdf",
+      "section_or_table": "表1：因子暴露摘要",
+      "snippet_anchor": "M-T1-R2 渠道跟踪摘要"
+    },
+    "factor_mentions:FM-01:factor_id": {
+      "source_document": "factor_schema.json",
+      "section_or_table": "factor_codebook",
+      "snippet_anchor": "F_INVENTORY"
+    },
+    "factor_mentions:FM-01:factor_name": {
+      "source_document": "factor_schema.json",
+      "section_or_table": "factor_codebook",
+      "snippet_anchor": "库存压力"
+    },
+    "factor_mentions:FM-01:horizon": {
+      "source_document": "research_report_morning.pdf",
+      "section_or_table": "表1：因子暴露摘要",
+      "snippet_anchor": "海外库存压力 负向 1Q"
+    },
+    "factor_mentions:FM-01:section_or_table": {
+      "source_document": "research_report_morning.pdf",
+      "section_or_table": "表1：因子暴露摘要",
+      "snippet_anchor": "表1 早间主体因子暴露摘要"
+    },
+    "factor_mentions:FM-01:source_document": {
+      "source_document": "research_report_morning.pdf",
+      "section_or_table": "表1：因子暴露摘要",
+      "snippet_anchor": "表1 早间主体因子暴露摘要"
+    },
+    "factor_mentions:FM-02:canonical_company_id": {
+      "source_document": "company_industry_dictionary.xlsx",
+      "section_or_table": "companies",
+      "snippet_anchor": "C001 星河电子股份有限公司"
+    },
+    "factor_mentions:FM-02:direction": {
+      "source_document": "research_report_evening.html",
+      "section_or_table": "表A：晚间因子修订表",
+      "snippet_anchor": "订单可见度 positive"
+    },
+    "factor_mentions:FM-02:effective_source_time": {
+      "source_document": "research_report_evening.html",
+      "section_or_table": "表A：晚间因子修订表",
+      "snippet_anchor": "2026-04-18 19:45"
+    },
+    "factor_mentions:FM-02:evidence_text": {
+      "source_document": "research_report_evening.html",
+      "section_or_table": "表A：晚间因子修订表",
+      "snippet_anchor": "订单可见度 positive 2Q"
+    },
+    "factor_mentions:FM-02:factor_id": {
+      "source_document": "factor_schema.json",
+      "section_or_table": "factor_codebook",
+      "snippet_anchor": "F_ORDER_VIS"
+    },
+    "factor_mentions:FM-02:factor_name": {
+      "source_document": "factor_schema.json",
+      "section_or_table": "factor_codebook",
+      "snippet_anchor": "订单能见度"
+    },
+    "factor_mentions:FM-02:horizon": {
+      "source_document": "research_report_evening.html",
+      "section_or_table": "表A：晚间因子修订表",
+      "snippet_anchor": "positive 2Q"
+    },
+    "factor_mentions:FM-02:section_or_table": {
+      "source_document": "research_report_evening.html",
+      "section_or_table": "表A：晚间因子修订表",
+      "snippet_anchor": "表A：晚间因子修订表"
+    },
+    "factor_mentions:FM-02:source_document": {
+      "source_document": "research_report_evening.html",
+      "section_or_table": "表A：晚间因子修订表",
+      "snippet_anchor": "表A：晚间因子修订表"
+    },
+    "factor_mentions:FM-02:superseded_source": {
+      "source_document": "research_report_morning.pdf",
+      "section_or_table": "表1：因子暴露摘要",
+      "snippet_anchor": "订单能见度 正向 1-2Q"
+    },
+    "factor_mentions:FM-03:canonical_company_id": {
+      "source_document": "company_industry_dictionary.xlsx",
+      "section_or_table": "companies",
+      "snippet_anchor": "C002 云澜设备控股"
+    },
+    "factor_mentions:FM-03:direction": {
+      "source_document": "research_report_evening.html",
+      "section_or_table": "表A：晚间因子修订表",
+      "snippet_anchor": "费用率改善 positive"
+    },
+    "factor_mentions:FM-03:effective_source_time": {
+      "source_document": "research_report_evening.html",
+      "section_or_table": "表A：晚间因子修订表",
+      "snippet_anchor": "2026-04-18 19:45"
+    },
+    "factor_mentions:FM-03:evidence_text": {
+      "source_document": "research_report_evening.html",
+      "section_or_table": "表A：晚间因子修订表",
+      "snippet_anchor": "费用率改善 positive"
+    },
+    "factor_mentions:FM-03:factor_id": {
+      "source_document": "factor_schema.json",
+      "section_or_table": "factor_codebook",
+      "snippet_anchor": "F_EXPENSE_RATIO"
+    },
+    "factor_mentions:FM-03:factor_name": {
+      "source_document": "factor_schema.json",
+      "section_or_table": "factor_codebook",
+      "snippet_anchor": "费用率改善"
+    },
+    "factor_mentions:FM-03:horizon": {
+      "source_document": "research_report_evening.html",
+      "section_or_table": "表A：晚间因子修订表",
+      "snippet_anchor": "positive FY2026H2"
+    },
+    "factor_mentions:FM-03:section_or_table": {
+      "source_document": "research_report_evening.html",
+      "section_or_table": "表A：晚间因子修订表",
+      "snippet_anchor": "表A：晚间因子修订表"
+    },
+    "factor_mentions:FM-03:source_document": {
+      "source_document": "research_report_evening.html",
+      "section_or_table": "表A：晚间因子修订表",
+      "snippet_anchor": "表A：晚间因子修订表"
+    },
+    "factor_mentions:FM-04:canonical_company_id": {
+      "source_document": "company_industry_dictionary.xlsx",
+      "section_or_table": "companies",
+      "snippet_anchor": "C002 云澜设备控股"
+    },
+    "factor_mentions:FM-04:direction": {
+      "source_document": "research_report_morning.pdf",
+      "section_or_table": "表1：因子暴露摘要",
+      "snippet_anchor": "盈利质量 中性"
+    },
+    "factor_mentions:FM-04:effective_source_time": {
+      "source_document": "research_report_morning.pdf",
+      "section_or_table": "表1：因子暴露摘要",
+      "snippet_anchor": "2026-04-18 08:35"
+    },
+    "factor_mentions:FM-04:evidence_text": {
+      "source_document": "research_report_morning.pdf",
+      "section_or_table": "表1：因子暴露摘要",
+      "snippet_anchor": "M-T1-R3 费用拆分测算"
+    },
+    "factor_mentions:FM-04:factor_id": {
+      "source_document": "factor_schema.json",
+      "section_or_table": "factor_codebook",
+      "snippet_anchor": "F_PROFIT_QUALITY"
+    },
+    "factor_mentions:FM-04:factor_name": {
+      "source_document": "factor_schema.json",
+      "section_or_table": "factor_codebook",
+      "snippet_anchor": "盈利质量"
+    },
+    "factor_mentions:FM-04:horizon": {
+      "source_document": "research_report_morning.pdf",
+      "section_or_table": "表1：因子暴露摘要",
+      "snippet_anchor": "中性 FY2026"
+    },
+    "factor_mentions:FM-04:section_or_table": {
+      "source_document": "research_report_morning.pdf",
+      "section_or_table": "表1：因子暴露摘要",
+      "snippet_anchor": "表1 早间主体因子暴露摘要"
+    },
+    "factor_mentions:FM-04:source_document": {
+      "source_document": "research_report_morning.pdf",
+      "section_or_table": "表1：因子暴露摘要",
+      "snippet_anchor": "表1 早间主体因子暴露摘要"
+    },
+    "factor_mentions:FM-05:canonical_company_id": {
+      "source_document": "company_industry_dictionary.xlsx",
+      "section_or_table": "companies",
+      "snippet_anchor": "C003 海柏材料集团"
+    },
+    "factor_mentions:FM-05:direction": {
+      "source_document": "research_report_evening.html",
+      "section_or_table": "表A：晚间因子修订表",
+      "snippet_anchor": "原料成本 neutral"
+    },
+    "factor_mentions:FM-05:effective_source_time": {
+      "source_document": "research_report_evening.html",
+      "section_or_table": "表A：晚间因子修订表",
+      "snippet_anchor": "2026-04-18 19:45"
+    },
+    "factor_mentions:FM-05:evidence_text": {
+      "source_document": "research_report_evening.html",
+      "section_or_table": "表A：晚间因子修订表",
+      "snippet_anchor": "原料成本 neutral 2Q"
+    },
+    "factor_mentions:FM-05:factor_id": {
+      "source_document": "factor_schema.json",
+      "section_or_table": "factor_codebook",
+      "snippet_anchor": "F_RAW_MATERIAL"
+    },
+    "factor_mentions:FM-05:factor_name": {
+      "source_document": "factor_schema.json",
+      "section_or_table": "factor_codebook",
+      "snippet_anchor": "原料成本"
+    },
+    "factor_mentions:FM-05:horizon": {
+      "source_document": "research_report_evening.html",
+      "section_or_table": "表A：晚间因子修订表",
+      "snippet_anchor": "neutral 2Q"
+    },
+    "factor_mentions:FM-05:section_or_table": {
+      "source_document": "research_report_evening.html",
+      "section_or_table": "表A：晚间因子修订表",
+      "snippet_anchor": "表A：晚间因子修订表"
+    },
+    "factor_mentions:FM-05:source_document": {
+      "source_document": "research_report_evening.html",
+      "section_or_table": "表A：晚间因子修订表",
+      "snippet_anchor": "表A：晚间因子修订表"
+    },
+    "factor_mentions:FM-05:superseded_source": {
+      "source_document": "research_report_morning.pdf",
+      "section_or_table": "表1：因子暴露摘要",
+      "snippet_anchor": "M-T1-R4"
+    },
+    "research_points:RP-AM-01:canonical_company_id": {
+      "source_document": "company_industry_dictionary.xlsx",
+      "section_or_table": "companies",
+      "snippet_anchor": "C001 星河电子股份有限公司"
+    },
+    "research_points:RP-AM-01:canonical_company_name": {
+      "source_document": "company_industry_dictionary.xlsx",
+      "section_or_table": "companies",
+      "snippet_anchor": "星河电子股份有限公司"
+    },
+    "research_points:RP-AM-01:canonical_sector_name": {
+      "source_document": "company_industry_dictionary.xlsx",
+      "section_or_table": "sectors",
+      "snippet_anchor": "S10 智能终端零部件"
+    },
+    "research_points:RP-AM-01:effective_source_time": {
+      "source_document": "research_report_morning.pdf",
+      "section_or_table": "一、核心观点与主体范围",
+      "snippet_anchor": "2026-04-18 08:35"
+    },
+    "research_points:RP-AM-01:point_type": {
+      "source_document": "research_report_morning.pdf",
+      "section_or_table": "一、核心观点与主体范围",
+      "snippet_anchor": "一、核心观点与主体范围"
+    },
+    "research_points:RP-AM-01:section_or_table": {
+      "source_document": "research_report_morning.pdf",
+      "section_or_table": "一、核心观点与主体范围",
+      "snippet_anchor": "一、核心观点与主体范围"
+    },
+    "research_points:RP-AM-01:source_document": {
+      "source_document": "research_report_morning.pdf",
+      "section_or_table": "一、核心观点与主体范围",
+      "snippet_anchor": "电子与云设备链早间跟踪简报"
+    },
+    "research_points:RP-AM-01:summary_text": {
+      "source_document": "research_report_morning.pdf",
+      "section_or_table": "一、核心观点与主体范围",
+      "snippet_anchor": "订单能见度改善，短周期景气因子偏正向"
+    },
+    "research_points:RP-AM-01:superseded_source": {
+      "source_document": "research_report_evening.html",
+      "section_or_table": "表A：晚间因子修订表",
+      "snippet_anchor": "修订早间 M-T1-R1 的期限口径"
+    },
+    "research_points:RP-AM-02:canonical_company_id": {
+      "source_document": "company_industry_dictionary.xlsx",
+      "section_or_table": "companies",
+      "snippet_anchor": "C002 云澜设备控股"
+    },
+    "research_points:RP-AM-02:canonical_company_name": {
+      "source_document": "company_industry_dictionary.xlsx",
+      "section_or_table": "companies",
+      "snippet_anchor": "云澜设备控股"
+    },
+    "research_points:RP-AM-02:canonical_sector_name": {
+      "source_document": "company_industry_dictionary.xlsx",
+      "section_or_table": "sectors",
+      "snippet_anchor": "S20 云计算设备"
+    },
+    "research_points:RP-AM-02:effective_source_time": {
+      "source_document": "research_report_morning.pdf",
+      "section_or_table": "一、核心观点与主体范围",
+      "snippet_anchor": "2026-04-18 08:35"
+    },
+    "research_points:RP-AM-02:point_type": {
+      "source_document": "research_report_morning.pdf",
+      "section_or_table": "一、核心观点与主体范围",
+      "snippet_anchor": "一、核心观点与主体范围"
+    },
+    "research_points:RP-AM-02:section_or_table": {
+      "source_document": "research_report_morning.pdf",
+      "section_or_table": "一、核心观点与主体范围",
+      "snippet_anchor": "一、核心观点与主体范围"
+    },
+    "research_points:RP-AM-02:source_document": {
+      "source_document": "research_report_morning.pdf",
+      "section_or_table": "一、核心观点与主体范围",
+      "snippet_anchor": "电子与云设备链早间跟踪简报"
+    },
+    "research_points:RP-AM-02:summary_text": {
+      "source_document": "research_report_morning.pdf",
+      "section_or_table": "一、核心观点与主体范围",
+      "snippet_anchor": "盈利质量在早间口径下暂评为中性"
+    },
+    "research_points:RP-AM-03:canonical_company_id": {
+      "source_document": "company_industry_dictionary.xlsx",
+      "section_or_table": "companies",
+      "snippet_anchor": "C003 海柏材料集团"
+    },
+    "research_points:RP-AM-03:canonical_company_name": {
+      "source_document": "company_industry_dictionary.xlsx",
+      "section_or_table": "companies",
+      "snippet_anchor": "海柏材料集团"
+    },
+    "research_points:RP-AM-03:canonical_sector_name": {
+      "source_document": "company_industry_dictionary.xlsx",
+      "section_or_table": "sectors",
+      "snippet_anchor": "S30 上游电子材料"
+    },
+    "research_points:RP-AM-03:effective_source_time": {
+      "source_document": "research_report_morning.pdf",
+      "section_or_table": "一、核心观点与主体范围",
+      "snippet_anchor": "2026-04-18 08:35"
+    },
+    "research_points:RP-AM-03:point_type": {
+      "source_document": "research_report_morning.pdf",
+      "section_or_table": "一、核心观点与主体范围",
+      "snippet_anchor": "一、核心观点与主体范围"
+    },
+    "research_points:RP-AM-03:section_or_table": {
+      "source_document": "research_report_morning.pdf",
+      "section_or_table": "一、核心观点与主体范围",
+      "snippet_anchor": "一、核心观点与主体范围"
+    },
+    "research_points:RP-AM-03:source_document": {
+      "source_document": "research_report_morning.pdf",
+      "section_or_table": "一、核心观点与主体范围",
+      "snippet_anchor": "电子与云设备链早间跟踪简报"
+    },
+    "research_points:RP-AM-03:summary_text": {
+      "source_document": "research_report_morning.pdf",
+      "section_or_table": "一、核心观点与主体范围",
+      "snippet_anchor": "原料成本因子在早间口径下偏负向"
+    },
+    "research_points:RP-AM-03:superseded_source": {
+      "source_document": "research_report_evening.html",
+      "section_or_table": "表A：晚间因子修订表",
+      "snippet_anchor": "修订早间 M-T1-R4 的方向口径"
+    },
+    "research_points:RP-PM-01:canonical_company_id": {
+      "source_document": "company_industry_dictionary.xlsx",
+      "section_or_table": "companies",
+      "snippet_anchor": "C001 星河电子股份有限公司"
+    },
+    "research_points:RP-PM-01:canonical_company_name": {
+      "source_document": "company_industry_dictionary.xlsx",
+      "section_or_table": "companies",
+      "snippet_anchor": "星河电子股份有限公司"
+    },
+    "research_points:RP-PM-01:canonical_sector_name": {
+      "source_document": "company_industry_dictionary.xlsx",
+      "section_or_table": "sectors",
+      "snippet_anchor": "S10 智能终端零部件"
+    },
+    "research_points:RP-PM-01:effective_source_time": {
+      "source_document": "research_report_evening.html",
+      "section_or_table": "一、更新后的核心观点",
+      "snippet_anchor": "2026-04-18 19:45"
+    },
+    "research_points:RP-PM-01:point_type": {
+      "source_document": "research_report_evening.html",
+      "section_or_table": "一、更新后的核心观点",
+      "snippet_anchor": "一、更新后的核心观点"
+    },
+    "research_points:RP-PM-01:section_or_table": {
+      "source_document": "research_report_evening.html",
+      "section_or_table": "一、更新后的核心观点",
+      "snippet_anchor": "一、更新后的核心观点"
+    },
+    "research_points:RP-PM-01:source_document": {
+      "source_document": "research_report_evening.html",
+      "section_or_table": "一、更新后的核心观点",
+      "snippet_anchor": "电子链与云设备晚间更新摘要"
+    },
+    "research_points:RP-PM-01:summary_text": {
+      "source_document": "research_report_evening.html",
+      "section_or_table": "一、更新后的核心观点",
+      "snippet_anchor": "1-2Q 调整为 2Q"
+    },
+    "research_points:RP-PM-01:superseded_source": {
+      "source_document": "research_report_morning.pdf",
+      "section_or_table": "表1：因子暴露摘要",
+      "snippet_anchor": "订单能见度 正向 1-2Q"
+    },
+    "research_points:RP-PM-02:canonical_company_id": {
+      "source_document": "company_industry_dictionary.xlsx",
+      "section_or_table": "companies",
+      "snippet_anchor": "C002 云澜设备控股"
+    },
+    "research_points:RP-PM-02:canonical_company_name": {
+      "source_document": "company_industry_dictionary.xlsx",
+      "section_or_table": "companies",
+      "snippet_anchor": "云澜设备控股"
+    },
+    "research_points:RP-PM-02:canonical_sector_name": {
+      "source_document": "company_industry_dictionary.xlsx",
+      "section_or_table": "sectors",
+      "snippet_anchor": "S20 云计算设备"
+    },
+    "research_points:RP-PM-02:effective_source_time": {
+      "source_document": "research_report_evening.html",
+      "section_or_table": "一、更新后的核心观点",
+      "snippet_anchor": "2026-04-18 19:45"
+    },
+    "research_points:RP-PM-02:point_type": {
+      "source_document": "research_report_evening.html",
+      "section_or_table": "一、更新后的核心观点",
+      "snippet_anchor": "一、更新后的核心观点"
+    },
+    "research_points:RP-PM-02:section_or_table": {
+      "source_document": "research_report_evening.html",
+      "section_or_table": "一、更新后的核心观点",
+      "snippet_anchor": "一、更新后的核心观点"
+    },
+    "research_points:RP-PM-02:source_document": {
+      "source_document": "research_report_evening.html",
+      "section_or_table": "一、更新后的核心观点",
+      "snippet_anchor": "电子链与云设备晚间更新摘要"
+    },
+    "research_points:RP-PM-02:summary_text": {
+      "source_document": "research_report_evening.html",
+      "section_or_table": "一、更新后的核心观点",
+      "snippet_anchor": "新增费用率改善线索"
+    },
+    "research_points:RP-PM-03:canonical_company_id": {
+      "source_document": "company_industry_dictionary.xlsx",
+      "section_or_table": "companies",
+      "snippet_anchor": "C003 海柏材料集团"
+    },
+    "research_points:RP-PM-03:canonical_company_name": {
+      "source_document": "company_industry_dictionary.xlsx",
+      "section_or_table": "companies",
+      "snippet_anchor": "海柏材料集团"
+    },
+    "research_points:RP-PM-03:canonical_sector_name": {
+      "source_document": "company_industry_dictionary.xlsx",
+      "section_or_table": "sectors",
+      "snippet_anchor": "S30 上游电子材料"
+    },
+    "research_points:RP-PM-03:effective_source_time": {
+      "source_document": "research_report_evening.html",
+      "section_or_table": "表A：晚间因子修订表",
+      "snippet_anchor": "2026-04-18 19:45"
+    },
+    "research_points:RP-PM-03:point_type": {
+      "source_document": "research_report_evening.html",
+      "section_or_table": "表A：晚间因子修订表",
+      "snippet_anchor": "表A：晚间因子修订表"
+    },
+    "research_points:RP-PM-03:section_or_table": {
+      "source_document": "research_report_evening.html",
+      "section_or_table": "表A：晚间因子修订表",
+      "snippet_anchor": "表A：晚间因子修订表"
+    },
+    "research_points:RP-PM-03:source_document": {
+      "source_document": "research_report_evening.html",
+      "section_or_table": "表A：晚间因子修订表",
+      "snippet_anchor": "电子链与云设备晚间更新摘要"
+    },
+    "research_points:RP-PM-03:summary_text": {
+      "source_document": "research_report_evening.html",
+      "section_or_table": "表A：晚间因子修订表",
+      "snippet_anchor": "早间负向口径已被晚间采购锁价覆盖信息修订"
+    },
+    "research_points:RP-PM-03:superseded_source": {
+      "source_document": "research_report_morning.pdf",
+      "section_or_table": "表1：因子暴露摘要",
+      "snippet_anchor": "M-T1-R4"
+    },
+    "risk_disclosures:RK-01:canonical_company_id": {
+      "source_document": "company_industry_dictionary.xlsx",
+      "section_or_table": "companies",
+      "snippet_anchor": "C001 星河电子股份有限公司"
+    },
+    "risk_disclosures:RK-01:risk_text": {
+      "source_document": "research_report_evening.html",
+      "section_or_table": "三、风险提示",
+      "snippet_anchor": "若终端需求弱于预期"
+    },
+    "risk_disclosures:RK-01:risk_type": {
+      "source_document": "factor_schema.json",
+      "section_or_table": "risk_type_enum",
+      "snippet_anchor": "\"demand\",\"capex\""
+    },
+    "risk_disclosures:RK-01:section_or_table": {
+      "source_document": "research_report_evening.html",
+      "section_or_table": "三、风险提示",
+      "snippet_anchor": "三、风险提示"
+    },
+    "risk_disclosures:RK-01:source_document": {
+      "source_document": "research_report_evening.html",
+      "section_or_table": "三、风险提示",
+      "snippet_anchor": "电子链与云设备晚间更新摘要"
+    },
+    "risk_disclosures:RK-02:canonical_company_id": {
+      "source_document": "company_industry_dictionary.xlsx",
+      "section_or_table": "companies",
+      "snippet_anchor": "C001 星河电子股份有限公司"
+    },
+    "risk_disclosures:RK-02:risk_text": {
+      "source_document": "research_report_morning.pdf",
+      "section_or_table": "三、风险提示",
+      "snippet_anchor": "若海外库存去化低于预期"
+    },
+    "risk_disclosures:RK-02:risk_type": {
+      "source_document": "factor_schema.json",
+      "section_or_table": "risk_type_enum",
+      "snippet_anchor": "inventory"
+    },
+    "risk_disclosures:RK-02:section_or_table": {
+      "source_document": "research_report_morning.pdf",
+      "section_or_table": "三、风险提示",
+      "snippet_anchor": "三、风险提示"
+    },
+    "risk_disclosures:RK-02:source_document": {
+      "source_document": "research_report_morning.pdf",
+      "section_or_table": "三、风险提示",
+      "snippet_anchor": "电子与云设备链早间跟踪简报"
+    },
+    "risk_disclosures:RK-03:canonical_company_id": {
+      "source_document": "company_industry_dictionary.xlsx",
+      "section_or_table": "companies",
+      "snippet_anchor": "C002 云澜设备控股"
+    },
+    "risk_disclosures:RK-03:risk_text": {
+      "source_document": "research_report_evening.html",
+      "section_or_table": "三、风险提示",
+      "snippet_anchor": "若云计算资本开支延期"
+    },
+    "risk_disclosures:RK-03:risk_type": {
+      "source_document": "factor_schema.json",
+      "section_or_table": "risk_type_enum",
+      "snippet_anchor": "\"demand\",\"capex\""
+    },
+    "risk_disclosures:RK-03:section_or_table": {
+      "source_document": "research_report_evening.html",
+      "section_or_table": "三、风险提示",
+      "snippet_anchor": "三、风险提示"
+    },
+    "risk_disclosures:RK-03:source_document": {
+      "source_document": "research_report_evening.html",
+      "section_or_table": "三、风险提示",
+      "snippet_anchor": "电子链与云设备晚间更新摘要"
+    },
+    "risk_disclosures:RK-04:canonical_company_id": {
+      "source_document": "company_industry_dictionary.xlsx",
+      "section_or_table": "companies",
+      "snippet_anchor": "C003 海柏材料集团"
+    },
+    "risk_disclosures:RK-04:risk_text": {
+      "source_document": "research_report_morning.pdf",
+      "section_or_table": "三、风险提示",
+      "snippet_anchor": "若上游采购价格继续波动"
+    },
+    "risk_disclosures:RK-04:risk_type": {
+      "source_document": "factor_schema.json",
+      "section_or_table": "risk_type_enum",
+      "snippet_anchor": "raw_material"
+    },
+    "risk_disclosures:RK-04:section_or_table": {
+      "source_document": "research_report_morning.pdf",
+      "section_or_table": "三、风险提示",
+      "snippet_anchor": "三、风险提示"
+    },
+    "risk_disclosures:RK-04:source_document": {
+      "source_document": "research_report_morning.pdf",
+      "section_or_table": "三、风险提示",
+      "snippet_anchor": "电子与云设备链早间跟踪简报"
+    }
+  },
+  "supersession_log": [
+    {
+      "canonical_company_id": "C001",
+      "scope": "factor:F_ORDER_VIS",
+      "superseded_evidence": "research_report_morning.pdf 表1：因子暴露摘要 M-T1-R1（方向 正向；观察期限 1-2Q）",
+      "superseded_by": "research_report_evening.html 表A：晚间因子修订表（positive；观察期限 2Q）",
+      "resolved_field": "horizon: 1-2Q -> 2Q"
+    },
+    {
+      "canonical_company_id": "C002",
+      "scope": "risk:capex",
+      "superseded_evidence": "research_report_morning.pdf 三、风险提示 R2（资本开支节奏放缓，收入确认与费用率改善后移）",
+      "superseded_by": "research_report_evening.html 三、风险提示（资本开支延期，费用率改善低于预期）",
+      "resolved_field": "risk_text: 同一 risk_type 以更晚资料表述为准"
+    },
+    {
+      "canonical_company_id": "C003",
+      "scope": "factor:F_RAW_MATERIAL",
+      "superseded_evidence": "research_report_morning.pdf 表1：因子暴露摘要 M-T1-R4（方向原文 负向）",
+      "superseded_by": "research_report_evening.html 表A：晚间因子修订表（neutral；观察期限 2Q）",
+      "resolved_field": "direction: negative -> neutral"
+    }
+  ],
+  "extraction_scope": {
+    "source_documents": [
+      "research_report_morning.pdf",
+      "research_report_evening.html",
+      "company_industry_dictionary.xlsx",
+      "factor_schema.json"
+    ],
+    "included_sections": [
+      "research_report_morning.pdf 一、核心观点与主体范围 / 二、表1：因子暴露摘要 / 三、风险提示",
+      "research_report_evening.html 一、更新后的核心观点 / 表A：晚间因子修订表 / 三、风险提示"
+    ],
+    "excluded_sections": [
+      "research_report_morning.pdf 附录页（说明性与免责类内容，不属于风险因素，未抽取）",
+      "research_report_evening.html footer 页脚区块（平台页脚与免责类内容，未抽取）",
+      "research_report_evening.html 相关阅读（泛化提示，未抽取）",
+      "research_report_evening.html aside「早间摘要摘录」（历史口径引述，未作为独立证据）"
+    ],
+    "normalization": {
+      "direction_map": {
+        "正向": "positive",
+        "负向": "negative",
+        "中性": "neutral"
+      },
+      "company_and_sector_source": "company_industry_dictionary.xlsx",
+      "factor_id_name_direction_horizon_source": "factor_schema.json"
+    },
+    "note": "离线字段整理结果；范围仅限上述资料与口径文件。"
+  }
+}

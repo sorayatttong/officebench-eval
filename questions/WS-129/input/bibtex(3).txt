@@ -1,0 +1,6 @@
+@inproceedings{bae2023earlyexit,
+  title={Fast and Robust Early-Exiting Framework for Autoregressive Language Models with Randomness},
+  author={Bae, Seunghoon and others},
+  booktitle={EMNLP},
+  year={2023}
+}

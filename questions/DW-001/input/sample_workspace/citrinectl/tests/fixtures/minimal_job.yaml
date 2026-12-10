@@ -1,0 +1,9 @@
+job_id: minimal_job
+target:
+  path: examples/data/sample-items.txt
+checks:
+  - name: required-title
+    severity: error
+  - name: owner-field
+    severity: warning
+owner: null

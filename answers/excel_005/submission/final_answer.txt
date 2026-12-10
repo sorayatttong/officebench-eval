@@ -1,0 +1,4 @@
+Note: 1
+North: actual 93 vs target 95
+East: actual 83 vs target 88
+Why: North is not the only region below target because East is also below target.

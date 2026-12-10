@@ -1,0 +1,493 @@
+{
+  "as_of_date": "2026-03-31",
+  "portfolio_id": "PF-晨星稳健-01",
+  "sector_codebook": {
+    "CASH": {
+      "aliases": [
+        "现金",
+        "银行存款",
+        "结算备付金"
+      ],
+      "canonical_name": "现金"
+    },
+    "CASH_MGMT": {
+      "aliases": [
+        "现金管理",
+        "货币ETF",
+        "货币基金"
+      ],
+      "canonical_name": "现金管理基金"
+    },
+    "CITY_BOND": {
+      "aliases": [
+        "城投债",
+        "地方融资平台债"
+      ],
+      "canonical_name": "城投债"
+    },
+    "CONSUMER": {
+      "aliases": [
+        "可选消费",
+        "消费",
+        "消费服务"
+      ],
+      "canonical_name": "可选消费"
+    },
+    "CONVERTIBLE": {
+      "aliases": [
+        "可转债",
+        "交易所债券"
+      ],
+      "canonical_name": "可转债"
+    },
+    "CREDIT_BOND": {
+      "aliases": [
+        "信用债",
+        "公司债",
+        "企业债"
+      ],
+      "canonical_name": "信用债"
+    },
+    "ENERGY": {
+      "aliases": [
+        "能源",
+        "油气",
+        "传统能源"
+      ],
+      "canonical_name": "能源"
+    },
+    "FIN_BANK": {
+      "aliases": [
+        "银行",
+        "商业银行"
+      ],
+      "canonical_name": "银行"
+    },
+    "FIN_NB": {
+      "aliases": [
+        "非银金融",
+        "证券",
+        "金融服务"
+      ],
+      "canonical_name": "非银金融"
+    },
+    "HEALTH": {
+      "aliases": [
+        "医疗服务",
+        "医药生物",
+        "医疗健康"
+      ],
+      "canonical_name": "医疗健康"
+    },
+    "HK_FUND": {
+      "aliases": [
+        "港股基金",
+        "LOF基金",
+        "QDII主题"
+      ],
+      "canonical_name": "港股基金"
+    },
+    "MAT_BASIC": {
+      "aliases": [
+        "材料",
+        "基础材料",
+        "原材料"
+      ],
+      "canonical_name": "基础材料"
+    },
+    "MFG_ADV": {
+      "aliases": [
+        "制造业",
+        "装备制造",
+        "高端制造"
+      ],
+      "canonical_name": "高端制造"
+    },
+    "RATE_BOND": {
+      "aliases": [
+        "利率债",
+        "政策性金融债"
+      ],
+      "canonical_name": "利率债"
+    },
+    "TECH_SEMI": {
+      "aliases": [
+        "半导体",
+        "芯片",
+        "信息技术-硬件"
+      ],
+      "canonical_name": "半导体与硬件"
+    },
+    "TECH_SOFT": {
+      "aliases": [
+        "软件服务",
+        "云服务",
+        "信息技术-软件"
+      ],
+      "canonical_name": "软件与云服务"
+    }
+  },
+  "securities": [
+    {
+      "asset_type": "EQUITY_A",
+      "asset_type_display": "股票",
+      "benchmark_weight_pct": 0.6161,
+      "risk_bucket": "权益-核心",
+      "sector_alias_in_source": "高端制造",
+      "sector_code": "MFG_ADV",
+      "sector_limit_eligible": true,
+      "security_name": "华北机电A",
+      "single_name_limit_eligible": true,
+      "symbol": "600118.SH"
+    },
+    {
+      "asset_type": "EQUITY_A",
+      "asset_type_display": "股票",
+      "benchmark_weight_pct": 4.0,
+      "risk_bucket": "权益-周期",
+      "sector_alias_in_source": "材料",
+      "sector_code": "MAT_BASIC",
+      "sector_limit_eligible": true,
+      "security_name": "南方新材",
+      "single_name_limit_eligible": true,
+      "symbol": "000731.SZ"
+    },
+    {
+      "asset_type": "EQUITY_A",
+      "asset_type_display": "股票",
+      "benchmark_weight_pct": 2.6,
+      "risk_bucket": "权益-周期",
+      "sector_alias_in_source": "原材料",
+      "sector_code": "MAT_BASIC",
+      "sector_limit_eligible": true,
+      "security_name": "西江材料",
+      "single_name_limit_eligible": true,
+      "symbol": "002771.SZ"
+    },
+    {
+      "asset_type": "EQUITY_STAR",
+      "asset_type_display": "股票",
+      "benchmark_weight_pct": 3.5,
+      "risk_bucket": "权益-成长",
+      "sector_alias_in_source": "半导体",
+      "sector_code": "TECH_SEMI",
+      "sector_limit_eligible": true,
+      "security_name": "星河芯片",
+      "single_name_limit_eligible": true,
+      "symbol": "688519.SH"
+    },
+    {
+      "asset_type": "EQUITY_STAR",
+      "asset_type_display": "股票",
+      "benchmark_weight_pct": 2.4,
+      "risk_bucket": "权益-成长",
+      "sector_alias_in_source": "信息技术-硬件",
+      "sector_code": "TECH_SEMI",
+      "sector_limit_eligible": true,
+      "security_name": "海通设备",
+      "single_name_limit_eligible": true,
+      "symbol": "688260.SH"
+    },
+    {
+      "asset_type": "FUND_ETF",
+      "asset_type_display": "基金",
+      "benchmark_weight_pct": 6.0284,
+      "risk_bucket": "基金-权益",
+      "sector_alias_in_source": "信息技术",
+      "sector_code": "TECH_SOFT",
+      "sector_limit_eligible": false,
+      "security_name": "亚太科技ETF",
+      "single_name_limit_eligible": true,
+      "symbol": "513880.SH"
+    },
+    {
+      "asset_type": "BOND_CREDIT",
+      "asset_type_display": "债券",
+      "benchmark_weight_pct": 18.0,
+      "risk_bucket": "固收-信用",
+      "sector_alias_in_source": "信用债",
+      "sector_code": "CREDIT_BOND",
+      "sector_limit_eligible": false,
+      "security_name": "26华东高债01",
+      "single_name_limit_eligible": false,
+      "symbol": "110091.IB"
+    },
+    {
+      "asset_type": "BOND_CREDIT",
+      "asset_type_display": "债券",
+      "benchmark_weight_pct": 9.0,
+      "risk_bucket": "固收-信用",
+      "sector_alias_in_source": "城投债",
+      "sector_code": "CITY_BOND",
+      "sector_limit_eligible": false,
+      "security_name": "24城投债02",
+      "single_name_limit_eligible": false,
+      "symbol": "123456.IB"
+    },
+    {
+      "asset_type": "EQUITY_HK",
+      "asset_type_display": "股票",
+      "benchmark_weight_pct": 2.8,
+      "risk_bucket": "权益-港股",
+      "sector_alias_in_source": "能源",
+      "sector_code": "ENERGY",
+      "sector_limit_eligible": true,
+      "security_name": "海岬能源H",
+      "single_name_limit_eligible": true,
+      "symbol": "HK0988"
+    },
+    {
+      "asset_type": "EQUITY_HK",
+      "asset_type_display": "股票",
+      "benchmark_weight_pct": 1.9,
+      "risk_bucket": "权益-港股",
+      "sector_alias_in_source": "油气",
+      "sector_code": "ENERGY",
+      "sector_limit_eligible": true,
+      "security_name": "东海能源",
+      "single_name_limit_eligible": true,
+      "symbol": "00883.HK"
+    },
+    {
+      "asset_type": "EQUITY_US",
+      "asset_type_display": "股票",
+      "benchmark_weight_pct": 4.6,
+      "risk_bucket": "权益-海外",
+      "sector_alias_in_source": "软件服务",
+      "sector_code": "TECH_SOFT",
+      "sector_limit_eligible": true,
+      "security_name": "Orion Cloud Inc.",
+      "single_name_limit_eligible": true,
+      "symbol": "USQ123"
+    },
+    {
+      "asset_type": "EQUITY_US",
+      "asset_type_display": "股票",
+      "benchmark_weight_pct": 2.1,
+      "risk_bucket": "权益-海外",
+      "sector_alias_in_source": "云服务",
+      "sector_code": "TECH_SOFT",
+      "sector_limit_eligible": true,
+      "security_name": "Northstar Software",
+      "single_name_limit_eligible": true,
+      "symbol": "USM456"
+    },
+    {
+      "asset_type": "EQUITY_CHINEXT",
+      "asset_type_display": "股票",
+      "benchmark_weight_pct": 2.2,
+      "risk_bucket": "权益-成长",
+      "sector_alias_in_source": "医疗服务",
+      "sector_code": "HEALTH",
+      "sector_limit_eligible": true,
+      "security_name": "东岭医疗",
+      "single_name_limit_eligible": true,
+      "symbol": "300882.SZ"
+    },
+    {
+      "asset_type": "EQUITY_A",
+      "asset_type_display": "股票",
+      "benchmark_weight_pct": 2.6571,
+      "risk_bucket": "权益-核心",
+      "sector_alias_in_source": "医药生物",
+      "sector_code": "HEALTH",
+      "sector_limit_eligible": true,
+      "security_name": "瑞康医药",
+      "single_name_limit_eligible": true,
+      "symbol": "600276.SH"
+    },
+    {
+      "asset_type": "FUND_ETF",
+      "asset_type_display": "基金",
+      "benchmark_weight_pct": 3.0,
+      "risk_bucket": "基金-权益",
+      "sector_alias_in_source": "可选消费",
+      "sector_code": "CONSUMER",
+      "sector_limit_eligible": false,
+      "security_name": "消费ETF",
+      "single_name_limit_eligible": true,
+      "symbol": "159926.SZ"
+    },
+    {
+      "asset_type": "EQUITY_A",
+      "asset_type_display": "股票",
+      "benchmark_weight_pct": 5.0,
+      "risk_bucket": "权益-金融",
+      "sector_alias_in_source": "非银金融",
+      "sector_code": "FIN_NB",
+      "sector_limit_eligible": true,
+      "security_name": "长江证券A",
+      "single_name_limit_eligible": true,
+      "symbol": "601377.SH"
+    },
+    {
+      "asset_type": "EQUITY_A",
+      "asset_type_display": "股票",
+      "benchmark_weight_pct": 2.7,
+      "risk_bucket": "权益-金融",
+      "sector_alias_in_source": "证券",
+      "sector_code": "FIN_NB",
+      "sector_limit_eligible": true,
+      "security_name": "华东券商",
+      "single_name_limit_eligible": true,
+      "symbol": "600958.SH"
+    },
+    {
+      "asset_type": "EQUITY_A",
+      "asset_type_display": "股票",
+      "benchmark_weight_pct": 6.8942,
+      "risk_bucket": "权益-消费",
+      "sector_alias_in_source": "消费",
+      "sector_code": "CONSUMER",
+      "sector_limit_eligible": true,
+      "security_name": "川府消费",
+      "single_name_limit_eligible": true,
+      "symbol": "000858.SZ"
+    },
+    {
+      "asset_type": "EQUITY_A",
+      "asset_type_display": "股票",
+      "benchmark_weight_pct": 3.9551,
+      "risk_bucket": "权益-消费",
+      "sector_alias_in_source": "消费服务",
+      "sector_code": "CONSUMER",
+      "sector_limit_eligible": true,
+      "security_name": "南岭食品",
+      "single_name_limit_eligible": true,
+      "symbol": "603288.SH"
+    },
+    {
+      "asset_type": "FUND_MONEY_ETF",
+      "asset_type_display": "基金",
+      "benchmark_weight_pct": 2.0,
+      "risk_bucket": "基金-现金管理",
+      "sector_alias_in_source": "现金管理",
+      "sector_code": "CASH_MGMT",
+      "sector_limit_eligible": false,
+      "security_name": "银华货币ETF",
+      "single_name_limit_eligible": true,
+      "symbol": "511880.SH"
+    },
+    {
+      "asset_type": "FUND_LOF",
+      "asset_type_display": "基金",
+      "benchmark_weight_pct": 1.5,
+      "risk_bucket": "基金-权益",
+      "sector_alias_in_source": "港股基金",
+      "sector_code": "HK_FUND",
+      "sector_limit_eligible": false,
+      "security_name": "港股通基金",
+      "single_name_limit_eligible": true,
+      "symbol": "501018.SH"
+    },
+    {
+      "asset_type": "BOND_RATE",
+      "asset_type_display": "债券",
+      "benchmark_weight_pct": 6.5,
+      "risk_bucket": "固收-利率",
+      "sector_alias_in_source": "利率债",
+      "sector_code": "RATE_BOND",
+      "sector_limit_eligible": false,
+      "security_name": "26国开债07",
+      "single_name_limit_eligible": false,
+      "symbol": "019876.IB"
+    },
+    {
+      "asset_type": "BOND_CONVERTIBLE",
+      "asset_type_display": "债券",
+      "benchmark_weight_pct": 3.2,
+      "risk_bucket": "固收-转债",
+      "sector_alias_in_source": "可转债",
+      "sector_code": "CONVERTIBLE",
+      "sector_limit_eligible": false,
+      "security_name": "海湾转债",
+      "single_name_limit_eligible": false,
+      "symbol": "113009.SH"
+    },
+    {
+      "asset_type": "EQUITY_CHINEXT",
+      "asset_type_display": "股票",
+      "benchmark_weight_pct": 2.9,
+      "risk_bucket": "权益-成长",
+      "sector_alias_in_source": "信息技术-软件",
+      "sector_code": "TECH_SOFT",
+      "sector_limit_eligible": true,
+      "security_name": "云创软件",
+      "single_name_limit_eligible": true,
+      "symbol": "301001.SZ"
+    },
+    {
+      "asset_type": "EQUITY_STAR",
+      "asset_type_display": "股票",
+      "benchmark_weight_pct": 2.0,
+      "risk_bucket": "权益-成长",
+      "sector_alias_in_source": "芯片",
+      "sector_code": "TECH_SEMI",
+      "sector_limit_eligible": true,
+      "security_name": "启明硬件",
+      "single_name_limit_eligible": true,
+      "symbol": "688888.SH"
+    },
+    {
+      "asset_type": "EQUITY_A",
+      "asset_type_display": "股票",
+      "benchmark_weight_pct": 3.4,
+      "risk_bucket": "权益-金融",
+      "sector_alias_in_source": "银行",
+      "sector_code": "FIN_BANK",
+      "sector_limit_eligible": true,
+      "security_name": "平安银行A",
+      "single_name_limit_eligible": true,
+      "symbol": "000001.SZ"
+    },
+    {
+      "asset_type": "EQUITY_BJ",
+      "asset_type_display": "股票",
+      "benchmark_weight_pct": 1.6,
+      "risk_bucket": "权益-北交所",
+      "sector_alias_in_source": "装备制造",
+      "sector_code": "MFG_ADV",
+      "sector_limit_eligible": true,
+      "security_name": "北交制造",
+      "single_name_limit_eligible": true,
+      "symbol": "830001.BJ"
+    },
+    {
+      "asset_type": "CASH",
+      "asset_type_display": "现金",
+      "benchmark_weight_pct": 8.0,
+      "risk_bucket": "现金",
+      "sector_alias_in_source": "现金",
+      "sector_code": "CASH",
+      "sector_limit_eligible": false,
+      "security_name": "人民币现金",
+      "single_name_limit_eligible": false,
+      "symbol": "CASH-CNY"
+    },
+    {
+      "asset_type": "CASH",
+      "asset_type_display": "现金",
+      "benchmark_weight_pct": 0.8,
+      "risk_bucket": "现金",
+      "sector_alias_in_source": "现金",
+      "sector_code": "CASH",
+      "sector_limit_eligible": false,
+      "security_name": "美元现金",
+      "single_name_limit_eligible": false,
+      "symbol": "CASH-USD"
+    },
+    {
+      "asset_type": "CASH",
+      "asset_type_display": "现金",
+      "benchmark_weight_pct": 0.5,
+      "risk_bucket": "现金",
+      "sector_alias_in_source": "现金",
+      "sector_code": "CASH",
+      "sector_limit_eligible": false,
+      "security_name": "港币现金",
+      "single_name_limit_eligible": false,
+      "symbol": "CASH-HKD"
+    }
+  ],
+  "source_batch": "SECMASTER-202603-Q1"
+}

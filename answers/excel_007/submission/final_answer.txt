@@ -1,0 +1,3 @@
+Request ID: CR-1184
+Condition: shipment goes out after Apr 18
+Final approved credit: $6,950

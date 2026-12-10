@@ -1,0 +1,86 @@
+{
+  "account_currency": "USDT",
+  "bar_time_zone": "UTC",
+  "costs": {
+    "commission_rate": 0.0007,
+    "fee_currency": "quote",
+    "slippage_rate": 0.0005
+  },
+  "daily_snapshot_cutoff": "23:59:59Z",
+  "execution_model": {
+    "entry_fill_price": "next_bar_open_plus_slippage_or_order_fill_price",
+    "exit_signal_fill_price": "next_bar_open_minus_slippage_or_order_fill_price",
+    "force_exit_at_end": true,
+    "force_exit_price_basis": "last_available_bar_close",
+    "force_exit_time": "2026-03-20T23:00:00Z",
+    "same_bar_priority": [
+      "manual_exit",
+      "stop_loss",
+      "take_profit",
+      "reverse_exit",
+      "new_entry"
+    ],
+    "stop_loss_check": "bar_low_before_high",
+    "take_profit_check": "bar_high_after_low"
+  },
+  "loss_streak_pause": {
+    "enabled": true,
+    "exits_still_allowed": true,
+    "pause_new_entries_for_bars": 6,
+    "trigger_after_closed_losses": 3
+  },
+  "max_concurrent_positions": 3,
+  "precision": {
+    "BNBUSDT": {
+      "min_notional": 20.0,
+      "price_tick": 0.01,
+      "qty_step": 0.01
+    },
+    "BTCUSDT": {
+      "min_notional": 25.0,
+      "price_tick": 0.1,
+      "qty_step": 0.001
+    },
+    "ETHUSDT": {
+      "min_notional": 25.0,
+      "price_tick": 0.01,
+      "qty_step": 0.01
+    },
+    "SOLUSDT": {
+      "min_notional": 20.0,
+      "price_tick": 0.001,
+      "qty_step": 0.1
+    },
+    "XRPUSDT": {
+      "min_notional": 15.0,
+      "price_tick": 0.0001,
+      "qty_step": 1.0
+    }
+  },
+  "risk_rules": {
+    "mean_revert": {
+      "stop_loss_pct": -0.024,
+      "take_profit_pct": 0.036,
+      "trail_after_profit_pct": null,
+      "trail_distance_pct": null
+    },
+    "mom_breakout": {
+      "stop_loss_pct": -0.031,
+      "take_profit_pct": 0.052,
+      "trail_after_profit_pct": 0.038,
+      "trail_distance_pct": 0.018
+    },
+    "risk_cut": {
+      "manual_exit_allowed": true,
+      "reverse_signal_policy": "exit_only_then_recheck_next_bar"
+    }
+  },
+  "run_id": "BT-AUDIT-26Q1-X7",
+  "symbols": [
+    "BTCUSDT",
+    "ETHUSDT",
+    "SOLUSDT",
+    "BNBUSDT",
+    "XRPUSDT"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "as_of_trade_date": "2026-06-18",
+  "market_scope": {
+    "classification_scope": {
+      "concept_group_codes": [
+        "CNCPT_0918"
+      ],
+      "industry_leaf_group_codes": [
+        "CNIND_4202",
+        "CNIND_3303",
+        "CNIND_2101"
+      ],
+      "leaf_only": true,
+      "scope_match_policy": "industry_leaf_or_concept_group"
+    },
+    "exclude_risk_warning": true,
+    "include_markets": [
+      "SH",
+      "SZ",
+      "BJ"
+    ],
+    "market": "CN_A",
+    "plate_code": "CNPLT_300004",
+    "plate_name": "沪深京A股-主板/创业板静态池"
+  },
+  "pagination": {
+    "expected_pages": [
+      1,
+      2
+    ],
+    "ignore_pages_not_in_expected": true,
+    "page_size": 50
+  },
+  "request_id": "SR-20260618-CN-04",
+  "requested_fields": [
+    "SECURITY_CODE",
+    "SECURITY_NAME_ABBR",
+    "CHANGE_RATE",
+    "VOLUME_RATIO",
+    "PE_TTM",
+    "TOTAL_MARKET_CAP",
+    "TURNOVER_RATE",
+    "VENDOR_INDUSTRY_NAME",
+    "MAX_TRADE_DATE"
+  ],
+  "typed_filters": [
+    {
+      "display_name": "涨跌幅",
+      "field_name": "CHANGE_RATE",
+      "filter_type": "base",
+      "inclusive": true,
+      "max": 7.0,
+      "min": 3.0,
+      "unit": "percent_points"
+    },
+    {
+      "display_name": "量比",
+      "field_name": "VOLUME_RATIO",
+      "filter_type": "base",
+      "inclusive": true,
+      "max": null,
+      "min": 1.5,
+      "unit": "ratio"
+    },
+    {
+      "display_name": "市盈率TTM",
+      "field_name": "PE_TTM",
+      "filter_type": "financial",
+      "inclusive": false,
+      "max": 200.0,
+      "min": 0.0,
+      "unit": "ratio"
+    }
+  ]
+}

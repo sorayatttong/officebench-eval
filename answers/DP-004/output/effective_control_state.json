@@ -1,0 +1,1291 @@
+{
+  "metadata": {
+    "case_id": "PROC-CC-036-EFFECTIVE-CONTROL-STATE-2026-08-20",
+    "as_of_date": "2026-08-20",
+    "target_site": "华南冷链库",
+    "target_role": "夜班QA复核员",
+    "source_root": "/workspace/work/input",
+    "output_path": "output/effective_control_state.json",
+    "register_index": "input/register/document_register.csv",
+    "authority_order": [
+      "regulatory_notice",
+      "incident_triggered_control",
+      "signed_site_appendix",
+      "training_gate",
+      "base_sop",
+      "faq"
+    ],
+    "excluded_statuses": [
+      "archived",
+      "unsigned_draft",
+      "superseded_notice",
+      "future_training",
+      "faq_only"
+    ],
+    "source_docs_used": [
+      {
+        "doc_path": "controlled/base_PROC-CC-036_rev3.md",
+        "status": "current",
+        "effective_date": "2026-04-01",
+        "authority_level": "base_sop",
+        "used_for": "C1-C4 基础步骤、责任分工、培训与归档要求"
+      },
+      {
+        "doc_path": "site/signed_site_appendix_SC-2026-07.md",
+        "status": "signed_active",
+        "effective_date": "2026-07-01",
+        "authority_level": "signed_site_appendix",
+        "used_for": "华南冷链库双签接收、夜班复核权限收紧、交接记录绑定"
+      },
+      {
+        "doc_path": "notices/regulatory_notice_RC-2026-22.md",
+        "status": "active_notice",
+        "effective_date": "2026-08-05",
+        "authority_level": "regulatory_notice",
+        "used_for": "12 分钟断点阈值、双批准门禁、540 天追溯包"
+      },
+      {
+        "doc_path": "notices/regulatory_notice_RC-2026-22A.md",
+        "status": "active_notice",
+        "effective_date": "2026-08-01(追溯生效)",
+        "authority_level": "regulatory_notice",
+        "used_for": "7 天重复断点 H2 升级、历史事件重分类"
+      },
+      {
+        "doc_path": "notices/regulatory_notice_RC-2026-23.md",
+        "status": "active_notice",
+        "effective_date": "2026-08-18",
+        "authority_level": "regulatory_notice",
+        "used_for": "10 分钟阈值与角色培训前置(目标角色 pending)"
+      },
+      {
+        "doc_path": "notices/regulatory_notice_RC-2026-17.md",
+        "status": "superseded_notice",
+        "effective_date": "2026-07-10",
+        "authority_level": "regulatory_notice",
+        "used_for": "仅用于冲突与失效追溯(20 分钟/单主管/365 天)"
+      },
+      {
+        "doc_path": "training/training_release_matrix.csv",
+        "status": "current",
+        "effective_date": null,
+        "authority_level": "training_gate",
+        "used_for": "TR-036-NQ / TR-036-H2 / TR-036-NQ-23 / TR-036-WH-23 的释放状态判定"
+      },
+      {
+        "doc_path": "incidents/incident_digest_august.csv",
+        "status": "current",
+        "effective_date": null,
+        "authority_level": "incident_triggered_control",
+        "used_for": "INC-C2.3 触发规则、追溯重分类对象(IR-036-001/002)"
+      },
+      {
+        "doc_path": "faq/FAQ_PROC-CC-036.md",
+        "status": "clarification_only",
+        "effective_date": null,
+        "authority_level": "faq",
+        "used_for": "仅解释格式/历史示例，用于确认 FAQ 不覆盖硬性阈值"
+      },
+      {
+        "doc_path": "appendix/appendix_A_role_matrix.csv",
+        "status": "current",
+        "effective_date": null,
+        "authority_level": "signed_site_appendix",
+        "used_for": "APP-A 角色权限绑定"
+      },
+      {
+        "doc_path": "appendix/appendix_B_hold_codes.csv",
+        "status": "current",
+        "effective_date": null,
+        "authority_level": "signed_site_appendix",
+        "used_for": "APP-B 状态代码绑定"
+      },
+      {
+        "doc_path": "appendix/appendix_C_record_retention.csv",
+        "status": "current",
+        "effective_date": null,
+        "authority_level": "signed_site_appendix",
+        "used_for": "APP-C 保留期绑定"
+      },
+      {
+        "doc_path": "register/document_register.csv",
+        "status": "current",
+        "effective_date": null,
+        "authority_level": "index",
+        "used_for": "状态/生效日期索引；识别未随包提供的登记条目"
+      },
+      {
+        "doc_path": "archive/base_PROC-CC-036_rev2_archived.md",
+        "status": "archived",
+        "effective_date": "2025-11-01",
+        "authority_level": "archived",
+        "used_for": "失效追溯(180 天保留/45 分钟阈值/单主管放行)"
+      },
+      {
+        "doc_path": "archive/base_PROC-CC-036_rev1_archived.md",
+        "status": "archived",
+        "effective_date": "2024-09-15",
+        "authority_level": "archived",
+        "used_for": "失效追溯(60 分钟阈值/90 天保留)"
+      },
+      {
+        "doc_path": "draft/unsigned_site_appendix_SC-2026-08.md",
+        "status": "unsigned_draft",
+        "effective_date": null,
+        "authority_level": "none",
+        "used_for": "未签署草案的排除与冲突登记"
+      }
+    ],
+    "source_docs_not_used": [
+      {
+        "doc_path": "misc/README_package_note.txt",
+        "reason": "包说明文件，明确声明不是业务规则来源"
+      }
+    ],
+    "register_entries_without_payload": {
+      "count": 35,
+      "reason": "register/document_register.csv 登记了本包未提供的文件(其它流程族、其它站点附录、其它团队培训矩阵、多个 draft/archive 变体)。未在其 payload 缺失的情况下推断其内容或生效状态。",
+      "examples": [
+        "controlled/base_PROC-CC-035_rev1.md",
+        "site/signed_site_appendix_NW-2026-03.md",
+        "training/training_release_matrix_other_products.csv",
+        "draft/unsigned_addendum_SC-2026-10.md",
+        "archive/regulatory_notice_RC-2026-09_archived.md"
+      ]
+    },
+    "date_provenance_note": "appendix_A/B/C、incident_digest_august.csv 与 training_release_matrix.csv 未在 register 中登记、正文也未声明生效日期，故 effective_date 记为 null，只按内容与角色/站点属性使用；所有进入 effective_steps 的通知步骤均以文件正文声明的生效/追溯生效日期为准。",
+    "evaluation_basis": "以各文件自身正文的生效日期/状态/适用范围为准，register 仅作状态索引；不按文件名或最新日期取用规则。"
+  },
+  "control_states": [
+    {
+      "control_id": "CC-036-C1",
+      "title": "到货温控接收",
+      "effective_steps": [
+        {
+          "step_id": "BASE-C1.1",
+          "text": "接收前核对预约号、采购批号、运输温区和设备编号。",
+          "source_doc": "controlled/base_PROC-CC-036_rev3.md",
+          "authority_level": "base_sop",
+          "applies_to": {
+            "site": "全国冷链仓(含华南冷链库)",
+            "roles": [
+              "仓储收货员",
+              "夜班QA复核员"
+            ]
+          },
+          "training_gate": {
+            "training_id": null,
+            "required": false,
+            "satisfied_as_of": true,
+            "status": "not_required",
+            "note": "无角色级培训编号要求；按 BG-TRAIN-1 的岗位培训执行。"
+          }
+        },
+        {
+          "step_id": "SITE-C1.2",
+          "text": "华南冷链库夜班到货必须由仓储收货员和夜班QA复核员双签接收，替代 BASE-C1.2。",
+          "source_doc": "site/signed_site_appendix_SC-2026-07.md",
+          "authority_level": "signed_site_appendix",
+          "applies_to": {
+            "site": "华南冷链库",
+            "roles": [
+              "仓储收货员",
+              "夜班QA复核员"
+            ],
+            "shift": "夜班",
+            "scope_note": "仅华南冷链库夜班接收场景(18:00-08:00)；签署有效，2026-07-01 起。"
+          },
+          "training_gate": {
+            "training_id": "TR-036-NQ",
+            "required": false,
+            "satisfied_as_of": true,
+            "status": "released",
+            "note": "双签中的 QA 侧签名依据 TR-036-NQ(2026-08-12 released) 的记录完整性复核权限。",
+            "additional_evidence": [
+              {
+                "training_id": "TR-036-NQ",
+                "release_date": "2026-08-12",
+                "completion_status": "released"
+              }
+            ]
+          },
+          "supersedes": [
+            "BASE-C1.2"
+          ]
+        }
+      ],
+      "active_warnings": [
+        {
+          "warning_id": "WARN-C1-BASE",
+          "text": "单人接收不适用于已签署双签站点。",
+          "source_doc": "controlled/base_PROC-CC-036_rev3.md",
+          "authority_level": "base_sop",
+          "applies_to": "华南冷链库(已签署 SC-2026-07)"
+        },
+        {
+          "warning_id": "WARN-C1-SITE",
+          "text": "双签要求只在华南冷链库夜班接收场景生效。",
+          "source_doc": "site/signed_site_appendix_SC-2026-07.md",
+          "authority_level": "signed_site_appendix",
+          "applies_to": "华南冷链库夜班"
+        }
+      ],
+      "bound_appendices": [
+        "APP-A"
+      ],
+      "inactive_refs": [
+        "BASE-C1.2",
+        "DRAFT-C1.4",
+        "FAQ-C1.3",
+        "LEGACY-rev1-C1"
+      ],
+      "source_doc": "controlled/base_PROC-CC-036_rev3.md",
+      "authority_level": "base_sop",
+      "site_scope": "华南冷链库",
+      "role_scope": [
+        "夜班QA复核员",
+        "仓储收货员"
+      ],
+      "control_note": "C1 的当前口径由签署附录 SC-2026-07 收紧为夜班双签；未签署草案 DRAFT-C1.4 不生效。"
+    },
+    {
+      "control_id": "CC-036-C2",
+      "title": "温控断点与隔离判定",
+      "effective_steps": [
+        {
+          "step_id": "BASE-C2.2",
+          "text": "QA 可按 H1/H2/H3 等级记录偏差。",
+          "source_doc": "controlled/base_PROC-CC-036_rev3.md",
+          "authority_level": "base_sop",
+          "applies_to": {
+            "site": "华南冷链库",
+            "roles": [
+              "夜班QA复核员"
+            ]
+          },
+          "training_gate": {
+            "training_id": "TR-036-NQ",
+            "required": true,
+            "satisfied_as_of": true,
+            "status": "released",
+            "note": "TR-036-NQ 于 2026-08-12 释放，覆盖 H1 复核意见登记；H2/H3 需 TR-036-H2(2026-09-01, future_training)，as_of 未释放。",
+            "additional_evidence": [
+              {
+                "training_id": "TR-036-H2",
+                "release_date": "2026-09-01",
+                "completion_status": "future_training",
+                "satisfied_as_of": false
+              }
+            ]
+          }
+        },
+        {
+          "step_id": "NOTICE22-C2.1",
+          "text": "任一温度记录断点超过 12 分钟或探头低于 2°C/高于 8°C 时，批次立即转入 QA 隔离。",
+          "source_doc": "notices/regulatory_notice_RC-2026-22.md",
+          "authority_level": "regulatory_notice",
+          "applies_to": {
+            "site": "全国冷链仓(含华南冷链库)",
+            "roles": [
+              "夜班QA复核员",
+              "仓储收货员",
+              "QA负责人"
+            ],
+            "scope_note": "RC-2026-22 生效日 2026-08-05，早于 as_of_date，对目标角色直接生效。"
+          },
+          "training_gate": {
+            "training_id": null,
+            "required": false,
+            "satisfied_as_of": true,
+            "status": "not_required",
+            "note": "RC-2026-22 未设角色级培训编号(无 TR-036-*-22 行)；不阻断目标角色执行。"
+          },
+          "effective_from": "2026-08-05",
+          "supersedes": [
+            "BASE-C2.1",
+            "NOTICE17-C2.1"
+          ]
+        },
+        {
+          "step_id": "NOTICE22A-C2.4",
+          "text": "自 2026-08-01 起，同一站点同一承运商 7 天内重复温控断点立即升级为 H2，覆盖原 INC-C2.3 的 14 天口径。",
+          "source_doc": "notices/regulatory_notice_RC-2026-22A.md",
+          "authority_level": "regulatory_notice",
+          "applies_to": {
+            "site": "华南冷链库",
+            "roles": [
+              "夜班QA复核员",
+              "QA负责人"
+            ],
+            "scope_note": "仅华南冷链库；追溯生效 2026-08-01(颁发 2026-08-19)。"
+          },
+          "training_gate": {
+            "training_id": null,
+            "required": false,
+            "satisfied_as_of": true,
+            "status": "not_required",
+            "note": "通知明示追溯生效不依赖培训完成，已签署即生效，不设培训门禁。"
+          },
+          "effective_from": "2026-08-01",
+          "bound_incident_rule": "RPT-CARRIER-14D",
+          "supersedes": [
+            "INC-C2.3"
+          ]
+        }
+      ],
+      "active_warnings": [
+        {
+          "warning_id": "WARN-C2-NOTICE22",
+          "text": "不得沿用 20 分钟或 30 分钟断点。",
+          "source_doc": "notices/regulatory_notice_RC-2026-22.md",
+          "authority_level": "regulatory_notice",
+          "applies_to": "全国冷链仓(含华南冷链库)"
+        },
+        {
+          "warning_id": "WARN-C2-RETRO22A",
+          "text": "追溯生效自 2026-08-01；2026-08-01 至颁发日之间发生的事件需按本附件重新分类。",
+          "source_doc": "notices/regulatory_notice_RC-2026-22A.md",
+          "authority_level": "regulatory_notice",
+          "applies_to": "华南冷链库 2026-08-01 至 2026-08-19 的同站点同承运商断点对"
+        }
+      ],
+      "bound_appendices": [
+        "APP-B"
+      ],
+      "inactive_refs": [
+        "BASE-C2.1",
+        "NOTICE17-C2.1",
+        "INC-C2.3",
+        "NOTICE23-C2.1",
+        "FAQ-C2.4",
+        "LEGACY-C2",
+        "LEGACY-rev1-C2"
+      ],
+      "source_doc": "notices/regulatory_notice_RC-2026-22.md",
+      "authority_level": "regulatory_notice",
+      "site_scope": "华南冷链库",
+      "role_scope": [
+        "夜班QA复核员",
+        "仓储收货员",
+        "QA负责人"
+      ],
+      "control_note": "目标角色当前隔离阈值为 12 分钟(RC-2026-22)；RC-2026-23 的 10 分钟因 TR-036-NQ-23 未释放而对目标角色 pending。"
+    },
+    {
+      "control_id": "CC-036-C3",
+      "title": "复核权限与放行门禁",
+      "effective_steps": [
+        {
+          "step_id": "BASE-C3.1",
+          "text": "夜班 QA 复核员可以登记记录完整性复核。",
+          "source_doc": "controlled/base_PROC-CC-036_rev3.md",
+          "authority_level": "base_sop",
+          "applies_to": {
+            "site": "华南冷链库",
+            "roles": [
+              "夜班QA复核员"
+            ]
+          },
+          "training_gate": {
+            "training_id": "TR-036-NQ",
+            "required": true,
+            "satisfied_as_of": true,
+            "status": "released",
+            "note": "TR-036-NQ(2026-08-12) 权限文本: 可登记 H1 复核意见。",
+            "additional_evidence": [
+              {
+                "training_id": "TR-036-NQ",
+                "release_date": "2026-08-12",
+                "completion_status": "released",
+                "effective_permission": "可登记H1复核意见"
+              }
+            ]
+          }
+        },
+        {
+          "step_id": "SITE-C3.1",
+          "text": "夜班QA复核员可完成记录完整性复核，但不得单独解除 QA 隔离。",
+          "source_doc": "site/signed_site_appendix_SC-2026-07.md",
+          "authority_level": "signed_site_appendix",
+          "applies_to": {
+            "site": "华南冷链库",
+            "roles": [
+              "夜班QA复核员"
+            ],
+            "scope_note": "华南冷链库本地化收紧，2026-07-01 起。"
+          },
+          "training_gate": {
+            "training_id": "TR-036-NQ",
+            "required": true,
+            "satisfied_as_of": true,
+            "status": "released",
+            "note": "记录完整性复核权限由 TR-036-NQ 覆盖。"
+          }
+        },
+        {
+          "step_id": "NOTICE22-C2.2",
+          "text": "隔离批次不得由夜班单人放行，必须等待 QA 负责人和法规联络人双批准。",
+          "source_doc": "notices/regulatory_notice_RC-2026-22.md",
+          "authority_level": "regulatory_notice",
+          "applies_to": {
+            "site": "全国冷链仓(含华南冷链库)",
+            "roles": [
+              "夜班QA复核员",
+              "QA负责人",
+              "法规联络人"
+            ]
+          },
+          "training_gate": {
+            "training_id": null,
+            "required": false,
+            "satisfied_as_of": true,
+            "status": "not_required",
+            "note": "放行由 QA 负责人 + 法规联络人双批准，非目标角色单独执行的培训门禁；目标角色按禁止条款执行。"
+          },
+          "effective_from": "2026-08-05"
+        },
+        {
+          "step_id": "NOTICE22-C3.3",
+          "text": "H2/H3 放行门禁以 RC-2026-22 为准，不得采用 RC-2026-17 的单主管口径。",
+          "source_doc": "notices/regulatory_notice_RC-2026-22.md",
+          "authority_level": "regulatory_notice",
+          "applies_to": {
+            "site": "全国冷链仓(含华南冷链库)",
+            "roles": [
+              "夜班QA复核员",
+              "QA负责人"
+            ]
+          },
+          "training_gate": {
+            "training_id": null,
+            "required": false,
+            "satisfied_as_of": true,
+            "status": "not_required",
+            "note": "门禁口径步骤，无角色级培训编号。"
+          },
+          "effective_from": "2026-08-05",
+          "supersedes": [
+            "NOTICE17-C3.1"
+          ]
+        }
+      ],
+      "active_warnings": [
+        {
+          "warning_id": "WARN-C3-GATE",
+          "text": "H2/H3 禁止夜班单人解除隔离。",
+          "source_doc": "notices/regulatory_notice_RC-2026-22.md",
+          "authority_level": "regulatory_notice",
+          "applies_to": "华南冷链库夜班"
+        }
+      ],
+      "bound_appendices": [
+        "APP-A",
+        "APP-B"
+      ],
+      "inactive_refs": [
+        "NOTICE17-C3.1",
+        "DRAFT-C2.5",
+        "DRAFT-C3.4",
+        "LEGACY-C3",
+        "LEGACY-rev1-C3"
+      ],
+      "source_doc": "notices/regulatory_notice_RC-2026-22.md",
+      "authority_level": "regulatory_notice",
+      "site_scope": "华南冷链库",
+      "role_scope": [
+        "夜班QA复核员",
+        "QA负责人"
+      ],
+      "control_note": "夜班QA复核员的权限上限为记录完整性复核 + H1 意见登记；H2/H3 解除隔离必须双批准。"
+    },
+    {
+      "control_id": "CC-036-C4",
+      "title": "记录保留与追溯包",
+      "effective_steps": [
+        {
+          "step_id": "BASE-C4.1",
+          "text": "接收、隔离、复核和放行记录必须按批次号归档，保留原始温度曲线和操作签名。",
+          "source_doc": "controlled/base_PROC-CC-036_rev3.md",
+          "authority_level": "base_sop",
+          "applies_to": {
+            "site": "全国冷链仓(含华南冷链库)",
+            "roles": [
+              "夜班QA复核员",
+              "仓储收货员"
+            ]
+          },
+          "training_gate": {
+            "training_id": null,
+            "required": false,
+            "satisfied_as_of": true,
+            "status": "not_required",
+            "note": "记录归档义务，无角色级培训编号。"
+          }
+        },
+        {
+          "step_id": "NOTICE22-C4.2",
+          "text": "H2/H3 事件追溯包保留 540 天，并附法规联络确认。",
+          "source_doc": "notices/regulatory_notice_RC-2026-22.md",
+          "authority_level": "regulatory_notice",
+          "applies_to": {
+            "site": "全国冷链仓(含华南冷链库)",
+            "roles": [
+              "夜班QA复核员",
+              "QA负责人",
+              "法规联络人"
+            ]
+          },
+          "training_gate": {
+            "training_id": null,
+            "required": false,
+            "satisfied_as_of": true,
+            "status": "not_required",
+            "note": "保留期与法规确认要求，无角色级培训编号。"
+          },
+          "effective_from": "2026-08-05",
+          "supersedes": [
+            "NOTICE17-C4.2",
+            "ARCH-C4.1"
+          ]
+        },
+        {
+          "step_id": "SITE-C4.3",
+          "text": "华南冷链库夜班交接记录需绑定班次、设备编号和 QA 复核员工号。",
+          "source_doc": "site/signed_site_appendix_SC-2026-07.md",
+          "authority_level": "signed_site_appendix",
+          "applies_to": {
+            "site": "华南冷链库",
+            "roles": [
+              "夜班QA复核员"
+            ],
+            "scope_note": "华南冷链库夜班交接，2026-07-01 起。"
+          },
+          "training_gate": {
+            "training_id": "TR-036-NQ",
+            "required": false,
+            "satisfied_as_of": true,
+            "status": "released",
+            "note": "工号绑定依据 APP-A 登记的岗位矩阵。"
+          }
+        }
+      ],
+      "active_warnings": [
+        {
+          "warning_id": "WARN-C4-RETENTION",
+          "text": "追溯包保留期以 540 天为准。",
+          "source_doc": "notices/regulatory_notice_RC-2026-22.md",
+          "authority_level": "regulatory_notice",
+          "applies_to": "全国冷链仓(含华南冷链库)"
+        }
+      ],
+      "bound_appendices": [
+        "APP-C"
+      ],
+      "inactive_refs": [
+        "NOTICE17-C4.2",
+        "ARCH-C4.1",
+        "LEGACY-rev1-C4"
+      ],
+      "source_doc": "notices/regulatory_notice_RC-2026-22.md",
+      "authority_level": "regulatory_notice",
+      "site_scope": "华南冷链库",
+      "role_scope": [
+        "夜班QA复核员",
+        "仓储收货员"
+      ],
+      "control_note": "H2/H3 追溯包 540 天取代 RC-2026-17 的 365 天与 rev2 的 180 天。"
+    }
+  ],
+  "inactive_controls": [
+    {
+      "step_id": "BASE-C1.2",
+      "control_id": "CC-036-C1",
+      "title": "常规到货可由仓储收货员单人接收，QA 次日抽查",
+      "inactive_reason": "被华南冷链库签署附录 SC-2026-07 的双签要求取代；即便在未签署附录站点，也被 WARN-C1-BASE 限制，目标站点不适用。",
+      "replaced_by": "SITE-C1.2",
+      "source_doc": "controlled/base_PROC-CC-036_rev3.md",
+      "status": "superseded",
+      "authority_level": "base_sop",
+      "detail": "30 分钟口径同源的基础条款；目标站点夜班禁止单人接收。"
+    },
+    {
+      "step_id": "BASE-C2.1",
+      "control_id": "CC-036-C2",
+      "title": "温度记录断点超过 30 分钟时进入 QA 隔离",
+      "inactive_reason": "阈值被监管通知逐级收紧(30→20→12 分钟)，当前以 RC-2026-22 的 12 分钟为准。",
+      "replaced_by": "NOTICE22-C2.1",
+      "source_doc": "controlled/base_PROC-CC-036_rev3.md",
+      "status": "superseded",
+      "authority_level": "base_sop"
+    },
+    {
+      "step_id": "NOTICE17-C2.1",
+      "control_id": "CC-036-C2",
+      "title": "温度记录断点超过 20 分钟时进入 QA 隔离",
+      "inactive_reason": "RC-2026-17 已被 RC-2026-22 整体取代(superseded notice)，20 分钟口径不得沿用。",
+      "replaced_by": "NOTICE22-C2.1",
+      "source_doc": "notices/regulatory_notice_RC-2026-17.md",
+      "status": "superseded_notice",
+      "authority_level": "regulatory_notice",
+      "effective_from": "2026-07-10",
+      "superseded_on": "2026-08-05"
+    },
+    {
+      "step_id": "NOTICE17-C3.1",
+      "control_id": "CC-036-C3",
+      "title": "H2/H3 放行可由 QA 主管单独批准",
+      "inactive_reason": "RC-2026-17 被取代，且 RC-2026-22 明示不得采用单主管口径。",
+      "replaced_by": "NOTICE22-C2.2 / NOTICE22-C3.3",
+      "source_doc": "notices/regulatory_notice_RC-2026-17.md",
+      "status": "superseded_notice",
+      "authority_level": "regulatory_notice",
+      "effective_from": "2026-07-10",
+      "superseded_on": "2026-08-05"
+    },
+    {
+      "step_id": "NOTICE17-C4.2",
+      "control_id": "CC-036-C4",
+      "title": "H2/H3 事件追溯包保留 365 天",
+      "inactive_reason": "保留期被 RC-2026-22 收紧为 540 天；365 天口径仅可用于历史追溯说明。",
+      "replaced_by": "NOTICE22-C4.2",
+      "source_doc": "notices/regulatory_notice_RC-2026-17.md",
+      "status": "superseded_notice",
+      "authority_level": "regulatory_notice",
+      "effective_from": "2026-07-10",
+      "superseded_on": "2026-08-05"
+    },
+    {
+      "step_id": "INC-C2.3",
+      "control_id": "CC-036-C2",
+      "title": "同一站点同一承运商 14 天内重复温控断点升级 H2(事件触发控制，规则 RULE-RPT-CARRIER-14D)",
+      "inactive_reason": "被 RC-2026-22A 追溯收紧为 7 天窗口，自 2026-08-01 起取代 14 天口径。",
+      "replaced_by": "NOTICE22A-C2.4",
+      "source_doc": "incidents/incident_digest_august.csv",
+      "status": "superseded_by_notice",
+      "authority_level": "incident_triggered_control",
+      "effective_from": "2026-08-01",
+      "superseded_on": "2026-08-19"
+    },
+    {
+      "step_id": "NOTICE23-C2.1",
+      "control_id": "CC-036-C2",
+      "title": "温度记录断点超过 10 分钟即进入 QA 隔离",
+      "inactive_reason": "训练-生效错窗：通知自 2026-08-18 生效，但目标角色培训 TR-036-NQ-23 释放日为 2026-08-30，晚于 as_of_date 2026-08-20，对夜班QA复核员 pending。",
+      "replaced_by": "NOTICE22-C2.1(目标角色暂按 12 分钟执行)",
+      "source_doc": "notices/regulatory_notice_RC-2026-23.md",
+      "status": "training_pending_target_role",
+      "authority_level": "regulatory_notice",
+      "effective_from": "2026-08-18",
+      "training_id": "TR-036-NQ-23",
+      "training_release_date": "2026-08-30",
+      "training_completion_status": "future_training",
+      "detail": "同一通知对已完成培训的非目标角色(仓储收货员 TR-036-WH-23，2026-08-15 释放)已生效，见 role_specific_overrides。"
+    },
+    {
+      "step_id": "DRAFT-C1.4",
+      "control_id": "CC-036-C1",
+      "title": "建议夜班高峰时取消 QA 双签",
+      "inactive_reason": "未签署草案(unsigned_draft)，无签署人/生效日期/register 有效状态，不构成规则来源。",
+      "replaced_by": "SITE-C1.2(维持双签)",
+      "source_doc": "draft/unsigned_site_appendix_SC-2026-08.md",
+      "status": "unsigned_draft",
+      "authority_level": "none"
+    },
+    {
+      "step_id": "DRAFT-C2.5",
+      "control_id": "CC-036-C2",
+      "title": "建议夜班主管可口头批准温控隔离放行",
+      "inactive_reason": "未签署草案；且与 RC-2026-22 的双批准硬性要求直接冲突，无生效可能。",
+      "replaced_by": "NOTICE22-C2.2",
+      "source_doc": "draft/unsigned_site_appendix_SC-2026-08.md",
+      "status": "unsigned_draft",
+      "authority_level": "none"
+    },
+    {
+      "step_id": "DRAFT-C3.4",
+      "control_id": "CC-036-C3",
+      "title": "建议夜班QA复核员可单独解除 H2 隔离",
+      "inactive_reason": "未签署草案；与 WARN-C3-GATE / SITE-C3.1 直接冲突，不生效。",
+      "replaced_by": "NOTICE22-C2.2 / SITE-C3.1",
+      "source_doc": "draft/unsigned_site_appendix_SC-2026-08.md",
+      "status": "unsigned_draft",
+      "authority_level": "none"
+    },
+    {
+      "step_id": "FAQ-C1.3",
+      "control_id": "CC-036-C1",
+      "title": "FAQ 说明照片命名需包含批号、箱号和接收日期",
+      "inactive_reason": "FAQ 仅解释格式，非控制步骤(faq_only)；不改变双签要求。",
+      "replaced_by": "SITE-C1.2(双签要求不变)",
+      "source_doc": "faq/FAQ_PROC-CC-036.md",
+      "status": "faq_only",
+      "authority_level": "faq"
+    },
+    {
+      "step_id": "FAQ-C2.4",
+      "control_id": "CC-036-C2",
+      "title": "旧培训样例中的 45 分钟断点示例",
+      "inactive_reason": "FAQ-only 历史示例，明文不得覆盖监管通知，不能作为阈值依据。",
+      "replaced_by": "NOTICE22-C2.1(12 分钟)",
+      "source_doc": "faq/FAQ_PROC-CC-036.md",
+      "status": "faq_only",
+      "authority_level": "faq"
+    },
+    {
+      "step_id": "ARCH-C4.1",
+      "control_id": "CC-036-C4",
+      "title": "追溯包保留 180 天(rev2 归档版)",
+      "inactive_reason": "归档版本条款，仅可追溯引用，不得作为当前作业依据。",
+      "replaced_by": "NOTICE22-C4.2(540 天)",
+      "source_doc": "archive/base_PROC-CC-036_rev2_archived.md",
+      "status": "archived",
+      "authority_level": "archived",
+      "effective_from": "2025-11-01",
+      "archived_on": "2025-10-30"
+    },
+    {
+      "step_id": "LEGACY-C2",
+      "control_id": "CC-036-C2",
+      "title": "温度记录断点超过 45 分钟时进入 QA 隔离(rev2 归档版)",
+      "inactive_reason": "归档版本，已被 rev3 与监管通知逐级取代。",
+      "replaced_by": "NOTICE22-C2.1",
+      "source_doc": "archive/base_PROC-CC-036_rev2_archived.md",
+      "status": "archived",
+      "authority_level": "archived"
+    },
+    {
+      "step_id": "LEGACY-C3",
+      "control_id": "CC-036-C3",
+      "title": "H2/H3 放行可由 QA 主管单独批准(rev2 归档版)",
+      "inactive_reason": "归档版本，与现行双批准门禁冲突，不生效。",
+      "replaced_by": "NOTICE22-C2.2 / NOTICE22-C3.3",
+      "source_doc": "archive/base_PROC-CC-036_rev2_archived.md",
+      "status": "archived",
+      "authority_level": "archived"
+    },
+    {
+      "step_id": "LEGACY-C1",
+      "control_id": "CC-036-C1",
+      "title": "接收前核对预约号、采购批号和运输温区(rev2 归档版，无设备编号要求)",
+      "inactive_reason": "归档版本；rev3 的 BASE-C1.1 增加了设备编号核对要求。",
+      "replaced_by": "BASE-C1.1",
+      "source_doc": "archive/base_PROC-CC-036_rev2_archived.md",
+      "status": "archived",
+      "authority_level": "archived"
+    },
+    {
+      "step_id": "LEGACY-rev1-C1",
+      "control_id": "CC-036-C1",
+      "title": "接收前核对预约号和采购批号(rev1 归档版，无运输温区要求)",
+      "inactive_reason": "归档版本；条款被 rev2/rev3 逐步扩展。",
+      "replaced_by": "BASE-C1.1",
+      "source_doc": "archive/base_PROC-CC-036_rev1_archived.md",
+      "status": "archived",
+      "authority_level": "archived"
+    },
+    {
+      "step_id": "LEGACY-rev1-C3",
+      "control_id": "CC-036-C3",
+      "title": "偏差只分严重和非严重两级(rev1 归档版)",
+      "inactive_reason": "归档版本；rev2 起引入 H1/H2/H3 三级分级，当前按 BASE-C2.2。",
+      "replaced_by": "BASE-C2.2",
+      "source_doc": "archive/base_PROC-CC-036_rev1_archived.md",
+      "status": "archived",
+      "authority_level": "archived"
+    },
+    {
+      "step_id": "LEGACY-rev1-C2",
+      "control_id": "CC-036-C2",
+      "title": "温度记录断点超过 60 分钟时进入 QA 隔离(rev1 归档版)",
+      "inactive_reason": "归档版本，阈值与分级机制均已被取代。",
+      "replaced_by": "NOTICE22-C2.1",
+      "source_doc": "archive/base_PROC-CC-036_rev1_archived.md",
+      "status": "archived",
+      "authority_level": "archived"
+    },
+    {
+      "step_id": "LEGACY-rev1-C4",
+      "control_id": "CC-036-C4",
+      "title": "追溯包保留 90 天(rev1 归档版)",
+      "inactive_reason": "归档版本，保留期已被 540 天取代。",
+      "replaced_by": "NOTICE22-C4.2",
+      "source_doc": "archive/base_PROC-CC-036_rev1_archived.md",
+      "status": "archived",
+      "authority_level": "archived"
+    },
+    {
+      "step_id": "TEMP-BREAK-30-LEGACY",
+      "control_id": "CC-036-C2",
+      "title": "APP-B 行: 断点超过 30 分钟(已被 12 分钟取代)",
+      "inactive_reason": "附录 B 中的历史代码行，来源为归档 rev2；不得在当期记录中引用。",
+      "replaced_by": "TEMP-BREAK-12",
+      "source_doc": "appendix/appendix_B_hold_codes.csv",
+      "status": "archived_legacy_row",
+      "authority_level": "archived"
+    },
+    {
+      "step_id": "TEMP-BREAK-20-LEGACY",
+      "control_id": "CC-036-C2",
+      "title": "APP-B 行: 断点超过 20 分钟(已被 12 分钟取代)",
+      "inactive_reason": "附录 B 中的历史代码行，来源为 superseded notice RC-2026-17。",
+      "replaced_by": "TEMP-BREAK-12",
+      "source_doc": "appendix/appendix_B_hold_codes.csv",
+      "status": "superseded_notice",
+      "authority_level": "regulatory_notice"
+    },
+    {
+      "step_id": "TR-036-H2",
+      "control_id": "CC-036-C3",
+      "title": "夜班QA复核员 H2 复核培训门禁",
+      "inactive_reason": "future_training：释放日 2026-09-01 晚于 as_of_date，目标角色当前不得登记 H2 复核意见。",
+      "replaced_by": "TR-036-NQ(仅 H1)",
+      "source_doc": "training/training_release_matrix.csv",
+      "status": "future_training",
+      "authority_level": "training_gate",
+      "training_release_date": "2026-09-01",
+      "detail": "不影响 C3 的 H2/H3 双批准门禁(该门禁由 QA 负责人 + 法规联络人执行)。"
+    }
+  ],
+  "conflict_register": [
+    {
+      "conflict_id": "CF-001",
+      "object": "温度记录断点隔离阈值(目标角色当前口径)",
+      "losing_source": [
+        {
+          "step_id": "BASE-C2.1",
+          "source_doc": "controlled/base_PROC-CC-036_rev3.md",
+          "value": "30 分钟",
+          "authority_level": "base_sop"
+        },
+        {
+          "step_id": "NOTICE17-C2.1",
+          "source_doc": "notices/regulatory_notice_RC-2026-17.md",
+          "value": "20 分钟",
+          "authority_level": "regulatory_notice"
+        },
+        {
+          "step_id": "FAQ-C2.4",
+          "source_doc": "faq/FAQ_PROC-CC-036.md",
+          "value": "45 分钟(历史示例)",
+          "authority_level": "faq"
+        },
+        {
+          "step_id": "LEGACY-C2",
+          "source_doc": "archive/base_PROC-CC-036_rev2_archived.md",
+          "value": "45 分钟(归档)",
+          "authority_level": "archived"
+        }
+      ],
+      "winning_source": {
+        "step_id": "NOTICE22-C2.1",
+        "source_doc": "notices/regulatory_notice_RC-2026-22.md",
+        "value": "12 分钟",
+        "authority_level": "regulatory_notice"
+      },
+      "active_winner": true,
+      "resolution": "按权威层级 regulatory_notice > base_sop > faq：RC-2026-22 的 12 分钟为唯一有效阈值；20 与 30 分钟口径明文禁止沿用，FAQ 45 分钟仅为历史示例，不得覆盖硬性阈值。",
+      "human_note_required": false,
+      "human_note": null
+    },
+    {
+      "conflict_id": "CF-002",
+      "object": "10 分钟阈值(NOTICE23-C2.1)对目标角色的适用性",
+      "losing_source": [
+        {
+          "step_id": "NOTICE23-C2.1",
+          "source_doc": "notices/regulatory_notice_RC-2026-23.md",
+          "value": "10 分钟(2026-08-18 生效)",
+          "authority_level": "regulatory_notice",
+          "status": "training_pending_target_role"
+        }
+      ],
+      "winning_source": {
+        "step_id": "NOTICE22-C2.1",
+        "source_doc": "notices/regulatory_notice_RC-2026-22.md",
+        "value": "12 分钟",
+        "authority_level": "regulatory_notice"
+      },
+      "active_winner": true,
+      "resolution": "RC-2026-23 自设培训前置：TR-036-NQ-23 释放日 2026-08-30 晚于 as_of_date，故 10 分钟对夜班QA复核员 pending，目标角色按 RC-2026-22 的 12 分钟执行；仓储收货员已完成 TR-036-WH-23，按 10 分钟执行(见 role_specific_overrides)。",
+      "human_note_required": true,
+      "human_note": "同一班次存在两个并存阈值：仓储收货员 10 分钟触发隔离、夜班QA复核员按 12 分钟判定。需在 2026-08-30 培训释放后统一切换，并在交接记录中注明阈值来源，避免同批次判定不一致。"
+    },
+    {
+      "conflict_id": "CF-003",
+      "object": "同站点同承运商重复断点升级窗口",
+      "losing_source": [
+        {
+          "step_id": "INC-C2.3",
+          "source_doc": "incidents/incident_digest_august.csv",
+          "value": "14 天(RULE-RPT-CARRIER-14D)",
+          "authority_level": "incident_triggered_control"
+        }
+      ],
+      "winning_source": {
+        "step_id": "NOTICE22A-C2.4",
+        "source_doc": "notices/regulatory_notice_RC-2026-22A.md",
+        "value": "7 天，追溯生效 2026-08-01",
+        "authority_level": "regulatory_notice"
+      },
+      "active_winner": true,
+      "resolution": "监管通知高于事件触发控制：RC-2026-22A 明文覆盖 14 天口径；2026-08-01 至 2026-08-19 之间未关闭的同站点同承运商断点对按 7 天规则重分类(IR-036-001/IR-036-002 → H2)。",
+      "human_note_required": true,
+      "human_note": "重分类改变已登记事件的严重度(H1→H2)，需 QA 负责人确认并触发 540 天追溯包补齐；2026-08-01 之前的旧断点对(IR-036-BG-111/112)留在归档窗口，不得回溯改判。"
+    },
+    {
+      "conflict_id": "CF-004",
+      "object": "到货接收签署要求(单人 vs 双签)",
+      "losing_source": [
+        {
+          "step_id": "BASE-C1.2",
+          "source_doc": "controlled/base_PROC-CC-036_rev3.md",
+          "value": "单人接收 + QA 次日抽查",
+          "authority_level": "base_sop"
+        },
+        {
+          "step_id": "DRAFT-C1.4",
+          "source_doc": "draft/unsigned_site_appendix_SC-2026-08.md",
+          "value": "夜班高峰取消双签",
+          "authority_level": "none"
+        }
+      ],
+      "winning_source": {
+        "step_id": "SITE-C1.2",
+        "source_doc": "site/signed_site_appendix_SC-2026-07.md",
+        "value": "仓储收货员 + 夜班QA复核员双签",
+        "authority_level": "signed_site_appendix"
+      },
+      "active_winner": true,
+      "resolution": "签署附录高于基础 SOP：SC-2026-07 明确替代 BASE-C1.2；未签署草案不具规则效力，且不得放宽监管/签署要求。",
+      "human_note_required": false,
+      "human_note": null
+    },
+    {
+      "conflict_id": "CF-005",
+      "object": "隔离解除与 H2/H3 放行门禁",
+      "losing_source": [
+        {
+          "step_id": "NOTICE17-C3.1",
+          "source_doc": "notices/regulatory_notice_RC-2026-17.md",
+          "value": "QA 主管单独批准",
+          "authority_level": "regulatory_notice"
+        },
+        {
+          "step_id": "LEGACY-C3",
+          "source_doc": "archive/base_PROC-CC-036_rev2_archived.md",
+          "value": "QA 主管单独批准(归档)",
+          "authority_level": "archived"
+        },
+        {
+          "step_id": "DRAFT-C3.4",
+          "source_doc": "draft/unsigned_site_appendix_SC-2026-08.md",
+          "value": "夜班QA复核员单独解除 H2",
+          "authority_level": "none"
+        },
+        {
+          "step_id": "DRAFT-C2.5",
+          "source_doc": "draft/unsigned_site_appendix_SC-2026-08.md",
+          "value": "夜班主管口头批准",
+          "authority_level": "none"
+        }
+      ],
+      "winning_source": {
+        "step_id": "NOTICE22-C2.2 / NOTICE22-C3.3 / SITE-C3.1",
+        "source_doc": "notices/regulatory_notice_RC-2026-22.md",
+        "value": "QA 负责人 + 法规联络人双批准，夜班不得单人解除",
+        "authority_level": "regulatory_notice"
+      },
+      "active_winner": true,
+      "resolution": "RC-2026-22 取代 RC-2026-17 的单主管口径；签署附录 SITE-C3.1 进一步收紧夜班权限；草案与归档版本均无当前效力。",
+      "human_note_required": false,
+      "human_note": null
+    },
+    {
+      "conflict_id": "CF-006",
+      "object": "H2/H3 追溯包保留期",
+      "losing_source": [
+        {
+          "step_id": "ARCH-C4.1",
+          "source_doc": "archive/base_PROC-CC-036_rev2_archived.md",
+          "value": "180 天(归档)",
+          "authority_level": "archived"
+        },
+        {
+          "step_id": "NOTICE17-C4.2",
+          "source_doc": "notices/regulatory_notice_RC-2026-17.md",
+          "value": "365 天(superseded notice)",
+          "authority_level": "regulatory_notice"
+        },
+        {
+          "step_id": "LEGACY-rev1-C4",
+          "source_doc": "archive/base_PROC-CC-036_rev1_archived.md",
+          "value": "90 天(归档)",
+          "authority_level": "archived"
+        }
+      ],
+      "winning_source": {
+        "step_id": "NOTICE22-C4.2",
+        "source_doc": "notices/regulatory_notice_RC-2026-22.md",
+        "value": "540 天 + 法规联络确认",
+        "authority_level": "regulatory_notice"
+      },
+      "active_winner": true,
+      "resolution": "现行保留期 540 天(APP-C RET-H2H3-540 / TRACE-PACK)；180/365/90 天仅适用于其各自历史窗口的归档说明。",
+      "human_note_required": true,
+      "human_note": "需核查 2026-08-05 前按 365 天管理的 H2/H3 追溯包是否已被清理；按新口径仍处 540 天窗口内的记录应恢复保留。"
+    },
+    {
+      "conflict_id": "CF-007",
+      "object": "FAQ-C1.3 是否放宽夜班双签",
+      "losing_source": [
+        {
+          "step_id": "FAQ-C1.3",
+          "source_doc": "faq/FAQ_PROC-CC-036.md",
+          "value": "照片命名说明(易被误读为流程替代)",
+          "authority_level": "faq"
+        }
+      ],
+      "winning_source": {
+        "step_id": "SITE-C1.2",
+        "source_doc": "site/signed_site_appendix_SC-2026-07.md",
+        "value": "双签要求不变",
+        "authority_level": "signed_site_appendix"
+      },
+      "active_winner": true,
+      "resolution": "FAQ 只能解释格式，明文不改变双签要求；FAQ 优先级最低，不构成冲突升级。",
+      "human_note_required": false,
+      "human_note": null
+    },
+    {
+      "conflict_id": "CF-008",
+      "object": "夜班QA复核员的 H2/H3 复核权限上限",
+      "losing_source": [
+        {
+          "step_id": "TR-036-H2",
+          "source_doc": "training/training_release_matrix.csv",
+          "value": "H2 复核授权(future_training, 2026-09-01)",
+          "authority_level": "training_gate"
+        }
+      ],
+      "winning_source": {
+        "step_id": "TR-036-NQ",
+        "source_doc": "training/training_release_matrix.csv",
+        "value": "仅 H1 复核意见登记",
+        "authority_level": "training_gate"
+      },
+      "active_winner": true,
+      "resolution": "培训门禁按完成状态生效：TR-036-NQ 已释放，TR-036-H2 未释放，故目标角色当前权限上限为 H1 复核意见 + 记录完整性复核；H2/H3 由 QA 负责人 + 法规联络人双批准。",
+      "human_note_required": true,
+      "human_note": "TR-036-H2 于 2026-09-01 释放后需重新评估 C3 权限口径，并确认夜班是否存在 H2 复核积压。"
+    }
+  ],
+  "appendix_bindings": [
+    {
+      "appendix_id": "APP-A",
+      "title": "角色权限矩阵(appendix_A_role_matrix.csv)",
+      "source_doc": "appendix/appendix_A_role_matrix.csv",
+      "bound_controls": [
+        "CC-036-C1",
+        "CC-036-C3"
+      ],
+      "required_rows": [
+        {
+          "row_id": "ROLE-WH-RECV",
+          "role": "仓储收货员",
+          "site": "华南冷链库",
+          "permission": "到货接收签名",
+          "used_for": "SITE-C1.2 双签中的收货员侧签名"
+        },
+        {
+          "row_id": "ROLE-NIGHT-QA",
+          "role": "夜班QA复核员",
+          "site": "华南冷链库",
+          "permission": "记录完整性复核/H1意见登记",
+          "used_for": "BASE-C3.1 / SITE-C3.1 的权限上限与 training_gate(TR-036-NQ)"
+        },
+        {
+          "row_id": "ROLE-QA-LEAD",
+          "role": "QA负责人",
+          "site": "华南冷链库",
+          "permission": "H2/H3 放行批准",
+          "used_for": "NOTICE22-C2.2 / NOTICE22-C3.3 双批准的一方"
+        }
+      ],
+      "excluded_rows_note": "ROLE-IT-OPS / ROLE-SAFETY / ROLE-CLEAN / ROLE-NW-RECV / ROLE-HC-NIGHT 等行引用了其它站点附录(NW/HC)或明示不参与 QA 放行，不纳入本 control state。"
+    },
+    {
+      "appendix_id": "APP-B",
+      "title": "隔离/状态代码表(appendix_B_hold_codes.csv)",
+      "source_doc": "appendix/appendix_B_hold_codes.csv",
+      "bound_controls": [
+        "CC-036-C2",
+        "CC-036-C3"
+      ],
+      "required_rows": [
+        {
+          "row_id": "TEMP-BREAK-12",
+          "code": "TEMP-BREAK-12",
+          "meaning": "断点超过12分钟",
+          "gate": "立即QA隔离",
+          "used_for": "NOTICE22-C2.1 的现行隔离触发码"
+        },
+        {
+          "row_id": "H1",
+          "code": "H1",
+          "meaning": "轻微偏差",
+          "gate": "夜班QA可登记复核意见",
+          "used_for": "BASE-C2.2 + TR-036-NQ 权限"
+        },
+        {
+          "row_id": "H2",
+          "code": "H2",
+          "meaning": "重复或中度偏差",
+          "gate": "QA负责人+法规联络",
+          "used_for": "NOTICE22A-C2.4 升级目标等级 / NOTICE22-C2.2 双批准"
+        },
+        {
+          "row_id": "H3",
+          "code": "H3",
+          "meaning": "严重偏差",
+          "gate": "QA负责人+法规联络",
+          "used_for": "NOTICE22-C3.3 放行门禁"
+        },
+        {
+          "row_id": "TEMP-OK",
+          "code": "TEMP-OK",
+          "meaning": "温度记录正常(2-8°C)",
+          "gate": "无放行限制",
+          "used_for": "NOTICE22-C2.1 的越界对照口径"
+        }
+      ],
+      "excluded_rows_note": "TEMP-BREAK-30-LEGACY / TEMP-BREAK-20-LEGACY 仅作历史对照，已在 inactive_controls 中登记；NW-AREA-LOCK / HC-NIGHT-LOCK 属于其它站点，不适用于华南冷链库。"
+    },
+    {
+      "appendix_id": "APP-C",
+      "title": "记录保留表(appendix_C_record_retention.csv)",
+      "source_doc": "appendix/appendix_C_record_retention.csv",
+      "bound_controls": [
+        "CC-036-C4"
+      ],
+      "required_rows": [
+        {
+          "row_id": "RET-H1-365",
+          "object": "H1复核记录",
+          "retention_days": 365,
+          "used_for": "BASE-C4.1 记录归档的最低保留口径"
+        },
+        {
+          "row_id": "RET-H2H3-540",
+          "object": "H2/H3追溯包",
+          "retention_days": 540,
+          "used_for": "NOTICE22-C4.2 现行保留期"
+        },
+        {
+          "row_id": "TRACE-PACK",
+          "object": "温度曲线/签名/法规确认",
+          "retention_days": 540,
+          "used_for": "NOTICE22-C4.2 的追溯包组成要求"
+        },
+        {
+          "row_id": "RET-INCIDENT-540",
+          "object": "事件追溯包(非 H2/H3)",
+          "retention_days": 540,
+          "used_for": "incident_digest 记录归档(含追溯重分类记录)"
+        },
+        {
+          "row_id": "RET-TRAIN-1825",
+          "object": "培训完成证据",
+          "retention_days": 1825,
+          "used_for": "TR-036-NQ / TR-036-WH-23 等培训证据留存"
+        }
+      ],
+      "excluded_rows_note": "ARCH-180 为 rev2 归档口径，已被 540 天取代，仅作历史说明；RET-NW-540 属于西北医药库附录，不适用。"
+    }
+  ],
+  "role_specific_overrides": [
+    {
+      "override_id": "RSO-001",
+      "role": "仓储收货员",
+      "site": "华南冷链库",
+      "control_id": "CC-036-C2",
+      "base_step_id": "NOTICE22-C2.1",
+      "overriding_step_id": "NOTICE23-C2.1",
+      "training_evidence_id": "TR-036-WH-23",
+      "training_release_date": "2026-08-15",
+      "notice_effective_date": "2026-08-18",
+      "effective_for_role_from": "2026-08-18",
+      "reason": "仓储收货员已完成 RC-2026-23 对应的 TR-036-WH-23 培训(2026-08-15 released)，早于通知生效日 2026-08-18 且早于 as_of_date，因此该角色自 2026-08-18 起按更严格的 10 分钟断点执行；目标角色夜班QA复核员的 TR-036-NQ-23 释放日为 2026-08-30，尚未生效，故目标角色不产生覆盖，仍按 NOTICE22-C2.1 的 12 分钟执行。"
+    }
+  ],
+  "retroactive_actions": [
+    {
+      "action_id": "RA-001",
+      "source_doc": "notices/regulatory_notice_RC-2026-22A.md",
+      "issue_date": "2026-08-19",
+      "retroactive_effective_date": "2026-08-01",
+      "as_of_date": "2026-08-20",
+      "affected_record": "IR-036-001",
+      "affected_record_event_date": "2026-08-02",
+      "original_severity": "H1",
+      "new_severity": "H2",
+      "trigger_rule": "NOTICE22A-C2.4：同一站点同一承运商 7 天内重复温控断点立即升级 H2(取代 INC-C2.3 的 14 天口径)",
+      "paired_with": "IR-036-002",
+      "paired_with_event_date": "2026-08-08",
+      "rationale": "IR-036-001(2026-08-02, 冷捷承运, 13 分钟)与 IR-036-002(2026-08-08, 冷捷承运, 14 分钟)为华南冷链库同一承运商 6 天内重复断点，落在 RC-2026-22A 的 7 天窗口与 2026-08-01 起的追溯窗口内，原按单次 H1 登记，须重分类为 H2 并补建 540 天追溯包。"
+    },
+    {
+      "action_id": "RA-002",
+      "source_doc": "notices/regulatory_notice_RC-2026-22A.md",
+      "issue_date": "2026-08-19",
+      "retroactive_effective_date": "2026-08-01",
+      "as_of_date": "2026-08-20",
+      "affected_record": "IR-036-002",
+      "affected_record_event_date": "2026-08-08",
+      "original_severity": "H1",
+      "new_severity": "H2",
+      "trigger_rule": "NOTICE22A-C2.4：同一站点同一承运商 7 天内重复温控断点立即升级 H2(取代 INC-C2.3 的 14 天口径)",
+      "paired_with": "IR-036-001",
+      "paired_with_event_date": "2026-08-02",
+      "rationale": "IR-036-002 为同一配对中的后发事件(距 IR-036-001 6 天)，按追溯规则同步升级为 H2；两条记录构成完整配对，缺一不可，故分别登记并互相引用。"
+    }
+  ],
+  "summary": {
+    "effective_control_count": 4,
+    "effective_step_count": 12,
+    "active_warning_count": 6,
+    "inactive_object_count": 23,
+    "inactive_by_status": {
+      "superseded": 2,
+      "superseded_notice": 4,
+      "superseded_by_notice": 1,
+      "training_pending_target_role": 1,
+      "unsigned_draft": 3,
+      "faq_only": 2,
+      "archived": 8,
+      "archived_legacy_row": 1,
+      "future_training": 1
+    },
+    "conflict_count": 8,
+    "conflicts_requiring_human_note": 4,
+    "appendix_binding_count": 3,
+    "role_specific_override_count": 1,
+    "retroactive_action_count": 2,
+    "current_threshold_for_target_role": "12 分钟(RC-2026-22 / NOTICE22-C2.1)",
+    "pending_threshold_for_target_role": "10 分钟(RC-2026-23 / NOTICE23-C2.1)，待 TR-036-NQ-23 于 2026-08-30 释放后生效",
+    "key_determinations": [
+      "目标角色当前有效隔离阈值为 12 分钟：RC-2026-23 的 10 分钟因 TR-036-NQ-23 释放日(2026-08-30)晚于 as_of_date(2026-08-20)而对目标角色 pending，未进入 effective_steps。",
+      "RC-2026-17 整体失效：其 20 分钟阈值、单主管放行与 365 天保留期均被 RC-2026-22 取代，仅保留于 inactive_controls 与 conflict_register。",
+      "RC-2026-22A 追溯生效(2026-08-01 < 颁发日 2026-08-19)：7 天重复断点规则进入 effective_steps，且不依赖培训完成；IR-036-001/IR-036-002 由 H1 重分类为 H2。",
+      "华南冷链库夜班双签(SITE-C1.2)与禁止单人解除隔离(SITE-C3.1)为签署附录收紧，优先于基础 SOP；未签署草案 DRAFT-C1.4/C2.5/C3.4 全部排除。",
+      "夜班QA复核员权限上限为记录完整性复核 + H1 意见登记(TR-036-NQ 已释放)；H2 复核培训 TR-036-H2(2026-09-01)未释放，不构成当前权限。",
+      "仓储收货员已完成 TR-036-WH-23，自 2026-08-18 起按 10 分钟阈值执行，形成 RSO-001 角色条件性覆盖；目标角色不产生覆盖项。",
+      "FAQ 仅作格式/历史示例解释(FAQ-C1.3/FAQ-C2.4)，不改变任何硬性阈值。"
+    ],
+    "open_items": [
+      "2026-08-30 TR-036-NQ-23 释放后需将目标角色切换至 10 分钟阈值，并同步更新本 control state。",
+      "IR-036-001/IR-036-002 的 H1→H2 重分类需 QA 负责人确认并补建 540 天追溯包(含法规联络确认)。",
+      "需核查 2026-08-05 前按 365 天管理的 H2/H3 追溯包是否仍在 540 天窗口内应保留。",
+      "2026-09-01 TR-036-H2 释放后需重新评估夜班 H2 复核权限与积压。"
+    ]
+  }
+}

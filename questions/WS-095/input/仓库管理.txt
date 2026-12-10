@@ -1,0 +1,43 @@
+================================================================================
+                        Logistics Position File Management System
+================================================================================
+
+[System Overview]
+This file management directory simulates the file system of a real corporate logistics department, containing 448 files distributed across
+18 major work areas, fully demonstrating the diversity and complexity of logistics work.
+
+[Main Functional Areas]
+
+
+8. Fleet Management (37 files)
+   - Vehicle information: detailed information on company fleet vehicles
+   - Fuel records: vehicle refueling expense records
+   - Maintenance and servicing: vehicle servicing and repair records
+   - Dispatch slips: vehicle usage and dispatch records
+   Goal: standardize fleet management and reduce operating costs
+
+9. Warehouse Management (56 files)
+   - Warehouse distribution: warehouse layout and storage location descriptions
+   - Storage location management: allocation and coding of storage locations
+   - Temperature and humidity monitoring: warehouse environmental monitoring data
+   - Safety inspections: warehouse safety inspection records
+   Goal: ensure safe and standardized warehouse operations
+
+10. Contract Management (15 files)
+    - Supplier contracts: procurement contracts
+    - Service contracts: various service agreements
+    - Framework agreements: long-term framework agreements
+    - Contract archiving: archives of completed contracts
+    Goal: standardize contract management and protect enterprise rights and interests
+
+11. Supplier Management (39 files)
+    - Supplier files: detailed supplier information repository
+    - Evaluation records: supplier performance evaluations
+    - Settlement documents: settlement vouchers with suppliers
+    Goal: optimize the supplier system and ensure stable supply
+
+12. Material Requests (35 files)
+    - Pending approval: material requests awaiting approval
+    - Approved: approved request forms
+    - Issued: materials already distributed
+    Goal: standardize the material request process

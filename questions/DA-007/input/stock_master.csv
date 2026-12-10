@@ -1,0 +1,15 @@
+﻿stock_code,exchange_marker,display_name,security_type,listing_status,risk_warning_flag,primary_industry_code,preferred_name_source,notes
+000731,SZ,南岭材料,A_SHARE,listed,N,CNIND_3303,master,曾用简称已停用
+600418,SH,华东电装,A_SHARE,listed,N,CNIND_4202,master,行业以主数据为准
+430215,BJ,北证智控,A_SHARE,listed,N,CNIND_3300,master,主行业仍停留在父级节点
+003018,SZ,岭南精机,A_SHARE,listed,Y,CNIND_3303,master,风险警示标记来自主数据
+301777,SZ,云岭智造,A_SHARE,listed,N,CNIND_4202,master,涨跌幅和量比边界样本
+601245,SH,东域控制,A_SHARE,listed,N,CNIND_2205,master,行业不在筛选范围但概念命中
+300642,SZ,瀚科新能,A_SHARE,listed,N,CNIND_4202,master,涨跌幅低于筛选下限
+688909,SH,星港电芯,A_SHARE,listed,N,CNIND_4202,master,估值字段为非正数
+839215,BJ,北辰传感,A_SHARE,listed,N,CNIND_2101,master,北交所样本
+002804,SH,江南微驱,A_SHARE,listed,N,CNIND_3303,master,行情市场标记与主数据冲突
+920118,BJ,京北材料,A_SHARE,listed,N,CNIND_3303,master,PE 上边界样本
+300808,SZ,盛云微联,A_SHARE,listed,N,CNIND_3303,master,行情 ST 字段是供应商噪声
+600777,SH,华电配套,A_SHARE,listed,N,CNIND_4202,master,量比 cap 边界样本
+002222,SZ,浙安科技,A_SHARE,listed,N,CNIND_3303,master,页码在范围内但交易日过期

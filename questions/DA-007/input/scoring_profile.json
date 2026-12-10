@@ -1,0 +1,115 @@
+{
+  "classification_priority": [
+    "excluded_risk_warning",
+    "excluded_snapshot_mismatch",
+    "excluded_filter_fail",
+    "excluded_scope_mismatch",
+    "review_missing_required_metric",
+    "review_exchange_mismatch",
+    "review_non_leaf_industry",
+    "selected"
+  ],
+  "eligibility_rules": [
+    {
+      "description": "只接受与 as_of_trade_date 一致的行情行；页码不在 expected_pages 的文件整体忽略",
+      "rule_id": "E01_snapshot_date"
+    },
+    {
+      "description": "stock_master 中 risk_warning_flag=Y 的股票进入剔除清单",
+      "rule_id": "E02_risk_warning"
+    },
+    {
+      "description": "行业筛选以 stock_master.primary_industry_code 指向的叶子行业节点为准；非叶子节点进入待复核",
+      "rule_id": "E03_leaf_industry"
+    },
+    {
+      "description": "CHANGE_RATE、VOLUME_RATIO、PE_TTM 必须满足 screen_request.typed_filters；缺失量比或非正 PE 进入待复核",
+      "rule_id": "E04_typed_filters"
+    },
+    {
+      "description": "候选需要命中允许的叶子行业或允许的概念组；概念命中可弥补行业不在筛选组",
+      "rule_id": "E05_scope_match"
+    },
+    {
+      "description": "行情 EXCHANGE 与 stock_master.exchange_marker 冲突时进入待复核",
+      "rule_id": "E06_exchange_authority"
+    }
+  ],
+  "missing_data_policy": {
+    "PE_TTM": "route_to_review_if_missing_or_non_positive",
+    "VENDOR_CONCEPT_TAGS": "allow_empty_with_zero_theme_bonus",
+    "VOLUME_RATIO": "route_to_review_if_filter_required"
+  },
+  "profile_id": "SP-STATIC-SCREENER-20260618",
+  "review_excluded_sort_order": [
+    {
+      "direction": "asc",
+      "field": "classification_priority_rank"
+    },
+    {
+      "direction": "asc_string",
+      "field": "stock_code"
+    }
+  ],
+  "score_formula": {
+    "base": 50,
+    "components": [
+      {
+        "direction": "within_range_prefer_middle",
+        "field": "CHANGE_RATE",
+        "half_width": 2.0,
+        "midpoint": 5.0,
+        "weight": 18
+      },
+      {
+        "cap": 3.0,
+        "direction": "higher_better_capped",
+        "field": "VOLUME_RATIO",
+        "weight": 16
+      },
+      {
+        "cap": 8.0,
+        "direction": "higher_better_capped",
+        "field": "TURNOVER_RATE",
+        "weight": 10
+      },
+      {
+        "cap": 200.0,
+        "direction": "lower_better_with_positive_required",
+        "field": "PE_TTM",
+        "weight": 10
+      },
+      {
+        "direction": "boolean_bonus",
+        "field": "leaf_industry_match",
+        "weight": 6
+      },
+      {
+        "direction": "boolean_bonus",
+        "field": "concept_group_match",
+        "weight": 4
+      }
+    ]
+  },
+  "selected_sort_order": [
+    {
+      "direction": "desc",
+      "field": "score"
+    },
+    {
+      "direction": "desc",
+      "field": "CHANGE_RATE"
+    },
+    {
+      "direction": "asc_string",
+      "field": "stock_code"
+    }
+  ],
+  "source_authority_order": [
+    "screen_request",
+    "scoring_profile",
+    "stock_master",
+    "sector_taxonomy",
+    "market_snapshot"
+  ]
+}

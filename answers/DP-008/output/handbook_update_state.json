@@ -1,0 +1,181 @@
+{
+  "metadata": {
+    "case_id": "handbook_change_notice_030",
+    "handbook_title": "澄岭科技员工手册",
+    "handbook_version": "2026.03",
+    "handbook_doc_id": "CL-HR-HB-2026.03",
+    "notice_doc_id": "澄岭人通〔2026〕030号",
+    "notice_effective_date": "2026-06-01",
+    "notice_issue_date": "2026-05-28",
+    "source_files": [
+      "input/employee_handbook.docx",
+      "input/handbook_change_notice_030.pdf"
+    ],
+    "output_path": "output/handbook_update_state.json",
+    "handbook_structure_basis": "按章（第一章至第八章）、节（x.y）、小节正文与 6.1 内“设备借用期限表”表格维护",
+    "scope_note": "仅登记通知中的正式更新，不重编号、不重建跨章引用、不推断多版本修订链"
+  },
+  "inserted_updates": [
+    {
+      "update_id": "HN-030-01",
+      "target_section": "第二章 工作时间与考勤",
+      "target_subsection": "2.3 弹性工作申请",
+      "insert_after_heading": "2.3 弹性工作申请（该小节现有正文段落之后，作为 2.3 下的新小段）",
+      "normalized_text": "2.3.1 跨时区协作登记：连续两周参与 20:00 后跨时区会议累计达到 4 次的员工，应在当周五前通过 HRIS 提交协作登记；直属经理需在 2 个工作日内确认补休安排。",
+      "object_type": "paragraph",
+      "preserved_numbering": true,
+      "numbering": "2.3.1",
+      "source_doc": "handbook_change_notice_030.pdf",
+      "note": "通知明确要求补入一个段落并保留编号 2.3.1，属于 2.3 项下的新增小段，不另立新节。"
+    },
+    {
+      "update_id": "HN-030-02",
+      "target_section": "第四章 薪酬与补贴",
+      "target_subsection": "4.2 加班餐补",
+      "insert_after_heading": "4.2 加班餐补（该小节现有连续编号项“4.2 原有说明 B”之后，列表编号继续向下排列）",
+      "normalized_text": "4.2.1 夜间交通补贴：经审批在 22:00 后离开办公场所的员工，可按实际发生凭票报销单程交通费用，每次上限 80 元。\n4.2.2 周末值守餐补：经部门排班在周末现场值守满 4 小时的员工，可申领餐补 45 元/天；与项目专项补贴不重复享受。",
+      "object_type": "numbered_list_item",
+      "preserved_numbering": true,
+      "numbering": "4.2.1、4.2.2（连续两项，承接 4.2 小节既有编号列表）",
+      "items": [
+        {
+          "number": "4.2.1",
+          "text": "夜间交通补贴：经审批在 22:00 后离开办公场所的员工，可按实际发生凭票报销单程交通费用，每次上限 80 元。"
+        },
+        {
+          "number": "4.2.2",
+          "text": "周末值守餐补：经部门排班在周末现场值守满 4 小时的员工，可申领餐补 45 元/天；与项目专项补贴不重复享受。"
+        }
+      ],
+      "source_doc": "handbook_change_notice_030.pdf",
+      "note": "保留列表对象，新增两项接在 4.2 现有编号项之后，不降级为普通段落。"
+    },
+    {
+      "update_id": "HN-030-03",
+      "target_section": "第六章 信息安全与设备",
+      "target_subsection": "6.1 办公设备领用",
+      "insert_after_heading": "6.1 办公设备领用（“设备借用期限表”中“备用手机”行之后新增一行，不改写相邻段落）",
+      "normalized_text": "设备类别=临时安全令牌；最长借用期限=14日；审批人=信息安全负责人；归还要求=到期前1个工作日归还或完成续借。",
+      "object_type": "table_row",
+      "preserved_numbering": false,
+      "numbering": null,
+      "table_anchor": {
+        "table": "设备借用期限表",
+        "insert_after_row": "备用手机",
+        "columns": [
+          "设备类别",
+          "最长借用期限",
+          "审批人",
+          "归还要求"
+        ]
+      },
+      "row_data": {
+        "设备类别": "临时安全令牌",
+        "最长借用期限": "14日",
+        "审批人": "信息安全负责人",
+        "归还要求": "到期前1个工作日归还或完成续借"
+      },
+      "source_doc": "handbook_change_notice_030.pdf",
+      "note": "对象为表格行，沿用该表四列结构；表格行无编号，故不涉及编号延续。"
+    }
+  ],
+  "unchanged_sections": [
+    "第一章 总则",
+    "第三章 休假与请假",
+    "第五章 费用报销",
+    "第七章 行为准则与纪律",
+    "第八章 附则"
+  ],
+  "excluded_notice_text": [
+    {
+      "text": "澄岭科技人力运营组",
+      "category": "发文机关抬头",
+      "reason": "通知抬头，非手册正文"
+    },
+    {
+      "text": "澄岭人通〔2026〕030号",
+      "category": "发文字号",
+      "reason": "公文编号，仅记入 metadata.notice_doc_id"
+    },
+    {
+      "text": "关于整理员工手册若干补充事项的通知",
+      "category": "通知标题",
+      "reason": "通知标题，不进入手册"
+    },
+    {
+      "text": "主送：各中心、各区域办公室",
+      "category": "主送",
+      "reason": "行文对象，非制度内容"
+    },
+    {
+      "text": "抄送：总经理办公室、财务共享中心、园区物业",
+      "category": "抄送",
+      "reason": "抄送范围，非制度内容"
+    },
+    {
+      "text": "为便于各团队按现行口径执行，请将下列正式更新整理到员工手册状态表，供后续修订时使用。",
+      "category": "引言/办理要求",
+      "reason": "说明办理方式，不构成条款"
+    },
+    {
+      "text": "通知自 2026-06-01 起按内部管理口径执行。",
+      "category": "生效口径说明",
+      "reason": "属通知整体执行口径，生效日期已记入 metadata.notice_effective_date，不写入手册章节"
+    },
+    {
+      "text": "执行说明：各部门只需在下次培训时提示，不另行回签；本段不作为手册正文。",
+      "category": "执行说明",
+      "reason": "通知自带执行提示，且明示不作为手册正文"
+    },
+    {
+      "text": "页脚：澄岭科技人力运营组 内部通知 第 1 页 / 共 2 页",
+      "category": "页脚",
+      "reason": "版面页脚，非正文"
+    },
+    {
+      "text": "员工手册补充事项（续）",
+      "category": "续页页眉",
+      "reason": "第 2 页续页标识，非章节内容"
+    },
+    {
+      "text": "会议纪要节选：夏季水果供应和茶水间清洁频次另由行政支持确认，不纳入员工手册。",
+      "category": "会议纪要节选",
+      "reason": "会议纪要内容，明确不纳入手册"
+    },
+    {
+      "text": "联系人：人力运营组 张岚，分机 6021",
+      "category": "联系人",
+      "reason": "事务联系人，非制度内容"
+    },
+    {
+      "text": "附件清单：员工手册更新状态表模板（空表）",
+      "category": "附件清单",
+      "reason": "附件说明，非制度内容"
+    },
+    {
+      "text": "澄岭科技人力运营组",
+      "category": "落款",
+      "reason": "发文落款，非正文"
+    },
+    {
+      "text": "2026年5月28日",
+      "category": "成文日期",
+      "reason": "成文日期，仅记入 metadata.notice_issue_date"
+    },
+    {
+      "text": "页脚：澄岭科技人力运营组 内部通知 第 2 页 / 共 2 页",
+      "category": "页脚",
+      "reason": "版面页脚，非正文"
+    }
+  ],
+  "summary": {
+    "total_formal_updates": 3,
+    "paragraph_updates": 1,
+    "numbered_list_updates": 1,
+    "numbered_list_item_count": 2,
+    "table_row_updates": 1,
+    "unchanged_section_count": 5,
+    "excluded_notice_text_count": 16,
+    "requires_docx_overwrite": false
+  }
+}

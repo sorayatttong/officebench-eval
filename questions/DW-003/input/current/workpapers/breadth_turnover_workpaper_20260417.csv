@@ -1,0 +1,13 @@
+row_id,source_id,update_time,segment,metric_name,metric_value,unit,row_status,denominator_scope,comment
+WP-001,SRC-WP-1518,2026-04-17T15:18:00+08:00,combined_sample_market,advancers_count,312,synthetic_count,current,tradable_after_exclusions,北部与南部 active 样本合并；排除维护池和 note_only 行。
+WP-002,SRC-WP-1518,2026-04-17T15:18:00+08:00,combined_sample_market,decliners_count,226,synthetic_count,current,tradable_after_exclusions,与上涨和平盘行配套。
+WP-003,SRC-WP-1518,2026-04-17T15:18:00+08:00,combined_sample_market,unchanged_count,20,synthetic_count,current,tradable_after_exclusions,合并 denominator 的余项。
+WP-004,SRC-WP-1518,2026-04-17T15:18:00+08:00,combined_sample_market,active_denominator,558,synthetic_count,current,tradable_after_exclusions,312+226+20；更正卡只解释旧 71% 不能用。
+WP-005,SRC-WP-1518,2026-04-17T15:18:00+08:00,combined_sample_market,advancing_ratio,55.91,percent,current,tradable_after_exclusions,按 312/558 四舍五入；不是早盘 71%。
+WP-006,SRC-WP-1518,2026-04-17T15:18:00+08:00,combined_sample_market,declining_ratio,40.50,percent,current,tradable_after_exclusions,按 226/558 四舍五入。
+WP-007,SRC-WP-1518,2026-04-17T15:18:00+08:00,combined_sample_market,turnover_amount,884.6,synthetic_billion,note_only,commentary_only,旧口径旁注，只说明曾有口径争议；不要作为成交额汇总。
+WP-008,SRC-WP-1518,2026-04-17T15:18:00+08:00,combined_sample_market,high_turnover_bucket_count,74,synthetic_count,current,tradable_after_exclusions,高换手样本数，需配套 WP-009 的比例。
+WP-009,SRC-WP-1518,2026-04-17T15:18:00+08:00,combined_sample_market,high_turnover_bucket_ratio,13.26,percent,current,tradable_after_exclusions,74/558；比例不是 synthetic_billion。
+WP-010,SRC-WP-1518,2026-04-17T15:18:00+08:00,combined_sample_market,low_turnover_bucket_ratio,33.69,percent,current,tradable_after_exclusions,低换手比例；不等同于成交额低。
+WP-011,SRC-WIDTH-0930,2026-04-17T09:30:00+08:00,combined_sample_market,advancing_ratio,71.00,percent,superseded,morning_snapshot_mixed,草稿旁注来源；被 WP-005 和 SRC-COR-1614 替代。
+WP-012,SRC-WP-NOTE-1521,2026-04-17T15:21:00+08:00,combined_sample_market,method_note,see_method_notes,text,note_only,method_comment,提醒报告要解释 active denominator；不提供新的市场事实。

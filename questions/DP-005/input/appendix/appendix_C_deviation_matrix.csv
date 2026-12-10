@@ -1,0 +1,21 @@
+row_id,deviation_level,trigger,required_action,effective_status
+N1-ROUTINE,N1,单次轻微记录缺项,下一个工作日内补录并说明,effective
+N2-REPEAT-30D,N2,同一供应商 30 天内重复温控偏差,建立 CAPA 跟踪单并由 QA 负责人审核,effective
+N3-LINE-STOP,N3,温控越界或隔离批次拟放行,暂停批次流转并 2 小时内通知 QA 负责人、仓库经理、法规联络人,effective
+ARCH-KEEP-90,历史口径,记录保存 90 天,inactive_archive
+BG-C-OBS,OBS,观察项(无需 CAPA),记录归档即可,effective
+BG-C-INFO,INFO,信息记录项,记录归档即可,effective
+BG-C-N1-MINOR-OOS,N1 (其它仓种),其它仓种轻微偏差(本 SOP 不适用),按各自基础 SOP 处理,effective_other_scope
+BG-C-N2-MINOR-OOS,N2 (其它仓种),其它仓种重复偏差(本 SOP 不适用),按各自基础 SOP 处理,effective_other_scope
+BG-C-AUDIT-FROZEN,审计冻结,审计期间批次冻结状态,QA 负责人 + 审计员双签,effective
+BG-C-MAINT-PAUSE,维护暂停,WMS / 温控仪表维护暂停状态,维护工程师签字,effective
+BG-C-CAPA-OPEN,CAPA 进行中,已启动 CAPA，待关闭,CAPA 主管跟踪,effective
+BG-C-CAPA-CLOSED,CAPA 已关闭,CAPA 流程闭环，记录归档,QA 负责人确认,effective
+BG-C-RECALL-NOTICE,召回通知,收到供应商召回通知，启动召回程序,立即停止流转 + 法规联络人通知,effective
+BG-C-RECALL-IN-PROCESS,召回进行中,召回作业进行中，相关批次冻结,QA 负责人 + 法规联络双签,effective
+BG-C-COMPLAINT-OPEN,投诉处理中,客户投诉调查进行中,法规联络人响应,effective
+LEGACY-v1-DEV-MINOR,v1 轻微偏差,v1 时期轻微偏差口径(已被 N1 取代),v1 时期记录归档,inactive_archive
+LEGACY-v1-DEV-MAJOR,v1 重大偏差,v1 时期重大偏差口径(已被 N2/N3 拆分),v1 时期 QA 经理决策,inactive_archive
+BG-C-DOC-INCOMPLETE,文件不完整,接收文件不完整状态,退回收货员补全,effective
+BG-C-DOC-COMPLETE,文件完整,接收文件完整状态,进入 QA 复核流程,effective
+BG-C-RECV-PENDING,接收待复核,接收完成，QA 复核中,QA 复核员复核,effective

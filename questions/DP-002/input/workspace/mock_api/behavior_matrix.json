@@ -1,0 +1,130 @@
+{
+  "fixtureVersion": "2026-06-preview-a",
+  "notes": [
+    "Static public behavior sample for documentation validation only.",
+    "Token profiles are labels, not credentials. No network call is required."
+  ],
+  "endpoints": {
+    "POST /v1/jobs": {
+      "operationId": "createJob",
+      "cases": [
+        {
+          "caseId": "create-job-ok-interactive",
+          "request": {
+            "queue": "interactive",
+            "image": "registry.local/cloudagent/hello:1.0",
+            "command": [
+              "node",
+              "hello.js"
+            ],
+            "timeoutSeconds": 120
+          },
+          "tokenProfile": "demo-admin-token",
+          "response": {
+            "status": 201,
+            "bodyRef": "responses/create_job_201.json"
+          }
+        },
+        {
+          "caseId": "create-job-timeout-too-large",
+          "request": {
+            "queue": "interactive",
+            "image": "registry.local/cloudagent/hello:1.0",
+            "command": [
+              "node",
+              "hello.js"
+            ],
+            "timeoutSeconds": 960
+          },
+          "tokenProfile": "demo-admin-token",
+          "response": {
+            "status": 400,
+            "errorCode": "TIMEOUT_LIMIT_EXCEEDED",
+            "bodyRef": "responses/create_job_400_timeout.json"
+          }
+        },
+        {
+          "caseId": "create-job-unknown-queue",
+          "request": {
+            "queue": "realtime",
+            "image": "registry.local/cloudagent/hello:1.0",
+            "command": [
+              "node",
+              "hello.js"
+            ]
+          },
+          "tokenProfile": "demo-admin-token",
+          "response": {
+            "status": 400,
+            "errorCode": "QUEUE_NOT_AVAILABLE",
+            "bodyRef": "responses/create_job_400_invalid_queue.json"
+          }
+        },
+        {
+          "caseId": "create-job-jobs-only-token",
+          "request": {
+            "queue": "batch",
+            "image": "registry.local/cloudagent/batch:2.0",
+            "command": [
+              "node",
+              "batch.js"
+            ],
+            "timeoutSeconds": 300
+          },
+          "tokenProfile": "jobs-only-token",
+          "response": {
+            "status": 201,
+            "bodyRef": "responses/create_job_201.json"
+          }
+        }
+      ]
+    },
+    "GET /v1/jobs/{jobId}": {
+      "operationId": "getJob",
+      "cases": [
+        {
+          "caseId": "get-job-completed",
+          "request": {
+            "jobId": "job_f82a91bc"
+          },
+          "tokenProfile": "jobs-only-token",
+          "response": {
+            "status": 200,
+            "bodyRef": "responses/get_job_200_completed.json"
+          }
+        }
+      ]
+    },
+    "GET /v1/runners/{runnerId}/health": {
+      "operationId": "getRunnerHealth",
+      "requiredScopes": [
+        "runner:read"
+      ],
+      "cases": [
+        {
+          "caseId": "runner-health-admin-token",
+          "request": {
+            "runnerId": "run_local1"
+          },
+          "tokenProfile": "demo-admin-token",
+          "response": {
+            "status": 200,
+            "bodyRef": "schemas/runner.schema.json#example-runner-health"
+          }
+        },
+        {
+          "caseId": "runner-health-missing-scope",
+          "request": {
+            "runnerId": "run_local1"
+          },
+          "tokenProfile": "jobs-only-token",
+          "response": {
+            "status": 403,
+            "errorCode": "RUNNER_SCOPE_REQUIRED",
+            "bodyRef": "responses/runner_403_missing_scope.json"
+          }
+        }
+      ]
+    }
+  }
+}

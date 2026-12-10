@@ -1,0 +1,29 @@
+{
+  "source_id": "SRC-THEME-1015",
+  "trade_date": "2026-04-17",
+  "update_time": "2026-04-17T10:15:00+08:00",
+  "source_status": "partially_superseded",
+  "desk_note": "早盘主题包仅用于理解工作稿旧说法；收盘行业/别名以 current/workpapers 下的交叉表和更正卡为准。",
+  "theme_rows": [
+    {
+      "theme_label": "智能终端",
+      "early_bucket": "theme_initial_pack",
+      "suggested_wording_at_1015": "主题热度靠前",
+      "later_handling": "must_split_by_segment",
+      "later_source_ids": [
+        "SRC-XWALK-1520",
+        "SRC-COR-1619"
+      ]
+    },
+    {
+      "theme_label": "绿能设备",
+      "early_bucket": "theme_initial_pack",
+      "suggested_wording_at_1015": "与智能终端共同带动",
+      "later_handling": "temper_to_mild_positive",
+      "later_source_ids": [
+        "SRC-XWALK-1520-G",
+        "SRC-CARD-1602"
+      ]
+    }
+  ]
+}

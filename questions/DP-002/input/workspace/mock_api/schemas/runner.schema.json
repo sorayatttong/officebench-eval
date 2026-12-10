@@ -1,0 +1,47 @@
+{
+  "$id": "https://example.invalid/schemas/cloudagent/runner.schema.json",
+  "title": "RunnerHealth",
+  "type": "object",
+  "required": [
+    "runnerId",
+    "state",
+    "lastHeartbeatAt",
+    "scopes"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "runnerId": {
+      "type": "string",
+      "pattern": "^run_[a-z0-9]{6}$"
+    },
+    "state": {
+      "enum": [
+        "idle",
+        "busy",
+        "offline"
+      ]
+    },
+    "lastHeartbeatAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "scopes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "examples": [
+    {
+      "anchor": "example-runner-health",
+      "runnerId": "run_local1",
+      "state": "idle",
+      "lastHeartbeatAt": "2026-06-18T09:10:55Z",
+      "scopes": [
+        "jobs:write",
+        "runner:read"
+      ]
+    }
+  ]
+}

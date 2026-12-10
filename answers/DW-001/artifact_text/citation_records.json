@@ -1,0 +1,489 @@
+{
+  "task": "citrinectl CLI / Python API 中文使用手册",
+  "repo_root": "input/sample_workspace/citrinectl",
+  "verification_method": "每条引用按 file+lines 读取源码片段，规范化空白后检查 quote 是否为该片段子串",
+  "summary": {
+    "total": 53,
+    "verified": 53,
+    "failed": []
+  },
+  "records": [
+    {
+      "id": "C01",
+      "section": "入口",
+      "claim": "控制台脚本 citrinectl 指向 citrinekit.cli:main",
+      "file": "input/sample_workspace/citrinectl/pyproject.toml",
+      "lines": "8-9",
+      "quote": "citrinectl = \"citrinekit.cli:main\"",
+      "verified": true
+    },
+    {
+      "id": "C02",
+      "section": "入口",
+      "claim": "版本 0.4.2",
+      "file": "input/sample_workspace/citrinectl/pyproject.toml",
+      "lines": "1-4",
+      "quote": "version = \"0.4.2\"",
+      "verified": true
+    },
+    {
+      "id": "C03",
+      "section": "入口",
+      "claim": "需要 Python >= 3.10",
+      "file": "input/sample_workspace/citrinectl/pyproject.toml",
+      "lines": "5",
+      "quote": "requires-python = \">=3.10\"",
+      "verified": true
+    },
+    {
+      "id": "C04",
+      "section": "入口",
+      "claim": "唯一运行期依赖是 PyYAML>=6.0（无 jsonschema）",
+      "file": "input/sample_workspace/citrinectl/pyproject.toml",
+      "lines": "6",
+      "quote": "dependencies = [\"PyYAML>=6.0\"]",
+      "verified": true
+    },
+    {
+      "id": "C05",
+      "section": "入口",
+      "claim": "[tool.citrinekit.docs] 仅元数据，代码不读取",
+      "file": "input/sample_workspace/citrinectl/pyproject.toml",
+      "lines": "11-14",
+      "quote": "primary_docs = [\"docs/quickstart.md\", \"docs/api-client.md\", \"docs/output-format.md\"]",
+      "verified": true
+    },
+    {
+      "id": "C06",
+      "section": "CLI",
+      "claim": "子命令必填：只有 scan / explain",
+      "file": "input/sample_workspace/citrinectl/src/citrinekit/cli.py",
+      "lines": "11-14",
+      "quote": "subcommands = parser.add_subparsers(dest=\"command\", required=True)",
+      "verified": true
+    },
+    {
+      "id": "C07",
+      "section": "CLI",
+      "claim": "scan 的 --format 枚举 table|jsonl|summary",
+      "file": "input/sample_workspace/citrinectl/src/citrinekit/cli.py",
+      "lines": "18-23",
+      "quote": "choices=[\"table\", \"jsonl\", \"summary\"]",
+      "verified": true
+    },
+    {
+      "id": "C08",
+      "section": "CLI",
+      "claim": "--format 缺省时回落到解析后配置",
+      "file": "input/sample_workspace/citrinectl/src/citrinekit/cli.py",
+      "lines": "40",
+      "quote": "output_format = args.format or settings[\"output\"][\"format\"]",
+      "verified": true
+    },
+    {
+      "id": "C09",
+      "section": "CLI",
+      "claim": "--include-warnings 与配置取 OR，只能开不能关",
+      "file": "input/sample_workspace/citrinectl/src/citrinekit/cli.py",
+      "lines": "41",
+      "quote": "include_warnings = args.include_warnings or bool(settings[\"output\"].get(\"include_warnings\"))",
+      "verified": true
+    },
+    {
+      "id": "C10",
+      "section": "CLI",
+      "claim": "explain 只注册 job_file 与 --profile，无 --format",
+      "file": "input/sample_workspace/citrinectl/src/citrinekit/cli.py",
+      "lines": "31-34",
+      "quote": "help=\"print config and schema notes for a job file\"",
+      "verified": true
+    },
+    {
+      "id": "C11",
+      "section": "CLI",
+      "claim": "explain 的 schema 路径是硬编码字符串",
+      "file": "input/sample_workspace/citrinectl/src/citrinekit/cli.py",
+      "lines": "47-52",
+      "quote": "schema=schemas/scan-result.schema.json",
+      "verified": true
+    },
+    {
+      "id": "C12",
+      "section": "CLI",
+      "claim": "main 打印 handler 返回值后统一返回 0",
+      "file": "input/sample_workspace/citrinectl/src/citrinekit/cli.py",
+      "lines": "55-60",
+      "quote": "print(output)",
+      "verified": true
+    },
+    {
+      "id": "C13",
+      "section": "API",
+      "claim": "job_id 只由文件名推导，不读 job 内容",
+      "file": "input/sample_workspace/citrinectl/src/citrinekit/client.py",
+      "lines": "31-32",
+      "quote": "job_id = job_path.rsplit(\"/\", 1)[-1].replace(\".yaml\", \"\")",
+      "verified": true
+    },
+    {
+      "id": "C14",
+      "section": "API",
+      "claim": "summary record 的 message 是写死的 '2 checks completed'",
+      "file": "input/sample_workspace/citrinectl/src/citrinekit/client.py",
+      "lines": "33-39",
+      "quote": "\"message\": \"2 checks completed\",",
+      "verified": true
+    },
+    {
+      "id": "C15",
+      "section": "API",
+      "claim": "warning record 只在 include_warnings 为真时追加",
+      "file": "input/sample_workspace/citrinectl/src/citrinekit/client.py",
+      "lines": "47",
+      "quote": "if include_warnings:",
+      "verified": true
+    },
+    {
+      "id": "C16",
+      "section": "API",
+      "claim": "ScanResult 字段为 job_id / records / warning_count",
+      "file": "input/sample_workspace/citrinectl/src/citrinekit/client.py",
+      "lines": "9-13",
+      "quote": "warning_count: int",
+      "verified": true
+    },
+    {
+      "id": "C17",
+      "section": "API",
+      "claim": "to_summary 输出纯文本 job=..; warnings=..; records=..",
+      "file": "input/sample_workspace/citrinectl/src/citrinekit/client.py",
+      "lines": "18-19",
+      "quote": "f\"job={self.job_id}; warnings={self.warning_count}; records={len(self.records)}\"",
+      "verified": true
+    },
+    {
+      "id": "C18",
+      "section": "API",
+      "claim": "ScanClient.from_profile 走 load_profile 解析",
+      "file": "input/sample_workspace/citrinectl/src/citrinekit/client.py",
+      "lines": "26-29",
+      "quote": "settings = load_profile(profile_name)",
+      "verified": true
+    },
+    {
+      "id": "C19",
+      "section": "API",
+      "claim": "包级只导出 ScanClient 与 ScanResult",
+      "file": "input/sample_workspace/citrinectl/src/citrinekit/__init__.py",
+      "lines": "3-5",
+      "quote": "__all__ = [\"ScanClient\", \"ScanResult\"]",
+      "verified": true
+    },
+    {
+      "id": "C20",
+      "section": "config",
+      "claim": "配置文件按源码布局 parents[2] 定位",
+      "file": "input/sample_workspace/citrinectl/src/citrinekit/config.py",
+      "lines": "10-11",
+      "quote": "DEFAULTS_PATH = Path(__file__).resolve().parents[2]",
+      "verified": true
+    },
+    {
+      "id": "C21",
+      "section": "config",
+      "claim": "CITRINE_PROFILE_FILE 整体替换 profile 文件",
+      "file": "input/sample_workspace/citrinectl/src/citrinekit/config.py",
+      "lines": "31",
+      "quote": "os.environ.get(\"CITRINE_PROFILE_FILE\", PROFILES_PATH)",
+      "verified": true
+    },
+    {
+      "id": "C22",
+      "section": "config",
+      "claim": "profile 名优先级：参数 > CITRINE_DEFAULT_PROFILE > default_profile",
+      "file": "input/sample_workspace/citrinectl/src/citrinekit/config.py",
+      "lines": "33",
+      "quote": "os.environ.get(\"CITRINE_DEFAULT_PROFILE\")",
+      "verified": true
+    },
+    {
+      "id": "C23",
+      "section": "config",
+      "claim": "未知 profile 静默回落为空覆盖",
+      "file": "input/sample_workspace/citrinectl/src/citrinekit/config.py",
+      "lines": "34",
+      "quote": ".get(\"profiles\", {}).get(selected, {})",
+      "verified": true
+    },
+    {
+      "id": "C24",
+      "section": "config",
+      "claim": "深合并只覆盖 profile 实际提供的字段",
+      "file": "input/sample_workspace/citrinectl/src/citrinekit/config.py",
+      "lines": "14-21",
+      "quote": "merged[key] = _deep_merge(merged[key], value)",
+      "verified": true
+    },
+    {
+      "id": "C25",
+      "section": "config",
+      "claim": "默认输出格式是 summary",
+      "file": "input/sample_workspace/citrinectl/config/defaults.yaml",
+      "lines": "5-7",
+      "quote": "format: summary",
+      "verified": true
+    },
+    {
+      "id": "C26",
+      "section": "config",
+      "claim": "local-dev 使用 jsonl 且打开 warnings",
+      "file": "input/sample_workspace/citrinectl/config/profiles.example.yaml",
+      "lines": "9-15",
+      "quote": "format: jsonl",
+      "verified": true
+    },
+    {
+      "id": "C27",
+      "section": "config",
+      "claim": "profile schema 限制 timeout_seconds>=1、retry_count>=0",
+      "file": "input/sample_workspace/citrinectl/schemas/profile.schema.json",
+      "lines": "15-16",
+      "quote": "\"timeout_seconds\": {\"type\": \"integer\", \"minimum\": 1}",
+      "verified": true
+    },
+    {
+      "id": "C28",
+      "section": "config",
+      "claim": "profile schema 禁止 scan 内多余字段",
+      "file": "input/sample_workspace/citrinectl/schemas/profile.schema.json",
+      "lines": "12-19",
+      "quote": "\"additionalProperties\": false",
+      "verified": true
+    },
+    {
+      "id": "C29",
+      "section": "config",
+      "claim": "profile schema 的 format 枚举与 CLI 一致",
+      "file": "input/sample_workspace/citrinectl/schemas/profile.schema.json",
+      "lines": "23",
+      "quote": "\"enum\": [\"table\", \"jsonl\", \"summary\"]",
+      "verified": true
+    },
+    {
+      "id": "C30",
+      "section": "output",
+      "claim": "record 必填 record_type/job_id/status",
+      "file": "input/sample_workspace/citrinectl/schemas/scan-result.schema.json",
+      "lines": "5",
+      "quote": "\"required\": [\"record_type\", \"job_id\", \"status\"]",
+      "verified": true
+    },
+    {
+      "id": "C31",
+      "section": "output",
+      "claim": "status 枚举含 blocked，但代码只产出 ok/warning",
+      "file": "input/sample_workspace/citrinectl/schemas/scan-result.schema.json",
+      "lines": "12-15",
+      "quote": "\"enum\": [\"ok\", \"warning\", \"blocked\"]",
+      "verified": true
+    },
+    {
+      "id": "C32",
+      "section": "output",
+      "claim": "metric 记录条件必填 metrics；summary/warning 必填 message",
+      "file": "input/sample_workspace/citrinectl/schemas/scan-result.schema.json",
+      "lines": "23-32",
+      "quote": "\"then\": {\"required\": [\"metrics\"]}",
+      "verified": true
+    },
+    {
+      "id": "C33",
+      "section": "output",
+      "claim": "jsonl 使用 sort_keys=True 输出",
+      "file": "input/sample_workspace/citrinectl/src/citrinekit/render.py",
+      "lines": "9-13",
+      "quote": "json.dumps(record, sort_keys=True)",
+      "verified": true
+    },
+    {
+      "id": "C34",
+      "section": "output",
+      "claim": "summary 模式只追加 warning_details=included 标记",
+      "file": "input/sample_workspace/citrinectl/src/citrinekit/render.py",
+      "lines": "14-18",
+      "quote": "warning_details=included",
+      "verified": true
+    },
+    {
+      "id": "C35",
+      "section": "output",
+      "claim": "table 模式为固定表头 + 单行数据",
+      "file": "input/sample_workspace/citrinectl/src/citrinekit/render.py",
+      "lines": "19-20",
+      "quote": "JOB ID        STATUS    RECORDS",
+      "verified": true
+    },
+    {
+      "id": "C36",
+      "section": "output",
+      "claim": "未知 output_format 抛 ValueError",
+      "file": "input/sample_workspace/citrinectl/src/citrinekit/render.py",
+      "lines": "21",
+      "quote": "raise ValueError(f\"unsupported output_format: {output_format}\")",
+      "verified": true
+    },
+    {
+      "id": "C37",
+      "section": "examples",
+      "claim": "示例 JSONL 三条 record 与 schema 一致",
+      "file": "input/sample_workspace/citrinectl/examples/output/scan_summary.jsonl",
+      "lines": "1-3",
+      "quote": "\"record_type\":\"summary\"",
+      "verified": true
+    },
+    {
+      "id": "C38",
+      "section": "caveat",
+      "claim": "--json 未注册，只存在于历史片段",
+      "file": "input/sample_workspace/citrinectl/examples/legacy/old_json_flag.txt",
+      "lines": "3-6",
+      "quote": "citrinectl scan tests/fixtures/minimal_job.yaml --json",
+      "verified": true
+    },
+    {
+      "id": "C39",
+      "section": "caveat",
+      "claim": "版本迁移说明确认 --json 与 run 已废弃",
+      "file": "input/sample_workspace/citrinectl/docs/migration-v1.md",
+      "lines": "7-10",
+      "quote": "citrinectl run",
+      "verified": true
+    },
+    {
+      "id": "C40",
+      "section": "caveat",
+      "claim": "docs 中的 scan.timeout 与真实键名 timeout_seconds 不一致",
+      "file": "input/sample_workspace/citrinectl/docs/config-resolution.md",
+      "lines": "11-13",
+      "quote": "`scan.timeout`",
+      "verified": true
+    },
+    {
+      "id": "C41",
+      "section": "caveat",
+      "claim": "roadmap 条目为未来计划，非当前功能",
+      "file": "input/sample_workspace/citrinectl/notes/roadmap_draft.txt",
+      "lines": "3-8",
+      "quote": "remote profile sync",
+      "verified": true
+    },
+    {
+      "id": "C42",
+      "section": "caveat",
+      "claim": "experimental 函数直接 NotImplementedError",
+      "file": "input/sample_workspace/citrinectl/src/citrinekit/experimental.py",
+      "lines": "4-11",
+      "quote": "raise NotImplementedError(\"experimental only\")",
+      "verified": true
+    },
+    {
+      "id": "C43",
+      "section": "docs",
+      "claim": "quickstart 明确 explain 不接受 --format",
+      "file": "input/sample_workspace/citrinectl/docs/quickstart.md",
+      "lines": "21-23",
+      "quote": "does not accept",
+      "verified": true
+    },
+    {
+      "id": "C44",
+      "section": "docs",
+      "claim": "api-client 明确 scan_job 没有 format 参数",
+      "file": "input/sample_workspace/citrinectl/docs/api-client.md",
+      "lines": "22-25",
+      "quote": "no `format=\"table\"` argument on `scan_job()`",
+      "verified": true
+    },
+    {
+      "id": "C45",
+      "section": "docs",
+      "claim": "渲染器不输出 XML/CSV/webhook",
+      "file": "input/sample_workspace/citrinectl/docs/output-format.md",
+      "lines": "20-21",
+      "quote": "does not currently emit XML, CSV, or remote webhook events",
+      "verified": true
+    },
+    {
+      "id": "C46",
+      "section": "docs",
+      "claim": "README 自述不是完整参考",
+      "file": "input/sample_workspace/citrinectl/README.md",
+      "lines": "8-10",
+      "quote": "intentionally brief",
+      "verified": true
+    },
+    {
+      "id": "C47",
+      "section": "examples",
+      "claim": "命令行示例脚本的两种典型调用",
+      "file": "input/sample_workspace/citrinectl/examples/cli/scan_minimal.sh",
+      "lines": "4",
+      "quote": "citrinectl scan tests/fixtures/minimal_job.yaml --format summary",
+      "verified": true
+    },
+    {
+      "id": "C48",
+      "section": "examples",
+      "claim": "Python 示例使用 local-dev + include_warnings=True",
+      "file": "input/sample_workspace/citrinectl/examples/python/use_client.py",
+      "lines": "1-8",
+      "quote": "ScanClient.from_profile(\"local-dev\")",
+      "verified": true
+    },
+    {
+      "id": "C49",
+      "section": "examples",
+      "claim": "minimal_job fixture 的 job_id 与文件名一致",
+      "file": "input/sample_workspace/citrinectl/tests/fixtures/minimal_job.yaml",
+      "lines": "1-9",
+      "quote": "job_id: minimal_job",
+      "verified": true
+    },
+    {
+      "id": "C50",
+      "section": "examples",
+      "claim": "broken fixture 的 job_id 与文件名不一致，证明内容未被读取",
+      "file": "input/sample_workspace/citrinectl/tests/fixtures/broken_optional_fields.yaml",
+      "lines": "1-7",
+      "quote": "job_id: optional_fields_missing",
+      "verified": true
+    },
+    {
+      "id": "C51",
+      "section": "examples",
+      "claim": "sample-items.txt 只是被 target.path 引用的数据文件",
+      "file": "input/sample_workspace/citrinectl/examples/data/sample-items.txt",
+      "lines": "1-3",
+      "quote": "item: alpha",
+      "verified": true
+    },
+    {
+      "id": "C52",
+      "section": "config",
+      "claim": "defaults.yaml 的 paths 指向两份 schema",
+      "file": "input/sample_workspace/citrinectl/config/defaults.yaml",
+      "lines": "8-10",
+      "quote": "schema: schemas/scan-result.schema.json",
+      "verified": true
+    },
+    {
+      "id": "C53",
+      "section": "config",
+      "claim": "profile schema 要求顶层有 profiles 且封闭",
+      "file": "input/sample_workspace/citrinectl/schemas/profile.schema.json",
+      "lines": "5",
+      "quote": "\"required\": [\"profiles\"]",
+      "verified": true
+    }
+  ]
+}

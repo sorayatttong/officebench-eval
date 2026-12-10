@@ -1,0 +1,9 @@
+Extracted text layer for service_packet_textlayer.pdf
+Supplier: Delta Field Services
+Packet title: May call-out service packet
+Document section: invoice page copied from packet
+Document number: DFS-0503-CALL
+Service date: 2026-05-01
+Site: loading dock sensor relay
+Amount printed: 1,128.00 USD
+Sidecar note: original packet also referenced a nonbilling meeting note.

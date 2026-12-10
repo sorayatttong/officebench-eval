@@ -1,0 +1,23 @@
+Conflict in the payment terms: the operative payment period, and consequently the date on which a late charge begins to accrue, are stated two different ways in the same excerpt.
+
+The inconsistent provisions
+1. Clause 4.1 (Payment Terms) requires payment of each undisputed invoice "within 30 calendar days from the invoice date."
+2. Schedule B — Commercial Summary states the "standard payment term agreed during commercial review: 45 calendar days from invoice date."
+
+These are the two provisions that directly contradict each other: the due date for the same invoice is day 30 under Clause 4.1 and day 45 under Schedule B, a 15-day gap.
+
+3. Clause 4.2 (Late Payment) applies a 1.0% per month late charge to any amount unpaid "after the due date described in Clause 4.1." Tied to Clause 4.1, the charge therefore starts on day 31.
+4. Schedule B — Finance Note says "no late payment fee should apply before day 46 because the account remains within the agreed term until then."
+
+Clause 4.2 and the Schedule B Finance Note are therefore inconsistent as to when the late charge starts: day 31 versus day 46. This is not an independent error but the direct arithmetic consequence of items 1 and 2 — each late-fee statement is correct relative to its own payment period (Clause 4.2 follows the 30-day term; the Finance Note follows the 45-day term), which is why the two blocks look internally sound while contradicting each other.
+
+5. Clause 9.3 (Termination for Delay) is collateral damage: it triggers supplier suspension after "two late invoices" measured against "the contractual term," a term the document never fixes. Under Clause 4.1 an invoice is late on day 31; under Schedule B it is not late until day 46, so the point at which suspension exposure begins is left indeterminate by the same 15-day discrepancy.
+
+Practical effect
+During days 31-45 after the invoice date, the document simultaneously holds that the customer is in breach and subject to a 1.0% monthly charge (Clauses 4.1 and 4.2) and that the customer is still inside the agreed term with no fee payable (Schedule B, both entries). That window is the concrete zone of conflict.
+
+Note on which text controls
+The margin note states that the schedules were updated after the main clauses but that the payment wording was never checked for consistency. That indicates the 45-day Schedule B figure is the later commercial agreement and that Clause 4.1 and Clause 4.2 were left stale. However, this is only a marginal annotation, not contract text: the body contains no correction note, no order-of-precedence or "schedules prevail" clause, and no definition of the contractual term. The inconsistency is therefore unresolved on the face of the document and would need explicit correction or a precedence provision rather than being silently reconciled by the reader.
+
+Summary
+The single conflict is a 30-day versus 45-day payment term (Clause 4.1 against the Schedule B Commercial Summary), which propagates into a day-31 versus day-46 start for the 1.0% monthly late charge (Clause 4.2 against the Schedule B Finance Note) and leaves the "two late invoices" suspension trigger in Clause 9.3 without a determinate measure. Each block is internally consistent; the two blocks disagree with each other.

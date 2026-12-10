@@ -1,0 +1,11 @@
+ts_code,display_name,exchange,market_board,listing_segment,is_risk_warning,industry,listed_date,status_source
+600519.SH,贵州茅台,SSE,主板,主板,N,食品饮料,20010827,SECMASTER-202606
+300750.SZ,宁德时代,SZSE,创业板,创业板,N,电力设备,20180611,SECMASTER-202606
+688981.SH,中芯国际,SSE,科创板,科创板,N,电子,20200716,SECMASTER-202606
+002475.SZ,立讯精密,SZSE,主板,中小板,N,电子,20100915,SECMASTER-202606
+000001.SZ,平安银行,SZSE,主板,主板,N,银行,19910403,SECMASTER-202606
+600777.SH,新潮能源,SSE,主板,主板,Y,石油石化,19961121,SECMASTER-202606
+601012.SH,隆基绿能,SSE,主板,主板,N,电力设备,20120411,SECMASTER-202606
+603882.SH,海岚装备,SSE,主板,主板,N,高端装备,20170517,SECMASTER-202606
+601318.SH,中国平安,SSE,主板,主板,N,非银金融,20070301,SECMASTER-202606
+000858.SZ,五粮液,SZSE,主板,主板,N,食品饮料,19980427,SECMASTER-202606

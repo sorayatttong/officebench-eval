@@ -1,0 +1,6 @@
+@article{hsieh2023distillstepbystep,
+  title={Distilling Step-by-Step! Outperforming Larger Language Models with Less Training Data and Smaller Model Sizes},
+  author={Hsieh, Cheng-Yu and others},
+  journal={arXiv preprint arXiv:2305.02301},
+  year={2023}
+}

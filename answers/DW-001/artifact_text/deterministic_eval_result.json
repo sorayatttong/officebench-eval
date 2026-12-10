@@ -1,0 +1,138 @@
+{
+  "task": "citrinectl CLI 与 Python API 中文使用手册（离线只读代码/文档探索）",
+  "deliverable": "artifact_text/final_answer.md",
+  "repo_under_review": "input/sample_workspace/citrinectl",
+  "method": [
+    "全量阅读 27 个文件（src/config/schemas/docs/examples/tests/notes）",
+    "在 /tmp 副本上以 PYTHONPATH=src 实际运行 CLI 与 API 验证行为，仓库保持只读",
+    "对每条引用做 file+lines+quote 机器校验，对示例仓库做 sha256 完整性校验"
+  ],
+  "deliverable_metrics": {
+    "bytes": 25390,
+    "lines": 339,
+    "h2_sections": [
+      "1. 一句话定位",
+      "2. 可执行入口与运行前提",
+      "3. CLI 命令与参数",
+      "4. Python API 入口",
+      "5. 配置 / 默认值 / schema 的关系",
+      "6. examples 与输出格式",
+      "7. unsupported / ambiguous caveats",
+      "8. 上手清单",
+      "9. 证据文件索引"
+    ],
+    "citation_records": 53,
+    "citations_verified": 53
+  },
+  "observed_behavior_samples": {
+    "default_scan": "job=minimal_job; warnings=0; records=2",
+    "jsonl_keys": [
+      "job_id",
+      "message",
+      "record_type",
+      "status"
+    ],
+    "jsonl_record_count": 2,
+    "jsonl_with_warnings_record_count": 3,
+    "table_status_column": "ok（硬编码）",
+    "explain_output": "job=<path>; profile=<name>; schema=schemas/scan-result.schema.json",
+    "exit_codes": {
+      "ok": 0,
+      "argparse_error": 2,
+      "render_value_error": 1
+    },
+    "nonexistent_job_file": "仍返回 status=ok（文件未打开）",
+    "unknown_profile": "静默回落为默认配置，不报错"
+  },
+  "checks": [
+    {
+      "id": "R1",
+      "requirement": "覆盖 CLI commands/options：可执行入口、命令格式、重要参数、典型调用示例",
+      "status": "pass",
+      "evidence": "final_answer.md §2–§3：入口 citrinekit.cli:main、scan/explain 命令格式、四个参数表格、examples/cli/*.sh 调用示例"
+    },
+    {
+      "id": "R2",
+      "requirement": "覆盖 Python API 入口：import/function/class、调用方式、与 CLI 差异",
+      "status": "pass",
+      "evidence": "final_answer.md §4：导入方式表、ScanClient/ScanResult 签名、use_client.py 示例、§4.3 CLI/API 差异表"
+    },
+    {
+      "id": "R3",
+      "requirement": "覆盖 config/default/schema 关系：默认来源、schema 约束、示例配置到行为的映射",
+      "status": "pass",
+      "evidence": "final_answer.md §5：三层解析、配置项消费情况表、环境变量表、schema 约束与未校验说明、profile→行为映射表"
+    },
+    {
+      "id": "R4",
+      "requirement": "覆盖 examples 与 output format：示例输入/输出、输出字段确认",
+      "status": "pass",
+      "evidence": "final_answer.md §6：fixture 说明、三种模式表、scan-result schema 字段、示例文件与真实渲染的键序差异"
+    },
+    {
+      "id": "R5",
+      "requirement": "覆盖 unsupported/ambiguous caveats：stale docs、roadmap、experimental、未接入路径",
+      "status": "pass",
+      "evidence": "final_answer.md §7：15 条 caveat，含 --json / citrinectl run / scan.timeout / roadmap / experimental / 惰性配置 / 部署限制"
+    },
+    {
+      "id": "R6",
+      "requirement": "关键说法给出工作区内路径证据，并用文档与源码交叉验证",
+      "status": "pass",
+      "evidence": "citation_records.json：53/53 条引用通过 file+lines+quote 机器校验；覆盖 docs/ config/ schemas/ examples/ src/ 五类材料"
+    },
+    {
+      "id": "R7",
+      "requirement": "回答为中文 Markdown，必要 English CLI/API/path 术语保留",
+      "status": "pass",
+      "evidence": "中文字符数 2529；标题结构：功能/入口、CLI、API、config/schema、examples/output、caveats、上手清单、证据索引"
+    },
+    {
+      "id": "R8",
+      "requirement": "未修改、新增、删除或重命名示例仓库内任何文件",
+      "status": "pass",
+      "evidence": "27/27 个输入文件 sha256 未变；changed=[]；missing=[]；repo 内新增文件=[]"
+    },
+    {
+      "id": "F1",
+      "requirement": "scan_job 不解析 job 文件（无 open/read/yaml 调用），job_id 取自文件名",
+      "status": "pass",
+      "evidence": "src/citrinekit/client.py 全文无文件读取与 YAML 解析；job_id = job_path.rsplit('/',1)[-1].replace('.yaml','')（第 32 行）"
+    },
+    {
+      "id": "F2",
+      "requirement": "运行期不做 schema 校验（无 jsonschema 依赖/导入）",
+      "status": "pass",
+      "evidence": "src/*.py 与 pyproject.toml 均无 jsonschema；load_profile 仅 YAML 读取 + 深合并"
+    },
+    {
+      "id": "F3",
+      "requirement": "docs 中 scan.timeout 与真实键名 timeout_seconds 不一致",
+      "status": "pass",
+      "evidence": "docs/config-resolution.md 第 11 行写 scan.timeout；config/defaults.yaml 第 4 行与 schemas/profile.schema.json 第 16 行为 timeout_seconds"
+    },
+    {
+      "id": "F4",
+      "requirement": "cli.py 无 __main__ 守卫，python -m 调用不可用",
+      "status": "pass",
+      "evidence": "src/citrinekit/cli.py 结尾为 main() 定义；src/citrinekit/ 下无 __main__.py；实测 python -m citrinekit.cli 静默退出 0"
+    },
+    {
+      "id": "F5",
+      "requirement": "experimental.py 未接入 CLI/API，调用即 NotImplementedError",
+      "status": "pass",
+      "evidence": "两个函数均 raise NotImplementedError；cli.py / __init__.py 均未引用该模块"
+    },
+    {
+      "id": "F6",
+      "requirement": "配置文件用 parents[2] 定位，安装到 site-packages 后失效",
+      "status": "pass",
+      "evidence": "src/citrinekit/config.py 第 10–11 行；pyproject.toml 未声明 package-data，config/ 不随包安装；实测装到独立目录后 FileNotFoundError"
+    }
+  ],
+  "summary": {
+    "total": 14,
+    "passed": 14,
+    "failed": []
+  }
+}

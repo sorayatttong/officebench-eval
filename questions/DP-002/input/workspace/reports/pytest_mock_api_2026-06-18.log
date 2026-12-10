@@ -1,0 +1,33 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.9, pytest-8.2.2, pluggy-1.5.0
+rootdir: /workspace/cloudagent-sdk-workspace
+configfile: pyproject.toml
+collected 9 items
+
+tests/mock_api/test_jobs.py::test_create_job_interactive PASSED          [ 11%]
+tests/mock_api/test_jobs.py::test_reject_timeout_above_limit PASSED      [ 22%]
+tests/mock_api/test_jobs.py::test_reject_unknown_queue PASSED            [ 33%]
+tests/examples/test_quickstart.py::test_quickstart_compiles FAILED       [ 44%]
+tests/mock_api/test_runners.py::test_runner_health_requires_scope PASSED [ 55%]
+tests/mock_api/test_runners.py::test_runner_health_docs_claim ERROR      [ 66%]
+tests/examples/test_retry_runner.py::test_retry_runner_transients SKIPPED [ 77%]
+tests/config/test_defaults.py::test_default_timeout_matches_docs PASSED  [ 88%]
+tests/config/test_env_fixture.py::test_env_uses_loopback PASSED          [100%]
+
+=================================== FAILURES ===================================
+___________________________ test_quickstart_compiles ___________________________
+E   AssertionError: expected response field `jobId`; example referenced `job_id`
+E   Source hint: examples/quickstart.ts:18
+E   Schema hint: mock_api/schemas/job.schema.json#$id
+
+==================================== ERRORS ====================================
+________________ ERROR at setup of test_runner_health_docs_claim ________________
+E   OSError: [Errno 98] address already in use: '127.0.0.1:4517'
+E   Setup hint: docs/setup_local_mock.md#startup-checks
+E   Runner doc hint: docs/runners_api.md#runner-health
+
+=========================== short test summary info ============================
+FAILED tests/examples/test_quickstart.py::test_quickstart_compiles - AssertionError
+ERROR tests/mock_api/test_runners.py::test_runner_health_docs_claim - OSError
+SKIPPED tests/examples/test_retry_runner.py::test_retry_runner_transients - MOCK_ENABLE_TRANSIENTS=false
+============== 1 failed, 6 passed, 1 skipped, 1 error in 4.82s ===============

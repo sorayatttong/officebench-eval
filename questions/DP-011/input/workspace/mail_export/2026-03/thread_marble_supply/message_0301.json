@@ -1,0 +1,11 @@
+{
+  "message_id": "msg-20260301-marble-01",
+  "thread_id": "thread_marble_supply",
+  "sent_local": "2026-03-01 09:42",
+  "subject": "三月石材备品：门户导出的附件请先入档",
+  "body_excerpt": "运营同事把供应商门户里的文档导出了一份。请以附件正文和旁边的说明为准，邮件正文只说明归档背景；导出文件名可能没有反映文档标题。",
+  "attachment_refs": [
+    "attachments/export_doc_03a_textlayer.pdf",
+    "attachments/export_doc_03b_note.txt"
+  ]
+}

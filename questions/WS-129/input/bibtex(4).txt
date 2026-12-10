@@ -1,0 +1,17 @@
+@misc{zeng2025asap,
+  title         = {Efficient Code Reasoning via First-Token Surprisal},
+  author        = {Zeng, Wenhao and Wang, Yaoning and Hu, Chao and Shi, Yuling and Wan, Chengcheng and Zhang, Hongyu and Gu, Xiaodong},
+  year          = {2025},
+  eprint        = {2508.05988},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AI}
+}
+
+@misc{shen2025codi,
+  title         = {CODI: Compressing Chain-of-Thought into Continuous Space via Self-Distillation},
+  author        = {Shen, Zhenyi and Yan, Hanqi and Zhang, Linhai and Hu, Zhanghao and Du, Yali and He, Yulan},
+  year          = {2025},
+  eprint        = {2502.21074},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL}
+}

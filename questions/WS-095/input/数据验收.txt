@@ -1,0 +1,55 @@
+### Data Recovery
+When product and engineering determine that recovery from SaaS is impossible, and after explicit authorization from the client, deliver a recovery tool for operations staff or administrators to use; the recovery list is provided by product and engineering or by the client.
+
+### Recovery Timeliness
+
+| Type | Subcategory | Timeliness | Notes |
+| --- | --- | --- | --- |
+| Recovery timeliness | Data recovery | Hour-level (for most documents; very large documents require separate evaluation) |  |
+
+
+### Recovery Logs
+Keep detailed logs for data recovery scenarios, including operation identifiers, duration, user identifiers, and recovered document identifiers.
+
+## Acceptance Method
+
+### Functional Verification (to be supplemented after the technical solution takes shape)
+Goal: verify the effectiveness and timeliness of CCM data backup, and the accuracy and timeliness of recovery
+Acceptance parties: architecture team, quality team
+Issue an acceptance report to the client
+
+### Data Verification
+
+#### Monitoring Dashboard
+Provide an acceptance report for full backup; provide a backup monitoring dashboard to observe the process.
+
+#### Sampling Inspection
+Randomly select several CCM document identifiers from the SaaS environment and query matches in the third-party cloud. The check passes if they match completely.
+
+# Requirement Stakeholders
+
+# Follow-up Plan
+1. Resolve pending review items (before the specified milestone)
+2. Each business line confirms the R&D POC and provides a schedule for the technical solution review (before the specified milestone)
+3. Complete the technical solution review and finalize the schedule
+
+# To-Do Items (General)
+1. Confirm the agreed bandwidth resources of the third-party cloud
+2. Finalize the hybrid deployment SDK rate-limiting solution
+3. Clarify stability requirements and responsibility boundaries for third-party cloud storage
+4. Align business-line requirements for the definition of minute-level
+5. IM: confirm the storage ownership of specific message types
+6. Drive: clarify the source-data handling rules when data is deleted
+7. CCM: clarify roles and procedures for batch recovery operations
+8. CCM: confirm encryption requirements for backup artifacts
+9. CCM: clarify the change definition for incremental backup
+
+# To-Do Consensus (General)
+1. Third-party cloud bandwidth: the client handles deployment and maintenance of the storage service independently
+2. SDK rate limiting: configure according to existing capabilities
+3. Storage stability: requirements and responsibility boundaries have been clarified
+4. Message resource ownership: audio, files, images, and similar content are stored in Drive
+5. Drive deletion handling: delete the third-party backup synchronously
+6. CCM batch recovery: product and engineering confirm SaaS recovery is impossible -> client authorizes -> operations staff/administrator executes
+7. CCM encryption: use the client's own key
+8. CCM incremental changes: align with the definition agreed by relevant roles

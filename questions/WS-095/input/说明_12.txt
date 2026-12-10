@@ -1,0 +1,26 @@
+[Version Notes]
+Version: V5.15
+Release Date: 2024-07-15
+Release Owner: Product Manager 4
+
+Version Highlights:
+New Features:
+1. Feature A: User experience improvement) about 21%
+2. Feature B: Operation simplification) about 15%
+
+Issues Fixed:
+- Fixed) defects
+- Resolved 12 user complaints
+- Performance optimized by 26%
+
+Optimization Improvements:
+- User interface optimization
+- Performance improvement
+- Security enhancement
+- Compatibility improvement
+
+Known Limitations:
+- Temporarily does not support)
+
+Upgrade Recommendation:
+Recommended for all users, especially those with performance and security requirements

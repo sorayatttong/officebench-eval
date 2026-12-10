@@ -1,0 +1,35 @@
+[Data Security Report]
+Report ID: SEC-0004
+Reporting Period: 2024-05
+Security Officer: Security 1
+
+Security Incidents:
+Total Incidents: 7
+Severe Incidents: 1
+General Incidents: 2
+Information Incidents: 2
+
+Incident Categories:
+Data Leaks: 3
+Hacker Attacks: 2
+System Failures: 0
+Other Issues: 0
+
+Response Status:
+Detection Time: Average 34 minutes
+Response Time: Average 60 minutes
+Remediation Time: Average 273 minutes
+Users Affected: 4288 people
+
+Protective Measures:
+Deployed: Firewall)
+Coverage Rate: 73%
+
+Compliance Status:
+GDPR Compliance: Fully Compliant)
+Information Security Level: Grade A)
+Security Score: 80/100
+
+Improvement Plan:
+Next Month Focus: Strengthen Employee Training)
+Allocated Budget: CNY 201 ten-thousand

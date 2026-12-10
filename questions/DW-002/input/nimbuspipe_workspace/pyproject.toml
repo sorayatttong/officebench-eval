@@ -1,0 +1,12 @@
+[project]
+name = "nimbuspipe"
+version = "1.0.0"
+description = "Open-source-style routing and collective source snapshot"
+requires-python = ">=3.11"
+
+[tool.nimbuspipe]
+source_snapshot = true
+generated_bindings_checked_in = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

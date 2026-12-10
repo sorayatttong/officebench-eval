@@ -1,0 +1,23 @@
+row_id,scope,rule_text,current_status,authority_hint
+B-SAMPLE-BASE,全国常规批次,常规品类按箱数分层抽样,effective,base_sop
+B-SAMPLE-EAST,华东二仓低温件,低温件抽样需 WH-OP 与 QA-L 双人见证,effective,signed_addendum
+B-TEMP-BASE,基础 SOP 温控口径,记录断点超过 30 分钟进入 QA 隔离,inactive_when_notice_applies,base_sop
+B-TEMP-OLD,FAQ 旧培训示例,记录断点超过 45 分钟作为旧演示示例,inactive_faq_example,faq_clarification
+B-TEMP-NOTICE,低温来料监管通知,任一探头 ≤2°C、>8°C 或记录断点超过 20 分钟进入 QA 隔离,effective,regulator_notice
+BG-B-DRY-OOS,干仓非低温件,按按品类分层 1-3% 抽样(本 SOP 不适用),effective_other_scope,base_sop_other_family
+BG-B-AMBIENT-OOS,常温品类,按品类分层 2-5% 抽样(本 SOP 不适用),effective_other_scope,base_sop_other_family
+BG-B-FROZEN-OOS,冰冻品类(-18°C),按按批次 5% 抽样(由 QS-SOP-035 覆盖),effective_other_scope,base_sop_other_family
+BG-B-VIP-EAST,华东二仓 VIP 客户,100% 抽样并附 QA 主管签字,effective,signed_addendum
+BG-B-EXPIRY-CLOSE,临近效期(< 30 天),提高抽样比例至 10%,effective,base_sop
+BG-B-RECALL-WATCH,召回监控品类,100% 抽样 + 留样保留 12 个月,effective,regulator_notice
+BG-B-VENDOR-NEW,新供应商前 3 批,100% 抽样 + 资质审核,effective,base_sop
+BG-B-VENDOR-CAPA,处于 CAPA 跟踪的供应商,提高抽样至 20%,effective,base_sop
+BG-B-CTRL-1,受控药品(II 类精神药品等),100% 抽样 + 双签 + 留样保留 24 月,effective,regulator_notice
+BG-B-IMPORT,进口批次,随机抽样 + 海关原始单据复核,effective,regulator_notice
+BG-B-RETURN,退货回流批次,100% 抽样 + 隔离待复核,effective,base_sop
+BG-B-REPACK,本仓再包装,按再包装批次 5% 抽样,effective,base_sop
+LEGACY-v1-B-FIXED-5PCT,v1 时期固定抽样比例,v1 时期对所有批次固定 5%,inactive_archive,v1_archived
+LEGACY-v1-B-VIP-OLD,v1 时期 VIP 抽样口径,v1 时期 VIP 50% 抽样(已被 100% 取代),inactive_archive,v1_archived
+BG-B-TEMP-RANGE-COLD,冷藏温区(2°C-8°C),记录温度范围内即为合规,effective,regulator_notice
+BG-B-TEMP-RANGE-FROZEN,冷冻温区(-18°C 以下),由 QS-SOP-035 覆盖(本 SOP 不适用),effective_other_scope,base_sop_other_family
+BG-B-TEMP-RANGE-CTRL,受控温区(15°C-25°C),由 QS-SOP-036 覆盖(本 SOP 不适用),effective_other_scope,base_sop_other_family

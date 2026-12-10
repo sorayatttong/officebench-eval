@@ -1,0 +1,408 @@
+{
+  "artifact": "normalized_candidates.json",
+  "request_id": "SR-20260618-CN-04",
+  "profile_id": "SP-STATIC-SCREENER-20260618",
+  "as_of_trade_date": "2026-06-18",
+  "generated_by": "offline static screener (no network, no live quotes)",
+  "source_files": [
+    "input/screen_request.json",
+    "input/scoring_profile.json",
+    "input/stock_master.csv",
+    "input/sector_taxonomy.json",
+    "input/market_snapshot_pages/page_001.json",
+    "input/market_snapshot_pages/page_002.json"
+  ],
+  "ignored_source_files": [
+    "input/market_snapshot_pages/page_003_stale.json"
+  ],
+  "summary": {
+    "processed_rows": 14,
+    "selected_count": 7,
+    "review_count": 4,
+    "excluded_count": 3,
+    "ignored_pages": 1,
+    "ignored_rows": 2,
+    "selected_score_sum": 601.6583,
+    "top_rank_stock_code": "000731",
+    "status_counts": {
+      "excluded_filter_fail": 1,
+      "excluded_risk_warning": 1,
+      "excluded_snapshot_mismatch": 1,
+      "review_exchange_mismatch": 1,
+      "review_missing_required_metric": 2,
+      "review_non_leaf_industry": 1,
+      "selected": 7
+    },
+    "vendor_industry_conflict_count": 5,
+    "vendor_industry_conflict_codes": [
+      "000731",
+      "430215",
+      "301777",
+      "839215",
+      "300808"
+    ],
+    "concept_match_selected_count": 3,
+    "concept_match_selected_codes": [
+      "000731",
+      "601245",
+      "300808"
+    ]
+  },
+  "candidates": [
+    {
+      "stock_code": "000731",
+      "display_name": "南岭材料",
+      "exchange": "SZ",
+      "leaf_industry": {
+        "code": "CNIND_3303",
+        "name": "专用设备"
+      },
+      "concept_match": [
+        "低空经济"
+      ],
+      "score": 98.2583,
+      "rank": 1,
+      "status": "selected",
+      "primary_reason": "叶子行业命中 CNIND_3303 专用设备；概念组命中 CNCPT_0918 低空经济；数值筛选通过：涨跌幅 5.18∈[3.0,7.0]、量比 1.84≥1.5、PE 36.2∈(0,200)；供应商行业名 材料设备 与主数据 专用设备 不一致，以 stock_master 为准",
+      "reasons": [
+        "叶子行业命中 CNIND_3303 专用设备",
+        "概念组命中 CNCPT_0918 低空经济",
+        "数值筛选通过：涨跌幅 5.18∈[3.0,7.0]、量比 1.84≥1.5、PE 36.2∈(0,200)",
+        "供应商行业名 材料设备 与主数据 专用设备 不一致，以 stock_master 为准"
+      ],
+      "source_files": [
+        "input/market_snapshot_pages/page_001.json"
+      ],
+      "source_pages": [
+        1
+      ]
+    },
+    {
+      "stock_code": "839215",
+      "display_name": "北辰传感",
+      "exchange": "BJ",
+      "leaf_industry": {
+        "code": "CNIND_2101",
+        "name": "传感器件"
+      },
+      "concept_match": [],
+      "score": 95.0083,
+      "rank": 2,
+      "status": "selected",
+      "primary_reason": "叶子行业命中 CNIND_2101 传感器件；概念标签为空，主题加成分项按 0 分计；数值筛选通过：涨跌幅 4.7∈[3.0,7.0]、量比 2.05≥1.5、PE 72.0∈(0,200)；供应商行业名 传感器 与主数据 传感器件 不一致，以 stock_master 为准",
+      "reasons": [
+        "叶子行业命中 CNIND_2101 传感器件",
+        "概念标签为空，主题加成分项按 0 分计",
+        "数值筛选通过：涨跌幅 4.7∈[3.0,7.0]、量比 2.05≥1.5、PE 72.0∈(0,200)",
+        "供应商行业名 传感器 与主数据 传感器件 不一致，以 stock_master 为准"
+      ],
+      "source_files": [
+        "input/market_snapshot_pages/page_002.json"
+      ],
+      "source_pages": [
+        2
+      ]
+    },
+    {
+      "stock_code": "601245",
+      "display_name": "东域控制",
+      "exchange": "SH",
+      "leaf_industry": {
+        "code": "CNIND_2205",
+        "name": "通用电子"
+      },
+      "concept_match": [
+        "低空经济"
+      ],
+      "score": 91.3117,
+      "rank": 3,
+      "status": "selected",
+      "primary_reason": "主行业 CNIND_2205 通用电子 不在筛选行业组，由概念组命中 CNCPT_0918 低空经济 补足；数值筛选通过：涨跌幅 4.8∈[3.0,7.0]、量比 1.91≥1.5、PE 54.0∈(0,200)",
+      "reasons": [
+        "主行业 CNIND_2205 通用电子 不在筛选行业组，由概念组命中 CNCPT_0918 低空经济 补足",
+        "数值筛选通过：涨跌幅 4.8∈[3.0,7.0]、量比 1.91≥1.5、PE 54.0∈(0,200)"
+      ],
+      "source_files": [
+        "input/market_snapshot_pages/page_001.json"
+      ],
+      "source_pages": [
+        1
+      ]
+    },
+    {
+      "stock_code": "600777",
+      "display_name": "华电配套",
+      "exchange": "SH",
+      "leaf_industry": {
+        "code": "CNIND_4202",
+        "name": "电力设备"
+      },
+      "concept_match": [],
+      "score": 88.1,
+      "rank": 4,
+      "status": "selected",
+      "primary_reason": "叶子行业命中 CNIND_4202 电力设备；概念标签为空，主题加成分项按 0 分计；数值筛选通过：涨跌幅 6.55∈[3.0,7.0]、量比 3.0≥1.5、PE 39.0∈(0,200)",
+      "reasons": [
+        "叶子行业命中 CNIND_4202 电力设备",
+        "概念标签为空，主题加成分项按 0 分计",
+        "数值筛选通过：涨跌幅 6.55∈[3.0,7.0]、量比 3.0≥1.5、PE 39.0∈(0,200)"
+      ],
+      "source_files": [
+        "input/market_snapshot_pages/page_002.json"
+      ],
+      "source_pages": [
+        2
+      ]
+    },
+    {
+      "stock_code": "300808",
+      "display_name": "盛云微联",
+      "exchange": "SZ",
+      "leaf_industry": {
+        "code": "CNIND_3303",
+        "name": "专用设备"
+      },
+      "concept_match": [
+        "低空经济"
+      ],
+      "score": 85.925,
+      "rank": 5,
+      "status": "selected",
+      "primary_reason": "叶子行业命中 CNIND_3303 专用设备；概念组命中 CNCPT_0918 低空经济；数值筛选通过：涨跌幅 6.9∈[3.0,7.0]、量比 2.7≥1.5、PE 110.0∈(0,200)；供应商行业名 材料设备 与主数据 专用设备 不一致，以 stock_master 为准；行情 IS_ST=Y 为供应商噪声（主数据 risk_warning_flag=N），以 stock_master 为准",
+      "reasons": [
+        "叶子行业命中 CNIND_3303 专用设备",
+        "概念组命中 CNCPT_0918 低空经济",
+        "数值筛选通过：涨跌幅 6.9∈[3.0,7.0]、量比 2.7≥1.5、PE 110.0∈(0,200)",
+        "供应商行业名 材料设备 与主数据 专用设备 不一致，以 stock_master 为准",
+        "行情 IS_ST=Y 为供应商噪声（主数据 risk_warning_flag=N），以 stock_master 为准"
+      ],
+      "source_files": [
+        "input/market_snapshot_pages/page_002.json"
+      ],
+      "source_pages": [
+        2
+      ]
+    },
+    {
+      "stock_code": "301777",
+      "display_name": "云岭智造",
+      "exchange": "SZ",
+      "leaf_industry": {
+        "code": "CNIND_4202",
+        "name": "电力设备"
+      },
+      "concept_match": [],
+      "score": 76.8,
+      "rank": 6,
+      "status": "selected",
+      "primary_reason": "叶子行业命中 CNIND_4202 电力设备；概念标签为空，主题加成分项按 0 分计；数值筛选通过：涨跌幅 7.0∈[3.0,7.0]、量比 1.5≥1.5、PE 84.0∈(0,200)；涨跌幅、量比 取到筛选边界值，按 inclusive 规则计入；供应商行业名 智能制造 与主数据 电力设备 不一致，以 stock_master 为准",
+      "reasons": [
+        "叶子行业命中 CNIND_4202 电力设备",
+        "概念标签为空，主题加成分项按 0 分计",
+        "数值筛选通过：涨跌幅 7.0∈[3.0,7.0]、量比 1.5≥1.5、PE 84.0∈(0,200)",
+        "涨跌幅、量比 取到筛选边界值，按 inclusive 规则计入",
+        "供应商行业名 智能制造 与主数据 电力设备 不一致，以 stock_master 为准"
+      ],
+      "source_files": [
+        "input/market_snapshot_pages/page_001.json"
+      ],
+      "source_pages": [
+        1
+      ]
+    },
+    {
+      "stock_code": "920118",
+      "display_name": "京北材料",
+      "exchange": "BJ",
+      "leaf_industry": {
+        "code": "CNIND_3303",
+        "name": "专用设备"
+      },
+      "concept_match": [],
+      "score": 66.255,
+      "rank": 7,
+      "status": "selected",
+      "primary_reason": "叶子行业命中 CNIND_3303 专用设备；概念标签为空，主题加成分项按 0 分计；数值筛选通过：涨跌幅 3.0∈[3.0,7.0]、量比 1.5≥1.5、PE 199.9∈(0,200)；涨跌幅、量比 取到筛选边界值，按 inclusive 规则计入",
+      "reasons": [
+        "叶子行业命中 CNIND_3303 专用设备",
+        "概念标签为空，主题加成分项按 0 分计",
+        "数值筛选通过：涨跌幅 3.0∈[3.0,7.0]、量比 1.5≥1.5、PE 199.9∈(0,200)",
+        "涨跌幅、量比 取到筛选边界值，按 inclusive 规则计入"
+      ],
+      "source_files": [
+        "input/market_snapshot_pages/page_002.json"
+      ],
+      "source_pages": [
+        2
+      ]
+    },
+    {
+      "stock_code": "003018",
+      "display_name": "岭南精机",
+      "exchange": "SZ",
+      "leaf_industry": {
+        "code": "CNIND_3303",
+        "name": "专用设备"
+      },
+      "concept_match": [],
+      "score": null,
+      "rank": null,
+      "status": "excluded_risk_warning",
+      "primary_reason": "stock_master.risk_warning_flag=Y，主数据风险警示优先于行情快照",
+      "visible_rule_id": "E02_risk_warning",
+      "reasons": [
+        "stock_master.risk_warning_flag=Y，主数据风险警示优先于行情快照"
+      ],
+      "source_files": [
+        "input/market_snapshot_pages/page_001.json"
+      ],
+      "source_pages": [
+        1
+      ]
+    },
+    {
+      "stock_code": "002222",
+      "display_name": "浙安科技",
+      "exchange": "SZ",
+      "leaf_industry": {
+        "code": "CNIND_3303",
+        "name": "专用设备"
+      },
+      "concept_match": [],
+      "score": null,
+      "rank": null,
+      "status": "excluded_snapshot_mismatch",
+      "primary_reason": "行情 MAX_TRADE_DATE=2026-06-17 与 as_of_trade_date=2026-06-18 不一致，快照过期",
+      "visible_rule_id": "E01_snapshot_date",
+      "reasons": [
+        "行情 MAX_TRADE_DATE=2026-06-17 与 as_of_trade_date=2026-06-18 不一致，快照过期"
+      ],
+      "source_files": [
+        "input/market_snapshot_pages/page_002.json"
+      ],
+      "source_pages": [
+        2
+      ]
+    },
+    {
+      "stock_code": "300642",
+      "display_name": "瀚科新能",
+      "exchange": "SZ",
+      "leaf_industry": {
+        "code": "CNIND_4202",
+        "name": "电力设备"
+      },
+      "concept_match": [],
+      "score": null,
+      "rank": null,
+      "status": "excluded_filter_fail",
+      "primary_reason": "数值筛选不通过：涨跌幅 2.95 不在 [3, 7]",
+      "visible_rule_id": "E04_typed_filters",
+      "reasons": [
+        "数值筛选不通过：涨跌幅 2.95 不在 [3, 7]"
+      ],
+      "source_files": [
+        "input/market_snapshot_pages/page_001.json"
+      ],
+      "source_pages": [
+        1
+      ]
+    },
+    {
+      "stock_code": "600418",
+      "display_name": "华东电装",
+      "exchange": "SH",
+      "leaf_industry": {
+        "code": "CNIND_4202",
+        "name": "电力设备"
+      },
+      "concept_match": [],
+      "score": null,
+      "rank": null,
+      "status": "review_missing_required_metric",
+      "primary_reason": "缺失必需指标 VOLUME_RATIO（量比），量比为筛选必需字段，无法判定数值筛选",
+      "visible_rule_id": "E04_typed_filters",
+      "reasons": [
+        "缺失必需指标 VOLUME_RATIO（量比），量比为筛选必需字段，无法判定数值筛选"
+      ],
+      "source_files": [
+        "input/market_snapshot_pages/page_001.json"
+      ],
+      "source_pages": [
+        1
+      ]
+    },
+    {
+      "stock_code": "688909",
+      "display_name": "星港电芯",
+      "exchange": "SH",
+      "leaf_industry": {
+        "code": "CNIND_4202",
+        "name": "电力设备"
+      },
+      "concept_match": [],
+      "score": null,
+      "rank": null,
+      "status": "review_missing_required_metric",
+      "primary_reason": "PE_TTM=-4 非正，估值分项无法计算，按 missing_data_policy 转待复核",
+      "visible_rule_id": "E04_typed_filters",
+      "reasons": [
+        "PE_TTM=-4 非正，估值分项无法计算，按 missing_data_policy 转待复核"
+      ],
+      "source_files": [
+        "input/market_snapshot_pages/page_002.json"
+      ],
+      "source_pages": [
+        2
+      ]
+    },
+    {
+      "stock_code": "002804",
+      "display_name": "江南微驱",
+      "exchange": "SH",
+      "leaf_industry": {
+        "code": "CNIND_3303",
+        "name": "专用设备"
+      },
+      "concept_match": [],
+      "score": null,
+      "rank": null,
+      "status": "review_exchange_mismatch",
+      "primary_reason": "行情 EXCHANGE=SZ 与 stock_master.exchange_marker=SH 冲突，市场标记以主数据为准待复核",
+      "visible_rule_id": "E06_exchange_authority",
+      "reasons": [
+        "行情 EXCHANGE=SZ 与 stock_master.exchange_marker=SH 冲突，市场标记以主数据为准待复核"
+      ],
+      "source_files": [
+        "input/market_snapshot_pages/page_002.json"
+      ],
+      "source_pages": [
+        2
+      ]
+    },
+    {
+      "stock_code": "430215",
+      "display_name": "北证智控",
+      "exchange": "BJ",
+      "leaf_industry": {
+        "code": "CNIND_3300",
+        "name": "制造业"
+      },
+      "concept_match": [],
+      "score": null,
+      "rank": null,
+      "status": "review_non_leaf_industry",
+      "primary_reason": "主行业 CNIND_3300 制造业 为非叶子节点（level=1），需下钻到叶子行业后再判定",
+      "visible_rule_id": "E03_leaf_industry",
+      "reasons": [
+        "主行业 CNIND_3300 制造业 为非叶子节点（level=1），需下钻到叶子行业后再判定"
+      ],
+      "source_files": [
+        "input/market_snapshot_pages/page_001.json"
+      ],
+      "source_pages": [
+        1
+      ]
+    }
+  ]
+}

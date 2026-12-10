@@ -1,0 +1,72 @@
+================================================================================
+                        Logistics Position File Management System
+================================================================================
+
+[System Overview]
+This file management directory simulates the file system of a real corporate logistics department, containing 448 files distributed across
+18 major work areas, fully demonstrating the diversity and complexity of logistics work.
+
+[Main Functional Areas]
+
+13. Reporting and Statistics (12 files)
+    - Monthly reports: monthly operations statistics reports
+    - Quarterly reports: quarterly comprehensive analysis reports
+    - Annual reports: full-year operations summary reports
+    Goal: provide data support and a basis for decision-making
+
+14. Meeting Records (12 files)
+    - 2024 meeting records: meeting minutes for the current year
+    - 2023 meeting records: archived meeting records from previous years
+    - Department meetings: records of department-specific meetings
+    Goal: document important meeting resolutions and track implementation
+
+15. Budget Management (1 file)
+    - Annual budget plan: full-year budget arrangements
+    - Budget execution: monitoring of budget execution status
+    - Expense details: details of specific expense items
+    Goal: standardize budget management and control spending
+
+16. Temporary Files (25 files)
+    - Pending processing: temporary documents awaiting handling
+    - Reviewed: temporary files that have already been reviewed
+    - To be archived: files waiting for classification and archiving
+    Goal: handle temporary matters and archive them in a timely manner
+
+[File Statistics]
+- Total number of files: 448
+- Total number of directories: 76
+- Text files (.txt): 382
+- Data tables (.csv): 66
+- Content realism: 100% (fictional but realistic business data)
+
+[File Characteristics]
+- Diversity: includes multiple file types such as text, tables, and data
+- Complexity: multi-level directory structure simulating real work scenarios
+- Disorder: files from different statuses and periods are stored together
+- Completeness: covers all aspects of logistics work
+- Realism: fictional content that follows real business logic
+
+[File Naming Patterns]
+- Procurement files: PO-XXXX format (Purchase Order)
+- Maintenance files: MR-XXXX format (Maintenance Record)
+- Asset files: FA-XXXX format (Fixed Asset)
+- Travel files: TR-XXXX format (Travel Record)
+- Material requests: MAT-XXXX format (Material)
+- Date format: 2024-MM-DD (ISO 8601 standard)
+
+[Usage Recommendations]
+1. This directory structure can serve as a reference template for logistics workflows
+2. It can be used for employee training, system demonstrations, and data migration testing
+3. It supports practice for file search, classification, backup, and similar operations
+4. The directory structure and file content can be adjusted according to actual needs
+5. Regularly classify, archive, and clean up files
+
+[Maintenance Notes]
+- Creation time: 2024-02-10
+- Content updates: continuously updated
+- Archive retention: retain files from corresponding years as required
+- Data security: regular backup of important files is recommended
+
+================================================================================
+                            Logistics Department Compilation
+================================================================================

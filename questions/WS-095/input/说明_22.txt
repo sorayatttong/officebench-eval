@@ -1,0 +1,26 @@
+[Version Notes]
+Version: V1.2
+Release Date: 2024-04-16
+Release Owner: Product Manager 2
+
+Version Highlights:
+New Features:
+1. Feature A: User experience improvement) about 39%
+2. Feature B: Operation simplification) about 17%
+
+Issues Fixed:
+- Fixed) defects
+- Resolved 11 user complaints
+- Performance optimized by 66%
+
+Optimization Improvements:
+- User interface optimization
+- Performance improvement
+- Security enhancement
+- Compatibility improvement
+
+Known Limitations:
+- Temporarily does not support)
+
+Upgrade Recommendation:
+Recommended for all users, especially those with performance and security requirements

@@ -1,0 +1,7 @@
+job_id: optional_fields_missing
+target:
+  path: examples/data/sample-items.txt
+checks:
+  - name: owner-field
+    severity: warning
+notes: "Negative fixture for warning behavior; not a recommended production template."

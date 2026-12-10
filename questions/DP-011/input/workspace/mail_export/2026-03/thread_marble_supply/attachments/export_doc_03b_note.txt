@@ -1,0 +1,9 @@
+Portal note attached with export batch 03A
+
+The note was copied from the vendor portal sidebar. It says the order was received before the March close file was started. The sidebar also mentions an older estimate number that should not be used as the document number.
+
+Sidebar labels:
+- Vendor short name: Marble Desk
+- Internal receiving memo: North Hall receiving bay
+- Estimated order text: not a final invoice
+- Text extraction status: readable

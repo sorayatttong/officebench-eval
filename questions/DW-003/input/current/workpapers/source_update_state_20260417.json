@@ -1,0 +1,69 @@
+{
+  "trade_date": "2026-04-17",
+  "source_id": "SRC-STATE-1621",
+  "update_time": "2026-04-17T16:21:00+08:00",
+  "desk_use": "记录来源链条和局部替换关系；不提供最终简报数值。",
+  "state_events": [
+    {
+      "event_id": "STATE-001",
+      "chain_topic": "draft_index_value",
+      "from_source_id": "SRC-NB-0930",
+      "to_source_id": "SRC-NB-1510",
+      "event_type": "morning_snapshot_replaced_by_close_export",
+      "scope_limit": "north_board_morning_only to north_board_close_only",
+      "writing_hint": "旧涨幅只能在草稿修订说明中出现。"
+    },
+    {
+      "event_id": "STATE-002",
+      "chain_topic": "breadth_denominator",
+      "from_source_id": "SRC-WIDTH-0930",
+      "to_source_id": "SRC-WP-1518",
+      "supporting_source_id": "SRC-COR-1614",
+      "event_type": "mixed_denominator_replaced_by_tradable_after_exclusions",
+      "scope_limit": "combined sample after maintenance and note-only exclusions",
+      "writing_hint": "更正卡说明分母，工作底稿提供行级计数。"
+    },
+    {
+      "event_id": "STATE-003",
+      "chain_topic": "south_turnover_amount",
+      "from_source_id": "SRC-SB-1521",
+      "to_source_id": "SRC-COR-1608",
+      "event_type": "field_level_late_correction",
+      "scope_limit": "only turnover_amount field, not index or breadth rows",
+      "writing_hint": "不要整文件作废。"
+    },
+    {
+      "event_id": "STATE-004",
+      "chain_topic": "alias_collision",
+      "from_source_id": "SRC-THEME-1015",
+      "to_source_id": "SRC-XWALK-1520",
+      "supporting_source_id": "SRC-COR-1619",
+      "event_type": "blanket_theme_alias_split_by_segment",
+      "scope_limit": "智能终端 alias varies by segment and source_role",
+      "writing_hint": "在行业/风格段落中说明同名别名拆分。"
+    },
+    {
+      "event_id": "STATE-005",
+      "chain_topic": "draft_tone",
+      "from_source_id": "working_draft_1540",
+      "to_source_id": "SRC-COR-1624",
+      "event_type": "unsupported_action_like_language_tempered",
+      "scope_limit": "narrative wording only",
+      "writing_hint": "把过强叙事改成描述性复盘并加披露。"
+    }
+  ],
+  "known_non_events": [
+    {
+      "note_id": "NON-001",
+      "source_id": "SRC-CARD-1555",
+      "not_a_replacement_for": "SRC-XWALK-1520",
+      "reason": "context card can temper wording but cannot rewrite structured sector returns"
+    },
+    {
+      "note_id": "NON-002",
+      "source_id": "SRC-NB-MAINT-1515",
+      "not_a_member_of": "tradable_after_exclusions",
+      "reason": "maintenance rows are exclusion clues, not market totals"
+    }
+  ]
+}

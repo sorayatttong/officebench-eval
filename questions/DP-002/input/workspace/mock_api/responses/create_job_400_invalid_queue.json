@@ -1,0 +1,5 @@
+{
+  "errorCode": "QUEUE_NOT_AVAILABLE",
+  "message": "Queue 'realtime' is not configured in the offline sample interface.",
+  "hint": "Use one of: interactive, batch, gpu-small."
+}

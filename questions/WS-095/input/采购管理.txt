@@ -1,0 +1,37 @@
+================================================================================
+                        Logistics Position File Management System
+================================================================================
+
+[System Overview]
+This file management directory simulates the file system of a real corporate logistics department, containing 448 files distributed across
+18 major work areas, fully demonstrating the diversity and complexity of logistics work.
+
+[Main Functional Areas]
+
+1. Procurement Management (56 files)
+   - Procurement documents: 15 procurement document files
+   - Annual procurement detail tables: procurement data categorized by year
+   - Procurement process: different stages such as pending approval, in progress, and completed
+   - Quality inspection reports: quality inspection records of purchased items
+   Goal: record all company procurement activities and track the procurement process
+
+2. Inventory Management (17 files)
+   - Current inventory list: all stock items and storage location information
+   - Inbound and outbound logs: daily stock movement records
+   - Stocktaking reports: regular stocktaking statistics reports
+   - Low-stock alerts: warnings for insufficient inventory
+   Goal: grasp inventory status in real time and ensure material supply
+
+3. Fixed Assets (21 files)
+   - Asset ledger: detailed records of all company assets
+   - Depreciation calculations: monthly asset depreciation details
+   - Asset disposal: processing records of retired assets
+   - Stocktaking records: annual asset inventory checks
+   Goal: standardize the management of fixed assets and ensure accounts match physical assets
+
+4. Equipment Maintenance (21 files)
+   - Maintenance logs: equipment failures and repair records
+   - Maintenance plans: preventive maintenance arrangements for equipment
+   - Parts inventory: lists of maintenance spare parts
+   - Maintenance work orders: maintenance task orders
+   Goal: ensure normal equipment operation and reduce failure rates

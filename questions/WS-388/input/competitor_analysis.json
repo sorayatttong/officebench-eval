@@ -1,0 +1,177 @@
+{
+  "report_meta": {
+    "title": "Q1竞品分析报告",
+    "company": "NovaMind科技",
+    "analyst": "周梦琪（市场总监）",
+    "period": "2025年Q1（1月-3月）",
+    "last_updated": "2025-03-15",
+    "classification": "机密-限内部流通"
+  },
+  "market_overview": {
+    "total_market_size_B": 42.6,
+    "growth_rate_YoY": "23.5%",
+    "key_trend": "AI功能成为核心差异化要素，企业协作市场快速扩张",
+    "our_market_share": "8.3%",
+    "our_share_change": "+0.6%"
+  },
+  "competitors": [
+    {
+      "id": "comp_A",
+      "name": "飞跃协作",
+      "tier": "主要威胁",
+      "threat_level": 5,
+      "founded": "2019",
+      "funding_stage": "C轮",
+      "latest_funding": {
+        "amount_M": 300,
+        "date": "2025-01-15",
+        "lead_investor": "红杉中国",
+        "valuation_B": 2.5
+      },
+      "market_share": "23.1%",
+      "market_share_change": "+5.1%",
+      "MAU_M": 2.3,
+      "NPS": 68,
+      "pricing": {
+        "free_tier": true,
+        "pro_monthly": 39,
+        "enterprise_annual": 5880
+      },
+      "q1_highlights": [
+        "AI助手2.0发布（支持自然语言操作、智能摘要、任务预测）",
+        "移动端DAU提升40%，体验大幅改善",
+        "进入政务市场，拿下3个省级合同",
+        "发布开放平台，已有200+插件接入"
+      ],
+      "weaknesses": [
+        "企业定制化能力弱",
+        "数据安全认证未完成（预计Q3）",
+        "私有化部署不支持",
+        "客服响应慢（平均6小时）"
+      ],
+      "our_response": "加速AI助手研发，以'企业级安全+深度数据分析'差异化；针对政务市场安全合规优势强调"
+    },
+    {
+      "id": "comp_B",
+      "name": "效能云",
+      "tier": "价格竞争对手",
+      "threat_level": 3,
+      "founded": "2017",
+      "funding_stage": "D轮",
+      "latest_funding": {
+        "amount_M": 500,
+        "date": "2024-06-20",
+        "lead_investor": "高瓴资本",
+        "valuation_B": 6.0
+      },
+      "market_share": "31.5%",
+      "market_share_change": "+2.0%",
+      "MAU_M": 5.8,
+      "NPS": 52,
+      "pricing": {
+        "free_tier": false,
+        "pro_monthly": 29,
+        "enterprise_annual": 3980,
+        "recent_change": "Q1降价20%，明显价格战意图"
+      },
+      "q1_highlights": [
+        "全线降价20%，直接冲击我们价格敏感客户",
+        "大企业市场扩张（新签10万+员工企业2家）",
+        "推出行业版（金融、医疗专属）"
+      ],
+      "weaknesses": [
+        "中小企业口碑差，续约率低（72%）",
+        "界面老旧，用户体验评价较差",
+        "AI功能落后，基本功能为主",
+        "国际化能力弱"
+      ],
+      "our_response": "强调产品体验差异化和NPS优势；企业级客户展示ROI数据；避免直接打价格战"
+    },
+    {
+      "id": "comp_C",
+      "name": "协达",
+      "tier": "新锐观察",
+      "threat_level": 2,
+      "founded": "2024",
+      "funding_stage": "天使轮",
+      "latest_funding": {
+        "amount_M": 20,
+        "date": "2025-02-28",
+        "lead_investor": "真格基金",
+        "valuation_M": 100
+      },
+      "market_share": "1.2%",
+      "market_share_change": "+1.2%",
+      "MAU_M": 0.15,
+      "NPS": 74,
+      "pricing": {
+        "free_tier": true,
+        "pro_monthly": 19,
+        "enterprise_annual": null
+      },
+      "q1_highlights": [
+        "极简设计，3步完成核心任务",
+        "主攻Z世代和个人创作者",
+        "社交传播效果好，病毒式增长"
+      ],
+      "weaknesses": [
+        "功能过于简单，企业场景覆盖不足",
+        "无企业销售团队",
+        "商业化路径不清晰",
+        "数据安全能力弱"
+      ],
+      "our_response": "暂不正面竞争；关注其是否向企业市场延伸；可考虑收购或投资"
+    }
+  ],
+  "feature_comparison": {
+    "dimensions": ["AI智能助手", "数据分析深度", "团队协作", "移动端体验", "企业安全", "私有化部署", "开放API", "客服支持", "价格竞争力"],
+    "scoring": {
+      "NovaMind": [2, 5, 4, 3, 5, 5, 3, 4, 3],
+      "飞跃协作": [5, 3, 5, 5, 3, 2, 5, 2, 4],
+      "效能云": [2, 4, 4, 3, 4, 4, 3, 3, 5],
+      "协达": [3, 1, 2, 5, 1, 1, 2, 2, 5]
+    },
+    "score_description": "1=差，2=弱，3=一般，4=良好，5=优秀"
+  },
+  "win_loss_analysis": {
+    "Q1_total_competitive_deals": 48,
+    "wins": 29,
+    "losses": 19,
+    "win_rate": "60.4%",
+    "loss_reasons": [
+      {"reason": "AI功能不足", "count": 8, "competitor": "飞跃协作"},
+      {"reason": "价格偏高", "count": 6, "competitor": "效能云"},
+      {"reason": "移动端体验差", "count": 3, "competitor": "飞跃协作"},
+      {"reason": "功能复杂", "count": 2, "competitor": "协达"}
+    ],
+    "win_reasons": [
+      {"reason": "数据安全合规", "count": 11},
+      {"reason": "数据分析深度", "count": 9},
+      {"reason": "私有化部署", "count": 7},
+      {"reason": "本地化服务", "count": 2}
+    ]
+  },
+  "strategic_recommendations": [
+    {
+      "priority": 1,
+      "action": "AI助手快速追赶",
+      "rationale": "8个竞争失败案例源于AI能力不足，与飞跃协作的差距在扩大",
+      "timeline": "Q2 Beta版，Q3全量",
+      "investment": "高"
+    },
+    {
+      "priority": 2,
+      "action": "强化'企业安全'差异化品牌",
+      "rationale": "这是我们赢单的第一原因，但品牌传播力度不足",
+      "timeline": "Q2市场材料全面更新",
+      "investment": "中"
+    },
+    {
+      "priority": 3,
+      "action": "移动端体验提升",
+      "rationale": "移动端差距是第二大输单原因，影响年轻用户获取",
+      "timeline": "Q2 5月改版上线",
+      "investment": "中"
+    }
+  ]
+}

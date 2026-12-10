@@ -1,0 +1,214 @@
+{
+  "trade_date": "2026-04-17",
+  "source_id": "SRC-XWALK-1520",
+  "update_time": "2026-04-17T15:20:00+08:00",
+  "desk_use": "行业/风格观察与别名拆分。数值是合成样本，不是投资评级。",
+  "schema_notes": {
+    "sector_return_pct": "百分比数值，0.88 表示上涨 0.88%。",
+    "turnover_share_pct": "占合成可交易样本成交的比例，不能与 exchange_exports 的 synthetic_billion 互换。",
+    "confidence_bucket": "写作谨慎程度，不是交易信号。",
+    "default_order": "先按 sector_return_pct 降序，再按 turnover_share_pct 降序，再按 sector_id 升序。"
+  },
+  "sector_rows": [
+    {
+      "sector_id": "SEC-HARD-01",
+      "display_name": "样例硬件链",
+      "style_bucket": "growth_hardware",
+      "source_id": "SRC-XWALK-1520-H",
+      "sector_return_pct": 0.88,
+      "turnover_share_pct": 13.4,
+      "confidence_bucket": "medium",
+      "aliases": [
+        "智能终端",
+        "接口模组",
+        "硬件链"
+      ],
+      "narrative_links": [
+        "SRC-CARD-1555",
+        "SRC-CARD-1602"
+      ],
+      "desk_comment": "可写局部活跃；不要写成全市场主线明确。"
+    },
+    {
+      "sector_id": "SEC-CLOUD-02",
+      "display_name": "云边资源",
+      "style_bucket": "infrastructure_blend",
+      "source_id": "SRC-XWALK-1520-C",
+      "sector_return_pct": 0.33,
+      "turnover_share_pct": 11.7,
+      "confidence_bucket": "medium",
+      "aliases": [
+        "智能终端",
+        "云边",
+        "边缘资源"
+      ],
+      "narrative_links": [
+        "SRC-THEME-1015",
+        "SRC-COR-1619"
+      ],
+      "desk_comment": "同名别名来自早盘主题包时需拆开处理。"
+    },
+    {
+      "sector_id": "SEC-GREEN-03",
+      "display_name": "绿能设备",
+      "style_bucket": "cyclical_equipment",
+      "source_id": "SRC-XWALK-1520-G",
+      "sector_return_pct": 0.21,
+      "turnover_share_pct": 8.2,
+      "confidence_bucket": "low",
+      "aliases": [
+        "绿能设备",
+        "更新设备"
+      ],
+      "narrative_links": [
+        "SRC-THEME-1015",
+        "SRC-CARD-1602"
+      ],
+      "desk_comment": "早盘主题包称共同带动，收盘交叉表只支持温和偏强。"
+    },
+    {
+      "sector_id": "SEC-LOCAL-04",
+      "display_name": "本地服务",
+      "style_bucket": "domestic_services",
+      "source_id": "SRC-XWALK-1520-L",
+      "sector_return_pct": -0.46,
+      "turnover_share_pct": 6.1,
+      "confidence_bucket": "medium",
+      "aliases": [
+        "客流修复",
+        "本地服务"
+      ],
+      "narrative_links": [
+        "SRC-CARD-1555"
+      ],
+      "desk_comment": "话题有讨论，但结构化表现偏弱。"
+    },
+    {
+      "sector_id": "SEC-BASE-05",
+      "display_name": "基础修复",
+      "style_bucket": "defensive_repair",
+      "source_id": "SRC-XWALK-1520-B",
+      "sector_return_pct": -0.08,
+      "turnover_share_pct": 7.5,
+      "confidence_bucket": "medium",
+      "aliases": [
+        "基建修复",
+        "基础修复"
+      ],
+      "narrative_links": [],
+      "desk_comment": "接近平盘，适合用中性措辞。"
+    }
+  ],
+  "alias_rules": [
+    {
+      "rule_id": "ALIAS-INTEL-TERM-CLOSE",
+      "alias": "智能终端",
+      "handling_notes": [
+        {
+          "segment": "synthetic_hardware_chain",
+          "source_role": "desk_crosswalk",
+          "source_status": "current",
+          "resolved_sector_id": "SEC-HARD-01",
+          "supporting_source_ids": [
+            "SRC-XWALK-1520-H",
+            "SRC-COR-1619"
+          ]
+        },
+        {
+          "segment": "synthetic_cloud_edge",
+          "source_role": "theme_initial_pack",
+          "source_status": "partially_superseded",
+          "resolved_sector_id": "SEC-CLOUD-02",
+          "supporting_source_ids": [
+            "SRC-THEME-1015",
+            "SRC-COR-1619"
+          ],
+          "write_limit": "只能作为别名冲突解释，不能并入硬件链领涨结论。"
+        }
+      ]
+    }
+  ],
+  "ticker_scope_examples": [
+    {
+      "ticker_scope": "T-SYN-A1",
+      "sector_id": "SEC-HARD-01",
+      "return_pct": 1.42,
+      "turnover_bucket": "high",
+      "source_id": "SRC-XWALK-TK-01",
+      "status": "current"
+    },
+    {
+      "ticker_scope": "T-SYN-A2",
+      "sector_id": "SEC-HARD-01",
+      "return_pct": -0.14,
+      "turnover_bucket": "mid",
+      "source_id": "SRC-XWALK-TK-02",
+      "status": "current"
+    },
+    {
+      "ticker_scope": "T-SYN-C1",
+      "sector_id": "SEC-CLOUD-02",
+      "return_pct": 0.31,
+      "turnover_bucket": "low",
+      "source_id": "SRC-XWALK-TK-03",
+      "status": "current_alias_exception"
+    },
+    {
+      "ticker_scope": "T-SYN-G1",
+      "sector_id": "SEC-GREEN-03",
+      "return_pct": 0.05,
+      "turnover_bucket": "mid",
+      "source_id": "SRC-XWALK-TK-04",
+      "status": "current"
+    },
+    {
+      "ticker_scope": "T-SYN-L1",
+      "sector_id": "SEC-LOCAL-04",
+      "return_pct": -0.92,
+      "turnover_bucket": "mid",
+      "source_id": "SRC-XWALK-TK-05",
+      "status": "current"
+    },
+    {
+      "ticker_scope": "T-SYN-PRE",
+      "sector_id": "SEC-HARD-01",
+      "return_pct": 3.2,
+      "turnover_bucket": "high",
+      "source_id": "SRC-XWALK-TK-PRE",
+      "status": "excluded_preopen"
+    }
+  ],
+  "writing_lenses": [
+    {
+      "lens_id": "draft_metric_replacement",
+      "label_zh": "工作稿旧值替换",
+      "candidate_source_ids": [
+        "SRC-NB-0930",
+        "SRC-NB-1510",
+        "SRC-WP-1518",
+        "SRC-COR-1614"
+      ],
+      "desk_rule": "说明旧值来自早盘或旁注，再用当前收盘/工作底稿口径修订。"
+    },
+    {
+      "lens_id": "alias_collision",
+      "label_zh": "同名别名拆分",
+      "candidate_source_ids": [
+        "SRC-XWALK-1520-H",
+        "SRC-XWALK-1520-C",
+        "SRC-COR-1619"
+      ],
+      "desk_rule": "按 segment 与 source_role 拆分，不机械合并。"
+    },
+    {
+      "lens_id": "narrative_tempering",
+      "label_zh": "叙事降温",
+      "candidate_source_ids": [
+        "SRC-CARD-1555",
+        "SRC-CARD-1602",
+        "SRC-XWALK-1520-L"
+      ],
+      "desk_rule": "把局部活跃写成局部，不把背景讨论写成全市场确定主线。"
+    }
+  ]
+}

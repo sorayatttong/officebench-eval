@@ -1,0 +1,26 @@
+[Version Notes]
+Version: V10.20
+Release Date: 2024-06-09
+Release Owner: Product Manager 3
+
+Version Highlights:
+New Features:
+1. Feature A: User experience improvement) about 21%
+2. Feature B: Operation simplification) about 46%
+
+Issues Fixed:
+- Fixed) defects
+- Resolved 9 user complaints
+- Performance optimized by 48%
+
+Optimization Improvements:
+- User interface optimization
+- Performance improvement
+- Security enhancement
+- Compatibility improvement
+
+Known Limitations:
+- Temporarily does not support)
+
+Upgrade Recommendation:
+Recommended for all users, especially those with performance and security requirements

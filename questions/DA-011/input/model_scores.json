@@ -1,0 +1,637 @@
+{
+  "periods": [
+    {
+      "period_end": "2025-03-31",
+      "records": [
+        {
+          "baseline_score": 0.654,
+          "model_score": 0.361,
+          "score_quality": "normal",
+          "ticker": "SY6018"
+        },
+        {
+          "baseline_score": 0.622,
+          "model_score": 0.789,
+          "score_quality": "normal",
+          "ticker": "SY6112"
+        },
+        {
+          "baseline_score": 0.651,
+          "model_score": 0.358,
+          "score_quality": "normal",
+          "ticker": "SY6207"
+        },
+        {
+          "baseline_score": 0.668,
+          "model_score": 0.375,
+          "score_quality": "normal",
+          "ticker": "SY6355"
+        },
+        {
+          "baseline_score": 0.627,
+          "model_score": 0.794,
+          "score_quality": "normal",
+          "ticker": "SY6501"
+        },
+        {
+          "baseline_score": 0.627,
+          "model_score": 0.794,
+          "score_quality": "normal",
+          "ticker": "SY6420"
+        },
+        {
+          "baseline_score": 0.673,
+          "model_score": 0.38,
+          "score_quality": "normal",
+          "ticker": "SY6880"
+        },
+        {
+          "baseline_score": 0.651,
+          "model_score": 0.358,
+          "score_quality": "normal",
+          "ticker": "SY6722"
+        },
+        {
+          "baseline_score": 0.706,
+          "model_score": 0.413,
+          "score_quality": "normal",
+          "ticker": "SY6777"
+        },
+        {
+          "baseline_score": 0.306,
+          "model_score": 0.443,
+          "score_quality": "normal",
+          "ticker": "SY6999"
+        },
+        {
+          "baseline_score": 0.689,
+          "model_score": 0.396,
+          "score_quality": "normal",
+          "ticker": "SY6088"
+        },
+        {
+          "baseline_score": 0.633,
+          "model_score": 0.8,
+          "score_quality": "normal",
+          "ticker": "SY6123"
+        },
+        {
+          "baseline_score": 0.634,
+          "model_score": 0.801,
+          "score_quality": "normal",
+          "ticker": "SY6331"
+        },
+        {
+          "baseline_score": 0.661,
+          "model_score": 0.368,
+          "score_quality": "normal",
+          "ticker": "SY6444"
+        }
+      ],
+      "score_version": "v2025-03.replay"
+    },
+    {
+      "period_end": "2025-04-30",
+      "records": [
+        {
+          "baseline_score": 0.651,
+          "model_score": 0.358,
+          "score_quality": "normal",
+          "ticker": "SY6018"
+        },
+        {
+          "baseline_score": 0.619,
+          "model_score": 0.786,
+          "score_quality": "normal",
+          "ticker": "SY6112"
+        },
+        {
+          "baseline_score": 0.648,
+          "model_score": 0.355,
+          "score_quality": "normal",
+          "ticker": "SY6207"
+        },
+        {
+          "baseline_score": 0.665,
+          "model_score": 0.372,
+          "score_quality": "normal",
+          "ticker": "SY6355"
+        },
+        {
+          "baseline_score": 0.624,
+          "model_score": 0.791,
+          "score_quality": "normal",
+          "ticker": "SY6501"
+        },
+        {
+          "baseline_score": 0.624,
+          "model_score": 0.791,
+          "score_quality": "normal",
+          "ticker": "SY6420"
+        },
+        {
+          "baseline_score": 0.67,
+          "model_score": 0.377,
+          "score_quality": "normal",
+          "ticker": "SY6880"
+        },
+        {
+          "baseline_score": 0.648,
+          "model_score": 0.355,
+          "score_quality": "normal",
+          "ticker": "SY6722"
+        },
+        {
+          "baseline_score": 0.703,
+          "model_score": 0.41,
+          "score_quality": "normal",
+          "ticker": "SY6777"
+        },
+        {
+          "baseline_score": 0.303,
+          "model_score": 0.44,
+          "score_quality": "normal",
+          "ticker": "SY6999"
+        },
+        {
+          "baseline_score": 0.686,
+          "model_score": 0.393,
+          "score_quality": "normal",
+          "ticker": "SY6088"
+        },
+        {
+          "baseline_score": 0.63,
+          "model_score": 0.797,
+          "score_quality": "normal",
+          "ticker": "SY6123"
+        },
+        {
+          "baseline_score": 0.631,
+          "model_score": 0.798,
+          "score_quality": "normal",
+          "ticker": "SY6331"
+        },
+        {
+          "baseline_score": 0.658,
+          "model_score": 0.365,
+          "score_quality": "normal",
+          "ticker": "SY6444"
+        }
+      ],
+      "score_version": "v2025-04.replay"
+    },
+    {
+      "period_end": "2025-05-30",
+      "records": [
+        {
+          "baseline_score": 0.664,
+          "model_score": 0.371,
+          "score_quality": "normal",
+          "ticker": "SY6018"
+        },
+        {
+          "baseline_score": 0.632,
+          "model_score": 0.799,
+          "score_quality": "normal",
+          "ticker": "SY6112"
+        },
+        {
+          "baseline_score": 0.661,
+          "model_score": 0.368,
+          "score_quality": "normal",
+          "ticker": "SY6207"
+        },
+        {
+          "baseline_score": 0.678,
+          "model_score": 0.385,
+          "score_quality": "normal",
+          "ticker": "SY6355"
+        },
+        {
+          "baseline_score": 0.637,
+          "model_score": null,
+          "score_quality": "snapshot_gap",
+          "ticker": "SY6501"
+        },
+        {
+          "baseline_score": 0.637,
+          "model_score": 0.804,
+          "score_quality": "normal",
+          "ticker": "SY6420"
+        },
+        {
+          "baseline_score": 0.683,
+          "model_score": 0.39,
+          "score_quality": "normal",
+          "ticker": "SY6880"
+        },
+        {
+          "baseline_score": 0.661,
+          "model_score": 0.368,
+          "score_quality": "normal",
+          "ticker": "SY6722"
+        },
+        {
+          "baseline_score": 0.716,
+          "model_score": 0.423,
+          "score_quality": "normal",
+          "ticker": "SY6777"
+        },
+        {
+          "baseline_score": 0.316,
+          "model_score": 0.453,
+          "score_quality": "normal",
+          "ticker": "SY6999"
+        },
+        {
+          "baseline_score": 0.699,
+          "model_score": 0.406,
+          "score_quality": "normal",
+          "ticker": "SY6088"
+        },
+        {
+          "baseline_score": 0.643,
+          "model_score": 0.35,
+          "score_quality": "normal",
+          "ticker": "SY6123"
+        },
+        {
+          "baseline_score": 0.644,
+          "model_score": 0.351,
+          "score_quality": "normal",
+          "ticker": "SY6331"
+        },
+        {
+          "baseline_score": 0.671,
+          "model_score": 0.378,
+          "score_quality": "normal",
+          "ticker": "SY6444"
+        }
+      ],
+      "score_version": "v2025-05.replay"
+    },
+    {
+      "period_end": "2025/06/30",
+      "records": [
+        {
+          "baseline_score": 0.416,
+          "model_score": 0.522,
+          "score_quality": "normal",
+          "ticker": "SY6018"
+        },
+        {
+          "baseline_score": 0.305,
+          "model_score": 0.771,
+          "score_quality": "normal",
+          "ticker": "SY6112"
+        },
+        {
+          "baseline_score": 0.681,
+          "model_score": 0.681,
+          "score_quality": "normal",
+          "ticker": "SY6207"
+        },
+        {
+          "baseline_score": 0.512,
+          "model_score": 0.733,
+          "score_quality": "normal",
+          "ticker": "SY6355"
+        },
+        {
+          "baseline_score": 0.377,
+          "model_score": null,
+          "score_quality": "snapshot_gap",
+          "ticker": "SY6501"
+        },
+        {
+          "baseline_score": 0.492,
+          "model_score": 0.603,
+          "score_quality": "normal",
+          "ticker": "SY6420"
+        },
+        {
+          "baseline_score": 0.458,
+          "model_score": 0.477,
+          "score_quality": "normal",
+          "ticker": "SY6880"
+        },
+        {
+          "baseline_score": 0.35,
+          "model_score": 0.57,
+          "score_quality": "normal",
+          "ticker": "SY6722"
+        },
+        {
+          "baseline_score": 0.622,
+          "model_score": 0.65,
+          "score_quality": "normal",
+          "ticker": "SY6777"
+        },
+        {
+          "baseline_score": 0.571,
+          "model_score": 0.706,
+          "score_quality": "normal",
+          "ticker": "SY6999"
+        },
+        {
+          "baseline_score": 0.533,
+          "model_score": 0.706,
+          "score_quality": "normal",
+          "ticker": "SY6088"
+        },
+        {
+          "baseline_score": 0.447,
+          "model_score": null,
+          "score_quality": "snapshot_gap",
+          "ticker": "SY6123"
+        },
+        {
+          "baseline_score": 0.601,
+          "model_score": 0.659,
+          "score_quality": "normal",
+          "ticker": "SY6331"
+        },
+        {
+          "baseline_score": 0.489,
+          "model_score": 0.522,
+          "score_quality": "normal",
+          "ticker": "SY6444"
+        }
+      ],
+      "score_version": "v2025-06.replay"
+    },
+    {
+      "period_end": "2025-07-31",
+      "records": [
+        {
+          "baseline_score": 0.438,
+          "model_score": 0.551,
+          "score_quality": "normal",
+          "ticker": "SY6018"
+        },
+        {
+          "baseline_score": 0.405,
+          "model_score": 0.447,
+          "score_quality": "normal",
+          "ticker": "SY6112"
+        },
+        {
+          "baseline_score": 0.694,
+          "model_score": 0.681,
+          "score_quality": "normal",
+          "ticker": "SY6207"
+        },
+        {
+          "baseline_score": 0.512,
+          "model_score": 0.681,
+          "score_quality": "normal",
+          "ticker": "SY6355"
+        },
+        {
+          "baseline_score": 0.402,
+          "model_score": 0.628,
+          "score_quality": "normal",
+          "ticker": "SY6501"
+        },
+        {
+          "baseline_score": 0.59,
+          "model_score": 0.681,
+          "score_quality": "normal",
+          "ticker": "SY6420"
+        },
+        {
+          "baseline_score": 0.621,
+          "model_score": 0.681,
+          "score_quality": "normal",
+          "ticker": "SY6880"
+        },
+        {
+          "baseline_score": 0.33,
+          "model_score": 0.52,
+          "score_quality": "normal",
+          "ticker": "SY6722"
+        },
+        {
+          "baseline_score": 0.59,
+          "model_score": 0.6,
+          "score_quality": "normal",
+          "ticker": "SY6777"
+        },
+        {
+          "baseline_score": 0.48,
+          "model_score": 0.709,
+          "score_quality": "normal",
+          "ticker": "SY6999"
+        },
+        {
+          "baseline_score": 0.51,
+          "model_score": 0.639,
+          "score_quality": "normal",
+          "ticker": "SY6088"
+        },
+        {
+          "baseline_score": 0.53,
+          "model_score": 0.639,
+          "score_quality": "normal",
+          "ticker": "SY6123"
+        },
+        {
+          "baseline_score": 0.47,
+          "model_score": 0.575,
+          "score_quality": "normal",
+          "ticker": "SY6331"
+        },
+        {
+          "baseline_score": 0.56,
+          "model_score": 0.608,
+          "score_quality": "normal",
+          "ticker": "SY6444"
+        }
+      ],
+      "score_version": "v2025-07.replay"
+    },
+    {
+      "period_end": "2025/08/29",
+      "records": [
+        {
+          "baseline_score": 0.516,
+          "model_score": 0.582,
+          "score_quality": "normal",
+          "ticker": "SY6018"
+        },
+        {
+          "baseline_score": 0.441,
+          "model_score": null,
+          "score_quality": "snapshot_gap",
+          "ticker": "SY6112"
+        },
+        {
+          "baseline_score": 0.66,
+          "model_score": 0.721,
+          "score_quality": "normal",
+          "ticker": "SY6207"
+        },
+        {
+          "baseline_score": 0.535,
+          "model_score": 0.672,
+          "score_quality": "normal",
+          "ticker": "SY6355"
+        },
+        {
+          "baseline_score": 0.391,
+          "model_score": 0.441,
+          "score_quality": "normal",
+          "ticker": "SY6501"
+        },
+        {
+          "baseline_score": 0.508,
+          "model_score": 0.548,
+          "score_quality": "normal",
+          "ticker": "SY6420"
+        },
+        {
+          "baseline_score": 0.702,
+          "model_score": 0.735,
+          "score_quality": "normal",
+          "ticker": "SY6880"
+        },
+        {
+          "baseline_score": 0.32,
+          "model_score": 0.51,
+          "score_quality": "normal",
+          "ticker": "SY6722"
+        },
+        {
+          "baseline_score": 0.611,
+          "model_score": 0.662,
+          "score_quality": "normal",
+          "ticker": "SY6777"
+        },
+        {
+          "baseline_score": 0.58,
+          "model_score": 0.791,
+          "score_quality": "normal",
+          "ticker": "SY6999"
+        },
+        {
+          "baseline_score": 0.47,
+          "model_score": 0.584,
+          "score_quality": "normal",
+          "ticker": "SY6088"
+        },
+        {
+          "baseline_score": 0.491,
+          "model_score": 0.601,
+          "score_quality": "normal",
+          "ticker": "SY6123"
+        },
+        {
+          "baseline_score": 0.462,
+          "model_score": 0.534,
+          "score_quality": "normal",
+          "ticker": "SY6331"
+        },
+        {
+          "baseline_score": 0.623,
+          "model_score": 0.742,
+          "score_quality": "normal",
+          "ticker": "SY6444"
+        }
+      ],
+      "score_version": "v2025-08.replay"
+    },
+    {
+      "period_end": "2025-09-30",
+      "records": [
+        {
+          "baseline_score": 0.59,
+          "model_score": 0.742,
+          "score_quality": "normal",
+          "ticker": "SY6018"
+        },
+        {
+          "baseline_score": 0.412,
+          "model_score": 0.511,
+          "score_quality": "normal",
+          "ticker": "SY6112"
+        },
+        {
+          "baseline_score": 0.675,
+          "model_score": 0.489,
+          "score_quality": "normal",
+          "ticker": "SY6207"
+        },
+        {
+          "baseline_score": 0.526,
+          "model_score": 0.7,
+          "score_quality": "normal",
+          "ticker": "SY6355"
+        },
+        {
+          "baseline_score": 0.488,
+          "model_score": 0.612,
+          "score_quality": "normal",
+          "ticker": "SY6501"
+        },
+        {
+          "baseline_score": 0.501,
+          "model_score": null,
+          "score_quality": "snapshot_gap",
+          "ticker": "SY6420"
+        },
+        {
+          "baseline_score": 0.642,
+          "model_score": 0.681,
+          "score_quality": "normal",
+          "ticker": "SY6880"
+        },
+        {
+          "baseline_score": 0.358,
+          "model_score": 0.41,
+          "score_quality": "normal",
+          "ticker": "SY6722"
+        },
+        {
+          "baseline_score": 0.612,
+          "model_score": 0.731,
+          "score_quality": "normal",
+          "ticker": "SY6777"
+        },
+        {
+          "baseline_score": 0.57,
+          "model_score": 0.65,
+          "score_quality": "normal",
+          "ticker": "SY6999"
+        },
+        {
+          "baseline_score": 0.53,
+          "model_score": 0.708,
+          "score_quality": "normal",
+          "ticker": "SY6088"
+        },
+        {
+          "baseline_score": 0.451,
+          "model_score": 0.56,
+          "score_quality": "normal",
+          "ticker": "SY6123"
+        },
+        {
+          "baseline_score": 0.62,
+          "model_score": 0.742,
+          "score_quality": "normal",
+          "ticker": "SY6331"
+        },
+        {
+          "baseline_score": 0.465,
+          "model_score": 0.577,
+          "score_quality": "normal",
+          "ticker": "SY6444"
+        }
+      ],
+      "score_version": "v2025-09.replay"
+    }
+  ],
+  "score_asof": "2025-09-30 18:30:00",
+  "score_direction": "larger_is_better",
+  "score_run_id": "SCORE_SNAPSHOT_2025Q3_REPLAY"
+}

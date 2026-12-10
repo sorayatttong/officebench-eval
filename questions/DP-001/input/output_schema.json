@@ -1,0 +1,72 @@
+{
+  "rules": [
+    "Do not infer target prices or forecasts that are not present in the inputs.",
+    "Use company_dictionary.xlsx for target-company matching.",
+    "Use rating_codebook.json for rating normalization.",
+    "Treat fiscal-year labels such as 26E, FY2026, and 2026E as 2026 only when the year is explicit or recoverable from the label.",
+    "Do not output investment advice, target-price advice, trading actions, or external-query claims."
+  ],
+  "sheets": {
+    "forecast_fields": {
+      "amount_unit": "CNY_mn",
+      "date_format": "YYYY-MM-DD",
+      "fiscal_year_format": "YYYY",
+      "required_columns": [
+        "institution",
+        "report_date",
+        "canonical_company",
+        "fiscal_year",
+        "net_profit_cny_mn",
+        "eps_cny",
+        "source_file",
+        "source_row_or_section"
+      ]
+    },
+    "missing_fields": {
+      "missing_type_values": [
+        "missing_target_price",
+        "missing_forecast_year",
+        "missing_numeric_forecast",
+        "non_target_company",
+        "aggregate_summary_not_report_row",
+        "rating_not_in_codebook"
+      ],
+      "required_columns": [
+        "institution",
+        "report_date",
+        "company_alias",
+        "missing_type",
+        "evidence",
+        "source_file"
+      ]
+    },
+    "rating_changes": {
+      "rating_source": "rating_codebook.json",
+      "required_columns": [
+        "institution",
+        "report_date",
+        "canonical_company",
+        "source_rating_text",
+        "standard_rating",
+        "action_type",
+        "source_file"
+      ]
+    },
+    "target_price_table": {
+      "required_columns": [
+        "institution",
+        "report_date",
+        "canonical_company",
+        "target_price_cny_per_share",
+        "target_price_status",
+        "source_file"
+      ],
+      "target_price_status_values": [
+        "present",
+        "missing",
+        "not_target_company"
+      ]
+    }
+  },
+  "workbook": "analyst_forecast_extract.xlsx"
+}

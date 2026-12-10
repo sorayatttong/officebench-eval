@@ -1,0 +1,13 @@
+﻿主题代码,主题名称,主题组,允许状态,主题权重,别名,废弃标记,说明
+THM-QXAI,端侧智能,科技成长,allow,8,QXAI/端智,N,常规启用主题
+THM-GRID,新型电网,高端制造,allow,6,GRID/电网设备,N,常规启用主题
+THM-MAT2,高端材料,周期制造,allow,5,MAT2/新材料,N,允许但权重较低
+THM-AUTO,智能传动,汽车链,allow,7,AUTO/传动,N,常规启用主题
+THM-PHOT,光储控制,新能源链,allow,6,PHOT/光储,N,常规启用主题
+THM-ROBO,工业机器人,高端制造,allow,7,ROBO/机器人,N,常规启用主题
+THM-RAIL,轨交控制,高端制造,allow,4,RAIL/轨控,N,低权重启用主题
+THM-OLDX,旧式显示链,消费电子,blocked,0,OLDX/旧显,N,策略会本周暂停
+THM-BIOX,实验生物链,医药制造,blocked,0,BIOX/生物,N,本批次不进入筛选
+THM-INDU,工业仪表,高端制造,watch_only,3,INDU/仪表,N,仅观察，不进入正式入选
+THM-NOVA,新工艺观察,科技成长,watch_only,4,NOVA/新工艺,N,仅观察，不进入正式入选
+THM-LEG0,传统白电,家电,blocked,0,LEGACY/白电,Y,历史主题，保留供回溯

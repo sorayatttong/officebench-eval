@@ -1,0 +1,5 @@
+{
+  "errorCode": "RUNNER_SCOPE_REQUIRED",
+  "message": "The token profile does not include runner:read.",
+  "hint": "Use a placeholder profile intended for runner metadata when validating runner health examples."
+}

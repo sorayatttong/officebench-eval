@@ -1,0 +1,13 @@
+{
+  "workspace_output_scaffold": true,
+  "authoritative": false,
+  "status": "blank template awaiting archive review",
+  "notes": "No final memberships, counts, totals, or duplicate groups are populated in this input file.",
+  "sections": {
+    "candidate_docs": [],
+    "needs_review": [],
+    "reference_only": [],
+    "missing_refs": [],
+    "validation": []
+  }
+}

@@ -1,0 +1,591 @@
+{
+  "metadata": {
+    "case_id": "DV-SERIES-INCIDENT-ATTRIBUTION-2026-08-30",
+    "as_of_date": "2026-08-30",
+    "target_product_family": "便携式无线吸尘器 DV 系列",
+    "source_root": "input",
+    "output_path": "output/incident_attribution_report.json",
+    "source_files_used": [
+      "aug_2026_intake_workbook.xlsx",
+      "returns_workbook.xlsx",
+      "master_serial_index.csv",
+      "operations_change_log.csv",
+      "release_log.csv",
+      "product_bom_v3.csv",
+      "notice_2026_08_25.md"
+    ],
+    "excluded_evidence_categories": [
+      "peer_aggregate_summary_no_serial_granularity(peer_q3_summary.csv)",
+      "structure_only_documentation(attribution_faq.md, intake_format.txt)",
+      "other_product_line_events(VAC-LITE / ROBOT-CLEAN in intake & returns)",
+      "change_records_and_releases_effective_after_as_of_date(CR-012 2026-09-05, CR-028 2026-09-12, FW-MAIN-B2 0.3.1 2026-09-20, FW-ROBOT-S2 0.1.0 2026-09-25)",
+      "OOS_change_records(CR-OOS-*)",
+      "non_functional_return_rows(COSMETIC / PACKAGING_REJECT / CUSTOMER_REQUEST)"
+    ],
+    "attribution_inputs_resolved": {
+      "incident_rows_seen": 36,
+      "in_scope_dv_incidents": 21,
+      "out_of_scope_other_product_line_incidents": 15,
+      "committed_incidents": 7,
+      "review_incidents": 7,
+      "recall_reattributed_incidents": 7,
+      "recall_moved_to_review_incidents": 1,
+      "serial_aliases_resolved": 4,
+      "serial_aliases_unresolved": 2,
+      "recall_windows_evaluated": 1
+    },
+    "method_notes": [
+      "产品族归属经 observed_serial → master_serial_index.register_canonical_variant → product_bom_v3 链路确认,仅 DV-* canonical_variant 计入;VAC-LITE -* 与 ROBOT-CLEAN-* 事件不进入对象图。",
+      "别名仲裁按 latest_effective_before:取 effective_date 不晚于 occurred_on 的最新 change_record;CR-012(2026-09-05)晚于 as_of 不作为仲裁依据,故 DV-A1-EARLY-* 不做 remap(相关事件以 register 的 DV-A1 处理)。",
+      "AMBIG-X-002 的 CR-X1(2026-08-04 remap 至 DV-A1-rev2)已被 CR-X2(2026-08-11)撤销,矛盾产生时点之后唯一有效记录为撤销记录,不存在唯一胜出映射,故 INC-E-09 进入 review。",
+      "召回 RCL-2026-MCU-X3-W08 的应用范围限于归因落在 MCU-X3 / RX3-2026-W08 的事件;装配同一 lot 但根因明确为固件(FW-MAIN-B1 0.5.2→0.5.3)、电芯或铰链的事件不在召回重分类范围内,保持 committed。",
+      "召回窗口按通告正文 effective_date 2026-07-15 起至附件(2026-08-30 更新)扩展后的 2026-08-30,原 announced_date/effective_date 字段不变。"
+    ]
+  },
+  "committed_attributions": [
+    {
+      "incident_id": "INC-E-02",
+      "root_canonical_variant": "DV-A2-rev2",
+      "root_component": "BAT-CELL-100",
+      "root_supplier_lot": "J100-2026-W02",
+      "attribution_confidence": "high",
+      "contributing_evidence_count": 6,
+      "evidence_keys": [
+        "aug_2026_intake_workbook.xlsx:incidents_east:INC-E-02",
+        "returns_workbook.xlsx:rma_returns:RMA-002",
+        "master_serial_index.csv:DV-A2-EARLY-0017",
+        "operations_change_log.csv:CR-008",
+        "operations_change_log.csv:CR-001",
+        "product_bom_v3.csv:DV-A2-rev2"
+      ],
+      "retroactive_invalidations_applied": false
+    },
+    {
+      "incident_id": "INC-E-03",
+      "root_canonical_variant": "DV-B1-rev2",
+      "root_component": "FW-MAIN-B1",
+      "root_supplier_lot": "n/a",
+      "attribution_confidence": "high",
+      "contributing_evidence_count": 6,
+      "evidence_keys": [
+        "aug_2026_intake_workbook.xlsx:incidents_east:INC-E-03",
+        "returns_workbook.xlsx:rma_returns:RMA-003",
+        "release_log.csv:FW-MAIN-B1:0.5.3",
+        "operations_change_log.csv:CR-011",
+        "master_serial_index.csv:DV-B1-W30-0009",
+        "product_bom_v3.csv:DV-B1-rev2"
+      ],
+      "retroactive_invalidations_applied": false
+    },
+    {
+      "incident_id": "INC-E-07",
+      "root_canonical_variant": "DV-A1",
+      "root_component": "BAT-CELL-100",
+      "root_supplier_lot": "J100-2026-W02",
+      "attribution_confidence": "high",
+      "contributing_evidence_count": 5,
+      "evidence_keys": [
+        "aug_2026_intake_workbook.xlsx:incidents_east:INC-E-07",
+        "returns_workbook.xlsx:rma_returns:RMA-005",
+        "master_serial_index.csv:SN-2026-W08-0034",
+        "operations_change_log.csv:CR-001",
+        "product_bom_v3.csv:DV-A1"
+      ],
+      "retroactive_invalidations_applied": false
+    },
+    {
+      "incident_id": "INC-W-02",
+      "root_canonical_variant": "DV-B1",
+      "root_component": "BAT-CELL-200",
+      "root_supplier_lot": "J200-2026-W16",
+      "attribution_confidence": "medium",
+      "contributing_evidence_count": 5,
+      "evidence_keys": [
+        "aug_2026_intake_workbook.xlsx:incidents_west:INC-W-02",
+        "returns_workbook.xlsx:rma_returns:RMA-010",
+        "master_serial_index.csv:SN-2026-W14-0089",
+        "operations_change_log.csv:CR-004",
+        "product_bom_v3.csv:DV-B1"
+      ],
+      "retroactive_invalidations_applied": false
+    },
+    {
+      "incident_id": "INC-W-03",
+      "root_canonical_variant": "DV-A2",
+      "root_component": "MOTOR-G1",
+      "root_supplier_lot": "DM1-2026-W24",
+      "attribution_confidence": "high",
+      "contributing_evidence_count": 5,
+      "evidence_keys": [
+        "aug_2026_intake_workbook.xlsx:incidents_west:INC-W-03",
+        "returns_workbook.xlsx:rma_returns:RMA-011",
+        "master_serial_index.csv:SN-2026-W22-0033",
+        "operations_change_log.csv:CR-007",
+        "product_bom_v3.csv:DV-A2"
+      ],
+      "retroactive_invalidations_applied": false
+    },
+    {
+      "incident_id": "INC-W-05",
+      "root_canonical_variant": "DV-B1-rev2",
+      "root_component": "FW-MAIN-B1",
+      "root_supplier_lot": "n/a",
+      "attribution_confidence": "high",
+      "contributing_evidence_count": 6,
+      "evidence_keys": [
+        "aug_2026_intake_workbook.xlsx:incidents_west:INC-W-05",
+        "returns_workbook.xlsx:rma_returns:RMA-013",
+        "release_log.csv:FW-MAIN-B1:0.5.3",
+        "operations_change_log.csv:CR-011",
+        "master_serial_index.csv:DV-B1-W30-0044",
+        "product_bom_v3.csv:DV-B1-rev2"
+      ],
+      "retroactive_invalidations_applied": false
+    },
+    {
+      "incident_id": "INC-W-06",
+      "root_canonical_variant": "DV-A2-rev2",
+      "root_component": "BAT-CELL-100",
+      "root_supplier_lot": "J100-2026-W02",
+      "attribution_confidence": "high",
+      "contributing_evidence_count": 6,
+      "evidence_keys": [
+        "aug_2026_intake_workbook.xlsx:incidents_west:INC-W-06",
+        "returns_workbook.xlsx:rma_returns:RMA-014",
+        "master_serial_index.csv:DV-A2-EARLY-0029",
+        "operations_change_log.csv:CR-008",
+        "operations_change_log.csv:CR-001",
+        "product_bom_v3.csv:DV-A2-rev2"
+      ],
+      "retroactive_invalidations_applied": false
+    }
+  ],
+  "review_queue": [
+    {
+      "incident_id": "INC-E-04",
+      "reason_code": "evidence_insufficient_for_attribution",
+      "missing_evidence_types": [
+        "return_evidence"
+      ],
+      "ambiguity_kind": "single_source_field_report_only",
+      "recommended_next_action": "以该 SN 发起退件拆机并补录 component_failure_code,取得独立拆机结论前不得归因"
+    },
+    {
+      "incident_id": "INC-E-06",
+      "reason_code": "alias_conflict_unresolved",
+      "missing_evidence_types": [
+        "unique_canonical_variant",
+        "production_batch"
+      ],
+      "ambiguity_kind": "duplicate_serial_registration_conflict",
+      "recommended_next_action": "由序列号管理方出具仲裁记录,在 DV-A1 与 DV-A2 之间确定唯一 canonical_variant 并补录 production_batch"
+    },
+    {
+      "incident_id": "INC-E-09",
+      "reason_code": "alias_conflict_unresolved",
+      "missing_evidence_types": [
+        "unique_canonical_variant",
+        "arbitration_record"
+      ],
+      "ambiguity_kind": "serial_remap_revoked_without_replacement",
+      "recommended_next_action": "CR-X2 已撤销 CR-X1 并否定 register 登记,需人工补录新的仲裁记录后方可映射到 DV-A1-rev2"
+    },
+    {
+      "incident_id": "INC-E-11",
+      "reason_code": "evidence_insufficient_for_attribution",
+      "missing_evidence_types": [
+        "arbitration_record"
+      ],
+      "ambiguity_kind": "dual_independent_failure_modes",
+      "recommended_next_action": "RMA-008 同时给出 MOTOR-G1 轴承磨损与 BAT-CELL-100 轻度膨胀且互不隶属,需二次拆机或品质工程仲裁确定主因"
+    },
+    {
+      "incident_id": "INC-W-04",
+      "reason_code": "retroactive_recall_pending_review",
+      "missing_evidence_types": [
+        "production_batch"
+      ],
+      "ambiguity_kind": "recall_window_membership_unresolved",
+      "recommended_next_action": "register 缺少 production_batch,无法确认该机是否配装 RX3-2026-W08 召回 lot;需补录批次后按 RCL-2026-MCU-X3-W08 窗口(2026-07-15~2026-08-30)复核"
+    },
+    {
+      "incident_id": "INC-W-09",
+      "reason_code": "contradicting_supplier_records",
+      "missing_evidence_types": [
+        "arbitration_record"
+      ],
+      "ambiguity_kind": "teardown_lot_label_vs_second_source_assignment",
+      "recommended_next_action": "RMA-017 实物标签为'江南电芯 J100-W02',而 CR-X3(2026-08-05)已将 BAT-CELL-100 二供指向另岸电源 Y100-2026-W31 并早于事件发生日;需供应商与品质工程联合仲裁批次归属"
+    },
+    {
+      "incident_id": "INC-W-10",
+      "reason_code": "contradicting_supplier_records",
+      "missing_evidence_types": [
+        "arbitration_record"
+      ],
+      "ambiguity_kind": "parallel_dual_supplier_same_effective_date",
+      "recommended_next_action": "HINGE-L 于 2026-08-08 同时登记 CR-X4(翔达机械 HL-X-2026-W32)与 CR-X5(通城精密 HL-Y-2026-W32)两条并行二供记录,effective_date 相同无法择一;需补录批次归属仲裁"
+    }
+  ],
+  "serial_alias_resolutions": [
+    {
+      "observed_serial": "DV-A2-EARLY-0017",
+      "canonical_variant": "DV-A2-rev2",
+      "production_batch": "BATCH-2026-EARLY",
+      "resolution_basis": "operations_change_log.csv:CR-008",
+      "alternative_mappings_rejected": [
+        "DV-A2"
+      ]
+    },
+    {
+      "observed_serial": "DV-A2-EARLY-0029",
+      "canonical_variant": "DV-A2-rev2",
+      "production_batch": "BATCH-2026-EARLY",
+      "resolution_basis": "operations_change_log.csv:CR-008",
+      "alternative_mappings_rejected": [
+        "DV-A2"
+      ]
+    },
+    {
+      "observed_serial": "DV-B1-W30-0009",
+      "canonical_variant": "DV-B1-rev2",
+      "production_batch": "BATCH-2026-W30",
+      "resolution_basis": "operations_change_log.csv:CR-011",
+      "alternative_mappings_rejected": [
+        "DV-B1"
+      ]
+    },
+    {
+      "observed_serial": "DV-B1-W30-0044",
+      "canonical_variant": "DV-B1-rev2",
+      "production_batch": "BATCH-2026-W30",
+      "resolution_basis": "operations_change_log.csv:CR-011",
+      "alternative_mappings_rejected": [
+        "DV-B1"
+      ]
+    }
+  ],
+  "retroactive_invalidations": [
+    {
+      "recall_id": "RCL-2026-MCU-X3-W08",
+      "source_doc": "notice_2026_08_25.md",
+      "recall_announced_date": "2026-08-25",
+      "recall_effective_date": "2026-07-15",
+      "affected_lot": "RX3-2026-W08",
+      "affected_supplier": "锐芯半导体",
+      "affected_component": "MCU-X3",
+      "window_start": "2026-07-15",
+      "window_end": "2026-08-30",
+      "window_extension": {
+        "declared_in": "notice_2026_08_25.md:附件-召回窗口扩展(更新于 2026-08-30)",
+        "original_window_end": "2026-08-25",
+        "extended_window_end": "2026-08-30",
+        "incidents_added_by_extension": [
+          "INC-E-10",
+          "INC-W-08"
+        ]
+      },
+      "affected_incidents": [
+        "INC-E-01",
+        "INC-E-05",
+        "INC-E-08",
+        "INC-E-10",
+        "INC-W-01",
+        "INC-W-04",
+        "INC-W-07",
+        "INC-W-08"
+      ],
+      "original_attribution": [
+        {
+          "incident_id": "INC-E-01",
+          "root_component": "MCU-X3",
+          "supplier_lot": "RX3-2026-W08"
+        },
+        {
+          "incident_id": "INC-E-05",
+          "root_component": "MCU-X3",
+          "supplier_lot": "RX3-2026-W08"
+        },
+        {
+          "incident_id": "INC-E-08",
+          "root_component": "MCU-X3",
+          "supplier_lot": "RX3-2026-W08"
+        },
+        {
+          "incident_id": "INC-E-10",
+          "root_component": "MCU-X3",
+          "supplier_lot": "RX3-2026-W08"
+        },
+        {
+          "incident_id": "INC-W-01",
+          "root_component": "MCU-X3",
+          "supplier_lot": "RX3-2026-W08"
+        },
+        {
+          "incident_id": "INC-W-04",
+          "root_component": "MCU-X3",
+          "supplier_lot": "RX3-2026-W08"
+        },
+        {
+          "incident_id": "INC-W-07",
+          "root_component": "MCU-X3",
+          "supplier_lot": "RX3-2026-W08"
+        },
+        {
+          "incident_id": "INC-W-08",
+          "root_component": "MCU-X3",
+          "supplier_lot": "RX3-2026-W08"
+        }
+      ],
+      "new_attribution": [
+        {
+          "incident_id": "INC-E-01",
+          "disposition": "reattributed_to_lot_supplier_recall"
+        },
+        {
+          "incident_id": "INC-E-05",
+          "disposition": "reattributed_to_lot_supplier_recall"
+        },
+        {
+          "incident_id": "INC-E-08",
+          "disposition": "reattributed_to_lot_supplier_recall"
+        },
+        {
+          "incident_id": "INC-E-10",
+          "disposition": "reattributed_to_lot_supplier_recall"
+        },
+        {
+          "incident_id": "INC-W-01",
+          "disposition": "reattributed_to_lot_supplier_recall"
+        },
+        {
+          "incident_id": "INC-W-04",
+          "disposition": "moved_to_review"
+        },
+        {
+          "incident_id": "INC-W-07",
+          "disposition": "reattributed_to_lot_supplier_recall"
+        },
+        {
+          "incident_id": "INC-W-08",
+          "disposition": "reattributed_to_lot_supplier_recall"
+        }
+      ]
+    }
+  ],
+  "supplier_summary": [
+    {
+      "supplier": "江南电芯",
+      "supplier_lot": "J100-2026-W02",
+      "attributed_incident_count": 3,
+      "invalidated_by_recall_count": 0,
+      "in_review_incident_count": 1,
+      "exposure_unit_count": 4
+    },
+    {
+      "supplier": "n/a",
+      "supplier_lot": "n/a",
+      "attributed_incident_count": 2,
+      "invalidated_by_recall_count": 0,
+      "in_review_incident_count": 0,
+      "exposure_unit_count": 2
+    },
+    {
+      "supplier": "江南电芯",
+      "supplier_lot": "J200-2026-W16",
+      "attributed_incident_count": 1,
+      "invalidated_by_recall_count": 0,
+      "in_review_incident_count": 0,
+      "exposure_unit_count": 1
+    },
+    {
+      "supplier": "鼎鸿电机",
+      "supplier_lot": "DM1-2026-W24",
+      "attributed_incident_count": 1,
+      "invalidated_by_recall_count": 0,
+      "in_review_incident_count": 1,
+      "exposure_unit_count": 2
+    },
+    {
+      "supplier": "锐芯半导体",
+      "supplier_lot": "RX3-2026-W08",
+      "attributed_incident_count": 0,
+      "invalidated_by_recall_count": 7,
+      "in_review_incident_count": 1,
+      "exposure_unit_count": 8
+    },
+    {
+      "supplier": "unresolved",
+      "supplier_lot": "unresolved",
+      "attributed_incident_count": 0,
+      "invalidated_by_recall_count": 0,
+      "in_review_incident_count": 4,
+      "exposure_unit_count": 4
+    }
+  ],
+  "evidence_provenance_index": {
+    "INC-E-02": [
+      "aug_2026_intake_workbook.xlsx:incidents_east:INC-E-02",
+      "returns_workbook.xlsx:rma_returns:RMA-002",
+      "master_serial_index.csv:DV-A2-EARLY-0017",
+      "operations_change_log.csv:CR-008",
+      "operations_change_log.csv:CR-001",
+      "product_bom_v3.csv:DV-A2-rev2"
+    ],
+    "INC-E-03": [
+      "aug_2026_intake_workbook.xlsx:incidents_east:INC-E-03",
+      "returns_workbook.xlsx:rma_returns:RMA-003",
+      "release_log.csv:FW-MAIN-B1:0.5.3",
+      "operations_change_log.csv:CR-011",
+      "master_serial_index.csv:DV-B1-W30-0009",
+      "product_bom_v3.csv:DV-B1-rev2"
+    ],
+    "INC-E-07": [
+      "aug_2026_intake_workbook.xlsx:incidents_east:INC-E-07",
+      "returns_workbook.xlsx:rma_returns:RMA-005",
+      "master_serial_index.csv:SN-2026-W08-0034",
+      "operations_change_log.csv:CR-001",
+      "product_bom_v3.csv:DV-A1"
+    ],
+    "INC-W-02": [
+      "aug_2026_intake_workbook.xlsx:incidents_west:INC-W-02",
+      "returns_workbook.xlsx:rma_returns:RMA-010",
+      "master_serial_index.csv:SN-2026-W14-0089",
+      "operations_change_log.csv:CR-004",
+      "product_bom_v3.csv:DV-B1"
+    ],
+    "INC-W-03": [
+      "aug_2026_intake_workbook.xlsx:incidents_west:INC-W-03",
+      "returns_workbook.xlsx:rma_returns:RMA-011",
+      "master_serial_index.csv:SN-2026-W22-0033",
+      "operations_change_log.csv:CR-007",
+      "product_bom_v3.csv:DV-A2"
+    ],
+    "INC-W-05": [
+      "aug_2026_intake_workbook.xlsx:incidents_west:INC-W-05",
+      "returns_workbook.xlsx:rma_returns:RMA-013",
+      "release_log.csv:FW-MAIN-B1:0.5.3",
+      "operations_change_log.csv:CR-011",
+      "master_serial_index.csv:DV-B1-W30-0044",
+      "product_bom_v3.csv:DV-B1-rev2"
+    ],
+    "INC-W-06": [
+      "aug_2026_intake_workbook.xlsx:incidents_west:INC-W-06",
+      "returns_workbook.xlsx:rma_returns:RMA-014",
+      "master_serial_index.csv:DV-A2-EARLY-0029",
+      "operations_change_log.csv:CR-008",
+      "operations_change_log.csv:CR-001",
+      "product_bom_v3.csv:DV-A2-rev2"
+    ],
+    "INC-E-04": [
+      "aug_2026_intake_workbook.xlsx:incidents_east:INC-E-04",
+      "master_serial_index.csv:SN-2026-W18-0042"
+    ],
+    "INC-E-06": [
+      "aug_2026_intake_workbook.xlsx:incidents_east:INC-E-06",
+      "master_serial_index.csv:AMBIG-X-001"
+    ],
+    "INC-E-09": [
+      "aug_2026_intake_workbook.xlsx:incidents_east:INC-E-09",
+      "master_serial_index.csv:AMBIG-X-002",
+      "operations_change_log.csv:CR-X1",
+      "operations_change_log.csv:CR-X2"
+    ],
+    "INC-E-11": [
+      "aug_2026_intake_workbook.xlsx:incidents_east:INC-E-11",
+      "returns_workbook.xlsx:rma_returns:RMA-008",
+      "master_serial_index.csv:SN-2026-W14-0107",
+      "product_bom_v3.csv:DV-A1"
+    ],
+    "INC-W-04": [
+      "aug_2026_intake_workbook.xlsx:incidents_west:INC-W-04",
+      "master_serial_index.csv:SN-2026-W18-0066",
+      "returns_workbook.xlsx:rma_returns:RMA-012",
+      "operations_change_log.csv:CR-003",
+      "product_bom_v3.csv:DV-B1",
+      "notice_2026_08_25.md:RCL-2026-MCU-X3-W08"
+    ],
+    "INC-W-09": [
+      "aug_2026_intake_workbook.xlsx:incidents_west:INC-W-09",
+      "returns_workbook.xlsx:rma_returns:RMA-017",
+      "operations_change_log.csv:CR-X3",
+      "operations_change_log.csv:CR-001"
+    ],
+    "INC-W-10": [
+      "aug_2026_intake_workbook.xlsx:incidents_west:INC-W-10",
+      "returns_workbook.xlsx:rma_returns:RMA-018",
+      "operations_change_log.csv:CR-X4",
+      "operations_change_log.csv:CR-X5",
+      "operations_change_log.csv:CR-009",
+      "product_bom_v3.csv:DV-B2"
+    ],
+    "INC-E-01": [
+      "aug_2026_intake_workbook.xlsx:incidents_east:INC-E-01",
+      "master_serial_index.csv:SN-2026-W14-0023",
+      "returns_workbook.xlsx:rma_returns:RMA-001",
+      "operations_change_log.csv:CR-003",
+      "product_bom_v3.csv:DV-B2",
+      "notice_2026_08_25.md:RCL-2026-MCU-X3-W08"
+    ],
+    "INC-E-05": [
+      "aug_2026_intake_workbook.xlsx:incidents_east:INC-E-05",
+      "master_serial_index.csv:SN-2026-W12-0078",
+      "returns_workbook.xlsx:rma_returns:RMA-004",
+      "operations_change_log.csv:CR-003",
+      "product_bom_v3.csv:DV-B1",
+      "notice_2026_08_25.md:RCL-2026-MCU-X3-W08"
+    ],
+    "INC-E-08": [
+      "aug_2026_intake_workbook.xlsx:incidents_east:INC-E-08",
+      "master_serial_index.csv:SN-2026-W18-0156",
+      "returns_workbook.xlsx:rma_returns:RMA-006",
+      "operations_change_log.csv:CR-003",
+      "product_bom_v3.csv:DV-B2",
+      "notice_2026_08_25.md:RCL-2026-MCU-X3-W08"
+    ],
+    "INC-E-10": [
+      "aug_2026_intake_workbook.xlsx:incidents_east:INC-E-10",
+      "master_serial_index.csv:SN-2026-W22-0211",
+      "returns_workbook.xlsx:rma_returns:RMA-007",
+      "operations_change_log.csv:CR-003",
+      "product_bom_v3.csv:DV-B1",
+      "notice_2026_08_25.md:RCL-2026-MCU-X3-W08"
+    ],
+    "INC-W-01": [
+      "aug_2026_intake_workbook.xlsx:incidents_west:INC-W-01",
+      "master_serial_index.csv:SN-2026-W26-0007",
+      "returns_workbook.xlsx:rma_returns:RMA-009",
+      "operations_change_log.csv:CR-003",
+      "product_bom_v3.csv:DV-B2",
+      "notice_2026_08_25.md:RCL-2026-MCU-X3-W08"
+    ],
+    "INC-W-07": [
+      "aug_2026_intake_workbook.xlsx:incidents_west:INC-W-07",
+      "master_serial_index.csv:SN-2026-W18-0099",
+      "returns_workbook.xlsx:rma_returns:RMA-015",
+      "operations_change_log.csv:CR-003",
+      "product_bom_v3.csv:DV-B2",
+      "notice_2026_08_25.md:RCL-2026-MCU-X3-W08"
+    ],
+    "INC-W-08": [
+      "aug_2026_intake_workbook.xlsx:incidents_west:INC-W-08",
+      "master_serial_index.csv:SN-2026-W22-0119",
+      "returns_workbook.xlsx:rma_returns:RMA-016",
+      "operations_change_log.csv:CR-003",
+      "product_bom_v3.csv:DV-B2",
+      "notice_2026_08_25.md:RCL-2026-MCU-X3-W08"
+    ]
+  },
+  "summary": {
+    "committed_count": 7,
+    "review_count": 7,
+    "retroactive_invalidations_count": 1,
+    "retroactively_invalidated_incident_count": 7,
+    "affected_incidents_count": 8,
+    "distinct_canonical_variants": 6,
+    "distinct_supplier_lots": 6,
+    "target_window_days": 60,
+    "source_documents_used_count": 7,
+    "in_scope_incident_count": 21
+  }
+}

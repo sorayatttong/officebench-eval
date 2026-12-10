@@ -1,0 +1,14 @@
+[project]
+name = "citrinekit"
+version = "0.4.2"
+description = "Sample CLI/API project for usage documentation"
+requires-python = ">=3.10"
+dependencies = ["PyYAML>=6.0"]
+
+[project.scripts]
+citrinectl = "citrinekit.cli:main"
+
+[tool.citrinekit.docs]
+primary_docs = ["docs/quickstart.md", "docs/api-client.md", "docs/output-format.md"]
+profile_schema = "schemas/profile.schema.json"
+record_schema = "schemas/scan-result.schema.json"

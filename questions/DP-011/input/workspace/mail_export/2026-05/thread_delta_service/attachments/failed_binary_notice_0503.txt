@@ -1,0 +1,5 @@
+Failed binary export notice - 2026-05-03
+
+The mail exporter skipped one image-only attachment from the Delta thread. The skipped binary is not included in this handoff package. This notice records that an unavailable image-only attachment is recorded as a source gap and should not be reconstructed and should not be reconstructed.
+
+Available text-first substitute: service_packet_textlayer.pdf plus service_packet_textlayer.extract.txt

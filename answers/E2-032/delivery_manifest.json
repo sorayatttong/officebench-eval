@@ -1,0 +1,1 @@
+{"mount_count": 1, "observed_input_hashes": {"input.pptx": "1ec7dae50181462cd0923994b83f919a0901142d426e0c7e9107b69d495cf544"}, "deleted": [], "unsupported": [], "actual_paths": {"edited.pptx": "edited.pptx"}, "changed": {"edited.pptx": "ebb21af117540e785b531b325e012deebafae814a426289d7dbe44ecb3f7b4c1"}}

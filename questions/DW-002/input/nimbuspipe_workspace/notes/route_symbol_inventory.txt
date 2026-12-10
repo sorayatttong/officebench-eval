@@ -1,0 +1,16 @@
+Route-related symbols observed during source cleanup
+
+route_async
+route
+route_batch
+submit_route_request
+np_route_submit
+np_route_status
+RouteQueue
+BackendChoice
+DevicePacketRoute
+HostBufferedRoute
+DeferredRoute
+exchange_async
+
+This is a broad symbol inventory, not a path map.

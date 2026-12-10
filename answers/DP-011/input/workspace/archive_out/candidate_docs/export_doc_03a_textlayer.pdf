@@ -1,0 +1,55 @@
+%PDF-1.4
+% Mail export text-layer PDF record
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 495 >>
+stream
+BT
+/F1 10 Tf
+72 742 Td
+(export_doc_03a_textlayer.pdf) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Supplier: Marble Supply Desk) Tj
+0 -14 Td
+(Kind: invoice copy) Tj
+0 -14 Td
+(Document number: MS-2603-17) Tj
+0 -14 Td
+(Service/goods window: 2026-02-25 -- 2026-02-28) Tj
+0 -14 Td
+(Site label: North Hall receiving bay) Tj
+0 -14 Td
+(Purchase reference: NH-RCV-38) Tj
+0 -14 Td
+(Amount printed on document: 1,842.60 USD) Tj
+0 -14 Td
+(Operator note in footer: portal batch 03A; display title may be abbreviated.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000045 00000 n 
+0000000094 00000 n 
+0000000151 00000 n 
+0000000277 00000 n 
+0000000347 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+892
+%%EOF

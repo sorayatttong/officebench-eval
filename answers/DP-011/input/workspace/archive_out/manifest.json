@@ -1,0 +1,8 @@
+{
+  "deprecated": true,
+  "authoritative": false,
+  "status": "replaced_by_new_archive_run",
+  "canonical_manifest": "archive_out/validation/archive_manifest.json",
+  "canonical_report": "archive_out/validation/archive_report.md",
+  "note": "This file was the blank input scaffold. It was never a final manifest and is retained only as a redirect so that no reader mistakes it for the archive result."
+}

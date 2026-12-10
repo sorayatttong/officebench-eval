@@ -1,0 +1,35 @@
+filing_room_id: local_close_room_20260417
+trade_date: 2026-04-17
+timezone: Asia/Shanghai
+last_room_sweep: "2026-04-17T16:22:00+08:00"
+manifest_status: partly_stale_orientation
+single_delivery: daily_recap.md
+orientation_notes:
+  - 本清单用于定位资料，不替代逐行核对。
+  - current 文件夹内仍有 note_only、维护池、局部范围和更晚更正影响的项目。
+  - archive 与 drafts 解释草稿错误和来源链，但不自动支持当前收盘结论。
+folders:
+  current/exchange_exports: 收盘后交易所风格导出，含分市场段数值、维护项和备注行。
+  current/workpapers: 编辑台工作底稿、行业风格交叉表和来源检查笔记。
+  current/source_cards: 午间、收盘和更晚更正卡片；主要提供背景、纠错和措辞边界。
+  current/appendices: 披露与方法说明；提供口径和写法约束。
+  archive/superseded: 早盘快照、主题包和草稿来源包，可能与工作稿旧值有关。
+  archive/20260416: 前一交易日摘录，仅用于识别旧日材料。
+  drafts: 未定稿工作稿、编辑旁注和未决事项。
+notable_files:
+  - path: input/current/exchange_exports/north_board_daily_overview_20260417.csv
+    room_note: 北部样例池收盘导出；维护池行和旧日行需排除。
+  - path: input/current/exchange_exports/south_board_daily_overview_20260417.csv
+    room_note: 南部样例池导出；成交额有更晚更正卡影响。
+  - path: input/current/workpapers/breadth_turnover_workpaper_20260417.csv
+    room_note: 宽度与换手工作底稿；含可用行、注释行和旧分母提醒。
+  - path: input/current/workpapers/sector_style_crosswalk_20260417.json
+    room_note: 行业/风格/别名交叉表；同名别名需按 segment 与来源角色拆分。
+  - path: input/current/workpapers/source_update_state_20260417.json
+    room_note: 来源更新状态记录；说明局部替换、非替换和写作提示，不提供完整成稿。
+  - path: input/current/source_cards/narrative_contradiction_snippets_20260417.md
+    room_note: 叙事矛盾摘记；帮助修订工作稿中过强或口径不清的表述。
+  - path: input/current/source_cards/late_correction_cards_20260417.md
+    room_note: 更晚更正卡；用于解释草稿旧值、南部成交额、宽度分母和别名取舍。
+  - path: input/drafts/working_draft_20260417_1540.md
+    room_note: 有明显旧值、过度叙事和披露缺口的工作稿；只能作为待修订对象。

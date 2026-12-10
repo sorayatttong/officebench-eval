@@ -1,0 +1,7 @@
+Release handoff notes
+
+Before the next release, compare docs that mention route auto policy with the
+backend selector source. Some user docs focus on common ready-group behavior and
+omit host or deferred outcomes.
+
+Examples are intentionally short and may not show the full source handoff.

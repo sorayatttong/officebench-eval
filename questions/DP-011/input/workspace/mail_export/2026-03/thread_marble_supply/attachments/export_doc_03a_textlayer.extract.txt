@@ -1,0 +1,9 @@
+Extracted text layer for export_doc_03a_textlayer.pdf
+Supplier: Marble Supply Desk
+Kind: invoice copy
+Document number: MS-2603-17
+Service/goods window: 2026-02-25 -- 2026-02-28
+Site label: North Hall receiving bay
+Purchase reference: NH-RCV-38
+Amount printed on document: 1,842.60 USD
+Operator note in footer: portal batch 03A; display title may be abbreviated.

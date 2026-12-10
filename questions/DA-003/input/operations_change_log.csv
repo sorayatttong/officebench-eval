@@ -1,0 +1,64 @@
+change_record_id,effective_date,change_type,target_component_or_serial_pattern,supplier,lot_id,note
+CR-013,2026-01-08,component_supplier_assignment,BAT-CELL-50,江南电芯,J050-2026-W01,VAC-LITE 系列首次定型
+CR-001,2026-01-15,component_supplier_assignment,BAT-CELL-100,江南电芯,J100-2026-W02,首次定型
+CR-014,2026-01-22,component_supplier_assignment,MCU-Y1,南海半导体,NX-Y1-2026-W03,VAC-LITE 系列首次定型
+CR-002,2026-02-10,component_supplier_assignment,MCU-X1,锐芯半导体,RX1-2026-W06,首次定型
+CR-015,2026-02-18,component_supplier_assignment,CHG-IC-LITE,海星微电子,HX-LITE-2026-W07,VAC-LITE 系列首次定型
+CR-003,2026-03-05,component_supplier_assignment,MCU-X3,锐芯半导体,RX3-2026-W08,"首次定型,DV-B1/DV-B2 共用"
+CR-016,2026-03-15,component_supplier_assignment,MCU-Z1,锐芯半导体,RZ1-2026-W11,ROBOT-CLEAN-S1 首次定型
+CR-017,2026-04-02,component_supplier_assignment,MCU-Y2,南海半导体,NX-Y2-2026-W14,VAC-LITE-B1 首次定型
+CR-004,2026-04-20,component_supplier_assignment,BAT-CELL-200,江南电芯,J200-2026-W16,首次定型
+CR-018,2026-04-25,component_supplier_assignment,BAT-CELL-75,江南电芯,J075-2026-W17,VAC-LITE-B1 首次定型
+CR-019,2026-05-08,component_supplier_assignment,MOTOR-LITE,鼎鸿电机,DML-2026-W19,VAC-LITE 共用电机定型
+CR-005,2026-05-12,component_supplier_assignment,CHG-IC-B,海星微电子,HX-B-2026-W19,首次定型
+CR-020,2026-05-20,component_supplier_assignment,MOTOR-Z1,鼎鸿电机,DMZ-2026-W21,ROBOT-CLEAN 电机定型
+CR-006,2026-06-08,component_supplier_assignment,HINGE-S,翔达机械,HS-2026-W22,首次定型
+CR-021,2026-06-12,component_supplier_assignment,HINGE-LITE,翔达机械,HLT-2026-W23,VAC-LITE 铰链定型
+CR-007,2026-06-22,component_supplier_assignment,MOTOR-G1,鼎鸿电机,DM1-2026-W24,首次定型
+CR-022,2026-06-28,component_supplier_assignment,CHG-IC-LITE-V2,海星微电子,HX-LITE-V2-2026-W25,VAC-LITE 充电 IC 改版
+CR-023,2026-07-05,serial_remap,VAC-LITE-A1-EARLY,n/a,n/a,VAC-LITE-A1-EARLY-* remap to VAC-LITE-A1-rev2
+CR-008,2026-07-15,serial_remap,DV-A2-EARLY,n/a,n/a,DV-A2-EARLY-* observed serials remap to canonical DV-A2-rev2
+CR-024,2026-07-18,component_supplier_assignment,BAT-CELL-150,江南电芯,J150-2026-W28,ROBOT-CLEAN 电芯定型
+CR-009,2026-07-30,component_supplier_assignment,HINGE-L,翔达机械,HL-2026-W29,首次定型
+CR-025,2026-08-01,component_supplier_assignment,FW-LITE-A2,n/a,n/a,"VAC-LITE-A2 固件出厂签名变更,无 lot"
+CR-X1,2026-08-04,serial_remap,AMBIG-X-002,n/a,n/a,"AMBIG-X-002 早期工程渠道样品,临时映射至 DV-A1-rev2 用于售后追踪"
+CR-010,2026-08-05,component_supplier_assignment,CHG-IC-C,海星微电子,HX-C-2026-W30,首次定型
+CR-X3,2026-08-05,component_supplier_assignment,BAT-CELL-100,另岸电源,Y100-2026-W31,"BAT-CELL-100 第二供应商定型 (并行二供,夏末批次起生效)"
+CR-X4,2026-08-08,component_supplier_assignment,HINGE-L,翔达机械,HL-X-2026-W32,HINGE-L 夏末新增批次
+CR-X5,2026-08-08,component_supplier_assignment,HINGE-L,通城精密,HL-Y-2026-W32,"HINGE-L 夏末新增批次,二供并行"
+CR-026,2026-08-10,component_supplier_assignment,MOTOR-LITE-G2,鼎鸿电机,DML2-2026-W31,VAC-LITE-B1 电机定型
+CR-X2,2026-08-11,serial_remap_revocation,AMBIG-X-002,n/a,n/a,"撤销 CR-X1;经品质工程复核确认 AMBIG-X-002 序列号在多渠道间存在重号污染,该序列既不再视为有效映射,原 register 中的 DV-A1 登记亦不再具备权威性,后续归因前必须由人工补录新的仲裁记录"
+CR-011,2026-08-12,serial_remap,DV-B1-W30,n/a,n/a,DV-B1-W30-* observed serials remap to canonical DV-B1-rev2
+CR-027,2026-08-22,serial_remap,ROBOT-CLEAN-S1-EOL,n/a,n/a,ROBOT-CLEAN-S1-EOL serials retired
+CR-012,2026-09-05,serial_remap,DV-A1-EARLY,n/a,n/a,"DV-A1-EARLY-* remap (effective AFTER as_of date,不可用于早于该日期的事件仲裁)"
+CR-028,2026-09-12,component_supplier_assignment,MCU-Z2,锐芯半导体,RZ2-2026-W36,ROBOT-CLEAN-S2 首次定型 (effective AFTER as_of)
+CR-OOS-101,2026-01-12,component_supplier_assignment,MOTOR-VAC-30,云电电机,Y030-2026-W02,VAC-LITE-A0 系列定型
+CR-OOS-102,2026-02-08,component_supplier_assignment,MOTOR-VAC-40,云电电机,Y040-2026-W06,VAC-LITE-A2 系列定型
+CR-OOS-103,2026-03-15,component_supplier_assignment,MOTOR-VAC-50,佳达电机,JD050-2026-W11,VAC-LITE-A3 系列定型
+CR-OOS-104,2026-04-02,component_supplier_assignment,FILTER-AIR-A2,净滤工业,JL200-2026-W14,AIR-PURE-A2 滤芯定型
+CR-OOS-105,2026-04-20,component_supplier_assignment,FILTER-AIR-A3,净滤工业,JL300-2026-W16,AIR-PURE-A3 滤芯定型
+CR-OOS-106,2026-05-08,component_supplier_assignment,PUMP-HUMI-B1,盈泵机电,YB100-2026-W19,HUMIDIFIER-MAX-B1 水泵定型
+CR-OOS-107,2026-05-22,component_supplier_assignment,PUMP-HUMI-B2,盈泵机电,YB200-2026-W21,HUMIDIFIER-MAX-B2 水泵定型
+CR-OOS-108,2026-06-10,component_supplier_assignment,COMPRESSOR-ICE-X1,深冰制冷,SB100-2026-W23,ICE-MAKER-X1 压缩机定型
+CR-OOS-109,2026-06-28,component_supplier_assignment,COMPRESSOR-ICE-X2,深冰制冷,SB200-2026-W26,ICE-MAKER-X2 压缩机定型
+CR-OOS-110,2026-07-12,component_supplier_assignment,RADAR-ALARM-A2,声雷感测,SR050-2026-W28,ALARM-PRO-A2 雷达模组
+CR-OOS-111,2026-02-18,supplier_lot_replacement,MOTOR-VAC-30,云电电机,Y030-2026-W07,Y030-2026-W02 计划性替换
+CR-OOS-112,2026-03-25,supplier_lot_replacement,MOTOR-VAC-40,云电电机,Y040-2026-W12,周期性替换
+CR-OOS-113,2026-04-15,supplier_lot_replacement,FILTER-AIR-A2,净滤工业,JL200-2026-W15,周期性替换
+CR-OOS-114,2026-05-05,supplier_lot_replacement,PUMP-HUMI-B1,盈泵机电,YB100-2026-W18,周期性替换
+CR-OOS-115,2026-06-02,supplier_lot_replacement,RADAR-ALARM-A1,声雷感测,SR040-2026-W22,ALARM-PRO-A1 周期性替换
+CR-OOS-201,2026-01-25,component_eol,MOTOR-VAC-25,,,VAC-LITE-A0 早期电机停产归档
+CR-OOS-202,2026-02-28,component_eol,FILTER-AIR-A1,,,AIR-PURE-A1 早期滤芯停产归档
+CR-OOS-203,2026-03-30,component_eol,PUMP-HUMI-A1,,,HUMIDIFIER-MAX-A1 早期水泵停产归档
+CR-OOS-301,2026-04-12,supplier_qualification,MOTOR-VAC-50,佳达电机,,佳达电机首次资质审核通过
+CR-OOS-302,2026-05-18,supplier_qualification,FILTER-AIR-A3,净滤工业,,净滤工业 A3 滤芯资质审核通过
+CR-OOS-303,2026-06-25,supplier_qualification,COMPRESSOR-ICE-X1,深冰制冷,,深冰制冷首次资质审核通过
+CR-OOS-304,2026-07-20,supplier_qualification,RADAR-ALARM-A2,声雷感测,,声雷感测 A2 雷达资质审核通过
+CR-OOS-401,2026-03-08,process_revision,VAC-LITE-A2 装配工艺,,,VAC-LITE-A2 装配 SOP 升级到 v2
+CR-OOS-402,2026-04-25,process_revision,ROBOT-CLEAN-A1 测试工艺,,,ROBOT-CLEAN-A1 老化测试 SOP 升级
+CR-OOS-403,2026-05-30,process_revision,ALARM-PRO-A2 包装工艺,,,ALARM-PRO-A2 包装防潮 SOP 升级
+CR-OOS-404,2026-06-22,process_revision,ICE-MAKER-X1 出货工艺,,,ICE-MAKER-X1 出货检测 SOP 升级
+CR-OOS-501,2026-02-15,documentation_update,VAC-LITE 用户手册,,,VAC-LITE 系列用户手册 rev3 发布
+CR-OOS-502,2026-04-08,documentation_update,AIR-PURE 用户手册,,,AIR-PURE 系列用户手册 rev2 发布
+CR-OOS-503,2026-06-15,documentation_update,HUMIDIFIER-MAX 用户手册,,,HUMIDIFIER-MAX 系列用户手册 rev2 发布
+CR-OOS-601,2026-07-25,internal_audit,VAC-LITE 系列工厂审计,,,VAC-LITE 系列代工厂年度审计完成

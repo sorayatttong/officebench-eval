@@ -1,0 +1,56 @@
+{
+  "alignment_policy": {
+    "end_observation": "last_available_on_or_before_end_date_within_interval",
+    "no_external_fill": true,
+    "start_observation": "first_available_on_or_after_start_date_within_interval"
+  },
+  "exception_assignment_policy": {
+    "missing_end_observation": "source code exists, no usable record falls inside the interval, and only later records are available for that product",
+    "missing_start_observation": "source code exists, no usable record falls inside the interval, and only earlier records are available for that product",
+    "no_usable_observation_in_interval": "source code exists, but no usable record falls inside the interval and records exist on both sides of the interval",
+    "source_code_not_found": "source code has no usable records in the selected source artifact"
+  },
+  "exception_categories": [
+    "missing_start_observation",
+    "missing_end_observation",
+    "no_usable_observation_in_interval",
+    "source_code_not_found"
+  ],
+  "intervals": [
+    {
+      "display_order": 1,
+      "end_date": "2026-05-15",
+      "interval_id": "I-2026-05-early",
+      "label": "5月上旬窗口",
+      "start_date": "2026-05-06"
+    },
+    {
+      "display_order": 2,
+      "end_date": "2026-05-29",
+      "interval_id": "I-2026-05-late",
+      "label": "5月下旬窗口",
+      "start_date": "2026-05-18"
+    },
+    {
+      "display_order": 3,
+      "end_date": "2026-06-12",
+      "interval_id": "I-2026-06-window",
+      "label": "6月观察窗口",
+      "start_date": "2026-06-01"
+    }
+  ],
+  "ranking_policy": {
+    "scope": "within_interval",
+    "sort": [
+      "return_desc",
+      "产品ID_asc"
+    ]
+  },
+  "report_name": "2026-06-static-stock-fund-return-compare",
+  "return_policy": {
+    "formula": "end_value / start_value - 1",
+    "fund_value_field": "累计净值",
+    "round_return_decimal_places": 6,
+    "stock_value_field": "收盘"
+  }
+}

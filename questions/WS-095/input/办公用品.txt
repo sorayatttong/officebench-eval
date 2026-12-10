@@ -1,0 +1,36 @@
+================================================================================
+                        Logistics Position File Management System
+================================================================================
+
+[System Overview]
+This file management directory simulates the file system of a real corporate logistics department, containing 448 files distributed across
+18 major work areas, fully demonstrating the diversity and complexity of logistics work.
+
+[Main Functional Areas]
+
+5. Office Supplies (30 files)
+   - Request forms: employee office-supply request forms
+   - Distribution records: records of supply pickup and distribution
+   - Inventory lists: office-supply inventory
+   Goal: standardize office-supply management and control consumption costs
+
+6. Travel Management (50 files)
+   - Travel requests: employee business-travel request forms
+   - Travel records: travel itineraries and summaries
+   - Expense reimbursement: reimbursement documents for travel expenses
+   - Itinerary arrangements: trip planning and agreements
+   Goal: standardize employee travel processes and control travel costs
+
+7. Employee Benefits (21 files)
+   - Physical exam arrangements: annual employee physical examination plans
+   - Birthday gifts: records of employee birthday rewards
+   - Annual rewards: records of performance awards and bonuses
+   - Benefit distribution: records of various benefit distributions
+   Goal: manage employee benefits well and improve employee satisfaction
+
+8. Fleet Management (37 files)
+   - Vehicle information: detailed information on company fleet vehicles
+   - Fuel records: vehicle refueling expense records
+   - Maintenance and servicing: vehicle servicing and repair records
+   - Dispatch slips: vehicle usage and dispatch records
+   Goal: standardize fleet management and reduce operating costs

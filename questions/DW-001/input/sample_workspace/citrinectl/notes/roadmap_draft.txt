@@ -1,0 +1,8 @@
+Planning notes for maintainers
+
+- Possible future feature: remote profile sync.
+- Possible future output adapter: CSV export for dashboards.
+- Possible future helper: streaming scan events.
+
+These items are not supported behavior in the current CLI/API surface unless they
+also appear in maintained docs and registered parser/API code.

@@ -1,0 +1,25 @@
+row_id,role,site,permission,source
+ROLE-WH-RECV,仓储收货员,华南冷链库,到货接收签名,site/signed_site_appendix_SC-2026-07.md
+ROLE-NIGHT-QA,夜班QA复核员,华南冷链库,记录完整性复核/H1意见登记,training/training_release_matrix.csv
+ROLE-QA-LEAD,QA负责人,华南冷链库,H2/H3 放行批准,notices/regulatory_notice_RC-2026-22.md
+ROLE-WH-LEAD,仓储班长,华南冷链库,排班/班次签到核对(不涉及QA放行),site/signed_site_appendix_SC-2026-07.md
+ROLE-IT-OPS,IT运维,华南冷链库,WMS/温控仪表系统维护(不涉及业务规则),site/signed_site_appendix_NW-2026-03.md
+ROLE-SAFETY,安全员,华南冷链库,现场安全巡查/紧急处置(不涉及QA放行),site/signed_site_appendix_NW-2026-03.md
+ROLE-CLEAN,保洁员,华南冷链库,区域清洁(不进入受控冷库),site/signed_site_appendix_NW-2026-03.md
+ROLE-DRIVER-OOS,运输承运司机,ALL,外部承运操作(不进入站内QA流程),site/signed_site_appendix_HC-2026-05.md
+ROLE-NW-RECV,西北仓收货员,西北医药库,西北医药库到货接收(不适用于华南夜班场景),site/signed_site_appendix_NW-2026-03.md
+ROLE-HC-NIGHT,华中夜班QA,华中冷链分库,华中冷链分库夜班复核(不适用于华南场景),site/signed_site_appendix_HC-2026-05.md
+ROLE-AUDIT,外部审计员,ALL,审计期间只读访问(不参与业务步骤),controlled/base_PROC-CC-035_rev1.md
+ROLE-VENDOR-QA,供应商QA代表,ALL,供应商现场审计(不签署本仓记录),controlled/base_PROC-CC-035_rev1.md
+ROLE-FINANCE,财务对账员,ALL,结算单据核对(不涉及业务规则),controlled/base_PROC-QA-014_rev3.md
+ROLE-PROC-OWN,PROC-CC-036 流程负责人,总部,流程文件起草/复核/年度回顾,controlled/base_PROC-CC-036_rev3.md
+ROLE-DOC-CTRL,受控文件管理员,总部,版本编号/发布/归档/培训通知,controlled/base_PROC-CC-036_rev3.md
+ROLE-PROC-OWN-035,PROC-CC-035 流程负责人,总部,受控记录归档与销毁流程负责人,controlled/base_PROC-CC-035_rev1.md
+ROLE-PROC-OWN-037,PROC-CC-037 流程负责人,总部,培训释放与有效性管理流程负责人,controlled/base_PROC-CC-037_rev2.md
+ROLE-CAPA-LEAD,CAPA 主管,总部,CAPA 启动审批与跟踪管理,controlled/base_SOP-CAPA-021_rev2.md
+ROLE-AUDIT-LEAD,内审主管,总部,内部审计计划制定与执行,controlled/base_SOP-AUDIT-018_rev1.md
+ROLE-DOC-CTRL-DEPUTY,受控文件管理员副岗,总部,代行版本编号/发布(主管缺席时),controlled/base_PROC-CC-036_rev3.md
+ROLE-EXT-AUDITOR,外部审计员,ALL,审计期间只读访问(签署 NDA),controlled/base_SOP-AUDIT-018_rev1.md
+ROLE-REG-INSPECTOR,监管检查员,ALL,监管检查期间访问(法律授权范围内),notices/regulatory_notice_RC-2026-22.md
+ROLE-VENDOR-AUDITOR,供应商审计代表,ALL,供应商现场审计(不签署本仓记录),controlled/base_PROC-CC-035_rev1.md
+ROLE-CUSTOMER-QA,客户 QA 代表,ALL,客户审计期间访问(双方协商范围),controlled/base_PROC-CC-035_rev1.md

@@ -1,0 +1,24 @@
+role_code,role_name,responsibility,effective_status
+WH-OP,仓储操作员,预约核对、外箱检查、到货登记,effective
+QA-L,QA 取样员,取样见证、留样编号、照片记录,effective
+QA-MGR,QA 负责人,隔离判定、放行批准、CAPA 审核,effective
+REG-LIAISON,法规联络人,监管通知解释与对外报告,effective
+BG-DOC-CTRL,受控文件管理员,版本编号 / 发布 / 归档 / 培训通知,effective
+BG-DOC-CTRL-DEPUTY,受控文件管理员副岗,代行版本编号 / 发布(主管缺席时),effective
+BG-PROC-OWN,QS-SOP-034 流程负责人,流程文件起草 / 复核 / 年度回顾,effective
+BG-CAPA-LEAD,CAPA 主管,CAPA 启动审批与跟踪管理,effective
+BG-AUDIT-LEAD,内审主管,内部审计计划制定与执行,effective
+BG-IT-OPS,IT 运维,WMS / 温控仪表系统维护(不涉及业务规则),effective_other_scope
+BG-SAFETY,安全员,现场安全巡查 / 紧急处置(不涉及 QA 放行),effective_other_scope
+BG-CLEAN,保洁员,区域清洁(不进入受控冷库),effective_other_scope
+BG-VENDOR-QA,供应商 QA 代表,供应商现场审计(不签署本仓记录),effective_other_scope
+BG-EXT-AUDITOR,外部审计员,审计期间只读访问(签署 NDA),effective_other_scope
+BG-REG-INSPECTOR,监管检查员,监管检查期间访问(法律授权范围内),effective_other_scope
+BG-CUSTOMER-QA,客户 QA 代表,客户审计期间访问(双方协商范围),effective_other_scope
+BG-FINANCE,财务对账员,结算单据核对(不涉及业务规则),effective_other_scope
+BG-NW-RECV,西北仓收货员,西北仓接收(不适用本 SOP),effective_other_site
+BG-HC-RECV,华中仓收货员,华中仓接收(不适用本 SOP),effective_other_site
+BG-SW-RECV,西南仓收货员,西南仓接收(不适用本 SOP),effective_other_site
+BG-DRIVER,运输承运司机,外部承运操作(不进入站内 QA 流程),effective_other_scope
+LEGACY-v1-WH-ASSIST,v1 时期仓储助理,v1 时期辅助岗位(已合并到 WH-OP),inactive_archive
+LEGACY-v1-QA-ASSIST,v1 时期 QA 助理,v1 时期辅助岗位(已合并到 QA-L),inactive_archive

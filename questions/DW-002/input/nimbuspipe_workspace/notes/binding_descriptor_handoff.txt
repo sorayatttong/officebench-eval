@@ -1,0 +1,7 @@
+Binding descriptor handoff
+
+Routing descriptors emit a Python binding shim and a C++ route table. The routing
+family currently uses dispatch IDs in the 40s. Collective descriptors use IDs in
+the 60s. Keep both tables readable in source packages.
+
+Descriptor notes do not replace inspection of the committed generated files.

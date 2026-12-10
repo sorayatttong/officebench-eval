@@ -1,0 +1,11 @@
+{
+  "message_id": "msg-20260311-maple-01",
+  "thread_id": "thread_maple_cleanup",
+  "sent_local": "2026-03-11 16:18",
+  "subject": "Maple 场地收尾：转存的文字副本和会后议程",
+  "body_excerpt": "这里有一个从邮件附件另存出来的文本副本，另有会后议程做背景参考。不要把会议议程当成结算单；它只说明活动发生过。",
+  "attachment_refs": [
+    "attachments/mailed_copy_A.txt",
+    "attachments/agenda_after_event.md"
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "group_members": [
+    {
+      "dm": "000731",
+      "group_code": "CNIND_3303",
+      "jys": "SZ",
+      "mc": "南岭材料"
+    },
+    {
+      "dm": "600418",
+      "group_code": "CNIND_4202",
+      "jys": "SH",
+      "mc": "华东电装"
+    },
+    {
+      "dm": "430215",
+      "group_code": "CNIND_3300",
+      "jys": "BJ",
+      "mc": "北证智控"
+    },
+    {
+      "dm": "003018",
+      "group_code": "CNIND_3303",
+      "jys": "SZ",
+      "mc": "岭南精机"
+    },
+    {
+      "dm": "301777",
+      "group_code": "CNIND_4202",
+      "jys": "SZ",
+      "mc": "云岭智造"
+    },
+    {
+      "dm": "000731",
+      "group_code": "CNCPT_0918",
+      "jys": "SZ",
+      "mc": "南岭材料"
+    },
+    {
+      "dm": "601245",
+      "group_code": "CNCPT_0918",
+      "jys": "SH",
+      "mc": "东域控制"
+    },
+    {
+      "dm": "300808",
+      "group_code": "CNCPT_0918",
+      "jys": "SZ",
+      "mc": "盛云微联"
+    },
+    {
+      "dm": "NQ7781",
+      "group_code": "CNFIX_8709",
+      "jys": null,
+      "mc": "亚太样例债"
+    }
+  ],
+  "stock_memberships": [
+    {
+      "code": "CNIND_3303",
+      "dm": "000731",
+      "name": "专用设备"
+    },
+    {
+      "code": "CNCPT_0918",
+      "dm": "000731",
+      "name": "低空经济"
+    },
+    {
+      "code": "CNIND_4202",
+      "dm": "600418",
+      "name": "电力设备"
+    },
+    {
+      "code": "CNIND_3300",
+      "dm": "430215",
+      "name": "制造业"
+    },
+    {
+      "code": "CNIND_3303",
+      "dm": "003018",
+      "name": "专用设备"
+    },
+    {
+      "code": "CNIND_4202",
+      "dm": "301777",
+      "name": "电力设备"
+    },
+    {
+      "code": "CNIND_2205",
+      "dm": "601245",
+      "name": "通用电子"
+    },
+    {
+      "code": "CNCPT_0918",
+      "dm": "601245",
+      "name": "低空经济"
+    },
+    {
+      "code": "CNIND_4202",
+      "dm": "300642",
+      "name": "电力设备"
+    },
+    {
+      "code": "CNIND_4202",
+      "dm": "688909",
+      "name": "电力设备"
+    },
+    {
+      "code": "CNIND_2101",
+      "dm": "839215",
+      "name": "传感器件"
+    },
+    {
+      "code": "CNIND_3303",
+      "dm": "002804",
+      "name": "专用设备"
+    },
+    {
+      "code": "CNIND_3303",
+      "dm": "920118",
+      "name": "专用设备"
+    },
+    {
+      "code": "CNIND_3303",
+      "dm": "300808",
+      "name": "专用设备"
+    },
+    {
+      "code": "CNCPT_0918",
+      "dm": "300808",
+      "name": "低空经济"
+    },
+    {
+      "code": "CNIND_4202",
+      "dm": "600777",
+      "name": "电力设备"
+    },
+    {
+      "code": "CNIND_3303",
+      "dm": "002222",
+      "name": "专用设备"
+    }
+  ],
+  "taxonomy_nodes": [
+    {
+      "code": "CNIND_2100",
+      "isleaf": false,
+      "level": 1,
+      "name": "电子设备",
+      "pcode": null,
+      "pname": null,
+      "type1": "industry",
+      "type2": "primary"
+    },
+    {
+      "code": "CNIND_2101",
+      "isleaf": true,
+      "level": 2,
+      "name": "传感器件",
+      "pcode": "CNIND_2100",
+      "pname": "电子设备",
+      "type1": "industry",
+      "type2": "secondary"
+    },
+    {
+      "code": "CNIND_2205",
+      "isleaf": true,
+      "level": 2,
+      "name": "通用电子",
+      "pcode": "CNIND_2100",
+      "pname": "电子设备",
+      "type1": "industry",
+      "type2": "secondary"
+    },
+    {
+      "code": "CNIND_3300",
+      "isleaf": false,
+      "level": 1,
+      "name": "制造业",
+      "pcode": null,
+      "pname": null,
+      "type1": "industry",
+      "type2": "primary"
+    },
+    {
+      "code": "CNIND_3303",
+      "isleaf": true,
+      "level": 2,
+      "name": "专用设备",
+      "pcode": "CNIND_3300",
+      "pname": "制造业",
+      "type1": "industry",
+      "type2": "secondary"
+    },
+    {
+      "code": "CNIND_4200",
+      "isleaf": false,
+      "level": 1,
+      "name": "电气设备",
+      "pcode": null,
+      "pname": null,
+      "type1": "industry",
+      "type2": "primary"
+    },
+    {
+      "code": "CNIND_4202",
+      "isleaf": true,
+      "level": 2,
+      "name": "电力设备",
+      "pcode": "CNIND_4200",
+      "pname": "电气设备",
+      "type1": "industry",
+      "type2": "secondary"
+    },
+    {
+      "code": "CNCPT_0000",
+      "isleaf": false,
+      "level": 1,
+      "name": "概念主题",
+      "pcode": null,
+      "pname": null,
+      "type1": "concept",
+      "type2": "root"
+    },
+    {
+      "code": "CNCPT_0918",
+      "isleaf": true,
+      "level": 2,
+      "name": "低空经济",
+      "pcode": "CNCPT_0000",
+      "pname": "概念主题",
+      "type1": "concept",
+      "type2": "theme"
+    }
+  ]
+}

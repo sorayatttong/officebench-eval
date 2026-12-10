@@ -1,0 +1,11 @@
+{
+  "jobId": "job_f82a91bc",
+  "status": "completed",
+  "createdAt": "2026-06-18T09:12:04Z",
+  "runnerRef": "run_local1",
+  "metadata": {
+    "labels": {
+      "example": "quickstart"
+    }
+  }
+}

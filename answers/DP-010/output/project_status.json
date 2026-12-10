@@ -1,0 +1,126 @@
+{
+  "metadata": {
+    "case_id": "2026年5月工程质量安全抽查",
+    "case_title": "2026年5月工程质量安全抽查台账",
+    "as_of_date": "2026-06-14",
+    "source_root": "input",
+    "source_files_count": 14,
+    "output_path": "output/project_status.json",
+    "project_count_in_register": 3,
+    "resolution_rules": [
+      "项目范围以 input/inspection_register.md 台账为准，仅 PRJ-A17、PRJ-B24、PRJ-C31 三个项目进入 projects；未列入台账的项目文件只记入 unmatched_files。",
+      "formal 目录下的正式复查意见书若明确引用某份正式整改通知书（关联整改通知书字段），则由该复查意见书决定项目的最新状态与复查结论。",
+      "处罚金额与整改期限沿用被引用的正式整改通知书原值，除非复查意见书在“维持事项”中显式改写；本次三份文书均未改写。",
+      "无正式复查意见书的项目，以 formal 下最新正式整改通知书为有效来源，状态记为限期整改中、等待复查。",
+      "archive 下的归档旧件、草稿、历史问题一律不覆盖更新的正式通知或正式复查意见，即使其日期、金额、状态更易读取。",
+      "supplement 下的补充说明仅作冲突解释材料，未被正式复查意见书明确引用采纳的，不改变复查结论、处罚金额或整改期限。",
+      "金额统一规范为 ¥X,XXX.00（不予罚款为 ¥0.00）；期限统一规范为 ISO 日期 YYYY-MM-DD，剥离“18:00”等时刻信息并转换中文、斜杠、点分日期。",
+      "effective_source_file 与 superseded_source_files 均保留相对 input 根目录的完整相对路径，便于回溯层级与来源。"
+    ],
+    "date_normalization_examples": {
+      "2026年6月6日 18:00": "2026-06-06",
+      "2026/06/12": "2026-06-12",
+      "2026.06.04": "2026-06-04"
+    }
+  },
+  "projects": [
+    {
+      "project_id": "PRJ-A17",
+      "项目名称": "青岚湾二期 3#楼幕墙工程",
+      "建设单位": "青岚置业有限公司",
+      "施工单位": "澄筑幕墙工程有限公司",
+      "违规类型": "临边防护缺失",
+      "处罚金额": "¥18,000.00",
+      "整改期限": "2026-06-06",
+      "最新状态": "复查通过，完成整改",
+      "复查结论": "合格，可转入闭环归档",
+      "effective_source_file": "projects/PRJ-A17/formal/recheck_opinion_RO-2026-041.md",
+      "superseded_source_files": [
+        "projects/PRJ-A17/archive/2026-05-21_rectification_notice_RN-2026-077_draft.md",
+        "projects/PRJ-A17/formal/rectification_notice_RN-2026-077.md",
+        "projects/PRJ-A17/supplement/site_note_SN-2026-077A.md"
+      ],
+      "conflict_notes": "正式复查意见书 RO-2026-041（2026-06-07）明确引用 RN-2026-077，按优先级 2 由其决定最新状态与复查结论，正式通知 RN-2026-077 的状态判定作用被其取代。金额冲突：archive 草稿写 12,000 元，正式通知签发版为 18,000 元，草稿未签发且已被 2026-05-29 正式版替代，采信 ¥18,000.00。期限冲突：supplement SN-2026-077A 拟延至 2026-06-10，但该说明自述未取得监督站延期确认、也未被任何正式复查意见引用，按优先级 5 不生效，仍采信正式通知的 2026年6月6日 18:00 → 2026-06-06；复查意见书“维持事项”亦再次确认沿用 2026-06-06，时间部分按规范化规则剥离。",
+      "notice_no": "RN-2026-077",
+      "notice_date": "2026-05-29",
+      "recheck_no": "RO-2026-041",
+      "recheck_date": "2026-06-07",
+      "status_category": "completed"
+    },
+    {
+      "project_id": "PRJ-B24",
+      "项目名称": "北辰仓储园冷链库消防改造",
+      "建设单位": "北辰供应链管理有限公司",
+      "施工单位": "衡远机电安装有限公司",
+      "违规类型": "消防喷淋管网试压记录缺失",
+      "处罚金额": "¥26,500.00",
+      "整改期限": "2026-06-12",
+      "最新状态": "复查不合格，继续整改",
+      "复查结论": "不合格，须补交第三方试压报告并重新申请复查",
+      "effective_source_file": "projects/PRJ-B24/formal/recheck_opinion_RO-2026-052.md",
+      "superseded_source_files": [
+        "projects/PRJ-B24/archive/2026-05-18_recheck_opinion_RO-2026-049_archived.md",
+        "projects/PRJ-B24/formal/rectification_notice_RN-2026-083.md",
+        "projects/PRJ-B24/supplement/payment_note_SN-2026-083B.md"
+      ],
+      "conflict_notes": "正式复查意见书 RO-2026-052（2026-06-13）明确引用 RN-2026-083，按优先级 2 决定最新状态为“复查不合格，继续整改”，正式通知 RN-2026-083 的状态判定作用被其取代。看似更“有利”的归档复查 RO-2026-049（2026-05-18，结论合格、9,000 元、期限 2026-05-16）针对的是另一份通知 RN-2026-071 的 5 月上旬旧问题，与本项目本次整改事项不同源，且位于 archive，按优先级 4 不得覆盖，金额与期限均不采信。金额冲突：supplement SN-2026-083B 建议暂按 15,000 元预缴，但该说明自述不改变处罚决定金额、不改变整改期限，亦未被正式复查意见书引用采纳，按优先级 5 不生效，仍采信 RN-2026-083 的 ¥26,500.00。期限 2026/06/12 已规范为 2026-06-12，与复查意见书维持事项一致。",
+      "notice_no": "RN-2026-083",
+      "notice_date": "2026-05-30",
+      "recheck_no": "RO-2026-052",
+      "recheck_date": "2026-06-13",
+      "status_category": "continued_rectification"
+    },
+    {
+      "project_id": "PRJ-C31",
+      "项目名称": "星桥学校综合楼加固项目",
+      "建设单位": "星桥教育资产运营中心",
+      "施工单位": "陆衡建设集团有限公司",
+      "违规类型": "脚手架连墙件设置不符合方案",
+      "处罚金额": "¥0.00",
+      "整改期限": "2026-06-04",
+      "最新状态": "限期整改中，等待复查",
+      "复查结论": "尚未出具正式复查意见，无复查结论",
+      "effective_source_file": "projects/PRJ-C31/formal/rectification_notice_RN-2026-091.md",
+      "superseded_source_files": [
+        "projects/PRJ-C31/archive/2026-05-27_rectification_notice_RN-2026-088_old.md",
+        "projects/PRJ-C31/supplement/material_note_SN-2026-091C.md"
+      ],
+      "conflict_notes": "本项目 formal 目录下无正式复查意见书，按优先级 3 以最新正式通知 RN-2026-091（2026-05-31 签发）为有效来源，状态为限期整改中、等待复查。金额冲突：archive 旧件 RN-2026-088 记 5,000 元，但其为历史归档且自述“已另案闭环，不得覆盖 RN-2026-091”，按优先级 4 不采信；正式通知为“不予罚款”，故规范化为 ¥0.00。期限冲突：archive 旧件期限 2026-06-01，正式通知为 2026.06.04 → 2026-06-04，采信后者。状态冲突：archive 旧件写“已口头确认完成”，属历史问题且非正式复查，不能据此认定闭环。supplement SN-2026-091C 仅说明材料到场与计划 2026-06-03 完成安装复核，自述不是复查意见书、不得据此标记复查通过，按优先级 5 不作状态或结论依据。注：截至 as_of_date 2026-06-14，整改期限 2026-06-04 已届满而仍无正式复查意见书，台账中无逾期复查文书，故不推定完成整改。",
+      "notice_no": "RN-2026-091",
+      "notice_date": "2026-05-31",
+      "recheck_no": null,
+      "recheck_date": null,
+      "status_category": "pending_recheck"
+    }
+  ],
+  "unmatched_files": [
+    {
+      "path": "projects/UNMATCHED/formal/rectification_notice_RN-2026-099.md",
+      "reason": "正式整改通知书，但项目编号 PRJ-X00（未入台账的临时围挡工程）不在 inspection_register.md 的三个项目范围内，按优先级 1 不计入 projects；文件本身亦注明应列入 unmatched_files。"
+    },
+    {
+      "path": "misc/README_inventory_note.txt",
+      "reason": "目录说明文件，仅解释 formal/supplement/archive 的用途并声明不得据此推断项目状态，不构成项目文书，也不含任何项目编号。"
+    },
+    {
+      "path": "inspection_register.md",
+      "reason": "抽查台账本身，仅用于确认有效项目范围与项目基本信息，是索引而非项目文书，无法归入单一项目；状态、金额与期限均以其引用的 formal/supplement/archive 文书为准。"
+    }
+  ],
+  "summary": {
+    "project_count": 3,
+    "completed_count": 1,
+    "continued_rectification_count": 1,
+    "pending_recheck_count": 1,
+    "unmatched_file_count": 3,
+    "conflict_project_count": 3,
+    "effective_recheck_count": 2,
+    "effective_notice_count": 1,
+    "superseded_file_count": 8,
+    "status_breakdown": {
+      "复查通过，完成整改": 1,
+      "复查不合格，继续整改": 1,
+      "限期整改中，等待复查": 1
+    }
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "errorCode": "TIMEOUT_LIMIT_EXCEEDED",
+  "message": "timeoutSeconds must be 900 or lower for the offline sample interface.",
+  "hint": "The default is 300 seconds when the field is omitted."
+}

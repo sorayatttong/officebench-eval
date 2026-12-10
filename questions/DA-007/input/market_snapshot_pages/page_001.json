@@ -1,0 +1,154 @@
+{
+  "data": {
+    "config": [
+      {
+        "fieldName": "CHANGE_RATE",
+        "label": "涨跌幅",
+        "unit": "%"
+      },
+      {
+        "fieldName": "VOLUME_RATIO",
+        "label": "量比",
+        "unit": "倍"
+      },
+      {
+        "fieldName": "PE_TTM",
+        "label": "市盈率TTM",
+        "unit": "倍"
+      },
+      {
+        "fieldName": "TURNOVER_RATE",
+        "label": "换手率",
+        "unit": "%"
+      }
+    ],
+    "count": 126,
+    "currentpage": 1,
+    "data": [
+      {
+        "CHANGE_RATE": 5.18,
+        "DATA_VENDOR_ROW_ID": "emrt-a72f-19",
+        "EXCHANGE": "SZ",
+        "IS_ST": "N",
+        "MAX_TRADE_DATE": "2026-06-18",
+        "PE_TTM": 36.2,
+        "SECURITY_CODE": "000731",
+        "SECURITY_NAME_ABBR": "南岭材料",
+        "TOTAL_MARKET_CAP": 18250000000,
+        "TURNOVER_RATE": 3.1,
+        "VENDOR_CONCEPT_TAGS": [
+          "高端制造",
+          "低空经济"
+        ],
+        "VENDOR_INDUSTRY_NAME": "材料设备",
+        "VOLUME_RATIO": 1.84
+      },
+      {
+        "CHANGE_RATE": 6.02,
+        "DATA_VENDOR_ROW_ID": "sel-4c90-k2",
+        "EXCHANGE": "SH",
+        "IS_ST": "N",
+        "MAX_TRADE_DATE": "2026-06-18",
+        "PE_TTM": 48.5,
+        "SECURITY_CODE": "600418",
+        "SECURITY_NAME_ABBR": "华东电装",
+        "TOTAL_MARKET_CAP": 26490000000,
+        "TURNOVER_RATE": 2.7,
+        "VENDOR_CONCEPT_TAGS": [
+          "储能",
+          "智能电网"
+        ],
+        "VENDOR_INDUSTRY_NAME": "电力设备",
+        "VOLUME_RATIO": null
+      },
+      {
+        "CHANGE_RATE": 4.23,
+        "DATA_VENDOR_ROW_ID": "rtx-018b-q7",
+        "EXCHANGE": "BJ",
+        "IS_ST": "N",
+        "MAX_TRADE_DATE": "2026-06-18",
+        "PE_TTM": 28.1,
+        "SECURITY_CODE": "430215",
+        "SECURITY_NAME_ABBR": "北证智控",
+        "TOTAL_MARKET_CAP": 2180000000,
+        "TURNOVER_RATE": 6.4,
+        "VENDOR_CONCEPT_TAGS": [
+          "工业母机"
+        ],
+        "VENDOR_INDUSTRY_NAME": "自动化设备",
+        "VOLUME_RATIO": 1.67
+      },
+      {
+        "CHANGE_RATE": 4.92,
+        "DATA_VENDOR_ROW_ID": "aux-7d31-m0",
+        "EXCHANGE": "SZ",
+        "IS_ST": "N",
+        "MAX_TRADE_DATE": "2026-06-18",
+        "PE_TTM": 22.4,
+        "SECURITY_CODE": "003018",
+        "SECURITY_NAME_ABBR": "岭南精机",
+        "TOTAL_MARKET_CAP": 9320000000,
+        "TURNOVER_RATE": 4.4,
+        "VENDOR_CONCEPT_TAGS": [
+          "低空经济"
+        ],
+        "VENDOR_INDUSTRY_NAME": "专用设备",
+        "VOLUME_RATIO": 2.21
+      },
+      {
+        "CHANGE_RATE": 7.0,
+        "DATA_VENDOR_ROW_ID": "qmt-11b8-p5",
+        "EXCHANGE": "SZ",
+        "IS_ST": "N",
+        "MAX_TRADE_DATE": "2026-06-18",
+        "PE_TTM": 84.0,
+        "SECURITY_CODE": "301777",
+        "SECURITY_NAME_ABBR": "云岭智造",
+        "TOTAL_MARKET_CAP": 14880000000,
+        "TURNOVER_RATE": 5.6,
+        "VENDOR_CONCEPT_TAGS": [
+          "机器人"
+        ],
+        "VENDOR_INDUSTRY_NAME": "智能制造",
+        "VOLUME_RATIO": 1.5
+      },
+      {
+        "CHANGE_RATE": 4.8,
+        "DATA_VENDOR_ROW_ID": "slc-0a8e-y6",
+        "EXCHANGE": "SH",
+        "IS_ST": "N",
+        "MAX_TRADE_DATE": "2026-06-18",
+        "PE_TTM": 54.0,
+        "SECURITY_CODE": "601245",
+        "SECURITY_NAME_ABBR": "东域控制",
+        "TOTAL_MARKET_CAP": 38600000000,
+        "TURNOVER_RATE": 2.9,
+        "VENDOR_CONCEPT_TAGS": [
+          "低空经济",
+          "车路协同"
+        ],
+        "VENDOR_INDUSTRY_NAME": "通用电子",
+        "VOLUME_RATIO": 1.91
+      },
+      {
+        "CHANGE_RATE": 2.95,
+        "DATA_VENDOR_ROW_ID": "mkp-57ef-r4",
+        "EXCHANGE": "SZ",
+        "IS_ST": "N",
+        "MAX_TRADE_DATE": "2026-06-18",
+        "PE_TTM": 65.0,
+        "SECURITY_CODE": "300642",
+        "SECURITY_NAME_ABBR": "瀚科新能",
+        "TOTAL_MARKET_CAP": 20500000000,
+        "TURNOVER_RATE": 6.2,
+        "VENDOR_CONCEPT_TAGS": [
+          "储能"
+        ],
+        "VENDOR_INDUSTRY_NAME": "电力设备",
+        "VOLUME_RATIO": 2.8
+      }
+    ],
+    "nextpage": true
+  },
+  "success": true
+}

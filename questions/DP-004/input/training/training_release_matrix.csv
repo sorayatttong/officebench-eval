@@ -1,0 +1,18 @@
+training_id,role,site,release_date,completion_status,effective_permission
+TR-036-NQ,夜班QA复核员,华南冷链库,2026-08-12,released,可登记H1复核意见
+TR-036-H2,夜班QA复核员,华南冷链库,2026-09-01,future_training,不得用于截至日期
+TR-036-NQ-23,夜班QA复核员,华南冷链库,2026-08-30,future_training,适用于NOTICE23-C2.1的10分钟断点；release在as_of_date之后，对夜班QA复核员尚未生效
+TR-036-WH-23,仓储收货员,华南冷链库,2026-08-15,released,适用于NOTICE23-C2.1的10分钟断点；仓储收货员已完成
+TR-CC-022-CD,受控文件管理员,ALL,2026-05-15,released,受控文件版本与发布管理(SOP-CC-022)
+TR-QA-014-DV,QA负责人,ALL,2026-04-10,released,偏差分级与处理(SOP-QA-014)
+TR-LOG-009-LG,运输调度员,ALL,2026-03-25,released,冷链运输温控记录(SOP-LOG-009)
+TR-CC-035-AR,受控文件管理员,ALL,2026-02-20,released,"受控记录归档与销毁(PROC-CC-035, OOS for 036)"
+TR-CC-037-RV,QA负责人,ALL,2026-04-30,released,"培训释放与有效性管理(PROC-CC-037, OOS for 036)"
+TR-CAPA-021-CP,QA负责人,ALL,2026-05-05,released,CAPA 启动与跟踪(SOP-CAPA-021)
+TR-AUDIT-018-AU,内审员,ALL,2026-01-15,released,内部审计计划与执行(SOP-AUDIT-018)
+TR-036-NW-23,西北仓收货员,西北医药库,2026-08-25,future_training,"适用于NOTICE23-C2.1的10分钟断点;非目标站点,不影响目标角色"
+TR-036-HC-23,华中夜班QA,华中冷链分库,2026-09-10,future_training,适用于NOTICE23-C2.1的10分钟断点;非目标站点
+TR-036-OOS-PROD-A,干仓收货员,ALL,2026-04-15,released,"干仓基础接收(OOS,本流程不适用于干仓)"
+TR-036-OOS-PROD-B,保洁员,ALL,2026-03-01,released,"区域清洁(OOS,不参与受控流程)"
+TR-036-RECV-LEAD,仓储班长,华南冷链库,2026-06-15,released,排班与班次签到核对(不涉及QA放行)
+TR-036-IT-OPS,IT运维,华南冷链库,2026-05-20,released,WMS/温控仪表系统维护(不涉及业务规则)

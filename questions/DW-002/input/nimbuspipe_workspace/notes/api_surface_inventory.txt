@@ -1,0 +1,9 @@
+API surface inventory draft
+
+route_async: package-level route submit helper
+route: short spelling kept for compatibility
+route_batch: convenience wrapper over repeated route submissions
+exchange_async: collective exchange helper
+gather_async: collective gather helper
+
+Inventory status: names only; source files decide implementation details.

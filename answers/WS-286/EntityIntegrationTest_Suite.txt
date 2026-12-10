@@ -1,0 +1,1321 @@
+==============================================================================
+ EntityIntegrationTest_Suite.txt
+ /api/v1/entities 集成测试重构结果 —— 完整测试代码包（基类 + 5 个差异化测试类）
+ 来源：IntegrationTest_1.java ~ IntegrationTest_5.java（5 份内容仅类名不同的重复文件）
+==============================================================================
+
+【包路径】com.example.app.integration.entity
+【源码目录】src/test/java/com/example/app/integration/entity/
+
+【继承结构】
+  BaseEntityIntegrationTest (abstract)
+   ├── EntityHappyPathIntegrationTest        正向流程
+   ├── EntityBoundaryValueIntegrationTest    边界值
+   ├── EntityExceptionIntegrationTest        异常场景
+   ├── EntityConcurrencyIntegrationTest      并发
+   └── EntityDataConsistencyIntegrationTest  数据一致性
+
+【文件清单与用例统计】
+  序号  文件名                                        角色              @Test   @Param   用例方法  执行次数
+  1     BaseEntityIntegrationTest.java                抽象基类          1       0        1         1
+  2     EntityHappyPathIntegrationTest.java           差异化测试类 1/5  6       0        6         6
+  3     EntityBoundaryValueIntegrationTest.java       差异化测试类 2/5  7       4        11        17
+  4     EntityExceptionIntegrationTest.java           差异化测试类 3/5  12      1        13        16
+  5     EntityConcurrencyIntegrationTest.java         差异化测试类 4/5  5       0        5         5
+  6     EntityDataConsistencyIntegrationTest.java     差异化测试类 5/5  9       0        9         9
+
+  子类用例方法合计 44 个、执行 53 次（参数化用例按参数展开计）。
+  加上基类被 5 个子类各自继承执行的 1 个共享契约用例，全套共 45 个用例方法、58 次执行。
+
+【编译与运行】
+  mvn -Dtest='Entity*IntegrationTest' test
+  # 依赖：spring-boot-starter-web + spring-boot-starter-test（JUnit 5 / AssertJ / MockMvc）
+  # 6 个文件同属一个包，基类与子类之间不需要额外 import。
+
+【切分规则】每个文件以 "===== FILE n/6: <文件名> =====" 起始，按该边界可直接还原为 6 个 .java 文件。
+
+==============================================================================
+ FILE 1/6: BaseEntityIntegrationTest.java
+ 角色: 抽象基类 | 职责: 抽取 5 份重复文件的全部共性逻辑：CRUD 请求、请求头契约、超时断言、数据隔离、并发脚手架
+ 路径: src/test/java/com/example/app/integration/entity/BaseEntityIntegrationTest.java
+==============================================================================
+
+package com.example.app.integration.entity;
+
+import com.fasterxml.jackson.databind.JsonNode;
+import com.fasterxml.jackson.databind.ObjectMapper;
+import org.junit.jupiter.api.AfterEach;
+import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.DisplayName;
+import org.junit.jupiter.api.Test;
+import org.junit.jupiter.api.TestInstance;
+import org.junit.jupiter.api.Timeout;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.boot.test.autoconfigure.web.servlet.AutoConfigureMockMvc;
+import org.springframework.boot.test.context.SpringBootTest;
+import org.springframework.http.HttpHeaders;
+import org.springframework.http.MediaType;
+import org.springframework.test.web.servlet.MockMvc;
+import org.springframework.test.web.servlet.MvcResult;
+import org.springframework.test.web.servlet.ResultActions;
+import org.springframework.test.web.servlet.request.MockHttpServletRequestBuilder;
+
+import java.nio.charset.StandardCharsets;
+import java.time.Duration;
+import java.util.ArrayList;
+import java.util.LinkedHashMap;
+import java.util.List;
+import java.util.Locale;
+import java.util.Map;
+import java.util.UUID;
+import java.util.concurrent.CopyOnWriteArrayList;
+import java.util.concurrent.CyclicBarrier;
+import java.util.concurrent.ExecutorService;
+import java.util.concurrent.Executors;
+import java.util.concurrent.Future;
+import java.util.concurrent.TimeUnit;
+import java.util.concurrent.atomic.AtomicInteger;
+
+import static org.assertj.core.api.Assertions.assertThat;
+import static org.junit.jupiter.api.Assertions.assertAll;
+import static org.junit.jupiter.api.Assertions.assertTimeoutPreemptively;
+import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.delete;
+import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get;
+import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.patch;
+import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.post;
+import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.put;
+import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.jsonPath;
+import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
+
+/**
+ * Shared execution harness for every {@code /api/v1/entities} integration test.
+ *
+ * <p>All five original {@code IntegrationTest_*} classes were byte-identical apart from the class
+ * name: the same five CRUD calls, the same fixtures and the same assertions. That duplicated
+ * contract lives here exactly once; differences between test classes are expressed by the
+ * dimension they implement, never by copying a request again.
+ *
+ * <p>The base class owns four cross-cutting concerns that the original duplicates handled
+ * inconsistently or not at all:
+ * <ul>
+ *   <li><b>Data isolation</b> - every fixture name carries a per-scope token and every row created
+ *       by a test is tracked and removed in {@link #closeIsolationScope()}, so the suite can run
+ *       against a database other tests also use.</li>
+ *   <li><b>Timeout assertion</b> - no request escapes {@link #execute(RequestSpec)}; the whole call
+ *       is wrapped in {@code assertTimeoutPreemptively} so a hung endpoint fails instead of
+ *       blocking CI.</li>
+ *   <li><b>Request header contract</b> - requests always send {@code Accept},
+ *       {@code Content-Type}, a unique {@code X-Request-Id} and the isolation key, and
+ *       {@link #assertJsonHeaders} verifies both what was sent and what the server echoed.</li>
+ *   <li><b>Response contract</b> - the envelope observed in the original tests is preserved:
+ *       collection responses carry a {@code data} array, single-resource responses carry the
+ *       entity fields at the document root.</li>
+ * </ul>
+ *
+ * <p>Subclasses only declare {@link #testDimension()} and add the tests of that dimension.
+ */
+@SpringBootTest
+@AutoConfigureMockMvc
+@TestInstance(TestInstance.Lifecycle.PER_CLASS)
+@Timeout(120)
+@DisplayName("BaseEntityIntegrationTest - shared /api/v1/entities CRUD contract")
+public abstract class BaseEntityIntegrationTest {
+
+    protected static final String BASE_PATH = "/api/v1/entities";
+    protected static final String ITEM_PATH = BASE_PATH + "/{id}";
+    protected static final String TRACE_HEADER = "X-Request-Id";
+    protected static final String ISOLATION_HEADER = "X-Test-Isolation-Key";
+
+    protected static final Duration REQUEST_TIMEOUT = Duration.ofSeconds(5);
+    protected static final Duration CONCURRENCY_TIMEOUT = Duration.ofSeconds(30);
+
+    protected static final String STATUS_ACTIVE = "ACTIVE";
+    protected static final String STATUS_INACTIVE = "INACTIVE";
+
+    protected static final int NAME_MIN_LENGTH = 1;
+    protected static final int NAME_MAX_LENGTH = 255;
+
+    @Autowired
+    protected MockMvc mockMvc;
+
+    @Autowired
+    protected ObjectMapper objectMapper;
+
+    private final List<Long> isolatedIds = new CopyOnWriteArrayList<>();
+    private final AtomicInteger nameSequence = new AtomicInteger();
+    private String isolationKey;
+
+    /** The dimension this subclass owns; used in reports and in the isolation key. */
+    protected abstract String testDimension();
+
+    // ------------------------------------------------------------------
+    // isolation scope
+    // ------------------------------------------------------------------
+
+    @BeforeEach
+    void openIsolationScope() {
+        isolationKey = "iso-"
+                + getClass().getSimpleName().toLowerCase(Locale.ROOT)
+                + "-" + UUID.randomUUID().toString().substring(0, 8);
+        nameSequence.set(0);
+        isolatedIds.clear();
+    }
+
+    @AfterEach
+    void closeIsolationScope() {
+        for (Long id : isolatedIds) {
+            try {
+                mockMvc.perform(delete(ITEM_PATH, id).header(ISOLATION_HEADER, isolationKey));
+            } catch (Exception cleanupFailure) {
+                // Cleanup must never mask the assertion that already failed.
+            }
+        }
+        isolatedIds.clear();
+    }
+
+    /** Unique, traceable name for a fixture created by this test scope. */
+    protected String uniqueName(String prefix) {
+        return prefix + "-" + isolationKey + "-" + nameSequence.incrementAndGet();
+    }
+
+    /** Name with an exact character length, still unique to this scope. */
+    protected String nameOfExactLength(int length) {
+        StringBuilder name = new StringBuilder(isolationKey);
+        while (name.length() < length) {
+            name.append('x');
+        }
+        return name.length() > length ? name.substring(0, length) : name.toString();
+    }
+
+    /** Registers a fixture for teardown; returns the same id for fluent use. */
+    protected long trackForCleanup(long id) {
+        isolatedIds.add(id);
+        return id;
+    }
+
+    protected boolean isOwnedByThisScope(JsonNode item) {
+        return item.path("name").asText("").contains(isolationKey);
+    }
+
+    protected List<JsonNode> ownedItems(List<JsonNode> items) {
+        List<JsonNode> owned = new ArrayList<>();
+        for (JsonNode item : items) {
+            if (isOwnedByThisScope(item)) {
+                owned.add(item);
+            }
+        }
+        return owned;
+    }
+
+    // ------------------------------------------------------------------
+    // request construction (headers + body)
+    // ------------------------------------------------------------------
+
+    /** A prepared request together with the trace id it carries, so the echo can be verified. */
+    protected record RequestSpec(MockHttpServletRequestBuilder builder, String traceId) {
+    }
+
+    protected RequestSpec requestGet(String path, Object... uriVars) {
+        String traceId = newTraceId();
+        return new RequestSpec(get(path, uriVars)
+                .header(HttpHeaders.ACCEPT, MediaType.APPLICATION_JSON_VALUE)
+                .header(TRACE_HEADER, traceId)
+                .header(ISOLATION_HEADER, isolationKey), traceId);
+    }
+
+    protected RequestSpec requestPost(String path, String body) {
+        return jsonBody(post(path), body, MediaType.APPLICATION_JSON_VALUE);
+    }
+
+    protected RequestSpec requestPut(String path, String body, Object... uriVars) {
+        return jsonBody(put(path, uriVars), body, MediaType.APPLICATION_JSON_VALUE);
+    }
+
+    protected RequestSpec requestPatch(String path, String body, Object... uriVars) {
+        return jsonBody(patch(path, uriVars), body, MediaType.APPLICATION_JSON_VALUE);
+    }
+
+    protected RequestSpec requestDelete(String path, Object... uriVars) {
+        String traceId = newTraceId();
+        return new RequestSpec(delete(path, uriVars)
+                .header(HttpHeaders.ACCEPT, MediaType.APPLICATION_JSON_VALUE)
+                .header(TRACE_HEADER, traceId)
+                .header(ISOLATION_HEADER, isolationKey), traceId);
+    }
+
+    /** Request with a deliberate Content-Type, used by the 415 negative case. */
+    protected RequestSpec requestPostWithContentType(String path, String body, String contentType) {
+        return jsonBody(post(path), body, contentType);
+    }
+
+    private String newTraceId() {
+        return UUID.randomUUID().toString();
+    }
+
+    private RequestSpec jsonBody(MockHttpServletRequestBuilder builder, String body, String contentType) {
+        String traceId = newTraceId();
+        return new RequestSpec(builder
+                .contentType(contentType)
+                .content(body)
+                .header(HttpHeaders.ACCEPT, MediaType.APPLICATION_JSON_VALUE)
+                .header(TRACE_HEADER, traceId)
+                .header(ISOLATION_HEADER, isolationKey), traceId);
+    }
+
+    // ------------------------------------------------------------------
+    // execution with timeout assertion
+    // ------------------------------------------------------------------
+
+    protected ResultActions execute(RequestSpec spec) {
+        return assertTimeoutPreemptively(
+                REQUEST_TIMEOUT,
+                () -> mockMvc.perform(spec.builder()),
+                () -> "request " + spec.builder() + " exceeded " + REQUEST_TIMEOUT);
+    }
+
+    // ------------------------------------------------------------------
+    // header assertions
+    // ------------------------------------------------------------------
+
+    /** Asserts the JSON response contract and the full request/response header exchange. */
+    protected void assertJsonHeaders(RequestSpec spec, MvcResult result) {
+        assertAll("header contract for " + spec.builder(),
+                () -> assertThat(result.getRequest().getHeader(HttpHeaders.ACCEPT))
+                        .as("Accept sent by the test")
+                        .isEqualTo(MediaType.APPLICATION_JSON_VALUE),
+                () -> assertThat(result.getRequest().getHeader(ISOLATION_HEADER))
+                        .as("isolation header sent by the test")
+                        .isEqualTo(isolationKey),
+                () -> assertThat(result.getResponse().getContentType())
+                        .as("Content-Type of the response")
+                        .isNotNull()
+                        .contains(MediaType.APPLICATION_JSON_VALUE),
+                () -> assertThat(result.getResponse().getHeader(TRACE_HEADER))
+                        .as("X-Request-Id echoed by the server")
+                        .isEqualTo(spec.traceId()));
+    }
+
+    /** For 204/empty responses: only the trace echo and an empty body are contractual. */
+    protected void assertNoContentHeaders(RequestSpec spec, MvcResult result) {
+        assertAll("no-content response contract for " + spec.builder(),
+                () -> assertThat(result.getResponse().getStatus())
+                        .as("status")
+                        .isEqualTo(204),
+                () -> assertThat(result.getResponse().getContentAsString())
+                        .as("body of a 204 response")
+                        .isEmpty(),
+                () -> assertThat(result.getResponse().getHeader(TRACE_HEADER))
+                        .as("X-Request-Id echoed by the server")
+                        .isEqualTo(spec.traceId()));
+    }
+
+    /** Error responses must still be traceable and must not leak internals. */
+    protected void assertErrorEnvelope(RequestSpec spec, MvcResult result) {
+        String payload = result.getResponse().getContentAsString(StandardCharsets.UTF_8);
+        assertAll("error response contract for " + spec.builder(),
+                () -> assertThat(result.getRequest().getHeader(TRACE_HEADER))
+                        .as("trace header on the failed request")
+                        .isEqualTo(spec.traceId()),
+                () -> assertThat(result.getResponse().getHeader(TRACE_HEADER))
+                        .as("X-Request-Id echoed on the error path")
+                        .isEqualTo(spec.traceId()),
+                () -> assertThat(payload)
+                        .as("error payload must not leak stack traces")
+                        .doesNotContain("java.lang.")
+                        .doesNotContain("\tat "));
+    }
+
+    // ------------------------------------------------------------------
+    // payload and CRUD helpers
+    // ------------------------------------------------------------------
+
+    protected Map<String, Object> entityPayload(String name, String status) {
+        Map<String, Object> payload = new LinkedHashMap<>();
+        payload.put("name", name);
+        payload.put("status", status);
+        return payload;
+    }
+
+    protected Map<String, Object> entityPayload(Map<String, Object> overrides) {
+        Map<String, Object> payload = entityPayload(uniqueName("entity"), STATUS_ACTIVE);
+        payload.putAll(overrides);
+        return payload;
+    }
+
+    protected String asJson(Object value) throws Exception {
+        return objectMapper.writeValueAsString(value);
+    }
+
+    protected JsonNode body(MvcResult result) throws Exception {
+        return objectMapper.readTree(result.getResponse().getContentAsString(StandardCharsets.UTF_8));
+    }
+
+    protected List<JsonNode> dataArray(JsonNode body) {
+        JsonNode data = body.path("data");
+        assertThat(data.isArray()).as("$.data must be an array").isTrue();
+        List<JsonNode> items = new ArrayList<>();
+        data.forEach(items::add);
+        return items;
+    }
+
+    /** Creates the entity and registers it for teardown. */
+    protected long createEntity(String name, String status) throws Exception {
+        return createEntity(entityPayload(name, status));
+    }
+
+    protected long createEntity(Map<String, Object> payload) throws Exception {
+        RequestSpec spec = requestPost(BASE_PATH, asJson(payload));
+        MvcResult result = execute(spec)
+                .andExpect(status().isCreated())
+                .andExpect(jsonPath("$.id").exists())
+                .andReturn();
+        assertJsonHeaders(spec, result);
+        long id = body(result).path("id").asLong();
+        assertThat(id).as("created id").isPositive();
+        return trackForCleanup(id);
+    }
+
+    protected JsonNode fetchEntity(long id) throws Exception {
+        RequestSpec spec = requestGet(ITEM_PATH, id);
+        MvcResult result = execute(spec)
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.id").value(id))
+                .andReturn();
+        assertJsonHeaders(spec, result);
+        return body(result);
+    }
+
+    protected List<JsonNode> fetchAll() throws Exception {
+        RequestSpec spec = requestGet(BASE_PATH);
+        MvcResult result = execute(spec)
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.data").isArray())
+                .andReturn();
+        assertJsonHeaders(spec, result);
+        return dataArray(body(result));
+    }
+
+    protected List<JsonNode> fetchAll(int page, int size) throws Exception {
+        RequestSpec spec = requestGet(BASE_PATH + "?page={page}&size={size}", page, size);
+        MvcResult result = execute(spec)
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.data").isArray())
+                .andReturn();
+        assertJsonHeaders(spec, result);
+        return dataArray(body(result));
+    }
+
+    /** Updates the entity, asserting 200 + header contract, and returns the new representation. */
+    protected JsonNode updateEntity(long id, String name, String status) throws Exception {
+        RequestSpec spec = requestPut(ITEM_PATH, asJson(entityPayload(name, status)), id);
+        MvcResult result = execute(spec).andExpect(status().isOk()).andReturn();
+        assertJsonHeaders(spec, result);
+        return body(result);
+    }
+
+    /** Deletes the entity, asserting 204 + empty body + trace echo. */
+    protected void deleteEntity(long id) throws Exception {
+        RequestSpec spec = requestDelete(ITEM_PATH, id);
+        MvcResult result = execute(spec).andExpect(status().isNoContent()).andReturn();
+        assertNoContentHeaders(spec, result);
+    }
+
+    // ------------------------------------------------------------------
+    // concurrency harness
+    // ------------------------------------------------------------------
+
+    /** Task executed by a concurrent worker; may throw, checked exceptions included. */
+    @FunctionalInterface
+    protected interface WorkerTask<T> {
+        T run(int workerIndex) throws Exception;
+    }
+
+    /**
+     * Runs the same task on {@code workers} threads that start together, and fails the test if the
+     * whole batch does not finish inside {@link #CONCURRENCY_TIMEOUT}.
+     */
+    protected <T> List<T> runConcurrently(int workers, WorkerTask<T> task) {
+        ExecutorService pool = Executors.newFixedThreadPool(workers);
+        CyclicBarrier startLine = new CyclicBarrier(workers);
+        try {
+            List<Future<T>> futures = new ArrayList<>();
+            for (int worker = 0; worker < workers; worker++) {
+                int index = worker;
+                futures.add(pool.submit(() -> {
+                    startLine.await(10, TimeUnit.SECONDS);
+                    return task.run(index);
+                }));
+            }
+            return assertTimeoutPreemptively(CONCURRENCY_TIMEOUT, () -> {
+                List<T> results = new ArrayList<>();
+                for (Future<T> future : futures) {
+                    results.add(future.get(20, TimeUnit.SECONDS));
+                }
+                return results;
+            }, () -> workers + " concurrent workers exceeded " + CONCURRENCY_TIMEOUT);
+        } finally {
+            pool.shutdownNow();
+        }
+    }
+
+    // ------------------------------------------------------------------
+    // contract inherited by every dimension
+    // ------------------------------------------------------------------
+
+    @Test
+    @DisplayName("[shared] collection endpoint answers every dimension with a data array")
+    void collectionEndpointIsReadableForEveryDimension() throws Exception {
+        List<JsonNode> items = fetchAll();
+
+        assertThat(items).as("collection payload").isNotNull();
+        assertThat(items.stream().filter(this::isOwnedByThisScope))
+                .as("a fresh isolation scope must not own any pre-existing row")
+                .isEmpty();
+    }
+}
+
+==============================================================================
+ FILE 2/6: EntityHappyPathIntegrationTest.java
+ 角色: 差异化测试类 1/5 | 职责: 正向流程维度
+ 路径: src/test/java/com/example/app/integration/entity/EntityHappyPathIntegrationTest.java
+==============================================================================
+
+package com.example.app.integration.entity;
+
+import org.junit.jupiter.api.DisplayName;
+import org.junit.jupiter.api.Test;
+import org.junit.jupiter.api.Timeout;
+import org.springframework.http.HttpHeaders;
+import org.springframework.test.web.servlet.MvcResult;
+
+import java.util.List;
+
+import static org.assertj.core.api.Assertions.assertThat;
+import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.jsonPath;
+import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
+
+/**
+ * Dimension 1/5 - happy path.
+ *
+ * <p>Proves that the documented CRUD contract works for well-formed input: every endpoint is
+ * reached, every success status is returned, the created resource is addressable through its
+ * Location header, and a full lifecycle leaves no residue. No negative input is exercised here;
+ * that belongs to the boundary and exception dimensions.
+ */
+@DisplayName("EntityIntegrationTest_1 - happy path CRUD flow")
+@Timeout(120)
+class EntityHappyPathIntegrationTest extends BaseEntityIntegrationTest {
+
+    @Override
+    protected String testDimension() {
+        return "正向流程";
+    }
+
+    @Test
+    @DisplayName("[正向流程] 创建实体返回 201、Location 与回显字段")
+    void createReturnsCreatedWithLocationAndEchoedFields() throws Exception {
+        String name = uniqueName("happy-create");
+        RequestSpec spec = requestPost(BASE_PATH, asJson(entityPayload(name, STATUS_ACTIVE)));
+
+        MvcResult result = execute(spec)
+                .andExpect(status().isCreated())
+                .andExpect(jsonPath("$.id").exists())
+                .andExpect(jsonPath("$.name").value(name))
+                .andExpect(jsonPath("$.status").value(STATUS_ACTIVE))
+                .andReturn();
+
+        assertJsonHeaders(spec, result);
+        long id = body(result).path("id").asLong();
+        trackForCleanup(id);
+        assertThat(result.getResponse().getHeader(HttpHeaders.LOCATION))
+                .as("201 must point at the created resource")
+                .isEqualTo(BASE_PATH + "/" + id);
+    }
+
+    @Test
+    @DisplayName("[正向流程] 按 id 读取已创建实体返回 200 与完整字段")
+    void readReturnsPersistedEntity() throws Exception {
+        String name = uniqueName("happy-read");
+        long id = createEntity(name, STATUS_ACTIVE);
+
+        var entity = fetchEntity(id);
+
+        assertThat(entity.path("name").asText()).as("name round-trip").isEqualTo(name);
+        assertThat(entity.path("status").asText()).as("status round-trip").isEqualTo(STATUS_ACTIVE);
+        assertThat(entity.path("id").asLong()).as("id").isEqualTo(id);
+    }
+
+    @Test
+    @DisplayName("[正向流程] 更新实体返回 200 且后续读取为新值")
+    void updateAppliesChangesAndReturnsUpdatedBody() throws Exception {
+        long id = createEntity(uniqueName("happy-update"), STATUS_ACTIVE);
+        String updatedName = uniqueName("happy-updated");
+
+        var updated = updateEntity(id, updatedName, STATUS_INACTIVE);
+
+        assertThat(updated.path("name").asText()).as("update response echoes the new name").isEqualTo(updatedName);
+        var persisted = fetchEntity(id);
+        assertThat(persisted.path("name").asText()).as("updated name persisted").isEqualTo(updatedName);
+        assertThat(persisted.path("status").asText()).as("updated status persisted").isEqualTo(STATUS_INACTIVE);
+    }
+
+    @Test
+    @DisplayName("[正向流程] 删除实体返回 204 且再次读取为 404")
+    void deleteRemovesEntityAndReturnsNoContent() throws Exception {
+        long id = createEntity(uniqueName("happy-delete"), STATUS_ACTIVE);
+
+        deleteEntity(id);
+
+        RequestSpec readSpec = requestGet(ITEM_PATH, id);
+        MvcResult gone = execute(readSpec).andExpect(status().isNotFound()).andReturn();
+        assertErrorEnvelope(readSpec, gone);
+    }
+
+    @Test
+    @DisplayName("[正向流程] 集合查询包含刚创建的实体")
+    void collectionListsCreatedEntity() throws Exception {
+        String firstName = uniqueName("happy-list-a");
+        String secondName = uniqueName("happy-list-b");
+        createEntity(firstName, STATUS_ACTIVE);
+        createEntity(secondName, STATUS_ACTIVE);
+
+        List<String> ownedNames = ownedItems(fetchAll()).stream()
+                .map(item -> item.path("name").asText())
+                .toList();
+
+        assertThat(ownedNames).as("both fixtures visible in the collection")
+                .contains(firstName, secondName);
+    }
+
+    @Test
+    @DisplayName("[正向流程] create→read→update→read→delete 全链路可达")
+    void fullLifecycleKeepsEntityReachableAtEveryStep() throws Exception {
+        String name = uniqueName("happy-lifecycle");
+        long id = createEntity(name, STATUS_ACTIVE);
+        assertThat(fetchEntity(id).path("status").asText()).isEqualTo(STATUS_ACTIVE);
+
+        String renamed = uniqueName("happy-lifecycle-v2");
+        updateEntity(id, renamed, STATUS_INACTIVE);
+        assertThat(fetchEntity(id).path("name").asText()).isEqualTo(renamed);
+
+        deleteEntity(id);
+        execute(requestGet(ITEM_PATH, id)).andExpect(status().isNotFound());
+    }
+}
+
+==============================================================================
+ FILE 3/6: EntityBoundaryValueIntegrationTest.java
+ 角色: 差异化测试类 2/5 | 职责: 边界值维度
+ 路径: src/test/java/com/example/app/integration/entity/EntityBoundaryValueIntegrationTest.java
+==============================================================================
+
+package com.example.app.integration.entity;
+
+import org.junit.jupiter.api.DisplayName;
+import org.junit.jupiter.api.Test;
+import org.junit.jupiter.api.Timeout;
+import org.junit.jupiter.params.ParameterizedTest;
+import org.junit.jupiter.params.provider.CsvSource;
+import org.junit.jupiter.params.provider.ValueSource;
+import org.springframework.test.web.servlet.MvcResult;
+
+import static org.assertj.core.api.Assertions.assertThat;
+import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
+
+/**
+ * Dimension 2/5 - boundary values.
+ *
+ * <p>Walks the edges of every documented input domain instead of using one average value:
+ * name length ({@code 1} and {@code 255} inclusive, {@code 256} rejected), null/blank names,
+ * the status enumeration edges, pagination limits ({@code page>=0}, {@code 1<=size<=100}) and the
+ * numeric bounds of the path id. Each accepted edge is read back so that "201" is backed by
+ * persisted state rather than by a status code alone.
+ */
+@DisplayName("EntityIntegrationTest_2 - boundary values")
+@Timeout(120)
+class EntityBoundaryValueIntegrationTest extends BaseEntityIntegrationTest {
+
+    @Override
+    protected String testDimension() {
+        return "边界值";
+    }
+
+    @ParameterizedTest(name = "name 长度 {0} 被接受")
+    @ValueSource(ints = {NAME_MIN_LENGTH, NAME_MAX_LENGTH})
+    @DisplayName("[边界值] 名称长度上下界(1/255)均可创建")
+    void namesAtBoundaryLengthsAreAccepted(int length) throws Exception {
+        String name = nameOfExactLength(length);
+        assertThat(name).hasSize(length);
+
+        long id = createEntity(name, STATUS_ACTIVE);
+
+        assertThat(fetchEntity(id).path("name").asText())
+                .as("boundary name persisted verbatim")
+                .isEqualTo(name);
+    }
+
+    @Test
+    @DisplayName("[边界值] 名称超出上界一位(256)被拒绝")
+    void nameOneCharacterBeyondMaximumIsRejected() throws Exception {
+        RequestSpec spec = requestPost(BASE_PATH,
+                asJson(entityPayload(nameOfExactLength(NAME_MAX_LENGTH + 1), STATUS_ACTIVE)));
+
+        MvcResult result = execute(spec).andExpect(status().isBadRequest()).andReturn();
+
+        assertErrorEnvelope(spec, result);
+    }
+
+    @ParameterizedTest(name = "name=[{0}] 被拒绝")
+    @ValueSource(strings = {"", "   ", "      "})
+    @DisplayName("[边界值] 空串与纯空白名称被拒绝")
+    void blankNamesAreRejected(String blankName) throws Exception {
+        RequestSpec spec = requestPost(BASE_PATH, asJson(entityPayload(blankName, STATUS_ACTIVE)));
+
+        MvcResult result = execute(spec).andExpect(status().isBadRequest()).andReturn();
+
+        assertErrorEnvelope(spec, result);
+    }
+
+    @ParameterizedTest(name = "status={0} 被接受")
+    @CsvSource({STATUS_ACTIVE, STATUS_INACTIVE})
+    @DisplayName("[边界值] 状态枚举上下界(ACTIVE/INACTIVE)均可创建")
+    void statusEnumEdgesAreAccepted(String status) throws Exception {
+        long id = createEntity(uniqueName("boundary-status"), status);
+
+        assertThat(fetchEntity(id).path("status").asText()).isEqualTo(status);
+    }
+
+    @ParameterizedTest(name = "status={0} 被拒绝")
+    @ValueSource(strings = {"ARCHIVED", "active", " ACTIVE "})
+    @DisplayName("[边界值] 枚举外取值被拒绝")
+    void statusOutsideEnumIsRejected(String status) throws Exception {
+        RequestSpec spec = requestPost(BASE_PATH, asJson(entityPayload(uniqueName("boundary-status"), status)));
+
+        MvcResult result = execute(spec).andExpect(status().isBadRequest()).andReturn();
+
+        assertErrorEnvelope(spec, result);
+    }
+
+    @Test
+    @DisplayName("[边界值] 分页下界 page=0&size=1 返回 200 且最多一条")
+    void paginationLowerBoundsAreAccepted() throws Exception {
+        createEntity(uniqueName("boundary-page"), STATUS_ACTIVE);
+
+        var page = fetchAll(0, 1);
+
+        assertThat(page).as("size=1 must not return more than one element").hasSizeLessThanOrEqualTo(1);
+    }
+
+    @Test
+    @DisplayName("[边界值] 分页上界 size=100 返回 200")
+    void paginationUpperBoundIsAccepted() throws Exception {
+        createEntity(uniqueName("boundary-page-max"), STATUS_ACTIVE);
+
+        var page = fetchAll(0, 100);
+
+        assertThat(page).as("size=100 is the documented maximum").hasSizeLessThanOrEqualTo(100);
+    }
+
+    @Test
+    @DisplayName("[边界值] size=0 被拒绝")
+    void zeroPageSizeIsRejected() throws Exception {
+        RequestSpec spec = requestGet(BASE_PATH + "?page={page}&size={size}", 0, 0);
+
+        MvcResult result = execute(spec).andExpect(status().isBadRequest()).andReturn();
+
+        assertErrorEnvelope(spec, result);
+    }
+
+    @Test
+    @DisplayName("[边界值] 负页码被拒绝")
+    void negativePageIsRejected() throws Exception {
+        RequestSpec spec = requestGet(BASE_PATH + "?page={page}&size={size}", -1, 20);
+
+        MvcResult result = execute(spec).andExpect(status().isBadRequest()).andReturn();
+
+        assertErrorEnvelope(spec, result);
+    }
+
+    @Test
+    @DisplayName("[边界值] id=Long.MAX_VALUE 返回 404 而非溢出错误")
+    void idAtNumericUpperBoundReturnsNotFound() throws Exception {
+        RequestSpec spec = requestGet(ITEM_PATH, Long.MAX_VALUE);
+
+        MvcResult result = execute(spec).andExpect(status().isNotFound()).andReturn();
+
+        assertErrorEnvelope(spec, result);
+    }
+
+    @Test
+    @DisplayName("[边界值] 多字节名称按字符数而非字节数计算上限")
+    void multibyteNameIsMeasuredInCharacters() throws Exception {
+        String cjk = "实体名称边界值校验";
+        String name = (cjk.repeat(NAME_MAX_LENGTH / cjk.length() + 1)).substring(0, NAME_MAX_LENGTH);
+        assertThat(name).hasSize(NAME_MAX_LENGTH);
+
+        long id = createEntity(name, STATUS_ACTIVE);
+
+        assertThat(fetchEntity(id).path("name").asText())
+                .as("255 CJK characters (=765 UTF-8 bytes) must be stored intact")
+                .isEqualTo(name);
+    }
+}
+
+==============================================================================
+ FILE 4/6: EntityExceptionIntegrationTest.java
+ 角色: 差异化测试类 3/5 | 职责: 异常场景维度
+ 路径: src/test/java/com/example/app/integration/entity/EntityExceptionIntegrationTest.java
+==============================================================================
+
+package com.example.app.integration.entity;
+
+import org.junit.jupiter.api.DisplayName;
+import org.junit.jupiter.api.Test;
+import org.junit.jupiter.api.Timeout;
+import org.junit.jupiter.params.ParameterizedTest;
+import org.junit.jupiter.params.provider.ValueSource;
+import org.springframework.http.MediaType;
+import org.springframework.test.web.servlet.MvcResult;
+
+import java.util.LinkedHashMap;
+import java.util.Map;
+
+import static org.assertj.core.api.Assertions.assertThat;
+import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
+
+/**
+ * Dimension 3/5 - failure paths.
+ *
+ * <p>Every documented rejection is asserted with the exact status code, and every rejection is
+ * additionally checked for a traceable, non-leaking error response ({@link #assertErrorEnvelope}).
+ * The suite also pins the behaviour that makes the endpoint safe under hostile input: malformed
+ * JSON, missing mandatory fields, wrong media type, unsupported method, non-numeric identifiers,
+ * oversized payloads and SQL metacharacters that must be stored as plain text.
+ */
+@DisplayName("EntityIntegrationTest_3 - exception and validation scenarios")
+@Timeout(120)
+class EntityExceptionIntegrationTest extends BaseEntityIntegrationTest {
+
+    @Override
+    protected String testDimension() {
+        return "异常场景";
+    }
+
+    @Test
+    @DisplayName("[异常场景] 读取不存在的 id 返回 404")
+    void unknownIdReturnsNotFound() throws Exception {
+        RequestSpec spec = requestGet(ITEM_PATH, Long.MAX_VALUE - 1);
+
+        MvcResult result = execute(spec).andExpect(status().isNotFound()).andReturn();
+
+        assertErrorEnvelope(spec, result);
+    }
+
+    @ParameterizedTest(name = "非法 JSON: {0}")
+    @ValueSource(strings = {
+            "{\"name\": \"x\", \"status\": }",
+            "{\"name\": }",
+            "not-a-json",
+            "{\"name\": \"x\", \"status\": \"ACTIVE\""
+    })
+    @DisplayName("[异常场景] 非法 JSON 返回 400")
+    void malformedJsonReturnsBadRequest(String malformed) throws Exception {
+        RequestSpec spec = requestPost(BASE_PATH, malformed);
+
+        MvcResult result = execute(spec).andExpect(status().isBadRequest()).andReturn();
+
+        assertErrorEnvelope(spec, result);
+    }
+
+    @Test
+    @DisplayName("[异常场景] 缺少必填字段 name 返回 400")
+    void missingNameReturnsBadRequest() throws Exception {
+        Map<String, Object> payload = new LinkedHashMap<>();
+        payload.put("status", STATUS_ACTIVE);
+        RequestSpec spec = requestPost(BASE_PATH, asJson(payload));
+
+        MvcResult result = execute(spec).andExpect(status().isBadRequest()).andReturn();
+
+        assertErrorEnvelope(spec, result);
+    }
+
+    @Test
+    @DisplayName("[异常场景] name 显式为 null 返回 400")
+    void explicitNullNameReturnsBadRequest() throws Exception {
+        Map<String, Object> payload = new LinkedHashMap<>();
+        payload.put("name", null);
+        payload.put("status", STATUS_ACTIVE);
+        RequestSpec spec = requestPost(BASE_PATH, asJson(payload));
+
+        MvcResult result = execute(spec).andExpect(status().isBadRequest()).andReturn();
+
+        assertErrorEnvelope(spec, result);
+    }
+
+    @Test
+    @DisplayName("[异常场景] 缺少必填字段 status 返回 400")
+    void missingStatusReturnsBadRequest() throws Exception {
+        Map<String, Object> payload = new LinkedHashMap<>();
+        payload.put("name", uniqueName("exception-no-status"));
+        RequestSpec spec = requestPost(BASE_PATH, asJson(payload));
+
+        MvcResult result = execute(spec).andExpect(status().isBadRequest()).andReturn();
+
+        assertErrorEnvelope(spec, result);
+    }
+
+    @Test
+    @DisplayName("[异常场景] 非 JSON 媒体类型返回 415")
+    void wrongContentTypeReturnsUnsupportedMediaType() throws Exception {
+        RequestSpec spec = requestPostWithContentType(BASE_PATH,
+                "name=plain&status=ACTIVE", MediaType.TEXT_PLAIN_VALUE);
+
+        MvcResult result = execute(spec).andExpect(status().isUnsupportedMediaType()).andReturn();
+
+        assertErrorEnvelope(spec, result);
+    }
+
+    @Test
+    @DisplayName("[异常场景] 更新不存在的 id 返回 404")
+    void updateUnknownIdReturnsNotFound() throws Exception {
+        RequestSpec spec = requestPut(ITEM_PATH,
+                asJson(entityPayload(uniqueName("exception-update"), STATUS_ACTIVE)), Long.MAX_VALUE - 2);
+
+        MvcResult result = execute(spec).andExpect(status().isNotFound()).andReturn();
+
+        assertErrorEnvelope(spec, result);
+    }
+
+    @Test
+    @DisplayName("[异常场景] 删除不存在的 id 返回 404")
+    void deleteUnknownIdReturnsNotFound() throws Exception {
+        RequestSpec spec = requestDelete(ITEM_PATH, Long.MAX_VALUE - 3);
+
+        MvcResult result = execute(spec).andExpect(status().isNotFound()).andReturn();
+
+        assertErrorEnvelope(spec, result);
+    }
+
+    @Test
+    @DisplayName("[异常场景] 未支持的 PATCH 方法返回 405")
+    void patchMethodReturnsMethodNotAllowed() throws Exception {
+        long id = createEntity(uniqueName("exception-patch"), STATUS_ACTIVE);
+        RequestSpec spec = requestPatch(ITEM_PATH,
+                asJson(entityPayload(uniqueName("exception-patch-new"), STATUS_INACTIVE)), id);
+
+        MvcResult result = execute(spec).andExpect(status().isMethodNotAllowed()).andReturn();
+
+        assertErrorEnvelope(spec, result);
+        assertThat(fetchEntity(id).path("status").asText())
+                .as("a rejected method must not mutate the entity")
+                .isEqualTo(STATUS_ACTIVE);
+    }
+
+    @Test
+    @DisplayName("[异常场景] 非数字 id 返回 400")
+    void nonNumericIdReturnsBadRequest() throws Exception {
+        RequestSpec spec = requestGet(ITEM_PATH, "abc");
+
+        MvcResult result = execute(spec).andExpect(status().isBadRequest()).andReturn();
+
+        assertErrorEnvelope(spec, result);
+    }
+
+    @Test
+    @DisplayName("[异常场景] 超长名称(10000 字符)返回 400 而非 500")
+    void oversizedNameIsRejectedWithoutServerError() throws Exception {
+        RequestSpec spec = requestPost(BASE_PATH,
+                asJson(entityPayload("x".repeat(10_000), STATUS_ACTIVE)));
+
+        MvcResult result = execute(spec).andReturn();
+
+        assertThat(result.getResponse().getStatus())
+                .as("oversized payload must be a client error, never a 5xx")
+                .isBetween(400, 499);
+        assertErrorEnvelope(spec, result);
+    }
+
+    @Test
+    @DisplayName("[异常场景] SQL 元字符按普通文本存储，不被解释")
+    void sqlMetacharactersAreStoredAsPlainText() throws Exception {
+        String hostile = "Robert'); DROP TABLE entities;--";
+        long id = trackForCleanup(createEntity(hostile, STATUS_ACTIVE));
+
+        assertThat(fetchEntity(id).path("name").asText())
+                .as("payload must survive verbatim; any interpretation would break the table")
+                .isEqualTo(hostile);
+        assertThat(ownedItems(fetchAll())).as("table still queryable after hostile input").isNotEmpty();
+    }
+
+    @Test
+    @DisplayName("[异常场景] 错误响应不暴露堆栈与内部类名")
+    void errorResponseDoesNotLeakInternals() throws Exception {
+        RequestSpec spec = requestGet(ITEM_PATH, "not-a-number");
+        MvcResult result = execute(spec).andReturn();
+
+        String payload = result.getResponse().getContentAsString();
+        assertThat(payload)
+                .as("error body")
+                .doesNotContain("Exception")
+                .doesNotContain("com.example.app")
+                .doesNotContain("SQL");
+        assertErrorEnvelope(spec, result);
+    }
+}
+
+==============================================================================
+ FILE 5/6: EntityConcurrencyIntegrationTest.java
+ 角色: 差异化测试类 4/5 | 职责: 并发维度
+ 路径: src/test/java/com/example/app/integration/entity/EntityConcurrencyIntegrationTest.java
+==============================================================================
+
+package com.example.app.integration.entity;
+
+import org.junit.jupiter.api.DisplayName;
+import org.junit.jupiter.api.Test;
+import org.junit.jupiter.api.Timeout;
+import org.springframework.test.web.servlet.MvcResult;
+
+import java.util.List;
+import java.util.Set;
+import java.util.stream.IntStream;
+import java.util.stream.Collectors;
+
+import static org.assertj.core.api.Assertions.assertThat;
+import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
+
+/**
+ * Dimension 4/5 - concurrency.
+ *
+ * <p>Sequential CRUD proves nothing about a servlet endpoint shared by many callers. These tests
+ * release N workers through a common barrier so the requests really overlap, then assert the
+ * invariants that matter: identifiers are not reused, concurrent reads never observe a partially
+ * written row, concurrent updates end in exactly one of the submitted versions (no torn value),
+ * concurrent deletes have exactly one winner, and no interleaving produces a 5xx.
+ *
+ * <p>Every batch runs inside the timeout assertion of
+ * {@code BaseEntityIntegrationTest#runConcurrently}, so a deadlock fails the test instead of
+ * hanging the build.
+ */
+@DisplayName("EntityIntegrationTest_4 - concurrency")
+@Timeout(180)
+class EntityConcurrencyIntegrationTest extends BaseEntityIntegrationTest {
+
+    private static final int WORKERS = 16;
+    private static final int UPDATE_WORKERS = 8;
+    private static final int DELETE_WORKERS = 8;
+
+    @Override
+    protected String testDimension() {
+        return "并发";
+    }
+
+    @Test
+    @DisplayName("[并发] 16 个并发创建全部落库且 id 互不重复")
+    void parallelCreatesPersistDistinctRows() throws Exception {
+        String prefix = uniqueName("concurrent-create");
+
+        List<Long> ids = runConcurrently(WORKERS, worker -> {
+            RequestSpec spec = requestPost(BASE_PATH,
+                    asJson(entityPayload(prefix + "-" + worker, STATUS_ACTIVE)));
+            MvcResult result = execute(spec)
+                    .andExpect(status().isCreated())
+                    .andReturn();
+            assertJsonHeaders(spec, result);
+            return trackForCleanup(body(result).path("id").asLong());
+        });
+
+        assertThat(ids).as("ids handed out under contention").doesNotHaveDuplicates().hasSize(WORKERS);
+        for (Long id : ids) {
+            assertThat(fetchEntity(id).path("id").asLong())
+                    .as("row %s must be readable after the batch", id)
+                    .isEqualTo(id);
+        }
+        assertThat(ownedItems(fetchAll()))
+                .as("every concurrently created row must be visible in the collection")
+                .hasSizeGreaterThanOrEqualTo(WORKERS);
+    }
+
+    @Test
+    @DisplayName("[并发] 并发读取同一实体返回一致快照，无 5xx")
+    void parallelReadsObserveStableSnapshot() throws Exception {
+        String name = uniqueName("concurrent-read");
+        long id = createEntity(name, STATUS_ACTIVE);
+
+        List<String> snapshots = runConcurrently(WORKERS, worker -> {
+            RequestSpec spec = requestGet(ITEM_PATH, id);
+            MvcResult result = execute(spec).andExpect(status().isOk()).andReturn();
+            assertJsonHeaders(spec, result);
+            return body(result).path("name").asText() + "|" + body(result).path("status").asText();
+        });
+
+        assertThat(snapshots)
+                .as("no reader may observe a different or partially written row")
+                .hasSize(WORKERS)
+                .containsOnly(name + "|" + STATUS_ACTIVE);
+    }
+
+    @Test
+    @DisplayName("[并发] 并发更新不产生撕裂值，最终状态属于提交集合之一")
+    void parallelUpdatesConvergeToOneSubmittedVersion() throws Exception {
+        String base = uniqueName("concurrent-update");
+        long id = createEntity(base, STATUS_ACTIVE);
+        Set<String> submitted = IntStream.range(0, UPDATE_WORKERS)
+                .mapToObj(worker -> base + "-v" + worker)
+                .collect(Collectors.toSet());
+
+        List<Integer> statuses = runConcurrently(UPDATE_WORKERS, worker -> {
+            RequestSpec spec = requestPut(ITEM_PATH,
+                    asJson(entityPayload(base + "-v" + worker, STATUS_ACTIVE)), id);
+            return execute(spec).andReturn().getResponse().getStatus();
+        });
+
+        assertThat(statuses)
+                .as("each concurrent update is either applied or rejected as a conflict")
+                .allMatch(code -> code == 200 || code == 409 || code == 412);
+
+        String firstRead = fetchEntity(id).path("name").asText();
+        String secondRead = fetchEntity(id).path("name").asText();
+        assertThat(firstRead)
+                .as("final value must be one of the submitted versions, never a mix")
+                .isIn(submitted);
+        assertThat(secondRead).as("settled state must be stable").isEqualTo(firstRead);
+    }
+
+    @Test
+    @DisplayName("[并发] 并发删除同一实体仅一个成功")
+    void parallelDeletesHaveExactlyOneWinner() throws Exception {
+        long id = createEntity(uniqueName("concurrent-delete"), STATUS_ACTIVE);
+
+        List<Integer> statuses = runConcurrently(DELETE_WORKERS, worker -> execute(requestDelete(ITEM_PATH, id))
+                .andReturn().getResponse().getStatus());
+
+        long winners = statuses.stream().filter(code -> code == 204).count();
+        assertThat(winners).as("exactly one delete may report success").isEqualTo(1);
+        assertThat(statuses)
+                .as("losers report not-found or conflict, never a server error")
+                .allMatch(code -> code == 204 || code == 404 || code == 409 || code == 412);
+        execute(requestGet(ITEM_PATH, id)).andExpect(status().isNotFound());
+    }
+
+    @Test
+    @DisplayName("[并发] 混合读写流量下不出现任何 5xx")
+    void mixedTrafficNeverProducesServerError() throws Exception {
+        long stableId = createEntity(uniqueName("concurrent-stable"), STATUS_ACTIVE);
+
+        List<Integer> statuses = runConcurrently(WORKERS, worker -> {
+            int lane = worker % 3;
+            if (lane == 0) {
+                RequestSpec spec = requestPost(BASE_PATH,
+                        asJson(entityPayload(uniqueName("concurrent-mixed"), STATUS_ACTIVE)));
+                MvcResult result = execute(spec).andReturn();
+                trackForCleanup(body(result).path("id").asLong(-1));
+                return result.getResponse().getStatus();
+            }
+            if (lane == 1) {
+                return execute(requestGet(ITEM_PATH, stableId)).andReturn().getResponse().getStatus();
+            }
+            long temporary = createEntity(uniqueName("concurrent-churn"), STATUS_ACTIVE);
+            return execute(requestDelete(ITEM_PATH, temporary)).andReturn().getResponse().getStatus();
+        });
+
+        assertThat(statuses)
+                .as("interleaved create/read/delete must stay inside client-error space")
+                .hasSize(WORKERS)
+                .allMatch(code -> code < 500);
+    }
+}
+
+==============================================================================
+ FILE 6/6: EntityDataConsistencyIntegrationTest.java
+ 角色: 差异化测试类 5/5 | 职责: 数据一致性维度
+ 路径: src/test/java/com/example/app/integration/entity/EntityDataConsistencyIntegrationTest.java
+==============================================================================
+
+package com.example.app.integration.entity;
+
+import com.fasterxml.jackson.databind.JsonNode;
+import org.junit.jupiter.api.DisplayName;
+import org.junit.jupiter.api.Test;
+import org.junit.jupiter.api.Timeout;
+import org.springframework.test.web.servlet.MvcResult;
+
+import java.util.List;
+import java.util.Set;
+import java.util.stream.Collectors;
+
+import static org.assertj.core.api.Assertions.assertThat;
+import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
+
+/**
+ * Dimension 5/5 - data consistency.
+ *
+ * <p>Checks that the three views of the same row - the created response, the item endpoint and the
+ * collection endpoint - never disagree: a row appears exactly once, updates are visible everywhere,
+ * deletes disappear everywhere, field values survive a full write/read round-trip unmodified, and
+ * repeating a read does not change the answer.
+ *
+ * <p>The isolation assertions at the end prove the harness property the other four classes rely on:
+ * a test only ever counts rows carrying its own scope token, so suites can share one database.
+ */
+@DisplayName("EntityIntegrationTest_5 - data consistency")
+@Timeout(120)
+class EntityDataConsistencyIntegrationTest extends BaseEntityIntegrationTest {
+
+    @Override
+    protected String testDimension() {
+        return "数据一致性";
+    }
+
+    @Test
+    @DisplayName("[数据一致性] 创建的实体在集合视图中恰好出现一次")
+    void createdEntityAppearsExactlyOnceInCollection() throws Exception {
+        String name = uniqueName("consistency-once");
+        long id = createEntity(name, STATUS_ACTIVE);
+
+        List<JsonNode> owned = ownedItems(fetchAll());
+        List<Long> matchingIds = owned.stream()
+                .filter(item -> name.equals(item.path("name").asText()))
+                .map(item -> item.path("id").asLong())
+                .toList();
+
+        assertThat(matchingIds)
+                .as("duplicate read models for one row break pagination counts")
+                .containsExactly(id);
+        assertThat(owned.stream().map(item -> item.path("id").asLong()).toList())
+                .as("no row may be listed twice in the same page")
+                .doesNotHaveDuplicates();
+    }
+
+    @Test
+    @DisplayName("[数据一致性] 更新同时反映在条目视图与集合视图")
+    void updateIsVisibleInBothViews() throws Exception {
+        long id = createEntity(uniqueName("consistency-update"), STATUS_ACTIVE);
+        String updatedName = uniqueName("consistency-updated");
+
+        updateEntity(id, updatedName, STATUS_INACTIVE);
+
+        JsonNode item = fetchEntity(id);
+        JsonNode listed = ownedItems(fetchAll()).stream()
+                .filter(node -> node.path("id").asLong() == id)
+                .findFirst()
+                .orElseThrow(() -> new AssertionError("row " + id + " missing from the collection view"));
+
+        assertThat(item.path("name").asText()).as("item view").isEqualTo(updatedName);
+        assertThat(listed.path("name").asText()).as("collection view").isEqualTo(updatedName);
+        assertThat(listed.path("status").asText()).as("collection view status").isEqualTo(STATUS_INACTIVE);
+    }
+
+    @Test
+    @DisplayName("[数据一致性] 删除后条目视图 404 且集合视图不再包含该行")
+    void deleteRemovesRowFromBothViews() throws Exception {
+        long id = createEntity(uniqueName("consistency-delete"), STATUS_ACTIVE);
+
+        deleteEntity(id);
+
+        execute(requestGet(ITEM_PATH, id)).andExpect(status().isNotFound());
+        assertThat(ownedItems(fetchAll()).stream().map(node -> node.path("id").asLong()).toList())
+                .as("deleted row must not linger in the collection view")
+                .doesNotContain(id);
+    }
+
+    @Test
+    @DisplayName("[数据一致性] 多语言与特殊字符字段往返不被改写")
+    void fieldValuesSurviveRoundTripUnmodified() throws Exception {
+        String name = uniqueName("一致性-°C-ß-😀-<tag>&amp;");
+        long id = createEntity(name, STATUS_ACTIVE);
+
+        JsonNode item = fetchEntity(id);
+        JsonNode listed = ownedItems(fetchAll()).stream()
+                .filter(node -> node.path("id").asLong() == id)
+                .findFirst()
+                .orElseThrow(() -> new AssertionError("row " + id + " missing from the collection view"));
+
+        assertThat(item.path("name").asText()).as("item view must not transcode").isEqualTo(name);
+        assertThat(listed.path("name").asText()).as("collection view must agree").isEqualTo(name);
+    }
+
+    @Test
+    @DisplayName("[数据一致性] 重复读取返回完全相同的内容")
+    void repeatedReadsAreStable() throws Exception {
+        long id = createEntity(uniqueName("consistency-repeat"), STATUS_ACTIVE);
+
+        String first = asJson(fetchEntity(id));
+        String second = asJson(fetchEntity(id));
+        String third = asJson(fetchEntity(id));
+
+        assertThat(second).as("second read").isEqualTo(first);
+        assertThat(third).as("third read").isEqualTo(first);
+    }
+
+    @Test
+    @DisplayName("[数据一致性] 状态迁移 ACTIVE→INACTIVE→ACTIVE 始终一致")
+    void statusTransitionsAreReportedConsistently() throws Exception {
+        long id = createEntity(uniqueName("consistency-status"), STATUS_ACTIVE);
+
+        String name = fetchEntity(id).path("name").asText();
+        assertThat(updateEntity(id, name, STATUS_INACTIVE).path("status").asText())
+                .as("after deactivation").isEqualTo(STATUS_INACTIVE);
+        assertThat(fetchEntity(id).path("status").asText()).as("persisted after deactivation").isEqualTo(STATUS_INACTIVE);
+
+        assertThat(updateEntity(id, name, STATUS_ACTIVE).path("status").asText())
+                .as("after reactivation").isEqualTo(STATUS_ACTIVE);
+        assertThat(fetchEntity(id).path("status").asText()).as("persisted after reactivation").isEqualTo(STATUS_ACTIVE);
+    }
+
+    @Test
+    @DisplayName("[数据一致性] 其他隔离域的实体不进入本用例的断言集合")
+    void scopeIsolationExcludesRowsOfOtherScopes() throws Exception {
+        String foreignScope = "iso-foreign-" + java.util.UUID.randomUUID().toString().substring(0, 8);
+        long foreignRow = trackForCleanup(createEntity(foreignScope + "-foreign-1", STATUS_ACTIVE));
+
+        Long first = createEntity(uniqueName("consistency-scope-a"), STATUS_ACTIVE);
+        Long second = createEntity(uniqueName("consistency-scope-b"), STATUS_ACTIVE);
+
+        Set<Long> ownedIds = ownedItems(fetchAll()).stream()
+                .map(node -> node.path("id").asLong())
+                .collect(Collectors.toSet());
+
+        assertThat(ownedIds)
+                .as("own scope must see exactly its own rows")
+                .contains(first, second);
+        assertThat(ownedIds)
+                .as("a row created under a different scope token must not be counted")
+                .doesNotContain(foreignRow);
+    }
+
+    @Test
+    @DisplayName("[数据一致性] 条目视图与集合视图使用同一套响应头契约")
+    void bothViewsExposeTheSameHeaderContract() throws Exception {
+        long id = createEntity(uniqueName("consistency-headers"), STATUS_ACTIVE);
+
+        RequestSpec itemSpec = requestGet(ITEM_PATH, id);
+        MvcResult itemResult = execute(itemSpec).andExpect(status().isOk()).andReturn();
+        assertJsonHeaders(itemSpec, itemResult);
+
+        RequestSpec listSpec = requestGet(BASE_PATH);
+        MvcResult listResult = execute(listSpec).andExpect(status().isOk()).andReturn();
+        assertJsonHeaders(listSpec, listResult);
+
+        assertThat(itemResult.getResponse().getContentType())
+                .as("both read models must be served with the same media type")
+                .isEqualTo(listResult.getResponse().getContentType());
+        assertThat(itemResult.getResponse().getHeader(TRACE_HEADER))
+                .as("each call carries its own trace id, so two calls never share one")
+                .isNotEqualTo(listResult.getResponse().getHeader(TRACE_HEADER));
+    }
+
+    @Test
+    @DisplayName("[数据一致性] 集合总数与新增行数同步增长")
+    void collectionSizeTracksCreatedRows() throws Exception {
+        int before = ownedItems(fetchAll()).size();
+        int created = 3;
+        for (int index = 0; index < created; index++) {
+            createEntity(uniqueName("consistency-count-" + index), STATUS_ACTIVE);
+        }
+
+        assertThat(ownedItems(fetchAll()))
+                .as("each successful create must add exactly one row")
+                .hasSize(before + created);
+    }
+}

@@ -1,0 +1,10 @@
+Saved email attachment: mailed_copy_A.txt
+
+Maple Venue Care
+Document heading: post-event cleaning invoice
+Document number: MVC-2026-0311
+Event/service window: 2026-03-09 evening through 2026-03-10 morning
+Location phrase: Maple Annex, Room Set B
+Amount line: USD 965.00
+
+Below the amount line, the sender added a note that floor tape removal was included and no separate attachment is expected for that small line item.

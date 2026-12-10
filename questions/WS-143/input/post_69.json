@@ -1,0 +1,29 @@
+{
+  "post_id": "POST_69",
+  "platform": ["instagram"],
+  "content_type": "video
+image",
+  "caption": "Check out our latest update and exclusive offer! 🎉 #product_69 #marketing #technology",
+  "hashtags": ["#product", "#innovation", "#marketing", "#socialmedia", "#engagement_69"],
+  "post_date": "2024-02-014T08:2:00Z",
+  "scheduled": true,
+  "media": {
+    "image_url": "https://cdn.example.com/post_69.jpg",
+    "video_url": "https://cdn.example.com/post_69.mp4"
+  },
+  "engagement": {
+    "likes": 1882700,
+    "comments": 468500,
+    "shares": 165360,
+    "saves": 985900,
+    "engagement_rate": "4.27%"
+  },
+  "audience_insights": {
+    "reach": 147220000,
+    "impressions": 9160000,
+    "followers_gained": 3122300,
+    "click_through_rate": "1.43%"
+  },
+  "status": "published",
+  "campaign_id": "CAMP_10"
+}

@@ -1,0 +1,8 @@
+source_id,board_code,board_label,trade_date,published_at,line_kind,field_name,field_value,field_unit,scope_note,row_state,desk_comment
+SRC-SB-1520,SB-GROWTH,南部样例成长板,2026-04-17,2026-04-17T15:18:00+08:00,close_metric,sample_index_change_pct,-0.18,percent,south_board_close_only,current,收盘行；不要被 14:30 草稿覆盖。
+SRC-SB-1521,SB-GROWTH,南部样例成长板,2026-04-17,2026-04-17T15:18:00+08:00,close_metric,turnover_amount,462.1,synthetic_billion,south_board_close_only,partially_superseded,更正卡剔除一笔维护批次后调整该字段。
+SRC-SB-1522,SB-GROWTH,南部样例成长板,2026-04-17,2026-04-17T15:18:00+08:00,close_metric,advancers_count,136,synthetic_count,south_board_active,current,与工作底稿合并口径需核对。
+SRC-SB-1523,SB-GROWTH,南部样例成长板,2026-04-17,2026-04-17T15:18:00+08:00,close_metric,decliners_count,107,synthetic_count,south_board_active,current,与上涨和平盘行配套。
+SRC-SB-1524,SB-GROWTH,南部样例成长板,2026-04-17,2026-04-17T15:18:00+08:00,close_metric,unchanged_count,5,synthetic_count,south_board_active,current,合并 denominator 需与工作底稿一致。
+SRC-SB-MAINT-1525,SB-MAINT,南部维护池,2026-04-17,2026-04-17T15:18:00+08:00,maintenance_note,paused_or_maintenance_count,4,synthetic_count,excluded_maintenance,excluded,维护池不进入 active denominator。
+SRC-SB-DRAFT-1430,SB-GROWTH,南部样例成长板,2026-04-17,2026-04-17T14:30:00+08:00,intraday_draft,sample_index_change_pct,0.54,percent,draft_intraday,excluded,盘中草稿，不支持收盘复盘。

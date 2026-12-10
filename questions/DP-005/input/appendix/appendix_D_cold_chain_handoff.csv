@@ -1,0 +1,17 @@
+row_id,field_name,required_for,source_authority
+D-HANDOFF-01,承运方冷链交接编号,华东二仓低温件,signed_addendum
+D-HANDOFF-02,到仓温度记录仪编号,华东二仓低温件,signed_addendum
+D-HANDOFF-03,交接双方签名时间,华东二仓低温件,signed_addendum
+BG-D-OOS-DRY,干仓交接编号,干仓干件批次(本 SOP 不适用),base_sop_other_family
+BG-D-OOS-FROZEN,冷冻批次交接编号,冷冻批次(由 QS-SOP-035 覆盖),base_sop_other_family
+BG-D-OOS-CTRL,受控温区交接编号,受控温区批次(由 QS-SOP-036 覆盖),base_sop_other_family
+BG-D-RECALL,召回交接编号,召回作业期间冷链交接,regulator_notice
+BG-D-VIP,VIP 客户交接编号,VIP 客户专属交接(华东二仓本地化),signed_addendum
+BG-D-EXTERNAL,外部承运交接编号,外部承运商交接(签署 SLA),base_sop_other_family
+BG-D-INTERNAL,内部转运交接编号,本仓内部转运(不出仓),base_sop
+BG-D-EXPORT,出口报关交接编号,出口报关阶段交接,base_sop_other_family
+BG-D-IMPORT,进口报关交接编号,进口报关阶段交接,base_sop_other_family
+BG-D-AUDIT-WITNESS,审计见证签字,审计期间冷链交接见证,base_sop_other_family
+BG-D-EMERGENCY,应急交接备注,应急场景下的简化交接(临时),signed_addendum
+LEGACY-v1-D-CARRIER,v1 时期承运编号,v1 时期承运编号格式(已被新格式取代),v1_archived
+LEGACY-v1-D-EQUIP,v1 时期设备编号,v1 时期设备编号格式(已被新格式取代),v1_archived

@@ -1,0 +1,23 @@
+{
+  "coarse_counts": {
+    "events_seen": 111,
+    "orders_seen": 74,
+    "symbols_seen": 5
+  },
+  "engine_version": "replay-sim-0.9",
+  "known_limitations": [
+    "intra_bar_sequence_uses_configured_priority",
+    "manual review required for canceled duplicate signals"
+  ],
+  "period": {
+    "end": "2026-03-20",
+    "start": "2026-01-05"
+  },
+  "reported_sections": [
+    "closed_trades",
+    "left_open_trades",
+    "exit_reason_stats",
+    "summary_metrics"
+  ],
+  "run_id": "BT-AUDIT-26Q1-X7"
+}

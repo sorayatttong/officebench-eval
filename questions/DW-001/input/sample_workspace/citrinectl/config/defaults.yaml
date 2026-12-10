@@ -1,0 +1,10 @@
+default_profile: default
+scan:
+  retry_count: 2
+  timeout_seconds: 45
+output:
+  format: summary
+  include_warnings: false
+paths:
+  schema: schemas/scan-result.schema.json
+  profile_schema: schemas/profile.schema.json

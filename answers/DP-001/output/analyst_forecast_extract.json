@@ -1,0 +1,31 @@
+{
+  "case_id": "analyst_forecast_extract_2026Q1",
+  "workbook": "analyst_forecast_extract.xlsx",
+  "target_company": "澜星航空服务股份有限公司",
+  "sheet_row_counts": {
+    "forecast_fields": 8,
+    "rating_changes": 5,
+    "target_price_table": 5,
+    "missing_fields": 8
+  },
+  "normalization_contract": {
+    "company_alias_source": "input/company_dictionary.xlsx!company_aliases (active = Y only)",
+    "target_company_code": "LSAS",
+    "active_aliases_used": [
+      "澜星航服",
+      "澜星航空服务",
+      "LX AirSvc"
+    ],
+    "rating_source": "input/rating_codebook.json (version 2026Q1-static)",
+    "rating_matching_rule": "standard_rating / action_type 仅取自 codebook 的 source_text 精确别名；仅忽略原文排印引号，codebook 外的情绪词不作推断",
+    "date_format": "YYYY-MM-DD",
+    "fiscal_year_format": "YYYY",
+    "fiscal_year_rule": "26E / 27E / 2026E / 2027E / 2028E / FY2026 / FY2027 统一还原为四位年度；无法还原的“近六月”等标签不入主表",
+    "net_profit_unit": "CNY_mn",
+    "eps_unit": "CNY",
+    "target_price_unit": "CNY_per_share",
+    "missing_value_policy": "缺失目标价与缺失预测数值保持空白，不插值、不沿用他期、不补猜；同类记录写入 missing_fields 并附原文证据",
+    "excluded_from_fact_tables": "非目标公司（海岚机场服务、青舟物流）、滚动统计摘要、同业统计、页面残留统计、footer/免责声明/下载入口",
+    "sheet_row_counts_basis": "data rows excluding header row"
+  }
+}

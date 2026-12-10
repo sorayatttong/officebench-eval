@@ -1,0 +1,11 @@
+NimbusPipe source snapshot notes
+
+This source checkout includes generated binding outputs and illustrative CUDA-like
+files. The files are committed so readers can inspect the route and collective
+surfaces without invoking a build.
+
+Maintainer reminders:
+- Keep generated Python binding rows and C++ dispatch IDs aligned.
+- Keep release notes short when source layout changes.
+- Treat examples as usage samples, not as complete implementation descriptions.
+- Do not require special devices or external services for source review.

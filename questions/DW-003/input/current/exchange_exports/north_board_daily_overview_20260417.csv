@@ -1,0 +1,9 @@
+source_id,board_code,board_name,trade_date,update_time,row_type,metric_name,value_raw,value_unit,scope_tag,source_status,desk_comment
+SRC-NB-1510,NB-MAIN,北部样例主板,2026-04-17,2026-04-17T15:12:00+08:00,close_metric,sample_index_change_pct,0.62,percent,north_board_close_only,current,收盘行；只覆盖北部样例池。
+SRC-NB-1511,NB-MAIN,北部样例主板,2026-04-17,2026-04-17T15:12:00+08:00,close_metric,turnover_amount,418.2,synthetic_billion,north_board_close_only,current,不含维护池；不要与换手比例混用。
+SRC-NB-1512,NB-MAIN,北部样例主板,2026-04-17,2026-04-17T15:12:00+08:00,close_metric,advancers_count,176,synthetic_count,north_board_active,current,用于分市场段宽度，不代表合并口径。
+SRC-NB-1513,NB-MAIN,北部样例主板,2026-04-17,2026-04-17T15:12:00+08:00,close_metric,decliners_count,119,synthetic_count,north_board_active,current,与同板块上涨家数配套。
+SRC-NB-1514,NB-MAIN,北部样例主板,2026-04-17,2026-04-17T15:12:00+08:00,close_metric,unchanged_count,15,synthetic_count,north_board_active,current,平盘项；合并宽度请以工作底稿口径为准。
+SRC-NB-MAINT-1515,NB-MAINT,北部维护池,2026-04-17,2026-04-17T15:12:00+08:00,maintenance_note,turnover_amount,18.0,synthetic_billion,excluded_maintenance,excluded,维护池不进入收盘成交额或宽度分母。
+SRC-NB-NOTE-1516,NB-MAIN,北部样例主板,2026-04-17,2026-04-17T15:16:00+08:00,note_only,board_comment,北部样例池活跃度高于早盘，但维护池剔除后幅度收窄,text,editor_note,current_context_only,只可作措辞背景；不是数值行。
+SRC-NB-OLD-0416,NB-MAIN,北部样例主板,2026-04-16,2026-04-16T15:12:00+08:00,close_metric,sample_index_change_pct,0.12,percent,prior_trade_date,stale,旧交易日干扰项，不支持今日结论。

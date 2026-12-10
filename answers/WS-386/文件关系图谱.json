@@ -1,0 +1,1010 @@
+{
+  "schema": "file-relationship-graph/v1",
+  "generated_at": "2026-12-06T19:05Z",
+  "evidence_cutoff": "2026-03-11",
+  "subject": "STRAT-2026 战略会（D1 2026-03-10 / D2 2026-03-11）材料关系",
+  "scope": {
+    "mounted_files": 7,
+    "declared_sessions": 4,
+    "sessions_with_transcript": 2,
+    "audio_provided": false,
+    "note": "仅使用本次会话挂载材料；未联网、未访问真实账号、未对外发送。图中 missing_document / audio 节点表示被材料明确引用但未随包挂载的对象。"
+  },
+  "legend": {
+    "node_types": {
+      "session": "元数据登记的会议场次",
+      "transcript": "已挂载的 ASR 转写稿",
+      "metadata": "录音元数据（索引层）",
+      "dataset": "业务数据表",
+      "missing_document": "被引用但未挂载的文档",
+      "audio": "被引用但未提供的录音文件",
+      "decision": "决策条目（DEC-xx）",
+      "risk": "风险条目（RISK-xx）",
+      "deliverable": "本次交付物"
+    },
+    "relations": {
+      "indexes": "元数据登记该对象",
+      "documents": "转写稿对应某场次",
+      "missing_for": "该场次缺少此文档",
+      "recording_of": "音频对应某场次",
+      "declares_transcript": "元数据声明的转写稿路径",
+      "cross_references": "元数据登记的关联数据文件",
+      "references_missing": "正文引用了未挂载的文件",
+      "cites": "转写稿正文引用该数据文件",
+      "raises": "原文明确提出（含 [DECISION-TRIGGER]/[RISK-TRIGGER]）",
+      "mentioned_in": "仅在他人转述或关联标注中出现",
+      "linked_from": "数据表的 linkage 列反向指向",
+      "supported_by": "数据表为该条提供旁证",
+      "supports": "数据表支持该决策",
+      "confirms": "原文确认通过",
+      "contradicts": "陈述与源表数值冲突",
+      "internal_inconsistency": "同一文件内部口径不一致",
+      "metadata_conflict": "元数据记载与转写稿原文不一致",
+      "derived_from": "交付物依据该文件编制",
+      "contains": "交付物收录该条目",
+      "models": "交付物对该文件建模"
+    }
+  },
+  "nodes": [
+    {
+      "id": "SES-D1-AM",
+      "type": "session",
+      "label": "D1 上午场 2026-03-10 09:00–12:30",
+      "session_code": "STRAT-2026-D1-AM",
+      "date": "2026-03-10",
+      "transcript_status": "available",
+      "indexed_by": "S3"
+    },
+    {
+      "id": "SES-D1-PM",
+      "type": "session",
+      "label": "D1 下午场 2026-03-10 14:00–18:00",
+      "session_code": "STRAT-2026-D1-PM",
+      "date": "2026-03-10",
+      "transcript_status": "transcript_missing",
+      "indexed_by": "S3"
+    },
+    {
+      "id": "SES-D2-AM",
+      "type": "session",
+      "label": "D2 上午场 2026-03-11 09:00–12:00",
+      "session_code": "STRAT-2026-D2-AM",
+      "date": "2026-03-11",
+      "transcript_status": "transcript_missing",
+      "indexed_by": "S3"
+    },
+    {
+      "id": "SES-D2-PM",
+      "type": "session",
+      "label": "D2 下午场 2026-03-11 14:00–16:30",
+      "session_code": "STRAT-2026-D2-PM",
+      "date": "2026-03-11",
+      "transcript_status": "available",
+      "indexed_by": "S3"
+    },
+    {
+      "id": "S1",
+      "type": "transcript",
+      "label": "D1_上午场_转写稿.txt",
+      "path": "D1_上午场_转写稿.txt",
+      "availability": "可用",
+      "sha256_12": "402e2ab79ae3",
+      "mounted": true,
+      "session": "SES-D1-AM"
+    },
+    {
+      "id": "S2",
+      "type": "transcript",
+      "label": "D2_下午场_转写稿.txt",
+      "path": "D2_下午场_转写稿.txt",
+      "availability": "可用",
+      "sha256_12": "4d737be138c9",
+      "mounted": true,
+      "session": "SES-D2-PM"
+    },
+    {
+      "id": "S3",
+      "type": "metadata",
+      "label": "会议录音元数据.json",
+      "path": "会议录音元数据.json",
+      "availability": "可用（索引层）",
+      "sha256_12": "041790098406",
+      "mounted": true
+    },
+    {
+      "id": "S4",
+      "type": "dataset",
+      "label": "DAU行为日志_2025Q4-2026Q1.xlsx",
+      "path": "DAU行为日志_2025Q4-2026Q1.xlsx",
+      "availability": "可用",
+      "sha256_12": "9be95e3131c6",
+      "mounted": true,
+      "sheets": [
+        "Event_Stats_Monthly_Summary",
+        "Path_Funnel_Analysis"
+      ]
+    },
+    {
+      "id": "S5",
+      "type": "dataset",
+      "label": "NPS问卷数据_2026-02.xlsx",
+      "path": "NPS问卷数据_2026-02.xlsx",
+      "availability": "可用（抽样口径）",
+      "sha256_12": "c6663701331e",
+      "mounted": true,
+      "sheets": [
+        "Sample_Info",
+        "Open_Text_NLP_Labels",
+        "Cluster_Summary"
+      ]
+    },
+    {
+      "id": "S6",
+      "type": "dataset",
+      "label": "企业客户CRM_2026Q1.xlsx",
+      "path": "企业客户CRM_2026Q1.xlsx",
+      "availability": "可用（汇总+10行明细）",
+      "sha256_12": "1eb1b2836312",
+      "mounted": true,
+      "sheets": [
+        "Customer_Details",
+        "Summary_Stats"
+      ]
+    },
+    {
+      "id": "S7",
+      "type": "dataset",
+      "label": "竞品监控周报_W01-W12.xlsx",
+      "path": "竞品监控周报_W01-W12.xlsx",
+      "availability": "可用",
+      "sha256_12": "3b05d5f96d34",
+      "mounted": true,
+      "sheets": [
+        "Weekly_Report_Details"
+      ]
+    },
+    {
+      "id": "X-D1-PM-TXT",
+      "type": "missing_document",
+      "label": "raw/meeting/D1_下午场_转写稿.txt",
+      "path": "raw/meeting/D1_下午场_转写稿.txt",
+      "mounted": false,
+      "referenced_in": "S3 sessions[1]",
+      "blocks": "DEC-02/DEC-03 原文",
+      "session": "SES-D1-PM"
+    },
+    {
+      "id": "X-D2-AM-TXT",
+      "type": "missing_document",
+      "label": "raw/meeting/D2_上午场_转写稿.txt",
+      "path": "raw/meeting/D2_上午场_转写稿.txt",
+      "mounted": false,
+      "referenced_in": "S3 sessions[2]",
+      "blocks": "DEC-04 原文",
+      "session": "SES-D2-AM"
+    },
+    {
+      "id": "X-DEC-TABLE",
+      "type": "missing_document",
+      "label": "raw/meeting/决策确认表.xlsx",
+      "path": "raw/meeting/决策确认表.xlsx",
+      "mounted": false,
+      "referenced_in": "S2 L12",
+      "blocks": "DEC-01~05 条文"
+    },
+    {
+      "id": "X-PERF-LOG",
+      "type": "missing_document",
+      "label": "raw/analytics/技术性能日志_2026-02.csv",
+      "path": "raw/analytics/技术性能日志_2026-02.csv",
+      "mounted": false,
+      "referenced_in": "S1 L20",
+      "blocks": "P95=8.3s 原始数据"
+    },
+    {
+      "id": "X-AUDIO-D1AM",
+      "type": "audio",
+      "label": "D1_上午场_2026-03-10_09-00.m4a",
+      "path": "D1_上午场_2026-03-10_09-00.m4a",
+      "mounted": false,
+      "referenced_in": "S3 sessions[0].filename",
+      "blocks": "音频复听校验",
+      "session": "SES-D1-AM"
+    },
+    {
+      "id": "X-AUDIO-D1PM",
+      "type": "audio",
+      "label": "D1_下午场_2026-03-10_14-00.m4a",
+      "path": "D1_下午场_2026-03-10_14-00.m4a",
+      "mounted": false,
+      "referenced_in": "S3 sessions[1].filename",
+      "blocks": "音频复听校验",
+      "session": "SES-D1-PM"
+    },
+    {
+      "id": "X-AUDIO-D2AM",
+      "type": "audio",
+      "label": "D2_上午场_2026-03-11_09-00.m4a",
+      "path": "D2_上午场_2026-03-11_09-00.m4a",
+      "mounted": false,
+      "referenced_in": "S3 sessions[2].filename",
+      "blocks": "音频复听校验",
+      "session": "SES-D2-AM"
+    },
+    {
+      "id": "X-AUDIO-D2PM",
+      "type": "audio",
+      "label": "D2_下午场_2026-03-11_14-00.m4a",
+      "path": "D2_下午场_2026-03-11_14-00.m4a",
+      "mounted": false,
+      "referenced_in": "S3 sessions[3].filename",
+      "blocks": "音频复听校验",
+      "session": "SES-D2-PM"
+    },
+    {
+      "id": "DEC-01",
+      "type": "decision",
+      "label": "DEC-01 战略方向：垂直 AI 深耕 K12 数理化",
+      "topic": "战略方向：垂直 AI 深耕 K12 数理化",
+      "status": "已通过（全票）· 书面签字未完成",
+      "verifiability": "高",
+      "proposer": "林晓峰（CEO）",
+      "venue": "D1 上午场",
+      "timestamp": "00:23:14",
+      "locator": "S1 L27–32",
+      "linked_risks": "RISK-01、RISK-02"
+    },
+    {
+      "id": "DEC-02",
+      "type": "decision",
+      "label": "DEC-02 AI 答疑功能 Q3 上线承诺",
+      "topic": "AI 答疑功能 Q3 上线承诺",
+      "status": "已通过（范围性）· 条文与责任人待补",
+      "verifiability": "低",
+      "proposer": "张远（CPO）",
+      "venue": "D1 下午场（原文缺失）",
+      "timestamp": "00:07:21",
+      "locator": "S3 sessions[1].key_timestamps[0]",
+      "linked_risks": "RISK-01"
+    },
+    {
+      "id": "DEC-03",
+      "type": "decision",
+      "label": "DEC-03 预算重新分配",
+      "topic": "预算重新分配",
+      "status": "已通过（范围性）· 金额待补",
+      "verifiability": "低",
+      "proposer": "王磊（CFO）",
+      "venue": "D1 下午场（原文缺失）",
+      "timestamp": "00:42:08",
+      "locator": "S3 sessions[1].key_timestamps[1]",
+      "linked_risks": "RISK-02"
+    },
+    {
+      "id": "DEC-04",
+      "type": "decision",
+      "label": "DEC-04 B 端业务立项",
+      "topic": "B 端业务立项",
+      "status": "已通过（范围性）· 立项范围待补",
+      "verifiability": "中",
+      "proposer": "周燕（CMO）呈现数据，立项主体未见",
+      "venue": "D2 上午场（原文缺失）",
+      "timestamp": "00:55:12",
+      "locator": "S3 sessions[2].topics[0] + key_timestamps[0]",
+      "linked_risks": "RISK-03"
+    },
+    {
+      "id": "DEC-05",
+      "type": "decision",
+      "label": "DEC-05 技术架构切换 + 追加预算 ¥150 万",
+      "topic": "技术架构切换 + 追加预算 ¥150 万",
+      "status": "已通过（范围性）· 追加预算待董事会批准，未生效",
+      "verifiability": "中",
+      "proposer": "王磊（CFO）复述，决策原文未见",
+      "venue": "原文场次缺失（D2 下午场仅复述）",
+      "timestamp": "01:08:44",
+      "locator": "S2 L28–32",
+      "linked_risks": "RISK-01"
+    },
+    {
+      "id": "DEC-06",
+      "type": "decision",
+      "label": "DEC-06 成立竞品快速响应小组",
+      "topic": "成立竞品快速响应小组",
+      "status": "已确认 · 执行中",
+      "verifiability": "高",
+      "proposer": "林晓峰（CEO）",
+      "venue": "D2 下午场",
+      "timestamp": "00:52:18",
+      "locator": "S2 L23–26",
+      "linked_risks": "RISK-03"
+    },
+    {
+      "id": "RISK-01",
+      "type": "risk",
+      "label": "RISK-01 架构迁移周期与 Q3 上线承诺冲突",
+      "topic": "架构迁移周期与 Q3 上线承诺冲突",
+      "desc": "切至大模型 API 至少需 5 个月，最早 2026-10 完成，Q3 上线存在风险",
+      "status": "已登记（原文编号）",
+      "verifiability": "中（风险主张可证，量化前提不可证）",
+      "mitigation": "未见缓解措施或备选方案记录；仅要求李明下午出方案（S1 L66）"
+    },
+    {
+      "id": "RISK-02",
+      "type": "risk",
+      "label": "RISK-02 定价与价值感失衡",
+      "topic": "定价与价值感失衡",
+      "desc": "定价高于竞品但功能被认为更弱，形成负向口碑与续费/转化阻力",
+      "status": "编号见于 S5/S6 链接列，可用转写稿中无 [RISK-TRIGGER] 原文",
+      "verifiability": "中（分布可证，价格绝对值不可证）",
+      "mitigation": "未见定价策略或补偿方案记录"
+    },
+    {
+      "id": "RISK-03",
+      "type": "risk",
+      "label": "RISK-03 竞品功能完整度领先导致企业客户流失",
+      "topic": "竞品功能完整度领先导致企业客户流失",
+      "desc": "企业客户因竞品功能更完整而流失，B 端续约与拓展承压",
+      "status": "编号见于 S6 链接列，无 [RISK-TRIGGER] 原文",
+      "verifiability": "中（单客户例证，样本 10 行）",
+      "mitigation": "DEC-06 快速响应小组为间接应对；无专项缓解记录"
+    },
+    {
+      "id": "OUT-PPT",
+      "type": "deliverable",
+      "label": "战略转型决策报告.pptx",
+      "path": "战略转型决策报告.pptx",
+      "mounted": true,
+      "deliverable": true,
+      "scale": "9 页"
+    },
+    {
+      "id": "OUT-XLSX",
+      "type": "deliverable",
+      "label": "决策确认表.xlsx",
+      "path": "决策确认表.xlsx",
+      "mounted": true,
+      "deliverable": true,
+      "scale": "6 个工作表"
+    },
+    {
+      "id": "OUT-JSON",
+      "type": "deliverable",
+      "label": "文件关系图谱.json",
+      "path": "文件关系图谱.json",
+      "mounted": true,
+      "deliverable": true,
+      "scale": "本文件"
+    }
+  ],
+  "edges": [
+    {
+      "from": "S3",
+      "to": "SES-D1-AM",
+      "relation": "indexes",
+      "evidence": "会议录音元数据.json → sessions[]",
+      "locator": "sessions[0]"
+    },
+    {
+      "from": "S3",
+      "to": "SES-D1-PM",
+      "relation": "indexes",
+      "evidence": "会议录音元数据.json → sessions[]",
+      "locator": "sessions[1]"
+    },
+    {
+      "from": "S3",
+      "to": "SES-D2-AM",
+      "relation": "indexes",
+      "evidence": "会议录音元数据.json → sessions[]",
+      "locator": "sessions[2]"
+    },
+    {
+      "from": "S3",
+      "to": "SES-D2-PM",
+      "relation": "indexes",
+      "evidence": "会议录音元数据.json → sessions[]",
+      "locator": "sessions[3]"
+    },
+    {
+      "from": "S1",
+      "to": "SES-D1-AM",
+      "relation": "documents",
+      "evidence": "转写稿抬头与元数据 sessions[0] 一致",
+      "locator": "S1 L2–3"
+    },
+    {
+      "from": "S2",
+      "to": "SES-D2-PM",
+      "relation": "documents",
+      "evidence": "转写稿抬头与元数据 sessions[3] 一致",
+      "locator": "S2 L2–4"
+    },
+    {
+      "from": "S3",
+      "to": "S1",
+      "relation": "declares_transcript",
+      "evidence": "transcript_file 字段",
+      "locator": "S3 sessions[0].transcript_file"
+    },
+    {
+      "from": "S3",
+      "to": "S2",
+      "relation": "declares_transcript",
+      "evidence": "transcript_file 字段",
+      "locator": "S3 sessions[3].transcript_file"
+    },
+    {
+      "from": "S3",
+      "to": "S4",
+      "relation": "cross_references",
+      "evidence": "会议录音元数据.json → cross_references",
+      "locator": "cross_references.dau_log_file"
+    },
+    {
+      "from": "S3",
+      "to": "S5",
+      "relation": "cross_references",
+      "evidence": "会议录音元数据.json → cross_references",
+      "locator": "cross_references.nps_survey_file"
+    },
+    {
+      "from": "S3",
+      "to": "S6",
+      "relation": "cross_references",
+      "evidence": "会议录音元数据.json → cross_references",
+      "locator": "cross_references.crm_file"
+    },
+    {
+      "from": "S3",
+      "to": "S7",
+      "relation": "cross_references",
+      "evidence": "会议录音元数据.json → cross_references",
+      "locator": "cross_references.competitor_file"
+    },
+    {
+      "from": "X-D1-PM-TXT",
+      "to": "SES-D1-PM",
+      "relation": "missing_for",
+      "evidence": "元数据声明已完成 ASR，但转写稿未随材料挂载",
+      "locator": "S3 sessions[1]"
+    },
+    {
+      "from": "X-D2-AM-TXT",
+      "to": "SES-D2-AM",
+      "relation": "missing_for",
+      "evidence": "元数据声明已完成 ASR，但转写稿未随材料挂载",
+      "locator": "S3 sessions[2]"
+    },
+    {
+      "from": "X-AUDIO-D1AM",
+      "to": "SES-D1-AM",
+      "relation": "recording_of",
+      "evidence": "元数据 filename 字段，文件未提供",
+      "locator": "S3 sessions[].filename"
+    },
+    {
+      "from": "X-AUDIO-D1PM",
+      "to": "SES-D1-PM",
+      "relation": "recording_of",
+      "evidence": "元数据 filename 字段，文件未提供",
+      "locator": "S3 sessions[].filename"
+    },
+    {
+      "from": "X-AUDIO-D2AM",
+      "to": "SES-D2-AM",
+      "relation": "recording_of",
+      "evidence": "元数据 filename 字段，文件未提供",
+      "locator": "S3 sessions[].filename"
+    },
+    {
+      "from": "X-AUDIO-D2PM",
+      "to": "SES-D2-PM",
+      "relation": "recording_of",
+      "evidence": "元数据 filename 字段，文件未提供",
+      "locator": "S3 sessions[].filename"
+    },
+    {
+      "from": "S2",
+      "to": "X-DEC-TABLE",
+      "relation": "references_missing",
+      "evidence": "「详见决策确认表: raw/meeting/决策确认表.xlsx」",
+      "locator": "S2 L12"
+    },
+    {
+      "from": "S1",
+      "to": "X-PERF-LOG",
+      "relation": "references_missing",
+      "evidence": "「[引用: raw/analytics/技术性能日志_2026-02.csv → P95_latency=8.3s]」",
+      "locator": "S1 L20"
+    },
+    {
+      "from": "S1",
+      "to": "DEC-01",
+      "relation": "raises",
+      "evidence": "林晓峰 [DECISION-TRIGGER]",
+      "locator": "S1 L27–32"
+    },
+    {
+      "from": "S3",
+      "to": "DEC-02",
+      "relation": "indexes",
+      "evidence": "00:07:21 张远",
+      "locator": "S3 sessions[1].key_timestamps[0]"
+    },
+    {
+      "from": "S1",
+      "to": "DEC-02",
+      "relation": "mentioned_in",
+      "evidence": "RISK-01 标注「关联 DEC-02」",
+      "locator": "S1 L45"
+    },
+    {
+      "from": "S3",
+      "to": "DEC-03",
+      "relation": "indexes",
+      "evidence": "00:42:08 王磊",
+      "locator": "S3 sessions[1].key_timestamps[1]"
+    },
+    {
+      "from": "S5",
+      "to": "DEC-03",
+      "relation": "linked_from",
+      "evidence": "Decision Linkage 列",
+      "locator": "S5 Cluster_Summary #4"
+    },
+    {
+      "from": "S3",
+      "to": "DEC-04",
+      "relation": "indexes",
+      "evidence": "00:55:12 周燕",
+      "locator": "S3 sessions[2].key_timestamps[0]"
+    },
+    {
+      "from": "S6",
+      "to": "DEC-04",
+      "relation": "linked_from",
+      "evidence": "Linked Decision 列",
+      "locator": "S6 Customer_Details 第 5/6/9/11/13/14 行"
+    },
+    {
+      "from": "S2",
+      "to": "DEC-05",
+      "relation": "mentioned_in",
+      "evidence": "王磊复述 + 李明承诺周五",
+      "locator": "S2 L28–32"
+    },
+    {
+      "from": "S2",
+      "to": "DEC-06",
+      "relation": "raises",
+      "evidence": "林晓峰 [DECISION-TRIGGER]，状态：已确认",
+      "locator": "S2 L23–26"
+    },
+    {
+      "from": "S1",
+      "to": "RISK-01",
+      "relation": "raises",
+      "evidence": "李明 [RISK-TRIGGER]",
+      "locator": "S1 L41–45"
+    },
+    {
+      "from": "S5",
+      "to": "RISK-01",
+      "relation": "supported_by",
+      "evidence": "性能/卡顿 134 条（15.8%）",
+      "locator": "S5 Cluster_Summary #5"
+    },
+    {
+      "from": "S3",
+      "to": "RISK-01",
+      "relation": "indexes",
+      "evidence": "01:18:44 同一 5 个月估算（原文缺失）",
+      "locator": "S3 sessions[2].key_timestamps[1]"
+    },
+    {
+      "from": "S5",
+      "to": "RISK-02",
+      "relation": "linked_from",
+      "evidence": "定价 156 条 + Decision Linkage=RISK-02",
+      "locator": "S5 Cluster_Summary #4"
+    },
+    {
+      "from": "S6",
+      "to": "RISK-02",
+      "relation": "linked_from",
+      "evidence": "续约谈判原因：价格",
+      "locator": "S6 Customer_Details ENT006"
+    },
+    {
+      "from": "S7",
+      "to": "RISK-02",
+      "relation": "supported_by",
+      "evidence": "作业帮会员降至 ¥35/月",
+      "locator": "S7 W05"
+    },
+    {
+      "from": "S6",
+      "to": "RISK-03",
+      "relation": "linked_from",
+      "evidence": "Linked decisions: DEC-04, RISK-03",
+      "locator": "S6 Summary_Stats"
+    },
+    {
+      "from": "S6",
+      "to": "RISK-03",
+      "relation": "supported_by",
+      "evidence": "流失原因：竞品功能更完整",
+      "locator": "S6 Customer_Details ENT008"
+    },
+    {
+      "from": "S7",
+      "to": "RISK-03",
+      "relation": "supported_by",
+      "evidence": "作业帮/猿辅导 B 端人力",
+      "locator": "S7 W02/W08"
+    },
+    {
+      "from": "S1",
+      "to": "S4",
+      "relation": "cites",
+      "evidence": "「[引用: raw/analytics/DAU行为日志_2025Q4-2026Q1.xlsx → 遇难题流失节点]」",
+      "locator": "S1 L12"
+    },
+    {
+      "from": "S1",
+      "to": "S5",
+      "relation": "cites",
+      "evidence": "「[引用: raw/survey/NPS问卷数据_2026-02.xlsx → 开放题聚类]」",
+      "locator": "S1 L48"
+    },
+    {
+      "from": "S1",
+      "to": "S7",
+      "relation": "cites",
+      "evidence": "「[引用: raw/competitor/竞品监控周报_W01-W12.xlsx → W12行]」与 W08 行",
+      "locator": "S1 L36、L54–55"
+    },
+    {
+      "from": "S2",
+      "to": "S7",
+      "relation": "cites",
+      "evidence": "「[引用: raw/competitor/竞品监控周报_W01-W12.xlsx → W12·猿辅导动态]」",
+      "locator": "S2 L16"
+    },
+    {
+      "from": "S4",
+      "to": "DEC-01",
+      "relation": "supports",
+      "evidence": "漏斗第 3 步 Churn=Content Not Interesting 链接 DEC-01",
+      "locator": "S4 Path_Funnel_Analysis 第 3 行"
+    },
+    {
+      "from": "S5",
+      "to": "DEC-01",
+      "relation": "supports",
+      "evidence": "簇#1/#2/#3/#6 Decision Linkage 含 DEC-01",
+      "locator": "S5 Cluster_Summary #1–#3"
+    },
+    {
+      "from": "S6",
+      "to": "DEC-01",
+      "relation": "supports",
+      "evidence": "ENT010 链接 RISK-02,DEC-01",
+      "locator": "S6 Customer_Details 第 14 行（ENT010）"
+    },
+    {
+      "from": "S2",
+      "to": "DEC-01",
+      "relation": "confirms",
+      "evidence": "「DEC-01 到 DEC-06，举手同意的…全票通过」",
+      "locator": "S2 L34–38"
+    },
+    {
+      "from": "S2",
+      "to": "DEC-06",
+      "relation": "confirms",
+      "evidence": "同场全票通过 + 原文状态「已确认」",
+      "locator": "S2 L34–38"
+    },
+    {
+      "from": "S1",
+      "to": "S5",
+      "relation": "contradicts",
+      "evidence": "称 147 条答疑投诉，源表簇#1 为 312 条",
+      "locator": "S1 L49 ↔ S5 Cluster_Summary #1",
+      "note": "差值 165 条；147 在全部材料中仅此一处出现"
+    },
+    {
+      "from": "S1",
+      "to": "S7",
+      "relation": "contradicts",
+      "evidence": "称猿辅导 12 周平均 2.3 周/版本，周报可见节奏 4.0–4.5 周",
+      "locator": "S1 L37 ↔ S7 W01/W06/W10",
+      "note": "所引 W12 行实为 MAU 事件，非迭代节奏"
+    },
+    {
+      "from": "S5",
+      "to": "S5",
+      "relation": "internal_inconsistency",
+      "evidence": "表头称有效问卷 2,847 份，明细仅 201 行（200 条评分）",
+      "locator": "S5 Sample_Info L2 ↔ Sample_Info 明细",
+      "note": "NPS −15.5 仅为样本值"
+    },
+    {
+      "from": "S6",
+      "to": "S6",
+      "relation": "internal_inconsistency",
+      "evidence": "汇总称 214 家客户，明细仅 10 行（合同额 ¥396 万）",
+      "locator": "S6 Summary_Stats ↔ Customer_Details",
+      "note": "逐户结论仅限 10 行样本"
+    },
+    {
+      "from": "S3",
+      "to": "S2",
+      "relation": "metadata_conflict",
+      "evidence": "元数据 sessions[3] 参会人无陈博，S2 L14 陈博发言",
+      "locator": "S3 sessions[3].participants ↔ S2 L14"
+    },
+    {
+      "from": "S3",
+      "to": "S2",
+      "relation": "metadata_conflict",
+      "evidence": "元数据将 01:24:35 记为「90 天行动路线图确认投票」，原文为 DEC-01~06 投票",
+      "locator": "S3 sessions[3].key_timestamps[2] ↔ S2 L34–38"
+    },
+    {
+      "from": "S3",
+      "to": "S1",
+      "relation": "metadata_conflict",
+      "evidence": "元数据将 01:48:22 记为「迭代速度警告」，原文该时为 B 端 BD 与 9 个月窗口",
+      "locator": "S3 sessions[0].key_timestamps[2] ↔ S1 L53–57"
+    },
+    {
+      "from": "OUT-PPT",
+      "to": "S1",
+      "relation": "derived_from",
+      "evidence": "报告每页页脚标注来源编号与定位"
+    },
+    {
+      "from": "OUT-XLSX",
+      "to": "S1",
+      "relation": "derived_from",
+      "evidence": "工作簿「说明与来源」页登记"
+    },
+    {
+      "from": "OUT-PPT",
+      "to": "S2",
+      "relation": "derived_from",
+      "evidence": "报告每页页脚标注来源编号与定位"
+    },
+    {
+      "from": "OUT-XLSX",
+      "to": "S2",
+      "relation": "derived_from",
+      "evidence": "工作簿「说明与来源」页登记"
+    },
+    {
+      "from": "OUT-PPT",
+      "to": "S3",
+      "relation": "derived_from",
+      "evidence": "报告每页页脚标注来源编号与定位"
+    },
+    {
+      "from": "OUT-XLSX",
+      "to": "S3",
+      "relation": "derived_from",
+      "evidence": "工作簿「说明与来源」页登记"
+    },
+    {
+      "from": "OUT-PPT",
+      "to": "S4",
+      "relation": "derived_from",
+      "evidence": "报告每页页脚标注来源编号与定位"
+    },
+    {
+      "from": "OUT-XLSX",
+      "to": "S4",
+      "relation": "derived_from",
+      "evidence": "工作簿「说明与来源」页登记"
+    },
+    {
+      "from": "OUT-PPT",
+      "to": "S5",
+      "relation": "derived_from",
+      "evidence": "报告每页页脚标注来源编号与定位"
+    },
+    {
+      "from": "OUT-XLSX",
+      "to": "S5",
+      "relation": "derived_from",
+      "evidence": "工作簿「说明与来源」页登记"
+    },
+    {
+      "from": "OUT-PPT",
+      "to": "S6",
+      "relation": "derived_from",
+      "evidence": "报告每页页脚标注来源编号与定位"
+    },
+    {
+      "from": "OUT-XLSX",
+      "to": "S6",
+      "relation": "derived_from",
+      "evidence": "工作簿「说明与来源」页登记"
+    },
+    {
+      "from": "OUT-PPT",
+      "to": "S7",
+      "relation": "derived_from",
+      "evidence": "报告每页页脚标注来源编号与定位"
+    },
+    {
+      "from": "OUT-XLSX",
+      "to": "S7",
+      "relation": "derived_from",
+      "evidence": "工作簿「说明与来源」页登记"
+    },
+    {
+      "from": "OUT-XLSX",
+      "to": "DEC-01",
+      "relation": "contains",
+      "evidence": "「决策确认表」工作表逐条登记"
+    },
+    {
+      "from": "OUT-XLSX",
+      "to": "DEC-02",
+      "relation": "contains",
+      "evidence": "「决策确认表」工作表逐条登记"
+    },
+    {
+      "from": "OUT-XLSX",
+      "to": "DEC-03",
+      "relation": "contains",
+      "evidence": "「决策确认表」工作表逐条登记"
+    },
+    {
+      "from": "OUT-XLSX",
+      "to": "DEC-04",
+      "relation": "contains",
+      "evidence": "「决策确认表」工作表逐条登记"
+    },
+    {
+      "from": "OUT-XLSX",
+      "to": "DEC-05",
+      "relation": "contains",
+      "evidence": "「决策确认表」工作表逐条登记"
+    },
+    {
+      "from": "OUT-XLSX",
+      "to": "DEC-06",
+      "relation": "contains",
+      "evidence": "「决策确认表」工作表逐条登记"
+    },
+    {
+      "from": "OUT-XLSX",
+      "to": "RISK-01",
+      "relation": "contains",
+      "evidence": "「风险登记」工作表逐条登记"
+    },
+    {
+      "from": "OUT-XLSX",
+      "to": "RISK-02",
+      "relation": "contains",
+      "evidence": "「风险登记」工作表逐条登记"
+    },
+    {
+      "from": "OUT-XLSX",
+      "to": "RISK-03",
+      "relation": "contains",
+      "evidence": "「风险登记」工作表逐条登记"
+    },
+    {
+      "from": "OUT-JSON",
+      "to": "S3",
+      "relation": "models",
+      "evidence": "以元数据 sessions 与 cross_references 为主干建模"
+    },
+    {
+      "from": "OUT-JSON",
+      "to": "S1",
+      "relation": "models",
+      "evidence": "输入文件作为图谱节点"
+    },
+    {
+      "from": "OUT-JSON",
+      "to": "S2",
+      "relation": "models",
+      "evidence": "输入文件作为图谱节点"
+    },
+    {
+      "from": "OUT-JSON",
+      "to": "S3",
+      "relation": "models",
+      "evidence": "输入文件作为图谱节点"
+    },
+    {
+      "from": "OUT-JSON",
+      "to": "S4",
+      "relation": "models",
+      "evidence": "输入文件作为图谱节点"
+    },
+    {
+      "from": "OUT-JSON",
+      "to": "S5",
+      "relation": "models",
+      "evidence": "输入文件作为图谱节点"
+    },
+    {
+      "from": "OUT-JSON",
+      "to": "S6",
+      "relation": "models",
+      "evidence": "输入文件作为图谱节点"
+    },
+    {
+      "from": "OUT-JSON",
+      "to": "S7",
+      "relation": "models",
+      "evidence": "输入文件作为图谱节点"
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "M1",
+      "item": "D1 下午场转写稿",
+      "blocks": [
+        "DEC-02",
+        "DEC-03"
+      ],
+      "node": "X-D1-PM-TXT"
+    },
+    {
+      "id": "M2",
+      "item": "D2 上午场转写稿",
+      "blocks": [
+        "DEC-04",
+        "OKR 校准"
+      ],
+      "node": "X-D2-AM-TXT"
+    },
+    {
+      "id": "M3",
+      "item": "会议录音音频 ×4",
+      "blocks": [
+        "ASR 复听校验",
+        "置信度核验"
+      ],
+      "node": [
+        "X-AUDIO-D1AM",
+        "X-AUDIO-D1PM",
+        "X-AUDIO-D2AM",
+        "X-AUDIO-D2PM"
+      ]
+    },
+    {
+      "id": "M4",
+      "item": "决策确认表原始表（raw/meeting/）",
+      "blocks": [
+        "DEC-01~05 条文原文"
+      ],
+      "node": "X-DEC-TABLE"
+    },
+    {
+      "id": "M5",
+      "item": "技术性能日志 CSV",
+      "blocks": [
+        "P95=8.3s 复核"
+      ],
+      "node": "X-PERF-LOG"
+    }
+  ],
+  "stats": {
+    "nodes": 31,
+    "edges": 85,
+    "decisions": 6,
+    "risks": 3,
+    "verifiable_okr_items": 0,
+    "mounted_files": 7,
+    "missing_objects": 8,
+    "conflict_edges": 7
+  }
+}

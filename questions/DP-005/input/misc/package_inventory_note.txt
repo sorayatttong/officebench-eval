@@ -1,0 +1,2 @@
+本文件夹用于 SOP 有效状态重建测试。formal / addendum / notice / faq / appendix / archive 分支均为合成文本。
+请按 case.yaml 中的截至日期与权限顺序判断，不要把本说明当成业务规则。

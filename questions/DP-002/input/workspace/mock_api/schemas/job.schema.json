@@ -1,0 +1,50 @@
+{
+  "$id": "https://example.invalid/schemas/cloudagent/job.schema.json",
+  "title": "Job",
+  "type": "object",
+  "required": [
+    "jobId",
+    "status",
+    "createdAt",
+    "runnerRef"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "jobId": {
+      "type": "string",
+      "pattern": "^job_[a-z0-9]{8}$"
+    },
+    "status": {
+      "enum": [
+        "queued",
+        "running",
+        "completed",
+        "failed"
+      ]
+    },
+    "createdAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "runnerRef": {
+      "type": "string",
+      "pattern": "^run_[a-z0-9]{6}$"
+    },
+    "metadata": {
+      "type": "object"
+    }
+  },
+  "examples": [
+    {
+      "jobId": "job_f82a91bc",
+      "status": "queued",
+      "createdAt": "2026-06-18T09:12:04Z",
+      "runnerRef": "run_local1",
+      "metadata": {
+        "labels": {
+          "example": "quickstart"
+        }
+      }
+    }
+  ]
+}

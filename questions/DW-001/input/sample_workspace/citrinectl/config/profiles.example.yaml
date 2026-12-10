@@ -1,0 +1,22 @@
+profiles:
+  default:
+    scan:
+      retry_count: 2
+      timeout_seconds: 45
+    output:
+      format: summary
+      include_warnings: false
+  local-dev:
+    scan:
+      retry_count: 0
+      timeout_seconds: 10
+    output:
+      format: jsonl
+      include_warnings: true
+  ci-quiet:
+    scan:
+      retry_count: 1
+      timeout_seconds: 20
+    output:
+      format: summary
+      include_warnings: false

@@ -1,0 +1,55 @@
+{
+  "notes": [
+    "Only map strings listed here.",
+    "Do not infer a rating from sentiment words outside the codebook."
+  ],
+  "rating_aliases": [
+    {
+      "action_type": "current",
+      "source_text": "买入",
+      "standard_rating": "buy"
+    },
+    {
+      "action_type": "maintain",
+      "source_text": "维持买入",
+      "standard_rating": "buy"
+    },
+    {
+      "action_type": "current",
+      "source_text": "增持",
+      "standard_rating": "outperform"
+    },
+    {
+      "action_type": "current",
+      "source_text": "审慎增持",
+      "standard_rating": "outperform"
+    },
+    {
+      "action_type": "upgrade",
+      "source_text": "由审慎增持调整为增持",
+      "standard_rating": "outperform"
+    },
+    {
+      "action_type": "initiate",
+      "source_text": "首次覆盖，推荐",
+      "standard_rating": "buy"
+    },
+    {
+      "action_type": "current",
+      "source_text": "中性",
+      "standard_rating": "neutral"
+    },
+    {
+      "action_type": "downgrade",
+      "source_text": "下调至中性",
+      "standard_rating": "neutral"
+    }
+  ],
+  "standard_rating_order": [
+    "buy",
+    "outperform",
+    "neutral",
+    "underperform"
+  ],
+  "version": "2026Q1-static"
+}
