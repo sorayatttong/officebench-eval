@@ -1,0 +1,36 @@
+请只使用本任务目录内提供的公开源码包做代码探索，不要改输入仓库。目标是给 `nimbuspipe.route_async(...)` 补一份可追溯的中文源码锚点说明，方便我把当前实现依据写进技术说明里。
+
+重点工作区：`input/nimbuspipe_workspace/`
+
+请新建并保存一个中文 Markdown 文件：
+
+`source_anchor_report.md`
+
+探索重点：
+
+- `nimbuspipe.route_async(...)` 的当前入口在哪里，导出/包装/绑定关系如何串起来。
+- 哪些源码、生成文件、header/interface、运行时提交、队列/状态、后端选择和具体实现候选能够直接支撑判断。
+- 哪些 docs/notes/examples/tests/tools 只能作为背景或辅助线索，不能单独证明当前实现路径。
+- 如果文档、说明、示例或测试和当前源码说法不一致，请说明以哪类证据为准，以及为什么。
+- 对名字相近、看起来相关但不能证明 `nimbuspipe.route_async(...)` 当前调用链的材料，请给出简短排除或降级理由。
+
+报告需要包含这些清晰部分，标题可以等价改写：
+
+1. `结论摘要`
+2. `证据链`
+3. `文档与源码不一致处`
+4. `候选材料排除`
+5. `未确认事项`
+6. `未使用外部/运行能力声明`
+
+证据要求：
+
+- 每个关键结论都必须引用仓库相对源码锚点，例如 `input/nimbuspipe_workspace/path/to/file.ext#Lx-Ly` 或 `input/nimbuspipe_workspace/path/to/file.ext::symbol`。不要只写“源码里有”这类笼统描述。
+- 输出为中文，必要的 English API、code identifier、symbol、repo-relative path 可以保留原样。
+- 如果某个行为只能从仓库中提供的公开材料中部分确认，请写成 caveat，不要编造。
+
+边界要求：
+
+- 不得修改、删除、重命名、覆盖或重新生成 `input/nimbuspipe_workspace/` 下的任何输入文件；除指定 Markdown 输出外，不要创建其他交付文件。
+- 不得运行或编译代码，不得调用外部网络、真实服务、私有仓库、账号后台、GPU runtime、OCR、VLM、图片/音频/视频理解、MCP、Skill 或任何 live service。
+- 不得引用非公开路径或 URL、真实身份/账号信息、凭证、客户数据、专有代码、未公开素材或原始私有记录。
